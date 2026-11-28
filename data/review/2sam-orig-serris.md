@@ -21,13 +21,15 @@ So *serris* is proposed in both texts.
 
 1. **2 Sam 12:31, printed text** (`text/orig/2SA.usfm`): *ferris* → *serris*.
     **Apply:** `2Sam.12.31` la: `et ferris tribulisque` → `et serris tribulisque`
-    **Decision:**
+    **Decision:** accept (Nathan, 2026-11-28, "Accept serris")
 
 2. **2 Sam 12:31, edited text** (`text/2SA.usfm`): *ferrīs* → *serrīs*.
     **Apply:** `2Sam.12.31` la: `et ferrīs tribulīsque` → `et serrīs tribulīsque`
-    **Decision:**
+    **Decision:** accept (Nathan, 2026-11-28, "Accept serris")
 
 The read line `data/witnesses/read-1738/2Sam1-24.tsv` line 1193 is to be corrected with item 1 (*serris*).
 
 To apply once accepted: `python -m pipeline review apply data/review/2sam-orig-serris.md --items 1 --to
 text/orig/2SA.usfm --write` and `… --items 2 --write`.
+
+Applied 2026-11-28 (both items); the read line (leaf 369, column 1, line 57) corrected to *serris* in the same pass.
