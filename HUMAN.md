@@ -2,6 +2,12 @@
 
 ## Now
 
+- **Names left from 1 Chronicles, decided** (2026-11-28, "Take all four"; `data/review/names-2026-11-28.md`): 22 settled
+  words: *Arād-*, *Jōbāb-*, *Jeūs-* marked by the Hebrew (Gen, Num, Josh, Judg, 1 Chr), *Jōhanna* (Luke 8:3, 24:10),
+  1 Chr 2:6 *Calchōl* as 1 Kgs 4:31. Kept: the letters of a name shared by different people or places (*Adad-*/*Hadad-*
+  …), and *Arauna*, *Sema-*. Then *Jechoniās* restored in 1 Chr 3:16–17 and Matt 1:11–12, with a note naming
+  *Jōāchin* in each ("Restore with notes"; `data/review/jechonias-2026-11-28.md`): Castellio follows each source's
+  Hebrew or Greek form. Gold rebuilt; tests pass. Not committed.
 - **1 Sam 13:17 emended to *Sūālis*** (2026-11-28, "Yes, emend"; `data/review/1sam-saulis.md`), with a note that every
   edition prints *Saulis*; the printed text keeps *Saulis*. Not committed.
 - **Samuel and Kings: 31 notes applied** (2026-11-28, "Accept other recommendations"; `samkgs-notes88/SUMMARY.md`):
@@ -12,10 +18,8 @@
   The notes under decision 88's bar (`1chr1-29-phase2/notes-a2.md`, `notes-b2.md`): ten where Castellio's text drops
   a name or contradicts itself, twelve on contradictions the Hebrew itself has, 24:23 and the town counts (6:60).
   Names unified across the Bible (decision 88; settled books edited through `unify1–3.md`, `screen1–3.md`). Not
-  committed. **Still open from it**: the same name of different people with other letters (*Adad-*/*Hadad-*,
-  *Gōssen-*/*Gōsen-* …); Arad, Jobab, Jeush unmarked by the settled forms; *Johanna* or *Jōhanna*; unify2 §d 3's calls
-  (*Arauna*, *Sema-* in 1 Sam, *Jōāchin* for Jeconiah). **Next**: the notes pass on the settled Samuel and Kings
-  under the same bar (2 Sam 21:19, 24:1 …).
+  committed. Its open name questions were decided 2026-11-28 (above), and the notes pass on Samuel and
+  Kings is done.
 - **2 Sam 12:31 *serris*** applied to the printed and edited texts and the read line (2026-11-28, "Accept serris";
   `data/review/2sam-orig-serris.md`).
 - **2 Kings 1–25 settled for now, with one note** (2026-11-23, your "Apply everything else as recommended", after the
