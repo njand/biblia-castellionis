@@ -604,6 +604,18 @@ through its search API only.
   taken as a name, as the Vulgate's *Sopher* (1554 canvas 220; 1573 canvas 265); 23:29 *aduersus Assyriæ regem*
   (1554 canvas 219, column 414).
 
+### The books' titles, read on the page (2026-11-28, `data/review/orig-titles.md`)
+
+- **1573, New Testament** (MDZ page images, canvases 749–937): *EVANGELIVM / AVTHORE MATTHÆO.* and so for all four;
+  *ACTA APOSTOLORVM.*; *PAVLI EPISTOLA / AD ROMANOS.* (no *Apostoli*); *PAVLI APOSTOLI / EPISTOLA PRIMA AD / CORINTHIOS.*
+  and the rest, the second of two *SECVNDA*; *EPISTOLA AD / HEBRÆOS.*; *IACOBI, PETRI, IOHAN., IVDÆ APOSTOLI / EPISTOLA …*;
+  *APOCALYPSIS / IOHANNIS THEOLOGI, / HOC EST, PATEFACTIO.* Most are followed by an *Argumentum Athanasii* (Mark's and
+  John's by Cosmas Indicopleustes, as printed there), each chapter by its summary.
+- **1738, Genesis–Nehemiah** (leaves 61–539): *GENESIS., EXODVS., LEVITICVS., NVMERI., DEVTERONOMIVM., IOSVA., IVDICES.,
+  RVTHA., REGVM LIBER I.–IIII., PARALIPOMENON, QVI HEBRAEIS ANNALES DICVNTVR, LIBER PRIMVS., PARALIPOMENON LIBER
+  SECVNDVS., ESDRAE LIBER I.–II.* The longer title of 1 Chronicles is in 1554 (canvas 221) and 1573 (canvas 266) too
+  (their OCR), so Castellio's.
+
 ### 1 Chronicles in 1554 (phase 2, 2026-11-25)
 
 Seen on the MDZ page images (bsb10196330) by the 1554 locator; crops and pages in `sources/mdz-1554/`, findings with

@@ -184,13 +184,19 @@ class Html(unittest.TestCase):
         printed = publish.parse("\\c 1\n\\p\n\\v 1 Enumeratio generis Iesu,\n\\p\n\\v 2 Abrahamus genuit Isaacum.\n", MATT)
         book = sample()
         reading, verses = site.printed_templates(book, printed.chapters[0], {"Matt.1.1": "749", "Matt.1.2": "749–750"})
-        self.assertTrue(reading.startswith('<template id="printed-reading"><p class="printed-banner">Castellio’s text '
+        self.assertTrue(reading.startswith('<template id="printed-reading"><p class="printed-banner">Matthæus 1 · Castellio’s text '
                                            'as printed, Basel 1573 · <a href="https://www.digitale-sammlungen.de/en/view/'
                                            'bsb10141277?page=749"'))
         self.assertIn(">see the pages</a>", reading)                      # the chapter runs over two pages
         self.assertIn('class="to-edition">back to the edited text</a>', reading)
         self.assertIn('<a class="v" id="2" href="#2">2</a>Abrahamus genuit Isaacum.', reading)
         self.assertIn('<span data-v="1">Enumeratio generis Iesu,</span>', verses)
+        titled = publish.parse("\\mt1 EVANGELIVM\n\\mt2 AVTHORE MATTHÆO.\n\\c 1\n\\p\n\\v 1 Enumeratio.\n"
+                               "\\c 2\n\\p\n\\v 1 Natus.\n", MATT)
+        title = site.printed_templates(book, titled.chapters[0], {}, titled)[2]      # the title as printed
+        self.assertIn('<span class="mt1">EVANGELIVM</span><span class="mt2">AVTHORE MATTHÆO.</span></span>', title)
+        self.assertIn('<small class="caput">Caput 1</small>', title)
+        self.assertIn('class="as-printed run-on"', site.printed_title(titled, titled.chapters[1]))  # run on after the first
         choice = ET.fromstring(site.text_choice(book))                    # well formed, two radio buttons
         self.assertEqual([i.get("value") for i in choice.findall("input")], ["edition", "printed"])
         self.assertEqual([l.text for l in choice.findall("label")], ["Edited text", "As printed, 1573"])

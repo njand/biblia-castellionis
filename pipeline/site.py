@@ -75,6 +75,15 @@ def title_h1(book, filt=lambda text: text):
     return f"<h1>{lines}</h1>"
 
 
+def printed_title(printed, chapter):
+    """The inside of the <h1> while the text as printed is shown: the book's title as the base edition prints it
+    (text/orig/'s \\mt lines), one line each over the first chapter, run on in one line over the others."""
+    spans = [f'<span class="{"mt2" if minor else "mt1"}">{esc(line)}</span>' for line, minor in printed.title]
+    run_on = "" if chapter.number == 1 else " run-on"
+    return (f'<span class="as-printed{run_on}" lang="la">{("" if chapter.number == 1 else " ").join(spans)}</span>'
+            f'<small class="caput">Caput {chapter.number}</small>')
+
+
 def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_link=True):
     """The chapter's paragraphs and poetry as HTML. `verse_id(n)` names a verse's anchor, `chapter_id` the drop
     cap's; `filt` is applied to every piece of text (strip_macrons for the edition without macrons)."""
@@ -220,6 +229,10 @@ h1 { font-weight: normal; font-variant: small-caps; letter-spacing: .04em; text-
   margin: 1rem 0 1.5rem; }
 h1 span.mt1, h1 span.mt2 { display: block; }
 h1 span.mt2 { font-size: .55em; letter-spacing: .06em; }
+h1 .as-printed { display: block; font-variant: normal; font-size: .72em; letter-spacing: .1em; }
+h1 .as-printed span.mt2 { font-size: .68em; letter-spacing: .12em; }
+h1 .as-printed.run-on span { display: inline; }
+h1 .as-printed.run-on span.mt2 { font-size: .8em; }
 h1 small { display: block; font-size: .55em; color: var(--muted); font-variant: normal; letter-spacing: 0; }
 h1 small.caput { font-variant: small-caps; letter-spacing: .08em; margin-top: .2em; }
 h2 { font-weight: normal; font-variant: small-caps; letter-spacing: .04em; margin: 2rem 0 .5rem; }
@@ -371,18 +384,25 @@ JS = """(function () {
   var base = (document.querySelector('script[src*="app.js"]').getAttribute('src') || 'app.js').replace(/app\\.js(\\?.*)?$/, '');
 
   // ---------------------------------------------------------------- this edition or Castellio's text as printed
-  // A chapter with the printed text carries it in two inert templates: the reading view's whole content (with the
-  // same verse ids, so links and selection work in either) and each verse's Latin for the parallel view. The
+  // A chapter with the printed text carries it in inert templates: the reading view's whole content (with the
+  // same verse ids, so links and selection work in either), each verse's Latin for the parallel view, and the
+  // book's title as printed. The
   // choice is the pair of radio buttons under the title (Edition | 1573); the banner over the printed text links
   // back to the edition.
   var printedReading = document.getElementById('printed-reading');
   var printedVerses = document.getElementById('printed-verses');
+  var printedTitle = document.getElementById('printed-title');
   var edition = null;              // the edition's own markup, kept when the printed text is shown
   function setSpelling(printed) {
     var view = document.querySelector('.reading-view');
     if (!printedReading || !view) { return; }
     if (!edition) { edition = { reading: view.innerHTML, cells: {} }; }
     view.innerHTML = printed ? printedReading.innerHTML : edition.reading;
+    var heading = document.querySelector('h1');
+    if (printedTitle && heading) {
+      if (!('title' in edition)) { edition.title = heading.innerHTML; }
+      heading.innerHTML = printed ? printedTitle.innerHTML : edition.title;
+    }
     if (printedVerses) {
       Array.prototype.forEach.call(printedVerses.content.querySelectorAll('[data-v]'), function (span) {
         var n = span.getAttribute('data-v');
@@ -688,7 +708,7 @@ def printed_banner(book, chapter, pages):
     """The line over the printed text: what it is, the page image (1573 at MDZ, 1738 at the Internet Archive), and
     the way back to the edition."""
     year, place = PRINTED[book.info.testament]
-    parts = [f"Castellio’s text as printed, {place} {year}"]
+    parts = [f"{esc(book.short)} {chapter.number}", f"Castellio’s text as printed, {place} {year}"]
     span = chapter_pages(book, chapter, pages)
     viewer = VIEWER.get(book.info.testament)
     if span and viewer:
@@ -700,14 +720,16 @@ def printed_banner(book, chapter, pages):
     return f'<p class="printed-banner">{" · ".join(parts)}</p>'
 
 
-def printed_templates(book, chapter, pages=None):
+def printed_templates(book, chapter, pages=None, printed=None):
     """Castellio's text as printed for one chapter, in inert <template>s the text choice swaps in: the reading
-    view's whole content under its banner (the same verse ids), and each verse's Latin for the parallel view."""
+    view's whole content under its banner (the same verse ids), each verse's Latin for the parallel view, and the
+    title as printed (`printed`, the printed book; none without it)."""
     verses = "".join(f'<span data-v="{number}">{segments_html(segments)}</span>'
                      for number, segments in publish.verse_segments(chapter).items())
     return [f'<template id="printed-reading">{printed_banner(book, chapter, pages or {})}'
             f'{chapter_html(chapter, str, "c")}</template>',
-            f'<template id="printed-verses">{verses}</template>']
+            f'<template id="printed-verses">{verses}</template>'] + (
+            [f'<template id="printed-title">{printed_title(printed, chapter)}</template>'] if printed else [])
 
 
 def text_choice(book):
@@ -973,7 +995,7 @@ def write(selected, folder, title, version, references=tuple(BY_REF), sources=No
             if book.info.osis not in pages:
                 pages[book.info.osis] = orig.load_pages(book.info.osis)
             body.insert(1, text_choice(book))
-            body += printed_templates(book, printed_chapter, pages[book.info.osis])
+            body += printed_templates(book, printed_chapter, pages[book.info.osis], printed_book)
             refs = refs + [printed_reference(book, printed_chapter)]
         if refs:
             body += ['<div class="chapter parallel-view">', parallel_html(book, chapter, refs), "</div>"]
