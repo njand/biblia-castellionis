@@ -2,6 +2,9 @@
 
 ## Now
 
+- **The printed texts' titles as printed** (2026-11-28, your "Yes, add them" and "Yes, approve and push";
+  `data/review/orig-titles.md`): all 43 read on the page (1573, 1738) and set in `text/orig/` (`\mt` lines only); the
+  site's "As printed" view shows them as its heading, the edition's name in the line above the text. Committed.
 - **2 Chronicles, Ezra and Nehemiah settled for now, with eight notes** (2026-11-28, your "Yes, do both"):
   `text/2CH.usfm` (822 items), `EZR.usfm` (280), `NEH.usfm` (406), identical to their previews but for the titles and
   the notes accepted that day (`notes-accepted-2chr-neh.md`); gold rebuilt; ledger settled; drafts removed. First the
