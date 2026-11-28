@@ -8,7 +8,7 @@ Flagged: 52 homograph+settled, 11 decided, 9 capital, 5 homograph, 4 unknown, 3 
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 5:1** · ⚑ 4
    \p Vāticinantibus autem **Haggæō** vāte, et **Zacharīā** **Addōnis** fīliō vāte, nōmine Deī Isrāēlītārum, quō erant præditī ad Jūdæōs, quī vel in **Jūdæā** vel Hierosolymīs erant,
@@ -100,7 +100,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *eōs* homograph+settled: lexicon eōs [MW] · Ēos [M] · Ēōs [M]; Gaffiot ĕōs · Ēōs · Eōs; settled eōs 717
    - ⚑ *rēgī* homograph+settled: lexicon Rēgī [MW] · regī [MW]; Gaffiot Rēgĭum · rēgĭus; settled rēgī 104
-   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *illīusque* homograph+settled: settled illīusque 4
    - ⚑ *populum* homograph+settled: lexicon populum [MW] · pōpulum [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populum 164, pōpulum 1
    **Apply:** `Ezra.5.12` la: `\v 12 Sed irritatus a majoribus nostris caeli Deus, eos Nabuchodonosori Babyloniae Chaldaeorum regi dedidit, qui hoc templum evertit, illiusque populum Babylonem captivum transtulit.` → `\v 12 Sed irrītātus ā majōribus nostrīs cælī Deus, eōs Nabūchodonosōrī Babylōniæ Chaldæōrum rēgī dēdidit, quī hoc templum ēvertit, illīusque populum Babylōnem captīvum trānstulit.`
@@ -109,7 +109,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Vērum* homograph+settled: lexicon verum [W] · vērum [MW]; Gaffiot vērum · vĕrum; settled vērum 141
    - ⚑ *suī* homograph+settled: lexicon sui [W] · suī [MW] · sūī [M]; Gaffiot sŭī · sŭō · sūs; settled suī 201
    - ⚑ *dē* homograph+settled: lexicon de [W] · dē [MW]; Gaffiot dē; settled dē 1105
-   - ⚑ *hōc* decided: proofread: ablative after *dē* (*ēdictum dē hoc īnstaurandō fānō prōposuit*, "a decree about rebuilding this temple", *hoc* agreeing with the ablative *fānō*), long *ō* (`latin macron hoc`: M and W give *hōc* as the ablative singular, *hoc* as the nominative/accusative neuter); the preview's *hoc* is the nominative or accusative; the settled *dē hōc mundō*, *dē hōc frūctū* (2× each), and the ablative *hōc* marked in 2 Chronicles' rows (p4: 35:20, 36:22) and here at 1:1 *hōc modō*; 3:12, 4:14, 4:16, 4:23, 5:12 *hoc* are rightly unmarked (nominative or accusative) (proofreader p1, 2026-11-27) (pipeline: hoc, settled; lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100)
+   - ⚑ *hōc* decided: proofread: ablative after *dē* (*ēdictum dē hoc īnstaurandō fānō prōposuit*, "a decree about rebuilding this temple", *hoc* agreeing with the ablative *fānō*), long *ō* (`latin macron hoc`: M and W give *hōc* as the ablative singular, *hoc* as the nominative/accusative neuter); the preview's *hoc* is the nominative or accusative; the settled *dē hōc mundō*, *dē hōc frūctū* (2× each), and the ablative *hōc* marked in 2 Chronicles' rows (p4: 35:20, 36:22) and here at 1:1 *hōc modō*; 3:12, 4:14, 4:16, 4:23, 5:12 *hoc* are rightly unmarked (nominative or accusative) (proofreader p1, 2026-11-27) (pipeline: hoc, settled; lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110)
    - ⚑ *fānō* homograph+settled: lexicon Fanō [M] · fānō [MW]; Gaffiot fānō · fānum; settled fānō 42
    **Apply:** `Ezra.5.13` la: `\v 13 Verum rex Cyrus anno primo sui Babyloniae regni edictum de hoc instaurando fano proposuit,` → `\v 13 Vērum rēx Cȳrus annō prīmō suī Babylōniæ rēgnī ēdictum dē hōc īnstaurandō fānō prōposuit,`
 14. **Ezra 5:14** · ⚑ 10

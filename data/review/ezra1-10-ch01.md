@@ -8,7 +8,7 @@ Flagged: 35 homograph+settled, 7 homograph, 7 capital, 6 decided, 2 punctuation,
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 1:1** · ⚑ 8
    \p Annō prīmō Cȳrī Persārum **rēgis**, ut **accideret** id, quod **Jōva** **Jēremīæ** ōre prædīxerat, Cȳrus Persārum rēx, īnstīnctū **Jōvæ**, ēdictum in **tōtō** imperiō suō prōmulgāvit, idque scrīptum **hōc** **modō**:
@@ -18,7 +18,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Jēremīæ* homograph+settled: lexicon Jēremīæ [M] · Jērē̆mī̆æ [W] · Īē̆remīæ [W]; Gaffiot Iērĕmiās · Jērĕmīās; settled jēremīæ 2
    - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1046
    - ⚑ *tōtō* homograph+settled: lexicon totō [M] · tōtō [MW] · tŏtō [W]; Gaffiot tōtus · tŏtus; settled tōtō 72
-   - ⚑ *hōc* decided: ablative with *modō* (*idque scrīptum hōc modō*), as the same words at 2 Chr 36:22 (proofreader p4's row) and the settled *hōc modō*; the preview's *hoc* wrong (reader r1, 2026-11-27) (pipeline: hoc, settled; lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100)
+   - ⚑ *hōc* decided: ablative with *modō* (*idque scrīptum hōc modō*), as the same words at 2 Chr 36:22 (proofreader p4's row) and the settled *hōc modō*; the preview's *hoc* wrong (reader r1, 2026-11-27) (pipeline: hoc, settled; lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110)
    - ⚑ *modō* homograph: lexicon modo [M] · modō [MW] · modō̆ [W]; Gaffiot mŏdŏ · mŏdus; settled modo 69, modō 38
    **Apply:** `Ezra.1.1` la: `\p \v 1 Anno primo Cyri Persarum regis, ut accideret id, quod Jova Jeremiae ore praedixerat, Cyrus Persarum rex, instinctu Jovae, edictum in toto imperio suo promulgavit, idque scriptum hoc modo:` → `\p \v 1 Annō prīmō Cȳrī Persārum rēgis, ut accideret id, quod Jōva Jēremīæ ōre prædīxerat, Cȳrus Persārum rēx, īnstīnctū Jōvæ, ēdictum in tōtō imperiō suō prōmulgāvit, idque scrīptum hōc modō:`
 2. **Ezra 1:2** · ⚑ 13 · layout

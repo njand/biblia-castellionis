@@ -1,14 +1,14 @@
 \id NEH Biblia Sacra ex Sebastiani Castellionis interpretatione
 \usfm 3.0
 \ide UTF-8
-\h Nehemias
-\toc1 Nehemias
-\toc2 Nehemias
-\mt1 Nehemias
+\h Nehemiās
+\toc1 Nehemiās
+\toc2 Nehemiās
+\mt1 Nehemiās
 
 \c 1
 \p
-\v 1 Annō vīcēsimō, mēnse Casleu, cum ego in arce Sūsīs essem:
+\v 1 Annō vīcēsimō\f + \fr 1:1 \ft Hebraicē liber incipit דִּבְרֵי נְחֶמְיָה בֶּן־חֲכַלְיָה, ‘Verba Nehemiæ Hachaliæ fīliī’; Castelliō ea prō titulō posuit.\f*, mēnse Casleu, cum ego in arce Sūsīs essem:
 \v 2 advēnit Hanānis quīdam dē meīs cognātīs, et aliī quīdam ex Jūdæā, quī mihi dē Jūdæīs, quī ex captīvitāte reliquī ēvāserant, et dē Hierosolymīs interrogantī
 \v 3 respondērunt, reliquōs ex captīvitāte illīc in prōvinciā magnō esse in malō atque probrō, Hierosolymæ mūrōs dissipātōs, et portās ignī cremātās.
 \p
@@ -42,7 +42,7 @@
 \v 16 Nesciēbant autem magistrātūs, quō īvissem, aut quam rem agerem: neque id Jūdæīs, neque sacerdōtibus, neque prīmātibus, neque magistrātibus, aut reliquīs opus facientibus adhūc indicāveram.
 \v 17 Tum iīs dēmōnstrāvī, ipsōs vidēre, quantō essēmus in malō, vāstātā Hierosolymā, ejusque portīs igne combustīs. Itaque nōbīs īnstaurandōs esse mūrōs Hierosolymæ, nē amplius essēmus probrōsī.
 \v 18 Cumque iīs ostendissem, quantā mē Deus meus ope jūvisset, et quæ mihi rēx dīxisset: illī probē cōnfirmātī, cœpērunt ad ædificandum invicem cohortārī.
-\v 19 Quod ubi audīvēre Sanaballatus Hōrōnius, et Tōbiās servus Ammonīta, et Gesemus Arabs: dērīdēbant nōs, et cum contemptiōne nostrī quærēbant, quidnam reī agerēmus? num contrā rēgem rebellārēmus.
+\v 19 Quod ubi audīvēre Sanaballatus Hōrōnius, et Tōbiās servus Ammonīta, et Gosemus Arabs: dērīdēbant nōs, et cum contemptiōne nostrī quærēbant, quidnam reī agerēmus? num contrā rēgem rebellārēmus.
 \v 20 Quibus ego respondī, nōs cælestis Deī cultōrēs eō propitiō, ædificātiōnem aggredī: ipsōs vērō nūllam partem, aut jūs, aut monumentum habēre Hierosolymīs.
 
 \c 3
@@ -53,17 +53,17 @@
 \v 4 Secundum hōs refēcit Merēmōthus Ūrīæ fīlius, Haccōsī nepōs: et porrō Mosollāmus Barachīæ fīlius, Mesēzabēlis nepōs: deinde Sadōcus Baanæ fīlius.
 \v 5 Secundum hōs refēcēre Thecuānī: quōrum tamen nōbilēs colla sua dominī suī operī nōn subdidēre.
 \v 6 Portam veterem refēcēre Jojāda Phāsææ, et Mosollāmus Besōdiæ fīlius: eamque contabulārunt, et ejus ōstia, serās et repāgula posuērunt.
-\v 7 Secundum eōs refēcēre Malatiās Gabaōnēnsis, et Jādōn Mērōnōtīta, Gabaōnēnsēs, et Masphānī usque ad solium prætōris Syriæ.
-\v 8 Secundum hōs refēcit Ozīēl Harajæ fīlius, aurifex, et secundum hunc Ananīās Haracaimī fīlius: atque hī Hierosolymam usque ad dīrutum mūrum restituērunt.
-\v 9 Secundum hōs refēcit Raphajās Hūris fīlius, præfectus dīmidiæ partis Hierosolymōrum.
-\v 10 Et porrō Jadajās Haromaphī fīlius, idque contrā suās ædēs: deinde Hattus Hasabaniæ fīlius.
+\v 7 Secundum eōs refēcēre Malatiās Gabaōnēnsis, et Jādōn Mērōnōthīta, Gabaōnēnsēs, et Masphānī usque ad solium prætōris Syriæ.
+\v 8 Secundum hōs refēcit Ozīēl Haraiæ fīlius, aurifex, et secundum hunc Ananīās Haracaimī fīlius: atque hī Hierosolymam usque ad dīrutum mūrum restituērunt.
+\v 9 Secundum hōs refēcit Raphaiās Hūris fīlius, præfectus dīmidiæ partis Hierosolymōrum.
+\v 10 Et porrō Jadaiās Haromaphī fīlius, idque contrā suās ædēs: deinde Hattus Hasabaniæ fīlius.
 \v 11 Alteram partem et turrim furnōrum refēcēre Melchiās Hārimī, et Hasūbus Phahathmōabī fīlius.
 \v 12 Secundum hunc refēcit Sellumus Halōis fīlius, præfectus dīmidiæ Hierosolymōrum partis, ūnā cum suīs fīliābus.
 \p
 \v 13 Portam vallis refēcit Hānūm et Zānōēnsēs, quī et eam ædificārunt, ejusque ōstia et serās repāgulaque posuērunt: et prætereā mūrī mīlle cubitōs usque ad portam fimāriam,
 \v 14 quam refēcit Melchiās Rēchābī fīlius, præfectus tractūs Bēthaccāremæ: eāque īnstaurātā serās et repāgula posuit.
 \v 15 Portam fontis refēcit Sellum Cholhōzis fīlius, Masphēnsis tractūs præfectus, eamque ædificāvit ac operuit: ōstia, serās, repāgula fīxit: itemque mūrum piscīnæ Siloæ ad hortōs rēgis, usque ad gradūs, quibus ex urbe Dāvīdis dēscenditur.
-\v 16 Post hunc refēcit Nehemiās Azbocī fīlius, præfectus dīmidiæ partis tractūs Bēthzūrēnsis, usque contrā Dāvīdis sepulcrum, et usque ad piscīnam factam, et ad domum hērōum.
+\v 16 Post hunc refēcit Nehemiās Azbocī fīlius, præfectus dīmidiæ partis tractūs Bēthsūrēnsis, usque contrā Dāvīdis sepulcrum, et usque ad piscīnam factam, et ad domum hērōum.
 \v 17 Post eum refēcērunt Lēvītæ Rehūmus Bānis fīlius, et secundum eum Hasabiās præfectus ex dīmidiā parte Ceīlānī tractūs, in suō tractū.
 \v 18 Post eum refēcērunt eōrum cognātī Bavais Hēnādādī fīlius, præfectus ex dīmidiā parte tractūs Ceīlānī.
 \v 19 Secundum hunc refēcit Ezer Jēsūæ fīlius, Masphæ præfectus, alteram partem contrā clīvum armōrum angulārem.
@@ -71,13 +71,13 @@
 \v 20 Post hunc ad montem refēcit Bārūchus Zabbais fīlius partem alteram ā versūrā ad ingressum domūs Eliāsībī pontificis maximī.
 \v 21 Post eum Merēmōthus Ūrīæ fīlius, Haccōsī nepōs, partem alteram ab ingressū domūs Eliāsībī usque ad ejusdem extrēmum.
 \v 22 Post hunc sacerdōtēs pāgōrum.
-\v 23 Deinde Benjāmīn et Hasūbus contrā domōs suās: deinde Āzariās Maasejæ fīlius, Ananīæ nepōs, apud ædēs suās.
+\v 23 Deinde Benjāmīn et Hasūbus contrā domōs suās: deinde Āzariās Maaseiæ fīlius, Ananīæ nepōs, apud ædēs suās.
 \v 24 Deinde Bennūis Hēnādādī fīlius, partem alteram ab Āzariæ domō ad versūram et ad angulum usque.
 \v 25 Deinde Phālāl Ūzais fīlius, ā versūræ regiōne, et turrī, quæ ex superiōre prōminet rēgiā, ad ātrium carceris. Post eum Phaadiās Pharōsī fīlius,
 \v 26 et dēditīciī, Ōphel incolentēs, usque contrā portam aquæ ad orientem et prōminentem turrim.
 \v 27 Deinde Thecuānī partem alteram ā regiōne turris magnæ prōminentis usque ad Ōphelis mūrum.
 \v 28 Ā portā equōrum refēcēre sacerdōtēs contrā suam quisque domum.
-\v 29 Deinde Sadōcus Emmēris fīlius contrā suam domum: post quem Semejās Secheniæ fīlius, custōs portæ orientālis.
+\v 29 Deinde Sadōcus Emmēris fīlius contrā suam domum: post quem Semeiās Secheniæ fīlius, custōs portæ orientālis.
 \v 30 Deinde Ananīās Selemiæ fīlius, et Hānūn Sālāphī fīlius sextus, partem alteram. Deinde Mosollāmus Barachīæ fīlius, contrā suum cubiculum.
 \v 31 Deinde Melchiās aurificis fīlius usque ad ædēs dēditīciōrum et negōtiātōrum contrā portam præfectūræ usque ad cēnāculum angulī.
 \v 32 Inter cēnāculum angulī et portam bālantum refēcērunt aurificēs et negōtiātōrēs.
@@ -146,7 +146,7 @@
 \v 8 Ad hæc ego respondī, nōn esse ita, ut ipse dīceret, sed ea ipsum suā sponte comminīscī.
 \v 9 Omnēs enim terrēbant nōs, eō cōnsiliō, ut omitterētur ā nōbīs opus, neque efficerētur. Itaque cōnfirmāvī ipse mē.
 \p
-\v 10 Cumque domum vēnissem Semejæ Dalajæ fīliī, Metabeēlis nepōtis, quæ domus erat sēmōta ab aliīs, et ille suādēret, ut nōs in mediam fānī cellam reciperēmus, cellæque ōstia obserārēmus; ventūrōs enim, quī mē interficerent, et ventūrōs noctū:
+\v 10 Cumque domum vēnissem Semeiæ Dalaiæ fīliī, Metabeēlis nepōtis, quæ domus erat sēmōta ab aliīs, et ille suādēret, ut nōs in mediam fānī cellam reciperēmus, cellæque ōstia obserārēmus; ventūrōs enim, quī mē interficerent, et ventūrōs noctū:
 \v 11 respondī, nōn eum esse mē, ut fugerem, aut in ædem ēvādendī causā intrārem: itaque nōn esse intrātūrum.
 \v 12 Deinde intellēxī, nōn id eī fuisse dīvīnitus mandātum, sed ā Tōbiā et Sanaballatō mercēde persuāsum, ut illud ōrāculum mihi dīceret:
 \v 13 et ideō persuāsum, ut id præ metū facerem, atque ita peccārem, et apud eōs male audīrem, atque ab iīs vituperārer.
@@ -167,9 +167,9 @@
 \v 4 Cumque et urbs spatiōsa amplaque foret, et exiguus in eā populus esset, domibus nōndum cōnstrūctīs:
 \v 5 ego dīvīnō impulsū prīmātēs et magistrātūs atque plēbem recēnsendī grātiā convocāvī, nactusque cōdicem, in quō ratiō cōnfecta erat, quī numerus prīmum advēnisset, sīc in eō scrīptum reperī:
 \v 6 quī prōvinciālēs ex captīvīs, quōs Nabūchodonosor Babylōniæ rēx trānstulerat, discesserint, et Hierosolymam et in Jūdæam sua quīque in oppida redierint,
-\v 7 quī quidem vēnērunt cum Zorobabele, Jēsūā, Nehemiā, Āzariā, Raamiā, Nahamānī, Mardochæō, Belsāne, Misperethō, Beguai, Nahūmō et Baanā, hominum, inquam, Isrāēlītārum numerus hic est.
+\v 7 quī quidem vēnērunt cum Zorobabele, Jēsūā, Nehemiā, Āzariā, Raamiā, Nahamānī, Mardochæō, Belsāne, Misperethō, Beguai, Nahūmō et Baanā, hominum, inquam, Isrāēlītārum numerus hic est.\f + \fr 7:7 \ft Eadem recēnsiō est Esdr. 2:2–67, nōminibus numerīsque nōnnūllīs dīversīs; sīc Hebraicē.\f*
 \p
-\v 8 Ā Pharasō ortī duo mīllia centum septuāgintā duo.
+\v 8 Ā Pharōsō ortī duo mīllia centum septuāgintā duo.
 \v 9 Ā Sephatiā trecentī septuāgintā duo.
 \v 10 Ab Ārā sescentī quīnquāgintā duo.
 \v 11 Ā Phahathmōabō, ex Jēsūā et Jōābō nātīs duo mīllia octingentī octōdecim.
@@ -178,7 +178,7 @@
 \v 14 Ā Zachæō septingentī sexāgintā.
 \v 15 Ā Bennoi sescentī quadrāgintā octō.
 \v 16 Ā Bēbai sescentī vīgintī octō.
-\v 17 Ab Azgaddō duo mīllia trecentī vīgintī duo.
+\v 17 Ab Azgadō duo mīllia trecentī vīgintī duo.
 \v 18 Ab Adōnīcāmō sescentī sexāgintā septem.
 \v 19 Ā Beguai duo mīllia sescentī septem.
 \v 20 Ab Ādīne sescentī quīnquāgintā quīnque.
@@ -187,35 +187,35 @@
 \v 23 Ā Bēsai trecentī vīgintī quattuor.
 \v 24 Ab Hārīphō centum duodecim.
 \v 25 Ā Gabaōne nōnāgintā quīnque.
-\v 26 Bēthlehemītæ et Netōphænsēs centum octōgintā octō.
-\v 27 Anāthōtēnsēs centum vīgintī octō.
-\v 28 Bēthazmavetānī quadrāgintā duo.
-\v 29 Cariathjārīmēnsēs, Cephīrānī et Bērōthēnsēs septingentī quadrāgintā trēs.
+\v 26 Bēthlehemītæ et Nethōphænsēs centum octōgintā octō.
+\v 27 Anāthōthēnsēs centum vīgintī octō.
+\v 28 Bēthazmavethānī quadrāgintā duo.
+\v 29 Cariathjārīmēnsēs, Caphīrānī et Bērōthēnsēs septingentī quadrāgintā trēs.
 \v 30 Harāmānī et Gabāēnsēs sescentī vīgintī ūnus.
 \v 31 Machmāntīnī centum vīgintī duo.
 \v 32 Bēthēlēnsēs et Hajēnsēs centum vīgintī trēs.
 \v 33 Nebōnis alterīus hominēs quīnquāgintā duo.
 \v 34 Ab Elamō alterō ortī mīlle ducentī quīnquāgintā quattuor.
 \v 35 Ab Hārimō trecentī vīgintī.
-\v 36 Ab Hierichōne trecentī quadrāgintā quīnque.
+\v 36 Ab Hierichūnte trecentī quadrāgintā quīnque.
 \v 37 Ā Lōdhādīde et Ōnōne septingentī ūnus et vīgintī.
 \v 38 Ā Senāā tria mīllia nōngentī trīgintā.
 \p
-\v 39 Sacerdōtēs Jadajā prōgnātī, ex stirpe Jēsūæ nōngentī septuāgintā trēs.
+\v 39 Sacerdōtēs Jadaiā prōgnātī, ex stirpe Jēsūæ nōngentī septuāgintā trēs.
 \v 40 Ab Emmēre mīlle quīnquāgintā duo.
-\v 41 Ā Phashūre mīlle ducentī quadrāgintā septem.
+\v 41 Ā Phasūre mīlle ducentī quadrāgintā septem.
 \v 42 Ab Hārimō mīlle septemdecim.
 \v 43 Lēvītæ Jēsūā et Cadmīēle prōgnātī ex nātīs Ōdaviæ septuāgintā quattuor.
 \v 44 Cantōrēs Āsāphō prōgnātī centum quadrāgintā octō.
-\v 45 Jānitōrēs Sellumō, Ātēre, Talmōne, Accūbō, Hattītā, Sōbai prōgnātī centum trīgintā octō.
+\v 45 Jānitōrēs Sellumō, Ātēre, Talmōne, Accūbō, Hatītā, Sōbai prōgnātī centum trīgintā octō.
 \v 46 Dēditīciī prōgnātī Sīhā, Hasūphā, Tabbāōthō,
 \v 47 Cērōsō, Cīā, Phādōne,
-\v 48 Lebānā, Negābā, Salmai,
+\v 48 Lebānā, Hagābā, Salmai,
 \v 49 Hānāne, Giddēle, Gahare,
-\v 50 Raajā, Rasīne, Necōdā,
+\v 50 Raaiā, Rasīne, Necōdā,
 \v 51 Gazāmō, Uzā, Phāsēā,
 \v 52 Bēsai, Mūnīmō, Nephussīmō,
-\v 53 Bacbūcō, Hacūphā, Harehūre,
+\v 53 Bacbūcō, Hacūphā, Harhūre,
 \v 54 Baslīthō, Mahīdā, Harsā,
 \v 55 Barcōsō, Sīsarā, Thāmā,
 \v 56 Nasīā, Hatīphā:
@@ -225,8 +225,8 @@
 \v 60 quōrum dēditīciōrum et Solomōniīs prōgnātōrum summa efficitur trecentī nōnāgintā duo.
 \p
 \v 61 Ā Thēlmelā autem profectī Thēlharsa, Cherūbus, Addōn, et Emmēr, nōn potuēre suam familiam et stirpem ostendere, an ex Isrāēlītīs essent.
-\v 62 Ā Dalajā, Tōbiā et Necōdā ortī fuēre sescentī quadrāgintā duo.
-\v 63 Dē sacerdōtibus autem ortī, ab Habajā, Haccōsō et Berzelai, quī ductā dē Berzelais Galaadītæ fīliābus uxōre, in illōrum nōmen concesserat.
+\v 62 Ā Dalaiā, Tōbiā et Necōdā ortī fuēre sescentī quadrāgintā duo.
+\v 63 Dē sacerdōtibus autem ortī, ab Habaiā, Haccōsō et Berzellæō, quī ductā dē Berzellæī Galaadītæ fīliābus uxōre, in illōrum nōmen concesserat.
 \v 64 Hī, inquam, cum orīginis suæ tabulās scrūtātī nōn invenīrentur: sacerdōtiō prīvātī sunt,
 \v 65 vetitī ab Atersāthā vēscī sacrōsānctīs, dōnec clāritātis et integritātis exsisteret pontifex.
 \p
@@ -245,13 +245,13 @@
 \v 1 convēnit tōtus ad ūnum populus in āream, quæ est ante portam aquæ, jussēruntque Esdræ professōrī, ut librum Mōsaicæ lēgis afferret, quam Jōva tulerat Isrāēlītīs.
 \v 2 Tum Esdrās sacerdōs, præsente omnī multitūdine tum virōrum, tum mulierum, et omnium, quī, quæ dīcerentur, intellegere possent, lēgem attulit, diē prīmō septimī mēnsis,
 \v 3 eamque recitāvit ante āream, quæ est ante portam aquæ, ā dīlūculō ad merīdiem, cōram virīs mulieribusque, et iīs, quī possent intellegere, tōtīus populī auribus in librum lēgis intentīs,
-\v 4 idque ē suggestū ligneō ad eam rem factō, adstantibus eī ad dextram Mathathiā, Semā, Aniā, Ūrīā, Helciā et Maasejā, ad sinistram autem Phadajā, Misaēle, Melchiā, Hāsumō, Hasbadānā, Zacharīā et Mosollāmō.
+\v 4 idque ē suggestū ligneō ad eam rem factō, adstantibus eī ad dextram Mathathiā, Semā, Aniā, Ūrīā, Helciā et Maaseiā, ad sinistram autem Phadaiā, Misaēle, Melchiā, Hāsumō, Hasbadānā, Zacharīā et Mosollāmō.
 \v 5 Igitur Esdrās professor, apertō in oculīs tōtīus adstantis populī librō, (nam tōtum populum superēminēbat, et eō librum aperiente adstābat tōtus populus)
 \v 6 Jōvam Deum magnum collaudāvit: et ūniversus populus sublātīs manibus, “Āmēn, āmēn,” respondit, dēmissīsque ad terram vultibus, Jōvam suppliciter adōrāvit.
-\v 7 Jēsūa autem, Bānis, Sērēbiās, Jāmīn, Accūbus, Sabethais, Hōdiās, Maasejās, Celīta, Āzariās, Jōzābādus, Hānān, Phalajās et Lēvītæ populum suō sē locō tenentem lēge ērudiēbant.
+\v 7 Jēsūa autem, Bānis, Sērēbiās, Jāmīn, Accūbus, Sabbethais, Hōdiās, Maaseiās, Celīta, Āzariās, Jōzābādus, Hānān, Phalaiās et Lēvītæ populum suō sē locō tenentem lēge ērudiēbant.
 \p
 \v 8 Igitur dīvīnæ lēgis librō ita apertē recitātō atque dēclārātō, ut inter recitandum intellegerētur:
-\v 9 Nehemiās, quī īdem est Athersātha, et Esdrās sacerdōs professor, et Lēvītæ, quī populum ērudiēbant, omnem populum ita monuērunt: “Hic diēs Jōvæ Deō vestrō sacer est: nōlīte lūgēre, aut plōrāre,” (plōrābat enim cūnctus populus, audītō lēgis sermōne,)
+\v 9 Nehemiās, quī īdem est Atersātha, et Esdrās sacerdōs professor, et Lēvītæ, quī populum ērudiēbant, omnem populum ita monuērunt: “Hic diēs Jōvæ Deō vestrō sacer est: nōlīte lūgēre, aut plōrāre,” (plōrābat enim cūnctus populus, audītō lēgis sermōne,)
 \v 10 “īte, epulāminī lautē, et iīs partem mittite, quibus prōvīsum nōn est: nam Dominō nostrō sacer hodiernus diēs est: nēve dolēte, nam in Jōvānā lætitiā sita est vestra firmitūdō.”
 \v 11 Lēvītæ quoque omnem compescuēre populum, monentēs, ut sē continērent, nēve eō sacrō diē mærērent.
 \v 12 Ita discessit omnis populus ad epulandum, et aliīs impertiendum, magnamque lætitiam agitandum: quippe quī verba ipsīs dēclārāta percēpissent.
@@ -321,31 +321,31 @@
 \c 10
 \p
 \v 1 Erant autem signātōrēs, Nehemiās Atersātha Hachaliæ fīlius, Sedecīās,
-\v 2 Sarajās, Āzariās, Jēremīās,
-\v 3 Phashūr, Amariās, Melchiās,
+\v 2 Saraiās, Āzariās, Jēremīās,
+\v 3 Phasūr, Amariās, Melchiās,
 \v 4 Hattus, Sabaniās, Mallūchus,
 \v 5 Hārimus, Merēmōthus, Abdiās,
 \v 6 Daniēl, Genthōn, Bārūchus,
 \v 7 Mosollāmus, Ābīās, Mijāmin,
-\v 8 Maaziās, Belgais et Semajās, quī quidem erant sacerdōtēs.
+\v 8 Maaziās, Belgais et Semaiās, quī quidem erant sacerdōtēs.
 \v 9 Lēvītæ autem, Jēsūa Azaniæ fīlius, Bennūis ex Hēnādādī nātīs, Cadmīēl:
-\v 10 et eōrum frātrēs, Secheniās, Hōdiās, Celīta, Phalajās, Hānān,
+\v 10 et eōrum frātrēs, Secheniās, Hōdiās, Celīta, Phalaiās, Hānān,
 \v 11 Micha, Rohōbus, Hasabiās,
 \v 12 Zaccūr, Sērēbiās, Sabaniās,
 \v 13 Hōdiās, Bānis, Benīnus.
 \v 14 Populī prīmāriī Pharōsus, Phahathmōabus, Elamus, Zattus, Bānis,
 \v 15 Bunis, Azgadus, Bēbais,
-\v 16 Adōniās, Begoais, Ādīn,
+\v 16 Adōniās, Beguais, Ādīn,
 \v 17 Ātēr, Ezechiās, Azūr,
 \v 18 Hōdiās, Hāsumus, Bēsais,
-\v 19 Hārīphus, Anāthōtus, Nēbais,
+\v 19 Hārīphus, Anāthōthus, Nēbais,
 \v 20 Magpīas, Mosollāmus, Hēzīr,
 \v 21 Mesēzabeēl, Sadōcus, Jadūa,
-\v 22 Phalatiās, Hānān, Anajās,
+\v 22 Phalatiās, Hānān, Anaiās,
 \v 23 Ōsēa, Ananīās, Hassūbus,
 \v 24 Hallōhēs, Phileha, Sōbēcus,
-\v 25 Rehūmus, Hasabna, Maasejās,
-\v 26 Achiās, Ānān,
+\v 25 Rehūmus, Hasabna, Maaseiās,
+\v 26 Achiās,\f + \fr 10:26 \ft Hebraicē sequitur חָנָן, ‘Hānān’, quem Castelliō omittit.\f* Ānān,
 \v 27 Mallūchus, Hārimus et Baana.
 \p
 \v 28 Reliquus populus, sacerdōtēs, Lēvītæ, jānitōrēs, cantōrēs, dēditīciī, et quīcumque ā cēterārum regiōnum populīs ad dīvīnam lēgem sē recēperant, ūnā cum suīs uxōribus et līberīs, quīcumque erant intellēctūs capācēs,
@@ -366,22 +366,22 @@
 \p
 \v 1 Habitāvērunt autem populī prīmōrēs Hierosolymīs, et reliqua plēbs decimum quemque sortīta est, quī Hierosolymam urbem sacram incolerent: novem autem partēs in reliquīs oppidīs habitārent.
 \v 2 Collaudāvitque populus omnēs, quī ultrō Hierosolymam incolere voluērunt.
-\v 3 Atque hī sunt prōvinciālium prīncipēs, quī Hierosolymīs cōnsēdērunt, (nam cēterās quidem Jūdææ urbēs in suārum quīque cīvitātum patrimōniīs incoluērunt Isrāēlītæ, sacerdōtēs, Lēvītæ, dēditīciī, et ā Solomōniīs ortī,)
-\v 4 Hierosolymīs, inquam, quī cōnsēdērunt, Jūdæī erant et Benjamītæ. Jūdæī Athajās ad Pharem per Uziam patrem suum, Zacharīam, Amariam, Saphatiam et Mahalaleēlem genus referēns:
-\v 5 et Maasejās Bārūchī fīlius, Chalhōzis nepōs, Hazajæ pronepōs, Adajæ abnepōs, Jojārībī atnepōs, Zacharīæ Sīlōnis fīliī trinepōs.
+\v 3 Atque hī sunt prōvinciālium prīncipēs\f + \fr 11:3 \ft Iīdem ferē Paral. I 9:2–17 recēnsentur, nōminibus numerīsque nōnnūllīs dīversīs; sīc Hebraicē.\f*, quī Hierosolymīs cōnsēdērunt, (nam cēterās quidem Jūdææ urbēs in suārum quīque cīvitātum patrimōniīs incoluērunt Isrāēlītæ, sacerdōtēs, Lēvītæ, dēditīciī, et ā Solomōniīs ortī,)
+\v 4 Hierosolymīs, inquam, quī cōnsēdērunt, Jūdæī erant et Benjamītæ. Jūdæī Athaiās ad Phārem per Uziam patrem suum, Zacharīam, Amariam, Saphatiam et Mahalaleēlem genus referēns:
+\v 5 et Maaseiās Bārūchī fīlius, Chalhōzis nepōs, Hazaiæ pronepōs, Adaiæ abnepōs, Jojārībī atnepōs, Zacharīæ Sīlōnis fīliī trinepōs.
 \v 6 Omnium Phāre prōgnātōrum, quī Hierosolymīs cōnsēdērunt, summa fuit quadringentī sexāgintā octō, hominēs mīlitārēs.
-\v 7 Benjamītæ vērō, Sallus Mosollāmī fīlius, Jōēdī fīliī, Phadajæ fīliī, Cōlajæ fīliī, Maasejæ fīliī, Īthīēlis fīliī, Ēsajæ fīliī:
+\v 7 Benjamītæ vērō, Sallus Mosollāmī fīlius, Jōēdī fīliī, Phadaiæ fīliī, Cōlaiæ fīliī, Maaseiæ fīliī, Īthīēlis fīliī, Ēsāiæ fīliī:
 \v 8 et post eum Gabbaisallais, nōngentī vīgintī octō,
 \v 9 quibus præfectus fuit Jōēl Zechris fīlius, Jūdās autem Senuæ fīlius secundum in cīvitāte locum dignitātis obtinuit.
 \p
-\v 10 Ex sacerdōtibus Jedajās Jojārībī fīlius, Jāchīn,
-\v 11 Sarejas ab Achitōbō deinceps per patrem suum Helciam, Mosollāmum, Sadōcum, Merajōthum genus dūcēns: æditimus,
-\v 12 eōrumque cognātī, quī opus in templō facerent, octingentī vīgintī duo: et Adajās Jerōhāmī fīlius, Phalaliæ nepōs, Amsis pronepōs, Zacharīæ abnepōs, Phashūris atnepōs, Melchiæ trinepōs,
+\v 10 Ex sacerdōtibus Jadaiās Jojārībī fīlius, Jāchīn,
+\v 11 Saraiās ab Achitōbō deinceps per patrem suum Helciam, Mosollāmum, Sadōcum, Merajōthum genus dūcēns: æditimus,
+\v 12 eōrumque cognātī, quī opus in templō facerent, octingentī vīgintī duo: et Adaiās Jerōhāmī fīlius, Phalaliæ nepōs, Amsis pronepōs, Zacharīæ abnepōs, Phasūris atnepōs, Malciæ trinepōs,
 \v 13 et ejus cognātī familiārum prīmāriī ducentī quadrāgintā duo: tum Amassais, Azareēlis fīlius, Ahzais nepōs, Mesillēmōthī pronepōs, Emmēris abnepōs,
-\v 14 et eōrum cognātī, hominēs mīlitārēs centum vīgintī octō, præfectō Zadbīēle Gedōlīmī fīliō.
-\v 15 Ex Lēvītīs Semajās Hassūbī fīlius, Azrīcāmī nepōs, Hasabiæ pronepōs, Bunnis abnepōs.
+\v 14 et eōrum cognātī, hominēs mīlitārēs centum vīgintī octō, præfectō Zabdīēle Gedōlīmī fīliō.
+\v 15 Ex Lēvītīs Samaiās Hasūbī fīlius, Azrīcāmī nepōs, Hasabiæ pronepōs, Bunnis abnepōs.
 \v 16 Exteriōrī fānī operī præfuit Sabbethais et Jōzābādus ex Lēvītārum prīncipibus.
-\v 17 Exōrdiendæ precum celebrātiōnis prīnceps fuit Mathaniās Michæ fīlius, Zabdis Āsāphō prōgnātī nepōs: item Bacbuciās secundæ inter cognātōs suōs dignitātis, et Abda Sammūæ fīlius, Gālālis nepōs, Jeduthūnis pronepōs.
+\v 17 Exōrdiendæ precum celebrātiōnis prīnceps fuit Mathaniās Michæ fīlius, Zabdis Āsāphō prōgnātī nepōs: item Bacbuciās secundæ inter cognātōs suōs dignitātis, et Abda Sammūæ fīlius, Gālālis nepōs, Jedūthūnis pronepōs.
 \v 18 Lēvītæ in urbe sacrā fuērunt in summā ducentī octōgintā quattuor.
 \v 19 Jānitōrēs Accūbus, Talmōn, et eōrum cōnsanguineī, custōdiās in portīs agentēs, centum septuāgintā duo.
 \p
@@ -391,41 +391,41 @@
 \v 23 Nam dē iīs ita fuerat ā rēge imperātum, ut cantōribus suum quōque diē mūnus adsignārētur.
 \v 24 Phathahiās Mesēzabēlis fīlius, ā Zarā Jūdæ fīliō genus dūcēns, rēgī erat ab omnibus populāribus negōtiīs.
 \v 25 Apud pāgōs in suīs agrīs incoluērunt ā Jūdā ortī, Cariatharbam et Dībōnem, eārumque colōniās: Cabseēl et ejus pāgōs:
-\v 26 Jēsūam, Mōlādam, Bēthphālet,
-\v 27 Hasalsūāl, Bersabam et ejus colōniās:
+\v 26 Jēsūam, Mōlādam, Bēthphēlet,
+\v 27 Hasersūāl, Bersabam et ejus colōniās:
 \v 28 Siceleg, Mochōnam et ejus colōniās:
-\v 29 Ēnremmōnem, Saraam, Jarmūtham,
-\v 30 Zānōam, Odollāmam, et eārum pāgōs. Lāchīm et ejus agrōs. Azēcam et ejus colōniās: occupāvēruntque ā Bersabā usque ad vallem Hennōmī.
-\v 31 Benjamītæ autem ā Gabō Machmās, Ajam, Bēthēl et ejus colōniās:
-\v 32 Anāthōta, Nōbam, Ananīam,
-\v 33 Hāsōr, Rāmam, Gettaim,
+\v 29 Ēnremmōnem, Saraam, Jerimōtham,
+\v 30 Zānōam, Adullāmam, et eārum pāgōs. Lāchīm et ejus agrōs. Azēcam et ejus colōniās: occupāvēruntque ā Bersabā usque ad vallem Hennōmī.
+\v 31 Benjamītæ autem ā Gabā Machmās, Ajam, Bēthēl et ejus colōniās:
+\v 32 Anāthōtha, Nōbam, Ananīam,
+\v 33 Hāsōr, Rāmam, Gethaimum,
 \v 34 Hādīd, Seboim, Neballātum,
 \v 35 Lōdam, Ōnōnem, et fabrōrum vallem.
 \v 36 Lēvītārum autem classēs Jūdæōrum erant et Benjamītārum commūnēs.
 
 \c 12
 \p
-\v 1 Sacerdōtēs autem et Lēvītæ, quī cum Zorobabele Salathiēlis fīliō et Jēsūā vēnērunt, sunt hī: Sarajās, Jēremīās, Esdrās,
+\v 1 Sacerdōtēs autem et Lēvītæ, quī cum Zorobabele Salathiēlis fīliō et Jēsūā vēnērunt, sunt hī: Saraiās, Jēremīās, Esdrās,
 \v 2 Amariās, Mallūchus, Hattus,
 \v 3 Secheniās, Rehūmus, Merēmōthus,
 \v 4 Iddō, Genthōn, Ābīās,
 \v 5 Miniāmin, Maadiās, Belga,
-\v 6 Semejās, Jojārībus, Jadajās,
-\v 7 Sallus, Āmōcus, Helciās et Jadajās. Hī cum suīs cōnsanguineīs Jēsūæ tempore fuērunt prīncipēs sacerdōtum.
-\v 8 Lēvītæ autem, Jēsūa, Bennūis, Cadmīēl, Sērēbiās, Jūdās et Matthaniās, ejusque cognātī hymnīs præerant.
+\v 6 Semaiās, Jojārībus, Jadaiās,
+\v 7 Sallus, Āmōcus, Helciās et Jadaiās. Hī cum suīs cōnsanguineīs Jēsūæ tempore fuērunt prīncipēs sacerdōtum.
+\v 8 Lēvītæ autem, Jēsūa, Bennūis, Cadmīēl, Sērēbiās, Jūdās et Mathaniās, ejusque cognātī hymnīs præerant.
 \v 9 Bacbuciās et Unnis, quibus attribūtī erant ipsōrum cognātī, custōdiās agēbant.
 \v 10 Genuit autem Jēsūa Jōācimum, Jōācimus Eliāsībum, Eliāsībus Jojādam,
-\v 11 Jojāda Jonathānem, Jonathān Jadūam.
-\v 12 Ac Jōācimī temporibus fuēre sacerdōtēs familiārum prīmāriī, Sarajæ fīlius Marajās, Jēremīæ Ananīās,
+\v 11 Jojāda Jonathānem\f + \fr 12:11 \ft Hebraicē 12:22 et 23 יוֹחָנָן, ‘Jōhannēs’, dīcitur.\f*, Jonathān Jaddūam.
+\v 12 Ac Jōācimī temporibus fuēre sacerdōtēs familiārum prīmāriī, Saraiæ fīlius Maraiās, Jēremīæ Ananīās,
 \v 13 Esdræ Mosollāmus, Amariæ Jōhannēs,
 \v 14 Milīconis Jonathān, Secheniæ Jōsēphus,
 \v 15 Hārimī Adna, Merajōthī Helcais,
 \v 16 Iddōnis Zacharīās, Genthōnis Mosollāmus,
 \v 17 et Ābīæ Zechris, Miniāminis Mōadiæ fīliī Piltais,
-\v 18 Belgæ Sammūa, Semajæ Jonathān,
-\v 19 Jojārībī Mathanais, Jadajæ Ozis,
+\v 18 Belgæ Sammūa, Semaiæ Jonathān,
+\v 19 Jojārībī Mathanais, Jadaiæ Ozis,
 \v 20 Sallais Callais, Āmōcī Heber,
-\v 21 Helciæ Hasabiās, Jadajæ Nathanaēl.
+\v 21 Helciæ Hasabiās, Jadaiæ Nathanaēl.
 \p
 \v 22 Lēvītæ Eliāsībī tempore, Jojāda, Jōhannēs et Jaddūa, scrīptī sunt familiārum prīmāriī, et sacerdōtēs sub rēgnō Dārīī Persæ,
 \v 23 quī Lēvītæ familiārum prīmāriī in annālibus dēscrīptī fuērunt ad tempus Jōhannis Eliāsībī fīliī:
@@ -434,22 +434,22 @@
 \v 26 Atque hæc quidem temporibus Jōācimī Jēsūæ fīliī, Jōsedecī nepōtis, et Nehemiæ prætōris, et Esdræ sacerdōtis professōris.
 \p
 \v 27 Ad dēdicātiōnem vērō mūrī Hierosolymæ conquīsītī sunt suīs omnibus ex locīs Lēvītæ, quī Hierosolymam dēductī, dēdicātiōnem cum lætitiā et carminum celebritāte, cymbalīs, nablīs et cytharīs agerent.
-\v 28 Ita congregātō cantōrum genere, tum ex plānitiē circum Hierosolymam positā, tum ex pāgīs Netōphātiīs,
-\v 29 exque Bēthgalgale et Gabānīs agrīs, Azmothānīsque, (nam pāgōs sibi circum Hierosolymam exstrūxerant cantōrēs,)
+\v 28 Ita congregātō cantōrum genere, tum ex plānitiē circum Hierosolymam positā, tum ex pāgīs Nethōphātiīs,
+\v 29 exque Bēthgalgale et Gabānīs agrīs, Azmavethānīsque, (nam pāgōs sibi circum Hierosolymam exstrūxerant cantōrēs,)
 \v 30 pūrificātī sunt sacerdōtēs et Lēvītæ, populumque et portās et mūrōs pūrificāvērunt.
 \p
 \v 31 Et ego Jūdæōrum prīncipēs mūrum jussī cōnscendere: statuīque prōlixōs ōrdinēs laudātōrum duōs, quōrum ūnus dextrōrsum super mūrō ad fimāriam portam prōcēderet,
-\v 32 sequentibus eum Osajā cum dīmidiā parte prīncipum Jūdææ,
+\v 32 sequentibus eum Osaiā cum dīmidiā parte prīncipum Jūdææ,
 \v 33 Āzariā, Esdrā, Mosollāmō,
-\v 34 Jūdā, Benjāmīne, Semejā, Jēremīā:
-\v 35 et ex sacerdōtum genere cum tubīs Zacharīā, quī ab Āsāphō deinceps per patrem suum Jonathānem, Semejam, Mathaniam, Michæam, Zaccūrem genus dūcēbat:
-\v 36 ejusque cōnsanguineīs Semejā, Azarēle, Malalai, Māai, Nathanaēle, Jūdā et Hanānī, cum dīvīnī Dāvīdis mūsicīs īnstrūmentīs, præcēdente eōs Esdrā professōre.
+\v 34 Jūdā, Benjāmīne, Semeiā, Jēremīā:
+\v 35 et ex sacerdōtum genere cum tubīs Zacharīā, quī ab Āsāphō deinceps per patrem suum Jonathānem, Semeiam, Mathaniam, Michæam, Zaccūrem genus dūcēbat:
+\v 36 ejusque cōnsanguineīs Semeiā, Azarēle, Malalai,\f + \fr 12:36 \ft Hebraicē sequitur גִּלֲלַי, ‘Gilalai’, quem Castelliō omittit.\f* Māai, Nathanaēle, Jūdā et Hanānī, cum dīvīnī Dāvīdis mūsicīs īnstrūmentīs, præcēdente eōs Esdrā professōre.
 \v 37 Atque hī quidem per portam fontis, ē regiōne aliōrum per gradūs urbis Dāvīdis ascendērunt, per ascēnsum mūrī, suprā Dāvīdis domum, usque ad aquæ portam orientālem.
 \v 38 Alter ōrdō sinistrōrsus ībat, sequente mē et dīmidiā parte populī super mūrō, ā turrī furnōrum, ad lātum mūrum:
 \v 39 et ā portā Ephrāimītārum, per portam antīquam, et portam piscium, turrimque Hananeēlis, et turrim Mēam usque ad portam bālantum, statum est ad portam carceris.
 \v 40 Ita cōnstitēre duo laudātōrum ōrdinēs in templō, nec nōn ego ūnā cum magistrātuum parte dīmidiā.
-\v 41 Sacerdōtēs Eliācīmus, Maasejās, Miniāmin, Michæās, Eliōēnais, Zacharīās et Ananīās tubās habēbant.
-\v 42 Maasejās, Semejās, Eleāzar, Ozis, Jōhannēs, Melchiās, Elamus et Azer cantōrēs personābant, præfectō Jezrahiā.
+\v 41 Sacerdōtēs Eliācīmus, Maaseiās, Miniāmin, Michæās, Eliōēnais, Zacharīās et Ananīās tubās habēbant.
+\v 42 Maaseiās, Semeiās, Eleāzar, Ozis, Jōhannēs, Melchiās, Elamus et Azer cantōrēs personābant, præfectō Jezrahiā.
 \v 43 Eō diē facta sunt magna sacrificia, āctaque lætitia est, quippe quam ingentem essent dīvīnitus cōnsecūtī: et ācta etiam ā mulieribus et puerīs, ita ut ea Hierosolymītāna procul exaudīta sit lætitia.
 \p
 \v 44 Eōdemque diē præpositī sunt cellīs hominēs, quī in eās exceptītia, prīmitiās, et decumās ex oppidōrum agrīs comportārī condīque cūrārent, quæ lēgitimæ sacerdōtibus essent et Lēvītīs portiōnēs. Lætābantur enim Jūdæī, sacerdōtēs et Lēvītās adesse,
@@ -473,7 +473,7 @@
 \v 10 Cumque cognōvissem, Lēvītās et cantōrēs ministrōs, quoniam Lēvītīs dēmēnsum nōn darētur, passim in suōs agrōs diffūgisse:
 \v 11 eōs, objūrgātīs magistrātibus, quod dīcerem, nōbīs fānum nōn esse dēferendum, convocāvī, et in prīstinum statum restituī.
 \v 12 Ita factum est, ut Jūdæī vulgō frūmentī, vīnī, oleīque decumās in cellam afferrent:
-\v 13 quem ego penum Selemiæ sacerdōtī, et Sadōcō professōrī, et Phadajæ ex Lēvītīs commīsī: iīsque Hānānem Zaccūris fīlium, Mathaniæ nepōtem, attribuī: quī prō eā, quam habēbant, fidēlitātis opīniōne, cōnsanguineīs suīs distribuerent.
+\v 13 quem ego penum Selemiæ sacerdōtī, et Sadōcō professōrī, et Phadaiæ ex Lēvītīs commīsī: iīsque Hānānem Zaccūris fīlium, Mathaniæ nepōtem, attribuī: quī prō eā, quam habēbant, fidēlitātis opīniōne, cōnsanguineīs suīs distribuerent.
 \v 14 Mementō meī, mī Deus, ob hanc rem, nēve mea ergā Deī meī templum ejusque cærimōniās beneficia abolētō.
 \p
 \v 15 Eōdem tempore cum vīdissem, per Jūdæam sabbatō torculāria calcārī, manipulōs vehī, onerārī asinōs, etiamque vīnum, ūvās, fīcūs, dēnique omne onerum genus Hierosolymam diē sabbatī importārī: eōs commonefēcī, quō diē cibāria essent vēndenda.
@@ -490,7 +490,7 @@
 \v 25 eōs in jūrgiō dētestātus, nōnnūllōs eōrum verberāvī, vulsīsque capillīs Deum jūrāre coēgī, neque fīliās suās illōrum fīliīs datūrōs, neque fīliās illōrum suīs fīliīs aut sibi ascītūrōs.
 \v 26 “Nīmīrum in eō (inquiēbam) offendit Isrāēlītārum rēx Solomō, cui cum pār nūllus in tot gentibus rēx esset, quī licet ita Deō suō cārus esset, ut rēgnum in omnēs sit Isrāēlītās dīvīnitus adeptus, eum tamen ad peccandum mulierēs perdūxērunt extrāneæ.
 \v 27 Et nōs scīlicet vōbīs in hōc tam turpī committendō facinore obtemperābimus? ut dūcendīs externīs uxōribus contrā Deum nostrum crīmen admittāmus?”
-\v 28 Item ūnus ex Jojādæ fīliīs, Eliāsībī maximī pontificis fīliī, gener erat Sanaballatī, quem ego ā mē fugāvī.
+\v 28 Item ūnus ex Jojādæ fīliīs, Eliāsībī maximī pontificis fīliī, gener erat Sanaballatī\f + \fr 13:28 \ft Hebraicē sequitur הַחֹרֹנִי, ‘Hōrōniī’, ut 2:10 et 19.\f*, quem ego ā mē fugāvī.
 \v 29 Mementō eōrum, mī Deus, quī sacerdōtium et sacerdōtāle Lēvīticumque fœdus inquinant.
 \v 30 Igitur postquam eōs ab omnibus extrāneīs pūrgāvī, sacerdōtibus et Lēvītīs suæ cuique prōcūrātiōnis opus adsignāvī,
 \v 31 et dē advehendīs certīs temporibus lignīs, dēque prīmitiīs cāvī. Mementō meī, mī Deus, ad meam ūtilitātem.

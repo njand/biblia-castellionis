@@ -2,7 +2,31 @@
 
 ## Now
 
-- **2 Chronicles, Ezra and Nehemiah: decided; printed texts approved; settling waits for decision 88's two passes**
+- **2 Chronicles, Ezra and Nehemiah settled for now, with eight notes** (2026-11-28, your "Yes, do both"):
+  `text/2CH.usfm` (822 items), `EZR.usfm` (280), `NEH.usfm` (406), identical to their previews but for the titles and
+  the notes accepted that day (`notes-accepted-2chr-neh.md`); gold rebuilt; ledger settled; drafts removed. First the
+  names pass (`names-2chr-neh-2026-11-28.md`: 189 words, with Neh 11:14 *Zabdīēle* for 1738's *Zadbiele*, as 1573). The
+  records of the last commit corrected (Wiktionary for "Whitaker"; Ezra's settled fixes; 2 Kgs 25:1 *vallō*).
+  Committed. **Then** (your "Yes, accept all"): the 25 notes of `notes88-2chr-neh.md` applied (2 Chronicles 14, Ezra 4,
+  Nehemiah 6, 1 Chr 9:2), and **King Abijah** as 1738 prints him, *Ābīās*, in 2 Chronicles, 1 Chr 3:10 and Matt 1:7,
+  each with a note naming Kings' *Ābīamus* (as *Jechoniās*); 1 Chr 9:12 *Emmēris*, 9:15 *Mathaniās*; *Berzellæī* 2 Sam
+  21:8, 1 Kgs 2:7 (names file § e). So 2 Chronicles has 20 notes, Ezra 6, Nehemiah 7. **Titled *Esdrās*, *Nehemiās*** (your choice, replacing
+  *Esdræ I, II*; the printed texts keep 1738's *Esdrae*; four notes' references changed: `esdras-nehemias-titles.md`).
+  Gold rebuilt. Chronicles' web addresses are `paralipomenon-i`, `-ii` ("Yes, do
+  all"). Not yet decided: *platea* (below);
+  `1chr-orig-lineends.md`.
+- **To investigate later: *platea*, long or short *e*?** (2026-11-28, Nathan: "note it so that we can come back").
+  Applied under `2chr1-36-edition.md` point 9 on Gaffiot alone (*plătĕa*): 2 Chr 32:6 *plateam* and
+  `settled-fixes-2chr.md` §10 (Matt 6:5, 12:19, Luke 13:26 made short). Against it: Lewis & Short *plătēa*,
+  Wiktionary and Macronizer *platēa*, the Greek πλατεῖα (ει → ē); the short *e* is probably a later poetic scansion
+  (unverified). Check the verse evidence, then either keep it short or reverse §10 and mark *platēam*/*platēā*
+  (2 Chr 29:4, 32:6; Neh 8:1). Not changed yet. **Checked the same day (Claude; texts from `latin attest`, the
+  scansions Claude's own):** *platē-* does not scan in Horace, Ep. 2.2.71 *pūrae sunt plateae, nihil ut …* (the line
+  Lewis & Short cites under its *plătēa*), nor in Plautus, Capt. 795 *… plateam negōtī cōnferat …* and Mil. 609 *… ad
+  ultumam est plateam probe*; Catullus 15.7 has *plătĕā*; so the short *e* is not late. *Piazza, place, plaza* go back to
+  a stress on *pla-*, which needs it; Gaffiot keeps *chŏrēa* long, so it does not shorten every -εια. Recommended: keep
+  *plateam*, *plateīs*. Waits for your word.
+- **2 Chronicles, Ezra and Nehemiah: decided; printed texts approved; since settled (above)**
   (2026-11-28, your "None, go ahead" after the walk-through and its revision after the pull). Each summary's Decision
   line records the calls (`2chr1-36-`, `ezra1-10-`, `neh1-13-transcription.md` and `-edition.md`). Done: the printed
   texts moved to `text/orig/2CH.usfm`, `EZR.usfm`, `NEH.usfm`, titled *Paralipomenon / Liber Posterior*, *Esdrae /
@@ -11,36 +35,36 @@
   Cadmiēle*; eight rules (*vindicāret*, *surripuit*, *necdum*, the name *Obedī*, *dēditīci-*, *fēnus*, *in prīmīs*,
   *plēbejī*); final rows (*plateam*, *circumvallābunt*, *Ēdēn*, *Michāēl-*, *Eliōnais*, *Hānūm*, *Hananīās*; Neh
   paragraphs at 7:8, 9:27); `propose` rerun (822, 280, 406 items all `ok`). Fixes to settled books applied
-  (`settled-fixes-2chr.md` but §6, withdrawn by decision 88's *Michāēl*; §10–11 *platea*, *vallō* added;
+  (`settled-fixes-2chr.md` but §6, withdrawn by decision 88's *Michāēl*; §10–11 *platea*, *vallō* added (*platea* to look at again: the note above);
   `settled-fixes-ezra.md`, `-neh.md`); gold rebuilt. **Next, after the weekly reset (2026-12-03)**: the names brought to
   decision 88's unified spellings (about 60 forms: *Semeiās*, *Ēsāiās*, *Jedūthūn* …), the notes read again under its
   bar (the other side of Kings' notes in 2 Chronicles; Neh 10:26, 12:36, 13:28; Ezra 2 and Nehemiah 7), then
   settling. **For you**: `data/review/1chr-orig-lineends.md`, 1 Chronicles' printed *Iezrae litide*, *Some rum* joined
-  by the same rule (2 Apply lines, Decision blank). Not committed.
+  by the same rule (2 Apply lines, Decision blank). Committed (dc9a3ed).
 - **Esther: the Greek additions stay where Castellio set them** (2026-11-28, option (a), with the Prayer of Manasses;
-  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Not committed.
+  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Committed (dc9a3ed).
 - **Names left from 1 Chronicles, decided** (2026-11-28, "Take all four"; `data/review/names-2026-11-28.md`): 22 settled
   words: *Arād-*, *Jōbāb-*, *Jeūs-* marked by the Hebrew (Gen, Num, Josh, Judg, 1 Chr), *Jōhanna* (Luke 8:3, 24:10),
   1 Chr 2:6 *Calchōl* as 1 Kgs 4:31. Kept: the letters of a name shared by different people or places (*Adad-*/*Hadad-*
   …), and *Arauna*, *Sema-*. Then *Jechoniās* restored in 1 Chr 3:16–17 and Matt 1:11–12, with a note naming
   *Jōāchin* in each ("Restore with notes"; `data/review/jechonias-2026-11-28.md`): Castellio follows each source's
-  Hebrew or Greek form. Gold rebuilt; tests pass. Not committed.
+  Hebrew or Greek form. Gold rebuilt; tests pass. Committed (611b417).
 - **1 Sam 13:17 emended to *Sūālis*** (2026-11-28, "Yes, emend"; `data/review/1sam-saulis.md`), with a note that every
-  edition prints *Saulis*; the printed text keeps *Saulis*. Not committed.
+  edition prints *Saulis*; the printed text keeps *Saulis*. Committed (8d5ae69).
 - **Samuel and Kings: 31 notes applied** (2026-11-28, "Accept other recommendations"; `samkgs-notes88/SUMMARY.md`):
-  1 Samuel 7, 2 Samuel 13, 1 Kings 5, 2 Kings 6; gold rebuilt. Not committed.
+  1 Samuel 7, 2 Samuel 13, 1 Kings 5, 2 Kings 6; gold rebuilt. Committed (8d5ae69).
 - **1 Chronicles 1–29 settled for now, with 24 notes** (2026-11-28, your "Accept all 22"; phase 2 begun 2026-11-25):
   `text/1CH.usfm`, titled *Paralīpomenōn / Liber Prior*; `data/review/1chr1-29-edition.md`. 942 verses (937 items
   `ok`, 5 `already`); the psalm 16:8–36 as verse; 21:30 *Dei* restored; the printed text's 21:16 *in Hierosolymam*.
   The notes under decision 88's bar (`1chr1-29-phase2/notes-a2.md`, `notes-b2.md`): ten where Castellio's text drops
   a name or contradicts itself, twelve on contradictions the Hebrew itself has, 24:23 and the town counts (6:60).
-  Names unified across the Bible (decision 88; settled books edited through `unify1–3.md`, `screen1–3.md`). Not
-  committed. Its open name questions were decided 2026-11-28 (above), and the notes pass on Samuel and
+  Names unified across the Bible (decision 88; settled books edited through `unify1–3.md`, `screen1–3.md`). Committed
+  (b8c4552). Its open name questions were decided 2026-11-28 (above), and the notes pass on Samuel and
   Kings is done.
 - **2 Sam 12:31 *serris*** applied to the printed and edited texts and the read line (2026-11-28, "Accept serris";
   `data/review/2sam-orig-serris.md`).
 - **Job begun: leaves 618–623 read on the page (2 of 10 readers)** (2026-11-27; stopped as the weekly quota neared its
-  end). `data/review/job1-42-readers/STATUS.md` says where it stands; nothing waits on you yet. Not committed.
+  end). `data/review/job1-42-readers/STATUS.md` says where it stands; nothing waits on you yet. Committed (dc9a3ed).
 - **2 Kings 1–25 settled for now, with one note** (2026-11-23, your "Apply everything else as recommended", after the
   walk-through of the questions). `data/review/2kgs1-25-edition.md`: `text/2KI.usfm` from the 719 items, titled *Rēgum /
   Liber Posterior*; the note at 3:27 (Castellio's Israelites *permōtī* where the Hebrew has "great wrath upon Israel");

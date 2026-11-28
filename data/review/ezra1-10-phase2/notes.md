@@ -98,7 +98,7 @@ None proposed. Where the NRSVue and the BSB both leave the Hebrew:
    nothing uncertain, and *אַךְ*, "only", sets the four against the rest. The same kind as 2 Kgs 3:27 (accepted: a
    construal that changes who does what), not 1 Kgs 8:12 (left out: the sense the same either way).
    **Recommendation (Claude): accept, as near the bar.** Words checked with `pipeline latin macron-check`.
-   **Apply:** `Ezra.10.15` la: `et Sebethai Lēvītā,` → `et Sebethai Lēvītā\f + \fr 10:15 \ft Hebraicē עָמְדוּ עַל־זֹאת … עֲזָרֻם, ‘huic reī restitērunt … eōsque adjūvērunt’.\f*,`
+   **Apply:** `Ezra.10.15` la: `et Sabbethai Lēvītā,` → `et Sabbethai Lēvītā\f + \fr 10:15 \ft Hebraicē עָמְדוּ עַל־זֹאת … עֲזָרֻם, ‘huic reī restitērunt … eōsque adjūvērunt’.\f*,`
 
 ## C. Places near the bar (recommended left out)
 

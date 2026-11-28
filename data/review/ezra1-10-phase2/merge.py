@@ -15,6 +15,13 @@ for m in re.finditer(r"\*\*Apply:\*\* `(Ezra\.[\d.]+)` la: `([^`]+)` → `([^`]+
                          + "**Apply:** `Ezra.10.28` la: `a Benai Joannes` → `a Bebai Joannes`")):   # §3, §5 and §4.1 (Nathan, 2026-11-28); §4.2 not applied
     fixes.setdefault(m[1], []).append((m[2], m[3]))
 
+names88 = (ROOT / "data/review/names-2chr-neh-2026-11-28.md").read_text(encoding="utf-8").split("## e.")[0]
+fixes88 = {}   # decision 88's unified spellings: words, not contexts
+for m in re.finditer(r"\*\*Apply:\*\* `(Ezra\.[\d.]+)` la: `([^`]+)` → `([^`]+)`", names88):
+    for x, y in zip(m[2].split(), m[3].split()):
+        if x != y:
+            fixes88.setdefault(m[1], []).append((x, y))
+
 layout, forms, problems, seen, used = [], [], [], {}, set()
 for k in range(1, 4):
     for kind, out in (("layout", layout), ("forms", forms)):
@@ -93,6 +100,20 @@ for pl, pf in [(HERE / "final-layout.tsv", HERE / "final-forms.tsv")]:   # Natha
     over = {(r[0], bare(r[1])) for r in rows}
     forms = [r for r in forms if (r[0], bare(r[1])) not in over] + rows
     print("final:", len(rows), "forms rows")
+p88 = HERE / "names88-forms.tsv"   # decision 88's names pass, over all
+rows = [l.split("\t") for l in p88.read_text(encoding="utf-8-sig").splitlines()[1:] if l.strip()]
+problems += [f"{p88.name}: {len(r)} fields: {r[0]}" for r in rows if len(r) != 3]
+over = {(r[0], bare(r[1])) for r in rows}
+forms = [r for r in forms if (r[0], bare(r[1])) not in over] + rows
+print("names88:", len(rows), "forms rows")
+for r in layout:
+    for x, y in fixes88.get(r[0], []):
+        for x2, y2 in ((x, y), (x[:1].upper() + x[1:], y[:1].upper() + y[1:])):
+            r[2] = re.sub(r"(?<!\w)" + re.escape(x2) + r"(?!\w)", y2, r[2])
+old = {(v, bare(x.strip(".,:;"))) for v, pairs in fixes88.items() for x, _ in pairs}   # rows for the words respelled
+gone = [r for r in forms if (r[0], bare(r[1])) in old - over]
+forms = [r for r in forms if r not in gone]
+print("rows dropped for respelled words:", len(gone))
 key = lambda r: tuple(int(x) for x in r[0].split("#")[0].split(".")[1:])
 layout.sort(key=key)
 forms.sort(key=key)

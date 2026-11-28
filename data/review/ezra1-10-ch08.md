@@ -2,13 +2,13 @@
 
 36 verses, 596 words. Each item is the whole verse as proposed: spelling by the approved rules, macrons, quotation marks and layout. **Bold** words are flagged (⚑), with their evidence; the rest are the lexicon's only marking (WordPress 2019 agreeing or silent), homographs that WordPress 2019 chose and your settled forms mark alike (decision 6, 2026-11-08), or the approved spelling rules. `layout` marks a verse whose quotation marks, `\qt` (shown in _italics_) or poetry were placed by reading it. Summary, rates and how to apply: `data/review/mark6-16-stages3-5.md`.
 
-Flagged: 92 homograph+settled, 46 decided, 13 settled, 9 homograph, 9 unknown.
+Flagged: 92 homograph+settled, 50 decided, 13 settled, 9 homograph, 8 unknown.
 
 ## Ezra 8
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 8:1** · ⚑ 4
    \p Atque hī sunt suārum familiārum **prīncipēs**, **eōrumque** **genus**, quī rēgnante Artaxerxe mēcum Babylōne **profectī** sunt.
@@ -54,18 +54,19 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Jonathānis* settled: settled jonathānis 7
    - ⚑ *eō* homograph+settled: lexicon eo [W] · eō [MW] · Ēō [M]; Gaffiot ĕō; settled eō 1111
    **Apply:** `Ezra.8.6` la: `\v 6 Ex Adine Ebedus Jonathanis filius, et cum eo mares quinquaginta.` → `\v 6 Ex Ādīne Ebedus Jonathānis fīlius, et cum eō marēs quīnquāgintā.`
-7. **Ezra 8:7** · ⚑ 2
-   Ex **Elamō** Ēsajās Athaliæ fīlius, et cum **eō** marēs septuāgintā.
+7. **Ezra 8:7** · ⚑ 3
+   Ex **Elamō** **Ēsāiās** Athaliæ fīlius, et cum **eō** marēs septuāgintā.
    - ⚑ *Elamō* decided: Elam (עֵילָם), ablative (*ab*, *ex*, *prōgnātus*): the stem unmarked as the settled *Elamus* (Gen 10:22), the ending second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Elamo* (names reader, 2026-11-27) (pipeline: Elamo, unknown; no source)
+   - ⚑ *Ēsāiās* decided: one form for the name (1 Chronicles' four Jeshaiahs): one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Ēsāiās, lexicon; lexicon Ēsāiās [M] · Ē̆sāïās [W]; Gaffiot Esāĭās; settled ēsāiās 20)
    - ⚑ *eō* homograph+settled: lexicon eo [W] · eō [MW] · Ēō [M]; Gaffiot ĕō; settled eō 1111
-   **Apply:** `Ezra.8.7` la: `\v 7 Ex Elamo Esajas Athaliae filius, et cum eo mares septuaginta.` → `\v 7 Ex Elamō Ēsajās Athaliæ fīlius, et cum eō marēs septuāgintā.`
+   **Apply:** `Ezra.8.7` la: `\v 7 Ex Elamo Esaias Athaliae filius, et cum eo mares septuaginta.` → `\v 7 Ex Elamō Ēsāiās Athaliæ fīlius, et cum eō marēs septuāgintā.`
 8. **Ezra 8:8** · ⚑ 4
-   Ex **Saphatiā** **Zabadiās** **Michāēlis** fīlius, et cum **eō** marēs octōgintā.
-   - ⚑ *Saphatiā* decided: Shephatiah (שְׁפַטְיָה), after *prōgnātī* (2:57) and *ex* (8:8): first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); the stem unmarked as the settled *Saphatias* (2 Sam 3:4); replaces the preview's *Saphatia* (names reader, 2026-11-27) (pipeline: Saphatia, unknown; no source)
+   Ex **Sephatiā** **Zabadiās** **Michāēlis** fīlius, et cum **eō** marēs octōgintā.
+   - ⚑ *Sephatiā* decided: the family of Shephatiah (שְׁפַטְיָה), 2:4, Neh 7:9 (2:57's servant family is another): one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Sephatia, unknown; no source)
    - ⚑ *Zabadiās* decided: Zebadiah (זְבַדְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Zabadiās* (19:11); replaces the preview's *Zabadias* (names reader, 2026-11-27) (pipeline: Zabadiās, settled; settled zabadiās 3)
    - ⚑ *Michāēlis* decided: one form with the settled *Michāēl* (decision 88's unification) (Nathan, 2026-11-28, "None, go ahead") (pipeline: Michāēlis, settled; lexicon Michaēlis [W] · Michāēlis [W]; Gaffiot Michăēl; settled michāēlis 4)
    - ⚑ *eō* homograph+settled: lexicon eo [W] · eō [MW] · Ēō [M]; Gaffiot ĕō; settled eō 1111
-   **Apply:** `Ezra.8.8` la: `\v 8 Ex Saphatia Zabadias Michaelis filius, et cum eo mares octoginta.` → `\v 8 Ex Saphatiā Zabadiās Michāēlis fīlius, et cum eō marēs octōgintā.`
+   **Apply:** `Ezra.8.8` la: `\v 8 Ex Sephatia Zabadias Michaelis filius, et cum eo mares octoginta.` → `\v 8 Ex Sephatiā Zabadiās Michāēlis fīlius, et cum eō marēs octōgintā.`
 9. **Ezra 8:9** · ⚑ 5
    Ex **Jōābō** **Abdiās** **Jehīēlis** fīlius, et cum **eō** marēs **ducentī** octōdecim.
    - ⚑ *Jōābō* settled: lexicon Iōabō [W]; settled jōābō 20
@@ -97,21 +98,21 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - spelling (approved rules): Joannes → Johannes
    **Apply:** `Ezra.8.12` la: `\v 12 Ex Azgado Joannes Haccatanis filius, et cum eo mares centum decem.` → `\v 12 Ex Azgadō Jōhannēs Haccātānis fīlius, et cum eō marēs centum decem.`
 13. **Ezra 8:13** · ⚑ 5
-   Ex **Adōnīcāmō** postrēmī, quōrum **nōmina** sunt **Elīphelethus**, **Jehīēl** et **Samajās**, et cum iīs marēs sexāgintā.
+   Ex **Adōnīcāmō** postrēmī, quōrum **nōmina** sunt **Elīphelethus**, **Jehīēl** et **Samaiās**, et cum iīs marēs sexāgintā.
    - ⚑ *Adōnīcāmō* decided: Adonikam (אֲדֹנִיקָם holem, hireq-yod, qamets; Greek Ἀδωνικάμ), after *ab/ex*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Adonicamo* (names reader, 2026-11-27) (pipeline: Adonicamo, unknown; no source)
    - ⚑ *nōmina* homograph+settled: lexicon nōmina [MW] · nōminā [MW]; Gaffiot nōmĕn · nōmĭnō; settled nōmina 33
    - ⚑ *Elīphelethus* settled: settled elīphelethus 1
    - ⚑ *Jehīēl* decided: Jeiel / Jehiel (יְעִיאֵל, יְחִיאֵל hireq-yod, tsere): as 2 Chronicles' *Jehīēl* (31:13, 35:8); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jehiel* (names reader, 2026-11-27) (pipeline: Jehīēl, settled; settled jehīēl 4)
-   - ⚑ *Samajās* decided: Shemaiah (שְׁמַעְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Samajas* (names reader, 2026-11-27) (pipeline: Samajās, settled; settled samaiās 2)
+   - ⚑ *Samaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Samaiās, settled; settled samaiās 2)
    - spelling (approved rules): eis → iis
-   **Apply:** `Ezra.8.13` la: `\v 13 Ex Adonicamo postremi, quorum nomina sunt Eliphelethus, Jehiel et Samajas, et cum eis mares sexaginta.` → `\v 13 Ex Adōnīcāmō postrēmī, quōrum nōmina sunt Elīphelethus, Jehīēl et Samajās, et cum iīs marēs sexāgintā.`
+   **Apply:** `Ezra.8.13` la: `\v 13 Ex Adonicamo postremi, quorum nomina sunt Eliphelethus, Jehiel et Samaias, et cum eis mares sexaginta.` → `\v 13 Ex Adōnīcāmō postrēmī, quōrum nōmina sunt Elīphelethus, Jehīēl et Samaiās, et cum iīs marēs sexāgintā.`
 14. **Ezra 8:14** · ⚑ 4
-   Ex **Begui** **Ūthais** et **Zābūdus**, et cum **eō** marēs septuāgintā.
-   - ⚑ *Begui* unknown: no source
+   Ex **Beguai** **Ūthais** et **Zābūdus**, et cum **eō** marēs septuāgintā.
+   - ⚑ *Beguai* decided: Bigvai (בִּגְוַי), 2:2, 2:14, Neh 7:7, 7:19: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Beguai, unknown; no source)
    - ⚑ *Ūthais* decided: Uthai (עוּתַי shureq; the *ai* unmarked), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Uthais* (names reader, 2026-11-27) (pipeline: Ūthais, settled; settled ūthais 1)
    - ⚑ *Zābūdus* settled: settled zābūdus 1
    - ⚑ *eō* homograph+settled: lexicon eo [W] · eō [MW] · Ēō [M]; Gaffiot ĕō; settled eō 1111
-   **Apply:** `Ezra.8.14` la: `\v 14 Ex Begui Uthais et Zabudus, et cum eo mares septuaginta.` → `\v 14 Ex Begui Ūthais et Zābūdus, et cum eō marēs septuāgintā.`
+   **Apply:** `Ezra.8.14` la: `\v 14 Ex Beguai Uthais et Zabudus, et cum eo mares septuaginta.` → `\v 14 Ex Beguai Ūthais et Zābūdus, et cum eō marēs septuāgintā.`
 15. **Ezra 8:15** · ⚑ 5
    \p Hīs ego ad fluvium, quī ad **Ahavam** dēfertur, coāctīs, cum **ibi** trīduum **morātīs** nōbīs, cum cēterōs, tum sacerdōtēs recognōvissem, neque ūllōs ex **Lēvītīs** **ibi** invēnissem:
    - ⚑ *Ahavam* unknown: no source
@@ -120,17 +121,18 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Lēvītīs* homograph+settled: lexicon Lēvītis [M] · Lēvītīs [MW]; Gaffiot Lēvītis · Lēvītēs; settled lēvītīs 44
    - spelling (approved rules): quum → cum, quum → cum
    **Apply:** `Ezra.8.15` la: `\p \v 15 His ego ad fluvium, qui ad Ahavam defertur, coactis, quum ibi triduum moratis nobis, quum ceteros, tum sacerdotes recognovissem, neque ullos ex Levitis ibi invenissem:` → `\p \v 15 Hīs ego ad fluvium, quī ad Ahavam dēfertur, coāctīs, cum ibi trīduum morātīs nōbīs, cum cēterōs, tum sacerdōtēs recognōvissem, neque ūllōs ex Lēvītīs ibi invēnissem:`
-16. **Ezra 8:16** · ⚑ 10
-   mīsī **Eliezerem**, **Arīēlem**, Semejam, **Elnāthanem**, **Jārībum**, **Elnāthanem**, **Nāthanem**, Zacharīam et **Mosollāmum** **prīncipēs**, et **Jojārībum**, et **Elnāthanem**, hominēs prūdentēs:
+16. **Ezra 8:16** · ⚑ 11
+   mīsī **Eliezerem**, **Arīēlem**, **Semeiam**, **Elnāthanem**, **Jārībum**, **Elnāthanem**, **Nāthanem**, Zacharīam et **Mosollāmum** **prīncipēs**, et **Jojārībum**, et **Elnāthanem**, hominēs prūdentēs:
    - ⚑ *Eliezerem* settled: lexicon Eliezērem [W]; Gaffiot Elĭĕzer; settled eliezerem 1
    - ⚑ *Arīēlem* decided: Ariel (אֲרִיאֵל hireq-yod, tsere; Greek Ἀριήλ), accusative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Arielem* (names reader, 2026-11-27) (pipeline: Arielem, unknown; no source)
+   - ⚑ *Semeiam* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Semeiam, lexicon; lexicon Semeïam [W] · semejam [M])
    - ⚑ *Elnāthanem* ×3 decided: Elnathan (×3 in the verse), accusative: the settled *Elnāthanis* (2 Kgs 24:8, the same Hebrew name); replaces the preview's *Elnathanem* (names reader, 2026-11-27) (pipeline: Elnathanem, unknown; no source)
    - ⚑ *Jārībum* decided: Jarib (יָרִיב qamets, hireq-yod; Greek Ἰαρίβ), accusative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jaribum* (names reader, 2026-11-27) (pipeline: Jaribum, unknown; no source)
    - ⚑ *Nāthanem* settled: settled nāthanem 7
    - ⚑ *Mosollāmum* decided: Meshullam (מְשֻׁלָּם qamets; Greek Μεσολλάμ), accusative: as 2 Chronicles' *Mosollāmus* (34:12) and 2 Kings' *Mesullāmī*; replaces the preview's *Mosollamum* (names reader, 2026-11-27) (pipeline: Mosollamum, unknown; no source)
    - ⚑ *prīncipēs* homograph+settled: lexicon prīncipēs [M] · prī̆ncipēs [W]; Gaffiot prīncĭpēs · prīnceps · Prīnceps; settled prīncipēs 68
    - ⚑ *Jojārībum* decided: Joiarib (יוֹיָרִיב holem, qamets, hireq-yod; Greek Ἰωαρίμ), accusative; the *o* before the *j* unmarked (as the settled *Sarajam*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jojaribum* (names reader, 2026-11-27) (pipeline: Jojaribum, unknown; no source)
-   **Apply:** `Ezra.8.16` la: `\v 16 misi Eliezerem, Arielem, Semejam, Elnathanem, Jaribum, Elnathanem, Nathanem, Zachariam et Mosollamum principes, et Jojaribum, et Elnathanem, homines prudentes:` → `\v 16 mīsī Eliezerem, Arīēlem, Semejam, Elnāthanem, Jārībum, Elnāthanem, Nāthanem, Zacharīam et Mosollāmum prīncipēs, et Jojārībum, et Elnāthanem, hominēs prūdentēs:`
+   **Apply:** `Ezra.8.16` la: `\v 16 misi Eliezerem, Arielem, Semeiam, Elnathanem, Jaribum, Elnathanem, Nathanem, Zachariam et Mosollamum principes, et Jojaribum, et Elnathanem, homines prudentes:` → `\v 16 mīsī Eliezerem, Arīēlem, Semeiam, Elnāthanem, Jārībum, Elnāthanem, Nāthanem, Zacharīam et Mosollāmum prīncipēs, et Jojārībum, et Elnāthanem, hominēs prūdentēs:`
 17. **Ezra 8:17** · ⚑ 7
    iīsque ad **Eddōnem** **Chāsphiæ** locō præpositum **mandāta** **dedī**, et verba suggessī, quibus **Eddōnī** et ejus **cognātīs** dēditīciīs apud **Chāsphiam** locum persuādērent, ut administrī nōbīs ad Deī nostrī templum addūcerentur.
    - ⚑ *Eddōnem* decided: Iddo (אִדּוֹ holem), accusative: *-dō-* as the settled *Addōnis* (5:1, 6:14, another Iddo); Castellio's *E* kept; replaces the preview's *Eddonem* (names reader, 2026-11-27) (pipeline: Eddonem, unknown; no source)
@@ -144,7 +146,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    **Apply:** `Ezra.8.17` la: `\v 17 iisque ad Eddonem Chasphiae loco praepositum mandata dedi, et verba suggessi, quibus Eddoni et ejus cognatis dedititiis apud Chasphiam locum persuaderent, ut administri nobis ad Dei nostri templum adducerentur.` → `\v 17 iīsque ad Eddōnem Chāsphiæ locō præpositum mandāta dedī, et verba suggessī, quibus Eddōnī et ejus cognātīs dēditīciīs apud Chāsphiam locum persuādērent, ut administrī nōbīs ad Deī nostrī templum addūcerentur.`
 18. **Ezra 8:18** · ⚑ 7
    Itaque addūxēre nōbīs, (**hoc** efficiente **Deō** nostrō nōbīs propitiō,) **perītum** quendam hominem **Moholī** **Lēvis** fīliō Isrāēlis nepōte prōgnātum, et **Sērēbiam** ejusque **fīliōs** et frātrēs octōdecim,
-   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *Deō* homograph+settled: lexicon Deō [MW] · Dēō [W]; Gaffiot dĕus; settled deō 466
    - ⚑ *perītum* homograph+settled: lexicon peritum [W] · perītum [MW]; Gaffiot pĕrĕō · pĕrītus; settled perītum 3
    - ⚑ *Moholī* settled: settled moholī 1
@@ -153,14 +155,15 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *fīliōs* homograph+settled: lexicon fīlios [W] · fīliōs [MW]; Gaffiot fīlĭus; settled fīliōs 147
    - spelling (approved rules): quemdam → quendam
    **Apply:** `Ezra.8.18` la: `\v 18 Itaque adduxere nobis, (hoc efficiente Deo nostro nobis propitio,) peritum quemdam hominem Moholi Levis filio Israelis nepote prognatum, et Serebiam ejusque filios et fratres octodecim,` → `\v 18 Itaque addūxēre nōbīs, (hoc efficiente Deō nostrō nōbīs propitiō,) perītum quendam hominem Moholī Lēvis fīliō Isrāēlis nepōte prōgnātum, et Sērēbiam ejusque fīliōs et frātrēs octōdecim,`
-19. **Ezra 8:19** · ⚑ 5
-   et **Hasabiam**, et cum **eō** Ēsajam **Merārī** prōgnātum, ejusque frātrēs, et **eōrum** **fīliōs** vīgintī;
+19. **Ezra 8:19** · ⚑ 6
+   et **Hasabiam**, et cum **eō** **Ēsāiam** **Merārī** prōgnātum, ejusque frātrēs, et **eōrum** **fīliōs** vīgintī;
    - ⚑ *Hasabiam* unknown: no source
    - ⚑ *eō* homograph+settled: lexicon eo [W] · eō [MW] · Ēō [M]; Gaffiot ĕō; settled eō 1111
+   - ⚑ *Ēsāiam* decided: as 8:7: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Ēsāiam, lexicon; lexicon Ēsāiam [M] · Ē̆sāïam [W]; Gaffiot Esāĭās; settled ēsāiam 4)
    - ⚑ *Merārī* settled: settled merārī 4
    - ⚑ *eōrum* homograph+settled: lexicon eōrum [MW] · Ēōrum [M]; Gaffiot ĕōs · Ēōs · Eōs; settled eōrum 651
    - ⚑ *fīliōs* homograph+settled: lexicon fīlios [W] · fīliōs [MW]; Gaffiot fīlĭus; settled fīliōs 147
-   **Apply:** `Ezra.8.19` la: `\v 19 et Hasabiam, et cum eo Esajam Merari prognatum, ejusque fratres, et eorum filios viginti;` → `\v 19 et Hasabiam, et cum eō Ēsajam Merārī prōgnātum, ejusque frātrēs, et eōrum fīliōs vīgintī;`
+   **Apply:** `Ezra.8.19` la: `\v 19 et Hasabiam, et cum eo Esaiam Merari prognatum, ejusque fratres, et eorum filios viginti;` → `\v 19 et Hasabiam, et cum eō Ēsāiam Merārī prōgnātum, ejusque frātrēs, et eōrum fīliōs vīgintī;`
 20. **Ezra 8:20** · ⚑ 1
    tum dēditīciōs **ā** Dāvīde et proceribus mūnerī Lēvītārum attribūtōs, ducentōs vīgintī, omnēs nōminātim appellātōs.
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844

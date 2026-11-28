@@ -69,7 +69,7 @@ else one of the two keeps the Hebrew (§F).
    (the Hebrew is the same: וְאַתָּה לְבַשׁ בְּגָדֶיךָ); words checked with `pipeline latin macron-check` (*Hebraicē* as the
    settled notes have it).
    **Recommendation (Claude): accept.**
-   **Apply:** `2Chr.18.29` la: `Achābī vestītum indueret, neque` → `Achābī vestītum indueret\f + \fr 18:29 \ft Hebraicē וְאַתָּה לְבַשׁ בְּגָדֶיךָ, ‘tū vērō indue vestēs tuās’; Castelliō Septuāgintā sequitur.\f*, neque`
+   **Apply:** `2Chr.18.29` la: `Achābī vestītum indueret, neque` → `Achābī vestītum indueret\f + \fr 18:29 \ft Hebraicē וְאַתָּה לְבַשׁ בְּגָדֶיךָ, ‘tū vērō indue vestēs tuās’; Castelliō Septuāgintā sequitur, ut Rēg. I 22:30.\f*, neque`
 
 2. **13:3, 13:17** *Ābīās, dīrēctīs in aciem quadrāgintā mīllibus lēctōrum mīlitum, (cum Jeroboāmus contrā eum in aciem
    īnstrūxisset octōgintā mīlitum item ēgregiōrum mīllia,)* … (13:17) *cæsīs eōrum quīnquāgintā mīllibus ēlēctōrum
