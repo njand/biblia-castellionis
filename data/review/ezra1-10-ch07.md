@@ -2,22 +2,22 @@
 
 28 verses, 465 words. Each item is the whole verse as proposed: spelling by the approved rules, macrons, quotation marks and layout. **Bold** words are flagged (⚑), with their evidence; the rest are the lexicon's only marking (WordPress 2019 agreeing or silent), homographs that WordPress 2019 chose and your settled forms mark alike (decision 6, 2026-11-08), or the approved spelling rules. `layout` marks a verse whose quotation marks, `\qt` (shown in _italics_) or poetry were placed by reading it. Summary, rates and how to apply: `data/review/mark6-16-stages3-5.md`.
 
-Flagged: 95 homograph+settled, 18 decided, 14 settled, 5 capital, 5 homograph, 2 punctuation, 1 unknown.
+Flagged: 95 homograph+settled, 21 decided, 12 settled, 5 capital, 5 homograph, 2 punctuation.
 
 ## Ezra 7
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 7:1** · ⚑ 5
-   \p Post eās rēs rēgnante Artaxerxe Persārum **rēge**, Esdrās ad **Aharōnem** pontificem per **Sarajam**, **Āzariam**, **Helciam**,
+   \p Post eās rēs rēgnante Artaxerxe Persārum **rēge**, Esdrās ad **Aharōnem** pontificem per **Saraiam**, **Āzariam**, **Helciam**,
    - ⚑ *rēge* homograph+settled: lexicon Rēge [MW] · rege [MW]; Gaffiot rĕgō · rēx · Rēx; settled rēge 86
    - ⚑ *Aharōnem* settled: settled aharōnem 50
-   - ⚑ *Sarajam* settled: settled saraiam 3
+   - ⚑ *Saraiam* decided: 1 Chr 6:14, 2 Kgs 25:18: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Saraiam, settled; settled saraiam 3)
    - ⚑ *Āzariam* settled: settled āzariam 6
    - ⚑ *Helciam* settled: settled helciam 3
-   **Apply:** `Ezra.7.1` la: `\p \v 1 Post eas res regnante Artaxerxe Persarum rege, Esdras ad Aharonem pontificem per Sarajam, Azariam, Helciam,` → `\p \v 1 Post eās rēs rēgnante Artaxerxe Persārum rēge, Esdrās ad Aharōnem pontificem per Sarajam, Āzariam, Helciam,`
+   **Apply:** `Ezra.7.1` la: `\p \v 1 Post eas res regnante Artaxerxe Persarum rege, Esdras ad Aharonem pontificem per Saraiam, Azariam, Helciam,` → `\p \v 1 Post eās rēs rēgnante Artaxerxe Persārum rēge, Esdrās ad Aharōnem pontificem per Saraiam, Āzariam, Helciam,`
 2. **Ezra 7:2** · ⚑ 3
    **Sellumum**, **Sadōcum**, **Achitōbum**,
    - ⚑ *Sellumum* settled: settled sellumum 2
@@ -25,17 +25,17 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Achitōbum* decided: Ahitub, accusative: the settled *Achitōbī* (1 Sam 14:3, 22:9); replaces the preview's *Achitobum* (names reader, 2026-11-27) (pipeline: Achitōbum, settled; settled achitōbum 2)
    **Apply:** `Ezra.7.2` la: `\v 2 Sellumum, Sadocum, Achitobum,` → `\v 2 Sellumum, Sadōcum, Achitōbum,`
 3. **Ezra 7:3** · ⚑ 3
-   **Amariam**, **Āzariam**, **Marajōthum**,
+   **Amariam**, **Āzariam**, **Merajōthum**,
    - ⚑ *Amariam* settled: settled amariam 2
    - ⚑ *Āzariam* settled: settled āzariam 6
-   - ⚑ *Marajōthum* decided: Meraioth (מְרָיוֹת holem; Greek Μαρεώθ), accusative; the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Marajothum* (names reader, 2026-11-27) (pipeline: Marajothum, unknown; no source)
-   **Apply:** `Ezra.7.3` la: `\v 3 Amariam, Azariam, Marajothum,` → `\v 3 Amariam, Āzariam, Marajōthum,`
+   - ⚑ *Merajōthum* decided: Meraioth, 1 Chr 6:6–7: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Merajōthum, settled; settled merajōthum 1)
+   **Apply:** `Ezra.7.3` la: `\v 3 Amariam, Azariam, Merajothum,` → `\v 3 Amariam, Āzariam, Merajōthum,`
 4. **Ezra 7:4** · ⚑ 3
-   **Zarajam**, **Ozim**, **Boccim**,
-   - ⚑ *Zarajam* settled: settled zaraiam 1
+   **Zaraiam**, **Ozim**, **Buquim**,
+   - ⚑ *Zaraiam* decided: Zerahiah, 1 Chr 6:6: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Zaraiam, settled; settled zaraiam 1)
    - ⚑ *Ozim* settled: settled ozim 1
-   - ⚑ *Boccim* unknown: no source
-   **Apply:** `Ezra.7.4` la: `\v 4 Zarajam, Ozim, Boccim,` → `\v 4 Zarajam, Ozim, Boccim,`
+   - ⚑ *Buquim* decided: Bukki (בֻּקִּי), Uzzi's father, 1 Chr 6:5 *Buquim, Buquis*: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Buquim, settled; settled buquim 1)
+   **Apply:** `Ezra.7.4` la: `\v 4 Zaraiam, Ozim, Buquim,` → `\v 4 Zaraiam, Ozim, Buquim,`
 5. **Ezra 7:5** · ⚑ 5
    **Abīsūam**, **Phīneem** et **Eleāzarum** **genus** **referēns**,
    - ⚑ *Abīsūam* decided: Abishua (אֲבִישׁוּעַ hireq-yod, shureq), accusative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Abisuam* (names reader, 2026-11-27) (pipeline: Abīsūam, settled; settled abīsūam 1)
@@ -94,7 +94,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    Applicuerat enim animum suum Esdrās nōn **sōlum** ad **Jōvæ** **lēgis** studium atque exsecūtiōnem, **vērum** etiam ad Isrāēlītās æquō et jūre ērudiendōs.
    - ⚑ **layout**: a full stop added at the verse's end: 1738 prints none (leaf 535 col. 0 row 6 *re erudiendos*, the line ending before its indent at *Dederat*, 7:11), and 7:11's capital *Dederat* begins a new sentence (the preview lowered it for want of the stop) (reader r2, 2026-11-27)
    - ⚑ punctuation: *erudiendos ∅* → *erudiendos.*
-   - ⚑ *sōlum* homograph+settled: lexicon Solum [MW] · sōlum [MW]; Gaffiot sŏlum · sōlum · sōl; settled sōlum 93, solum 9
+   - ⚑ *sōlum* homograph+settled: lexicon Solum [MW] · sōlum [MW]; Gaffiot sŏlum · sōlum · sōl; settled sōlum 90, solum 12
    - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1046
    - ⚑ *lēgis* homograph+settled: lexicon Lēgīs [W] · legis [MW] · lēgis [MW]; Gaffiot lēgis · lēgō · lĕgō; settled lēgis 66, legis 2
    - ⚑ *vērum* homograph+settled: lexicon verum [W] · vērum [MW]; Gaffiot vērum · vĕrum; settled vērum 141
@@ -107,7 +107,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Isrāēlītīs* homograph+settled: lexicon Isrāēlītis [M] · Isrāēlītīs [MW]; Gaffiot Isrāēlītis · Isrāēlītæ; settled isrāēlītīs 340
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *Jōvā* decided: ablative after *ā* (*Isrāēlītīs ā Jōvā trāditōrum*); the preview's *Jōva* wrong (reader r2, 2026-11-27) (pipeline: Jōva, homograph; lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 1168, jōvā 311)
-   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 3329
    - spelling (approved rules): epistolam → epistulam, epistolae → epistulae
    **Apply:** `Ezra.7.11` la: `\p \v 11 Dederat autem rex Artaxerxes epistolam Esdrae sacerdoti professori, et verbis praeceptorum et institutorum Israelitis a Jova traditorum erudito: cujus epistolae hoc est exemplar.` → `\p \v 11 Dederat autem rēx Artaxerxēs epistulam Esdræ sacerdōtī professōrī, et verbīs præceptōrum et īnstitūtōrum Isrāēlītīs ā Jōvā trāditōrum ērudītō: cujus epistulæ hoc est exemplar:`
@@ -135,7 +135,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    **Apply:** `Ezra.7.14` la: `\v 14 quandoquidem a rege et ejus septem consiliariis mitteris, ut Dei tui quam habes legem, Judaeorum et Hierosolymitanorum gratia, excutias:` → `\v 14 quandoquidem ā rēge et ejus septem cōnsiliāriīs mitteris, ut Deī tuī quam habēs lēgem, Jūdæōrum et Hierosolymītānōrum grātiā, excutiās:`
 15. **Ezra 7:15** · ⚑ 3
    nec **sōlum** argentum et aurum, quod rēx et ejus cōnsiliāriī largiuntur Isrāēlītārum **Deō**, cujus domicilium Hierosolymīs **est**, ferās,
-   - ⚑ *sōlum* homograph+settled: lexicon Solum [MW] · sōlum [MW]; Gaffiot sŏlum · sōlum · sōl; settled sōlum 93, solum 9
+   - ⚑ *sōlum* homograph+settled: lexicon Solum [MW] · sōlum [MW]; Gaffiot sŏlum · sōlum · sōl; settled sōlum 90, solum 12
    - ⚑ *Deō* homograph+settled: lexicon Deō [MW] · Dēō [W]; Gaffiot dĕus; settled deō 466
    - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 3329
    **Apply:** `Ezra.7.15` la: `\v 15 nec solum argentum et aurum, quod rex et ejus consiliarii largiuntur Israelitarum Deo, cujus domicilium Hierosolymis est, feras,` → `\v 15 nec sōlum argentum et aurum, quod rēx et ejus cōnsiliāriī largiuntur Isrāēlītārum Deō, cujus domicilium Hierosolymīs est, ferās,`
@@ -190,7 +190,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    **Apply:** `Ezra.7.21` la: `\v 21 Ego vero Artaxerxes rex omnibus impero in Syria degentibus, ut quidquid a vobis petierit Esdras sacerdos, legis Dei caelorum peritus, id sedulo praestetur,` → `\p \v 21 “Ego vērō Artaxerxēs rēx omnibus imperō in Syriā dēgentibus, ut quidquid ā vōbīs petierit Esdrās sacerdōs, lēgis Deī cælōrum perītus, id sēdulō præstētur,`
 22. **Ezra 7:22** · ⚑ 5
    usque ad argentī talenta centum, trīticī **corōs** centum, **vīnī** et oleī batōs centēnōs, et **salis** **sine** **ūllā** præscrīptiōne.
-   - ⚑ *corōs* decided: proofread: *corus*, the Hebrew measure (כֹּר; Greek κόρος, short *o*), accusative plural (*trīticī corōs centum*), as the settled OT *corōs*, *corōrum* (1 Kgs 5:11, reader r2's rows), *corī* (Lev 27:16) and 2 Chronicles' preview *corōrum* (2:10, 27:5); the preview's *cōrōs* came from the wind *Cōrus* (W *cōrus*; Gaffiot gives only the wind) and the settled Luke 16:7 *cōrōs* (for Nathan) (proofreader p2, 2026-11-27) (pipeline: cōrōs, lexicon; lexicon Cōrōs [MW]; Gaffiot Cŏrŏs · Caurus · Cōrus; settled corōs 1, cōrōs 1)
+   - ⚑ *corōs* decided: proofread: *corus*, the Hebrew measure (כֹּר; Greek κόρος, short *o*), accusative plural (*trīticī corōs centum*), as the settled OT *corōs*, *corōrum* (1 Kgs 5:11, reader r2's rows), *corī* (Lev 27:16) and 2 Chronicles' preview *corōrum* (2:10, 27:5); the preview's *cōrōs* came from the wind *Cōrus* (W *cōrus*; Gaffiot gives only the wind) and the settled Luke 16:7 *cōrōs* (for Nathan) (proofreader p2, 2026-11-27) (pipeline: corōs, settled; lexicon Cōrōs [MW]; Gaffiot Cŏrŏs · Caurus · Cōrus; settled corōs 2)
    - ⚑ *vīnī* homograph+settled: lexicon Vinī [W] · vīnī [MW]; Gaffiot Vinĭus · vīnum; settled vīnī 41
    - ⚑ *salis* homograph+settled: lexicon Salis [MW] · salīs [MW]; Gaffiot sāl · sălĕ · Săle; settled salis 6
    - ⚑ *sine* homograph+settled: lexicon Sine [MW] · sīne [MW]; Gaffiot sĭnĕ · Sĭnis; settled sine 112, sīne 1
@@ -204,7 +204,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    **Apply:** `Ezra.7.23` la: `\v 23 Denique, quidquid caelesti Deo placuerit, id ad ejus templum diligenter exhibeatur: ne regis et regnum et liberi dent poenas.` → `\v 23 Dēnique, quidquid cælestī Deō placuerit, id ad ejus templum dīligenter exhibeātur: nē rēgis et rēgnum et līberī dent pœnās.`
 24. **Ezra 7:24** · ⚑ 3
    **Hoc** **quoque** vōbīs significāmus, nē ūllī sacerdōtum, Lēvītārum, cantōrum, jānitōrum, dēditīciōrum, et **istīus** templī administrōrum tribūtum, vectīgal, portōrium impōnī liceat.
-   - ⚑ *Hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *Hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *quoque* homograph+settled: lexicon quoque [MW] · quōque [MW]; Gaffiot quŏquĕ · quōquĕ; settled quoque 315, quōque 1
    - ⚑ *istīus* homograph+settled: lexicon istīus [M] · istī̆us [W]; Gaffiot istĕ; settled istīus 17
    - spelling (approved rules): dedititiorum → dediticiorum

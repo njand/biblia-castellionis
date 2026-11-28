@@ -8,7 +8,7 @@ Flagged: 87 homograph+settled, 20 decided, 8 homograph, 5 unknown, 4 capital, 2 
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 4:1** · ⚑ 2
    \p Postquam Jūdæōrum et Benjamītārum adversāriī audīvēre, **Jōvæ** Isrāēlītārum Deī fānum **ā** captīvīs īnstaurārī:
@@ -16,17 +16,17 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    **Apply:** `Ezra.4.1` la: `\p \v 1 Postquam Judaeorum et Benjamitarum adversarii audivere, Jovae Israelitarum Dei fanum a captivis instaurari:` → `\p \v 1 Postquam Jūdæōrum et Benjamītārum adversāriī audīvēre, Jōvæ Isrāēlītārum Deī fānum ā captīvīs īnstaurārī:`
 2. **Ezra 4:2** · ⚑ 8
-   **Zorobabelem** et familiārum **prīncipēs** adeunt, et ad ædificātiōnis societātem admittī postulant: sēsē enim ejusdem cum illīs Deī studiōsōs **esse**, **eīque** ab **Ēsarhaddōnis** Assyriæ **rēgis** tempore, **ā** quō **eō** dēductī fuissent, sacrificāre.
+   **Zorobabelem** et familiārum **prīncipēs** adeunt, et ad ædificātiōnis societātem admittī postulant: sēsē enim ejusdem cum illīs Deī studiōsōs **esse**, **eīque** ab **Ēsaraddōnis** Assyriæ **rēgis** tempore, **ā** quō **eō** dēductī fuissent, sacrificāre.
    - ⚑ **layout**: the request reported (*sēsē enim ejusdem … studiōsōs esse, eīque … sacrificāre*), unmarked where the BSB quotes (reader r2, 2026-11-27)
    - ⚑ *Zorobabelem* settled: lexicon Zorobabēlem [W]; settled zorobabelem 1
    - ⚑ *prīncipēs* homograph+settled: lexicon prīncipēs [M] · prī̆ncipēs [W]; Gaffiot prīncĭpēs · prīnceps · Prīnceps; settled prīncipēs 68
    - ⚑ *esse* homograph+settled: lexicon esse [MW] · ēsse [MW]; Gaffiot esse · ēsse · ĕdō; settled esse 1228
    - ⚑ *eīque* homograph+settled: settled eīque 179
-   - ⚑ *Ēsarhaddōnis* decided: Esarhaddon: the settled *Ēsaraddōn* (2 Kgs 19:37, the same king); Castellio's *rh* kept here (as 2 Chronicles' *Bēthhōrōnem*); replaces the preview's *Esarhaddonis* (names reader, 2026-11-27) (pipeline: Esarhaddonis, unknown; no source)
+   - ⚑ *Ēsaraddōnis* decided: the king, 2 Kgs 19:37: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Esaraddonis, unknown; no source)
    - ⚑ *rēgis* homograph+settled: lexicon Rēgis [MW] · regis [MW]; Gaffiot rĕgis · rēgis · rĕgō; settled rēgis 156
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *eō* homograph+settled: lexicon eo [W] · eō [MW] · Ēō [M]; Gaffiot ĕō; settled eō 1111
-   **Apply:** `Ezra.4.2` la: `\v 2 Zorobabelem et familiarum principes adeunt, et ad aedificationis societatem admitti postulant: sese enim ejusdem cum illis Dei studiosos esse, eique ab Esarhaddonis Assyriae regis tempore, a quo eo deducti fuissent, sacrificare.` → `\v 2 Zorobabelem et familiārum prīncipēs adeunt, et ad ædificātiōnis societātem admittī postulant: sēsē enim ejusdem cum illīs Deī studiōsōs esse, eīque ab Ēsarhaddōnis Assyriæ rēgis tempore, ā quō eō dēductī fuissent, sacrificāre.`
+   **Apply:** `Ezra.4.2` la: `\v 2 Zorobabelem et familiarum principes adeunt, et ad aedificationis societatem admitti postulant: sese enim ejusdem cum illis Dei studiosos esse, eique ab Esaraddonis Assyriae regis tempore, a quo eo deducti fuissent, sacrificare.` → `\v 2 Zorobabelem et familiārum prīncipēs adeunt, et ad ædificātiōnis societātem admittī postulant: sēsē enim ejusdem cum illīs Deī studiōsōs esse, eīque ab Ēsaraddōnis Assyriæ rēgis tempore, ā quō eō dēductī fuissent, sacrificāre.`
 3. **Ezra 4:3** · ⚑ 15 · layout
    \p Quibus Zorobabel et **Jēsūa** **reliquīque** **Isrāēlīticārum** familiārum prīmāriī, respondent, nōn **esse** **suī** Deī templum ab illīs simul et **ā** **sē** cōnstruendum: **sed** ūnōs **sē** **Jōvæ** Isrāēlītārum **Deō** simul **esse** ædificātūrōs, quemadmodum ipsīs **esset** **ā** Cȳrō Persārum **rēge** mandātum.
    - ⚑ **layout**: paragraph: Zerubbabel's refusal and the opposition; 1738's indent (text/orig/draft/EZR.usfm p) and the BSB's break (b m), a sentence start after 4:2's full stop (4:1–2 44 words, 4:3–5 69); the refusal reported (*respondent, nōn esse … mandātum*), unmarked where the BSB quotes; capital *Isrāēlīticārum*, an adjective of a name, as the settled *Isrāēlīticārum* (1 Kgs 8:16; 1738 lower case) (reader r2, 2026-11-27)
@@ -132,7 +132,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *condītī* decided: *condiō*, seasoned (*quī aulæ sale condītī*, the Aramaic 'we eat the salt of the palace'): Gaffiot *condĭō*, the participle *condītus*; the preview's *conditī* (*condō*) wrong (reader r2, 2026-11-27) (pipeline: conditī, settled; lexicon conditī [M] · condītī [MW]; Gaffiot condĭō · condĭtum · condītum; settled conditī 1)
    - ⚑ *rēgis* homograph+settled: lexicon Rēgis [MW] · regis [MW]; Gaffiot rĕgis · rēgis · rĕgō; settled rēgis 156
    - ⚑ *vidēre* homograph+settled: lexicon vidēre [MW] · vīdēre [MW]; Gaffiot vĭdĕō; settled vidēre 28
-   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 639
    **Apply:** `Ezra.4.14` la: `\v 14 Quamobrem nos, qui aulae sale conditi, regis dedecus videre non sustinemus, propterea hoc tibi, rex, significandum curamus,` → `\v 14 Quamobrem nōs, quī aulæ sale condītī, rēgis dēdecus vidēre nōn sustinēmus, proptereā hoc tibi, rēx, significandum cūrāmus,`
 15. **Ezra 4:15** · ⚑ 7
@@ -147,7 +147,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 16. **Ezra 4:16** · ⚑ 7 · layout
    Igitur **hoc** **tibi**, rēx, **indicāmus**, hāc urbe **īnstaurātā**, ejusque **mūrīs** refectīs, fore ut in **Syriā** nihil **jūris** habeās.”
    - ⚑ **layout**: Rehum's letter closes here, as the KJV's and the BSB's (4:16) (reader r2, 2026-11-27)
-   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 639
    - ⚑ *indicāmus* homograph: lexicon indicāmus [MW] · indīcāmus [MW]; Gaffiot indĭcō · indīcō
    - ⚑ *īnstaurātā* decided: ablative absolute with *hāc urbe* (*hāc urbe īnstaurātā, ejusque mūrīs refectīs*); the preview's *īnstaurāta* wrong (reader r2, 2026-11-27) (pipeline: īnstaurāta, homograph; lexicon īnstaurāta [MW] · īnstaurātā [MW]; Gaffiot īnstaurō)
@@ -200,7 +200,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    **Apply:** `Ezra.4.22` la: `\v 22 Cavete, ne istud non fiat: ne inde oriatur damnum: quod sit regibus detrimento.` → `\v 22 Cavēte, nē istud nōn fīat: nē inde oriātur damnum: quod sit rēgibus dētrīmentō.”`
 23. **Ezra 4:23** · ⚑ 9
    **Hoc** epistulæ **rēgis** **Artaxerxis** exemplar simul ac apud **Rehūmum** ratiōnum magistrum, et **Samsaim** scrībam **eōrumque** sociōs, recitātum **est**: illī celeriter Hierosolymam ad Jūdæōs **profectī** sunt, **eōsque** per potestātem atque vim impedīvērunt.
-   - ⚑ *Hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *Hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *rēgis* homograph+settled: lexicon Rēgis [MW] · regis [MW]; Gaffiot rĕgis · rēgis · rĕgō; settled rēgis 156
    - ⚑ *Artaxerxis* homograph: lexicon Artaxerxis [MW] · Artaxerxīs [M]; Gaffiot Artaxerxēs
    - ⚑ *Rehūmum* decided: Rehum (רְחוּם shureq), accusative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Rehumum* (names reader, 2026-11-27) (pipeline: Rehumum, unknown; no source)

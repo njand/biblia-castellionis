@@ -8,7 +8,7 @@ Flagged: 53 homograph+settled, 13 homograph, 7 settled, 7 decided, 1 capital.
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 9:1** · ⚑ 9
    \p Hīs **ita** perāctīs convēnēre mē prīmātēs, et ostendērunt, hominēs Isrāēlītās, sacerdōtēsque et Lēvītās, nōn **sē** **ā** cēterīs terrārum nātiōnibus abstinēre, **sed** Chananæōrum, **Hettæōrum**, **Pherezæōrum**, **Jebūsæōrum**, **Ammonītārum**, Mōabītārum, Ægyptiōrum et **Amorræōrum**, flāgitia imitārī.

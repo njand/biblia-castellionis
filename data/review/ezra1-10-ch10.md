@@ -2,13 +2,13 @@
 
 44 verses, 571 words. Each item is the whole verse as proposed: spelling by the approved rules, macrons, quotation marks and layout. **Bold** words are flagged (⚑), with their evidence; the rest are the lexicon's only marking (WordPress 2019 agreeing or silent), homographs that WordPress 2019 chose and your settled forms mark alike (decision 6, 2026-11-08), or the approved spelling rules. `layout` marks a verse whose quotation marks, `\qt` (shown in _italics_) or poetry were placed by reading it. Summary, rates and how to apply: `data/review/mark6-16-stages3-5.md`.
 
-Flagged: 94 decided, 72 homograph+settled, 27 settled, 11 unknown, 9 homograph, 4 capital, 1 punctuation.
+Flagged: 101 decided, 72 homograph+settled, 23 settled, 10 unknown, 9 homograph, 4 capital, 1 punctuation.
 
 ## Ezra 10
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 10:1** · ⚑ 7
    \p Intereā dum flēns Esdrās, et ante fānum jacēns, **ōrat**, et peccātum cōnfitētur: **convenit** ad **eum** ingēns Isrāēlītārum, **virōrum**, mulierum, puerōrum **frequentia**. Et magnum **populō** plōrātum **ēdente**,
@@ -136,14 +136,14 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    **Apply:** `Ezra.10.14` la: `\v 14 Quocirca praeficiantur toti reipublicae principes nostri, ad quos quicumque nostris in oppidis uxores duxerunt alienas, conveniant ad certa tempora, cumque iis adsint cujusque oppidi senatores et judices, donec hac tandem re ira Dei nostri a nobis avertatur.` → `\v 14 Quōcircā præficiantur tōtī reīpūblicæ prīncipēs nostrī, ad quōs quīcumque nostrīs in oppidīs uxōrēs dūxērunt aliēnās, conveniant ad certa tempora, cumque iīs adsint cujusque oppidī senātōrēs et jūdicēs, dōnec hāc tandem rē īra Deī nostrī ā nōbīs āvertātur.”`
 15. **Ezra 10:15** · ⚑ 6
-   Igitur præfectīs huic negōtiō Jonathāne **Asaēlis**, et **Jaaziā** **Thecuæ** fīliō, adjūtōribus **Mosollāmō** et **Sebethai** **Lēvītā**,
+   Igitur præfectīs huic negōtiō Jonathāne **Asaēlis**, et **Jaaziā** **Thecuæ** fīliō, adjūtōribus **Mosollāmō** et **Sabbethai** **Lēvītā**,
    - ⚑ *Asaēlis* settled: settled asaēlis 1
    - ⚑ *Jaaziā* decided: Jahzeiah (יַחְזְיָה), ablative absolute with *Jonathāne*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); replaces the preview's *Jaazia* (names reader, 2026-11-27) (pipeline: Jaaziā, settled; settled jaaziā 1)
    - ⚑ *Thecuæ* settled: settled thecuæ 3
    - ⚑ *Mosollāmō* decided: Meshullam (מְשֻׁלָּם qamets), ablative: as 2 Chronicles' *Mosollāmus* (34:12); replaces the preview's *Mosollamo* (names reader, 2026-11-27) (pipeline: Mosollamo, unknown; no source)
-   - ⚑ *Sebethai* unknown: no source
+   - ⚑ *Sabbethai* decided: Shabbethai (שַׁבְּתַי) the Levite, Neh 11:16; here, Neh 8:7 and 11:16 taken as one man: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Sabbethai, unknown; no source)
    - ⚑ *Lēvītā* decided: ablative with *Sebethai*, in apposition (*adiūtōribus Mosollamo et Sebethai Lēvītā*, the ablative absolute: the KJV *Shabbethai the Levite*); the preview's *Lēvīta* (nominative) wrong (reader r3, 2026-11-27) (pipeline: Lēvīta, homograph; lexicon Lēvīta [W] · Lēvītā [W] · levitā [W]; Gaffiot Lēvīta · Lēvītēs; settled lēvīta 8, lēvītā 4)
-   **Apply:** `Ezra.10.15` la: `\v 15 Igitur praefectis huic negotio Jonathane Asaelis, et Jaazia Thecuae filio, adjutoribus Mosollamo et Sebethai Levita,` → `\v 15 Igitur præfectīs huic negōtiō Jonathāne Asaēlis, et Jaaziā Thecuæ fīliō, adjūtōribus Mosollāmō et Sebethai Lēvītā,`
+   **Apply:** `Ezra.10.15` la: `\v 15 Igitur praefectis huic negotio Jonathane Asaelis, et Jaazia Thecuae filio, adjutoribus Mosollamo et Sabbethai Levita,` → `\v 15 Igitur præfectīs huic negōtiō Jonathāne Asaēlis, et Jaaziā Thecuæ fīliō, adjūtōribus Mosollāmō et Sabbethai Lēvītā,`
 16. **Ezra 10:16** · ⚑ 4
    pāruērunt exsulēs: dēlēctīque Esdrās sacerdōs, et hominēs suārum patriārum familiārum prīmāriī: **iīque** omnēs nōminātim appellātī, cōnsēdēre prīmō **diē** **mēnsis** decimī, ut **dē** rē quærerent,
    - ⚑ *iīque* homograph+settled: settled iīque 12
@@ -159,17 +159,17 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - spelling (approved rules): adsciverant → asciverant
    **Apply:** `Ezra.10.17` la: `\v 17 estque transactum omnium negotium, qui uxores adsciverant extraneas, intra primum diem mensis primi.` → `\v 17 estque trānsāctum omnium negōtium, quī uxōrēs ascīverant extrāneās, intrā prīmum diem mēnsis prīmī.`
 18. **Ezra 10:18** · ⚑ 8
-   \p Inventī sunt autem **dē** **genere** sacerdōtum, quī uxōrēs dūxerant externās, **nātī** **Jēsūā** **Jōsedecī** fīliō, et ejus frātribus **Maasejās**, Eliezer, **Jārībus** et **Godoliās**:
+   \p Inventī sunt autem **dē** **genere** sacerdōtum, quī uxōrēs dūxerant externās, **nātī** **Jēsūā** **Jōsedecī** fīliō, et ejus frātribus **Maaseiās**, Eliezer, **Jārībus** et **Godoliās**:
    - ⚑ **layout**: the list of those with foreign wives, 10:18–44 (208 words), one paragraph (the draft's, the KJV's ¶ and the BSB's heading); the BSB's li1 lines and its break (b m) at nearly every verse left as prose, as 8:1–14 and r1's 2:1–67; under 2 Kings' measure, so not split at 10:25 (the laity) (reader r3, 2026-11-27)
    - ⚑ *dē* homograph+settled: lexicon de [W] · dē [MW]; Gaffiot dē; settled dē 1105
    - ⚑ *genere* homograph+settled: lexicon genere [MW] · genēre [W]; Gaffiot gĕnĕr · gĕnō · gĕnŭs; settled genere 42
    - ⚑ *nātī* homograph+settled: lexicon natī [MW] · nātī [MW]; Gaffiot nāscō · nătis · nātus; settled nātī 63
    - ⚑ *Jēsūā* decided: Jeshua (יֵשׁוּעַ tsere, shureq): the stem as the settled *Jēsūs* (the same Hebrew name) and 2 Chronicles' *Jēsūa* (31:15); ablative (*cum*, *prōgnātī*, *nātī*): first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); replaces the preview's *Jesua* (names reader, 2026-11-27) (pipeline: Jesua, unknown; no source)
    - ⚑ *Jōsedecī* decided: Jozadak (יוֹצָדָק holem; Greek Ἰωσεδέκ), genitive: *Jō-* the holem and the Greek ω; Castellio's *e* where the Hebrew has qamets left unmarked (as 2 Kings' *Gihezis*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Josedeci* (names reader, 2026-11-27) (pipeline: Josedeci, unknown; no source)
-   - ⚑ *Maasejās* decided: Maaseiah (מַעֲשֵׂיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*) (as 2 Chronicles' *Maasejam*); replaces the preview's *Maasejas* (names reader, 2026-11-27) (pipeline: Maasejās, settled; settled maaseiās 1)
+   - ⚑ *Maaseiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Maaseiās, settled; settled maaseiās 1)
    - ⚑ *Jārībus* decided: Jarib (יָרִיב qamets, hireq-yod; Greek Ἰαρίβ), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jaribus* (names reader, 2026-11-27) (pipeline: Jārībus, settled; settled jārībus 1)
    - ⚑ *Godoliās* settled: settled godoliās 2
-   **Apply:** `Ezra.10.18` la: `\p \v 18 Inventi sunt autem de genere sacerdotum, qui uxores duxerant externas, nati Jesua Josedeci filio, et ejus fratribus Maasejas, Eliezer, Jaribus et Godolias:` → `\p \v 18 Inventī sunt autem dē genere sacerdōtum, quī uxōrēs dūxerant externās, nātī Jēsūā Jōsedecī fīliō, et ejus frātribus Maasejās, Eliezer, Jārībus et Godoliās:`
+   **Apply:** `Ezra.10.18` la: `\p \v 18 Inventi sunt autem de genere sacerdotum, qui uxores duxerant externas, nati Jesua Josedeci filio, et ejus fratribus Maaseias, Eliezer, Jaribus et Godolias:` → `\p \v 18 Inventī sunt autem dē genere sacerdōtum, quī uxōrēs dūxerant externās, nātī Jēsūā Jōsedecī fīliō, et ejus frātribus Maaseiās, Eliezer, Jārībus et Godoliās:`
 19. **Ezra 10:19** · ⚑ 1
    quī ad dīmittendās uxōrēs suās cōnsēnsērunt, et arietem **suī** crīminis piāculum dedērunt.
    - ⚑ *suī* homograph+settled: lexicon sui [W] · suī [MW] · sūī [M]; Gaffiot sŭī · sŭō · sūs; settled suī 201
@@ -180,32 +180,33 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Hanānis* settled: settled hanānis 3
    - ⚑ *Zabadiās* decided: Zebadiah (זְבַדְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Zabadiās* (19:11); replaces the preview's *Zabadias* (names reader, 2026-11-27) (pipeline: Zabadiās, settled; settled zabadiās 3)
    **Apply:** `Ezra.10.20` la: `\v 20 Ab Emmere orti Hananis et Zabadias.` → `\v 20 Ab Emmēre ortī Hanānis et Zabadiās.`
-21. **Ezra 10:21** · ⚑ 5
-   Ab **Hārimō** **Maasejās**, **Ēlīās**, Semejās, **Jehīēl** et **Ozīās**.
+21. **Ezra 10:21** · ⚑ 6
+   Ab **Hārimō** **Maaseiās**, **Ēlīās**, **Semeiās**, **Jehīēl** et **Ozīās**.
    - ⚑ *Hārimō* decided: Harim (חָרִם qamets; hireq), after *ab*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Harimo* (names reader, 2026-11-27) (pipeline: Hārimō, settled; settled hārimō 1)
-   - ⚑ *Maasejās* decided: Maaseiah (מַעֲשֵׂיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*) (as 2 Chronicles' *Maasejam*); replaces the preview's *Maasejas* (names reader, 2026-11-27) (pipeline: Maasejās, settled; settled maaseiās 1)
+   - ⚑ *Maaseiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Maaseiās, settled; settled maaseiās 1)
    - ⚑ *Ēlīās* homograph+settled: lexicon Eliās [M] · Ēlias [M] · Ēliās [W] · ēlīās [M]; Gaffiot Ēlĭăs · Ēlīās · Ēlīa; settled ēlīās 41
+   - ⚑ *Semeiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Semeiās, lexicon; lexicon Semeïās [W] · semejās [M]; settled semeiās 3)
    - ⚑ *Jehīēl* decided: Jeiel / Jehiel (יְעִיאֵל, יְחִיאֵל hireq-yod, tsere): as 2 Chronicles' *Jehīēl* (31:13, 35:8); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jehiel* (names reader, 2026-11-27) (pipeline: Jehīēl, settled; settled jehīēl 4)
    - ⚑ *Ozīās* settled: settled ozīās 3
-   **Apply:** `Ezra.10.21` la: `\v 21 Ab Harimo Maasejas, Elias, Semejas, Jehiel et Ozias.` → `\v 21 Ab Hārimō Maasejās, Ēlīās, Semejās, Jehīēl et Ozīās.`
+   **Apply:** `Ezra.10.21` la: `\v 21 Ab Harimo Maaseias, Elias, Semeias, Jehiel et Ozias.` → `\v 21 Ab Hārimō Maaseiās, Ēlīās, Semeiās, Jehīēl et Ozīās.`
 22. **Ezra 10:22** · ⚑ 6
-   **Ā** **Phashūre** **Eliōnais**, **Maasejās**, Ismaēl, Nathanaēl, **Jōzābādus** et **Elasa**.
+   **Ā** **Phasūre** **Eliōnais**, **Maaseiās**, Ismaēl, Nathanaēl, **Jōzābādus** et **Elasa**.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Phashūre* decided: Pashhur (פַשְׁחוּר shureq; Greek Φασσούρ), ablative after *ā*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Phashure* (names reader, 2026-11-27) (pipeline: Phashure, unknown; no source)
+   - ⚑ *Phasūre* decided: as 2:38: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Phasure, unknown; no source)
    - ⚑ *Eliōnais* decided: *Elionais* kept as printed (another man than 8:4's and 10:27's *Eliōēnais*: decision 88 keeps the letters of different men of one name; ezra1-10-edition.md point 6) (Nathan, 2026-11-28, "None, go ahead") (pipeline: Elionais, unknown; no source)
-   - ⚑ *Maasejās* decided: Maaseiah (מַעֲשֵׂיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*) (as 2 Chronicles' *Maasejam*); replaces the preview's *Maasejas* (names reader, 2026-11-27) (pipeline: Maasejās, settled; settled maaseiās 1)
+   - ⚑ *Maaseiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Maaseiās, settled; settled maaseiās 1)
    - ⚑ *Jōzābādus* decided: Jozabad (יוֹזָבָד; Greek Ἰωζαβάδ): the settled *Jōzābādō* (2 Kgs 12:20), as 2 Chronicles' *Jōzābādus*; replaces the preview's *Jozabadus* (names reader, 2026-11-27) (pipeline: Jōzābādus, settled; settled jōzābādus 2)
    - ⚑ *Elasa* unknown: Gaffiot Elăsa
-   **Apply:** `Ezra.10.22` la: `\v 22 A Phashure Elionais, Maasejas, Ismael, Nathanael, Jozabadus et Elasa.` → `\v 22 Ā Phashūre Eliōnais, Maasejās, Ismaēl, Nathanaēl, Jōzābādus et Elasa.`
+   **Apply:** `Ezra.10.22` la: `\v 22 A Phasure Elionais, Maaseias, Ismael, Nathanael, Jozabadus et Elasa.` → `\v 22 Ā Phasūre Eliōnais, Maaseiās, Ismaēl, Nathanaēl, Jōzābādus et Elasa.`
 23. **Ezra 10:23** · ⚑ 6
-   Ex **Lēvītīs** **Jōzābādus**, **Semeis**, **Cēlajās**, quī et **Calīta**, **Phatajās**, Jūdās et Eliezer.
+   Ex **Lēvītīs** **Jōzābādus**, **Semeis**, **Cēlaiās**, quī et **Celīta**, **Phathahiās**, Jūdās et Eliezer.
    - ⚑ *Lēvītīs* homograph+settled: lexicon Lēvītis [M] · Lēvītīs [MW]; Gaffiot Lēvītis · Lēvītēs; settled lēvītīs 44
    - ⚑ *Jōzābādus* decided: Jozabad (יוֹזָבָד; Greek Ἰωζαβάδ): the settled *Jōzābādō* (2 Kgs 12:20), as 2 Chronicles' *Jōzābādus*; replaces the preview's *Jozabadus* (names reader, 2026-11-27) (pipeline: Jōzābādus, settled; settled jōzābādus 2)
    - ⚑ *Semeis* settled: settled semeis 14
-   - ⚑ *Cēlajās* decided: Kelaiah (קֵלָיָה tsere); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Celajas* (names reader, 2026-11-27) (pipeline: Celajas, unknown; no source)
-   - ⚑ *Calīta* decided: Kelita (קְלִיטָא hireq-yod), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Calita* (names reader, 2026-11-27) (pipeline: Calita, unknown; no source)
-   - ⚑ *Phatajās* decided: Pethahiah (פְּתַחְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Phatajas* (names reader, 2026-11-27) (pipeline: Phatajas, unknown; no source)
-   **Apply:** `Ezra.10.23` la: `\v 23 Ex Levitis Jozabadus, Semeis, Celajas, qui et Calita, Phatajas, Judas et Eliezer.` → `\v 23 Ex Lēvītīs Jōzābādus, Semeis, Cēlajās, quī et Calīta, Phatajās, Jūdās et Eliezer.`
+   - ⚑ *Cēlaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Celaias, unknown; no source)
+   - ⚑ *Celīta* decided: Kelita (קְלִיטָא) the Levite, Neh 8:7, 10:10: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Celita, unknown; no source)
+   - ⚑ *Phathahiās* decided: Pethahiah (פְּתַחְיָה) the Levite, Neh 9:5: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Phathahias, unknown; no source)
+   **Apply:** `Ezra.10.23` la: `\v 23 Ex Levitis Jozabadus, Semeis, Celaias, qui et Celita, Phathahias, Judas et Eliezer.` → `\v 23 Ex Lēvītīs Jōzābādus, Semeis, Cēlaiās, quī et Celīta, Phathahiās, Jūdās et Eliezer.`
 24. **Ezra 10:24** · ⚑ 4
    Ex cantōribus **Eliāsībus**. Ex jānitōribus **Sellumus**, **Telemus** et **Ūris**.
    - ⚑ *Eliāsībus* decided: Eliashib (אֶלְיָשִׁיב qamets, hireq-yod), nominative: *Eliā-* as the settled *Eliāsāphus* (Num 1:14); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Eliasibus* (names reader, 2026-11-27) (pipeline: Eliāsībus, settled; settled eliāsībus 1)
@@ -214,7 +215,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Ūris* homograph+settled: lexicon ūris [MW] · ūrīs [W]; Gaffiot ūrō · ūrus; settled ūris 5
    **Apply:** `Ezra.10.24` la: `\v 24 Ex cantoribus Eliasibus. Ex janitoribus Sellumus, Telemus et Uris.` → `\v 24 Ex cantōribus Eliāsībus. Ex jānitōribus Sellumus, Telemus et Ūris.`
 25. **Ezra 10:25** · ⚑ 10
-   Ex **Isrāēlītīs** **ā** **Pharōsō** ortī **Ramiās**, **Jeziās**, **Malciās**, **Mijāmin**, **Eleāzarus**, **Melchiās** et **Banajās**.
+   Ex **Isrāēlītīs** **ā** **Pharōsō** ortī **Ramiās**, **Jeziās**, **Malciās**, **Mijāmin**, **Eleāzarus**, **Melchiās** et **Banaiās**.
    - ⚑ *Isrāēlītīs* homograph+settled: lexicon Isrāēlītis [M] · Isrāēlītīs [MW]; Gaffiot Isrāēlītis · Isrāēlītæ; settled isrāēlītīs 340
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *Pharōsō* decided: Parosh (פַרְעֹשׁ holem), ablative after *ā*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); the ending: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Pharoso* (names reader, 2026-11-27) (pipeline: Pharoso, unknown; no source)
@@ -224,19 +225,19 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Mijāmin* decided: Mijamin (מִיָּמִן qamets), as 2 Chronicles' *Miniāmin* (31:15); the *i* before the *j* unmarked; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Mijamin* (names reader, 2026-11-27) (pipeline: Mijamin, unknown; no source)
    - ⚑ *Eleāzarus* settled: lexicon Eleazarus [W]; settled eleāzarus 26
    - ⚑ *Melchiās* decided: Malchijah (מַלְכִּיָּה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); replaces the preview's *Melchias* (names reader, 2026-11-27) (pipeline: Melchias, unknown; no source)
-   - ⚑ *Banajās* settled: settled banaiās 20
-   **Apply:** `Ezra.10.25` la: `\v 25 Ex Israelitis a Pharoso orti Ramias, Jezias, Malcias, Mijamin, Eleazarus, Melchias et Banajas.` → `\v 25 Ex Isrāēlītīs ā Pharōsō ortī Ramiās, Jeziās, Malciās, Mijāmin, Eleāzarus, Melchiās et Banajās.`
+   - ⚑ *Banaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Banaiās, settled; settled banaiās 20)
+   **Apply:** `Ezra.10.25` la: `\v 25 Ex Israelitis a Pharoso orti Ramias, Jezias, Malcias, Mijamin, Eleazarus, Melchias et Banaias.` → `\v 25 Ex Isrāēlītīs ā Pharōsō ortī Ramiās, Jeziās, Malciās, Mijāmin, Eleāzarus, Melchiās et Banaiās.`
 26. **Ezra 10:26** · ⚑ 6
-   Ab **Elamō** **Mattaniās**, **Zacharīās**, **Jehīēl**, Abdis, **Jeremōthus** et **Ēlīās**.
+   Ab **Elamō** **Mattaniās**, **Zacharīās**, **Jehīēl**, Abdis, **Jerēmōthus** et **Ēlīās**.
    - ⚑ *Elamō* decided: Elam (עֵילָם), ablative (*ab*, *ex*, *prōgnātus*): the stem unmarked as the settled *Elamus* (Gen 10:22), the ending second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Elamo* (names reader, 2026-11-27) (pipeline: Elamo, unknown; no source)
    - ⚑ *Mattaniās* decided: Mattaniah (מַתַּנְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Mathaniās* (29:13); replaces the preview's *Mattanias* (names reader, 2026-11-27) (pipeline: Mattanias, unknown; no source)
    - ⚑ *Zacharīās* homograph+settled: lexicon Zachariās [W] · Zacharīās [M]; Gaffiot Zachărīās; settled zacharīās 14
    - ⚑ *Jehīēl* decided: Jeiel / Jehiel (יְעִיאֵל, יְחִיאֵל hireq-yod, tsere): as 2 Chronicles' *Jehīēl* (31:13, 35:8); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jehiel* (names reader, 2026-11-27) (pipeline: Jehīēl, settled; settled jehīēl 4)
-   - ⚑ *Jeremōthus* decided: Jeremoth (יְרֵמוֹת holem; Greek Ἰαριμώθ): as 2 Chronicles' *Jeremōthus* (31:13); Castellio's *e* where the Hebrew has tsere left unmarked there, kept; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jeremothus* (names reader, 2026-11-27) (pipeline: Jerēmōthus, settled; settled jerēmōthus 5)
+   - ⚑ *Jerēmōthus* decided: Jeremoth (יְרֵמוֹת tsere), the settled *Jerēmōthus* (1 Chr 7:8, 8:14, 23:23): marks only; `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Jerēmōthus, settled; settled jerēmōthus 5)
    - ⚑ *Ēlīās* homograph+settled: lexicon Eliās [M] · Ēlias [M] · Ēliās [W] · ēlīās [M]; Gaffiot Ēlĭăs · Ēlīās · Ēlīa; settled ēlīās 41
-   **Apply:** `Ezra.10.26` la: `\v 26 Ab Elamo Mattanias, Zacharias, Jehiel, Abdis, Jeremothus et Elias.` → `\v 26 Ab Elamō Mattaniās, Zacharīās, Jehīēl, Abdis, Jeremōthus et Ēlīās.`
+   **Apply:** `Ezra.10.26` la: `\v 26 Ab Elamo Mattanias, Zacharias, Jehiel, Abdis, Jeremothus et Elias.` → `\v 26 Ab Elamō Mattaniās, Zacharīās, Jehīēl, Abdis, Jerēmōthus et Ēlīās.`
 27. **Ezra 10:27** · ⚑ 9
-   **Ā** **Zattū** **Eliōēnais**, **Eliāsībus**, **Mattaniās**, **Jeremōthus**, **Zābādus** et **Azīza**.
+   **Ā** **Zattū** **Eliōēnais**, **Eliāsībus**, **Mattaniās**, **Jerēmōthus**, **Zābādus** et **Azīza**.
    - ⚑ **layout**: 1738's comma at the verse end a full stop: 10:28 begins another family (Bebai, Castellio's *Benai*), as every other family in the list begins a sentence (10:20–26, 10:29–31, 10:33, 10:34, 10:43); 1573 prints the comma but *28 A Benai* with a capital (its OCR at MDZ); the commas within a family (10:31, 10:34–41) kept; Claude may prefer 1738's comma (reader r3, 2026-11-27)
    - ⚑ punctuation: *Aziza,* → *Aziza.*
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
@@ -244,10 +245,10 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Eliōēnais* decided: Elioenai (אֶלְיְהוֹעֵינַי, אֶלְיוֹעֵנַי holem, tsere; Greek Ἐλιωναΐ): the *o* and *e* apart, as the settled *Jōēl*, *Dōēgus*, *Arōēr*; the preview's ligature *œ* joined them; the *ai* unmarked; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Eliœnais* (names reader, 2026-11-27) (pipeline: Eliōēnais, settled; settled eliōēnais 5, elioēnais 1)
    - ⚑ *Eliāsībus* decided: Eliashib (אֶלְיָשִׁיב qamets, hireq-yod), nominative: *Eliā-* as the settled *Eliāsāphus* (Num 1:14); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Eliasibus* (names reader, 2026-11-27) (pipeline: Eliāsībus, settled; settled eliāsībus 1)
    - ⚑ *Mattaniās* decided: Mattaniah (מַתַּנְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Mathaniās* (29:13); replaces the preview's *Mattanias* (names reader, 2026-11-27) (pipeline: Mattanias, unknown; no source)
-   - ⚑ *Jeremōthus* decided: Jeremoth (יְרֵמוֹת holem; Greek Ἰαριμώθ): as 2 Chronicles' *Jeremōthus* (31:13); Castellio's *e* where the Hebrew has tsere left unmarked there, kept; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jeremothus* (names reader, 2026-11-27) (pipeline: Jerēmōthus, settled; settled jerēmōthus 5)
+   - ⚑ *Jerēmōthus* decided: as 10:26: marks only; `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Jerēmōthus, settled; settled jerēmōthus 5)
    - ⚑ *Zābādus* decided: Zabad (זָבָד qamets, qamets; Greek Ζαβάδ): as 2 Chronicles' *Zābādus* (24:26), *-zābād-* as the settled *Jōzābādō*; replaces the preview's *Zabadus* (names reader, 2026-11-27) (pipeline: Zābādus, settled; settled zābādus 3)
    - ⚑ *Azīza* decided: Aziza (עֲזִיזָא hireq-yod), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Aziza* (names reader, 2026-11-27) (pipeline: Aziza, unknown; no source)
-   **Apply:** `Ezra.10.27` la: `\v 27 A Zattu Elioenais, Eliasibus, Mattanias, Jeremothus, Zabadus et Aziza,` → `\v 27 Ā Zattū Eliōēnais, Eliāsībus, Mattaniās, Jeremōthus, Zābādus et Azīza.`
+   **Apply:** `Ezra.10.27` la: `\v 27 A Zattu Elioenais, Eliasibus, Mattanias, Jeremothus, Zabadus et Aziza,` → `\v 27 Ā Zattū Eliōēnais, Eliāsībus, Mattaniās, Jerēmōthus, Zābādus et Azīza.`
 28. **Ezra 10:28** · ⚑ 6
    **Ā** **Bēbai** Jōhannēs, **Hananīās**, **Zabbais** et **Athlais**.
    - ⚑ **layout**: capital at the sentence start (1738 *a Benai*, 1573 *A Benai*), after 10:27's full stop (that row); *Benai* as printed, for Bebai (the Hebrew בֵּבָי, 2:11 and 8:11 *Bebai*): 1573 also prints *Benai*, so Castellio's form, kept (reader r3, 2026-11-27)
@@ -260,36 +261,37 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - spelling (approved rules): Joannes → Johannes
    **Apply:** `Ezra.10.28` la: `\v 28 a Bebai Joannes, Hananias, Zabbais et Athlais.` → `\v 28 Ā Bēbai Jōhannēs, Hananīās, Zabbais et Athlais.`
 29. **Ezra 10:29** · ⚑ 8
-   **Ā** **Bānī** **Mosollāmus**, **Mallūchus**, **Adajās**, **Jāsūbus**, **Saāl** et **Rāmōthus**.
+   **Ā** **Bānī** **Mosollāmus**, **Mallūchus**, **Adaiās**, **Jāsūbus**, **Saāl** et **Rāmōthus**.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *Bānī* decided: Bani (בָנִי qamets, hireq-yod), after *ā*: the settled *Bānis* (2 Sam 23:36, the same Hebrew name) and this book's *Bānis* (10:38); replaces the preview's *Banī* (names reader, 2026-11-27) (pipeline: Banī, lexicon; lexicon banī [W])
    - ⚑ *Mosollāmus* decided: Meshullam (מְשֻׁלָּם qamets): as 2 Chronicles' *Mosollāmus* (34:12); replaces the preview's *Mosollamus* (names reader, 2026-11-27) (pipeline: Mosollāmus, settled; settled mosollāmus 3)
    - ⚑ *Mallūchus* decided: Malluch (מַלּוּךְ shureq; Greek Μαλούχ); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Malluchus* (names reader, 2026-11-27) (pipeline: Malluchus, unknown; no source)
-   - ⚑ *Adajās* decided: Adaiah (עֲדָיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Adajas* (names reader, 2026-11-27) (pipeline: Adajās, settled; settled adaiās 2)
+   - ⚑ *Adaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Adaiās, settled; settled adaiās 2)
    - ⚑ *Jāsūbus* decided: Jashub (יָשׁוּב qamets, shureq; Greek Ἰασούβ): the settled *Jāsūbō*, *Jāsūbīna* (Num 26:24, the same Hebrew name); replaces the preview's *Jasubus* (names reader, 2026-11-27) (pipeline: Jāsūbus, settled; settled jāsūbus 1)
    - ⚑ *Saāl* decided: Sheal (Qere שְׁאָל qamets; the first *a* the sheva), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Saal* (names reader, 2026-11-27) (pipeline: Saal, unknown; no source)
    - ⚑ *Rāmōthus* decided: Ramoth (Qere רָמוֹת qamets, holem; Greek Ῥημώθ), nominative: as the settled *Rāmōtha* (the same Hebrew word); replaces the preview's *Ramothus* (names reader, 2026-11-27) (pipeline: Ramothus, unknown; no source)
-   **Apply:** `Ezra.10.29` la: `\v 29 A Bani Mosollamus, Malluchus, Adajas, Jasubus, Saal et Ramothus.` → `\v 29 Ā Bānī Mosollāmus, Mallūchus, Adajās, Jāsūbus, Saāl et Rāmōthus.`
+   **Apply:** `Ezra.10.29` la: `\v 29 A Bani Mosollamus, Malluchus, Adaias, Jasubus, Saal et Ramothus.` → `\v 29 Ā Bānī Mosollāmus, Mallūchus, Adaiās, Jāsūbus, Saāl et Rāmōthus.`
 30. **Ezra 10:30** · ⚑ 10
-   **Ā** **Phahathmōabō** **Adna**, **Chalāl**, **Banajās**, **Maasejās**, **Mattaniās**, **Basaleēl**, **Bennūis** et **Manasses**.
+   **Ā** **Phahathmōabō** **Adna**, **Chalāl**, **Banaiās**, **Maaseiās**, **Mattaniās**, **Basaleēl**, **Bennūis** et **Manasses**.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *Phahathmōabō* decided: Pahath-moab: *Mōab-* as the settled *Mōabum*, *Mōabītæ*; after *ā*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Phahathmoabo* (names reader, 2026-11-27) (pipeline: Phahathmoabo, unknown; no source)
    - ⚑ *Adna* decided: Adna (עַדְנָא), nominative, the first of the men listed after *Ā Phahathmoabo* (*Adna, Chalal, Banajas …*), as every name after the family's ablative in 10:20–43; the preview's *Adnā* (ablative) wrong; the stem left unmarked as the preview (the names reader may mark it) (reader r3, 2026-11-27) (pipeline: Adna, settled; lexicon adnā [W]; Gaffiot adnō; settled adna 1)
    - ⚑ *Chalāl* decided: Chelal (כְלָל qamets), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Chalal* (names reader, 2026-11-27) (pipeline: Chalal, unknown; no source)
-   - ⚑ *Banajās* settled: settled banaiās 20
-   - ⚑ *Maasejās* decided: Maaseiah (מַעֲשֵׂיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*) (as 2 Chronicles' *Maasejam*); replaces the preview's *Maasejas* (names reader, 2026-11-27) (pipeline: Maasejās, settled; settled maaseiās 1)
+   - ⚑ *Banaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Banaiās, settled; settled banaiās 20)
+   - ⚑ *Maaseiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Maaseiās, settled; settled maaseiās 1)
    - ⚑ *Mattaniās* decided: Mattaniah (מַתַּנְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Mathaniās* (29:13); replaces the preview's *Mattanias* (names reader, 2026-11-27) (pipeline: Mattanias, unknown; no source)
    - ⚑ *Basaleēl* decided: Bezalel (בְצַלְאֵל tsere; Greek Βεσελεήλ): the final *ē* as the settled *Beselēl* (Exod 31:2); Castellio's spelling here kept; replaces the preview's *Basaleel* (names reader, 2026-11-27) (pipeline: Basaleel, unknown; no source)
    - ⚑ *Bennūis* decided: Binnui (בִּנּוּי shureq), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23) (8:33's genitive *Bennois*, with Castellio's *o*, unmarked); replaces the preview's *Bennuis* (names reader, 2026-11-27) (pipeline: Bennuis, unknown; no source)
    - ⚑ *Manasses* homograph+settled: lexicon Manasses [W] · Manassēs [W] · mānāssēs [MW]; Gaffiot mānō; settled manasses 12
-   **Apply:** `Ezra.10.30` la: `\v 30 A Phahathmoabo Adna, Chalal, Banajas, Maasejas, Mattanias, Basaleel, Bennuis et Manasses.` → `\v 30 Ā Phahathmōabō Adna, Chalāl, Banajās, Maasejās, Mattaniās, Basaleēl, Bennūis et Manasses.`
-31. **Ezra 10:31** · ⚑ 4
-   Ab **Hārimō** Eliezer, **Issiās**, **Melchiās**, Semejās, **Simeōn**,
+   **Apply:** `Ezra.10.30` la: `\v 30 A Phahathmoabo Adna, Chalal, Banaias, Maaseias, Mattanias, Basaleel, Bennuis et Manasses.` → `\v 30 Ā Phahathmōabō Adna, Chalāl, Banaiās, Maaseiās, Mattaniās, Basaleēl, Bennūis et Manasses.`
+31. **Ezra 10:31** · ⚑ 5
+   Ab **Hārimō** Eliezer, **Issiās**, **Melchiās**, **Semeiās**, **Simeōn**,
    - ⚑ *Hārimō* decided: Harim (חָרִם qamets; hireq), after *ab*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Harimo* (names reader, 2026-11-27) (pipeline: Hārimō, settled; settled hārimō 1)
    - ⚑ *Issiās* decided: Isshijah (יִשִּׁיָּה: hireq before the doubled yod, short); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); replaces the preview's *Issias* (names reader, 2026-11-27) (pipeline: Issias, unknown; no source)
    - ⚑ *Melchiās* decided: Malchijah (מַלְכִּיָּה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); replaces the preview's *Melchias* (names reader, 2026-11-27) (pipeline: Melchias, unknown; no source)
+   - ⚑ *Semeiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Semeiās, lexicon; lexicon Semeïās [W] · semejās [M]; settled semeiās 3)
    - ⚑ *Simeōn* homograph+settled: lexicon Simeon [W] · Simeōn [W]; Gaffiot Sĭmĕōn; settled simeōn 8
-   **Apply:** `Ezra.10.31` la: `\v 31 Ab Harimo Eliezer, Issias, Melchias, Semejas, Simeon,` → `\v 31 Ab Hārimō Eliezer, Issiās, Melchiās, Semejās, Simeōn,`
+   **Apply:** `Ezra.10.31` la: `\v 31 Ab Harimo Eliezer, Issias, Melchias, Semeias, Simeon,` → `\v 31 Ab Hārimō Eliezer, Issiās, Melchiās, Semeiās, Simeōn,`
 32. **Ezra 10:32** · ⚑ 3
    **Benjāmīn**, **Mallūchus** et **Samariās**.
    - ⚑ *Benjāmīn* settled: lexicon Beniamin [MW]; Gaffiot Benjamin · Sălŏmōn; settled benjāmīn 9
@@ -297,8 +299,8 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Samariās* decided: Shemariah (שְׁמַרְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the stem unmarked (not the city's *Samarīa*), as 2 Chronicles' *Samariam* (11:19); replaces the preview's *Samarias* (names reader, 2026-11-27) (pipeline: Samariās, settled; settled samariās 1)
    **Apply:** `Ezra.10.32` la: `\v 32 Benjamin, Malluchus et Samarias.` → `\v 32 Benjāmīn, Mallūchus et Samariās.`
 33. **Ezra 10:33** · ⚑ 8
-   Ab **Hāsomō** **Mattaniās**, **Mattatta**, **Zābādus**, **Elīpheletus**, **Jerēmais**, **Manasses** et **Semeis**.
-   - ⚑ *Hāsomō* decided: Hashum (חָשֻׁם qamets; Castellio's *o* for the qibbuts), after *ab*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Hasomo* (names reader, 2026-11-27) (pipeline: Hasomo, unknown; no source)
+   Ab **Hāsumō** **Mattaniās**, **Mattatta**, **Zābādus**, **Elīpheletus**, **Jerēmais**, **Manasses** et **Semeis**.
+   - ⚑ *Hāsumō* decided: Hashum (חָשֻׁם), 2:19, Neh 7:22, 8:4, 10:18: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Hasumo, unknown; no source)
    - ⚑ *Mattaniās* decided: Mattaniah (מַתַּנְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Mathaniās* (29:13); replaces the preview's *Mattanias* (names reader, 2026-11-27) (pipeline: Mattanias, unknown; no source)
    - ⚑ *Mattatta* unknown: no source
    - ⚑ *Zābādus* decided: Zabad (זָבָד qamets, qamets; Greek Ζαβάδ): as 2 Chronicles' *Zābādus* (24:26), *-zābād-* as the settled *Jōzābādō*; replaces the preview's *Zabadus* (names reader, 2026-11-27) (pipeline: Zābādus, settled; settled zābādus 3)
@@ -306,7 +308,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Jerēmais* decided: Jeremai (יְרֵמַי tsere; the *ai* unmarked); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jeremais* (names reader, 2026-11-27) (pipeline: Jeremais, unknown; no source)
    - ⚑ *Manasses* homograph+settled: lexicon Manasses [W] · Manassēs [W] · mānāssēs [MW]; Gaffiot mānō; settled manasses 12
    - ⚑ *Semeis* settled: settled semeis 14
-   **Apply:** `Ezra.10.33` la: `\v 33 Ab Hasomo Mattanias, Mattatta, Zabadus, Elipheletus, Jeremais, Manasses et Semeis.` → `\v 33 Ab Hāsomō Mattaniās, Mattatta, Zābādus, Elīpheletus, Jerēmais, Manasses et Semeis.`
+   **Apply:** `Ezra.10.33` la: `\v 33 Ab Hasumo Mattanias, Mattatta, Zabadus, Elipheletus, Jeremais, Manasses et Semeis.` → `\v 33 Ab Hāsumō Mattaniās, Mattatta, Zābādus, Elīpheletus, Jerēmais, Manasses et Semeis.`
 34. **Ezra 10:34** · ⚑ 5
    **Ā** **Bānī** **Maadais**, **Amrāmus**, **Ūēl**,
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
@@ -316,11 +318,11 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Ūēl* decided: Uel (אוּאֵל shureq, tsere; Greek Οὐήλ): the name, which the preview took for the word *vel* (the draft's *Uel* after draft fix §3.3); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Vel* (names reader, 2026-11-27) (pipeline: Uel, lexicon; lexicon vel [MW]; Gaffiot vĕl; settled vel 214)
    **Apply:** `Ezra.10.34` la: `\v 34 A Bani Maadais, Amramus, Uel,` → `\v 34 Ā Bānī Maadais, Amrāmus, Ūēl,`
 35. **Ezra 10:35** · ⚑ 3
-   **Banajās**, **Bēdiās** et **Celūus**,
-   - ⚑ *Banajās* settled: settled banaiās 20
+   **Banaiās**, **Bēdiās** et **Celūus**,
+   - ⚑ *Banaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Banaiās, settled; settled banaiās 20)
    - ⚑ *Bēdiās* decided: Bedeiah (בֵדְיָה tsere); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Bedias* (names reader, 2026-11-27) (pipeline: Bedias, unknown; no source)
    - ⚑ *Celūus* decided: Cheluhi (Qere כְּלוּהוּ shureq), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Celuus* (names reader, 2026-11-27) (pipeline: Celuus, unknown; no source)
-   **Apply:** `Ezra.10.35` la: `\v 35 Banajas, Bedias et Celuus,` → `\v 35 Banajās, Bēdiās et Celūus,`
+   **Apply:** `Ezra.10.35` la: `\v 35 Banaias, Bedias et Celuus,` → `\v 35 Banaiās, Bēdiās et Celūus,`
 36. **Ezra 10:36** · ⚑ 3
    **Vaniās**, **Merēmōtus**, **Eliāsībus**,
    - ⚑ *Vaniās* decided: Vaniah (וַנְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); replaces the preview's *Vanias* (names reader, 2026-11-27) (pipeline: Vanias, unknown; no source)
@@ -340,10 +342,10 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Semeis* settled: settled semeis 14
    **Apply:** `Ezra.10.38` la: `\v 38 Banis, Bennuis, Semeis,` → `\v 38 Bānis, Bennūis, Semeis,`
 39. **Ezra 10:39** · ⚑ 2
-   **Selemiās**, Nāthan, **Adajās**,
+   **Selemiās**, Nāthan, **Adaiās**,
    - ⚑ *Selemiās* decided: Shelemiah (שֶׁלֶמְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); replaces the preview's *Selemias* (names reader, 2026-11-27) (pipeline: Selemias, unknown; no source)
-   - ⚑ *Adajās* decided: Adaiah (עֲדָיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Adajas* (names reader, 2026-11-27) (pipeline: Adajās, settled; settled adaiās 2)
-   **Apply:** `Ezra.10.39` la: `\v 39 Selemias, Nathan, Adajas,` → `\v 39 Selemiās, Nāthan, Adajās,`
+   - ⚑ *Adaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Adaiās, settled; settled adaiās 2)
+   **Apply:** `Ezra.10.39` la: `\v 39 Selemias, Nathan, Adaias,` → `\v 39 Selemiās, Nāthan, Adaiās,`
 40. **Ezra 10:40** · ⚑ 3
    **Machnadebais**, **Sāsais**, **Sarāis**,
    - ⚑ *Machnadebais* unknown: no source
@@ -362,16 +364,16 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Amariās* decided: Amariah (אֲמַרְיָה); nominative in *-ās* (1 Kings call 2: the unsettled names in *-ias* take *-ās*; as 2 Chronicles' rows); as 2 Chronicles' *Amariās* (19:11); replaces the preview's *Amarias* (names reader, 2026-11-27) (pipeline: Amariās, settled; settled amariās 5)
    **Apply:** `Ezra.10.42` la: `\v 42 Sellumus, Amarias et Josephus.` → `\v 42 Sellumus, Amariās et Jōsēphus.`
 43. **Ezra 10:43** · ⚑ 8
-   **Ā** **Nebōne** **Jejēl**, Mathathiās, **Zābādus**, **Zebīna**, **Jaddaus**, **Jōēl** et **Banajās**.
+   **Ā** **Nebōne** **Jeīēl**, Mathathiās, **Zābādus**, **Zebīna**, **Jaddaus**, **Jōēl** et **Banaiās**.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *Nebōne* decided: Nebo (נְבוֹ sheva, holem; Greek Ναβού), ablative after *ā*: the preview's *Nēbōne* has a long *e* no source gives (Gaffiot *Nebō*, unmarked *e*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Nēbōne* (names reader, 2026-11-27) (pipeline: Nēbōne, lexicon; no source)
-   - ⚑ *Jejēl* decided: Jeiel (יְעִיאֵל tsere; Castellio's *j* for the hireq-yod, unmarked): as 2 Chronicles' *Jejēl* (35:9); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jejel* (names reader, 2026-11-27) (pipeline: Jejēl, settled; settled jeīēl 4)
+   - ⚑ *Jeīēl* decided: as 2 Chr 35:9: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Jeīēl, settled; settled jeīēl 4)
    - ⚑ *Zābādus* decided: Zabad (זָבָד qamets, qamets; Greek Ζαβάδ): as 2 Chronicles' *Zābādus* (24:26), *-zābād-* as the settled *Jōzābādō*; replaces the preview's *Zabadus* (names reader, 2026-11-27) (pipeline: Zābādus, settled; settled zābādus 3)
    - ⚑ *Zebīna* decided: Zebina (זְבִינָא hireq-yod), nominative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Zebina* (names reader, 2026-11-27) (pipeline: Zebina, unknown; no source)
    - ⚑ *Jaddaus* unknown: no source
    - ⚑ *Jōēl* settled: Gaffiot Joēl; settled jōēl 7
-   - ⚑ *Banajās* settled: settled banaiās 20
-   **Apply:** `Ezra.10.43` la: `\v 43 A Nebone Jejel, Mathathias, Zabadus, Zebina, Jaddaus, Joel et Banajas.` → `\v 43 Ā Nebōne Jejēl, Mathathiās, Zābādus, Zebīna, Jaddaus, Jōēl et Banajās.`
+   - ⚑ *Banaiās* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Banaiās, settled; settled banaiās 20)
+   **Apply:** `Ezra.10.43` la: `\v 43 A Nebone Jeiel, Mathathias, Zabadus, Zebina, Jaddaus, Joel et Banaias.` → `\v 43 Ā Nebōne Jeīēl, Mathathiās, Zābādus, Zebīna, Jaddaus, Jōēl et Banaiās.`
 44. **Ezra 10:44**
    Hī omnēs dūxerant uxōrēs extrāneās, quārum nōnnūllæ līberōs genuerant.
    **Apply:** `Ezra.10.44` la: `\v 44 Hi omnes duxerant uxores extraneas, quarum nonnullae liberos genuerant.` → `\v 44 Hī omnēs dūxerant uxōrēs extrāneās, quārum nōnnūllæ līberōs genuerant.`

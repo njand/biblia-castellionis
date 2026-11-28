@@ -1,10 +1,11 @@
 \id 2CH Biblia Sacra ex Sebastiani Castellionis interpretatione
 \usfm 3.0
 \ide UTF-8
-\h Paralipomenon liber 2
-\toc1 Paralipomenon liber 2
-\toc2 Paralipomenon liber 2
-\mt1 Paralipomenon liber 2
+\h Paralīpomenōn II
+\toc1 Paralīpomenōn Liber Posterior
+\toc2 Paralīpomenōn II
+\mt1 Paralīpomenōn
+\mt2 Liber Posterior
 
 \c 1
 \p
@@ -44,7 +45,7 @@
 \v 11 Ad hæc Hīrāmus Tyriōrum rēx Solomōnī, missīs ad eum litterīs, respondit in hunc modum: “Propter amōrem, quō suōs prōsequitur Jōva, tē iīs rēgem cōnstituit.”
 \v 12 “Grātiās,” inquit, “agō Jōvæ Isrāēlītārum Deō, cælōrum terrārumque conditōrī, quī Dāvīdī rēgī fīlium dederit sapientem, et prūdentiā atque industriā præditum, quī et Jōvæ templum, et sibi rēgiam cōnstruat.
 \v 13 Itaque tibi virum mittō perītum et sōlertem, Hīrāmum Ābīum,
-\v 14 Daniā mātre nātum, patre Tyriō, hominem ēlabōrandī aurī, argentī, æris, ferrī, lapidum, lignōrum, purpuræ, hyacinthī, byssī et coccī perītum: nec nōn in omnī genere sculpendī, et quodvīs ingeniōsum opus tractandī, quod eī ūnā cum tuīs, dominīque Dāvīdis patris tuī perītīs prōpositum fuerit.
+\v 14 Daniā mātre nātum\f + \fr 2:14 \ft Rēg. I 7:14 māter Nephthālēnsis est (Hebraicē מִמַּטֵּה נַפְתָּלִי).\f*, patre Tyriō, hominem ēlabōrandī aurī, argentī, æris, ferrī, lapidum, lignōrum, purpuræ, hyacinthī, byssī et coccī perītum: nec nōn in omnī genere sculpendī, et quodvīs ingeniōsum opus tractandī, quod eī ūnā cum tuīs, dominīque Dāvīdis patris tuī perītīs prōpositum fuerit.
 \v 15 Quamobrem, quod prōmittis trīticum, hordeum, oleum et vīnum, mitte nōbīs, domine:
 \v 16 nōs cæsam in Libanō māteriam, quantumcumque tibi opus erit, tibi vehēmus ratibus in mare Joppicum: tū eam deinde Hierosolymam dēportābis.”
 \p
@@ -53,7 +54,7 @@
 
 \c 3
 \p
-\v 1 Cœpit igitur Solomō templum Jōvæ cōnstruere Hierosolymīs in monte Moriā, in eō locō, quī ejus patrī Dāvīdī mōnstrātus, et huic reī ab eō dēstinātus fuerat, in āreā Ornānis Jebūsæī.
+\v 1 Cœpit igitur Solomō templum Jōvæ cōnstruere Hierosolymīs in monte Moriā, in eō locō, quī ejus patrī Dāvīdī mōnstrātus, et huic reī ab eō dēstinātus fuerat, in āreā Araunæ Jebūsæī.
 \v 2 Cœpit, inquam, cōnstruere secundī mēnsis diē secundā, annō quārtō suī rēgnī:
 \v 3 cujus dīvīnī templī ā Solomōne cōnstruendī ejusmodī fuit fundāmentum, ut prīmæ dīmēnsiōnis longitūdō sexāgintā cubitōs patēret, lātitūdō vīgintī.
 \v 4 Vestibulī autem longitūdō templī lātitūdine ā fronte respondēns, vīgintī patēbat cubitōs, altitūdō centum vīgintī: idque intrīnsecus pūrō obdūcēbat aurō.
@@ -72,7 +73,7 @@
 \v 14 Sīparium quoque faciēbat ex hyacinthō, purpurā, coccō et byssō, cherūbīs exōrnātum,
 \v 15 item ante templum duās columnās, trīgintā quīnque cubitōrum longitūdine, quārum incrustāta capita erant quīnum cubitōrum,
 \v 16 item catēnās ad penetrāle, quās columnārum capitibus impōnēbat, factīs centum mālīs pūnicīs, et ad catēnās applicātīs.
-\v 17 Hās columnās ante templī cellam ērigēbat, alteram ā dextrā, alteram ā sinistrā: dextra Jāchīn, sinistra Boas nōmināta.
+\v 17 Hās columnās ante templī cellam ērigēbat, alteram ā dextrā, alteram ā sinistrā: dextra Jāchīn, sinistra Boaz nōmināta.
 
 \c 4
 \p
@@ -117,7 +118,7 @@
 \v 10 neque in eā quidquam est præter duās tabulās, ā Mōse ibi positās in Hōrēbō, tum cum Jōva cum Isrāēlītīs ex Ægyptō ēgressīs fœdus percussit.
 \p
 \v 11 Deinde ēgressīs ex sacrāriō sacerdōtibus, (quī sacerdōtēs quotquot aderant, lūstrātī erant, nec ūllam classium ratiōnem observābant:)
-\v 12 Lēvītæ cantōrēs ūniversī, Āsāphus, Hēmān, Jeduthūn, eōrumque fīliī et cognātī, byssō vestītī, cum cymbalīs, nablīs et citharīs āræ ab oriente adstābant, ūnā cum sacerdōtibus centum et vīgintī, quī tubīs clangēbant.
+\v 12 Lēvītæ cantōrēs ūniversī, Āsāphus, Hēmān, Jedūthūn, eōrumque fīliī et cognātī, byssō vestītī, cum cymbalīs, nablīs et citharīs āræ ab oriente adstābant, ūnā cum sacerdōtibus centum et vīgintī, quī tubīs clangēbant.
 \v 13 Igitur cum illī simul clangerent, canerent, ūnumque sonitum efficerent, laudandō et prædicandō Jōvam, et tubīs, cymbalīs, īnstrūmentīsque mūsicīs personandō, Jōvamque, quī bonus, et æternā præditus esset clēmentiā, concelebrandō: tanta nūbēs ædem Jōvæ replēvit,
 \v 14 ut præ eā nōn possent ad ministrandum manēre sacerdōtēs, tantus Jōvæ splendor dīvīnum templum replēverat.
 
@@ -294,22 +295,22 @@
 \p
 \v 16 Tum omnēs Isrāēlītæ, videntēs, sibi ā rēge nōn obsecundārī, respondērunt rēgī, nihil jam sē jūris in Dāvīde, nihil possessiōnis in Īsæī fīliō retinēre. “Discēdite domum, Isrāēlītæ: tū Dāvīd tuæ prōspice familiæ.” Atque ita discessērunt omnēs Isrāēlītæ domum.
 \v 17 In eōs autem Isrāēlītās, quī Jūdææ oppida incolēbant, rēgnum tenuit Roboāmus:
-\v 18 ā quō rēge Roboāmō missus ad Isrāēlītās Adōrāmus, tribūtī præfectus, ab illīs lapidātus est et necātus. Itaque occupāvit Roboāmus rēx quadrīgam ascendere, Hierosolymamque fugere.
+\v 18 ā quō rēge Roboāmō missus ad Isrāēlītās Adōrāmus\f + \fr 10:18 \ft Hebraicē הֲדֹרָם; is est Adōnīrāmus (Rēg. I 4:6; 5:14; 12:18).\f*, tribūtī præfectus, ab illīs lapidātus est et necātus. Itaque occupāvit Roboāmus rēx quadrīgam ascendere, Hierosolymamque fugere.
 \v 19 Ita dēfēcērunt Isrāēlītæ ā domō Dāvīdis, quæ dēfectiō dūrat adhūc.
 
 \c 11
 \p
 \v 1 At Roboāmus, postquam Hierosolymam vēnit, Jūdæam stirpem Benjāmīnēnsemque congregat, hominum centum octōgintā mīllia, lēctōrum et mīlitārium, ut bellō persequerētur Isrāēlītās, sibique rēgnum recuperāret.
-\v 2 Sed mandāvit Jōva Semejæ dīvīnō,
+\v 2 Sed mandāvit Jōva Semeiæ dīvīnō,
 \v 3 ut Roboāmō Solomōnis fīliō Jūdææ rēgī, omnibusque Isrāēlītīs, tum Jūdæīs tum Benjamītīs,
 \v 4 Jōvæ nōmine nūntiāret, nē expedītiōnem facerent, nēve frātribus suīs bellum īnferrent, sed domum reverterentur: sēsē enim ejus esse auctōrem reī. Ita illī, Jōvæ obœdientēs, ab invādendō Jeroboāmō dēstitērunt.
 \p
 \v 5 Roboāmus autem, Hierosolymīs habitāns, oppida mūnītiōnis ergō in Jūdæā īnstaurāvit,
 \v 6 exstrūxitque Bēthlehemam, Ētāmam, Thecuam,
-\v 7 Bēthsūr, Sōchōnem, Odollāmam,
+\v 7 Bēthsūr, Sōchōnem, Adullāmam,
 \v 8 Getham, Mārēsam, Zīpham,
 \v 9 Adōraemam, Lāchīm, Azēcam,
-\v 10 Soream, Ajālōnem et Hebrōnem: quæ mūnīta oppida partim in Jūdæā sunt, partim in Benjamītide.
+\v 10 Saraam, Ajālōnem et Hebrōnem: quæ mūnīta oppida partim in Jūdæā sunt, partim in Benjamītide.
 \v 11 In hīs mūnīmentīs cōnfirmātīs ducēs cōnstituit, cellāsque frūmentāriās, oleāriās et vīnāriās.
 \v 12 Tum in singulīs oppidīs scūta posuit et lanceās, et ea majōrem in modum commūnīvit, Jūdæamque et Benjamītidem tenuit.
 \p
@@ -319,11 +320,11 @@
 \v 16 quōs quidem Lēvītās, iī ex omnibus Isrāēlīticīs tribubus, quī animōs ad Jōvæ Isrāēlītārum Deī studium applicāverant, secūtī sunt Hierosolymam, ad Jōvæ Deō suō patriō sacrificandum:
 \v 17 atque ita Jūdææ rēgnum cōnfirmārunt, et Roboāmum Solomōnis fīlium trienniō stabilīvērunt: nam per trēs annōs Dāvīdem et Solomōnem secūtī fuerant.
 \p
-\v 18 Dūxit autem Roboāmus in mātrimōnium Mahalatham Jeremōthī fīliam, Dāvīdis neptem, et Abīchāilem Elīābī fīliam, Īsæī neptem:
-\v 19 ex quā līberōs sustulit Jeum, Samariam, et Zāhamum.
-\v 20 Post eam dūxit Maacham, Absālōmī fīliam, ex quā genuit Abiam, Attaim, Zīzam et Solōmītham.
+\v 18 Dūxit autem Roboāmus in mātrimōnium Mahalatham Jeremōthī fīliam, Dāvīdis neptem, et Abīchāilem Elīābī fīliam, Īsæī neptem\f + \fr 11:18 \ft Hebraicē ‘et’ nōn est; Abīchāil Mahalathæ māter intellegitur, ut 11:19 ūna uxor est. Castelliō Septuāgintā sequitur, ut Vulgāta.\f*:
+\v 19 ex quā līberōs sustulit Jeūm, Samariam, et Zāhamum.
+\v 20 Post eam dūxit Maacham, Absālōmī fīliam, ex quā genuit Ābīam\f + \fr 11:20 \ft Ābīās est Ābīamus (Rēg. I 14:31–15:8).\f*, Attaim, Zīzam et Solōmītham.
 \v 21 Amāvit autem Roboāmus Maacham Absālōmī fīliam, suprā omnēs suās uxōrēs et concubīnās, (dūxit enim uxōrēs octōdecim, concubīnās sexāgintā: genuitque fīliōs duodētrīgintā, et fīliās sexāgintā:)
-\v 22 et ex eā Maachā nātum Abiam, frātrum prīncipem atque ducem statuit, utpote rēgnō dēstinātum.
+\v 22 et ex eā Maachā nātum Ābīam, frātrum prīncipem atque ducem statuit, utpote rēgnō dēstinātum.
 \v 23 Ac quōs ex illā, quam quæsīverat, uxōrum multitūdine tot fīliōs habuit, eōs per omnēs Jūdææ et Benjamītidis fīnēs, per omnia mūnīta oppida distribuit, iīsque ingentem commeātuum cōpiam dedit.
 
 \c 12
@@ -333,9 +334,9 @@
 \v 3 cum mīlle ducentīs quadrīgīs, et sexāgintā mīllibus equitum, et innumerābilī mīlitum multitūdine Libyum, Trōglodytārum, et Æthiopum, quī sunt eum ex Ægyptō comitātī, expedītiōnem in Hierosolymītānōs, quī ā Jōvā dēfēcerant, fēcit,
 \v 4 captīsque Jūdææ mūnītīs oppidīs, ad Hierosolymam pervēnit.
 \p
-\v 5 Et Semejās vātēs Roboāmum et Jūdææ procerēs, quī Hierosolymam Sesacī metū cōnflūxerant, adiit, iīsque ita dīxit: “Sīc dīcit Jōva: ‘Vōs mē dēseruistis, et ego vōs vicissim in Sesacī manum dēferō.’”
+\v 5 Et Semeiās vātēs Roboāmum et Jūdææ procerēs, quī Hierosolymam Sesacī metū cōnflūxerant, adiit, iīsque ita dīxit: “Sīc dīcit Jōva: ‘Vōs mē dēseruistis, et ego vōs vicissim in Sesacī manum dēferō.’”
 \v 6 Tum Isrāēlītæ procerēs et rēx sēsē submīsērunt, Jōvam jūre facere cōnfitentēs.
-\v 7 Quod cum vidēret Jōva, illōs sēsē submīsisse: locūtus cum Semejā est in hunc modum: “Quoniam sēsē submīsērunt; nōn perdam eōs; nec usque adeō in Hierosolymam per Sesacum mea bīlis effundētur, ut nōn aliquātenus ēvādant.
+\v 7 Quod cum vidēret Jōva, illōs sēsē submīsisse: locūtus cum Semeiā est in hunc modum: “Quoniam sēsē submīsērunt; nōn perdam eōs; nec usque adeō in Hierosolymam per Sesacum mea bīlis effundētur, ut nōn aliquātenus ēvādant.
 \v 8 Vērumtamen eī servī erunt, discentque, quantum differat inter meum et terrestrium rēgnōrum imperium.”
 \v 9 Igitur profectus Hierosolymam Sesacus Ægyptī rēx, omnēs et templī Jōvæ, et rēgiæ thēsaurōs, aureōsque clipeōs ā Solomōne factōs abstulit,
 \v 10 prō quibus Roboāmus rēx fēcit æreōs eōsque satellitum magistrīs, rēgiæ aditum custōdientibus, commīsit:
@@ -344,15 +345,15 @@
 \p
 \v 13 Ita rēx cōnfirmātus Roboāmus, Hierosolymīs ita rēgnāvit, ut, annō ætātis suæ ūnō et quadrāgēsimō rēgnāre ingressus, annōs septemdecim rēgnāverit Hierosolymīs, quam urbem Jōva ex omnibus Isrāēlīticīs tribubus dēlēgerat, in quā suum nōmen collocāret. Ejus māter fuit nōmine Naama, Ammonītis.
 \v 14 Sed ille in eō peccāvit, quod animum Jōvæ studiō addictum nōn habuit.
-\v 15 Cēterum Roboāmī gesta ā prīmīs ad ultima scrīpta exstant nōminātim in librīs Semejæ vātis, et Addōnis fātidicī. Fuit autem inter Roboāmum et Jeroboāmum perpetuum bellum.
+\v 15 Cēterum Roboāmī gesta ā prīmīs ad ultima scrīpta exstant nōminātim in librīs Semeiæ vātis, et Addōnis fātidicī. Fuit autem inter Roboāmum et Jeroboāmum perpetuum bellum.
 \v 16 Postquam Roboāmus ad mānēs concessit, et in urbe Dāvīdis sepultus est: successit eī in rēgnum Ābīās ejus fīlius,
 
 \c 13
 \p
 \v 1 quī Jeroboāmō annum duodēvīcēsimum rēgnante, rēgnāre cœpit in Jūdæā.
-\v 2 Rēgnāvit Hierosolymīs annōs trēs. Mātrem habuit nōmine Michajam, Ūrīēlis fīliam, Gabāēnsem.
+\v 2 Rēgnāvit Hierosolymīs annōs trēs. Mātrem habuit nōmine Michaiam, Ūrīēlis fīliam, Gabāēnsem.\f + \fr 13:2 \ft Sīc Hebraicē; 11:20 et Rēg. I 15:2 māter Maacha est, Absālōmī fīlia.\f*
 \p
-Cum esset autem bellum inter Abiam et Jeroboāmum:
+Cum esset autem bellum inter Ābīam et Jeroboāmum:
 \v 3 Ābīās, dīrēctīs in aciem quadrāgintā mīllibus lēctōrum mīlitum, (cum Jeroboāmus contrā eum in aciem īnstrūxisset octōgintā mīlitum item ēgregiōrum mīllia,)
 \v 4 surrēxit ex monte Semāraimō in montānīs Ephrāimītārum sitō, et in hunc modum ōrātiōnem habuit: “Audīte mē, Jeroboāme, et omnēs Isrāēlītæ!
 \v 5 Hoc vōbīs sciendum est, Jōvam, Isrāēlītārum Deum Dāvīdī ejusque posterīs rēgnum in Isrāēlītās salītō fœdere dedisse sempiternum.
@@ -366,9 +367,9 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \p
 \v 13 Intereā Jeroboāmus circumdūxerat īnsidiās, ut illōs aggrederētur ā tergō: imminēbantque Jūdæīs et ā fronte mīlitēs, et ā tergō īnsidiæ.
 \v 14 Itaque cum respicientēs Jūdæī vidērent, prœlium sibi et ā fronte īnstāre et ā tergō: Jōvam implōrārunt, et sacerdōtēs tubīs sonuērunt,
-\v 15 classicumque cecinēre Jūdæī: quō Jūdæōrum classicō canendō, victī sunt dīvīnitus Jeroboāmus et Isrāēlītæ ab Abia et Jūdæīs,
+\v 15 classicumque cecinēre Jūdæī: quō Jūdæōrum classicō canendō, victī sunt dīvīnitus Jeroboāmus et Isrāēlītæ ab Ābīā et Jūdæīs,
 \v 16 fugātīque, et in eōrum potestātem, volente Deō, redāctī,
-\v 17 magnam ab Abia et ejus cōpiīs clādem accēpērunt, cæsīs eōrum quīnquāgintā mīllibus ēlēctōrum mīlitum.
+\v 17 magnam ab Ābīā et ejus cōpiīs clādem accēpērunt, cæsīs eōrum quīnquāgintā mīllibus ēlēctōrum mīlitum.
 \v 18 Ita tum subāctīs Isrāēlītīs, superiōrēs fuēre Jūdæī, quippe Jōvā Deō suō patriō frētī.
 \v 19 Jeroboāmumque persecūtus Ābīās, cēpit ex ejus oppidīs Bēthēl, Jesānam et Ephrainam, cum eōrum colōniīs:
 \v 20 nec deinceps potestāte valuit Jeroboāmus Ābīæ temporibus, sed ā Jōvā subāctus interiit.
@@ -404,7 +405,7 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \v 6 cum gēns cum gente, et cīvitās cum cīvitāte cōnflīgeret; Deō illōs omnibus adversīs perturbante.
 \v 7 Vōs igitur este fortēs, nēve manibus remollēscite: manet enim vestrum opus sua mercēs.”
 \p
-\v 8 Hāc Ōbēdī vātis ōrātiōne et vāticinātiōne audītā, Asa sēsē cōnfirmāvit, omneque nefās ex omnibus Jūdææ et Benjamītidis fīnibus, et ex omnibus, quæ in montānīs Ephrāimītārum fīnibus cēperat, oppidīs sustulit, āram Jōvæ prō Jōvæ vestibulō sitam īnstaurāvit,
+\v 8 Hāc Ōbēdī vātis\f + \fr 15:8 \ft Sīc Hebraicē; Vulgāta ‘Āzariæ fīliī Ōbēdī vātis’, quī 15:1 loquitur.\f* ōrātiōne et vāticinātiōne audītā, Asa sēsē cōnfirmāvit, omneque nefās ex omnibus Jūdææ et Benjamītidis fīnibus, et ex omnibus, quæ in montānīs Ephrāimītārum fīnibus cēperat, oppidīs sustulit, āram Jōvæ prō Jōvæ vestibulō sitam īnstaurāvit,
 \v 9 et omnēs tum Jūdæōs et Benjamītās, tum cum iīs versantēs peregrīnōs ex Ephrāimītīs Manassēnsibusque et Simeōniīs congregāvit, multīs Isrāēlītārum ad eum dēficientibus, cum vidērent, eī Jōvam, ejus Deum, adesse.
 \v 10 Igitur Hierosolymam tertiō mēnse congregātī, annum decimum quīntum rēgnante Asa,
 \v 11 immolārunt eō diē Jōvæ ex prædā, quam addūxerant, bovēs sescentōs, pecorumque septem mīllia.
@@ -445,8 +446,8 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \v 5 Itaque rēgnum in ejus manū Jōva sīc stabilīvit, ut eī tōta Jūdæa vectīgal penderet; multāsque dīvitiās et glōriam cōnsecūtus,
 \v 6 tantōs sibi in Jōvæ præscrīptō sūmpsit animōs, ut īnsuper sacella lūcōsque sustulerit ex Jūdæā.
 \p
-\v 7 Annō autem rēgnī suī tertiō mīsit ad procerēs suōs Benhailem, Abdiam, Zacharīam, Nathanaēlem et Michajam, ut per oppida Jūdææ docērent:
-\v 8 et cum iīs Lēvītās Semejam, Nathaniam, Zabadiam, Asaēlem, Semīrāmōthum, Jonathānem, Adōniam, Tōbiam et Tōbadōniam, et cum iīs Lēvītīs Elīsāmam et Jorāmum sacerdōtēs,
+\v 7 Annō autem rēgnī suī tertiō mīsit ad procerēs suōs Benhailem, Abdiam, Zacharīam, Nathanaēlem et Michaiam, ut per oppida Jūdææ docērent:
+\v 8 et cum iīs Lēvītās Semeiam, Nathaniam, Zabadiam, Asaēlem, Semīrāmōthum, Jonathānem, Adōniam, Tōbiam et Tōbadōniam, et cum iīs Lēvītīs Elīsāmam et Jorāmum sacerdōtēs,
 \v 9 quī per Jūdæam docērent, Jōvānæ lēgis librum circumferentēs: quī omnia peragrantēs oppida Jūdææ, vulgō docuērunt.
 \v 10 Itaque tantus Jōvæ terror invāsit omnia Jūdææ fīnitima rēgna terrārum, ut nūllum Jōsāphātō bellum īnferrent.
 \v 11 Nec sōlum ā Palæstīnīs Jōsāphātō vectīgal pendēbātur, et argentī tribūtum: sed etiam Arabēs eī pecora pendēbant, arietum septem mīllia septingentōs, et caprōs totidem.
@@ -495,7 +496,7 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \v 27 “Sī quidem salvus redieris,” subjicit Michæās, “tum Jōva mēcum locūtus nōn sit. Atque hoc,” inquit, “audīte ūniversī.”
 \p
 \v 28 Igitur profectī sunt Isrāēlītārum rēx et Jōsāphātus Jūdææ rēx ad Rāmōtha Galaadītārum,
-\v 29 monuitque Isrāēlītārum rēx Jōsāphātum, ut prœlium initūrus habitum mūtāret, et ipsīus rēgis Achābī vestītum indueret, neque nōn ipse rēx Isrāēlītārum habitum mūtāvit, atque ita prœlium iniērunt.
+\v 29 monuitque Isrāēlītārum rēx Jōsāphātum, ut prœlium initūrus habitum mūtāret, et ipsīus rēgis Achābī vestītum indueret\f + \fr 18:29 \ft Hebraicē וְאַתָּה לְבַשׁ בְּגָדֶיךָ, ‘tū vērō indue vestēs tuās’; Castelliō Septuāgintā sequitur, ut Rēg. I 22:30.\f*, neque nōn ipse rēx Isrāēlītārum habitum mūtāvit, atque ita prœlium iniērunt.
 \v 30 Imperāverat autem Syriæ rēx prīncipibus quadrīgāriīs, quōs habēbat, nē quem omnīnō armīs peterent, nisi ūnum rēgem Isrāēlītārum.
 \v 31 Igitur Jōsāphātum cōnspicātī quadrīgāriī prīncipēs, et rēgem esse Isrāēlītārum ratī, in eum arma vertērunt. Sed cum exclāmāsset Jōsāphātus: Jōva Deus eī succurrit, et illōs āvertit ab eō.
 \v 32 Videntēs enim quadrīgāriī prīncipēs, nōn esse rēgem Isrāēlītārum, eum persequī dēstitērunt.
@@ -520,8 +521,8 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 
 \c 20
 \p
-\v 1 Posteā Mōabītæ, Ammonītæ et Idūmæōrum pars Jōsāphātō bellum īnferunt.
-\v 2 Quod ubi Jōsāphātō nūntiātum est, ingentēs eōrum, quī trāns lacum incolerent, Syrōrum cōpiās ad eum venīre, eāsque jam ad Hasasonthamar, quæ eadem est Ēngaddī, esse:
+\v 1 Posteā Mōabītæ, Ammonītæ et Idūmæōrum pars\f + \fr 20:1 \ft Hebraicē מֵהָעַמּוֹנִים, ‘ex Ammonītīs’; Septuāgintā ἐκ τῶν Μιναίων. Castelliō ex 20:10 corrigit.\f* Jōsāphātō bellum īnferunt.
+\v 2 Quod ubi Jōsāphātō nūntiātum est, ingentēs eōrum, quī trāns lacum incolerent, Syrōrum\f + \fr 20:2 \ft Sīc Hebraicē (מֵאֲרָם); ūnus cōdex Hebraicus מֵאֱדֹם, ‘ex Idūmæā’, ut 20:10 et 22.\f* cōpiās ad eum venīre, eāsque jam ad Hasasonthamar, quæ eadem est Ēngaddī, esse:
 \v 3 territus, compositō ad Jōvam cōnsulendum vultū, jejūnium tōtī Jūdææ indīxit.
 \p
 \v 4 Cumque Jūdæī ex omnibus Jūdææ oppidīs ad percontandum Jōvæ ōrāculum convēnissent:
@@ -535,12 +536,12 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \v 12 Ō Deus noster, nōnne tū illōs pūniēs? Nam nōs quidem tantum rōboris nōn habēmus, ut tantam illam multitūdinem, quæ nōs adorītur, sustineāmus: et ideō incertī, quid agāmus, in tē oculōs habēmus intentōs.”
 \p
 \v 13 Hīc ūniversīs Jūdæīs ante Jōvam stantibus, ūnā cum eōrum īmpūberibus, fēminīs atque fīliīs,
-\v 14 Jahazīēl Zacharīæ fīlius, Banajæ nepōs, Jehīēlis pronepōs, Mathaniæ abnepōs, Lēvīta ex Āsāphī posterīs, Jōvæ spīritū īnstīnctus, in mediō cœtū sīc effātur:
+\v 14 Jahazīēl Zacharīæ fīlius, Banaiæ nepōs, Jehīēlis pronepōs, Mathaniæ abnepōs, Lēvīta ex Āsāphī posterīs, Jōvæ spīritū īnstīnctus, in mediō cœtū sīc effātur:
 \v 15 “Attendite ūniversī Jūdæī et Hierosolymītānī incolæ, et tū rēx Jōsāphāte. Hoc vōbīs Jōva significat, nē istam tantam multitūdinem metuātis, aut expavēscātis: nōn enim vestra pugna est, sed Deī.
 \v 16 Crās dēscenditōte ad eōs: ascēnsūrī sunt enim per clīvum Sīsum, eōsque ad fluviī rīpam ē regiōne saltūs Jerūēlis inveniētis.
 \v 17 Hīc vestrum prœliārī nōn est. Adeste, stāte et Jōvæ ergā vōs victōriam spectātōte, Jūdæī et Hierosolymītānī: nōlīte timēre aut expavēscere. Māne occurrite illīs, et Jōva vōbīs aderit.”
 \v 18 Tum Jōsāphātus submīsit ad terram vultum, et ūniversī Jūdæī et Hierosolymæ incolæ sēsē ante Jōvam honōris grātiā abjēcērunt.
-\v 19 Et Lēvītæ ex Cahathīnīs et Cōranīs ad Jōvam, Isrāēlītārum Deum, ingentī et ēlātā vōce laudandum sēsē ērēxērunt.
+\v 19 Et Lēvītæ ex Cahathīnīs et Cōrānīs ad Jōvam, Isrāēlītārum Deum, ingentī et ēlātā vōce laudandum sēsē ērēxērunt.
 \p
 \v 20 Māne ubi surrēctum est, ēgressī sunt in sōlitūdinem Thecuānam, adstante Jōsāphātō, ēgredientibus illīs, et eōs sīc adhortante: “Audīte mē, Jūdæī et Hierosolymītānī. Crēdite Jōvæ Deō vestrō, et cōnsistētis: crēdite ejus ōrāculō, et vōbīs prosperē rēs cadet.”
 \v 21 Deinde cōnsultō populō, statuit Jōsāphātus cantōrēs Jōvæ, et quī ante aciem exeuntēs, laudēs cum sacrā majestāte hōc pactō dīcerent:
@@ -558,7 +559,7 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \v 29 Ita dīvīnō terrōre correpta sunt omnia rēgna terrārum; cum audīrent, Jōvam cum Isrāēlītārum hostibus pugnāvisse:
 \v 30 ōtiumque rēgnī et requiētem undique ā Deō suō cōnsecūtus est Jōsāphātus.
 \p
-\v 31 Rēgnāvit igitur Jōsāphātus in Jūdæā, trīcēsimō quīntō ætātis annō rēgnāre ingressus: rēgnāvit annōs vīgintī quīnque Hierosolymīs, mātre Azūbā nōmine, Silechis fīliā.
+\v 31 Rēgnāvit igitur Jōsāphātus in Jūdæā, trīcēsimō quīntō ætātis annō rēgnāre ingressus: rēgnāvit annōs vīgintī quīnque Hierosolymīs, mātre Azūbā nōmine, Salis fīliā.
 \v 32 Asæ patris suī mōrēs imitātus nōn dēgenerāvit, quīn Jōvæ obtemperāret.
 \v 33 Tantum sacella sublāta nōn sunt, necdum populus animum ad Deum majōrum suōrum applicāverat.
 \v 34 Reliqua Jōsāphātī gesta, ā prīmīs ad ultima, scrīpta exstant in historiā Jēhū Hanānis fīliī, cujus mentiō fit in librō rēgum Isrāēlītārum.
@@ -588,7 +589,7 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \v 15 et tū tantō torminum morbō labōrēs, ut præ morbō intestīna tua continuīs diēbus ējiciantur.’”
 \p
 \v 16 Igitur excitāvit Jōva adversus Jorāmum animōs Palæstīnōrum et Arabum Æthiopibus proximōrum:
-\v 17 quī, factā impressiōne in Jūdæam, præter omnēs in domō rēgis inventās facultātēs, etiam ejus fīliōs et uxōrēs abdūxērunt, relictō ūnō Jōāchazō, ejus fīliōrum nātū minimō.
+\v 17 quī, factā impressiōne in Jūdæam, præter omnēs in domō rēgis inventās facultātēs, etiam ejus fīliōs et uxōrēs abdūxērunt, relictō ūnō Jōāchazō\f + \fr 21:17 \ft Jōāchazus, ut 25:23, est Ochoziās (22:1); Hebraicē 22:6 עֲזַרְיָהוּ dīcitur.\f*, ejus fīliōrum nātū minimō.
 \v 18 Post hæc omnia Jōva eum tam īnsānābilī intestīnōrum morbō affēcit,
 \v 19 ut, continuātīs diēbus, perāctō bienniī spatiō, ējectīs cum morbō intestīnīs, mortuus sit morbō gravissimō: neque eī fēcēre suī rogum, quālēs rogī fuerant ejus majōrum.
 \v 20 Rēgnum iniit annōs nātus trīgintā duōs: rēgnāvit Hierosolymīs annōs octō: discessit ā nūllō dēsīderātus: et in urbe Dāvīdis, sed nōn in rēgum sepulcrētō, sepultus est.
@@ -596,7 +597,7 @@ Cum esset autem bellum inter Abiam et Jeroboāmum:
 \c 22
 \p
 \v 1 Prō eō in rēgnum subrogātus est ā Hierosolymītānīs Ochoziās ejus fīlius, nātū minimus: nam omnēs grandiōrēs occīderat agmen illud latrōnum, quod cum Arabibus castra invāserat. Igitur Jūdææ rēgnum adeptus est Ochoziās Jorāmī fīlius,
-\v 2 annō ætātis suæ quadrāgēsimō secundō: rēgnāvit Hierosolymīs ūnum annum: mātrem habuit Athaliam ex Ambrī nātam.
+\v 2 annō ætātis suæ quadrāgēsimō secundō\f + \fr 22:2 \ft Sīc Hebraicē; Rēg. II 8:26 annōs nātus est duōs et vīgintī. Pater annōs quadrāgintā vīxit (21:5 et 20).\f*: rēgnāvit Hierosolymīs ūnum annum: mātrem habuit Athaliam ex Ambrī nātam.
 \v 3 Hic quoque Achābī stirpem imitātus, (quippe mātre eī impietātis cōnsultrīce,)
 \v 4 Jōvam Achābicōrum exemplō offendit, utpote illīs post suī patris interitum cōnsultōribus ūsus ad suam perniciem.
 \v 5 Nam eōrum cōnsilium secūtus, profectus est cum Jorāmō, Achābī fīliō Isrāēlītārum rēge, in bellum contrā Hazælem, Syriæ rēgem, ad Rāmōtha, Galaadītārum.
@@ -613,7 +614,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 
 \c 23
 \p
-\v 1 annō septimō Jojāda, sūmptō animō, centuriōnēs advocāvit, Āzariam Jerōhāmī fīlium, Ismaēlem Jōhannis, Āzariam Ōbēdī, Maasejam Adajæ et Elīsāphātum Zechris,
+\v 1 annō septimō Jojāda, sūmptō animō, centuriōnēs advocāvit, Āzariam Jerōhāmī fīlium, Ismaēlem Jōhannis, Āzariam Ōbēdī, Maaseiam Adaiæ et Elīsāphātum Zechris,
 \v 2 quī ex compositō Jūdæam obīvērunt: et, congregātīs ex omnibus oppidīs Jūdææ Lēvītīs et Isrāēlīticārum familiārum prīmāriīs, Hierosolymam vēnērunt.
 \v 3 Et cum in fānō cœtus omnis cum rēge fœdus inīvisset: Jojāda sīc loquitur: “Ecce rēgis fīlium, ad quem rēgnum pertinet, quemadmodum prōmīsit Jōva Dāvīdis posterīs.
 \v 4 Hoc ergō faciētis: tertia pars vestrum, quī sabbatō ad sacerdōtēs et Lēvītās commeātis, līminum jānitōrēs aget:
@@ -662,7 +663,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \v 17 Post mortem Jojādæ cum vēnissent ad rēgem prīncipēs Jūdææ; eumque colerent: obsecūtō illīs rēge,
 \v 18 relictum est Jōvæ, patriī illōrum Deī, templum, et lūcīs statuīsque servītum est: cujus quidem illōrum crīminis Jūdæī et Hierosolymītānī pœnās luērunt.
 \v 19 Cum enim mitterentur iīs vātēs, quī eōs ad Jōvam revocārent: admonitī nōn obtemperābant.
-\v 20 Cumque dīvīnō spīritū īnstīnctus Zacharīās, Jojādæ pontificis fīlius, ex Deī mandātō stāns apud populum monuisset, quoniam Jōvæ præcepta violāssent, fore īnfortūnātōs: quoniamque Jōvam dēseruissent, ab eō dēserendōs esse:
+\v 20 Cumque dīvīnō spīritū īnstīnctus Zacharīās, Jojādæ pontificis fīlius\f + \fr 24:20 \ft Matth. 23:35 Zacharīās inter ædem et āram necātus Barachīæ fīlius dīcitur.\f*, ex Deī mandātō stāns apud populum monuisset, quoniam Jōvæ præcepta violāssent, fore īnfortūnātōs: quoniamque Jōvam dēseruissent, ab eō dēserendōs esse:
 \v 21 illī eum, factā conjūrātiōne, lapidibus jussū rēgis obruērunt in ātriō templī Jōvæ,
 \v 22 rēge sānē immemore beneficiōrum, quibus ā Jojādā illīus patre fuerat affectus, quī ejus fīlium interfēcerit. Atque ille quidem moriēns hæc dīxit: “Animadvertet Jōva et ulcīscētur.”
 \p
@@ -687,7 +688,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \v 10 Ita dīvīsit Amasīās mīlitibus, quī ad eum ex Ephrāimītīs vēnerant, illa talenta, ut patriam repeterent. Atque illī, Jūdæīs vehementer īrāscentēs, in patriam īrācundē revertērunt.
 \v 11 Amasīās autem cum suīs audācter profectus in vallem salis, occīdit Seiriōrum decem mīllia,
 \v 12 et Jūdæī decem captīvōrum mīllia in rūpis fastīgium dūxērunt, vīvōsque dē rūpe summā præcipitāvērunt: atque ita omnēs illī dīruptī sunt.
-\v 13 Mīlitēs autem, quōs Amasīās remīserat, nē sē ad bellum comitārentur, impressiōnem fēcērunt in ea oppida Jūdææ, quæ sunt ā Samarīā ad Bēthhōrōnem: et interfectīs Jūdæōrum tribus mīllibus, multam prædam dīripuērunt.
+\v 13 Mīlitēs autem, quōs Amasīās remīserat, nē sē ad bellum comitārentur, impressiōnem fēcērunt in ea oppida Jūdææ, quæ sunt ā Samarīā ad Bēthōrōnem: et interfectīs Jūdæōrum tribus mīllibus, multam prædam dīripuērunt.
 \p
 \v 14 At Amasīās, ex Idūmæōrum cæde reversus, Seiriōrum deōs, quōs attulerat, deōs sibi cōnstituit, eōsque adōrāns, iīs adolēvit.
 \v 15 Quō factō īrātus in eum Jōva, mīsit eī vātem, quī eum ita monuit: “Cūr illōrum diīs studēs, quī suōs ā tē nōn dēfendērunt?”
@@ -710,18 +711,18 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 
 \c 26
 \p
-\v 1 Tum omnis Jūdææ populus Ozīam, annōs nātum sēdecim, rēgem in ejus patris Amasīæ locum subrogāvit.
+\v 1 Tum omnis Jūdææ populus Ozīam\f + \fr 26:1 \ft Ozīās est Āzariās (Rēg. II 14:21; 15:1–7).\f*, annōs nātum sēdecim, rēgem in ejus patris Amasīæ locum subrogāvit.
 \v 2 Is, postquam rēx ad suōrum mānēs concessit, Ēlōtha īnstaurāvit, et Jūdææ restituit.
 \v 3 Rēgnum iniit annō suæ ætātis decimō sextō: rēgnāvit Hierosolymīs annōs duōs et quīnquāgintā, mātre Jecholiā Hierosolymītānā.
 \v 4 Jōvæ pāruit, Amasīam patrem suum imitātus,
 \v 5 deditque operam, ut Jōvæ studiōsus esset, Zacharīæ temporibus, hominis dīvīnārum præsēnsiōnum perītī: ac, dōnec Jōvæ studiōsus fuit, Deō ūsus est secundō,
-\v 6 et in Palæstīnōs expedītiōnem fēcit, in quā Gethæ, Jabnæ et Azōthī mœnia dīruit, et oppida in Azōthiīs et Palæstīnīs ædificāvit,
-\v 7 atque ā Deō adjūtus est contrā Palæstīnōs et Arabas Gūrbaalēnsēs, contrāque Ammonītās,
+\v 6 et in Palæstīnōs expedītiōnem fēcit, in quā Gethæ, Jabnæ et Azōtī mœnia dīruit, et oppida in Azōtiīs et Palæstīnīs ædificāvit,
+\v 7 atque ā Deō adjūtus est contrā Palæstīnōs et Arabas Gūrbaalēnsēs, contrāque Ammonītās\f + \fr 26:7 \ft Hebraicē הַמְּעוּנִים, populī nōmen, ut Paral. I 4:41; Septuāgintā Μιναίους. Castelliō ‘Ammonītās’ habet, ut Vulgāta.\f*,
 \v 8 quī Ammonītæ eī tribūtum pēnsitārunt, atque eō excellentiæ prōvectus est, ut ejus nōmen in Ægyptum usque pervēnerit.
 \p
 \v 9 Cōnstrūxit turrēs Hierosolymīs ad portam angulī, et ad portam vallis, et ad versūram: eāsque mūnīvit.
 \v 10 Cōnstrūxit et turrēs in sōlitūdine, multōsque puteōs cavāvit: habēbat enim multa pecora tum in vallibus, tum in campestribus: arātōrēs item et vīnitōrēs, cum in cēterīs montibus, tum in Carmēlō, quippe agricultūræ studiōsus.
-\v 11 Habuit autem Ozīās mīlitum exercitum, quī in aciem prōdīrent, numerō dēscrīptum, Jehīēlī scrībæ et Maasejæ, quī magistrātum gerēbat, subjectum, sub Ananīā, quī erat dē rēgiīs proceribus.
+\v 11 Habuit autem Ozīās mīlitum exercitum, quī in aciem prōdīrent, numerō dēscrīptum, Jehīēlī scrībæ et Maaseiæ, quī magistrātum gerēbat, subjectum, sub Ananīā, quī erat dē rēgiīs proceribus.
 \v 12 Familiārum mīlitum prīmāriī erant omnīnō numerō duo mīllia sescentī:
 \v 13 quibus suberant mīlitum trecenta septem mīllia, quīngentī, quī bellīs mīlitārī virtūte gerendīs rēgem contrā hostēs juvārent.
 \v 14 Huic tōtī exercituī comparāvit Ozīās clipeōs, jacula, galeās, lōrīcās, arcūs et fundās ad lapidēs.
@@ -733,7 +734,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \v 19 Hīc indignātus est Ozīās, manū tūribulum ad suffiendum tenēns: ac, dum sacerdōtibus succēnset, ēnāta est in ejus fronte lepra cōram sacerdōtibus in templō Jōvæ apud āram suffītōriam.
 \v 20 Cumque eum intuentēs Āzariās pontifex et omnēs sacerdōtēs, animadvertissent in ejus fronte lepram: eum illinc cōnfestim exturbārunt, aliōquin ēgredī festīnantem propter illātum ā Jōvā morbum.
 \v 21 Ita fuit Ozīās rēx leprōsus usque ad mortem: sēmōtamque domum leprōsus, ex Jōvæ templō exāctus, habitāvit: Jōthamō ejus fīliō rēgiam tenente, et incolārum ratiōnēs prōcūrante.
-\v 22 Dē reliquīs Ozīæ rēbus ab initiō ad fīnem scrīpsit Ēsajās Āmōsī fīlius vātēs.
+\v 22 Dē reliquīs Ozīæ rēbus ab initiō ad fīnem scrīpsit Ēsāiās Āmōsī fīlius vātēs.
 \v 23 Ozīā vītā dēfūnctō, et apud majōrēs suōs in fundō sepulcrētī rēgum, (quod leprōsus esset,) sepultō: successit in rēgnum Jōthamus ejus fīlius,
 
 \c 27
@@ -745,7 +746,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \v 5 Bellum gessit cum rēge Ammonītārum, in quō victī ab eō Ammonītæ eī solvērunt illō annō centum argentī talenta, et trīticī decem corōrum mīllia, et hordeī totidem: idemque eī penderunt annō secundō et tertiō.
 \v 6 Atque ita vīrēs nactus est Jōthamus: quoniam mōrēs suōs Jōvæ Deō suō probābat.
 \v 7 Dē reliquīs Jōthamī rēbus et bellīs omnibus atque factīs scrīptum exstat in librō rēgum Isrāēlītārum et Jūdææ.
-\v 8 Annō ætātis suæ decimō quīntō rēgnāre ingressus, rēgnāvit Hierosolymīs annōs sēdecim.
+\v 8 Annō ætātis suæ decimō quīntō\f + \fr 27:8 \ft Hebraicē בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה, ‘vīcēsimō quīntō’, ut 27:1.\f* rēgnāre ingressus, rēgnāvit Hierosolymīs annōs sēdecim.
 \v 9 Jōthamō ad majōrum suōrum mānēs profectō, et in urbe Dāvīdis sepultō: successit in rēgnum Achazus ejus fīlius,
 
 \c 28
@@ -757,7 +758,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \p
 \v 5 Itaque Jōva, ejus Deus, eum Syrōrum rēgī dēdidit: quī, eō victō, magnum ab eō captīvōrum numerum abēgērunt, et Damascum abdūxērunt. Neque nōn Isrāēlītārum rēgī dēditus, magnam ab eō clādem accēpit:
 \v 6 occīditque Phaca Romeliæ fīlius Jūdæōrum centum vīgintī mīllia ūnō diē, quī omnēs erant mīlitēs: quoniam Jōvam majōrum suōrum Deum dēseruerant.
-\v 7 Interfēcit et Zechris, mīles Ephrāimīta, Maasejam rēgis fīlium, et Azrīcāmum, familiæ magistrum, et Elcānam secundum ā rēge:
+\v 7 Interfēcit et Zechris, mīles Ephrāimīta, Maaseiam rēgis fīlium, et Azrīcāmum, familiæ magistrum, et Elcānam secundum ā rēge:
 \v 8 abdūxēruntque Isrāēlītæ ā suīs cōnsanguineīs ducenta captīvārum mulierum, puerōrumque et puellārum mīllia, et prætereā multam ab illīs prædam dīripuērunt, quam Samarīam abdūxērunt.
 \p
 \v 9 Erat autem ibi Jōvæ vātēs Ōdēdus nōmine, quī obviam ēgressus exercituī, Samarīam venientī, eōs hujusmodī verbīs excēpit: “Cum Jōva, majōrum vestrōrum Deus, Jūdæīs īrātus, eōs vōbīs dēdiderit: vōs eōs tantā atrōcitāte occīdistis, ut ea ad cælum usque pertingat.
@@ -770,9 +771,9 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \p
 \v 16 Eō tempore mīsit rēx Achazus ad rēgem Assyriæ, petītum auxilium.
 \v 17 Nam īnsuper Idūmæī Jūdæōs adortī vīcerant, captīvōsque abdūxerant,
-\v 18 et Palæstīnī, impressiōne factā in oppida Jūdææ campestria et merīdiāna, cēperant Bēthsemem, Ajālōnem, Gadērōtha, Sōchōnem, Thamnam et Gamzōnem, cum eōrum colōniīs: ibique cōnsēderant,
+\v 18 et Palæstīnī, impressiōne factā in oppida Jūdææ campestria et merīdiāna, cēperant Bēthsemem, Ajālōnem, Gedērōtha, Sōchōnem, Thamnam et Gamzōnem, cum eōrum colōniīs: ibique cōnsēderant,
 \v 19 perdomante Jūdæōs Jōvā, propter Achazum Jūdææ rēgem, quī Jūdæīs ad nēquitiam abdūcendīs contrā Jōvam commīserat.
-\v 20 Itaque ad eum profectus Teglathphalnasar Assyriæ rēx, eum gravāvit, nōn levāvit.
+\v 20 Itaque ad eum profectus Theglathphalasar Assyriæ rēx, eum gravāvit, nōn levāvit.
 \v 21 Et quamvīs templī Jōvæ et rēgiæ procerumque facultātum partem cēpisset Achazus, et Assyriæ rēgī dedisset; nihil eum jūvit.
 \v 22 Atque is quidem, (dē Achazō rēge dīcō,) in suīs temporibus adversīs amplius in Jōvam commīsit.
 \v 23 Et Damascēnōrum diīs, ā quibus cæsus fuerat, sacrificāvit, dīcēns, deōs rēgum Syriæ Syrīs opitulārī: itaque sēsē sacra factūrum, ut ab iīs adjuvētur. Atque illī quidem tum eī, tum omnibus Isrāēlītīs dētrīmentō fuērunt.
@@ -783,7 +784,7 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 
 \c 29
 \p
-\v 1 annum ætātis agēns vīcēsimum quīntum: rēgnāvit Hierosolymīs annōs ūndētrīgintā, mātre Abia Zacharīæ fīliā.
+\v 1 annum ætātis agēns vīcēsimum quīntum: rēgnāvit Hierosolymīs annōs ūndētrīgintā, mātre Ābīā Zacharīæ fīliā.
 \v 2 Pāruit autem Jōvæ, Dāvīdem conditōrem suum imitātus,
 \v 3 atque annō rēgnī suī prīmō, mēnse prīmō, templī Jōvæ valvās aperuit ac refēcit:
 \v 4 adductōsque et in plateā orientālī congregātōs sacerdōtēs et Lēvītās sīc allocūtus est:
@@ -795,9 +796,9 @@ Cum autem in Ochoziæ familiā nōn esset, quī rēgnum vindicāret:
 \v 10 Quāpropter ego in animō habeō, fœdus cum Jōvā, Isrāēlītārum Deō, ferīre, ejus incēnsæ īræ ā nōbīs āvertendæ grātiā.
 \v 11 Nunc, meī nātī, nōlīte socordēs esse: vōs enim ēlēgit Jōva, ut eī appārentēs ministrētis, et ministrantēs suffītum faciātis.”
 \p
-\v 12 Tum surrēxēre Lēvītæ, Mahathus, Amāsais fīlius, et Jōēl, Āzariæ, ex Cahathītīs: ex Merārēnsibus autem Cīs, Abdis fīlius, et Āzariās Jalaleēlis: ex Gērsōniīs Jōa, Zemmæ fīlius, et Ēdēn, Jōæ:
-\v 13 ex Elīsāphānēnsibus, Samris et Jahīēl: ex Āsāphānīs, Zacharīās et Mathaniās:
-\v 14 ex Hēmānēnsibus Jahīēl et Semeis: ex Jeduthūnēnsibus, Semejās et Ozīēl:
+\v 12 Tum surrēxēre Lēvītæ, Mahathus, Amāsais fīlius, et Jōēl, Āzariæ, ex Cahathīnīs: ex Merārēnsibus autem Cīs, Abdis fīlius, et Āzariās Jalaleēlis: ex Gērsōniīs Jōa, Zemmæ fīlius, et Ēdēn, Jōæ:
+\v 13 ex Elsāphānēnsibus, Samris et Jahīēl: ex Āsāphānīs, Zacharīās et Mathaniās:
+\v 14 ex Hēmānēnsibus Jahīēl et Semeis: ex Jedūthūnēnsibus, Semeiās et Ozīēl:
 \v 15 quī, congregātīs suīs cōnsanguineīs, lūstrātī, jussū rēgis Jōvæ templum, (ut ipsīus Jōvæ dicta postulābant,) pūrificāre ingressī sunt:
 \v 16 et intrōgressī sacerdōtēs in penetrāle templī Jōvæ, ad id pūrificandum, omnia pollūta, quæ in Jōvæ cellā invēnērunt, in ātrium templī Jōvæ extulērunt, eaque sublāta Lēvītæ forās ad torrentem Cedrōnem exportārunt.
 \v 17 Ac prīmō diē mēnsis prīmī lūstrātiōnem exōrsī octāvō diē mēnsis vēnērunt in Jōvæ vestibulum. Atque ita lūstrātō Jōvæ templō diēbus octō, diē mēnsis prīmī decimō sextō absolūtō opere,
@@ -873,9 +874,9 @@ Itaque addūxit cœtus hostiās et grātī animī victimās, præter eās omnēs
 \p
 \v 11 Tum Ezechiās jussit cēnācula in Jōvæ templō compōnī,
 \v 12 in quæ composita honōrārium, et decumæ, et cōnsecrāta fidēliter illāta sunt, cūrātōre Choneniā Lēvītā, et Semeī ejus frātre secundum illum:
-\v 13 quibus Choneniæ et Semeī pārēre jussī sunt Jehīēl, Āzariās, Nahathus, Asaēl, Jeremōthus, Jōzābādus, Elīēl, Jesmachiās, Mahathus et Banajās, ab Ezechiā rēge cōnstitūtī. Āzariās autem erat æditimus.
+\v 13 quibus Choneniæ et Semeī pārēre jussī sunt Jehīēl, Āzariās, Nahathus, Asaēl, Jeremōthus, Jōzābādus, Elīēl, Jesmachiās, Mahathus et Banaiās, ab Ezechiā rēge cōnstitūtī. Āzariās autem erat æditimus.
 \v 14 Cōrēs Jemnæ fīlius Lēvīta jānitor orientālis, mūneribus, quæ Deō ultrō offerēbantur, præpositus, ad Jōvæ honōrārium et sacrōsāncta distribuenda.
-\v 15 Huic attribūtī erant Ēdēn, Miniāmin, Jēsūa, Semejās, Amariās et Secheniās, quī per oppida sacerdōtum distribūtī, cōnsanguineīs suīs per classēs fidēliter præbērent, parvīs juxtā ac magnīs,
+\v 15 Huic attribūtī erant Ēdēn, Miniāmin, Jēsūa, Semeiās, Amariās et Secheniās, quī per oppida sacerdōtum distribūtī, cōnsanguineīs suīs per classēs fidēliter præbērent, parvīs juxtā ac magnīs,
 \v 16 id est, tum maribus, quī tertium ætātis annum excēdentēs recēnsēbantur, tum omnibus in Jōvæ templum ad cotīdiānum mūnus obeundum intrantibus, prout eōrum prōcūrātiōnēs et classēs postulābant,
 \v 17 vidēlicet sacerdōtibus per familiās recēnsītīs, et Lēvītīs, vīcēsimum ætātis annum superantibus, prō ratiōne eōrum prōcūrātiōnis atque classium;
 \v 18 tum prætereā omnī parvulōrum, uxōrumque eōrum, et līberum prōmiscuæ multitūdinī, recēnsītæ, quæ quidem in illōrum fūnctiōne erat sānctē cōnsecrāta;
@@ -906,14 +907,14 @@ Itaque addūxit cœtus hostiās et grātī animī victimās, præter eās omnēs
 \v 18 Itaque illī magnā vōce Jūdaicē clāmārunt ad Hierosolymītānōs, quī erant in mūrīs, ut iīs perterritīs atque perturbātīs urbem caperent,
 \v 19 nōn aliter in Hierosolymōrum Deum locūtī, quam in cēterārum orbis nātiōnum deōs, hominum manū factōs.
 \p
-\v 20 Sed cum super eā rē precātī Ezechiās rēx, et Ēsajās Āmōsī fīlius vātēs ad cælum questī essent,
+\v 20 Sed cum super eā rē precātī Ezechiās rēx, et Ēsāiās Āmōsī fīlius vātēs ad cælum questī essent,
 \v 21 mīsit Jōva angelum, quī omnēs in castrīs rēgis Assyriæ mīlitēs ducēsque et prīncipēs interfēcit. Quā ille acceptā ignōminiā, patriam repetīvit: ubi Deī suī templum ingressus, ab iīs ipsīs, quī ex ejus vīsceribus exierant, ferrō trucīdātus est.
 \v 22 Ita cum Jōva Ezechiam et Hierosolymītānōs cum ab omnibus aliīs, tum ā Senacheribō Assyriæ rēge tūtātus esset, illīs undique abāctīs;
 \v 23 multī et Jōvæ mūnera, et Ezechiæ Jūdææ rēgī strēnās Hierosolymam afferēbant, atque ita apud omnēs gentēs dignitāte auctus est.
 \p
 \v 24 Per id tempus lētāliter ægrōtāvit Ezechiās, precātusque Jōvam, prōmissiōnem ab eō et ostentum obtinuit.
 \v 25 Vērum tantum abfuit, ut eī parem beneficiō grātiam tribueret, ut etiam animō īnsolēsceret: cujus reī pœnās luit tum ipse, tum Jūdæa et Hierosolyma.
-\v 26 Atque ob eam animī superbiam subāctus est ipse et Hierosolymītānī: quamquam iīs pœna ā Jōvā irrogāta nōn est vīvente Ezechiā.
+\v 26 Atque ob eam animī superbiam subāctus est ipse et Hierosolymītānī: quamquam iīs pœna ā Jōvā irrogāta nōn est vīvente Ezechiā\f + \fr 32:26 \ft Hebraicē וַיִּכָּנַע יְחִזְקִיָּהוּ בְּגֹבַהּ לִבּוֹ … וְלֹא־בָא עֲלֵיהֶם קֶצֶף יְהוָה, ‘sēsē submīsit Ezechiās ob superbiam animī suī … nec vēnit in eōs īra Jōvæ’.\f*.
 \p
 \v 27 Abundāvit autem Ezechiās dīvitiīs et glōriā, sibique thēsaurōs comparāvit, argentī, aurī, gemmārum, arōmatum, clipeōrum et omnis ēlegantis supellectilis:
 \v 28 tum cellās ad frūmentī, mustī, oleīque prōventum, et stabula ad omne armentī genus caulāsque ad pecora.
@@ -921,7 +922,7 @@ Itaque addūxit cœtus hostiās et grātī animī victimās, præter eās omnēs
 \v 30 Item Ezechiās superiōrēs aquæ Gehōnis scatebrās obstrūxit, eamque subter occidentālem urbis Dāvīdis partem dērīvāvit, et sē in omnī opere suō gessit fēlīciter:
 \v 31 nisi quod in lēgātiōne prīncipum Babylōniōrum, missā ad eum super ostentō, quod in eā regiōne acciderat, interrogandum, dēseruit eum Deus, ut eum temptāret, et disceret, ecquid omnīnō habēret in animō.
 \p
-\v 32 Dē reliquīs Ezechiæ rēbus et pietāte scrīptum exstat in ōrāculīs Ēsajæ vātis Āmōsī fīliī, et in librō rēgum Jūdææ et Isrāēlītārum.
+\v 32 Dē reliquīs Ezechiæ rēbus et pietāte scrīptum exstat in ōrāculīs Ēsāiæ vātis Āmōsī fīliī, et in librō rēgum Jūdææ et Isrāēlītārum.
 \v 33 Ezechiā ad majōrum suōrum mānēs profectō, in clīvō sepulcrētī Dāvīdidārum sepultō, et honōrificō fūnere ab omnibus Jūdæīs et Hierosolymītānīs ēlātō, successit in rēgnum ejus fīlius Manasses.
 
 \c 33
@@ -945,7 +946,7 @@ Itaque addūxit cœtus hostiās et grātī animī victimās, præter eās omnēs
 \p
 “Atquī, ō Domine jūstōrum Deus, nōn tū jūstīs pænitentiam dēstināstī, Abrāhāmō, Isaacō et Jācōbō, quippe quī in tē nōn peccāverint, sed mihi sontī: quī quoniam arēnæ maris numerum meīs tot peccātīs et vitiīs, Domine, meīs tot peccātīs et vitiīs superāvī, propter quæ tot vitia dignus nōn sum, quī cælī sublīmitātem aspiciam, ita ferreīs crucior vinculīs, ut nōn sit attollendī capitis, aut respīrandī potestās; adeō īram tuam incendī, et tē tot, tanta, tam nefāria scelera committēns, dum tuæ voluntātī nōn obtemperō, nec tua præcepta exsequor, offendī.
 \p
-“Quamobrem flexīs animī genibus precor, ut in mē ūtāre clēmentiā, Domine. Peccāvī, Domine, peccāvī, et culpās meās cognōscō. Tē supplex ōrō, Domine, ignōsce, ignōsce mihi, nē mē prōrsum propter mea vitia perde, æternīsve pœnīs īrātus persequere, aut ad intima terræ loca damnātō: sed quī Deus es, Deus, inquam, eōrum, quōs peccāsse pænitet, exsere in mē tuam bonitātem singulārem, servandō indignum mē prō tuā tantā misericordiā. Ego tē per omnem vītam meam laudābō: tē, quem omnis laudat cælōrum potestās, glōriā præditum sempiternā. Āmēn.”
+“Quamobrem flexīs animī genibus precor, ut in mē ūtāre clēmentiā, Domine. Peccāvī, Domine, peccāvī, et culpās meās cognōscō. Tē supplex ōrō, Domine, ignōsce, ignōsce mihi, nē mē prōrsum propter mea vitia perde, æternīsve pœnīs īrātus persequere, aut ad intima terræ loca damnātō: sed quī Deus es, Deus, inquam, eōrum, quōs peccāsse pænitet, exsere in mē tuam bonitātem singulārem, servandō indignum mē prō tuā tantā misericordiā. Ego tē per omnem vītam meam laudābō: tē, quem omnis laudat cælōrum potestās, glōriā præditum sempiternā. Āmēn\f + \fr 33:13 \ft ‘Domine omnipotēns … Āmēn’ Castelliō ex Vulgātā addit; Hebraicē nōn est.\f*.”
 \p
 Itaque pācātus est eī Jōva, eumque, exaudītā ejus supplicātiōne, Hierosolymam in rēgnum suum redūxit: atque ita didicit Manasses, Jōvam esse Deum.
 \v 14 Deinde Dāvīdis urbī exteriōrem mūrum in alveō adstrūxit, quā Gehōn est ad occāsum, et quā per portam piscium ītur, circumque Ōphel: eumque mūrum fēcit altissimum. Item mīlitiæ ducēs per omnia mūnīta Jūdææ oppida disposuit:
@@ -974,11 +975,11 @@ Itaque pācātus est eī Jōva, eumque, exaudītā ejus supplicātiōne, Hieroso
 \v 6 In Manassēnsium quoque et Ephrāimīticōrum Simeōniōrumque usque ad Nephthālēnsēs oppidōrum dēsertīs circumquāque locīs,
 \v 7 ārās et lūcōs ēvertit: signa minūtātim contudit, et, discerptīs omnibus tōtīus Isrāēlītārum regiōnis simulācrīs, Hierosolymam rediit.
 \p
-\v 8 Annō autem rēgnī suī duodēvīcēsimō, terrā templōque pūrificātō, mīsit Sāphānem Asaliæ fīlium, et Maasejam prætōrem urbānum, et Jōham Jōāchazī fīlium commentāriēnsem, ad Jōvæ Deī suī templum reficiendum.
+\v 8 Annō autem rēgnī suī duodēvīcēsimō, terrā templōque pūrificātō, mīsit Sāphānem Asaliæ fīlium, et Maaseiam prætōrem urbānum, et Jōham Jōāchazī fīlium commentāriēnsem, ad Jōvæ Deī suī templum reficiendum.
 \v 9 Atque hī ad Helciam pontificem maximum profectī, acceptā pecūniā, quam in Jōvæ templō prōvenientem Lēvītæ līminis custōdēs ex Manassēnsibus et Ephrāimītīs, et ex omnibus Isrāēlītārum reliquiīs, exque omnibus Jūdæīs et Benjamītīs redēgerant, Hierosolymam revertērunt,
 \v 10 eamque trādidērunt operis cūrātōribus Jōvæ templō præpositīs: quam porrō operis cūrātōrēs in opere templī Jōvæ occupātī impenderent ad farciendum reficiendumque templum in fabrōs et strūctōrēs:
 \v 11 ad comparanda saxa quadrāta, lignaque ad commissūrās, et ad contignātiōnem domōrum, quās Jūdææ rēgēs dēstrūxerant.
-\v 12 Faciēbant autem hominēs opus fidēliter: quibus præfectī erant Jahathus et Abdiās Lēvītæ Merārī prōgnātī, Zachariāsque et Mosollāmus ex Cahathītīs ad urgendum opus, quī Lēvītæ omnēs mūsicōrum organōrum erant perītī.
+\v 12 Faciēbant autem hominēs opus fidēliter: quibus præfectī erant Jahathus et Abdiās Lēvītæ Merārī prōgnātī, Zacharīāsque et Mosollāmus ex Cahathīnīs ad urgendum opus, quī Lēvītæ omnēs mūsicōrum organōrum erant perītī.
 \v 13 Præerant et bajulīs, et tōtīus operis dīversa mūnera urgēbant: atque ex Lēvītīs item erant scrībæ et magistrātūs atque jānitōrēs.
 \p
 \v 14 In dēprōmendā autem pecūniā, quæ in Jōvæ templum illāta fuerat, nactus Helciās pontifex librum lēgis Jōvæ per Mōsem lātæ,
@@ -987,7 +988,7 @@ Itaque pācātus est eī Jōva, eumque, exaudītā ejus supplicātiōne, Hieroso
 \v 17 argentum in Jōvæ templō repertum cōnflāvisse, idque præfectīs et operis cūrātōribus trādidisse.
 \v 18 Tum prætereā rēgī indicāvit īdem Sāphān scrība, librum sibi ab Helciā pontifice datum, eumque apud rēgem legere cœpit.
 \v 19 Rēx audītā lēgis ōrātiōne, scissā veste
-\v 20 imperāvit Helciæ et Ahīchāmō Sāphānis fīliō, et Abdōnī Michæ fīliō, et Sāphānī scrībæ, et Asajæ rēgiō stīpātōrī,
+\v 20 imperāvit Helciæ et Ahīchāmō Sāphānis fīliō, et Abdōnī Michæ fīliō, et Sāphānī scrībæ, et Asaiæ rēgiō stīpātōrī,
 \v 21 ut Jōvam percontātum īrent tum prō ipsō tum prō Isrāēlītārum atque Jūdæōrum reliquīs, super verbīs librī repertī: magnam enim Jōvæ bīlem in ipsōs effūsam esse, quōrum patrēs nōn cūrāssent, ut ex Jōvæ mandātō omnia in librō scrīpta exsequerentur.
 \p
 \v 22 Tum Helciās et cēterī rēgiī Holdam adeunt vātem Sellumī Thocoathi fīliī, Hasræ nepōtis, vestium custōdis, uxōrem, Hierosolymīs in alterā urbis parte habitantem, eīque rem expōnunt.
@@ -1015,14 +1016,14 @@ Hæc rēs postquam relāta rēgī est:
 \v 6 et pascha immolārent, lūstrātīque, cognātōs suōs ad exsequendum Jōvæ mandātum, ā Mōse trāditum, īnstruerent.
 \v 7 Excēpit autem Jōsīās populāribus ovīnum caprīnumque pecus, vidēlicet agnōs et hædōs, idque omne ad paschæ victimās, prō eōrum numerō, quī aderant, vidēlicet trīgintā mīllia, et boum tria mīllia, atque hæc ex rēgiīs facultātibus.
 \v 8 Ejus quoque procerēs suā sponte sacerdōtum Lēvītārumque nātiōnī hæc excēpērunt. Helciās, Zacharīās et Jehīēl æditimī sacerdōtibus dedērunt ad pascha victimās sescentās et duo mīllia, bovēs autem trecentōs;
-\v 9 Choneniās autem, et Semejās, et Nathanaēl, ejus frātrēs, et Hasabiās, et Jejēl, et Jōzābādus, Lēvītārum prīncipēs, Lēvītīs largītī sunt victimārum quīnque mīllia, et bovēs quīngentōs.
+\v 9 Choneniās autem, et Semeiās, et Nathanaēl, ejus frātrēs, et Hasabiās, et Jeīēl, et Jōzābādus, Lēvītārum prīncipēs, Lēvītīs largītī sunt victimārum quīnque mīllia, et bovēs quīngentōs.
 \p
 \v 10 Ita īnstrūctō negōtiō, et sacerdōtibus in suās prōvinciās, et Lēvītīs in suōs ōrdinēs distribūtīs, jussū rēgis
 \v 11 immolātum est pascha, sacerdōtibus sanguinem ex Lēvītārum manū spargentibus, Lēvītīs autem dēglūbentibus,
 \v 12 dētractīs solidī sacrificiī hostiīs, quæ ad partītiōnem familiārum populārium accommodātæ, Jōvæ lībārentur, ut præscrīptum est in librō Mōsis. Atque ita in būbus factum est.
 \v 13 Et paschæ quidem victimās ignī, ut rītus est, torruērunt Lēvītæ: sacra autem ōllīs, caccabīs et ahēnīs cocta, prōtinus in omnem plēbem dīvīsērunt.
 \v 14 Deinde sibi et sacerdōtibus cibum parārunt: quippe sacerdōtibus Aharōnis circā solida sacrificia et adipēs ad noctem usque occupātīs: proptereā Lēvītæ sibi et sacerdōtibus Aharōne nātīs ēscās parārunt.
-\v 15 Cantōrēs autem, Āsāphō prōgnātī, suum mūnus obībant ex mandātō Dāvīdis, et Āsāphī, et Hēmānis, et Jeduthūnis rēgiī fātidicī: et jānitōrēs ad quamque portam aderant, nūllō eōrum suum mūnus omittente, quoniam eōrum cognātī Lēvītæ cibum iīs parābant.
+\v 15 Cantōrēs autem, Āsāphō prōgnātī, suum mūnus obībant ex mandātō Dāvīdis, et Āsāphī, et Hēmānis, et Jedūthūnis rēgiī fātidicī: et jānitōrēs ad quamque portam aderant, nūllō eōrum suum mūnus omittente, quoniam eōrum cognātī Lēvītæ cibum iīs parābant.
 \v 16 Ita īnstrūctō eō diē omnī Jōvæ operātū ad agendum pascha, et ad solida sacrificia ad āram Jōvæ facienda jussū Jōsīæ rēgis:
 \v 17 ēgērunt tum Isrāēlītæ, quī aderant, pascha et azȳmālia septem diēbus,
 \v 18 quāle pascha nūllum in Isrāēlītīs āctum erat ā tempore Samuēlis vātis: nec tāle ēgerant ūllum ūllī rēgēs Isrāēlītārum, quāle ēgērunt Jōsīās, et sacerdōtēs, et Lēvītæ, et omnēs, quī aderant Jūdæī et Isrāēlītæ atque Hierosolymītānī.
@@ -1040,7 +1041,7 @@ Hæc rēs postquam relāta rēgī est:
 
 \c 36
 \p
-\v 1 In Jōsīæ locum suffectus est ab incolīs in rēgnum Hierosolymīs Jōāchazus ejus fīlius
+\v 1 In Jōsīæ locum suffectus est ab incolīs in rēgnum Hierosolymīs Jōāchazus\f + \fr 36:1 \ft Jōāchazus Paral. I 3:15 et Jer. 22:11 Sellumus dīcitur.\f* ejus fīlius
 \v 2 annum ætātis agēns vīcēsimum tertium: quī cum Hierosolymīs trēs mēnsēs rēgnāsset:
 \v 3 abdicāvit eum Ægyptī rēx Hierosolymīs, et multātā gente centum argentī talentīs, et ūnō aurī,
 \v 4 rēgem creāvit Jūdææ et Hierosolymæ Eliācīmum illīus frātrem, mūtātō ejus nōmine in Jōācimum; captumque Jōāchazum ejus frātrem abdūxit in Ægyptum.
@@ -1052,9 +1053,9 @@ Hæc rēs postquam relāta rēgī est:
 \p
 Eī successit in rēgnum Jōāchin ejus fīlius,
 \v 9 annum ætātis agēns octāvum. Is cum contrā Jōvæ voluntātem vīvēns, rēgnāvisset Hierosolymīs mēnsēs trēs et diēs decem:
-\v 10 ineunte vēre mīsit rēx Nabūchodonosor, quī eum Babylōnem cum ēlegantiōre templī Jōvæ supellectile abdūcerent; et ejus frātrem Sedecīam Jūdææ et Hierosolymæ rēgem cōnstituit.
+\v 10 ineunte vēre mīsit rēx Nabūchodonosor, quī eum Babylōnem cum ēlegantiōre templī Jōvæ supellectile abdūcerent; et ejus frātrem\f + \fr 36:10 \ft Sīc Hebraicē (אָחִיו); Rēg. II 24:17 patruus est, ut Paral. I 3:15 Jōsīæ fīlius.\f* Sedecīam Jūdææ et Hierosolymæ rēgem cōnstituit.
 \p
-\v 11 Sedecīās annō ætātis suæ ūndecimō rēgnum adeptus, rēgnāvit Hierosolymīs annōs ūndecim,
+\v 11 Sedecīās annō ætātis suæ ūndecimō\f + \fr 36:11 \ft Hebraicē בֶּן־עֶשְׂרִים וְאַחַת שָׁנָה, ‘vīcēsimō prīmō’, ut Rēg. II 24:18.\f* rēgnum adeptus, rēgnāvit Hierosolymīs annōs ūndecim,
 \v 12 et contrā Jōvæ Deī suī voluntātem agēns, nōn sē Jēremīæ vātī submīsit, ā quō ex Jōvæ mandātō monēbātur,
 \v 13 sed contrā rēgem Nabūchodonosōrem, cui Deum jūrāverat, rebellāvit, et ad Jōvam, Isrāēlītārum Deum, nōn redīre, obfirmātā cervīce et pertinācī animō, persevērāvit.
 \v 14 Omnēs quoque, tum sacerdōtum, tum populī prīncipēs, omnia gentium imitātī flāgitia, crīmen auxērunt, et Jōvæ templum ab eō Hierosolymīs cōnsecrātum polluērunt.

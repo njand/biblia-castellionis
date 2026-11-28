@@ -2,13 +2,13 @@
 
 22 verses, 432 words. Each item is the whole verse as proposed: spelling by the approved rules, macrons, quotation marks and layout. **Bold** words are flagged (⚑), with their evidence; the rest are the lexicon's only marking (WordPress 2019 agreeing or silent), homographs that WordPress 2019 chose and your settled forms mark alike (decision 6, 2026-11-08), or the approved spelling rules. `layout` marks a verse whose quotation marks, `\qt` (shown in _italics_) or poetry were placed by reading it. Summary, rates and how to apply: `data/review/mark6-16-stages3-5.md`.
 
-Flagged: 76 homograph+settled, 20 decided, 11 homograph, 8 capital, 2 unknown, 2 settled, 1 punctuation.
+Flagged: 75 homograph+settled, 20 decided, 12 homograph, 8 capital, 2 unknown, 2 settled, 1 punctuation.
 
 ## Ezra 6
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 6:1** · ⚑ 3
    \p Tunc rēx Dārīus imperāvit, ut in **librāriā**, **ubi** thēsaurī Babylōne **conditī** erant, vestīgārētur.
@@ -93,7 +93,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Hierosolymītānōrum* capital: draft *hierosolymitanorum*
    - ⚑ *opus* homograph+settled: lexicon Opūs [W] · opus [MW]; Gaffiot ŏpus; settled opus 137
    - ⚑ *Deō* homograph+settled: lexicon Deō [MW] · Dēō [W]; Gaffiot dĕus; settled deō 466
-   - ⚑ *utī* homograph+settled: lexicon Utī [MW] · uti [W] · ūtī [MW]; Gaffiot ŭtī · Utī · ūtī; settled utī 23, ūtī 4
+   - ⚑ *utī* homograph: lexicon Utī [MW] · uti [W] · ūtī [MW]; Gaffiot ŭtī · Utī · ūtī; settled utī 20, ūtī 7
    - ⚑ *sine* homograph+settled: lexicon Sine [MW] · sīne [MW]; Gaffiot sĭnĕ · Sĭnis; settled sine 112, sīne 1
    - spelling (approved rules): quotidie → cotidie
    **Apply:** `Ezra.6.9` la: `\v 9 Ac quae opus erunt, tauri, arietes, agni ad sacrificandum caeli Deo, tum frumentum, sal, vinum, oleum; haec uti illis hierosolymitanorum sacerdotum arbitratu quotidie sine dubio subministrentur:` → `\v 9 Ac quæ opus erunt, taurī, arietēs, agnī ad sacrificandum cælī Deō, tum frūmentum, sāl, vīnum, oleum; hæc utī illīs Hierosolymītānōrum sacerdōtum arbitrātū cotīdiē sine dubiō subministrentur:`
@@ -106,7 +106,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    **Apply:** `Ezra.6.10` la: `\v 10 ut habeant, unde caelesti Deo suaviter olentia libent, proque regis et ejus filiorum vita supplicent.` → `\v 10 ut habeant, unde cælestī Deō suāviter olentia lībent, prōque rēgis et ejus fīliōrum vītā supplicent.`
 11. **Ezra 6:11** · ⚑ 8
    Atque **hoc** imperō, ut **quisquis** hominum **hoc** mandātum immūtāverit; **is** in tignō ex **ipsīus** ædibus **dētractō** et ērēctō suspendātur, ejusque **domus** hanc ob rem **pūblicāta** complānētur.
-   - ⚑ *hoc* ×2 homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* ×2 homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    - ⚑ *quisquis* homograph+settled: lexicon quisquis [MW] · quīsquīs [W]; Gaffiot quisquis · quidquid; settled quisquis 102
    - ⚑ *is* homograph+settled: lexicon is [MW] · īs [MW]; Gaffiot ĭs · ĕō; settled is 423
    - ⚑ *ipsīus* homograph+settled: lexicon ipsīus [M] · ipsī̆us [W]; Gaffiot ipsĕ; settled ipsīus 60
@@ -121,7 +121,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *nōmen* homograph+settled: lexicon nomēn [M] · nōmen [MW]; Gaffiot nōmĕn · nŏmē; settled nōmen 244
    - ⚑ *ibi* homograph+settled: lexicon ibī [M] · ibī̆ [W] · ībī [W]; Gaffiot ĭbī · ībis · Ībis; settled ibi 184, ībī 1
    - ⚑ *manum* homograph+settled: lexicon manum [MW] · mānum [MW]; Gaffiot manŏn · mānus · mănŭs; settled manum 114
-   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 523, hōc 100
+   - ⚑ *hoc* homograph+settled: lexicon hoc [MW] · hōc [MW]; Gaffiot hōc · hĭc · hīc; settled hoc 513, hōc 110
    **Apply:** `Ezra.6.12` la: `\v 12 Deus autem, qui suum nomen ibi collocavit, omnem vel regem vel privatum hominem perdat, qui ad istud hierosolymitanum templum vel immutandum vel corrumpendum manum admoverit. Ego Darius hoc sedulo faciendum impero.` → `\v 12 Deus autem, quī suum nōmen ibi collocāvit, omnem vel rēgem vel prīvātum hominem perdat, quī ad istud Hierosolymītānum templum vel immūtandum vel corrumpendum manum admōverit. Ego Dārīus hoc sēdulō faciendum imperō.”`
 13. **Ezra 6:13** · ⚑ 5
    \p Tum **Thathanais** **Syriæ** prætor et **Stharbōzanais**, **eōrumque** sociī Dārīī **rēgis** mandātum dīligenter exsecūtī sunt.

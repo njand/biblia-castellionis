@@ -152,7 +152,7 @@ point 9). The Gospels' three words marked the *e* long.
 Gaffiot *vallum*, *vallō*, *circumvallō*, the *a* short by nature (long only by position); 2 Chr 23:7 *circumvallābunt*
 follows it (`2chr1-36-edition.md` point 9).
 
-**Decision:** accept (Nathan, 2026-11-28, "None, go ahead": `2chr1-36-edition.md` point 9)
+**Decision:** accept (Nathan, 2026-11-28: 2 Kgs 11:8 and Luke 19:43 by "None, go ahead", `2chr1-36-edition.md` point 9; 2 Kgs 25:1, which the walk-through had not named and Claude applied with them, confirmed afterwards: "Gaffiot says that the a in vallum is short")
 
 1. **2 Kgs 11:8**
     **Apply:** `2Kgs.11.8` la: `undique circumvāllābitis` → `undique circumvallābitis`

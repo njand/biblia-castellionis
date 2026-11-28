@@ -2,25 +2,25 @@
 
 70 verses, 528 words. Each item is the whole verse as proposed: spelling by the approved rules, macrons, quotation marks and layout. **Bold** words are flagged (⚑), with their evidence; the rest are the lexicon's only marking (WordPress 2019 agreeing or silent), homographs that WordPress 2019 chose and your settled forms mark alike (decision 6, 2026-11-08), or the approved spelling rules. `layout` marks a verse whose quotation marks, `\qt` (shown in _italics_) or poetry were placed by reading it. Summary, rates and how to apply: `data/review/mark6-16-stages3-5.md`.
 
-Flagged: 118 decided, 43 homograph+settled, 26 settled, 6 unknown, 4 homograph, 1 punctuation, 1 capital.
+Flagged: 121 decided, 43 homograph+settled, 24 settled, 4 unknown, 4 homograph, 1 punctuation, 1 capital.
 
 ## Ezra 2
 
 To accept the chapter but some verses, write e.g. `accept all except 14, 22` (item numbers are verse numbers).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-28: the edition summary, "None, go ahead"; settled for now on "Yes, do both")
 
 1. **Ezra 2:1** · ⚑ 1
    \p Atque hī sunt prōvinciālēs, quī ex captīvīs, quōs Nabūchodonosor Babylōniæ rēx Babylōnem dēportāverat, discessērunt, et Hierosolymam et in Jūdæam **sua** quīque in oppida rediērunt:
    - ⚑ *sua* decided: accusative neuter plural with *oppida* (*sua quīque in oppida rediērunt*, each to his own town: the KJV *every one unto his city*); the preview's *suā* (ablative) wrong (reader r1, 2026-11-27) (pipeline: suā, homograph; lexicon Suā [MW] · sua [MW]; Gaffiot Suē · sŭus; settled suā 190, sua 98)
    **Apply:** `Ezra.2.1` la: `\p \v 1 Atque hi sunt provinciales, qui ex captivis, quos Nabuchodonosor Babyloniae rex Babylonem deportaverat, discesserunt, et Hierosolymam et in Judaeam sua quique in oppida redierunt:` → `\p \v 1 Atque hī sunt prōvinciālēs, quī ex captīvīs, quōs Nabūchodonosor Babylōniæ rēx Babylōnem dēportāverat, discessērunt, et Hierosolymam et in Jūdæam sua quīque in oppida rediērunt:`
 2. **Ezra 2:2** · ⚑ 12
-   quī quidem vēnērunt cum **Zorobabele**, **Jēsūā**, **Nehemiā**, **Sarajā**, **Reēlejā**, Mardochæō, **Belsāne**, **Mesphāre**, **Beguai**, **Rehūmō** et **Baanā**. Hominum, inquam, Isrāēlītārum numerus **hic** **est**.
+   quī quidem vēnērunt cum **Zorobabele**, **Jēsūā**, **Nehemiā**, **Saraiā**, **Reēleiā**, Mardochæō, **Belsāne**, **Mesphāre**, **Beguai**, **Rehūmō** et **Baanā**. Hominum, inquam, Isrāēlītārum numerus **hic** **est**.
    - ⚑ *Zorobabele* decided: Zerubbabel, ablative after *cum*: the stem unmarked as the settled *Zorobabelis*, *Zorobabelem*, *Zorobabel* (Matt 1:12–13); the preview's *Zorobabēle* wrong (reader r1, 2026-11-27) (pipeline: Zorobabēle, lexicon; lexicon Zorobabēle [W])
    - ⚑ *Jēsūā* decided: Jeshua (יֵשׁוּעַ tsere, shureq): the stem as the settled *Jēsūs* (the same Hebrew name) and 2 Chronicles' *Jēsūa* (31:15); ablative (*cum*, *prōgnātī*, *nātī*): first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); replaces the preview's *Jesua* (names reader, 2026-11-27) (pipeline: Jesua, unknown; no source)
    - ⚑ *Nehemiā* decided: Nehemiah (נְחֶמְיָה segol: no long stem vowel), after *cum*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); replaces the preview's *Nehemia* (names reader, 2026-11-27) (pipeline: Nehemia, unknown; no source)
-   - ⚑ *Sarajā* decided: Seraiah, ablative after *cum*: the stem unmarked as the settled *Sarajam*, *Sarajas* (2 Kings 25); the first-declension ablative *-ā*, as the settled *cum Sīsarā*, *ā Gabā*; the preview's *Saraja* (reader r1, 2026-11-27) (pipeline: Saraja, unknown; no source)
-   - ⚑ *Reēlejā* decided: Reelaiah (רְעֵלָיָה tsere; the qamets is Castellio's *e* before the *j*, unmarked), after *cum*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Reeleja* (names reader, 2026-11-27) (pipeline: Reeleja, unknown; no source)
+   - ⚑ *Saraiā* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Saraia, unknown; no source)
+   - ⚑ *Reēleiā* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Reeleia, unknown; no source)
    - ⚑ *Belsāne* decided: Bilshan (בִּלְשָׁן qamets), ablative after *cum*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Belsane* (names reader, 2026-11-27) (pipeline: Belsane, unknown; no source)
    - ⚑ *Mesphāre* decided: Mispar (מִסְפָּר qamets), ablative after *cum*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Mesphare* (names reader, 2026-11-27) (pipeline: Mesphare, unknown; no source)
    - ⚑ *Beguai* unknown: no source
@@ -28,7 +28,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Baanā* decided: Baanah, ablative after *cum* (*Rehumo et Baanā*): the stem unmarked as the settled *Baana*, *Baanam* (2 Sam 4:2, 1 Kgs 4:12); ablative *-ā*; the preview's *Baana* (reader r1, 2026-11-27) (pipeline: Baana, settled; settled baana 3)
    - ⚑ *hic* homograph: lexicon hic [MW] · hīc [MW]; Gaffiot hĭc · hīc; settled hīc 190, hic 154
    - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 3329
-   **Apply:** `Ezra.2.2` la: `\v 2 qui quidem venerunt cum Zorobabele, Jesua, Nehemia, Saraja, Reeleja, Mardochaeo, Belsane, Mesphare, Beguai, Rehumo et Baana. Hominum, inquam, Israelitarum numerus hic est.` → `\v 2 quī quidem vēnērunt cum Zorobabele, Jēsūā, Nehemiā, Sarajā, Reēlejā, Mardochæō, Belsāne, Mesphāre, Beguai, Rehūmō et Baanā. Hominum, inquam, Isrāēlītārum numerus hic est.`
+   **Apply:** `Ezra.2.2` la: `\v 2 qui quidem venerunt cum Zorobabele, Jesua, Nehemia, Saraia, Reeleia, Mardochaeo, Belsane, Mesphare, Beguai, Rehumo et Baana. Hominum, inquam, Israelitarum numerus hic est.` → `\v 2 quī quidem vēnērunt cum Zorobabele, Jēsūā, Nehemiā, Saraiā, Reēleiā, Mardochæō, Belsāne, Mesphāre, Beguai, Rehūmō et Baanā. Hominum, inquam, Isrāēlītārum numerus hic est.`
 3. **Ezra 2:3** · ⚑ 2
    **Ā** **Pharōsō** ortī, duo mīllia centum septuāgintā duo.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
@@ -44,12 +44,12 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Ārā* homograph+settled: lexicon ara [M] · arā [MW] · āra [MW] · ārā [MW]; Gaffiot āra · ăra; settled ārā 64, āra 8
    **Apply:** `Ezra.2.5` la: `\v 5 Ab Ara septingenti septuaginta quinque.` → `\v 5 Ab Ārā septingentī septuāgintā quīnque.`
 6. **Ezra 2:6** · ⚑ 4
-   **Ā** **Phahatmōabō** ex **Jēsūajōābī** **nātīs** duo mīllia octingentī duodecim.
+   **Ā** **Phahathmōabō** ex **Jēsūajōābī** **nātīs** duo mīllia octingentī duodecim.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Phahatmōabō* decided: Pahath-moab (פַחַת מוֹאָב): *Mōab-* as the settled *Mōabum*, *Mōabītæ* (the second *a* unmarked, as settled); after *ā*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Phahatmoabo* (names reader, 2026-11-27) (pipeline: Phahatmoabo, unknown; no source)
+   - ⚑ *Phahathmōabō* decided: Pahath-moab (פַּחַת מוֹאָב), 8:4, 10:30 and Nehemiah: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Phahathmoabo, unknown; no source)
    - ⚑ *Jēsūajōābī* decided: Jeshua-Joab (יֵשׁוּעַ יוֹאָב), printed as one word (1738 *Iesuaioabi*; r1 kept it), genitive with *nātīs* (as 2:40 *Odaviæ nātīs*): *Jēsūa-* as 2:2's *Jēsūā*, *-jōāb-* as the settled *Jōābō*; the *a* before the *j* unmarked; replaces the preview's *Jesuajoabi* (names reader, 2026-11-27) (pipeline: Jesuajoabi, unknown; no source)
    - ⚑ *nātīs* homograph+settled: lexicon natis [MW] · natīs [MW] · nātis [MW] · nātīs [MW]; Gaffiot nătis · nāscō · nāta; settled nātīs 33
-   **Apply:** `Ezra.2.6` la: `\v 6 A Phahatmoabo ex Jesuajoabi natis duo millia octingenti duodecim.` → `\v 6 Ā Phahatmōabō ex Jēsūajōābī nātīs duo mīllia octingentī duodecim.`
+   **Apply:** `Ezra.2.6` la: `\v 6 A Phahathmoabo ex Jesuajoabi natis duo millia octingenti duodecim.` → `\v 6 Ā Phahathmōabō ex Jēsūajōābī nātīs duo mīllia octingentī duodecim.`
 7. **Ezra 2:7** · ⚑ 2
    Ab **Elamō** mīlle **ducentī** quīnquāgintā quattuor.
    - ⚑ *Elamō* decided: Elam (עֵילָם), ablative (*ab*, *ex*, *prōgnātus*): the stem unmarked as the settled *Elamus* (Gen 10:22), the ending second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Elamo* (names reader, 2026-11-27) (pipeline: Elamo, unknown; no source)
@@ -57,10 +57,10 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - spelling (approved rules): quatuor → quattuor
    **Apply:** `Ezra.2.7` la: `\v 7 Ab Elamo mille ducenti quinquaginta quatuor.` → `\v 7 Ab Elamō mīlle ducentī quīnquāgintā quattuor.`
 8. **Ezra 2:8** · ⚑ 2
-   **Ā** **Zathū** nōngentī quadrāgintā quīnque.
+   **Ā** **Zattū** nōngentī quadrāgintā quīnque.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Zathū* decided: Zattu (זַתּוּא shureq), indeclinable after *ā*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Zathu* (names reader, 2026-11-27) (pipeline: Zathu, unknown; no source)
-   **Apply:** `Ezra.2.8` la: `\v 8 A Zathu nongenti quadraginta quinque.` → `\v 8 Ā Zathū nōngentī quadrāgintā quīnque.`
+   - ⚑ *Zattū* decided: Zattu (זַתּוּא), 10:27, Neh 7:13, 10:14: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Zattu, unknown; no source)
+   **Apply:** `Ezra.2.8` la: `\v 8 A Zattu nongenti quadraginta quinque.` → `\v 8 Ā Zattū nōngentī quadrāgintā quīnque.`
 9. **Ezra 2:9** · ⚑ 2
    **Ā** **Zachæō** septingentī sexāgintā.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
@@ -132,25 +132,25 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Bēthlehemō* decided: Bethlehem, ablative after *ā*: the settled stem *Bēthlehem-* (*Bēthlehemā*, *Bēthlehemæ*, *Bēthlehemītæ*: short second *e*); the preview's *Bēthlehēmō* wrong (reader r1, 2026-11-27) (pipeline: Bēthlehēmō, lexicon; lexicon Bēthlehēmō [W])
    **Apply:** `Ezra.2.21` la: `\v 21 A Bethlehemo centum viginti tres.` → `\v 21 Ā Bēthlehemō centum vīgintī trēs.`
 22. **Ezra 2:22** · ⚑ 1
-   **Netōphænsēs** quīnquāgintā sex.
-   - ⚑ *Netōphænsēs* decided: the men of Netophah (נְטֹפָה holem): *Netōph-* as the settled *Netōphātīta* (2 Kgs 25:23), *Nethōphātēnsis* (2 Sam 23:28); *-ēnsēs* as the settled *Bēthēlēnsēs* (this list, 2:28); replaces the preview's *Netophænses* (names reader, 2026-11-27) (pipeline: Netophænses, unknown; no source)
-   **Apply:** `Ezra.2.22` la: `\v 22 Netophaenses quinquaginta sex.` → `\v 22 Netōphænsēs quīnquāgintā sex.`
+   **Nethōphænsēs** quīnquāgintā sex.
+   - ⚑ *Nethōphænsēs* decided: Netophah (נְטֹפָה), the settled stem *Nethōph-* (2 Sam 23:28–29, 1 Chr 2:54, 9:16): one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Nethophænses, unknown; no source)
+   **Apply:** `Ezra.2.22` la: `\v 22 Nethophaenses quinquaginta sex.` → `\v 22 Nethōphænsēs quīnquāgintā sex.`
 23. **Ezra 2:23** · ⚑ 2
-   **Anāthōtēnsēs** centum vīgintī **octō**.
-   - ⚑ *Anāthōtēnsēs* decided: the men of Anathoth: *Anāthōt-* as the settled *Anāthōtha*, *Anāthōthēnsis* (2 Sam 23:27; Castellio's *t* kept here), *-ēnsēs* as *Bēthēlēnsēs*; replaces the preview's *Anathotenses* (names reader, 2026-11-27) (pipeline: Anathotenses, unknown; no source)
+   **Anāthōthēnsēs** centum vīgintī **octō**.
+   - ⚑ *Anāthōthēnsēs* decided: Anathoth (עֲנָתוֹת), the settled *Anāthōth-*: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Anāthōthēnsēs, settled; settled anāthōthēnsēs 1)
    - ⚑ *octō* homograph+settled: lexicon octo [M] · octō [W]; Gaffiot octō; settled octō 24
-   **Apply:** `Ezra.2.23` la: `\v 23 Anathotenses centum viginti octo.` → `\v 23 Anāthōtēnsēs centum vīgintī octō.`
+   **Apply:** `Ezra.2.23` la: `\v 23 Anathothenses centum viginti octo.` → `\v 23 Anāthōthēnsēs centum vīgintī octō.`
 24. **Ezra 2:24** · ⚑ 1
    Ab **Azmavethō** ortī quadrāgintā duo.
    - ⚑ *Azmavethō* decided: Azmaveth, after *ab*: the stem unmarked as the settled *Azmavethus* (2 Sam 23:31), the ending second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); replaces the preview's *Azmavetho* (names reader, 2026-11-27) (pipeline: Azmavetho, unknown; no source)
    **Apply:** `Ezra.2.24` la: `\v 24 Ab Azmavetho orti quadraginta duo.` → `\v 24 Ab Azmavethō ortī quadrāgintā duo.`
 25. **Ezra 2:25** · ⚑ 4
-   **Ā** **Cariathjārīmō** **Cephīrānī** et **Bērōthēnsēs** septingentī quadrāgintā trēs.
+   **Ā** **Cariathjārīmō** **Caphīrānī** et **Bērōthēnsēs** septingentī quadrāgintā trēs.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
    - ⚑ *Cariathjārīmō* decided: Kiriath-jearim, ablative after *ā*: the settled *Cariathjārīmum* (Josh 9:17) and 2 Chr 1:4's row *Cariathjārīmō*; the draft's *Cariathiarimo* keeps 1738's *i* for the consonant (draft fix in r1.md: apply it first); unknown to the preview (reader r1, 2026-11-27) (pipeline: Cariathjārīmō, settled; settled cariathjārīmō 1)
-   - ⚑ *Cephīrānī* decided: the men of Chephirah (כְּפִירָה hireq-yod): *-phīr-* as the settled *Caphīra* (Josh 9:17, 18:26), *-ānus* long (as *Gabāānus*); replaces the preview's *Cephirani* (names reader, 2026-11-27) (pipeline: Cephirani, unknown; no source)
+   - ⚑ *Caphīrānī* decided: Chephirah (כְּפִירָה), Josh 9:17, 18:26 *Caphīra*: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Caphirani, unknown; no source)
    - ⚑ *Bērōthēnsēs* decided: the men of Beeroth: the settled *Bērōthēnsis* (2 Sam 23:37), *Bērōtha*; replaces the preview's *Berothenses* (names reader, 2026-11-27) (pipeline: Berothenses, unknown; no source)
-   **Apply:** `Ezra.2.25` la: `\v 25 A Cariathjarimo Cephirani et Berothenses septingenti quadraginta tres.` → `\v 25 Ā Cariathjārīmō Cephīrānī et Bērōthēnsēs septingentī quadrāgintā trēs.`
+   **Apply:** `Ezra.2.25` la: `\v 25 A Cariathjarimo Caphirani et Berothenses septingenti quadraginta tres.` → `\v 25 Ā Cariathjārīmō Caphīrānī et Bērōthēnsēs septingentī quadrāgintā trēs.`
 26. **Ezra 2:26** · ⚑ 3
    Ab **Harāmā** et **Gabā** **sescentī** vīgintī ūnus.
    - ⚑ *Harāmā* decided: Ramah, ablative after *ab* (*Ab Harāmā et Gabā*): the settled *Harāma* (Josh 19:36); ablative *-ā*; the preview's *Harāma* (reader r1, 2026-11-27) (pipeline: Harāma, settled; settled harāma 1)
@@ -189,16 +189,15 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Hārimō* decided: Harim (חָרִם qamets; hireq), after *ab*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Harimo* (names reader, 2026-11-27) (pipeline: Hārimō, settled; settled hārimō 1)
    **Apply:** `Ezra.2.32` la: `\v 32 Ab Harimo trecenti viginti.` → `\v 32 Ab Hārimō trecentī vīgintī.`
 33. **Ezra 2:33** · ⚑ 3
-   **Ā** **Lōdādīde** et **Ōnōne** septingentī vīgintī quīnque.
+   **Ā** **Lōdhādīde** et **Ōnōne** septingentī vīgintī quīnque.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Lōdādīde* decided: Lod and Hadid (לֹד holem; חָדִיד qamets, hireq-yod), printed as one word (1738 *Lodadide*; r1 kept it), ablative after *ā*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Lodadide* (names reader, 2026-11-27) (pipeline: Lodadide, unknown; no source)
+   - ⚑ *Lōdhādīde* decided: Lod-hadid (לֹד חָדִיד), as Neh 7:37; the Hebrew's *ḥ* (Neh 11:34 *Hādīd*): one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Lodhadide, unknown; no source)
    - ⚑ *Ōnōne* decided: Ono (אוֹנוֹ holem, holem; Greek Ὠνώ), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Onone* (names reader, 2026-11-27) (pipeline: Onone, unknown; no source)
-   **Apply:** `Ezra.2.33` la: `\v 33 A Lodadide et Onone septingenti viginti quinque.` → `\v 33 Ā Lōdādīde et Ōnōne septingentī vīgintī quīnque.`
-34. **Ezra 2:34** · ⚑ 2
-   **Ā** **Jerēchōne** trecentī quadrāgintā quīnque.
-   - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Jerēchōne* decided: Jericho (יְרֵחוֹ tsere, holem; Greek Ἱεριχώ), Castellio's *Jerecho* (the settled books' *Hierichūs* is his other form, kept as r1 asked), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Jerechone* (names reader, 2026-11-27) (pipeline: Jerechone, unknown; no source)
-   **Apply:** `Ezra.2.34` la: `\v 34 A Jerechone trecenti quadraginta quinque.` → `\v 34 Ā Jerēchōne trecentī quadrāgintā quīnque.`
+   **Apply:** `Ezra.2.33` la: `\v 33 A Lodhadide et Onone septingenti viginti quinque.` → `\v 33 Ā Lōdhādīde et Ōnōne septingentī vīgintī quīnque.`
+34. **Ezra 2:34** · ⚑ 1
+   Ab **Hierichūnte** trecentī quadrāgintā quīnque.
+   - ⚑ *Hierichūnte* decided: Jericho (יְרֵחוֹ), the settled *Hierichūnt-*; *ab* before it, as Neh 7:36: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Hierichūnte, settled; settled hierichūnte 9)
+   **Apply:** `Ezra.2.34` la: `\v 34 Ab Hierichunte trecenti quadraginta quinque.` → `\v 34 Ab Hierichūnte trecentī quadrāgintā quīnque.`
 35. **Ezra 2:35** · ⚑ 3
    **Ā** **Senāā** tria mīllia **sescentī** trīgintā.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
@@ -207,22 +206,22 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - spelling (approved rules): sexcenti → sescenti
    **Apply:** `Ezra.2.35` la: `\v 35 A Senaa tria millia sexcenti triginta.` → `\v 35 Ā Senāā tria mīllia sescentī trīgintā.`
 36. **Ezra 2:36** · ⚑ 3 · layout
-   \p Sacerdōtēs **ā** **Jadajā** ortī ex stirpe **Jēsūæ** nōngentī septuāgintā trēs.
+   \p Sacerdōtēs **ā** **Jadaiā** ortī ex stirpe **Jēsūæ** nōngentī septuāgintā trēs.
    - ⚑ **layout**: paragraph: the priests, Levites, singers, gatekeepers, temple servants and Solomon's servants (2:36–58, 125 words); the KJV's ¶ and the BSB's break (b m), a sentence start after 2:35's full stop; the list 2:1–67 would run to 468 words in one paragraph (2 Kings' measure about 250), now 2:1–35 (225, the laity by family and town), 2:36–58 (125), 2:59–63 (71), 2:64–67 (47); 1738 has no indent in 2:2–70. The KJV's ¶ at 2:40, 2:41, 2:42, 2:43 and 2:55 (the BSB's b m there too) not followed: one-verse groups of 7–20 words inside the same list. The BSB's li1 lines left as prose, as 2 Chr 4 (reader r1, 2026-11-27)
    - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Jadajā* decided: Jedaiah (יְדַעְיָה), after *ā*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Jadaja* (names reader, 2026-11-27) (pipeline: Jadaja, unknown; no source)
+   - ⚑ *Jadaiā* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Jadaia, unknown; no source)
    - ⚑ *Jēsūæ* decided: Jeshua (יֵשׁוּעַ), genitive: the stem as the settled *Jēsūs* and 2 Chronicles' *Jēsūa*; replaces the preview's *Jesuæ* (names reader, 2026-11-27) (pipeline: Jēsūæ, settled; settled jēsūæ 1)
-   **Apply:** `Ezra.2.36` la: `\v 36 Sacerdotes a Jadaja orti ex stirpe Jesuae nongenti septuaginta tres.` → `\p \v 36 Sacerdōtēs ā Jadajā ortī ex stirpe Jēsūæ nōngentī septuāgintā trēs.`
+   **Apply:** `Ezra.2.36` la: `\v 36 Sacerdotes a Jadaia orti ex stirpe Jesuae nongenti septuaginta tres.` → `\p \v 36 Sacerdōtēs ā Jadaiā ortī ex stirpe Jēsūæ nōngentī septuāgintā trēs.`
 37. **Ezra 2:37** · ⚑ 1
    Ab **Emmēre** mīlle quīnquāgintā duo.
    - ⚑ *Emmēre* decided: Immer (אִמֵּר tsere), ablative after *ab*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Emmere* (names reader, 2026-11-27) (pipeline: Emmere, unknown; no source)
    **Apply:** `Ezra.2.37` la: `\v 37 Ab Emmere mille quinquaginta duo.` → `\v 37 Ab Emmēre mīlle quīnquāgintā duo.`
 38. **Ezra 2:38** · ⚑ 3
-   **Ā** **Phashūre** mīlle **ducentī** quadrāgintā septem.
+   **Ā** **Phasūre** mīlle **ducentī** quadrāgintā septem.
    - ⚑ *Ā* settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 1844
-   - ⚑ *Phashūre* decided: Pashhur (פַשְׁחוּר shureq; Greek Φασσούρ), ablative after *ā*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Phashure* (names reader, 2026-11-27) (pipeline: Phashure, unknown; no source)
+   - ⚑ *Phasūre* decided: the priestly family (פַּשְׁחוּר), 1 Chr 9:12 *Phasūris*: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Phasure, unknown; no source)
    - ⚑ *ducentī* homograph+settled: lexicon ducentī [MW] · dūcentī [MW]; Gaffiot dŭcentī · dūcō; settled ducentī 10
-   **Apply:** `Ezra.2.38` la: `\v 38 A Phashure mille ducenti quadraginta septem.` → `\v 38 Ā Phashūre mīlle ducentī quadrāgintā septem.`
+   **Apply:** `Ezra.2.38` la: `\v 38 A Phasure mille ducenti quadraginta septem.` → `\v 38 Ā Phasūre mīlle ducentī quadrāgintā septem.`
 39. **Ezra 2:39** · ⚑ 1
    Ab **Hārimō** mīlle septemdecim.
    - ⚑ *Hārimō* decided: Harim (חָרִם qamets; hireq), after *ab*: second-declension ablative *-ō* (after *ā/ab/ex* or *prōgnātī*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Harimo* (names reader, 2026-11-27) (pipeline: Hārimō, settled; settled hārimō 1)
@@ -260,11 +259,11 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - spelling (approved rules): Dedititii → Dediticii
    **Apply:** `Ezra.2.43` la: `\v 43 Dedititii prognati Siha, Hasupha, Tabbaotho,` → `\v 43 Dēditīciī prōgnātī Sīhā, Hasūphā, Tabbāōthō,`
 44. **Ezra 2:44** · ⚑ 3
-   **Cērōe**, **Sīaā**, **Phādōne**,
-   - ⚑ *Cērōe* decided: Keros (קֵרֹס tsere, holem), ablative of Castellio's *Ceroe* (1738 and 1573 *Ceroe*): the *o* and *e* apart, as the settled *Arōēre*, *Gelbōe*; the preview's ligature *œ* joined them; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Cerœ* (names reader, 2026-11-27) (pipeline: Cerœ, unknown; no source)
+   **Cērōsō**, **Sīaā**, **Phādōne**,
+   - ⚑ *Cērōsō* decided: Keros (קֵרֹס), Neh 7:47; 1738 and 1573 *Ceroe*: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Cērōsō, lexicon; lexicon cērōsō [W]; Gaffiot cērōsus)
    - ⚑ *Sīaā* decided: Siaha (סִיעֲהָא hireq-yod), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*) (as *Senāā* 2:35); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Siaa* (names reader, 2026-11-27) (pipeline: Siaa, unknown; no source)
    - ⚑ *Phādōne* decided: Padon (פָדוֹן qamets, holem; Greek Φαδών), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Phadone* (names reader, 2026-11-27) (pipeline: Phadone, unknown; no source)
-   **Apply:** `Ezra.2.44` la: `\v 44 Ceroe, Siaa, Phadone,` → `\v 44 Cērōe, Sīaā, Phādōne,`
+   **Apply:** `Ezra.2.44` la: `\v 44 Ceroso, Siaa, Phadone,` → `\v 44 Cērōsō, Sīaā, Phādōne,`
 45. **Ezra 2:45** · ⚑ 3
    **Lebānā**, **Hagābā**, **Accūbō**,
    - ⚑ *Lebānā* decided: Lebanah (לְבָנָה qamets), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Lebana* (names reader, 2026-11-27) (pipeline: Lebana, unknown; no source)
@@ -278,11 +277,11 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Hānāne* decided: Hanan (חָנָן qamets, qamets), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Hanane* (names reader, 2026-11-27) (pipeline: Hanane, unknown; no source)
    **Apply:** `Ezra.2.46` la: `\v 46 Hagabo, Samlai, Hanane,` → `\v 46 Hāgābō, Samlai, Hānāne,`
 47. **Ezra 2:47** · ⚑ 3
-   **Giddēle**, **Gahare**, **Raajā**,
+   **Giddēle**, **Gahare**, **Raaiā**,
    - ⚑ *Giddēle* decided: Giddel (גִדֵּל tsere), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Giddele* (names reader, 2026-11-27) (pipeline: Giddele, unknown; no source)
    - ⚑ *Gahare* unknown: no source
-   - ⚑ *Raajā* decided: Reaiah (רְאָיָה), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Raaja* (names reader, 2026-11-27) (pipeline: Raaja, unknown; no source)
-   **Apply:** `Ezra.2.47` la: `\v 47 Giddele, Gahare, Raaja,` → `\v 47 Giddēle, Gahare, Raajā,`
+   - ⚑ *Raaiā* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Raaia, unknown; no source)
+   **Apply:** `Ezra.2.47` la: `\v 47 Giddele, Gahare, Raaia,` → `\v 47 Giddēle, Gahare, Raaiā,`
 48. **Ezra 2:48** · ⚑ 3
    **Rasīne**, **Necōdā**, **Gazāmō**,
    - ⚑ *Rasīne* decided: Rezin, ablative in the list of *prōgnātī* (2:43): the same Hebrew רְצִין as the settled king *Razīn*, *Razīnem* (2 Kgs 15:37, 16:5), Castellio's *s* here kept; the preview lowered it to the common *rāsīne* (case flag after 2:47's comma): a name, capital as printed (reader r1, 2026-11-27) (pipeline: Rāsīne, lexicon; no source)
@@ -308,17 +307,17 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Harhūre* decided: Harhur (חַרְחוּר shureq), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Harhure* (names reader, 2026-11-27) (pipeline: Harhure, unknown; no source)
    **Apply:** `Ezra.2.51` la: `\v 51 Bacbuco, Hacupha, Harhure,` → `\v 51 Bacbūcō, Hacūphā, Harhūre,`
 52. **Ezra 2:52** · ⚑ 3
-   **Baslūthō**, **Mahīrā**, **Harsā**,
+   **Baslūthō**, **Mahīdā**, **Harsā**,
    - ⚑ *Baslūthō* decided: Bazluth (בַצְלוּת shureq), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Baslutho* (names reader, 2026-11-27) (pipeline: Baslutho, unknown; no source)
-   - ⚑ *Mahīrā* decided: Mehida (מְחִידָא hireq-yod; Castellio's *r*), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Mahira* (names reader, 2026-11-27) (pipeline: Mahira, unknown; no source)
+   - ⚑ *Mahīdā* decided: Mehida (מְחִידָא), Neh 7:54 and the Hebrew's *d*; 1573 *Mahira* here, *Mahida* there: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Mahida, unknown; no source)
    - ⚑ *Harsā* decided: Harsha (חַרְשָׁא), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); replaces the preview's *Harsa* (names reader, 2026-11-27) (pipeline: Harsa, unknown; no source)
-   **Apply:** `Ezra.2.52` la: `\v 52 Baslutho, Mahira, Harsa,` → `\v 52 Baslūthō, Mahīrā, Harsā,`
+   **Apply:** `Ezra.2.52` la: `\v 52 Baslutho, Mahida, Harsa,` → `\v 52 Baslūthō, Mahīdā, Harsā,`
 53. **Ezra 2:53** · ⚑ 3
-   **Barcōmō**, **Sīsarā**, **Thāmā**,
-   - ⚑ *Barcōmō* decided: Barkos (בַרְקוֹס holem), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Barcomo* (names reader, 2026-11-27) (pipeline: Barcomo, unknown; no source)
+   **Barcōsō**, **Sīsarā**, **Thāmā**,
+   - ⚑ *Barcōsō* decided: Barkos (בַּרְקוֹס), Neh 7:55 and the Hebrew's *s*; 1573 the same pair: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Barcoso, unknown; no source)
    - ⚑ *Sīsarā* decided: Sisera, ablative in the list of *prōgnātī*: the settled *Sīsara*, *Sīsarā* (Judg 4–5, the same Hebrew סִיסְרָא); the preview's *Sisara* (reader r1, 2026-11-27) (pipeline: Sisara, homograph; lexicon sisara [M] · sisarā [M]; Gaffiot sisăra; settled sīsara 3, sīsarā 1)
    - ⚑ *Thāmā* decided: Temah (תָמַח qamets), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Thama* (names reader, 2026-11-27) (pipeline: Thama, unknown; no source)
-   **Apply:** `Ezra.2.53` la: `\v 53 Barcomo, Sisara, Thama,` → `\v 53 Barcōmō, Sīsarā, Thāmā,`
+   **Apply:** `Ezra.2.53` la: `\v 53 Barcoso, Sisara, Thama,` → `\v 53 Barcōsō, Sīsarā, Thāmā,`
 54. **Ezra 2:54** · ⚑ 2
    **Nasīā**, **Hatīphā**.
    - ⚑ *Nasīā* decided: Neziah (נְצִיחַ hireq-yod), with *prōgnātī* (the list's last name): first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); r1's stem kept; overrides the merged *Nasīa* (reader r1) (names reader, 2026-11-27) (pipeline: Nāsia, lexicon; lexicon nāsia [W])
@@ -332,19 +331,19 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Pharūdā* decided: Peruda (פְרוּדָא shureq), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Pharuda* (names reader, 2026-11-27) (pipeline: Pharuda, unknown; no source)
    **Apply:** `Ezra.2.55` la: `\v 55 Tum Solomoniis prognati, Sotai, Sopheretho, Pharuda,` → `\v 55 Tum Solomōniīs prōgnātī, Sōtai, Sōpherethō, Pharūdā,`
 56. **Ezra 2:56** · ⚑ 3
-   **Jalā**, **Darcōne**, **Giddēle**,
-   - ⚑ *Jalā* decided: Jaalah (יַעְלָה), with *prōgnātī*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); replaces the preview's *Jala* (names reader, 2026-11-27) (pipeline: Jala, unknown; no source)
+   **Jaalā**, **Darcōne**, **Giddēle**,
+   - ⚑ *Jaalā* decided: Jaala (יַעְלָה / יַעְלָא), Neh 7:58; the Hebrew's ayin: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Jaala, unknown; no source)
    - ⚑ *Darcōne* decided: Darkon (דַרְקוֹן holem; Greek Δαρκών), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Darcone* (names reader, 2026-11-27) (pipeline: Darcone, unknown; no source)
    - ⚑ *Giddēle* decided: Giddel (גִדֵּל tsere), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Giddele* (names reader, 2026-11-27) (pipeline: Giddele, unknown; no source)
-   **Apply:** `Ezra.2.56` la: `\v 56 Jala, Darcone, Giddele,` → `\v 56 Jalā, Darcōne, Giddēle,`
+   **Apply:** `Ezra.2.56` la: `\v 56 Jaala, Darcone, Giddele,` → `\v 56 Jaalā, Darcōne, Giddēle,`
 57. **Ezra 2:57** · ⚑ 5
-   **Saphatiā**, **Hattīle**, **Phōcheretō**, **Sebāimēnsēs**, ex **Āmī**:
+   **Saphatiā**, **Hattīle**, **Pōcherethō**, **Sebāimēnsēs**, ex **Āmī**:
    - ⚑ *Saphatiā* decided: Shephatiah (שְׁפַטְיָה), after *prōgnātī* (2:57) and *ex* (8:8): first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); the stem unmarked as the settled *Saphatias* (2 Sam 3:4); replaces the preview's *Saphatia* (names reader, 2026-11-27) (pipeline: Saphatia, unknown; no source)
    - ⚑ *Hattīle* decided: Hattil (חַטִּיל hireq-yod), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Hattile* (names reader, 2026-11-27) (pipeline: Hattile, unknown; no source)
-   - ⚑ *Phōcheretō* decided: Pochereth (פֹּכֶרֶת holem), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Phochereto* (names reader, 2026-11-27) (pipeline: Phochereto, unknown; no source)
+   - ⚑ *Pōcherethō* decided: Pochereth-hazzebaim (פֹּכֶרֶת), Neh 7:59: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Pocheretho, unknown; no source)
    - ⚑ *Sebāimēnsēs* decided: of Zebaim (הַצְּבָיִים qamets; the *ai* of *Sebaim* left unmarked, as 2 Chronicles' *Semāraimō*), Castellio's adjective: *-ēnsēs* as the settled *Bēthēlēnsēs*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Sebaimenses* (names reader, 2026-11-27) (pipeline: Sebaimenses, unknown; no source)
    - ⚑ *Āmī* decided: Ami (אָמִי qamets, hireq-yod), indeclinable after *ex*; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Ami* (names reader, 2026-11-27) (pipeline: Ami, lexicon; lexicon ami [W]; Gaffiot ămĭ)
-   **Apply:** `Ezra.2.57` la: `\v 57 Saphatia, Hattile, Phochereto, Sebaimenses, ex Ami:` → `\v 57 Saphatiā, Hattīle, Phōcheretō, Sebāimēnsēs, ex Āmī:`
+   **Apply:** `Ezra.2.57` la: `\v 57 Saphatia, Hattile, Pocheretho, Sebaimenses, ex Ami:` → `\v 57 Saphatiā, Hattīle, Pōcherethō, Sebāimēnsēs, ex Āmī:`
 58. **Ezra 2:58** · ⚑ 2
    quōrum omnium dēditīciōrum et Solomōnis prōgnātōrum **summa** **est** trecentī nōnāgintā duo.
    - ⚑ *summa* homograph: lexicon summa [MW] · summā [MW]; Gaffiot summa · sagma · summum; settled summa 31, summā 24
@@ -366,25 +365,25 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *essent* homograph+settled: lexicon essent [MW] · ēssent [MW]; Gaffiot ĕdō · ēdō; settled essent 134
    **Apply:** `Ezra.2.59` la: `\v 59 A Thelmela autem profecti, Thelharsa, Cherubus, Addan et Emmer, non potuere suam familiam et stirpem ostendere, an ex Israelitis essent.` → `\p \v 59 Ā Thēlmelā autem profectī, Thēlharsa, Cherūbus, Addān et Emmēr, nōn potuēre suam familiam et stirpem ostendere, an ex Isrāēlītīs essent.`
 60. **Ezra 2:60** · ⚑ 4
-   **Dalajæ**, **Tōbiæ**, et **Necōdæ** posterī **sescentī** quīnquāgintā duo.
-   - ⚑ *Dalajæ* settled: settled dalaiæ 1
+   **Dalaiæ**, **Tōbiæ**, et **Necōdæ** posterī **sescentī** quīnquāgintā duo.
+   - ⚑ *Dalaiæ* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Dalaiæ, settled; settled dalaiæ 1)
    - ⚑ *Tōbiæ* decided: Tobiah (טוֹבִיָּה holem; the hireq before the doubled yod short), genitive: Gaffiot *Tobĭās* (short *i*), so not the preview's *Tōbīæ*; *Tō-* the holem, as 2 Chronicles' *Tōbiam* (17:8); replaces the preview's *Tōbīæ* (names reader, 2026-11-27) (pipeline: Tōbīæ, lexicon; lexicon Tōbīæ [W] · tobiæ [M]; Gaffiot Tobĭās)
    - ⚑ *Necōdæ* decided: Nekoda (נְקוֹדָא holem; Greek Νεκωδά), genitive; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Necodæ* (names reader, 2026-11-27) (pipeline: Necodæ, unknown; no source)
    - ⚑ *sescentī* homograph+settled: lexicon sescentī [W] · sēscentī [M]; settled sescentī 13
    - spelling (approved rules): sexcenti → sescenti
-   **Apply:** `Ezra.2.60` la: `\v 60 Dalajae, Tobiae, et Necodae posteri sexcenti quinquaginta duo.` → `\v 60 Dalajæ, Tōbiæ, et Necōdæ posterī sescentī quīnquāgintā duo.`
+   **Apply:** `Ezra.2.60` la: `\v 60 Dalaiae, Tobiae, et Necodae posteri sexcenti quinquaginta duo.` → `\v 60 Dalaiæ, Tōbiæ, et Necōdæ posterī sescentī quīnquāgintā duo.`
 61. **Ezra 2:61** · ⚑ 9
-   Ex sacerdōtum **genere** autem ortī ab **Habajā**, **Haccōsō**, **Berzelai**, quī, **ductā** **dē** **Berzelais** **Galaadītæ** fīliābus uxōre, in illud **nōmen** concesserat:
+   Ex sacerdōtum **genere** autem ortī ab **Habaiā**, **Haccōsō**, **Berzellæō**, quī, **ductā** **dē** **Berzellæī** **Galaadītæ** fīliābus uxōre, in illud **nōmen** concesserat:
    - ⚑ *genere* homograph+settled: lexicon genere [MW] · genēre [W]; Gaffiot gĕnĕr · gĕnō · gĕnŭs; settled genere 42
-   - ⚑ *Habajā* decided: Habaiah (חֳבַיָּה), after *ab*: first-declension ablative in *-ā* (names.md, the readers' question: as 2 Kings' *Baalsālisā, Haphsībā* and 2 Chronicles' *Jecholiā, Daniā*); the vowel before the *j* unmarked (as the settled *Sarajam*, 2 Kings' *Ēsajās*); replaces the preview's *Habaja* (names reader, 2026-11-27) (pipeline: Habaja, unknown; no source)
+   - ⚑ *Habaiā* decided: the *-yāh* name’s vocalic *i* (decision 88; `names-settled-2026-11-27.md` §5); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Habaia, unknown; no source)
    - ⚑ *Haccōsō* decided: Hakkoz (הַקּוֹץ holem), ablative; Hebrew-only mark (decision 52; as 2 Kings' call 4, kept by Nathan 2026-11-23); replaces the preview's *Haccoso* (names reader, 2026-11-27) (pipeline: Haccoso, unknown; no source)
-   - ⚑ *Berzelai* unknown: no source
+   - ⚑ *Berzellæō* decided: Barzillai (בַּרְזִלַּי) the Gileadite's name, taken by his son-in-law; 2 Sam 17–21, 1 Kgs 2:7 *Berzellæ-*; the ablative Castellio's construction needs: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Berzellæo, unknown; no source)
    - ⚑ *ductā* decided: ablative absolute *ductā dē Berzelais … fīliābus uxōre* (having taken a wife of the daughters of Barzillai); the preview's *ducta* wrong (reader r1, 2026-11-27) (pipeline: ducta, homograph; lexicon ducta [MW] · ductā [MW]; Gaffiot dūcō · ductō; settled ductā 12, ducta 11)
    - ⚑ *dē* homograph+settled: lexicon de [W] · dē [MW]; Gaffiot dē; settled dē 1105
-   - ⚑ *Berzelais* unknown: no source
+   - ⚑ *Berzellæī* decided: the Gileadite himself: one form per person or place (decision 88); `names-2chr-neh-2026-11-28.md` (Claude, 2026-11-28) (pipeline: Berzellæi, settled; settled berzellæi 2)
    - ⚑ *Galaadītæ* settled: settled galaadītæ 6
    - ⚑ *nōmen* homograph+settled: lexicon nomēn [M] · nōmen [MW]; Gaffiot nōmĕn · nŏmē; settled nōmen 244
-   **Apply:** `Ezra.2.61` la: `\v 61 Ex sacerdotum genere autem orti ab Habaja, Haccoso, Berzelai, qui, ducta de Berzelais Galaaditae filiabus uxore, in illud nomen concesserat:` → `\v 61 Ex sacerdōtum genere autem ortī ab Habajā, Haccōsō, Berzelai, quī, ductā dē Berzelais Galaadītæ fīliābus uxōre, in illud nōmen concesserat:`
+   **Apply:** `Ezra.2.61` la: `\v 61 Ex sacerdotum genere autem orti ab Habaia, Haccoso, Berzellaeo, qui, ducta de Berzellaei Galaaditae filiabus uxore, in illud nomen concesserat:` → `\v 61 Ex sacerdōtum genere autem ortī ab Habaiā, Haccōsō, Berzellæō, quī, ductā dē Berzellæī Galaadītæ fīliābus uxōre, in illud nōmen concesserat:`
 62. **Ezra 2:62** · ⚑ 2
    hī, inquam, cum suæ **stirpis** cōdicem scrūtātī nōn exstārent, abdicātī sunt sacerdōtiō,
    - ⚑ **layout**: a comma before *inquam* (1738 *hi inquam,*): the parenthetic *inquam* set off on both sides, as 2:2 *Hominum, inquam, Isrāēlītārum* and the settled *is, inquam,*, *hōs, inquam,*; lower case kept after 2:61's colon (the sentence runs on) (reader r1, 2026-11-27)

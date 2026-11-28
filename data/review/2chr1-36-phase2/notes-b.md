@@ -131,7 +131,7 @@ None proposed. Where both the NRSVue and the BSB leave the Hebrew:
    within Chronicles nothing contradicts it (here he is Jehoiachin's *frātrem*, the Hebrew's אָחִיו, and Jehoiachin was
    eight), and it is a number. **Recommendation (Claude): accept, as near the bar** (leave out if only a contradiction
    within one book is to be noted). Words checked with `pipeline latin macron-check`.
-   **Apply:** `2Chr.36.11` la: `Sedecīās annō ætātis suæ ūndecimō rēgnum` → `Sedecīās annō ætātis suæ ūndecimō\f + \fr 36:11 \ft Hebraicē בֶּן־עֶשְׂרִים וְאַחַת שָׁנָה, ‘vīcēsimō prīmō’.\f* rēgnum`
+   **Apply:** `2Chr.36.11` la: `Sedecīās annō ætātis suæ ūndecimō rēgnum` → `Sedecīās annō ætātis suæ ūndecimō\f + \fr 36:11 \ft Hebraicē בֶּן־עֶשְׂרִים וְאַחַת שָׁנָה, ‘vīcēsimō prīmō’, ut Rēg. II 24:18.\f* rēgnum`
 
 4. **32:26** *Atque ob eam animī superbiam subāctus est ipse et Hierosolymītānī: quamquam iīs pœna ā Jōvā irrogāta nōn
    est vīvente Ezechiā*: "and for that pride he was **subdued**, he and the people of Jerusalem, **although** the
