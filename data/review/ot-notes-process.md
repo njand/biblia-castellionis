@@ -56,6 +56,26 @@ Never a note for (as in the NT, and these besides):
   "it isn't an inconsequential name in a list, and all modern editions agree against him"; 21:8 Michal for Merab,
   "which otherwise leads to a contradiction that wasn't present in the original", with 6:23): where the name changes
   who did or suffered what, or makes the book contradict itself, and the modern Bibles agree against Castellio.
+  **A name the text leaves out gets one, and so does anything that could confuse** (Nathan, 2026-11-27, decision 88,
+  1 Chronicles: "I don't want to leave out any name whatsoever. I just don't want to bother with truly trivial minor
+  names in lists that don't have anything to do with anything. But if there are obvious contradictions or it could
+  lead to confusion in any way, please do add a note"). So a note where Castellio's text drops a name the Hebrew or
+  the modern Bibles give (1 Chr 6:28 Joel, 11:40 Gareb), where it contradicts itself or another book over who is
+  who, or where it could leave the reader confused about who or where. A name merely spelled his way, or a minor
+  name in a list given another form, still gets none.
+  **A contradiction the Hebrew itself has gets one too** (Nathan, 2026-11-28, "Yes, note them", on 1 Chr 2:15 David
+  the seventh son, 3:19 Zerubbabel son of Pedaiah, 8:33 Esh-baal …): where the Hebrew, and so Castellio, contradicts
+  another book over who is who (a father, a count of sons, a second name for the same man), a short note says so and
+  names the other place, though Castellio follows the Hebrew and the moderns print it without a note. The same bar
+  reaches back to the settled books (Samuel, Kings): a later pass proposes their notes. With it, on Claude's
+  recommendations (Nathan's standing "everything I didn't comment on"): a name Castellio reads as an ordinary word with
+  the Vulgate or the KJV, the moderns divided, gets none (1 Chr 9:15, 2:52); a count the list does not reach because the
+  Hebrew list is short gets one note for the passage (1 Chr 6:60–63); a note citing another book uses the edition's own
+  Latin titles, abbreviated: the book's `\h` title in `text/<USFM>.usfm` (a book not yet settled by 1738's running
+  head for it), cut after its first syllable or two at a consonant, with its macrons and its number after
+  (Nathan, 2026-11-28, "Yes, shorten them"): *Gen.*, *Exod.*, *Lēv.*, *Num.*, *Deut.*, *Jōs.*, *Jūd.*, *Rūth.*,
+  *Sam. I*, *Sam. II*, *Rēg. I*, *Rēg. II*, *Paral. I*, *Esdr. I*, *Jer.*, *Hagg.*, *Matth.*; another book on the same
+  pattern, added here when first used.
 
 ## 3. The consensus, defined so it can be checked
 

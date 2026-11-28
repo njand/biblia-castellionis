@@ -1,0 +1,865 @@
+# 1Chr: candidates for light notes
+
+Built by `python -m pipeline notes 1Chr` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `1chr-notes.md`.
+
+Latin: 942 verses (settled and draft); already noted: 0. BSB notes naming a version: 50 verses (against MT 28, with MT 13, other 9); WEB notes besides: 0. Numerals differing from the Hebrew: 81. Latin far shorter than the Hebrew: 7. Castellio's G. … H. marks: 1.
+
+## Castellio's marks (1 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **18:8** 1738: tulit rex  Dauid ,  G.L.  ex  quo  fecit / Solomo  rex  lacum  aereum,  et  co-
+   - Latin: Tum ex Thebatha et Chune, oppidis Adarezeri, ingentem vim aeris abstulit, ex quo Solomo fecit lacum aereum, columnasque et vasa aerea.
+   - 1738: Tum ex Thebatha et Chune, oppidis Adarezeri, ingentem vim æris abstulit, ex quo Solomo fecit lacum æreum, columnasque et vasa ærea.
+   - WLC: וּמִטִּבְחַ֤ת וּמִכּוּן֙ עָרֵ֣י הֲדַדְעֶ֔זֶר לָקַ֥ח דָּוִ֛יד נְחֹ֖שֶׁת רַבָּ֣ה מְאֹ֑ד בָּ֣הּ ׀ עָשָׂ֣ה שְׁלֹמֹ֗ה אֶת־יָ֤ם הַנְּחֹ֙שֶׁת֙ וְאֶת־הָֽעַמּוּדִ֔ים וְאֵ֖ת כְּלֵ֥י הַנְּחֹֽשֶׁת׃ פ
+   - BSB: And from Tibhath and Cun, cities of Hadadezer, David took a large amount of bronze, with which Solomon made the bronze Sea, the pillars, and various bronze articles.
+   - KJV: Likewise from Tibhath, and from Chun, cities of Hadarezer, brought David very much brass, wherewith Solomon made the brasen sea, and the pillars, and the vessels of brass.
+
+## Versions: the BSB against MT (28 verses)
+
+- **1:6** BSB: Many Hebrew manuscripts and Vulgate (see also LXX and Genesis 10:3); most Hebrew manuscripts Diphath
+   - Latin: Gomeris filii Ascanes, Riphatus et Thogormas.
+   - 1738: Gomeris filii Ascanes, Riphatus et Thogormas.
+   - WLC: וּבְנֵ֖י גֹּ֑מֶר אַשְׁכֲּנַ֥ז וְדִיפַ֖ת וְתוֹגַרְמָֽה׃
+   - BSB: The sons of Gomer: Ashkenaz, Riphath, and Togarmah.
+   - KJV: And the sons of Gomer; Ashchenaz, and Riphath, and Togarmah.
+- **1:17** BSB: One Hebrew manuscript and some LXX manuscripts (see also Genesis 10:23); most Hebrew manuscripts do not include The sons of Aram.
+   - Latin: Semi filii fuerunt Elamus, Assur, Arphaxadus, Ludus, Aramus, Uzus, Hul, Gether et Masechus.
+   - 1738: Semi filii fuerunt Elamus, Assur, Arphaxadus, Ludus, Aramus, Vzus, Hul, Gether et Masechus.
+   - WLC: בְּנֵ֣י שֵׁ֔ם עֵילָ֣ם וְאַשּׁ֔וּר וְאַרְפַּכְשַׁ֖ד וְל֣וּד וַאֲרָ֑ם וְע֥וּץ וְח֖וּל וְגֶ֥תֶר וָמֶֽשֶׁךְ׃ ס
+   - BSB: The sons of Shem: Elam, Asshur, Arphaxad, Lud, and Aram. The sons of Aram: Uz, Hul, Gether, and Meshech.
+   - KJV: ¶ The sons of Shem; Elam, and Asshur, and Arphaxad, and Lud, and Aram, and Uz, and Hul, and Gether, and Meshech.
+- **1:22** BSB: LXX and Syriac (see also Genesis 10:28); Hebrew Ebal
+   - Latin: Ebalem, Abimaelem, Sabam,
+   - 1738: Ebalem, Abimaelem, Sabam,
+   - WLC: וְאֶת־עֵיבָ֥ל וְאֶת־אֲבִימָאֵ֖ל וְאֶת־שְׁבָֽא׃
+   - BSB: Obal, Abimael, Sheba,
+   - KJV: And Ebal, and Abimael, and Sheba,
+- **1:36** BSB: Many Hebrew manuscripts, some LXX manuscripts, and Syriac (see also Genesis 36:11); most Hebrew manuscripts Zephi
+   - Latin: Eliphazi Theman, Omar, Sephis, Gaatamus, Cenas, Thamna et Amalechus,
+   - 1738: Eliphazi Theman, Omar, Sephis, Gaatamus, Cenas, Thamna et Amalechus,
+   - WLC: בְּנֵ֖י אֱלִיפָ֑ז תֵּימָ֤ן וְאוֹמָר֙ צְפִ֣י וְגַעְתָּ֔ם קְנַ֖ז וְתִמְנָ֥ע וַעֲמָלֵֽק׃ ס
+   - BSB: The sons of Eliphaz: Teman, Omar, Zepho, Gatam, and Kenaz; and by Timna, Amalek.
+   - KJV: The sons of Eliphaz; Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek.
+- **1:40** BSB: LXX (see also Genesis 36:23); Hebrew Alian | BSB: LXX (see also Genesis 36:23); Hebrew Shephi
+   - Latin: Sobalis filii Alian, Manahathus, Ebal, Sephis et Onamus. Sebeonis Aja et Ana.
+   - 1738: Sobalis filii Alian, Manahathus, Ebal, Sephis et Onamus. Sebeonis Aia et Ana.
+   - WLC: בְּנֵ֣י שׁוֹבָ֔ל עַלְיָ֧ן וּמָנַ֛חַת וְעֵיבָ֖ל שְׁפִ֣י וְאוֹנָ֑ם ס וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה׃
+   - BSB: The sons of Shobal: Alvan, Manahath, Ebal, Shepho, and Onam. The sons of Zibeon: Aiah and Anah.
+   - KJV: The sons of Shobal; Alian, and Manahath, and Ebal, Shephi, and Onam. And the sons of Zibeon; Aiah, and Anah.
+- **1:41** BSB: LXX (see also Genesis 36:26); Hebrew Hamran
+   - Latin: Anae Dison: Disonis Hamran, Esban, Jethran et Charan.
+   - 1738: Anæ Dison: Disonis Hamran, Esban, Iethran et Charan.
+   - WLC: בְּנֵ֥י עֲנָ֖ה דִּישׁ֑וֹן ס וּבְנֵ֣י דִישׁ֔וֹן חַמְרָ֥ן וְאֶשְׁבָּ֖ן וְיִתְרָ֥ן וּכְרָֽן׃ ס
+   - BSB: The son of Anah: Dishon. The sons of Dishon: Hemdan, Eshban, Ithran, and Cheran.
+   - KJV: The sons of Anah; Dishon. And the sons of Dishon; Amram, and Eshban, and Ithran, and Cheran.
+- **1:42** BSB: LXX (see also Genesis 36:27); Hebrew Jaakan
+   - Latin: Eseris Balaan, Zaanan et Jachan. Disonis Huzus et Aran.
+   - 1738: Eseris Balaan, Zaanan et Iachan. Disonis Huzus et Aran.
+   - WLC: בְּֽנֵי־אֵ֔צֶר בִּלְהָ֥ן וְזַעֲוָ֖ן יַעֲקָ֑ן בְּנֵ֥י דִישׁ֖וֹן ע֥וּץ וַאֲרָֽן׃ פ
+   - BSB: The sons of Ezer: Bilhan, Zaavan, and Akan. The sons of Dishan: Uz and Aran.
+   - KJV: The sons of Ezer; Bilhan, and Zavan, and Jakan. The sons of Dishan; Uz, and Aran.
+- **1:50** BSB: Many MT manuscripts, some LXX manuscripts, Vulgate, and Syriac (see also Genesis 36:39); most MT manuscripts Pai
+   - Latin: Baalhanani Adadus: cujus urbs fuit nomine Pai, uxor autem Metabeel, filia Matredis, Mezahabi filiae.
+   - 1738: Baalhanani Adadus: cuius vrbs fuit nomine Pai, vxor autem Metabeel, filia Matredis, Mezahabi filiæ.
+   - WLC: וַיָּ֙מָת֙ בַּ֣עַל חָנָ֔ן וַיִּמְלֹ֤ךְ תַּחְתָּיו֙ הֲדַ֔ד וְשֵׁ֥ם עִיר֖וֹ פָּ֑עִי וְשֵׁ֨ם אִשְׁתּ֤וֹ מְהֵיטַבְאֵל֙ בַּת־מַטְרֵ֔ד בַּ֖ת מֵ֥י זָהָֽב׃
+   - BSB: When Baal-hanan died, Hadad reigned in his place. His city was named Pau, and his wife’s name was Mehetabel daughter of Matred, the daughter of Me-zahab.
+   - KJV: And when Baal-hanan was dead, Hadad reigned in his stead: and the name of his city was Pai; and his wife’s name was Mehetabel, the daughter of Matred, the daughter of Mezahab.
+- **2:11** BSB: LXX (see also Ruth 4:20–21); Hebrew Salma; twice in this verse
+   - Latin: Nahasson Salmam. Salma Boozum.
+   - 1738: Nahasson Salmam. Salma Boozum.
+   - WLC: וְנַחְשׁוֹן֙ הוֹלִ֣יד אֶת־שַׂלְמָ֔א וְשַׂלְמָ֖א הוֹלִ֥יד אֶת־בֹּֽעַז׃
+   - BSB: Nahshon was the father of Salmon, and Salmon was the father of Boaz.
+   - KJV: And Nahshon begat Salma, and Salma begat Boaz,
+- **2:50** BSB: LXX and Vulgate; Hebrew son
+   - Latin: Hos filios habuit Calebus Huris filius, Ephrathae primogenitus, Sobalem Cariathjarimi,
+   - 1738: Hos filios habuit Calebus Huris filius, Ephrathæ primogenitus, Sobalem Cariathiarimi,
+   - WLC: אֵ֤לֶּה הָיוּ֙ בְּנֵ֣י כָלֵ֔ב בֶּן־ח֖וּר בְּכ֣וֹר אֶפְרָ֑תָה שׁוֹבָ֕ל אֲבִ֖י קִרְיַ֥ת יְעָרִֽים׃
+   - BSB: These were the descendants of Caleb. The sons of Hur the firstborn of Ephrathah: Shobal the father of Kiriath-jearim,
+   - KJV: ¶ These were the sons of Caleb the son of Hur, the firstborn of Ephratah; Shobal the father of Kirjath-jearim,
+- **3:5** BSB: One Hebrew manuscript and Vulgate (see also LXX and 2 Samuel 11:3); most Hebrew manuscripts Bath-shua
+   - Latin: Hierosolymae autem, ubi triginta tres annos regnavit, hos filios procreavit, Semaam, Sobabum, Nathanem et Solomonem: hos quatuor ex Bethsaba Ammielis filia.
+   - 1738: Hierosolymæ autem, vbi triginta tres annos regnauit, hos filios procreauit, Semaam, Sobabum, Nathanem et Solomonem: hos quatuor ex Bethsaba Ammielis filia.
+   - WLC: וְאֵ֥לֶּה נוּלְּדוּ־ל֖וֹ בִּירוּשָׁלָ֑יִם שִׁ֠מְעָא וְשׁוֹבָ֞ב וְנָתָ֤ן וּשְׁלֹמֹה֙ אַרְבָּעָ֔ה לְבַת־שׁ֖וּעַ בַּת־עַמִּיאֵֽל׃
+   - BSB: and these sons were born to him in Jerusalem: Shimea, Shobab, Nathan, and Solomon. These four were born to him by Bathsheba daughter of Ammiel.
+   - KJV: And these were born unto him in Jerusalem; Shimea, and Shobab, and Nathan, and Solomon, four, of Bath-shua the daughter of Ammiel:
+- **4:3** BSB: LXX (see also Vulgate); Hebrew These were of the father
+   - Latin: atque haec familiarum capita, Etamus, Jezrael, Jesema et Jedebas: qui sororem habuerunt nomine Hazlelponim.
+   - 1738: atque hæc familiarum capita, Etamus, Iezrael, Iesema et Iedebas: qui sororem habuerunt nomine Hazlelponim.
+   - WLC: וְאֵ֙לֶּה֙ אֲבִ֣י עֵיטָ֔ם יִזְרְעֶ֥אל וְיִשְׁמָ֖א וְיִדְבָּ֑שׁ וְשֵׁ֥ם אֲחוֹתָ֖ם הַצְלֶלְפּֽוֹנִי׃
+   - BSB: These were the sons of Etam: Jezreel, Ishma, and Idbash. And their sister was named Hazzelelponi.
+   - KJV: And these were of the father of Etam; Jezreel, and Ishma, and Idbash: and the name of their sister was Hazelelponi:
+- **4:13** BSB: Vulgate and some LXX; Hebrew does not include and Meonothai.
+   - Latin: Cenazi filii fuerunt Othoniel et Sarajas. Othonielis Hathathus.
+   - 1738: Cenazi filii fuerunt Othoniel et Saraias. Othonielis Hathathus.
+   - WLC: וּבְנֵ֣י קְנַ֔ז עָתְנִיאֵ֖ל וּשְׂרָיָ֑ה וּבְנֵ֥י עָתְנִיאֵ֖ל חֲתַֽת׃
+   - BSB: The sons of Kenaz: Othniel and Seraiah. The sons of Othniel: Hathath and Meonothai.
+   - KJV: And the sons of Kenaz; Othniel, and Seraiah: and the sons of Othniel; Hathath.
+- **6:26** BSB: Some Hebrew manuscripts, LXX, and Syriac; most Hebrew manuscripts Elkanah. The sons of Elkanah:
+   - Latin: Elcanae Sophais. Sophais Nahathus.
+   - 1738: Elcanæ Sophais. Sophais Nahathus.
+   - WLC: אֶלְקָנָ֑ה בנו אֶלְקָנָ֔ה צוֹפַ֥י בְּנ֖וֹ וְנַ֥חַת בְּנֽוֹ׃
+   - BSB: Elkanah his son, Zophai his son, Nahath his son,
+   - KJV: As for Elkanah: the sons of Elkanah; Zophai his son, and Nahath his son,
+- **6:28** BSB: See Syriac and some LXX manuscripts (also verse 33 and 1 Samuel 8:2); Hebrew The sons of Samuel: the firstborn Vashni, then Abiah.
+   - Latin: Samuelis filii fuerunt, primus Vasnis et Abias.
+   - 1738: Samuelis filii fuerunt, primus Vasnis et Abias.
+   - WLC: וּבְנֵ֧י שְׁמוּאֵ֛ל הַבְּכֹ֥ר וַשְׁנִ֖י וַאֲבִיָּֽה׃ ס
+   - BSB: The sons of Samuel: Joel his firstborn and Abijah his second son.
+   - KJV: And the sons of Samuel; the firstborn Vashni, and Abiah.
+- **6:59** BSB: Syriac and the parallel text at Joshua 21:16; MT does not include Juttah,
+   - Latin: Asan cum suis pomoeriis, Bethsames cum suis pomoeriis.
+   - 1738: Asan cum suis pomœriis, Bethsames cum suis pomœriis.
+   - WLC: וְאֶת־עָשָׁן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶֽׁיהָ׃ ס
+   - BSB: Ashan, Juttah, and Beth-shemesh, together with their pasturelands.
+   - KJV: And Ashan with her suburbs, and Beth-shemesh with her suburbs:
+- **6:60** BSB: LXX, Syriac, and parallel text at Joshua 21:17; MT does not include Gibeon,
+   - Latin: Ex tribu autem Benjamitarum, Gabaa cum suis pomoeriis, Allemeta cum suis pomoeriis, Anathotha cum suis pomoeriis: quorum omnium oppidorum summa est tredecim, pro illorum gentilitatibus.
+   - 1738: Ex tribu autem Beniamitarum, Gabaa cum suis pomœriis, Allemeta cum suis pomœriis, Anathotha cum suis pomœriis: quorum omnium oppidorum summa est tredecim, pro illorum gentilitatibus.
+   - WLC: וּמִמַּטֵּ֣ה בִנְיָמִ֗ן אֶת־גֶּ֤בַע וְאֶת־מִגְרָשֶׁ֙יהָ֙ וְאֶת־עָלֶ֣מֶת וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עֲנָת֖וֹת וְאֶת־מִגְרָשֶׁ֑יהָ כָּל־עָרֵיהֶ֛ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר בְּמִשְׁפְּחוֹתֵיהֶֽם׃ ס
+   - BSB: And from the tribe of Benjamin they were given Gibeon, Geba, Alemeth, and Anathoth, together with their pasturelands. So they had thirteen cities in all among their families.
+   - KJV: And out of the tribe of Benjamin; Geba with her suburbs, and Alemeth with her suburbs, and Anathoth with her suburbs. All their cities throughout their families were thirteen cities.
+- **7:25** BSB: Some LXX manuscripts; Hebrew does not include his son.
+   - Latin: Habuit et filium Rapham, Rapha Resephum et Thelam, Thela Thahanem,
+   - 1738: Habuit et filium Rapham, Rapha Resephum et Thelam, Thela Thahanem,
+   - WLC: וְרֶ֣פַח בְּנ֗וֹ וְרֶ֧שֶׁף וְתֶ֛לַח בְּנ֖וֹ וְתַ֥חַן בְּנֽוֹ׃
+   - BSB: Additionally, Rephah was his son, Resheph his son, Telah his son, Tahan his son,
+   - KJV: And Rephah was his son, also Resheph, and Telah his son, and Tahan his son,
+- **8:29** BSB: Some LXX manuscripts (see also 1 Chronicles 9:35); Hebrew The father of Gibeon lived
+   - Latin: Gabaonem autem incoluerunt Abigabaon, qui uxorem habuit nomine Maacham,
+   - 1738: Gabaonem autem incoluerunt Abigabaon, qui vxorem habuit nomine Maacham,
+   - WLC: וּבְגִבְע֥וֹן יָשְׁב֖וּ אֲבִ֣י גִבְע֑וֹן וְשֵׁ֥ם אִשְׁתּ֖וֹ מַעֲכָֽה׃
+   - BSB: Jeiel the father of Gibeon lived in Gibeon. His wife’s name was Maacah,
+   - KJV: And at Gibeon dwelt the father of Gibeon; whose wife’s name was Maachah:
+- **9:41** BSB: Vulgate and Syriac (see also LXX and 1 Chronicles 8:35); Hebrew Pithon, Melech, and Tahrea; note that Tahrea is a variant of Tarea.
+   - Latin: Micha Phithonem, Melechum, Thaream et Achazum,
+   - 1738: Micha Phithonem, Melechum, Thaream et Achazum,
+   - WLC: וּבְנֵ֖י מִיכָ֑ה פִּית֥וֹן וָמֶ֖לֶךְ וְתַחְרֵֽעַ׃
+   - BSB: The sons of Micah: Pithon, Melech, Tahrea, and Ahaz.
+   - KJV: And the sons of Micah were, Pithon, and Melech, and Tahrea, and Ahaz.
+- **12:33** BSB: LXX; Hebrew does not include to David.
+   - Latin: Ex Zabuloniis milites bellicosi, et omnium bellicorum telorum periti, quinquaginta millia, sine ulla simulatione alacres.
+   - 1738: Ex Zabuloniis milites bellicosi, et omnium bellicorum telorum periti, quinquaginta millia, sine vlla simulatione alacres.
+   - WLC: מִזְּבֻל֞וּן יוֹצְאֵ֣י צָבָ֗א עֹרְכֵ֧י מִלְחָמָ֛ה בְּכָל־כְּלֵ֥י מִלְחָמָ֖ה חֲמִשִּׁ֣ים אָ֑לֶף וְלַעֲדֹ֖ר בְּלֹא־לֵ֥ב וָלֵֽב׃ ס
+   - BSB: From Zebulun: 50,000 fit for service, trained for battle with all kinds of weapons of war, who with one purpose were devoted to David.
+   - KJV: Of Zebulun, such as went forth to battle, expert in war, with all instruments of war, fifty thousand, which could keep rank: they were not of double heart.
+- **15:18** BSB: Several Hebrew manuscripts and most LXX manuscripts (see also verse 20 and 1 Chronicles 16:5); most Hebrew manuscripts Zechariah son of or Zechariah, Ben, | BSB: Hebrew; some LXX manuscripts Obed-edom, Jeiel, and Azaziah or Obed-edom, Jeiel, and Ozias
+   - Latin: et cum eis cognatos eorum secundi ordinis, Zachariam Jaazielis filium, Semiramothum, Jehielem, Unnim, Eliabum, Banajam, Maasejam, Mathathiam, Eliphaleum, Macnejam, Obededomum et Jejelem janitores.
+   - 1738: et cum eis cognatos eorum secundi ordinis, Zachariam Iaazielis filium, Semiramothum, Iehielem, Vnnim, Eliabum, Banaiam, Maaseiam, Mathathiam, Eliphaleum, Macneiam, Obededomum et Ieielem ianitores.
+   - WLC: וְעִמָּהֶ֖ם אֲחֵיהֶ֣ם הַמִּשְׁנִ֑ים זְכַרְיָ֡הוּ בֵּ֡ן וְיַֽעֲזִיאֵ֡ל וּשְׁמִֽירָמ֡וֹת וִיחִיאֵ֣ל ׀ וְעֻנִּ֡י אֱלִיאָ֡ב וּבְנָיָ֡הוּ וּמַֽעֲשֵׂיָ֡הוּ וּמַתִּתְיָהוּ֩ וֶאֱלִ֨יפְלֵ֜הוּ וּמִקְנֵיָ֨הוּ וְעֹבֵ֥ד אֱדֹ֛ם וִֽיעִיאֵ֖ל הַשֹּׁעֲרִֽים׃
+   - BSB: and with them their brothers next in rank: Zechariah, Jaaziel, Shemiramoth, Jehiel, Unni, Eliab, Benaiah, Maaseiah, Mattithiah, Eliphelehu, Mikneiah, and the gatekeepers Obed-edom and Jeiel.
+   - KJV: And with them their brethren of the second degree, Zechariah, Ben, and Jaaziel, and Shemiramoth, and Jehiel, and Unni, Eliab, and Benaiah, and Maaseiah, and Mattithiah, and Elipheleh, and Mikneiah, and Obed-edom, and Jeiel, the porters.
+- **18:6** BSB: LXX and Vulgate (see also 2 Samuel 8:6 and Syriac); Hebrew does not include garrisons.
+   - Latin: redactamque sub imperium suum Syriam Damascenorum vectigalem habuit, Jova usus defensore in omnibus suis expeditionibus.
+   - 1738: redactamque sub imperium suum Syriam Damascenorum vectigalem habuit, Ioua vsus defensore in omnibus suis expeditionibus.
+   - WLC: וַיָּ֤שֶׂם דָּוִיד֙ בַּאֲרַ֣ם דַּרְמֶ֔שֶׂק וַיְהִ֤י אֲרָם֙ לְדָוִ֔יד עֲבָדִ֖ים נֹשְׂאֵ֣י מִנְחָ֑ה וַיּ֤וֹשַׁע יְהוָה֙ לְדָוִ֔יד בְּכֹ֖ל אֲשֶׁ֥ר הָלָֽךְ׃
+   - BSB: Then he placed garrisons in Aram of Damascus, and the Arameans became subject to David and brought him tribute. So the LORD made David victorious wherever he went.
+   - KJV: Then David put garrisons in Syria-damascus; and the Syrians became David’s servants, and brought gifts. Thus the LORD preserved David whithersoever he went.
+- **18:16** BSB: Some Hebrew manuscripts, Vulgate, and Syriac (see also 2 Samuel 8:17); most Hebrew manuscripts Abimelech
+   - Latin: Pontificibus Sadoco, Achitobi et Abimelecho Abiatharis filio. Scriba Susa.
+   - 1738: Pontificibus Sadoco, Achitobi et Abimelecho Abiatharis filio. Scriba Susa.
+   - WLC: וְצָד֧וֹק בֶּן־אֲחִיט֛וּב וַאֲבִימֶ֥לֶךְ בֶּן־אֶבְיָתָ֖ר כֹּהֲנִ֑ים וְשַׁוְשָׁ֖א סוֹפֵֽר׃
+   - BSB: Zadok son of Ahitub and Ahimelech son of Abiathar were priests; Shavsha was the scribe;
+   - KJV: And Zadok the son of Ahitub, and Abimelech the son of Abiathar, were the priests; and Shavsha was scribe;
+- **25:3** BSB: One Hebrew manuscript and some LXX manuscripts (see also verse 17); most Hebrew manuscripts do not include Shimei.
+   - Latin: Jeduthunis filii fuere Godolias, Seris, Esajas, Hasabias et Mathathias, qui, sex patri suo Jeduthuni suberant, in cithara vaticinanti, Jovam celebrando atque laudando.
+   - 1738: Ieduthunis filii fuere Godolias, Seris, Esaias, Hasabias et Mathathias, qui, sex patri suo Ieduthuni suberant, in cithara vaticinanti, Iouam celebrando atque laudando.
+   - WLC: לִידוּת֑וּן בְּנֵ֣י יְדוּת֡וּן גְּדַלְיָ֡הוּ וּצְרִ֡י וִֽ֠ישַׁעְיָהוּ חֲשַׁבְיָ֨הוּ וּמַתִּתְיָ֜הוּ שִׁשָּׁ֗ה עַל֩ יְדֵ֨י אֲבִיהֶ֤ם יְדוּתוּן֙ בַּכִּנּ֔וֹר הַנִּבָּ֕א עַל־הֹד֥וֹת וְהַלֵּ֖ל לַיהוָֽה׃ ס
+   - BSB: From the sons of Jeduthun: Gedaliah, Zeri, Jeshaiah, Shimei, Hashabiah, and Mattithiah—six in all—under the direction of their father Jeduthun, who prophesied with the harp, giving thanks and praise to the LORD.
+   - KJV: Of Jeduthun: the sons of Jeduthun; Gedaliah, and Zeri, and Jeshaiah, Hashabiah, and Mattithiah, six, under the hands of their father Jeduthun, who prophesied with a harp, to give thanks and to praise the LORD.
+- **25:9** BSB: See LXX and the total in verse 7; Hebrew does not include his sons, and his brothers—12 in all;
+   - Latin: Prima sors Asaphanorum obtigit Josepho, secunda Godoliae,
+   - 1738: Prima sors Asaphanorum obtigit Iosepho, secunda Godoliæ,
+   - WLC: וַיֵּצֵ֞א הַגּוֹרָ֧ל הָרִאשׁ֛וֹן לְאָסָ֖ף לְיוֹסֵ֑ף גְּדַלְיָ֙הוּ֙ הַשֵּׁנִ֔י הֽוּא־וְאֶחָ֥יו וּבָנָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: The first lot, which was for Asaph, fell to Joseph, his sons, and his brothers—12 in all; the second to Gedaliah, his sons, and his brothers—12 in all;
+   - KJV: Now the first lot came forth for Asaph to Joseph: the second to Gedaliah, who with his brethren and sons were twelve:
+- **26:20** BSB: LXX; Hebrew As for the Levites, Ahijah was
+   - Latin: Ex Levitis, Achias divini templi et sacrorum thesauris praeerat.
+   - 1738: Ex Leuitis, Achias diuini templi et sacrorum thesauris præerat.
+   - WLC: וְֽהַלְוִיִּ֑ם אֲחִיָּ֗ה עַל־אֽוֹצְרוֹת֙ בֵּ֣ית הָאֱלֹהִ֔ים וּלְאֹֽצְר֖וֹת הַקֳּדָשִֽׁים׃
+   - BSB: Now their fellow Levites were in charge of the treasuries of the house of God and the treasuries of the dedicated things.
+   - KJV: ¶ And of the Levites, Ahijah was over the treasures of the house of God, and over the treasures of the dedicated things.
+- **28:11** BSB: LXX; Hebrew does not include of the temple.
+   - Latin: Dedit autem David Solomoni filio suo exemplar porticus, ejusque aedicularum et cellarum, et cubiculorum, et interiorum conclavium, aedisque propitiatorii;
+   - 1738: Dedit autem Dauid Solomoni filio suo exemplar porticus, eiusque ædicularum et cellarum, et cubiculorum, et interiorum conclauium, ædisque propitiatorii;
+   - WLC: וַיִּתֵּ֣ן דָּוִ֣יד לִשְׁלֹמֹ֣ה בְנ֡וֹ אֶת־תַּבְנִ֣ית הָאוּלָם֩ וְֽאֶת־בָּ֨תָּ֜יו וְגַנְזַכָּ֧יו וַעֲלִיֹּתָ֛יו וַחֲדָרָ֥יו הַפְּנִימִ֖ים וּבֵ֥ית הַכַּפֹּֽרֶת׃
+   - BSB: Then David gave his son Solomon the plans for the portico of the temple, its buildings, storehouses, upper rooms, inner rooms, and the room for the mercy seat.
+   - KJV: ¶ Then David gave to Solomon his son the pattern of the porch, and of the houses thereof, and of the treasuries thereof, and of the upper chambers thereof, and of the inner parlours thereof, and of the place of the mercy seat,
+
+## Versions: the BSB with MT (13 verses)
+
+- **1:4** BSB: Hebrew does not include The sons of; LXX Noah: the sons of Noah; see Genesis 5:32.
+   - Latin: Noa, Semus, Chamus, Japhetus.
+   - 1738: Noa, Semus, Chamus, Iaphetus.
+   - WLC: נֹ֥חַ שֵׁ֖ם חָ֥ם וָיָֽפֶת׃ ס
+   - BSB: The sons of Noah: Shem, Ham, and Japheth.
+   - KJV: Noah, Shem, Ham, and Japheth.
+- **2:6** BSB: Most Hebrew manuscripts; many Hebrew manuscripts, some LXX manuscripts, and Syriac (see also 1 Kings 4:31) Darda
+   - Latin: Zarae Zambris, Ethan, Heman, Chelcol et Dara: quinque omnino.
+   - 1738: Zaræ Zambris, Ethan, Heman, Chelcol et Dara: quinque omnino.
+   - WLC: וּבְנֵ֣י זֶ֗רַח זִ֠מְרִי וְאֵיתָ֧ן וְהֵימָ֛ן וְכַלְכֹּ֥ל וָדָ֖רַע כֻּלָּ֥ם חֲמִשָּֽׁה׃ ס
+   - BSB: The sons of Zerah: Zimri, Ethan, Heman, Calcol, and Dara —five in all.
+   - KJV: And the sons of Zerah; Zimri, and Ethan, and Heman, and Calcol, and Dara: five of them in all.
+- **2:42** BSB: Hebrew; LXX Mareshah
+   - Latin: Calebo Jerameelis fratri filii fuere, Mesa primogenitus, Ziphi pater, et filii Maresae patris Hebronis,
+   - 1738: Calebo Ierameelis fratri filii fuere, Mesa primogenitus, Ziphi pater, et filii Maresæ patris Hebronis,
+   - WLC: וּבְנֵ֤י כָלֵב֙ אֲחִ֣י יְרַחְמְאֵ֔ל מֵישָׁ֥ע בְּכֹר֖וֹ ה֣וּא אֲבִי־זִ֑יף וּבְנֵ֥י מָרֵשָׁ֖ה אֲבִ֥י חֶבְרֽוֹן׃
+   - BSB: The sons of Caleb the brother of Jerahmeel: Mesha his firstborn, who was the father of Ziph, and Mareshah his second son, who was the father of Hebron.
+   - KJV: ¶ Now the sons of Caleb the brother of Jerahmeel were, Mesha his firstborn, which was the father of Ziph; and the sons of Mareshah the father of Hebron.
+- **4:7** BSB: Alternate MT reading; the other alternate (see also Vulgate) reads Izhar.
+   - Latin: Ex Helea nati sunt Sarethus, Seohar et Ethnan.
+   - 1738: Ex Helea nati sunt Sarethus, Seohar et Ethnan.
+   - WLC: וּבְנֵ֖י חֶלְאָ֑ה צֶ֥רֶת יצחר וְאֶתְנָֽן׃
+   - BSB: The sons of Helah were Zereth, Zohar, Ethnan,
+   - KJV: And the sons of Helah were, Zereth, and Jezoar, and Ethnan.
+- **4:33** BSB: Hebrew; some LXX manuscripts (see also Joshua 19:8) Baalath
+   - Latin: omnesque eorum pagi circum oppida illa positi usque ad Baal. Hae fuerunt eorum sedes et ditio.
+   - 1738: omnesque eorum pagi circum oppida illa positi vsque ad Baal. Hæ fuerunt eorum sedes et ditio.
+   - WLC: וְכָל־חַצְרֵיהֶ֗ם אֲשֶׁ֧ר סְבִיב֛וֹת הֶעָרִ֥ים הָאֵ֖לֶּה עַד־בָּ֑עַל זֹ֚את מוֹשְׁבֹתָ֔ם וְהִתְיַחְשָׂ֖ם לָהֶֽם׃
+   - BSB: and all their surrounding villages as far as Baal. These were their settlements, and they kept a genealogical record:
+   - KJV: And all their villages that were round about the same cities, unto Baal. These were their habitations, and their genealogy.
+- **6:27** BSB: Hebrew; some LXX manuscripts include and Samuel his son; see verses 33–34 and 1 Samuel 1:19–20.
+   - Latin: Nahathi Eliabus. Eliabi Joramus. Jorami Elcana.
+   - 1738: Nahathi Eliabus. Eliabi Ioramus. Iorami Elcana.
+   - WLC: אֱלִיאָ֥ב בְּנ֛וֹ יְרֹחָ֥ם בְּנ֖וֹ אֶלְקָנָ֥ה בְנֽוֹ׃
+   - BSB: Eliab his son, Jeroham his son, and Elkanah his son.
+   - KJV: Eliab his son, Jeroham his son, Elkanah his son.
+- **6:40** BSB: Most Hebrew manuscripts; some Hebrew manuscripts, one LXX manuscript, and Syriac Maaseiah
+   - Latin: Michaelis filii, Baasejae filii, Malchiae filii,
+   - 1738: Michaelis filii, Baaseiæ filii, Malchiæ filii,
+   - WLC: בֶּן־מִיכָאֵ֥ל בֶּן־בַּעֲשֵׂיָ֖ה בֶּן־מַלְכִּיָּֽה׃
+   - BSB: the son of Michael, the son of Baaseiah, the son of Malchijah,
+   - KJV: The son of Michael, the son of Baaseiah, the son of Malchiah,
+- **7:13** BSB: Most Hebrew manuscripts; some Hebrew and LXX manuscripts Shillem; see Genesis 46:24 and Numbers 26:49.
+   - Latin: Nephthalis filii Jaziel, Gunis, Jezer et Sellumus, ex Bala nati.
+   - 1738: Nephthalis filii Iaziel, Gunis, Iezer et Sellumus, ex Bala nati.
+   - WLC: בְּנֵ֣י נַפְתָּלִ֗י יַחֲצִיאֵ֧ל וְגוּנִ֛י וְיֵ֥צֶר וְשַׁלּ֖וּם בְּנֵ֥י בִלְהָֽה׃ פ
+   - BSB: The sons of Naphtali: Jahziel, Guni, Jezer, and Shallum —the descendants of Bilhah.
+   - KJV: ¶ The sons of Naphtali; Jahziel, and Guni, and Jezer, and Shallum, the sons of Bilhah.
+- **9:42** BSB: Most Hebrew manuscripts; some Hebrew manuscripts and LXX Jadah; Jadah; note that Jarah and Jadah are variants of Jehoaddah; see 1 Chronicles 8:36.
+   - Latin: Achazus Jaaram, Jaara Alemethum, Azmothum et Zamrim, Zamris Mosam,
+   - 1738: Achazus Iaaram, Iaara Alemethum, Azmothum et Zamrim, Zamris Mosam,
+   - WLC: וְאָחָז֙ הוֹלִ֣יד אֶת־יַעְרָ֔ה וְיַעְרָ֗ה הוֹלִ֛יד אֶת־עָלֶ֥מֶת וְאֶת־עַזְמָ֖וֶת וְאֶת־זִמְרִ֑י וְזִמְרִ֖י הוֹלִ֥יד אֶת־מוֹצָֽא׃
+   - BSB: Ahaz was the father of Jarah; Jarah was the father of Alemeth, Azmaveth, and Zimri; and Zimri was the father of Moza.
+   - KJV: And Ahaz begat Jarah; and Jarah begat Alemeth, and Azmaveth, and Zimri; and Zimri begat Moza;
+- **11:20** BSB: Hebrew; Syriac the Thirty; also in verse 21
+   - Latin: Abisaeus quoque Joabi frater, alterorum trium praecipuus, hastam suam in trecentorum necem vibravit, atque inter alteros tres nomen habuit,
+   - 1738: Abisæus quoque Ioabi frater, alterorum trium præcipuus, hastam suam in trecentorum necem vibrauit, atque inter alteros tres nomen habuit,
+   - WLC: וְאַבְשַׁ֣י אֲחִֽי־יוֹאָ֗ב ה֤וּא הָיָה֙ רֹ֣אשׁ הַשְּׁלוֹשָׁ֔ה וְהוּא֙ עוֹרֵ֣ר אֶת־חֲנִית֔וֹ עַל־שְׁלֹ֥שׁ מֵא֖וֹת חָלָ֑ל ולא ־שֵׁ֖ם בַּשְּׁלוֹשָֽׁה׃
+   - BSB: Now Abishai, the brother of Joab, was chief of the Three, and he lifted his spear against three hundred men, killed them, and won a name along with the Three.
+   - KJV: ¶ And Abishai the brother of Joab, he was chief of the three: for lifting up his spear against three hundred, he slew them, and had a name among the three.
+- **16:15** BSB: Hebrew; some LXX manuscripts He remembers; see Psalms 105:8.
+   - Latin: Recordamini semper foederis, (rei ab eo in mille aetates decretae)
+   - 1738: Recordamini semper fœderis, (rei ab eo in mille ætates decretæ)
+   - WLC: זִכְר֤וּ לְעוֹלָם֙ בְּרִית֔וֹ דָּבָ֥ר צִוָּ֖ה לְאֶ֥לֶף דּֽוֹר׃
+   - BSB: Remember His covenant forever, the word He ordained for a thousand generations—
+   - KJV: Be ye mindful always of his covenant; the word which he commanded to a thousand generations;
+- **21:12** BSB: Hebrew; LXX and Vulgate of fleeing; see 2 Samuel 24:13.
+   - Latin: num malis triennii famem: an tres menses ab adversariis tuis superari, et hostili ense comprehendi: an ut triduum terra ense Jovae et pestilentia infestetur, et omnes Israelitarum fines a Jovae angelo vastentur. Quare vide, quam rem ei referam, qui me misit.
+   - 1738: num malis triennii famem: an tres menses ab aduersariis tuis superari, et hostili ense comprehendi: an vt triduum terra ense Iouæ et pestilentia infestetur, et omnes Israelitarum fines a Iouæ angelo vastentur. Quare vide, quam rem ei referam, qui me misit.
+   - WLC: אִם־שָׁל֨וֹשׁ שָׁנִ֜ים רָעָ֗ב וְאִם־שְׁלֹשָׁ֨ה חֳדָשִׁ֜ים נִסְפֶּ֥ה מִפְּנֵי־צָרֶיךָ֮ וְחֶ֣רֶב אוֹיְבֶ֣ךָ ׀ לְמַשֶּׂגֶת֒ וְאִם־שְׁלֹ֣שֶׁת יָ֠מִים חֶ֣רֶב יְהוָ֤ה וְדֶ֙בֶר֙ בָּאָ֔רֶץ וּמַלְאַ֣ךְ יְהוָ֔ה מַשְׁחִ֖ית בְּכָל־גְּב֣וּל יִשְׂרָאֵ֑ל וְעַתָּ֣ה רְאֵ֔ה מָֽה־אָשִׁ֥יב אֶת־שֹׁלְחִ֖י דָּבָֽר׃ פ
+   - BSB: between three years of famine, three months of being swept away before your enemies and overtaken by their swords, or three days of the sword of the LORD—days of plague upon the land, with the angel of the LORD ravaging every part of Israel.’ Now then, decide how I should reply to Him who sent me.”
+   - KJV: Either three years’ famine; or three months to be destroyed before thy foes, while that the sword of thine enemies overtaketh thee; or else three days the sword of the LORD, even the pestilence, in the land, and the angel of the LORD destroying throughout all the coasts of Israel. Now therefore advise thyself what word I shall bring again to him that sent me.
+- **23:10** BSB: Most Hebrew manuscripts; one Hebrew manuscript, LXX, and Vulgate (see also verse 11) Zizah
+   - Latin: Semeis filii fuere quatuor, Jahathus, Ziza, Jaus et Baria:
+   - 1738: Semeis filii fuere quatuor, Iahathus, Ziza, Iaus et Baria:
+   - WLC: וּבְנֵ֣י שִׁמְעִ֔י יַ֣חַת זִינָ֔א וִיע֖וּשׁ וּבְרִיעָ֑ה אֵ֥לֶּה בְנֵי־שִׁמְעִ֖י אַרְבָּעָֽה׃
+   - BSB: And the sons of Shimei: Jahath, Zina, Jeush, and Beriah. These were the sons of Shimei—four in all.
+   - KJV: And the sons of Shimei were, Jahath, Zina, and Jeush, and Beriah. These four were the sons of Shimei.
+
+## Versions: the BSB other (9 verses)
+
+- **1:24** BSB: Literally Shem, Arphaxad, Shelah; some LXX manuscripts Shem, Arphaxad, Cainan, Shelah; see also Genesis 10:24 LXX and Luke 3:35–36.
+   - Latin: Semus, Arphaxadus, Sala:
+   - 1738: Semus, Arphaxadus, Sala:
+   - WLC: שֵׁ֥ם ׀ אַרְפַּכְשַׁ֖ד שָֽׁלַח׃
+   - BSB: So from Shem came Arphaxad, Shelah,
+   - KJV: ¶ Shem, Arphaxad, Shelah,
+- **2:24** BSB: Or After Hezron died, Caleb had relations with Ephrathah, the wife of Hezron his father, and she bore; see also LXX.
+   - Latin: Post Hesronis obitum Calebus cum Ephrata congressus est. Hesronis uxor erat Abia, quae ex eo peperit Ashurem Thecuae patrem.
+   - 1738: Post Hesronis obitum Calebus cum Ephrata congressus est. Hesronis vxor erat Abia, quæ ex eo peperit Ashurem Thecuæ patrem.
+   - WLC: וְאַחַ֥ר מוֹת־חֶצְר֖וֹן בְּכָלֵ֣ב אֶפְרָ֑תָה וְאֵ֤שֶׁת חֶצְרוֹן֙ אֲבִיָּ֔ה וַתֵּ֣לֶד ל֔וֹ אֶת־אַשְׁח֖וּר אֲבִ֥י תְקֽוֹעַ׃
+   - BSB: After Hezron died in Caleb-ephrathah, his wife Abijah bore to him Ashhur the father of Tekoa.
+   - KJV: And after that Hezron was dead in Caleb-ephratah, then Abiah Hezron’s wife bare him Ashur the father of Tekoa.
+- **6:77** BSB: LXX (they were given) Jokneam, Kartah, Rimmono, and Tabor; see Joshua 21:34.
+   - Latin: Merarensibus reliquis dederunt ex tribu zabulonia Remmononem et Tabor, cum eorum pomoeriis,
+   - 1738: Merarensibus reliquis dederunt ex tribu zabulonia Remmononem et Tabor, cum eorum pomœriis,
+   - WLC: לִבְנֵ֣י מְרָרִי֮ הַנּוֹתָרִים֒ מִמַּטֵּ֣ה זְבוּלֻ֔ן אֶת־רִמּוֹנ֖וֹ וְאֶת־מִגְרָשֶׁ֑יהָ אֶת־תָּב֖וֹר וְאֶת־מִגְרָשֶֽׁיהָ׃
+   - BSB: The Merarites (the rest of the Levites) received the following: From the tribe of Zebulun they were given Rimmono and Tabor, together with their pasturelands.
+   - KJV: Unto the rest of the children of Merari were given out of the tribe of Zebulun, Rimmon with her suburbs, Tabor with her suburbs:
+- **7:28** BSB: Ayyah is another name for Gaza; see also LXX.
+   - Latin: Horum possessio et sedes fuit Bethel cum suis coloniis, et ad Naaranis orientem atque vesperum, Gazer, Sichema et Adaja, cum eorum coloniis.
+   - 1738: Horum possessio et sedes fuit Bethel cum suis coloniis, et ad Naaranis orientem atque vesperum, Gazer, Sichema et Adaia, cum eorum coloniis.
+   - WLC: וַאֲחֻזָּתָם֙ וּמֹ֣שְׁבוֹתָ֔ם בֵּֽית־אֵ֖ל וּבְנֹתֶ֑יהָ וְלַמִּזְרָ֣ח נַעֲרָ֔ן וְלַֽמַּעֲרָ֗ב גֶּ֤זֶר וּבְנֹתֶ֙יהָ֙ וּשְׁכֶ֣ם וּבְנֹתֶ֔יהָ עַד־עַיָּ֖ה וּבְנֹתֶֽיהָ׃
+   - BSB: Their holdings and settlements included Bethel and its villages, Naaran to the east, Gezer and its villages to the west, and Shechem and its villages as far as Ayyah and its villages.
+   - KJV: ¶ And their possessions and habitations were, Beth-el and the towns thereof, and eastward Naaran, and westward Gezer, with the towns thereof; Shechem also and the towns thereof, unto Gaza and the towns thereof:
+- **8:30** BSB: Some LXX manuscripts include Ner; see 1 Chronicles 9:36.
+   - Latin: ejusque primogenitus filius Abdon, Sur, Cis, Baal, Nadabus,
+   - 1738: eiusque primogenitus filius Abdon, Sur, Cis, Baal, Nadabus,
+   - WLC: וּבְנ֥וֹ הַבְּכ֖וֹר עַבְדּ֑וֹן וְצ֥וּר וְקִ֖ישׁ וּבַ֥עַל וְנָדָֽב׃
+   - BSB: and Abdon was his firstborn son, then Zur, Kish, Baal, Nadab,
+   - KJV: And his firstborn son Abdon, and Zur, and Kish, and Baal, and Nadab,
+- **11:11** BSB: Or of the Thirty; some LXX manuscripts of the Three; see 2 Samuel 23:8.
+   - Latin: Igitur fortissimorum quorumque Davidicorum numerus hic est. Jasobaamus Hachmonis filius ex triginta praecipuus, qui hasta sua vibranda trecentos uno conflictu peremit.
+   - 1738: Igitur fortissimorum quorumque Dauidicorum numerus hic est. Iasobaamus Hachmonis filius ex triginta præcipuus, qui hasta sua vibranda trecentos vno conflictu peremit.
+   - WLC: וְאֵ֛לֶּה מִסְפַּ֥ר הַגִּבֹּרִ֖ים אֲשֶׁ֣ר לְדָוִ֑יד יָשָׁבְעָ֣ם בֶּן־חַכְמוֹנִ֗י רֹ֚אשׁ השלושים הֽוּא־עוֹרֵ֧ר אֶת־חֲנִית֛וֹ עַל־שְׁלֹשׁ־מֵא֥וֹת חָלָ֖ל בְּפַ֥עַם אֶחָֽת׃
+   - BSB: This is the list of David’s mighty men: Jashobeam son of Hachmoni was chief of the officers; he wielded his spear against three hundred men, whom he killed at one time.
+   - KJV: And this is the number of the mighty men whom David had; Jashobeam, an Hachmonite, the chief of the captains: he lifted up his spear against three hundred slain by him at one time.
+- **11:34** BSB: Hashem is a variant of Jashen; see LXX and 2 Samuel 23:32.
+   - Latin: Hassemi Gezonensis filii, Jonathan, Sagis filius, Hararensis,
+   - 1738: Hassemi Gezonensis filii, Ionathan, Sagis filius, Hararensis,
+   - WLC: בְּנֵ֗י הָשֵׁם֙ הַגִּ֣זוֹנִ֔י יוֹנָתָ֥ן בֶּן־שָׁגֵ֖ה הַהֲרָרִֽי׃ ס
+   - BSB: the sons of Hashem the Gizonite, Jonathan son of Shagee the Hararite,
+   - KJV: The sons of Hashem the Gizonite, Jonathan the son of Shage the Hararite,
+- **18:8** BSB: Tibhath is a variant of Tebah; see 2 Samuel 8:8 LXX.
+   - Latin: Tum ex Thebatha et Chune, oppidis Adarezeri, ingentem vim aeris abstulit, ex quo Solomo fecit lacum aereum, columnasque et vasa aerea.
+   - 1738: Tum ex Thebatha et Chune, oppidis Adarezeri, ingentem vim æris abstulit, ex quo Solomo fecit lacum æreum, columnasque et vasa ærea.
+   - WLC: וּמִטִּבְחַ֤ת וּמִכּוּן֙ עָרֵ֣י הֲדַדְעֶ֔זֶר לָקַ֥ח דָּוִ֛יד נְחֹ֖שֶׁת רַבָּ֣ה מְאֹ֑ד בָּ֣הּ ׀ עָשָׂ֣ה שְׁלֹמֹ֗ה אֶת־יָ֤ם הַנְּחֹ֙שֶׁת֙ וְאֶת־הָֽעַמּוּדִ֔ים וְאֵ֖ת כְּלֵ֥י הַנְּחֹֽשֶׁת׃ פ
+   - BSB: And from Tibhath and Cun, cities of Hadadezer, David took a large amount of bronze, with which Solomon made the bronze Sea, the pillars, and various bronze articles.
+   - KJV: Likewise from Tibhath, and from Chun, cities of Hadarezer, brought David very much brass, wherewith Solomon made the brasen sea, and the pillars, and the vessels of brass.
+- **21:17** BSB: Or I, the shepherd, see 2 Samuel 24:17 DSS and LXX.
+   - Latin: nonne ego populum jussi numerari? inquit, nonne ego is sum, qui peccavi, et scelus commisi? hae quidem oves quid commiserunt? o Jova mi Deus, impete me tua manu, meamque stirpem patriam, neve tuus adficiatur clade populus.
+   - 1738: nonne ego populum iussi numerari? inquit, nonne ego is sum, qui peccaui, et scelus commisi? hæ quidem oues quid commiserunt? o Ioua mi Deus, impete me tua manu, meamque stirpem patriam, neue tuus adficiatur clade populus.
+   - WLC: וַיֹּ֣אמֶר דָּוִ֣יד אֶֽל־הָאֱלֹהִ֡ים הֲלֹא֩ אֲנִ֨י אָמַ֜רְתִּי לִמְנ֣וֹת בָּעָ֗ם וַאֲנִי־ה֤וּא אֲשֶׁר־חָטָ֙אתִי֙ וְהָרֵ֣עַ הֲרֵע֔וֹתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ יְהוָ֣ה אֱלֹהַ֗י תְּהִ֨י נָ֤א יָֽדְךָ֙ בִּ֚י וּבְבֵ֣ית אָבִ֔י וּֽבְעַמְּךָ֖ לֹ֥א לְמַגֵּפָֽה׃ ס
+   - BSB: And David said to God, “Was it not I who gave the order to count the people? I am the one who has sinned and acted wickedly. But these sheep, what have they done? O LORD my God, please let Your hand fall upon me and my father’s house, but do not let this plague remain upon Your people.”
+   - KJV: And David said unto God, Is it not I that commanded the people to be numbered? even I it is that have sinned and done evil indeed; but as for these sheep, what have they done? let thine hand, I pray thee, O LORD my God, be on me, and on my father’s house; but not on thy people, that they should be plagued.
+
+## Numbers (81 verses)
+
+Values of the numerals (one and first left out); a word may stand for a number on one side only (*bīnī*, a week, a tithe), so most are nothing.
+
+- **3:1** Hebrew 2; Latin none
+   - Latin: Davidis filii, quos Hebrone sustulit, fuere, natu primus Amnon, ex Achinoama Jezrae litide. Secundus Daniel ex Abigaile Carmelitide.
+   - 1738: Dauidis filii, quos Hebrone sustulit, fuere, natu primus Amnon, ex Achinoama Iezrae litide. Secundus Daniel ex Abigaile Carmelitide.
+   - WLC: וְאֵ֤לֶּה הָיוּ֙ בְּנֵ֣י דָויִ֔ד אֲשֶׁ֥ר נֽוֹלַד־ל֖וֹ בְּחֶבְר֑וֹן הַבְּכ֣וֹר ׀ אַמְנֹ֗ן לַאֲחִינֹ֙עַם֙ הַיִּזְרְעֵאלִ֔ית שֵׁנִי֙ דָּנִיֵּ֔אל לַאֲבִיגַ֖יִל הַֽכַּרְמְלִֽית׃
+   - BSB: These were the sons of David who were born to him in Hebron: The firstborn was Amnon by Ahinoam of Jezreel; the second was Daniel by Abigail of Carmel;
+   - KJV: Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess:
+- **3:4** Hebrew 3, 6, 7, 30; Latin 6, 7
+   - Latin: Hos sex Hebrone progenuit, ubi septem annos et sex menses regnavit.
+   - 1738: Hos sex Hebrone progenuit, vbi septem annos et sex menses regnauit.
+   - WLC: שִׁשָּׁה֙ נֽוֹלַד־ל֣וֹ בְחֶבְר֔וֹן וַיִּ֨מְלָךְ־שָׁ֔ם שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֣ה חֳדָשִׁ֑ים וּשְׁלֹשִׁ֤ים וְשָׁלוֹשׁ֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָֽם׃ ס
+   - BSB: These six sons were born to David in Hebron, where he reigned seven years and six months. And David reigned in Jerusalem thirty-three years,
+   - KJV: These six were born unto him in Hebron; and there he reigned seven years and six months: and in Jerusalem he reigned thirty and three years.
+- **3:5** Hebrew 4; Latin 3, 30
+   - Latin: Hierosolymae autem, ubi triginta tres annos regnavit, hos filios procreavit, Semaam, Sobabum, Nathanem et Solomonem: hos quatuor ex Bethsaba Ammielis filia.
+   - 1738: Hierosolymæ autem, vbi triginta tres annos regnauit, hos filios procreauit, Semaam, Sobabum, Nathanem et Solomonem: hos quatuor ex Bethsaba Ammielis filia.
+   - WLC: וְאֵ֥לֶּה נוּלְּדוּ־ל֖וֹ בִּירוּשָׁלָ֑יִם שִׁ֠מְעָא וְשׁוֹבָ֞ב וְנָתָ֤ן וּשְׁלֹמֹה֙ אַרְבָּעָ֔ה לְבַת־שׁ֖וּעַ בַּת־עַמִּיאֵֽל׃
+   - BSB: and these sons were born to him in Jerusalem: Shimea, Shobab, Nathan, and Solomon. These four were born to him by Bathsheba daughter of Ammiel.
+   - KJV: And these were born unto him in Jerusalem; Shimea, and Shobab, and Nathan, and Solomon, four, of Bath-shua the daughter of Ammiel:
+- **3:6** Hebrew none; Latin 9
+   - Latin: Praeterea novem, videlicet Jebaharem, Elisamam, Eliphaletum.
+   - 1738: Præterea nouem, videlicet Iebaharem, Elisamam, Eliphaletum.
+   - WLC: וְיִבְחָ֥ר וֶאֱלִישָׁמָ֖ע וֶאֱלִיפָֽלֶט׃
+   - BSB: David’s other sons were Ibhar, Elishua, Eliphelet,
+   - KJV: Ibhar also, and Elishama, and Eliphelet,
+- **3:8** Hebrew 9; Latin none
+   - Latin: Elisamam, Eliadam et Eliphaletum.
+   - 1738: Elisamam, Eliadam et Eliphaletum.
+   - WLC: וֶאֱלִישָׁמָ֧ע וְאֶלְיָדָ֛ע וֶאֱלִיפֶ֖לֶט תִּשְׁעָֽה׃
+   - BSB: Elishama, Eliada, and Eliphelet—nine in all.
+   - KJV: And Elishama, and Eliada, and Eliphelet, nine.
+- **4:27** Hebrew 6, 10; Latin 6
+   - Latin: Simeis filios habuit sexdecim, et filias sex. Ejus fratres non multos habuerunt filios, neque omnes eorum familiae aequaverunt a Juda prognatos.
+   - 1738: Simeis filios habuit sexdecim, et filias sex. Eius fratres non multos habuerunt filios, neque omnes eorum familiæ æquauerunt a Iuda prognatos.
+   - WLC: וּלְשִׁמְעִ֞י בָּנִ֨ים שִׁשָּׁ֤ה עָשָׂר֙ וּבָנ֣וֹת שֵׁ֔שׁ וּלְאֶחָ֕יו אֵ֖ין בָּנִ֣ים רַבִּ֑ים וְכֹל֙ מִשְׁפַּחְתָּ֔ם לֹ֥א הִרְבּ֖וּ עַד־בְּנֵ֥י יְהוּדָֽה׃ ס
+   - BSB: Shimei had sixteen sons and six daughters, but his brothers did not have many children, so their whole clan did not become as numerous as the sons of Judah.
+   - KJV: And Shimei had sixteen sons and six daughters; but his brethren had not many children, neither did all their family multiply, like to the children of Judah.
+- **5:13** Hebrew 7; Latin none
+   - Latin: Eorum fratres, familiarum patres fuere Michael, Mosollamus, Seba, Jorais, Jacan, Zia et Heber:
+   - 1738: Eorum fratres, familiarum patres fuere Michael, Mosollamus, Seba, Iorais, Iacan, Zia et Heber:
+   - WLC: וַאֲחֵיהֶ֞ם לְבֵ֣ית אֲבוֹתֵיהֶ֗ם מִֽיכָאֵ֡ל וּמְשֻׁלָּ֡ם וְ֠שֶׁבַע וְיוֹרַ֧י וְיַעְכָּ֛ן וְזִ֥יעַ וָעֵ֖בֶר שִׁבְעָֽה׃ ס
+   - BSB: Their kinsmen by families were Michael, Meshullam, Sheba, Jorai, Jacan, Zia, and Eber—seven in all.
+   - KJV: And their brethren of the house of their fathers were, Michael, and Meshullam, and Sheba, and Jorai, and Jachan, and Zia, and Heber, seven.
+- **5:14** Hebrew none; Latin 7
+   - Latin: qui septem nati sunt ex Abichaile Huris filio, Jadoae nepote, Gaaladi pronepote, Michaelis abnepote, Jesisais atnepote, Jahdonis Busi filii trinepote:
+   - 1738: qui septem nati sunt ex Abichaile Huris filio, Iadoæ nepote, Gaaladi pronepote, Michaelis abnepote, Iesisais atnepote, Iahdonis Busi filii trinepote:
+   - WLC: אֵ֣לֶּה ׀ בְּנֵ֣י אֲבִיחַ֗יִל בֶּן־חוּרִ֡י בֶּן־יָ֠רוֹחַ בֶּן־גִּלְעָ֧ד בֶּן־מִיכָאֵ֛ל בֶּן־יְשִׁישַׁ֥י בֶּן־יַחְדּ֖וֹ בֶּן־בּֽוּז׃
+   - BSB: These were the sons of Abihail son of Huri, the son of Jaroah, the son of Gilead, the son of Michael, the son of Jeshishai, the son of Jahdo, the son of Buz.
+   - KJV: These are the children of Abihail the son of Huri, the son of Jaroah, the son of Gilead, the son of Michael, the son of Jeshishai, the son of Jahdo, the son of Buz;
+- **5:18** Hebrew 4, 7, 40, 60, 100, 1000; Latin 7, 40, 60, 100, 1000
+   - Latin: Rubenitarum et Gaditarum, et dimidiae tribus manassensis bellatorum, qui scutum et ensem ferre arcumque torquere possent, et rei militaris periti essent, fuere quadraginta quatuor millia septingenti, sexaginta, qui arma ferre possent.
+   - 1738: Rubenitarum et Gaditarum, et dimidiæ tribus manassensis bellatorum, qui scutum et ensem ferre arcumque torquere possent, et rei militaris periti essent, fuere quadraginta quatuor millia septingenti, sexaginta, qui arma ferre possent.
+   - WLC: בְּנֵֽי־רְאוּבֵ֨ן וְגָדִ֜י וַחֲצִ֥י שֵֽׁבֶט־מְנַשֶּׁה֮ מִן־בְּנֵי־חַיִל֒ אֲ֠נָשִׁים נֹשְׂאֵ֨י מָגֵ֤ן וְחֶ֙רֶב֙ וְדֹ֣רְכֵי קֶ֔שֶׁת וּלְמוּדֵ֖י מִלְחָמָ֑ה אַרְבָּעִ֨ים וְאַרְבָּעָ֥ה אֶ֛לֶף וּשְׁבַע־מֵא֥וֹת וְשִׁשִּׁ֖ים יֹצְאֵ֥י צָבָֽא׃
+   - BSB: The Reubenites, the Gadites, and the half-tribe of Manasseh had 44,760 warriors—valiant men who carried the shield and sword, drew the bow, and were trained for battle.
+   - KJV: ¶ The sons of Reuben, and the Gadites, and half the tribe of Manasseh, of valiant men, men able to bear buckler and sword, and to shoot with bow, and skilful in war, were four and forty thousand seven hundred and threescore, that went out to the war.
+- **7:1** Hebrew 4; Latin none
+   - Latin: Issacharis filii quatuor, Thola, Phua, Jasubus et Semeron.
+   - 1738: Issacharis filii quatuor, Thola, Phua, Iasubus et Semeron.
+   - WLC: וְלִבְנֵ֣י יִשָׂשכָ֗ר תּוֹלָ֧ע וּפוּאָ֛ה ישיב וְשִׁמְר֖וֹן אַרְבָּעָֽה׃ ס
+   - BSB: The sons of Issachar: Tola, Puah, Jashub, and Shimron—four in all.
+   - KJV: Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimron, four.
+- **7:7** Hebrew 2, 4, 5, 20, 30, 1000; Latin 2, 5, 20, 30, 1000
+   - Latin: Belae filii Ezbon, Ozis, Oziel, Jerimothus et Iris, quinque familiarum principes, homines militares, quorum censa sunt capita viginti duo millia triginta quatuor.
+   - 1738: Belæ filii Ezbon, Ozis, Oziel, Ierimothus et Iris, quinque familiarum principes, homines militares, quorum censa sunt capita viginti duo millia triginta quatuor.
+   - WLC: וּבְנֵ֣י בֶ֗לַע אֶצְבּ֡וֹן וְעֻזִּ֡י וְ֠עֻזִּיאֵל וִירִימ֨וֹת וְעִירִ֜י חֲמִשָּׁ֗ה רָאשֵׁי֙ בֵּ֣ית אָב֔וֹת גִּבּוֹרֵ֖י חֲיָלִ֑ים וְהִתְיַחְשָׂ֗ם עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙ אֶ֔לֶף וּשְׁלֹשִׁ֖ים וְאַרְבָּעָֽה׃ ס
+   - BSB: The sons of Bela: Ezbon, Uzzi, Uzziel, Jerimoth, and Iri, heads of their families—five in all. There were 22,034 mighty men of valor listed in their genealogies.
+   - KJV: And the sons of Bela; Ezbon, and Uzzi, and Uzziel, and Jerimoth, and Iri, five; heads of the house of their fathers, mighty men of valour; and were reckoned by their genealogies twenty and two thousand and thirty and four.
+- **8:1** Hebrew 2, 3; Latin 3
+   - Latin: Benjamin genuit Balam primum, Asbelem secundum, Ahram tertium,
+   - 1738: Beniamin genuit Balam primum, Asbelem secundum, Ahram tertium,
+   - WLC: וּבִ֨נְיָמִ֔ן הוֹלִ֖יד אֶת־בֶּ֣לַע בְּכֹר֑וֹ אַשְׁבֵּל֙ הַשֵּׁנִ֔י וְאַחְרַ֖ח הַשְּׁלִישִֽׁי׃
+   - BSB: Benjamin was the father of Bela, his firstborn; Ashbel was the second born, Aharah the third,
+   - KJV: Now Benjamin begat Bela his firstborn, Ashbel the second, and Aharah the third,
+- **8:39** Hebrew 2, 3; Latin 3
+   - Latin: cujus frater Esecus filios habuit primum Ulamum, deinde Jeusum, tertio Eliphaletum,
+   - 1738: cuius frater Esecus filios habuit primum Vlamum, deinde Ieusum, tertio Eliphaletum,
+   - WLC: וּבְנֵ֖י עֵ֣שֶׁק אָחִ֑יו אוּלָ֣ם בְּכֹר֔וֹ יְעוּשׁ֙ הַשֵּׁנִ֔י וֶֽאֱלִיפֶ֖לֶט הַשְּׁלִשִֽׁי׃
+   - BSB: The sons of his brother Eshek: Ulam was his firstborn, Jeush second, and Eliphelet third.
+   - KJV: And the sons of Eshek his brother were, Ulam his firstborn, Jehush the second, and Eliphelet the third.
+- **9:24** Hebrew 4; Latin none
+   - Latin: idque a quatuor terrarum regionibus, ab oriente, ab occidente, a septemtrionibus et a meridie.
+   - 1738: idque a quatuor terrarum regionibus, ab oriente, ab occidente, a septemtrionibus et a meridie.
+   - WLC: לְאַרְבַּ֣ע רוּח֔וֹת יִהְי֖וּ הַשֹּׁעֲרִ֑ים מִזְרָ֥ח יָ֖מָּה צָפ֥וֹנָה וָנֶֽגְבָּה׃
+   - BSB: The gatekeepers were stationed on the four sides: east, west, north, and south.
+   - KJV: In four quarters were the porters, toward the east, west, north, and south.
+- **9:26** Hebrew 4; Latin none
+   - Latin: Nam quatuor praecipuis janitoribus, videlicet Levitis, ea erat mandata provincia, ut templi divini cellis praeessent et thesauris,
+   - 1738: Nam quatuor præcipuis ianitoribus, videlicet Leuitis, ea erat mandata prouincia, vt templi diuini cellis præessent et thesauris,
+   - WLC: כִּ֣י בֶאֱמוּנָ֞ה הֵ֗מָּה אַרְבַּ֙עַת֙ גִּבֹּרֵ֣י הַשֹּׁעֲרִ֔ים הֵ֖ם הַלְוִיִּ֑ם וְהָיוּ֙ עַל־הַלְּשָׁכ֔וֹת וְעַ֥ל הָאֹצְר֖וֹת בֵּ֥ית הָאֱלֹהִֽים׃
+   - BSB: But the four chief gatekeepers, who were Levites, were entrusted with the rooms and the treasuries of the house of God.
+   - KJV: For these Levites, the four chief porters, were in their set office, and were over the chambers and treasuries of the house of God.
+- **12:14** Hebrew 100, 1000; Latin 1000
+   - Latin: Hi erant ex Gaditis duces exercitus, quorum minimus centurio, maximus tribunus erat millenarius.
+   - 1738: Hi erant ex Gaditis duces exercitus, quorum minimus centurio, maximus tribunus erat millenarius.
+   - WLC: אֵ֥לֶּה מִבְּנֵי־גָ֖ד רָאשֵׁ֣י הַצָּבָ֑א אֶחָ֤ד לְמֵאָה֙ הַקָּטָ֔ן וְהַגָּד֖וֹל לְאָֽלֶף׃
+   - BSB: These Gadites were army commanders, the least of whom was a match for a hundred, and the greatest for a thousand.
+   - KJV: These were of the sons of Gad, captains of the host: one of the least was over an hundred, and the greatest over a thousand.
+- **12:20** Hebrew 1000; Latin none
+   - Latin: Igitur ad eum Siceleg euntem defecerunt, ex Manassensibus: Adna, Jozabadus, Jediel, Michael, Josabadus, Elius et Salathaeus, manassensium copiarum duces,
+   - 1738: Igitur ad eum Siceleg euntem defecerunt, ex Manassensibus: Adna, Iozabadus, Iediel, Michael, Iosabadus, Elius et Salathæus, manassensium copiarum duces,
+   - WLC: בְּלֶכְתּ֣וֹ אֶל־צִֽיקְלַ֗ג נָפְל֣וּ עָלָ֣יו ׀ מִֽמְּנַשֶּׁ֡ה עַ֠דְנַח וְיוֹזָבָ֤ד וִידִֽיעֲאֵל֙ וּמִיכָאֵ֣ל וְיוֹזָבָ֔ד וֶאֱלִיה֖וּא וְצִלְּתָ֑י רָאשֵׁ֥י הָאֲלָפִ֖ים אֲשֶׁ֥ר לִמְנַשֶּֽׁה׃
+   - BSB: When David went to Ziklag, these men of Manasseh defected to him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai, chiefs of thousands in Manasseh.
+   - KJV: As he went to Ziklag, there fell to him of Manasseh, Adnah, and Jozabad, and Jediael, and Michael, and Jozabad, and Elihu, and Zilthai, captains of the thousands that were of Manasseh.
+- **12:26** Hebrew 4, 6, 100, 1000; Latin 6, 100, 1000
+   - Latin: Ex Levitis quatuor millia sexcenti,
+   - 1738: Ex Leuitis quatuor millia sexcenti,
+   - WLC: מִן־בְּנֵי֙ הַלֵּוִ֔י אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃ ס
+   - BSB: From Levi: 4,600,
+   - KJV: Of the children of Levi four thousand and six hundred.
+- **12:36** Hebrew 40, 1000; Latin 1000
+   - Latin: Ex Aserianis milites in armis exercitati quadragesies mille.
+   - 1738: Ex Aserianis milites in armis exercitati quadragesies mille.
+   - WLC: וּמֵאָשֵׁ֗ר יוֹצְאֵ֥י צָבָ֛א לַעֲרֹ֥ךְ מִלְחָמָ֖ה אַרְבָּעִ֥ים אָֽלֶף׃ ס
+   - BSB: From Asher: 40,000 fit for service, prepared for battle.
+   - KJV: And of Asher, such as went forth to battle, expert in war, forty thousand.
+- **13:1** Hebrew 100, 1000; Latin none
+   - Latin: consilium iniit David cum tribunis et centurionibus, omnibusque ducibus, atque ita omnem Israelitarum coetum adlocutus est:
+   - 1738: consilium iniit Dauid cum tribunis et centurionibus, omnibusque ducibus, atque ita omnem Israelitarum cœtum adlocutus est:
+   - WLC: וַיִּוָּעַ֣ץ דָּוִ֗יד עִם־שָׂרֵ֧י הָאֲלָפִ֛ים וְהַמֵּא֖וֹת לְכָל־נָגִֽיד׃
+   - BSB: Then David conferred with all his leaders, the commanders of hundreds and of thousands.
+   - KJV: And David consulted with the captains of thousands and hundreds, and with every leader.
+- **15:18** Hebrew none; Latin 2
+   - Latin: et cum eis cognatos eorum secundi ordinis, Zachariam Jaazielis filium, Semiramothum, Jehielem, Unnim, Eliabum, Banajam, Maasejam, Mathathiam, Eliphaleum, Macnejam, Obededomum et Jejelem janitores.
+   - 1738: et cum eis cognatos eorum secundi ordinis, Zachariam Iaazielis filium, Semiramothum, Iehielem, Vnnim, Eliabum, Banaiam, Maaseiam, Mathathiam, Eliphaleum, Macneiam, Obededomum et Ieielem ianitores.
+   - WLC: וְעִמָּהֶ֖ם אֲחֵיהֶ֣ם הַמִּשְׁנִ֑ים זְכַרְיָ֡הוּ בֵּ֡ן וְיַֽעֲזִיאֵ֡ל וּשְׁמִֽירָמ֡וֹת וִיחִיאֵ֣ל ׀ וְעֻנִּ֡י אֱלִיאָ֡ב וּבְנָיָ֡הוּ וּמַֽעֲשֵׂיָ֡הוּ וּמַתִּתְיָהוּ֩ וֶאֱלִ֨יפְלֵ֜הוּ וּמִקְנֵיָ֨הוּ וְעֹבֵ֥ד אֱדֹ֛ם וִֽיעִיאֵ֖ל הַשֹּׁעֲרִֽים׃
+   - BSB: and with them their brothers next in rank: Zechariah, Jaaziel, Shemiramoth, Jehiel, Unni, Eliab, Benaiah, Maaseiah, Mattithiah, Eliphelehu, Mikneiah, and the gatekeepers Obed-edom and Jeiel.
+   - KJV: And with them their brethren of the second degree, Zechariah, Ben, and Jaaziel, and Shemiramoth, and Jehiel, and Unni, Eliab, and Benaiah, and Maaseiah, and Mattithiah, and Elipheleh, and Mikneiah, and Obed-edom, and Jeiel, the porters.
+- **15:21** Hebrew none; Latin 8
+   - Latin: At Mathathias, Eliphaleus, Macnejas, Obededomus, Jejel et Azazias octavae praeerant ad praecinendum.
+   - 1738: At Mathathias, Eliphaleus, Macneias, Obededomus, Ieiel et Azazias octauæ præerant ad præcinendum.
+   - WLC: וּמַתִּתְיָ֣הוּ וֶאֱלִֽיפְלֵ֗הוּ וּמִקְנֵיָ֙הוּ֙ וְעֹבֵ֣ד אֱדֹ֔ם וִֽיעִיאֵ֖ל וַעֲזַזְיָ֑הוּ בְּכִנֹּר֥וֹת עַל־הַשְּׁמִינִ֖ית לְנַצֵּֽחַ׃
+   - BSB: And Mattithiah, Eliphelehu, Mikneiah, Obed-edom, Jeiel, and Azaziah were to lead the music with lyres according to Sheminith.
+   - KJV: And Mattithiah, and Elipheleh, and Mikneiah, and Obed-edom, and Jeiel, and Azaziah, with harps on the Sheminith to excel.
+- **15:25** Hebrew 1000; Latin none
+   - Latin: Igitur Davide et Israelitis senatoribus, copiarumque ducibus profectis ad arcam foederis Jovae ex aedibus Obededomi cum laetitia auferendam,
+   - 1738: Igitur Dauide et Israelitis senatoribus, copiarumque ducibus profectis ad arcam fœderis Iouæ ex ædibus Obededomi cum lætitia auferendam,
+   - WLC: וַיְהִ֥י דָוִ֛יד וְזִקְנֵ֥י יִשְׂרָאֵ֖ל וְשָׂרֵ֣י הָאֲלָפִ֑ים הַהֹֽלְכִ֗ים לְֽהַעֲל֞וֹת אֶת־אֲר֧וֹן בְּרִית־יְהוָ֛ה מִן־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם בְּשִׂמְחָֽה׃ ס
+   - BSB: So David, the elders of Israel, and the commanders of thousands went with rejoicing to bring the ark of the covenant of the LORD from the house of Obed-edom.
+   - KJV: ¶ So David, and the elders of Israel, and the captains over thousands, went to bring up the ark of the covenant of the LORD out of the house of Obed-edom with joy.
+- **20:6** Hebrew 4, 6, 20; Latin 6, 20
+   - Latin: Item alia commissa pugna est apud Getham, ubi quidam magna statura fuit, senos, id est, viginti quatuor habens digitos, et ipse de stirpe gigantea:
+   - 1738: Item alia commissa pugna est apud Getham, vbi quidam magna statura fuit, senos, id est, viginti quatuor habens digitos, et ipse de stirpe gigantea:
+   - WLC: וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה בְּגַ֑ת וַיְהִ֣י ׀ אִ֣ישׁ מִדָּ֗ה וְאֶצְבְּעֹתָ֤יו שֵׁשׁ־וָשֵׁשׁ֙ עֶשְׂרִ֣ים וְאַרְבַּ֔ע וְגַם־ה֖וּא נוֹלַ֥ד לְהָרָפָֽא׃
+   - BSB: And there was still another battle at Gath, where there was a man of great stature with six fingers on each hand and six toes on each foot—twenty-four in all. He too was descended from Rapha,
+   - KJV: And yet again there was war at Gath, where was a man of great stature, whose fingers and toes were four and twenty, six on each hand, and six on each foot: and he also was the son of the giant.
+- **21:20** Hebrew 4; Latin none
+   - Latin: Tum respiciens Ornan, qui tum triticum triturabat, angelum animadvertit: et quatuor ejus filiis, qui apud eum aderant, sese abdentibus,
+   - 1738: Tum respiciens Ornan, qui tum triticum triturabat, angelum animaduertit: et quatuor eius filiis, qui apud eum aderant, sese abdentibus,
+   - WLC: וַיָּ֣שָׁב אָרְנָ֗ן וַיַּרְא֙ אֶת־הַמַּלְאָ֔ךְ וְאַרְבַּ֧עַת בָּנָ֛יו עִמּ֖וֹ מִֽתְחַבְּאִ֑ים וְאָרְנָ֖ן דָּ֥שׁ חִטִּֽים׃
+   - BSB: Now Ornan was threshing wheat when he turned and saw the angel; and his four sons who were with him hid themselves.
+   - KJV: And Ornan turned back, and saw the angel; and his four sons with him hid themselves. Now Ornan was threshing wheat.
+- **22:14** Hebrew 100, 1000; Latin 10, 100, 1000
+   - Latin: Equidem pro mea tenuitate praeparavi ad Jovae templum auri centum millia talentorum, argenti decies centena millia, aeris autem et ferri immensam vim: nec non ligna saxaque paravi, ad quae tu addes alia.
+   - 1738: Equidem pro mea tenuitate præparaui ad Iouæ templum auri centum millia talentorum, argenti decies centena millia, æris autem et ferri immensam vim: nec non ligna saxaque paraui, ad quæ tu addes alia.
+   - WLC: וְהִנֵּ֨ה בְעָנְיִ֜י הֲכִינ֣וֹתִי לְבֵית־יְהוָ֗ה זָהָ֞ב כִּכָּרִ֤ים מֵֽאָה־אֶ֙לֶף֙ וְכֶ֗סֶף אֶ֤לֶף אֲלָפִים֙ כִּכָּרִ֔ים וְלַנְּחֹ֤שֶׁת וְלַבַּרְזֶל֙ אֵ֣ין מִשְׁקָ֔ל כִּ֥י לָרֹ֖ב הָיָ֑ה וְעֵצִ֤ים וַאֲבָנִים֙ הֲכִינ֔וֹתִי וַעֲלֵיהֶ֖ם תּוֹסִֽיף׃
+   - BSB: Now behold, I have taken great pains to provide for the house of the LORD—100,000 talents of gold, 1,000,000 talents of silver, and bronze and iron too great to be weighed. I have also provided timber and stone, and you may add to them.
+   - KJV: Now, behold, in my trouble I have prepared for the house of the LORD an hundred thousand talents of gold, and a thousand thousand talents of silver; and of brass and iron without weight; for it is in abundance: timber also and stone have I prepared; and thou mayest add thereto.
+- **23:4** Hebrew 4, 6, 20, 1000; Latin 6, 20, 1000
+   - Latin: Horum fuere, qui templi Jovae opus sollicitarent, viginti quatuor millia: magistratus et judices sex millia:
+   - 1738: Horum fuere, qui templi Iouæ opus sollicitarent, viginti quatuor millia: magistratus et iudices sex millia:
+   - WLC: מֵאֵ֗לֶּה לְנַצֵּ֙חַ֙ עַל־מְלֶ֣אכֶת בֵּית־יְהוָ֔ה עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָ֑לֶף וְשֹׁטְרִ֥ים וְשֹׁפְטִ֖ים שֵׁ֥שֶׁת אֲלָפִֽים׃
+   - BSB: “Of these,” said David, “24,000 are to oversee the work of the house of the LORD, 6,000 are to be officers and judges,
+   - KJV: Of which, twenty and four thousand were to set forward the work of the house of the LORD; and six thousand were officers and judges:
+- **23:5** Hebrew 4, 1000; Latin 1000
+   - Latin: janitores quatuor millia: qui Jovam laudarent instrumentis a Davide factis ad dicendas laudes, quatuor millia.
+   - 1738: ianitores quatuor millia: qui Iouam laudarent instrumentis a Dauide factis ad dicendas laudes, quatuor millia.
+   - WLC: וְאַרְבַּ֥עַת אֲלָפִ֖ים שֹׁעֲרִ֑ים וְאַרְבַּ֤עַת אֲלָפִים֙ מְהַֽלְלִ֣ים לַיהוָ֔ה בַּכֵּלִ֕ים אֲשֶׁ֥ר עָשִׂ֖יתִי לְהַלֵּֽל׃
+   - BSB: 4,000 are to be gatekeepers, and 4,000 are to praise the LORD with the instruments I have made for giving praise.”
+   - KJV: Moreover four thousand were porters; and four thousand praised the LORD with the instruments which I made, said David, to praise therewith.
+- **23:10** Hebrew 4; Latin none
+   - Latin: Semeis filii fuere quatuor, Jahathus, Ziza, Jaus et Baria:
+   - 1738: Semeis filii fuere quatuor, Iahathus, Ziza, Iaus et Baria:
+   - WLC: וּבְנֵ֣י שִׁמְעִ֔י יַ֣חַת זִינָ֔א וִיע֖וּשׁ וּבְרִיעָ֑ה אֵ֥לֶּה בְנֵי־שִׁמְעִ֖י אַרְבָּעָֽה׃
+   - BSB: And the sons of Shimei: Jahath, Zina, Jeush, and Beriah. These were the sons of Shimei—four in all.
+   - KJV: And the sons of Shimei were, Jahath, Zina, and Jeush, and Beriah. These four were the sons of Shimei.
+- **23:11** Hebrew 2; Latin none
+   - Latin: quorum Jahathus primus, Ziza secundus fuit: Jaus et Baria, qui non multos habuere filios, pro una censi sunt familia.
+   - 1738: quorum Iahathus primus, Ziza secundus fuit: Iaus et Baria, qui non multos habuere filios, pro vna censi sunt familia.
+   - WLC: וַֽיְהִי־יַ֣חַת הָרֹ֔אשׁ וְזִיזָ֖ה הַשֵּׁנִ֑י וִיע֤וּשׁ וּבְרִיעָה֙ לֹֽא־הִרְבּ֣וּ בָנִ֔ים וַיִּֽהְיוּ֙ לְבֵ֣ית אָ֔ב לִפְקֻדָּ֖ה אֶחָֽת׃ ס
+   - BSB: Jahath was the first and Zizah was the second; but Jeush and Beriah did not have many sons, so they were counted as one family and received a single assignment.
+   - KJV: And Jahath was the chief, and Zizah the second: but Jeush and Beriah had not many sons; therefore they were in one reckoning, according to their father’s house.
+- **23:12** Hebrew 4; Latin none
+   - Latin: Cahathi filii fuere quatuor, Amramus, Isaar, Hebron et Oziel.
+   - 1738: Cahathi filii fuere quatuor, Amramus, Isaar, Hebron et Oziel.
+   - WLC: בְּנֵ֣י קְהָ֗ת עַמְרָ֥ם יִצְהָ֛ר חֶבְר֥וֹן וְעֻזִּיאֵ֖ל אַרְבָּעָֽה׃ ס
+   - BSB: The sons of Kohath: Amram, Izhar, Hebron, and Uzziel—four in all.
+   - KJV: ¶ The sons of Kohath; Amram, Izhar, Hebron, and Uzziel, four.
+- **23:19** Hebrew 2, 3, 4; Latin 3, 4
+   - Latin: Hebronis primus Jerias, secundus Amarias, tertius Jahaziel, quartus Jecameamus.
+   - 1738: Hebronis primus Ierias, secundus Amarias, tertius Iahaziel, quartus Iecameamus.
+   - WLC: בְּנֵ֖י חֶבְר֑וֹן יְרִיָּ֤הוּ הָרֹאשׁ֙ אֲמַרְיָ֣ה הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י וִֽיקַמְעָ֖ם הָרְבִיעִֽי׃
+   - BSB: The sons of Hebron: Jeriah was the first, Amariah the second, Jahaziel the third, and Jekameam the fourth.
+   - KJV: Of the sons of Hebron; Jeriah the first, Amariah the second, Jahaziel the third, and Jekameam the fourth.
+- **23:20** Hebrew 2; Latin none
+   - Latin: Ozielis filii fuere, primus Micha, secundus Jesia.
+   - 1738: Ozielis filii fuere, primus Micha, secundus Iesia.
+   - WLC: בְּנֵ֖י עֻזִּיאֵ֑ל מִיכָ֣ה הָרֹ֔אשׁ וְיִשִּׁיָּ֖ה הַשֵּׁנִֽי׃ ס
+   - BSB: The sons of Uzziel: Micah was the first and Isshiah the second.
+   - KJV: Of the sons of Uzziel; Michah the first, and Jesiah the second.
+- **24:4** Hebrew 6, 8, 10; Latin 8
+   - Latin: et ita divisit, ut, quoniam eis viritim recensendis plures exstabant Eleazari posteri, quam Ithamari, statueret ex Eleazarianis familiarum principes sexdecim, ex Ithamarianis octo.
+   - 1738: et ita diuisit, vt, quoniam eis viritim recensendis plures exstabant Eleazari posteri, quam Ithamari, statueret ex Eleazarianis familiarum principes sexdecim, ex Ithamarianis octo.
+   - WLC: וַיִּמָּצְא֣וּ בְֽנֵי־אֶלְעָזָ֡ר רַבִּ֞ים לְרָאשֵׁ֧י הַגְּבָרִ֛ים מִן־בְּנֵ֥י אִיתָמָ֖ר וַֽיַּחְלְק֑וּם לִבְנֵ֨י אֶלְעָזָ֜ר רָאשִׁ֤ים לְבֵית־אָבוֹת֙ שִׁשָּׁ֣ה עָשָׂ֔ר וְלִבְנֵ֧י אִיתָמָ֛ר לְבֵ֥ית אֲבוֹתָ֖ם שְׁמוֹנָֽה׃
+   - BSB: Since more leaders were found among Eleazar’s descendants than those of Ithamar, they were divided accordingly. There were sixteen heads of families from the descendants of Eleazar and eight from the descendants of Ithamar.
+   - KJV: And there were more chief men found of the sons of Eleazar than of the sons of Ithamar; and thus were they divided. Among the sons of Eleazar there were sixteen chief men of the house of their fathers, and eight among the sons of Ithamar according to the house of their fathers.
+- **24:6** Hebrew none; Latin 2
+   - Latin: Eos descripsit Semejas, Nathanaelis filius, scriba leviticus apud regem et apud principes, et Sadocus pontifex, et Achimelechus Abiatharis filius, et patres familias sacerdotum Levitarumque: ita ut Eleazaro binae, Ithamaro singulae adscriberentur familiae.
+   - 1738: Eos descripsit Semeias, Nathanaelis filius, scriba leuiticus apud regem et apud principes, et Sadocus pontifex, et Achimelechus Abiatharis filius, et patres familias sacerdotum Leuitarumque: ita vt Eleazaro binæ, Ithamaro singulæ adscriberentur familiæ.
+   - WLC: וַֽיִּכְתְּבֵ֡ם שְֽׁמַֽעְיָה֩ בֶן־נְתַנְאֵ֨ל הַסּוֹפֵ֜ר מִן־הַלֵּוִ֗י לִפְנֵ֨י הַמֶּ֤לֶךְ וְהַשָּׂרִים֙ וְצָד֣וֹק הַכֹּהֵ֗ן וַאֲחִימֶ֙לֶךְ֙ בֶּן־אֶבְיָתָ֔ר וְרָאשֵׁי֙ הָֽאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם בֵּֽית־אָ֣ב אֶחָ֗ד אָחֻז֙ לְאֶלְעָזָ֔ר וְאָחֻ֥ז ׀ אָחֻ֖ז לְאִיתָמָֽר׃ פ
+   - BSB: The scribe, Shemaiah son of Nethanel, a Levite, recorded their names in the presence of the king and of the officers: Zadok the priest, Ahimelech son of Abiathar, and the heads of families of the priests and the Levites—one family being taken from Eleazar, and then one from Ithamar.
+   - KJV: And Shemaiah the son of Nethaneel the scribe, one of the Levites, wrote them before the king, and the princes, and Zadok the priest, and Ahimelech the son of Abiathar, and before the chief of the fathers of the priests and Levites: one principal household being taken for Eleazar, and one taken for Ithamar.
+- **24:23** Hebrew 2, 3, 4; Latin 3, 4
+   - Latin: cujus filii fuere Jerias primus, Amarias secundus, Jahaziel tertius, Jecameamus quartus.
+   - 1738: cuius filii fuere Ierias primus, Amarias secundus, Iahaziel tertius, Iecameamus quartus.
+   - WLC: וּבְנָ֖י יְרִיָּ֑הוּ אֲמַרְיָ֙הוּ֙ הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י יְקַמְעָ֖ם הָרְבִיעִֽי׃
+   - BSB: From the sons of Hebron: Jeriah was the first, Amariah the second, Jahaziel the third, and Jekameam the fourth.
+   - KJV: And the sons of Hebron; Jeriah the first, Amariah the second, Jahaziel the third, Jekameam the fourth.
+- **25:5** Hebrew 3, 4, 10; Latin 3
+   - Latin: Hi omnino fuerunt Hemanis filii, fatidici regii, in dictis divinis, ad evehendum cornu, quos quatuordecim filios dedit Deus Hemani, et filias tres.
+   - 1738: Hi omnino fuerunt Hemanis filii, fatidici regii, in dictis diuinis, ad euehendum cornu, quos quatuordecim filios dedit Deus Hemani, et filias tres.
+   - WLC: כָּל־אֵ֨לֶּה בָנִ֜ים לְהֵימָ֗ן חֹזֵ֥ה הַמֶּ֛לֶךְ בְּדִבְרֵ֥י הָאֱלֹהִ֖ים לְהָרִ֣ים קָ֑רֶן וַיִּתֵּ֨ן הָאֱלֹהִ֜ים לְהֵימָ֗ן בָּנִ֛ים אַרְבָּעָ֥ה עָשָׂ֖ר וּבָנ֥וֹת שָׁלֽוֹשׁ׃
+   - BSB: All these sons of Heman the king’s seer were given him through the promises of God to exalt him, for God had given Heman fourteen sons and three daughters.
+   - KJV: All these were the sons of Heman the king’s seer in the words of God, to lift up the horn. And God gave to Heman fourteen sons and three daughters.
+- **25:9** Hebrew 2, 10; Latin 2
+   - Latin: Prima sors Asaphanorum obtigit Josepho, secunda Godoliae,
+   - 1738: Prima sors Asaphanorum obtigit Iosepho, secunda Godoliæ,
+   - WLC: וַיֵּצֵ֞א הַגּוֹרָ֧ל הָרִאשׁ֛וֹן לְאָסָ֖ף לְיוֹסֵ֑ף גְּדַלְיָ֙הוּ֙ הַשֵּׁנִ֔י הֽוּא־וְאֶחָ֥יו וּבָנָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: The first lot, which was for Asaph, fell to Joseph, his sons, and his brothers—12 in all; the second to Gedaliah, his sons, and his brothers—12 in all;
+   - KJV: Now the first lot came forth for Asaph to Joseph: the second to Gedaliah, who with his brethren and sons were twelve:
+- **25:10** Hebrew 2, 3, 10; Latin 3
+   - Latin: tertia Zaccuri,
+   - 1738: tertia Zaccuri,
+   - WLC: הַשְּׁלִשִׁ֣י זַכּ֔וּר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the third to Zaccur, his sons, and his brothers—12 in all;
+   - KJV: The third to Zaccur, he, his sons, and his brethren, were twelve:
+- **25:11** Hebrew 2, 4, 10; Latin 4
+   - Latin: quarta Isaari,
+   - 1738: quarta Isaari,
+   - WLC: הָרְבִיעִי֙ לַיִּצְרִ֔י בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the fourth to Izri, his sons, and his brothers—12 in all;
+   - KJV: The fourth to Izri, he, his sons, and his brethren, were twelve:
+- **25:12** Hebrew 2, 5, 10; Latin 5
+   - Latin: quinta Nathaniae,
+   - 1738: quinta Nathaniæ,
+   - WLC: הַחֲמִישִׁ֣י נְתַנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the fifth to Nethaniah, his sons, and his brothers—12 in all;
+   - KJV: The fifth to Nethaniah, he, his sons, and his brethren, were twelve:
+- **25:13** Hebrew 2, 6, 10; Latin 6
+   - Latin: sexta Bocciae,
+   - 1738: sexta Bocciæ,
+   - WLC: הַשִּׁשִּׁ֣י בֻקִּיָּ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the sixth to Bukkiah, his sons, and his brothers—12 in all;
+   - KJV: The sixth to Bukkiah, he, his sons, and his brethren, were twelve:
+- **25:14** Hebrew 2, 7, 10; Latin 7
+   - Latin: septima Asarelae,
+   - 1738: septima Asarelæ,
+   - WLC: הַשְּׁבִעִ֣י יְשַׂרְאֵ֔לָה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the seventh to Jesarelah, his sons, and his brothers—12 in all;
+   - KJV: The seventh to Jesharelah, he, his sons, and his brethren, were twelve:
+- **25:15** Hebrew 2, 8, 10; Latin 8
+   - Latin: octava Esajae,
+   - 1738: octaua Esaiæ,
+   - WLC: הַשְּׁמִינִ֣י יְשַֽׁעְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the eighth to Jeshaiah, his sons, and his brothers—12 in all;
+   - KJV: The eighth to Jeshaiah, he, his sons, and his brethren, were twelve:
+- **25:16** Hebrew 2, 9, 10; Latin 9
+   - Latin: nona Mathaniae,
+   - 1738: nona Mathaniæ,
+   - WLC: הַתְּשִׁיעִ֣י מַתַּנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the ninth to Mattaniah, his sons, and his brothers—12 in all;
+   - KJV: The ninth to Mattaniah, he, his sons, and his brethren, were twelve:
+- **25:17** Hebrew 2, 10; Latin 10
+   - Latin: decima Semei,
+   - 1738: decima Semei,
+   - WLC: הָעֲשִׂירִ֣י שִׁמְעִ֔י בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the tenth to Shimei, his sons, and his brothers—12 in all;
+   - KJV: The tenth to Shimei, he, his sons, and his brethren, were twelve:
+- **25:18** Hebrew 2, 10; Latin 10
+   - Latin: undecima Azareli,
+   - 1738: vndecima Azareli,
+   - WLC: עַשְׁתֵּֽי־עָשָׂ֣ר עֲזַרְאֵ֔ל בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the eleventh to Azarel, his sons, and his brothers—12 in all;
+   - KJV: The eleventh to Azareel, he, his sons, and his brethren, were twelve:
+- **25:20** Hebrew 2, 3, 10; Latin 3, 10
+   - Latin: decima tertia Subaeli,
+   - 1738: decima tertia Subaeli,
+   - WLC: לִשְׁלֹשָׁ֤ה עָשָׂר֙ שֽׁוּבָאֵ֔ל בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the thirteenth to Shubael, his sons, and his brothers—12 in all;
+   - KJV: The thirteenth to Shubael, he, his sons, and his brethren, were twelve:
+- **25:21** Hebrew 2, 4, 10; Latin 4, 10
+   - Latin: decima quarta Mathathiae,
+   - 1738: decima quarta Mathathiæ,
+   - WLC: לְאַרְבָּעָ֤ה עָשָׂר֙ מַתִּתְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the fourteenth to Mattithiah, his sons, and his brothers—12 in all;
+   - KJV: The fourteenth to Mattithiah, he, his sons, and his brethren, were twelve:
+- **25:22** Hebrew 2, 5, 10; Latin 5, 10
+   - Latin: decima quinta Jeremotho,
+   - 1738: decima quinta Ieremotho,
+   - WLC: לַחֲמִשָּׁ֤ה עָשָׂר֙ לִֽירֵמ֔וֹת בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the fifteenth to Jeremoth, his sons, and his brothers—12 in all;
+   - KJV: The fifteenth to Jeremoth, he, his sons, and his brethren, were twelve:
+- **25:23** Hebrew 2, 6, 10; Latin 6, 10
+   - Latin: decima sexta Ananiae,
+   - 1738: decima sexta Ananiæ,
+   - WLC: לְשִׁשָּׁ֤ה עָשָׂר֙ לַחֲנַנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the sixteenth to Hananiah, his sons, and his brothers—12 in all;
+   - KJV: The sixteenth to Hananiah, he, his sons, and his brethren, were twelve:
+- **25:24** Hebrew 2, 7, 10; Latin 7, 10
+   - Latin: decima septima Josbecassae,
+   - 1738: decima septima Iosbecassæ,
+   - WLC: לְשִׁבְעָ֤ה עָשָׂר֙ לְיָשְׁבְּקָ֔שָׁה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the seventeenth to Joshbekashah, his sons, and his brothers—12 in all;
+   - KJV: The seventeenth to Joshbekashah, he, his sons, and his brethren, were twelve:
+- **25:25** Hebrew 2, 8, 10; Latin none
+   - Latin: duodevicesima Hanani,
+   - 1738: duodeuicesima Hanani,
+   - WLC: לִשְׁמוֹנָ֤ה עָשָׂר֙ לַחֲנָ֔נִי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the eighteenth to Hanani, his sons, and his brothers—12 in all;
+   - KJV: The eighteenth to Hanani, he, his sons, and his brethren, were twelve:
+- **25:26** Hebrew 2, 9, 10; Latin none
+   - Latin: undevicesima Mallothi,
+   - 1738: vndeuicesima Mallothi,
+   - WLC: לְתִשְׁעָ֤ה עָשָׂר֙ לְמַלּ֔וֹתִי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the nineteenth to Mallothi, his sons, and his brothers—12 in all;
+   - KJV: The nineteenth to Mallothi, he, his sons, and his brethren, were twelve:
+- **25:27** Hebrew 2, 10, 20; Latin 20
+   - Latin: vicesima Eliathae,
+   - 1738: vicesima Eliathæ,
+   - WLC: לְעֶשְׂרִים֙ לֶֽאֱלִיָּ֔תָה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the twentieth to Eliathah, his sons, and his brothers—12 in all;
+   - KJV: The twentieth to Eliathah, he, his sons, and his brethren, were twelve:
+- **25:28** Hebrew 2, 10, 20; Latin 20
+   - Latin: vicesima prima Hothiri,
+   - 1738: vicesima prima Hothiri,
+   - WLC: לְאֶחָ֤ד וְעֶשְׂרִים֙ לְהוֹתִ֔יר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the twenty-first to Hothir, his sons, and his brothers—12 in all;
+   - KJV: The one and twentieth to Hothir, he, his sons, and his brethren, were twelve:
+- **25:29** Hebrew 2, 10, 20; Latin 2, 20
+   - Latin: vicesima secunda Giddalthi,
+   - 1738: vicesima secunda Giddalthi,
+   - WLC: לִשְׁנַ֤יִם וְעֶשְׂרִים֙ לְגִדַּ֔לְתִּי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the twenty-second to Giddalti, his sons, and his brothers—12 in all;
+   - KJV: The two and twentieth to Giddalti, he, his sons, and his brethren, were twelve:
+- **25:30** Hebrew 2, 3, 10, 20; Latin 3, 20
+   - Latin: vicesima tertia Mahaziotho,
+   - 1738: vicesima tertia Mahaziotho,
+   - WLC: לִשְׁלֹשָׁ֤ה וְעֶשְׂרִים֙ לְמַ֣חֲזִיא֔וֹת בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃
+   - BSB: the twenty-third to Mahazioth, his sons, and his brothers—12 in all;
+   - KJV: The three and twentieth to Mahazioth, he, his sons, and his brethren, were twelve:
+- **26:2** Hebrew 2, 3, 4; Latin 3, 4
+   - Latin: Meselemiae filii fuere Zacharias primus, Jediael secundus, Sabadias tertius, Jathniel quartus,
+   - 1738: Meselemiæ filii fuere Zacharias primus, Iediael secundus, Sabadias tertius, Iathniel quartus,
+   - WLC: וְלִמְשֶֽׁלֶמְיָ֖הוּ בָּנִ֑ים זְכַרְיָ֤הוּ הַבְּכוֹר֙ יְדִֽיעֲאֵ֣ל הַשֵּׁנִ֔י זְבַדְיָ֙הוּ֙ הַשְּׁלִישִׁ֔י יַתְנִיאֵ֖ל הָרְבִיעִֽי׃
+   - BSB: Meshelemiah had sons: Zechariah the firstborn, Jediael the second, Zebadiah the third, Jathniel the fourth,
+   - KJV: And the sons of Meshelemiah were, Zechariah the firstborn, Jediael the second, Zebadiah the third, Jathniel the fourth,
+- **26:4** Hebrew 2, 3, 4, 5; Latin 3, 4, 5
+   - Latin: Obededomo filii fuere, Semejas primus, Josabadus secundus, Joa tertius, Sachar quartus, Nathanael quintus,
+   - 1738: Obededomo filii fuere, Semeias primus, Iosabadus secundus, Ioa tertius, Sachar quartus, Nathanael quintus,
+   - WLC: וּלְעֹבֵ֥ד אֱדֹ֖ם בָּנִ֑ים שְׁמַֽעְיָ֤ה הַבְּכוֹר֙ יְהוֹזָבָ֣ד הַשֵּׁנִ֔י יוֹאָ֤ח הַשְּׁלִשִׁי֙ וְשָׂכָ֣ר הָרְבִיעִ֔י וּנְתַנְאֵ֖ל הַחֲמִישִֽׁי׃
+   - BSB: And Obed-edom also had sons: Shemaiah the firstborn, Jehozabad the second, Joah the third, Sachar the fourth, Nethanel the fifth,
+   - KJV: Moreover the sons of Obed-edom were, Shemaiah the firstborn, Jehozabad the second, Joah the third, and Sacar the fourth, and Nethaneel the fifth,
+- **26:11** Hebrew 2, 3, 4, 10; Latin 3, 4, 10
+   - Latin: Helciam secundum, Tebaliam tertium, Zachariam quartum: summa Hosae tum filiorum tum cognatorum erat tredecim.
+   - 1738: Helciam secundum, Tebaliam tertium, Zachariam quartum: summa Hosæ tum filiorum tum cognatorum erat tredecim.
+   - WLC: חִלְקִיָּ֤הוּ הַשֵּׁנִי֙ טְבַלְיָ֣הוּ הַשְּׁלִשִׁ֔י זְכַרְיָ֖הוּ הָרְבִעִ֑י כָּל־בָּנִ֧ים וְאַחִ֛ים לְחֹסָ֖ה שְׁלֹשָׁ֥ה עָשָֽׂר׃
+   - BSB: Hilkiah the second, Tebaliah the third, and Zechariah the fourth. The sons and brothers of Hosah numbered 13 in all.
+   - KJV: Hilkiah the second, Tebaliah the third, Zechariah the fourth: all the sons and brethren of Hosah were thirteen.
+- **26:17** Hebrew 2, 4, 6; Latin 2, 6
+   - Latin: Ad orientem Levitae sex, ad septemtriones per diem quatuor, ad meridiem per diem quatuor, ad curiam autem bini,
+   - 1738: Ad orientem Leuitæ sex, ad septemtriones per diem quatuor, ad meridiem per diem quatuor, ad curiam autem bini,
+   - WLC: לַמִּזְרָח֮ הַלְוִיִּ֣ם שִׁשָּׁה֒ לַצָּפ֤וֹנָה לַיּוֹם֙ אַרְבָּעָ֔ה לַנֶּ֥גְבָּה לַיּ֖וֹם אַרְבָּעָ֑ה וְלָאֲסֻפִּ֖ים שְׁנַ֥יִם שְׁנָֽיִם׃
+   - BSB: Each day there were six Levites on the east, four on the north, four on the south, and two pairs at the storehouse.
+   - KJV: Eastward were six Levites, northward four a day, southward four a day, and toward Asuppim two and two.
+- **26:18** Hebrew 2, 4; Latin 2
+   - Latin: ad armarium occidentale quatuor ad semitam: duo ad armarium.
+   - 1738: ad armarium occidentale quatuor ad semitam: duo ad armarium.
+   - WLC: לַפַּרְבָּ֖ר לַֽמַּעֲרָ֑ב אַרְבָּעָה֙ לַֽמְסִלָּ֔ה שְׁנַ֖יִם לַפַּרְבָּֽר׃
+   - BSB: As for the court on the west, there were four at the highway and two at the court.
+   - KJV: At Parbar westward, four at the causeway, and two at Parbar.
+- **26:26** Hebrew 100, 1000; Latin none
+   - Latin: Is Solomithus, ejusque fratres, praeerant omnibus thesauris sacrorum, quae consecraverant David rex, et familiarum principes, tribuni et centuriones, et ceteri duces exercitus,
+   - 1738: Is Solomithus, eiusque fratres, præerant omnibus thesauris sacrorum, quæ consecrauerant Dauid rex, et familiarum principes, tribuni et centuriones, et ceteri duces exercitus,
+   - WLC: ה֧וּא שְׁלֹמ֣וֹת וְאֶחָ֗יו עַ֣ל כָּל־אֹצְר֤וֹת הַקֳּדָשִׁים֙ אֲשֶׁ֨ר הִקְדִּ֜ישׁ דָּוִ֣יד הַמֶּ֗לֶךְ וְרָאשֵׁ֧י הָאָב֛וֹת לְשָׂרֵֽי־הָאֲלָפִ֥ים וְהַמֵּא֖וֹת וְשָׂרֵ֥י הַצָּבָֽא׃
+   - BSB: This Shelomith and his brothers were in charge of all the treasuries for the things dedicated by King David, by the heads of families who were the commanders of thousands and of hundreds, and by the army commanders.
+   - KJV: Which Shelomith and his brethren were over all the treasures of the dedicated things, which David the king, and the chief fathers, the captains over thousands and hundreds, and the captains of the host, had dedicated.
+- **26:32** Hebrew 7, 100, 1000; Latin 2, 7, 100, 1000
+   - Latin: iique Jediae consanguinei, duo millia septingenti familiarum primarii, quos David rex Rubenitis, et Gaditis et dimidiae Manassensium tribui praefecit, ad omnia vel divina vel regia obeunda negotia.
+   - 1738: iique Iediæ consanguinei, duo millia septingenti familiarum primarii, quos Dauid rex Rubenitis, et Gaditis et dimidiæ Manassensium tribui præfecit, ad omnia vel diuina vel regia obeunda negotia.
+   - WLC: וְאֶחָ֣יו בְּנֵי־חַ֗יִל אַלְפַּ֛יִם וּשְׁבַ֥ע מֵא֖וֹת רָאשֵׁ֣י הָאָב֑וֹת וַיַּפְקִידֵ֞ם דָּוִ֣יד הַמֶּ֗לֶךְ עַל־הָראוּבֵנִ֤י וְהַגָּדִי֙ וַחֲצִי֙ שֵׁ֣בֶט הַֽמְנַשִּׁ֔י לְכָל־דְּבַ֥ר הָאֱלֹהִ֖ים וּדְבַ֥ר הַמֶּֽלֶךְ׃ פ
+   - BSB: Among Jerijah’s relatives there were 2,700 capable men who were heads of families. King David appointed them over the Reubenites, the Gadites, and the half-tribe of Manasseh for every matter pertaining to God and to the affairs of the king.
+   - KJV: And his brethren, men of valour, were two thousand and seven hundred chief fathers, whom king David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king.
+- **27:1** Hebrew 4, 20, 100, 1000; Latin 4, 20, 1000
+   - Latin: Ex reliquis autem Israelitis certus erat numerus primariorum familiarum, et tribunorum, et centurionum, eorumque magistratuum, qui regi ministrarent in omnibus classium muneribus, quae per vices in singulos anni menses circumagebantur, quarum singularum classium erant millia vicena quaterna.
+   - 1738: Ex reliquis autem Israelitis certus erat numerus primariorum familiarum, et tribunorum, et centurionum, eorumque magistratuum, qui regi ministrarent in omnibus classium muneribus, quæ per vices in singulos anni menses circumagebantur, quarum singularum classium erant millia vicena quaterna.
+   - WLC: וּבְנֵ֣י יִשְׂרָאֵ֣ל ׀ לְֽמִסְפָּרָ֡ם רָאשֵׁ֣י הָאָב֣וֹת וְשָׂרֵ֣י הָֽאֲלָפִ֣ים ׀ וְהַמֵּא֡וֹת וְשֹׁטְרֵיהֶם֩ הַמְשָׁרְתִ֨ים אֶת־הַמֶּ֜לֶךְ לְכֹ֣ל ׀ דְּבַ֣ר הַֽמַּחְלְק֗וֹת הַבָּאָ֤ה וְהַיֹּצֵאת֙ חֹ֣דֶשׁ בְּחֹ֔דֶשׁ לְכֹ֖ל חָדְשֵׁ֣י הַשָּׁנָ֑ה הַֽמַּחֲלֹ֙קֶת֙ הָֽאַחַ֔ת עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: This is the list of the Israelites—the heads of families, the commanders of thousands and of hundreds, and their officers who served the king in every matter concerning the divisions on rotating military duty each month throughout the year. There were 24,000 men in each division:
+   - KJV: Now the children of Israel after their number, to wit, the chief fathers and captains of thousands and hundreds, and their officers that served the king in any matter of the courses, which came in and went out month by month throughout all the months of the year, of every course were twenty and four thousand.
+- **27:2** Hebrew 4, 20, 1000; Latin none
+   - Latin: Primae classi mensis primi praeerat Jasobeamus Zabdielis filius,
+   - 1738: Primæ classi mensis primi præerat Iasobeamus Zabdielis filius,
+   - WLC: עַ֞ל הַמַּחֲלֹ֤קֶת הָרִֽאשׁוֹנָה֙ לַחֹ֣דֶשׁ הָרִאשׁ֔וֹן יָֽשָׁבְעָ֖ם בֶּן־זַבְדִּיאֵ֑ל וְעַל֙ מַֽחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃
+   - BSB: Jashobeam son of Zabdiel was in charge of the first division, which was assigned the first month. There were 24,000 men in his division.
+   - KJV: Over the first course for the first month was Jashobeam the son of Zabdiel: and in his course were twenty and four thousand.
+- **27:4** Hebrew 2, 4, 20, 1000; Latin 2
+   - Latin: Secundi mensis classi praeerat Dodais Ahohita, duce classis Macelotho.
+   - 1738: Secundi mensis classi præerat Dodais Ahohita, duce classis Macelotho.
+   - WLC: וְעַ֞ל מַחֲלֹ֣קֶת ׀ הַחֹ֣דֶשׁ הַשֵּׁנִ֗י דּוֹדַ֤י הָאֲחוֹחִי֙ וּמַ֣חֲלֻקְתּ֔וֹ וּמִקְל֖וֹת הַנָּגִ֑יד וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: Dodai the Ahohite was in charge of the division for the second month, and Mikloth was the leader. There were 24,000 men in his division.
+   - KJV: And over the course of the second month was Dodai an Ahohite, and of his course was Mikloth also the ruler: in his course likewise were twenty and four thousand.
+- **27:5** Hebrew 3, 4, 20, 1000; Latin 3
+   - Latin: Tertii exercitus tertio mense princeps erat Banajas Jojadae filius, pontifex;
+   - 1738: Tertii exercitus tertio mense princeps erat Banaias Ioiadæ filius, pontifex;
+   - WLC: שַׂ֣ר הַצָּבָ֤א הַשְּׁלִישִׁי֙ לַחֹ֣דֶשׁ הַשְּׁלִישִׁ֔י בְּנָיָ֧הוּ בֶן־יְהוֹיָדָ֛ע הַכֹּהֵ֖ן רֹ֑אשׁ וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃
+   - BSB: The third army commander, as chief for the third month, was Benaiah son of Jehoiada the priest. There were 24,000 men in his division.
+   - KJV: The third captain of the host for the third month was Benaiah the son of Jehoiada, a chief priest: and in his course were twenty and four thousand.
+- **27:7** Hebrew 4, 20, 1000; Latin 4
+   - Latin: Quartus mense quarto erat Asael Joabi frater, vicario Zabadia ejus filio.
+   - 1738: Quartus mense quarto erat Asael Ioabi frater, vicario Zabadia eius filio.
+   - WLC: הָֽרְבִיעִ֞י לַחֹ֣דֶשׁ הָרְבִיעִ֗י עֲשָׂה־אֵל֙ אֲחִ֣י יוֹאָ֔ב וּזְבַדְיָ֥ה בְנ֖וֹ אַחֲרָ֑יו וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The fourth, for the fourth month, was Joab’s brother Asahel, and his son Zebadiah was commander after him. There were 24,000 men in his division.
+   - KJV: The fourth captain for the fourth month was Asahel the brother of Joab, and Zebadiah his son after him: and in his course were twenty and four thousand.
+- **27:8** Hebrew 4, 5, 20, 1000; Latin 5
+   - Latin: Quintus mense quinto princeps Samahothus Jazeraensis.
+   - 1738: Quintus mense quinto princeps Samahothus Iazeraensis.
+   - WLC: הַחַמִישִׁי֙ לַחֹ֣דֶשׁ הַחֲמִישִׁ֔י הַשַּׂ֖ר שַׁמְה֣וּת הַיִּזְרָ֑ח וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The fifth, for the fifth month, was the commander Shamhuth the Izrahite. There were 24,000 men in his division.
+   - KJV: The fifth captain for the fifth month was Shamhuth the Izrahite: and in his course were twenty and four thousand.
+- **27:9** Hebrew 4, 6, 20, 1000; Latin 6
+   - Latin: Sextus mense sexto Ira Accis filius, Thecuanus.
+   - 1738: Sextus mense sexto Ira Accis filius, Thecuanus.
+   - WLC: הַשִּׁשִּׁי֙ לַחֹ֣דֶשׁ הַשִּׁשִּׁ֔י עִירָ֥א בֶן־עִקֵּ֖שׁ הַתְּקוֹעִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The sixth, for the sixth month, was Ira son of Ikkesh the Tekoite. There were 24,000 men in his division.
+   - KJV: The sixth captain for the sixth month was Ira the son of Ikkesh the Tekoite: and in his course were twenty and four thousand.
+- **27:10** Hebrew 4, 7, 20, 1000; Latin 7
+   - Latin: Septimus mense septimo Heles Phalloniensis, ad Ephraimum genus referens.
+   - 1738: Septimus mense septimo Heles Phalloniensis, ad Ephraimum genus referens.
+   - WLC: הַשְּׁבִיעִי֙ לַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י חֶ֥לֶץ הַפְּלוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The seventh, for the seventh month, was Helez the Pelonite, an Ephraimite. There were 24,000 men in his division.
+   - KJV: The seventh captain for the seventh month was Helez the Pelonite, of the children of Ephraim: and in his course were twenty and four thousand.
+- **27:11** Hebrew 4, 8, 20, 1000; Latin 8
+   - Latin: Octavus mense octavo Sobachais, Husathita Zaranus.
+   - 1738: Octauus mense octauo Sobachais, Husathita Zaranus.
+   - WLC: הַשְּׁמִינִי֙ לַחֹ֣דֶשׁ הַשְּׁמִינִ֔י סִבְּכַ֥י הַחֻשָׁתִ֖י לַזַּרְחִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The eighth, for the eighth month, was Sibbecai the Hushathite, a Zerahite. There were 24,000 men in his division.
+   - KJV: The eighth captain for the eighth month was Sibbecai the Hushathite, of the Zarhites: and in his course were twenty and four thousand.
+- **27:12** Hebrew 4, 9, 20, 1000; Latin 9
+   - Latin: Nonus mense nono Abiezer Anathothensis, Jemini prognatus.
+   - 1738: Nonus mense nono Abiezer Anathothensis, Iemini prognatus.
+   - WLC: הַתְּשִׁיעִי֙ לַחֹ֣דֶשׁ הַתְּשִׁיעִ֔י אֲבִיעֶ֥זֶר הָעַנְּתֹתִ֖י לבנימיני וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The ninth, for the ninth month, was Abiezer the Anathothite, a Benjamite. There were 24,000 men in his division.
+   - KJV: The ninth captain for the ninth month was Abi-ezer the Anetothite, of the Benjamites: and in his course were twenty and four thousand.
+- **27:13** Hebrew 4, 10, 20, 1000; Latin 10
+   - Latin: Decimus mense decimo Maharais Netophathita, Zaranus.
+   - 1738: Decimus mense decimo Maharais Netophathita, Zaranus.
+   - WLC: הָעֲשִׂירִי֙ לַחֹ֣דֶשׁ הָעֲשִׂירִ֔י מַהְרַ֥י הַנְּטֽוֹפָתִ֖י לַזַּרְחִ֑י וְעַל֙ מַֽחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The tenth, for the tenth month, was Maharai the Netophathite, a Zerahite. There were 24,000 men in his division.
+   - KJV: The tenth captain for the tenth month was Maharai the Netophathite, of the Zarhites: and in his course were twenty and four thousand.
+- **27:14** Hebrew 4, 10, 20, 1000; Latin 10
+   - Latin: Undecimus mense undecimo Banaas Pharathonius, ab Ephraimo ortus.
+   - 1738: Vndecimus mense vndecimo Banaas Pharathonius, ab Ephraimo ortus.
+   - WLC: עַשְׁתֵּֽי־עָשָׂר֙ לְעַשְׁתֵּ֣י־עָשָׂ֣ר הַחֹ֔דֶשׁ בְּנָיָ֥ה הַפִּרְעָתוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The eleventh, for the eleventh month, was Benaiah the Pirathonite, an Ephraimite. There were 24,000 men in his division.
+   - KJV: The eleventh captain for the eleventh month was Benaiah the Pirathonite, of the children of Ephraim: and in his course were twenty and four thousand.
+- **28:1** Hebrew 100, 1000; Latin none
+   - Latin: Convocavit autem rex David Hierosolymam omnes Israelitarum principes, et tribuum et classium, qui regi ministrabant, tribunosque et centuriones, et omnes tum suae, tum suorum filiorum rei et facultatum procuratores, cum spadonibus et fortissimis quibusque atque militibus,
+   - 1738: Conuocauit autem rex Dauid Hierosolymam omnes Israelitarum principes, et tribuum et classium, qui regi ministrabant, tribunosque et centuriones, et omnes tum suæ, tum suorum filiorum rei et facultatum procuratores, cum spadonibus et fortissimis quibusque atque militibus,
+   - WLC: וַיַּקְהֵ֣ל דָּוִ֣יד אֶת־כָּל־שָׂרֵ֣י יִשְׂרָאֵ֡ל שָׂרֵ֣י הַשְּׁבָטִ֣ים וְשָׂרֵ֣י הַמַּחְלְק֣וֹת הַמְשָׁרְתִ֪ים אֶת־הַמֶּ֟לֶךְ וְשָׂרֵ֣י הָאֲלָפִ֣ים וְשָׂרֵ֣י הַמֵּא֡וֹת וְשָׂרֵ֣י כָל־רְכוּשׁ־וּמִקְנֶה֩ ׀ לַמֶּ֨לֶךְ וּלְבָנָ֜יו עִם־הַסָּרִיסִ֧ים וְהַגִּבּוֹרִ֛ים וּֽלְכָל־גִּבּ֥וֹר חָ֖יִל אֶל־יְרוּשָׁלִָֽם ׃
+   - BSB: Now David summoned all the leaders of Israel to Jerusalem: the leaders of the tribes, the leaders of the divisions in the king’s service, the commanders of thousands and of hundreds, and the officials in charge of all the property and cattle of the king and his sons, along with the court officials and mighty men—every mighty man of valor.
+   - KJV: And David assembled all the princes of Israel, the princes of the tribes, and the captains of the companies that ministered to the king by course, and the captains over the thousands, and captains over the hundreds, and the stewards over all the substance and possession of the king, and of his sons, with the officers, and with the mighty men, and with all the valiant men, unto Jerusalem.
+- **29:6** Hebrew 100, 1000; Latin none
+   - Latin: Tum principes familiarum et tribuum israeliticarum, tribunique et centuriones, nec non regii operis praefecti sua sponte dederunt ad opus divini templi,
+   - 1738: Tum principes familiarum et tribuum israeliticarum, tribunique et centuriones, nec non regii operis præfecti sua sponte dederunt ad opus diuini templi,
+   - WLC: וַיִּֽתְנַדְּבוּ֩ שָׂרֵ֨י הָאָב֜וֹת וְשָׂרֵ֣י ׀ שִׁבְטֵ֣י יִשְׂרָאֵ֗ל וְשָׂרֵ֤י הָאֲלָפִים֙ וְהַמֵּא֔וֹת וּלְשָׂרֵ֖י מְלֶ֥אכֶת הַמֶּֽלֶךְ׃
+   - BSB: Then the leaders of the households, the officers of the tribes of Israel, the commanders of thousands and of hundreds, and the officials in charge of the king’s work gave willingly.
+   - KJV: ¶ Then the chief of the fathers and princes of the tribes of Israel, and the captains of thousands and of hundreds, with the rulers of the king’s work, offered willingly,
+- **29:7** Hebrew 5, 8, 10, 100, 1000, 10000; Latin 5, 8, 10, 100, 1000
+   - Latin: auri talentorum quinque millia, drachmarum decem millia, argenti talentorum decem millia, aeris talentorum octodecim millia, ferri talentorum centum millia.
+   - 1738: auri talentorum quinque millia, drachmarum decem millia, argenti talentorum decem millia, æris talentorum octodecim millia, ferri talentorum centum millia.
+   - WLC: וַֽיִּתְּנ֞וּ לַעֲבוֹדַ֣ת בֵּית־הָאֱלֹהִ֗ים זָהָ֞ב כִּכָּרִ֣ים חֲמֵֽשֶׁת־אֲלָפִים֮ וַאֲדַרְכֹנִ֣ים רִבּוֹ֒ וְכֶ֗סֶף כִּכָּרִים֙ עֲשֶׂ֣רֶת אֲלָפִ֔ים וּנְחֹ֕שֶׁת רִבּ֛וֹ וּשְׁמוֹנַ֥ת אֲלָפִ֖ים כִּכָּרִ֑ים וּבַרְזֶ֖ל מֵֽאָה־אֶ֥לֶף כִּכָּרִֽים׃
+   - BSB: Toward the service of God’s house they gave 5,000 talents and 10,000 darics of gold, 10,000 talents of silver, 18,000 talents of bronze, and 100,000 talents of iron.
+   - KJV: And gave for the service of the house of God of gold five thousand talents and ten thousand drams, and of silver ten thousand talents, and of brass eighteen thousand talents, and one hundred thousand talents of iron.
+- **29:22** Hebrew 2; Latin none
+   - Latin: eoque die apud Jovam ingenti cum laetitia epulati, Solomonem Davidis filium iterum regem creaverunt, eumque Jovanum ducem, et Sadocum pontificem unxerunt.
+   - 1738: eoque die apud Iouam ingenti cum lætitia epulati, Solomonem Dauidis filium iterum regem creauerunt, eumque Iouanum ducem, et Sadocum pontificem vnxerunt.
+   - WLC: וַיֹּאכְל֨וּ וַיִּשְׁתּ֜וּ לִפְנֵ֧י יְהוָ֛ה בַּיּ֥וֹם הַה֖וּא בְּשִׂמְחָ֣ה גְדוֹלָ֑ה וַיַּמְלִ֤יכוּ שֵׁנִית֙ לִשְׁלֹמֹ֣ה בֶן־דָּוִ֔יד וַיִּמְשְׁח֧וּ לַיהוָ֛ה לְנָגִ֥יד וּלְצָד֖וֹק לְכֹהֵֽן׃
+   - BSB: That day they ate and drank with great joy in the presence of the LORD. Then, for a second time, they designated David’s son Solomon as king, anointing him before the LORD as ruler, and Zadok as the priest.
+   - KJV: And did eat and drink before the LORD on that day with great gladness. And they made Solomon the son of David king the second time, and anointed him unto the LORD to be the chief governor, and Zadok to be priest.
+
+## Short (7 verses)
+
+Latin words against Hebrew words, below 0.5 of the book's median ratio.
+
+- **1:49** 4 Latin words, 8 Hebrew
+   - Latin: Saulo Baalhanan Achoboris filius.
+   - 1738: Saulo Baalhanan Achoboris filius.
+   - WLC: וַיָּ֖מָת שָׁא֑וּל וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו בַּ֥עַל חָנָ֖ן בֶּן־עַכְבּֽוֹר׃
+   - BSB: When Shaul died, Baal-hanan son of Achbor reigned in his place.
+   - KJV: And when Shaul was dead, Baal-hanan the son of Achbor reigned in his stead.
+- **27:8** 6 Latin words, 11 Hebrew
+   - Latin: Quintus mense quinto princeps Samahothus Jazeraensis.
+   - 1738: Quintus mense quinto princeps Samahothus Iazeraensis.
+   - WLC: הַחַמִישִׁי֙ לַחֹ֣דֶשׁ הַחֲמִישִׁ֔י הַשַּׂ֖ר שַׁמְה֣וּת הַיִּזְרָ֑ח וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The fifth, for the fifth month, was the commander Shamhuth the Izrahite. There were 24,000 men in his division.
+   - KJV: The fifth captain for the fifth month was Shamhuth the Izrahite: and in his course were twenty and four thousand.
+- **27:9** 7 Latin words, 12 Hebrew
+   - Latin: Sextus mense sexto Ira Accis filius, Thecuanus.
+   - 1738: Sextus mense sexto Ira Accis filius, Thecuanus.
+   - WLC: הַשִּׁשִּׁי֙ לַחֹ֣דֶשׁ הַשִּׁשִּׁ֔י עִירָ֥א בֶן־עִקֵּ֖שׁ הַתְּקוֹעִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The sixth, for the sixth month, was Ira son of Ikkesh the Tekoite. There were 24,000 men in his division.
+   - KJV: The sixth captain for the sixth month was Ira the son of Ikkesh the Tekoite: and in his course were twenty and four thousand.
+- **27:11** 6 Latin words, 11 Hebrew
+   - Latin: Octavus mense octavo Sobachais, Husathita Zaranus.
+   - 1738: Octauus mense octauo Sobachais, Husathita Zaranus.
+   - WLC: הַשְּׁמִינִי֙ לַחֹ֣דֶשׁ הַשְּׁמִינִ֔י סִבְּכַ֥י הַחֻשָׁתִ֖י לַזַּרְחִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The eighth, for the eighth month, was Sibbecai the Hushathite, a Zerahite. There were 24,000 men in his division.
+   - KJV: The eighth captain for the eighth month was Sibbecai the Hushathite, of the Zarhites: and in his course were twenty and four thousand.
+- **27:12** 7 Latin words, 13 Hebrew
+   - Latin: Nonus mense nono Abiezer Anathothensis, Jemini prognatus.
+   - 1738: Nonus mense nono Abiezer Anathothensis, Iemini prognatus.
+   - WLC: הַתְּשִׁיעִי֙ לַחֹ֣דֶשׁ הַתְּשִׁיעִ֔י אֲבִיעֶ֥זֶר הָעַנְּתֹתִ֖י לבנימיני וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The ninth, for the ninth month, was Abiezer the Anathothite, a Benjamite. There were 24,000 men in his division.
+   - KJV: The ninth captain for the ninth month was Abi-ezer the Anetothite, of the Benjamites: and in his course were twenty and four thousand.
+- **27:13** 6 Latin words, 11 Hebrew
+   - Latin: Decimus mense decimo Maharais Netophathita, Zaranus.
+   - 1738: Decimus mense decimo Maharais Netophathita, Zaranus.
+   - WLC: הָעֲשִׂירִי֙ לַחֹ֣דֶשׁ הָעֲשִׂירִ֔י מַהְרַ֥י הַנְּטֽוֹפָתִ֖י לַזַּרְחִ֑י וְעַל֙ מַֽחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The tenth, for the tenth month, was Maharai the Netophathite, a Zerahite. There were 24,000 men in his division.
+   - KJV: The tenth captain for the tenth month was Maharai the Netophathite, of the Zarhites: and in his course were twenty and four thousand.
+- **27:14** 8 Latin words, 15 Hebrew
+   - Latin: Undecimus mense undecimo Banaas Pharathonius, ab Ephraimo ortus.
+   - 1738: Vndecimus mense vndecimo Banaas Pharathonius, ab Ephraimo ortus.
+   - WLC: עַשְׁתֵּֽי־עָשָׂר֙ לְעַשְׁתֵּ֣י־עָשָׂ֣ר הַחֹ֔דֶשׁ בְּנָיָ֥ה הַפִּרְעָתוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ ס
+   - BSB: The eleventh, for the eleventh month, was Benaiah the Pirathonite, an Ephraimite. There were 24,000 men in his division.
+   - KJV: The eleventh captain for the eleventh month was Benaiah the Pirathonite, of the children of Ephraim: and in his course were twenty and four thousand.
