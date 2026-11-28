@@ -694,6 +694,167 @@ annotations' wording.
 - Canvas 234's margins now read (side-heads, cross-references and 20:6's gloss only); canvases 232, 235 (beyond 22:9),
   237 (beyond 26:23–29) and 238 not read whole for margins.
 
+### 2 Chronicles in 1554 and 1573 (phase 2 notes search, 2026-11-26)
+
+Read on the page images by notes reader A for chapters 1–18 (`data/review/2chr1-36-phase2/notes-1554-a.md`; crops cached
+in `sources/mdz-1554/`, git-ignored); chapters 19–36 are reader B's. 1554 = MDZ bsb10196330; 1573 = MDZ bsb10141277,
+through its search API and hOCR only (no 1573 page image read).
+
+- **1554's text** (*PARALIPOMENON Liber secundus*): begins in the left column of canvas 239 (column 449), after the end
+  of 1 Chronicles in the same column; chapters 1–18 on canvases 239–248 (canvas *n* = columns 2*n*−29 and 2*n*−28
+  here). Ezra (*ESDRAE LIB. I*) begins on canvas 259 (search API), so the book runs to canvas 258. Its chapter breaks
+  stand where 1738's do at 10:1 (*Defuncto uita Solomoni*, KJV 9:31), 13:1 (*Postquam Roboamus ad manes*, KJV 12:16)
+  and 18/19 (KJV 19:1 ends 1554's chapter 18).
+- **The Prayer of Manasses** is printed inside chapter 33 in 1554, on canvas 257 (left column), ending *… gloria
+  præditum sempiterna. Amen. H. Itaque pacatus est ei Ioua* (search API: the *H.* closing Castellio's mark, as in
+  1738). Whether its opening *L.* is there, and 1573, not checked (reader B's chapter).
+- **The annotations** on Chronicles follow 2 Kings': *IN LIBROS PARALIPOMENON* (on 1 Chronicles) from two-thirds down
+  canvas 833, column 362, into canvas 834, column 363; then ***IN II. PARALIPOMENON***, with no preface, at the foot of
+  column 363 and through column 364: ten annotations, on 4:10, 9:15, 9:18, 13:3 (reader A's) and 20:1, 21:2, 22:6,
+  28:16, 29:19, 36:8 (headings and lemmas located from the hOCR; reader B's to read); *IN ESDRAM* follows in column 364.
+  1573 prints them inside the book after each chapter (*ANNOTATIO*: canvas 289 for 9:15, 291 for 13:3, hOCR).
+- **1738's asterisks mark them**: the four footnote-less asterisks of chapters 1–18 stand at the four lemmas (4:10,
+  where phase 1 placed it at 4:11; 9:15; 9:18; 13:3); the transcription's six in 19–36 match the six other annotations'
+  chapters (reader B to confirm).
+- **13:3 and 13:17 reduced to a tenth, by Castellio's own statement**: 40,000 against 80,000 and 50,000 slain, where the
+  Hebrew has 400,000, 800,000 and 500,000; the annotation: *Sed cum sit hic numerus incredibilis, sequi malui Græcum &
+  Latinum interpretem, & Iosephum, qui omnes in hoc conueniunt* (canvas 834, column 364). In 1554's text (canvas 245,
+  column 462), 1573 (canvases 290–291, hOCR) and 1738. The Clementine Vulgate and Brenton's LXX have the Hebrew's
+  numbers; which Greek, Latin and Josephus printings he read are not found (unverified).
+- **9:12 and 9:18 corrected from 1 Kings 10**, by his own notes: 9:12's margin in 1554 (canvas 243, column 458) *quædam
+  postulanti dedit, quædam ultro. Correxi autem hunc locum ex 3.Reg.10.* (1573 has it, canvas 289, hOCR; 1738 prints
+  it as a footnote with *ex 3. Reg. 10, 19*, the *19* not in 1554); 9:18's annotation reads Kings' מאחריו for
+  Chronicles' מאחזים, so a rounded back for the Hebrew's golden footstool (*aureaque solii fornix a tergo*).
+- **18:29 *ipsius regis Achabi vestitum indueret*** (Jehoshaphat to wear Ahab's clothes, the Greek's reading, as 1 Kgs
+  22:30) is in 1554 (canvas 248, column 467) and 1573 (canvas 293, search); no annotation in Chronicles (the one on
+  1 Kgs 22:30 defends it).
+- **Castellio's own, not 1738's**: 15:11 *boues sexcentos* (600 for the Hebrew's 700; 1554 canvas 246, column 464; 1573
+  canvas 292); 17:1 *qui uictis à se Israelitis* (the Hebrew "strengthened himself against Israel"; 1554 canvas 247,
+  column 465; 1573 canvas 292); 16:10 *nonnullos de populo trucidauit*; 9:21 *in Ciliciam*.
+- **1738's footnotes in 1–18**: 9:12, 9:18 (*ea pars, quæ a tergo est, & fornicatur*), 13:5 (*inuiolabili*) and 15:8
+  (*nefarios deos*) are 1554's margins (canvases 243, 245, 246); 6:13's (*fecerat enim suggestum instar lauacri
+  æneum*) is not in 1554 (canvas 241: the margin empty), and 1573's OCR shows fragments of it beside 6:13 (canvas 287;
+  unverified).
+- **Revised after 1573**: 3:8 1554 and 1573 *Faciebat item ædis sanctius sanctuarium … quod* (1554 canvas 240, column
+  451; 1573 canvas 285, search; 1750 the same), 1738 *ædem sanctioris sanctuarii … quam* (as 3:10, 4:22): a later
+  editor's smoothing, by 1726 or 1738 (not checked). 6:13 1554 and 1573 *flexis genibus* (1554 canvas 241, column 454;
+  1573 canvas 287, search), 1738 *genubus*.
+- **Readings the same in 1554 and 1738**: 4:4 *posterioribus omnium partibus* (1750 *omnibus*), 18:33 *Sed simpliciter
+  iaculatus quidam*; and the draft's corrections of 1738's slips at 2:7 *elaborandi*, 6:23 *suis*, 7:20 *eis*, 13:7
+  *iuuenis* are 1554's words (hOCR).
+
+Chapters 19–36, read by notes reader B (`data/review/2chr1-36-phase2/notes-1554-b.md`; crops in `sources/mdz-1554/`):
+
+- **1554's text of 19–36** is on canvases 248–259 (columns 467–489, the printed column numbers confirming reader A's
+  formula); the book ends in the left column of canvas 259 and *ESDRAE LIB. I* begins in its right column (column 490).
+  1554's chapter breaks stand where 1738's do at 23 (KJV 22:12), 25 (KJV 24:27b), 27 (KJV 26:23), 28 (KJV 27:9) and 29
+  (KJV 28:27) (hOCR).
+- **The Prayer of Manasses, read on the page**: 1554 prints it inside chapter 33, run into the paragraph after *eum
+  supplicauit in hunc modum:*, opened by a small-capital *L.* (*L. Domine omnipotes Deus maiorum nostrorum*, canvas 256,
+  column 484) and closed by *H.* (*… sempiterna. Amen. H. Ita'que pacatus est ei Ioua*, canvas 257, column 485), with
+  the side-head *Manaßis precatio.* 1573 prints it in the same place, numbered 13–25 inside the chapter, with the same
+  side-head and the closing *H.*, and *26* at *Itaque pacatus* (canvas 303, search API; its opening *L.* not found by
+  the OCR, unverified); its chapter summary lists *Manaßis ad Iouam precatio* (canvas 302). So the prayer's place and
+  marks are Castellio's own from 1554, and 1738's verse numbers for it are 1573's. The prayer's doubled phrase *meis tot
+  peccatis & uitijs, Domine, meis tot peccatis & uitijs superaui* is 1554's (canvas 257).
+- **The annotations on 19–36**: six, in column 364 of canvas 834 (20:1, 21:2, 22:6, 28:16, 29:19, 36:8), read on two
+  crops. Four argue for the versions' reading against the Hebrew with the modern Bibles (20:1, the Edomites of Seir for
+  the Hebrew's second "Ammonites"; 21:2 and 28:19 Judah for "Israel"; 22:6 Ahaziah for Azariah; 28:16 the one king of
+  Assyria); 29:19 emends הזניח, "cast away", to הזניה, "defiled", with the Greek and the Vulgate; 36:8 explains an
+  idiom. 1573 prints them after their chapters (20:1 on canvas 295, 29:19 on canvas 300, search API). **1738's six
+  footnote-less asterisks in 19–36 stand at their lemmas** (20:1; 21:2, which phase 1 listed as 21:3; 22:6; 28:16;
+  29:19; 36:8): ten of ten in the book, as reader A expected. 1554 prints no asterisks there.
+- **1738's five footnotes in 19–36 are all 1554's margins** (19:11, 25:28 *Heb. Iudææ*, 31:10, 32:31, 36:9). 36:9's,
+  *octauum decimum*, is Castellio's own note of Kings' number beside his *octauum* (the Hebrew of Chronicles), with
+  *4.Reg.24. & 3.Esd.1.* (canvas 259, column 489); 1573 has it (canvas 305, search API). 32:31's *cum* is 1738's *quum*.
+  19:11, 31:10 and 32:31 were read in the hOCR only.
+- **Castellio's own, in 1554 and 1573 as in 1738**: 25:28 *in urbe L. G. Dauidis. H.* with the margin *Heb. Iudææ*
+  (canvas 252, column 475); 27:8 *decimoquinto* where 27:1 has *uigesimoquinto* and the Hebrew 25 both times (canvas
+  252, column 476; 1573 canvas 298); 36:11 *undecimo* for the Hebrew's 21 and his own 2 Kgs 24:18 *vicesimo primo*
+  (canvas 259; 1573 canvas 305); 30:24 *primarij totidem* (the Hebrew's princes give 10,000 sheep; canvas 255; 1573 canvas
+  301); 29:22 without the lambs (canvas 254; 1573 canvas 300); 32:26 *subactus est … quanquam* (canvas 256; 1573 canvas
+  302); 35:22 *dimicandi auidus* (canvas 258; 1573 canvas 305); 28:19 *Iudææ regem* (canvas 253; 1573 canvas 299); 20:2
+  *Syrorum copias* (canvas 248).
+- **Changed after 1554**: 32:26 1554 *ob eam animi sui superbiam*, 1573 (canvas 302, search API) and 1738 *animi
+  superbiam*; the sense the same. 20:2 1554 *Hasasonthamar* (hOCR), 1738 *Hasassonthamar*.
+
+### Ezra in 1554 and 1573 (phase 2 notes search, 2026-11-27)
+
+Read on the page images by the notes reader (`data/review/ezra1-10-phase2/notes-1554.md`; crops cached in
+`sources/mdz-1554/`, git-ignored). 1554 = MDZ bsb10196330; 1573 = MDZ bsb10141277, through its search API and the hOCR
+of canvas 311 only (no 1573 page image read).
+
+- **1554's text** (*ESDRAE LIB. I*): begins in the right column of canvas 259 (column 490), straight after 2 Chronicles;
+  chapters 1–10 on canvases 259–265 (hOCR); the book ends in the left column of canvas 265, where *ESDRAE LIBER II*
+  (Nehemiah) begins. Its chapter 8 begins at KJV 7:27 (*Gratias ago Iouæ Deo nostro patrio*, canvas 263), as 1738's.
+  1573: *ESDRAE LIB. I.* on canvas 306, *LIB. II.* on 312 (search API).
+- **The annotations *IN ESDRAM***: two, from two-thirds down canvas 834, column 364 (with a woodcut initial), into the
+  top of canvas 835's left column, before *IN NEHEMIAM*: on 6:2 (*Inuentusque est Ecbatanis.) In Chaldæo est, Amathæ.
+  sed & uetus & Iosephus uerterunt Ecbatana*) and 7:6 (*Acutè eruditus.) In Hebræo est, Literatus celer*: *celeritas*
+  for *acumen*; ספר as *doctus*, *legisperitus*, *professor*, *scriba*). Both commentary. 1573 prints both after their
+  chapters (canvas 309, search API). **1738's two footnote-less asterisks (6:2, 7:6) stand at their lemmas**, as in
+  Ruth through 2 Chronicles.
+- **1738's two footnotes are 1554's margins**: 2:63 (*a qui ex dei oraculo (adhibito Aharonis monili, in quo CLARITAS
+  ET INTEGRITAS scriptum erat) …*, canvas 260) and 9:8 (*a firmitatem & mansionem.*, canvas 264); 1573 has both
+  (canvas 307, the gloss letter; canvas 311, hOCR).
+- **Castellio's *G. … H.* marks** at 8:5 (*Ex G. Zathoe H.*) and 8:10 (*Ex G. Baani H.*), the Greek's family names, are
+  in 1554 (canvas 263, read on a crop) and 1573 (canvas 310, search API); no other mark in 1554's hOCR of Ezra.
+- **Castellio's own, in 1554 and 1573 as in 1738**: 9:9 *cumque in seruitute Deum nostrum non reliquerimus* (the
+  Hebrew: God has not forsaken us; he read עזבנו as "we forsook"; 1554 canvas 264, 1573 canvas 311); 10:15 *Igitur
+  præfectis huic negocio Ionathane … adiutorib.* (the Hebrew: they opposed it; 1554 canvas 264, 1573 canvas 311); 4:10–11
+  *in Syria & Chananæa* and 7:12 *professori eximio Chananæo* (the Aramaic וּכְעֶנֶת, "and now", read as Canaan; 1554
+  canvases 261–262, 1573 canvases 308–309); 6:3 without "let its foundations be laid" (1554 canvas 262); 10:28 *A Benai*
+  for Bebai (1554 canvas 265, hOCR; 1573 canvas 311).
+- **Changed after 1573**: 5:3 1554 *Eo tempore uenerunt ad eos Thathanais … qui ex eis quæsiuerunt* (canvas 261, read
+  on a crop) and 1573 *ad eos* (canvas 308, search API), as 1750 and the Aramaic; 1738 *venerunt ad nos*, its
+  *qui ex eis quæsiuerunt* unchanged: a later editor's change toward 5:4's "we", by 1726 or 1738 (1726 not checked).
+- 7:13 *sacerdotum Leuitarum* with no *&* between them looks to be 1554's too (hOCR only, garbled; unverified).
+
+### Nehemiah in 1554 and 1573 (phase 2 notes search, 2026-11-27)
+
+Read on the page images by the notes reader (`data/review/neh1-13-phase2/notes-1554.md`; crops cached in
+`sources/mdz-1554/`, git-ignored). 1554 = MDZ bsb10196330, its hOCR of canvases 265–273 and 835 and crops where named;
+1573 = MDZ bsb10141277, through its search API and the hOCR of canvas 745 only (no 1573 page image read).
+
+- **1554's text** (*ESDRAE LIBER II.*): begins in the left column of canvas 265, below the end of Ezra, with *CAPVT I.*
+  and the heading ***Nehemiæ Hachaliæ filij historia.*** (hOCR), 1554's place for the Hebrew's superscription "The words
+  of Nehemiah son of Hacaliah"; 1738 keeps the words in its chapter summary instead (*Nehemiæ Hachaliæ filii historia,
+  luctus, precatioque ad Iouam*, 1738 OCR) under the title *ESDRAE LIBER II.* Chapters 1–13 on canvases 265–273 (hOCR);
+  1554's chapters 2 and 8 begin at the KJV's 1:11b (*Eram autem regis prægustator*) and 7:73b, as 1738's. The book ends
+  in the left column of canvas 273, and ***ESDRAE LIBER III.*** (1 Esdras) begins below it in the same column (hOCR).
+  1573: *ESDRAE LIB. II.* from canvas 312 to about 320 (search API).
+- **The annotations *IN NEHEMIAM***: two, both *EX CAP. IIII.*, in canvas 835's left column after *IN ESDRAM* and before
+  *IN ESDRAE LIB. III.* (read on crops `z835-neh-4_12.jpg`, `z835-neh-4_12b.jpg`): on 4:12 (*In quibus nobis
+  accolebant.) In Hebræo secunda persona est: sed & sententia & uetus translatio cogit fateri, tertiam personam esse
+  debere*; then the book is *multis in locis deprauatus*, and Nehemiah 7 and Ezra 2 often disagree in numbers and names,
+  which he saw and chose not to list) and on 4:23 (*Suum quisq; telum dextra tenentes.) … ubi in Hebræo legitur* מים,
+  *legendum uidetur* ימין). **Both are corrections of the Hebrew that the NRSVue makes today by conjecture** ("Cn: Heb *you
+  return*"; "Cn: Heb *each his weapon the water*", "in his right hand"; Bible Gateway, read 2026-11-27). **1738's one
+  footnote-less asterisk (4:12) stands at the first lemma; the second (4:23) has none** (whether every earlier book's
+  annotations all had one is not checked here). **1573 prints the two at the back of the Old Testament** (canvas 745, after the end of the
+  history continued from Josephus, under *IN II. LIB. ESDRE, EX CAP. IIII.*, the first lemma numbered *12*: hOCR), not
+  after their chapters as it does Ezra's.
+- **1738's nine footnotes are all 1554's margins** (1:1, 3:7, 4:12, 5:14, 7:63, 7:65, 8:15, 10:31, 10:38; canvases
+  265–271, hOCR, with crops for 3:7, 7:63, 7:65, 8:15), at the same words; 1738 re-letters them through the book and gives
+  the cross-references at 10:31 and 10:38 their verses (*Deuteron, 15, 1*; *Numer. 18, 8. et infra*), where 1554's
+  hOCR shows only *Deut. 15* and *Num. 18* (not read on a crop: unverified).
+- **Castellio's *L. … H.* mark at 9:7** (*Tu Ioua Deus es, L. inquit Esdras, H. qui Abramũ elegisti*) is in 1554 (canvas
+  269, read on a crop: *L.* and *H.* in small capitals) and 1573 (canvas 316, search API, numbered 8). The words are the
+  Greek's (Brenton's 2 Esdras 19:6 Καὶ εἶπεν Ἔσδρας, a verse earlier) and the NRSVue's ("And Ezra said", 9:6), but the mark
+  is *L.*; the Clementine Vulgate lacks them, and which Latin text he followed was not found. No other mark in 1554's
+  hOCR of Nehemiah.
+- **Castellio's own, in 1554 and 1573 as in 1738**: 7:19 *A Beguai duo millia sexcenti septem* (2,607; the Hebrew
+  2,067; 1554 canvas 268, read on a crop; 1573 canvas 315), which his 4:12 annotation covers; 10:32 *singuli sicli
+  quadrantes* (a quarter-shekel for the Hebrew's third; 1554 canvas 271, hOCR; 1573 canvas 317); 9:17 *ducem sibi ad suum
+  repetendum cultum contumaciter* (1554 canvas 270, hOCR; 1573 canvas 316); 6:9 *confirmaui ipse me* (the Hebrew's prayer
+  as narrative, with the Greek and the Vulgate; 1554 canvas 268, hOCR; 1573 not found by the search API); 13:24
+  *semiazotice* (1554 canvas 273, hOCR; 1573 canvas 320); 10:26 *Achias, Anan* without Hanan, 12:36 without Gilalai,
+  13:28 without "the Horonite" (1554 canvases 270, 272, 273, hOCR).
+- **Changed after 1573**: 7:43 1554 *Leuitæ Iesua & Cadmiele prognati* (canvas 268, read on a crop) and 1573 the same
+  (canvas 315, search API), as 1750 *et*; **1738 *Iesua ex Cadmiele***, presumably a misreading of *&* (1726 not
+  checked, so 1726's or 1738's). 4:23 1554 and 1573 *dextera*, 1738 *dextra* (the annotation's lemma *dextra* in both):
+  spelling.
+
 ### Exodus: readings in every printing from 1551 (notes search, 2026-11-18)
 
 Five places where Castellio's text departs from the Hebrew stand in 1551 (Google Books BrlIAAAAcAAJ, read by Nathan),
