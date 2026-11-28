@@ -1,0 +1,6 @@
+id	settled	printed	reason
+1Chr.6.4	Eleazarus	¶-	1738 leaf 466, left column, read on the page (Claude, 2026-11-25, checking the readers' indents): 'Eleazarus genuit Phineem. Phi-' starts flush beside the margin 4, as the lines around it; the hOCR took it for an indent (reader 02: no indent on leaf 466 col. 0)
+1Chr.6.9	Azarias#1	¶-	1738 leaf 466, left column, read on the page (Claude, 2026-11-25, checking the readers' indents): 'Azarias Ioannem.   Ioannes Aza-' starts flush beside the margin 10; the hOCR took it for an indent
+1Chr.28.12	Tum	¶	1738 leaf 488, right column, read on the page (Claude, 2026-11-25, checking the readers' indents): 'Tum exemplar omnium,quæ ha-' indented beside the margin 12, after the line 'clauium, ædisque propitiatorii;'; the hOCR misses it (reader 10, row 2698)
+1Chr.29.1	Solomonem#1	¶-	1738 leaf 489, left column, read on the page (Claude, 2026-11-25, checking the readers' indents): 'Solomonem filium meum v-' is the third line set in beside the drop capital D of 29:1 (DEinde), not a paragraph
+1Chr.12.26	Ex	¶	1738 leaf 474, left column, read on the page (Claude, 2026-11-25, checking the readers' indents): 'Ex Leuitis quatuor millia sexcen-' indented beside the margin 26, as 12:25 above it, the tribes' list set one paragraph each; the hOCR misses it (reader 05, row 1288)

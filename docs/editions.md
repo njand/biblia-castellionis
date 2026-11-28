@@ -597,6 +597,96 @@ through its search API only.
   taken as a name, as the Vulgate's *Sopher* (1554 canvas 220; 1573 canvas 265); 23:29 *aduersus Assyriæ regem*
   (1554 canvas 219, column 414).
 
+### 1 Chronicles in 1554 (phase 2, 2026-11-25)
+
+Seen on the MDZ page images (bsb10196330) by the 1554 locator; crops and pages in `sources/mdz-1554/`, findings with
+their canvas and crop in `data/review/1chr1-29-phase2/notes-1554-locate.md`. The notes readers add 1573 and the
+annotations' wording.
+
+- **The text** (*PARALIPOMENON, qui Hebræis Annales dicuntur, Liber primus.*, with a pictorial initial) runs from
+  canvas 221, column 417 (2 Kings ends on canvas 220, column 416, catchword *Paralipo-*) to canvas 239, column 449,
+  where 2 Chronicles begins. **The scan doubles a leaf**: canvases 224 and 226 are the same opening (columns 423–424),
+  with 421–422 on canvas 225, so after it the canvas numbers run two ahead of the column count.
+- **The annotations**, headed *IN LIBROS PARALIPOMENON.*, run from canvas 833, column 362, into canvas 834, column 363,
+  followed there by *IN II. PARALIPOMENON*. There are ten: 2:18, 2:24, 2:54, 3:5, 3:22, 4:21, 11:12, 24:6, 25:1 and
+  26:21–22. 1738's asterisks with no footnote mark at least the six at 2:18, 3:5, 11:12, 24:6, 25:1 and 26:22. The
+  other three asterisks have not yet been matched to the remaining four annotations.
+- **1738's seven lettered footnotes are 1554's lettered margin notes**, so they are Castellio's: 15:21 *Hoc non
+  intelligo.*, 20:6, 24:23 *hic ueterem uersionem secutus sum.*, 25:1, 25:3 *deest unus.*, 26:23 *imperfecta est
+  oratio.*, 26:29 *profano.* 1554 has one more, at **22:9** (*à pace nomen habet*, on Solomon's name; canvas 235, column
+  441), which 1738 does not print.
+- **Readings 1738 keeps** (so they are Castellio's, not 1738's slips): 8:33 and 9:39 *Ner genuit Cim. Cis Saulum.*;
+  9:43 *Mosa Banaam* (8:37 *Moza Banã*); 11:40 *Ira Iethræus, Vrias Hettæus*, with no *Gareb*; 18:4 *septem equitum*,
+  with no *millia*. 18:8 has no *G. L. … H.* mark.
+- **Chapters 1–5 read in 1554** by names reader N1 (canvases 221, 222, 225; `data/review/1chr1-29-phase2/names1.md`).
+  1738 differs from 1554 at 1:9 *Sabahacham* (1554 *Sabathacham*, as Gen 10:7), 1:53 *Mapsar*, 4:2 *Iahadum* (1554
+  *Lahadum*, the Hebrew לָהַד), 4:19 *Asthamoa*, 4:20 *Benzohetus* and 5:6 *Teglatphalnasare*: 1738's slips.
+  Castellio's own (1554 the same): *Esron* (2:9; 1554 also at 4:1, where 1738 has *Hesron*), *Iercemias* 3:18,
+  *Talmais* 3:2, *Maredus* 4:18, *Salcam* 5:11.
+- **Chapters 6–12 read in 1554** by names reader N2 (canvases 224–230, zoomed crops; `data/review/1chr1-29-phase2/names2.md`
+  lists every place). 1738's slips against 1554 include 6:21 *Ieahtrais* (1554 *Ieathrais*), 6:72 *Debratam* (*Dabratham*),
+  6:73 *Aneman*, 6:79 *Mephaatam*, 7:35 *Iemnan*, 12:3 *Anathotenses*, 12:7 *Sabadias* (1554 *Zabadias*). Many other
+  names were changed by 1738 toward the Hebrew (unverified who: Castellio's 1556 or a later editor), e.g. *Obadias* for
+  1554's *Abadias*/*Abdias*, *Ahisahar* (*Abisahar*), *Gunis* (*Gonis*), *Ioannem* (*Iohannem*). Castellio's own (1554 the
+  same): *Rahias* 6:51, *Ioramus*, *Toæ*, *Bethsames*, *Hilen*, *Cim*, *Banaam*, the heroes of ch. 11 as spelled there.
+  One wording difference: 12:29 1738 *saulinæ domus*, 1554 *Saulini generis*.
+- **Chapters 13–29 read in 1554** by names reader N3 (canvases 230–239; some on the page overview only;
+  `data/review/1chr1-29-phase2/names3.md` § "1738 against 1554"). 1738's slips: 14:5, 14:7 *Eliphalethus* (1554
+  *Eliphaletus*), 14:11 *Baalpharazimum* the second time (1554 *-s-* both), 24:15 *Happisefo* (1554 *Happiſeſo*), 18:8
+  *Thebatha* (*Tebatha*). 1738 departs from 1554 toward the Hebrew or the usual form at 15:7 *Gersomiis* (*Gersonijs*),
+  15:8, 15:11 *Semaia-* (*Semeia-*), 24:1–6 *Ithamarus* (*Ithamar*), 24:3, 24:6 *Achimelechus* (*Abimelechus*, as 1750),
+  27:29 *Saphatus* (*Sophatus*), among others. 26:2 *Sabadias* is in 1554 too.
+- **The annotations on chapters 1–12 read in full** by notes reader A (canvases 833–834, zooms `z833-1chr2.jpg`,
+  `z834-1chr2-11.jpg`; `data/review/1chr1-29-phase2/notes-1554-a.md`): seven, at 2:18 (the Hebrew's *genuit* emended,
+  *Accedit & Græca & uetus Latina translatio*), 2:24 (*Et hic eosdem secutus sum interpretes*), 2:54 (*nihil in eo
+  intelligere*), 3:5 (*Bethsaba* for the Hebrew's *Bathsua*), 3:22 (*mutilus*: six said, five named), 4:21 (*ita
+  deprauatus … ut neq; ex Græco, neq; ex Latino possit corrigi*) and 11:12 (*mutilatus*, against 2 Sam 23's Shammah).
+  The 3:5 note is printed above the heading *EX CAP. III.* (a misplaced heading). **1738's unplaced asterisks are
+  matched**: rows 150, 212, 271 of the read lines are 2:24, 2:54, 3:22 (reader 01's words). **4:21's annotation has no
+  asterisk in 1738** (leaf 464, checked on the page image), so 1738 marks nine of the ten.
+- **1554's text prints no mark at its annotations' lemmas** (2:18, 2:54, 3:5, 11:12 seen on canvases 221, 222, 229):
+  the asterisks are a later printing's.
+- **1573 prints the annotations beside the text**: its OCR (search API, no image read) has each of the seven above,
+  numbered by its verse, on the canvases of the chapters' text (267: 2:18, 2:24, 2:54; 268: 3:5, 3:22; 269: 4:21; 274:
+  11:12), the 4:21 one included. Where on the page (after each chapter or in the margin) is unverified.
+- **Seen in 1554's text, as 1738** (so Castellio's): 1:17 (no "sons of Aram"), 2:24 (*Calebus cū Ephratha congressus
+  est*, after the Greek and the Vulgate, by his annotation), 2:50 *Calebus Huris filius*, 6:28 *primus Vasnis & Abias*
+  (1573 the same, canvas 270), 6:33 *Ioelis filius, Samuelis nepos*, 6:57 *oppida asyla Hebron, & Lebna*, 11:11–12,
+  11:20 *alterorum trium præcipuus*. One spelling: 2:24 *Ephratha* in 1554's text (its annotation's lemma *Ephrata*),
+  *Ephrata* in 1573 (canvas 267) and 1738.
+- **The annotations on chapters 13–29 read in full** by notes reader B (canvas 834, column 363, zoom
+  `z834-1chr24-26.jpg`; `data/review/1chr1-29-phase2/notes-1554-b.md`): three, at 24:6 (*Et hunc locum in Hebræo puto
+  deprauatum*: since 24:4 gives Eleazar twice Ithamar's houses, he swaps the two names in the Hebrew and reads the
+  doubled אחז as "two", an emendation he states), 25:1 (what *uaticinari* means, after Paul's προφητεύειν and Cicero's
+  *mantes*) and 26:21 (a Hebrew plural for one man, as at 23:17). Two side-heads stand beside them in the annotations'
+  margin (*Vaticinari.*, *Primus, sine secũdo.*). 1738's three asterisks in 13–29 (24:6, 25:1, 26:22) stand at their
+  lemmas, so nine asterisks mark the book's ten annotations. 1573 prints all three on its text canvases (280, 281, 282;
+  search API).
+- **1738's seven lettered footnotes, read in 1554's margins by reader B** (canvases 231, 234, 236, 237; crops in
+  `sources/mdz-1554/`): 15:21 *Hoc non intelligo.*, 20:6 *scilicet in singulis manibus & pedibus.*, 24:23 *hic ueterem
+  uersionem secutus sum.*, 25:1 *uidelicet 288. ut postea dicitur.*, 25:3 *deest unus.*, 26:23 *imperfecta est
+  oratio.*, 26:29 *profano.*; and 22:9 *à pace nomen habet*, which 1738 drops. 1573's OCR (search API) shows 15:21
+  (canvas 276), 20:6's letter (278), 22:9 (279), 24:23 (280), 26:23's letter (281), 26:29 (282); so 22:9's gloss was
+  still printed in 1573 and lost later. At 24:23 the letter stands before *cuius*: Castellio gives Jeriah and his
+  brothers to Jahath after the Vulgate's *filiusque ejus*, though his 23:19 gives the same four to Hebron.
+- **21:30 *eò in Dei conspectum*** in 1554 (canvas 234, column 440, zoom `z234-1chr21_30.jpg`) and 1573 (canvas 279,
+  search API), as 1750; **1738 drops *Dei***, a printer's slip.
+- **18:4** *& septem equitum , & uiginti peditum millia* in 1554 (comma; canvas 233, column 437); 1573 (canvas 277,
+  search API) and 1738 have a colon after *equitum*. **25:3** *qui ᵇ sex patri suo* in 1554 (canvas 236, column 443):
+  1738's comma after *qui* stands where 1554's footnote letter is.
+- **Revised after 1554** (by Castellio or a later editor, unknown; 1556 not checked): 21:12–30 *genius* for the
+  destroying angel throughout in 1554 (*genio*, *genium*, *Iouæ genius*, *genij Iouæ gladio*; canvas 234), *angelus*
+  in 1573 (canvas 279, search API) and 1738 (21:18 *Iouæ nuncius* in both). Castellio's *Defensio* p. 12 says he
+  restored *angelus* in the New Testament only, the Old being already printed (below, "Castellio's life, works and the reception of the Bible"), so the Old
+  Testament's change came in a later printing. 17:27 *bene fortuna meam stirpem … te, Ioua, fortunante* (1554, canvas
+  233, column 437) → *felicita … felicitante* (1573, canvas 277, search API; 1738).
+- **Seen in 1554's text, as 1738** (so Castellio's): 19:6 *ex Syria Maacham* (canvas 233, column 438; 1573 canvas 278);
+  20:3 *serris tribulisq; ferreis & securibus excruciauit* (canvas 234, column 439); 29:25 *quanta nullius ante eum
+  fuerat regis* (canvas 239, column 449; 1750 *ante fuerat*); 24:22–23 *Solomothi Iahathus, cuius filij fuere Ierias
+  primus*. 1554's chapter XIII begins at the KJV's 12:39 (canvas 230, column 432), as 1738's.
+- Canvas 234's margins now read (side-heads, cross-references and 20:6's gloss only); canvases 232, 235 (beyond 22:9),
+  237 (beyond 26:23–29) and 238 not read whole for margins.
+
 ### Exodus: readings in every printing from 1551 (notes search, 2026-11-18)
 
 Five places where Castellio's text departs from the Hebrew stand in 1551 (Google Books BrlIAAAAcAAJ, read by Nathan),

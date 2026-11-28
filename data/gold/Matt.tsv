@@ -1,16 +1,16 @@
 id	text	marks	layout
 Matt.1.1	Ēnumerātiō generis Jēsū Chrīstī, prōgnātī Dāvīde, prōgnātī Abrāhāmō:	p	Ēnumerātiō generis Jēsū Chrīstī, prōgnātī Dāvīde, prōgnātī Abrāhāmō:
 Matt.1.2	Abrāhāmus genuit Isaacum. Isaacus Jācōbum. Jācōbus Jūdam, et ejus frātrēs.	q1	Abrāhāmus genuit Isaacum. \\q2 Isaacus Jācōbum. \\q2 Jācōbus Jūdam, et ejus frātrēs.
-Matt.1.3	Jūdās Phārem et Zaram (ex Thāmāre). Phārēs Esrōmum. Esrōmus Arāmum.	q2	Jūdās Phārem et Zaram (ex Thāmāre). \\q2 Phārēs Esrōmum. \\q2 Esrōmus Arāmum.
-Matt.1.4	Arāmus Amīnādābum. Amīnādābus Naassōnem. Naasson Salmōnem.	q2	Arāmus Amīnādābum. \\q2 Amīnādābus Naassōnem. \\q2 Naasson Salmōnem.
-Matt.1.5	Salmōn Boozum (ex Rāchabā). Boozus Ōbēdem (ex Rūthā). Ōbēd Jessæum.	q2	Salmōn Boozum (ex Rāchabā). \\q2 Boozus Ōbēdem (ex Rūthā). \\q2 Ōbēd Jessæum.
-Matt.1.6	Jessæus Dāvīdem rēgem. Dāvīd rēx Solomōnem, (ex eā quæ fuerat Ūrīæ).	q2	Jessæus Dāvīdem rēgem. \\q1 Dāvīd rēx Solomōnem, (ex eā quæ fuerat Ūrīæ).
-Matt.1.7	Solomō Roboāmum. Roboāmus Ābīam. Ābīās Asam.	q2	Solomō Roboāmum. \\q2 Roboāmus Ābīam. \\q2 Ābīās Asam.
+Matt.1.3	Jūdās Phārem et Zaram (ex Thāmāre). Phārēs Hesrōnem. Hesrōn Rāmum.	q2	Jūdās Phārem et Zaram (ex Thāmāre). \\q2 Phārēs Hesrōnem. \\q2 Hesrōn Rāmum.
+Matt.1.4	Rāmus Ammīnādābum. Ammīnādābus Nahasōnem. Nahasōn Salmōnem.	q2	Rāmus Ammīnādābum. \\q2 Ammīnādābus Nahasōnem. \\q2 Nahasōn Salmōnem.
+Matt.1.5	Salmōn Boozum (ex Rāchabā). Boozus Ōbēdem (ex Rūthā). Ōbēd Īsæum.	q2	Salmōn Boozum (ex Rāchabā). \\q2 Boozus Ōbēdem (ex Rūthā). \\q2 Ōbēd Īsæum.
+Matt.1.6	Īsæus Dāvīdem rēgem. Dāvīd rēx Solomōnem, (ex eā quæ fuerat Ūrīæ).	q2	Īsæus Dāvīdem rēgem. \\q1 Dāvīd rēx Solomōnem, (ex eā quæ fuerat Ūrīæ).
+Matt.1.7	Solomō Roboāmum. Roboāmus Ābīamum. Ābīamus Asam.	q2	Solomō Roboāmum. \\q2 Roboāmus Ābīamum. \\q2 Ābīamus Asam.
 Matt.1.8	Asa Jōsāphātum. Jōsāphātus Jorāmum. Jorāmus Ozīam.	q2	Asa Jōsāphātum. \\q2 Jōsāphātus Jorāmum. \\q2 Jorāmus Ozīam.
-Matt.1.9	Ozīās Jōthamum. Jōthamus Achazum. Achazus Ezeciam.	q2	Ozīās Jōthamum. \\q2 Jōthamus Achazum. \\q2 Achazus Ezeciam.
-Matt.1.10	Ezeciās Manassem. Manasses Āmōnem. Āmōn Jōsīam.	q2	Ezeciās Manassem. \\q2 Manasses Āmōnem. \\q2 Āmōn Jōsīam.
-Matt.1.11	Jōsīās [Jōācimum. Jōācimus] Jechoniam, et ejus frātrēs, in exiliō Babylōnicō.	q2	Jōsīās [Jōācimum. \\q2 Jōācimus] Jechoniam, et ejus frātrēs, in exiliō Babylōnicō.
-Matt.1.12	Post exilium Babylōnicum, Jechoniās genuit Salathiēlem. Salathiēl Zorobabelem.	q1	Post exilium Babylōnicum, Jechoniās genuit Salathiēlem. \\q2 Salathiēl Zorobabelem.
+Matt.1.9	Ozīās Jōthamum. Jōthamus Achazum. Achazus Ezechiam.	q2	Ozīās Jōthamum. \\q2 Jōthamus Achazum. \\q2 Achazus Ezechiam.
+Matt.1.10	Ezechiās Manassem. Manasses Āmōnem. Āmōn Jōsīam.	q2	Ezechiās Manassem. \\q2 Manasses Āmōnem. \\q2 Āmōn Jōsīam.
+Matt.1.11	Jōsīās [Jōācimum. Jōācimus] Jōāchinem, et ejus frātrēs, in exiliō Babylōnicō.	q2	Jōsīās [Jōācimum. \\q2 Jōācimus] Jōāchinem, et ejus frātrēs, in exiliō Babylōnicō.
+Matt.1.12	Post exilium Babylōnicum, Jōāchin genuit Salathiēlem. Salathiēl Zorobabelem.	q1	Post exilium Babylōnicum, Jōāchin genuit Salathiēlem. \\q2 Salathiēl Zorobabelem.
 Matt.1.13	Zorobabel Abiudem. Abiud Eliācīmum. Eliācīmus Azōrem.	q2	Zorobabel Abiudem. \\q2 Abiud Eliācīmum. \\q2 Eliācīmus Azōrem.
 Matt.1.14	Azor Sadōcum. Sadōcus Achimum. Achimus Elīudem.	q2	Azor Sadōcum. \\q2 Sadōcus Achimum. \\q2 Achimus Elīudem.
 Matt.1.15	Elīud Eleāzarum. Eleāzarus Matthanem. Matthan Jācōbum.	q2	Elīud Eleāzarum. \\q2 Eleāzarus Matthanem. \\q2 Matthan Jācōbum.
@@ -41,7 +41,7 @@ Matt.2.14	Igitur ille surgit, et ūnā cum puerō, ejusque mātre, noctū conces
 Matt.2.15	ibique fuit usque ad Hērōdis obitum, ut cōnfieret quod fuerat ā Dominō dictum per vātem ita dīcentem: “Ex Ægyptō ēvocāvī fīlium meum.”		ibique fuit usque ad Hērōdis obitum, ut cōnfieret quod fuerat ā Dominō dictum per vātem ita dīcentem: “\\qt Ex Ægyptō ēvocāvī fīlium meum.\\qt*”
 Matt.2.16	Tunc Hērōdēs, vidēns sē ā Magīs illūsum esse, adeō īrātus est, ut mīserit interfectum puerōs, quotquot Bēthlehemæ, et in tōtō ejus territōriō erant, īnfrā bīmātum, prō tempore quod ā magīs perquīsierat.	p	Tunc Hērōdēs, vidēns sē ā Magīs illūsum esse, adeō īrātus est, ut mīserit interfectum puerōs, quotquot Bēthlehemæ, et in tōtō ejus territōriō erant, īnfrā bīmātum, prō tempore quod ā magīs perquīsierat.
 Matt.2.17	Tunc accidit id, quod ā Jēremīā vāte ita dictum fuerat:		Tunc accidit id, quod ā Jēremīā vāte ita dictum fuerat:
-Matt.2.18	“Audītur apud Ramam vōx, lāmentātiō complōrātiōque, et multus questus. Rāchēl est, suōs nātōs dēplōrāns īnsōlābiliter, quia periērunt.”	q1	\\qt “Audītur apud Ramam vōx,\\qt* \\q2 \\qt lāmentātiō complōrātiōque,\\qt* \\q2 \\qt et multus questus.\\qt* \\q1 \\qt Rāchēl est,\\qt* \\q2 \\qt suōs nātōs dēplōrāns īnsōlābiliter,\\qt* \\q2 \\qt quia periērunt.”\\qt*
+Matt.2.18	“Audītur apud Rāmam vōx, lāmentātiō complōrātiōque, et multus questus. Rāchēl est, suōs nātōs dēplōrāns īnsōlābiliter, quia periērunt.”	q1	\\qt “Audītur apud Rāmam vōx,\\qt* \\q2 \\qt lāmentātiō complōrātiōque,\\qt* \\q2 \\qt et multus questus.\\qt* \\q1 \\qt Rāchēl est,\\qt* \\q2 \\qt suōs nātōs dēplōrāns īnsōlābiliter,\\qt* \\q2 \\qt quia periērunt.”\\qt*
 Matt.2.19	Dēfūnctō autem Hērōde, Dominī angelus Jōsēphō in somnīs appāret in Ægyptō,	p	Dēfūnctō autem Hērōde, Dominī angelus Jōsēphō in somnīs appāret in Ægyptō,
 Matt.2.20	et eum sīc alloquitur: “Surge, et ūnā cum puerō, ejusque mātre, proficīscere in Isrāēlīticam terram; mortuī sunt enim, quī puerī vītam petēbant.”		et eum sīc alloquitur: “Surge, et ūnā cum puerō, ejusque mātre, proficīscere in Isrāēlīticam terram; mortuī sunt enim, quī puerī vītam petēbant.”
 Matt.2.21	Ita ille surgit, et assūmptō puerō, ejusque mātre, contendit in terram Isrāēlīticam.		Ita ille surgit, et assūmptō puerō, ejusque mātre, contendit in terram Isrāēlīticam.
@@ -384,7 +384,7 @@ Matt.12.37	Ex tuīs enim dictīs absolveris, et ex tuīs dictīs damnāberis.”
 Matt.12.38	Tum scrībārum et Pharisæōrum quīdam sīc locūtī sunt: “Magister vellēmus ā tē signum vidēre.”	p	Tum scrībārum et Pharisæōrum quīdam sīc locūtī sunt: “Magister vellēmus ā tē signum vidēre.”
 Matt.12.39	Quibus ille respondēns: “Prāva adulterīnaque nātiō signum quærit, et signum eī nōn dabitur, nisi signum Jōnæ vātis.	p	Quibus ille respondēns: “Prāva adulterīnaque nātiō signum quærit, et signum eī nōn dabitur, nisi signum Jōnæ vātis.
 Matt.12.40	Ut enim fuit Jōnās in ventre cētī trēs diēs, et totidem noctēs, sīc erit Fīlius Hominis in terræ meditulliō trēs diēs et totidem noctēs.		Ut enim fuit Jōnās in ventre cētī trēs diēs, et totidem noctēs, sīc erit Fīlius Hominis in terræ meditulliō trēs diēs et totidem noctēs.
-Matt.12.41	Hominēs Ninivītæ surgent in jūdiciō cum hāc nātiōne, eamque condemnābunt, quod ad Jōnæ præcōnium redierint ad frūgem, cum hīc sit plūs quiddam quam Jōnās.		Hominēs Ninivītæ surgent in jūdiciō cum hāc nātiōne, eamque condemnābunt, quod ad Jōnæ præcōnium redierint ad frūgem, cum hīc sit plūs quiddam quam Jōnās.
+Matt.12.41	Hominēs Nīnivītæ surgent in jūdiciō cum hāc nātiōne, eamque condemnābunt, quod ad Jōnæ præcōnium redierint ad frūgem, cum hīc sit plūs quiddam quam Jōnās.		Hominēs Nīnivītæ surgent in jūdiciō cum hāc nātiōne, eamque condemnābunt, quod ad Jōnæ præcōnium redierint ad frūgem, cum hīc sit plūs quiddam quam Jōnās.
 Matt.12.42	Rēgīna Austrī surget in jūdiciō cum hāc nātiōne, eamque condemnābit, quod ab ultimīs usque terrīs vēnerit ad audiendum Solomōnis sapientiam, cum hīc sit quiddam Solomōne præstantius.		Rēgīna Austrī surget in jūdiciō cum hāc nātiōne, eamque condemnābit, quod ab ultimīs usque terrīs vēnerit ad audiendum Solomōnis sapientiam, cum hīc sit quiddam Solomōne præstantius.
 Matt.12.43	“Cum autem spīritus impūrus ex homine migrāvit, peragrat sitīculōsa loca, requiētem quærēns, quam ubi nōn invenit,	p	“Cum autem spīritus impūrus ex homine migrāvit, peragrat sitīculōsa loca, requiētem quærēns, quam ubi nōn invenit,
 Matt.12.44	statuit domum suam, unde migrāverat, repetere. Postquam eō venit, ubi eam vacantem, versam ōrnātamque nancīscitur.		statuit domum suam, unde migrāverat, repetere. Postquam eō venit, ubi eam vacantem, versam ōrnātamque nancīscitur.
@@ -448,7 +448,7 @@ Matt.13.51	“Intellegitis hæc omnia?” inquit iīs Jēsūs. “Etiam Domine,�
 Matt.13.52	Et ille: “Itaque,” inquit iīs, “omnis ērudītus, rēgnī cælestis rēs ēdoctus, similis est hominī patrīfamiliās, quī ex prōmptuāriō suō et recentia dēprōmit et vetera.”	p	Et ille: “Itaque,” inquit iīs, “omnis ērudītus, rēgnī cælestis rēs ēdoctus, similis est hominī patrīfamiliās, quī ex prōmptuāriō suō et recentia dēprōmit et vetera.”
 Matt.13.53	Postquam fīnem fēcit Jēsūs hīs similitūdinibus, discessit illinc.	p	Postquam fīnem fēcit Jēsūs hīs similitūdinibus, discessit illinc.
 Matt.13.54	Et in suam patriam profectus, docēbat conterrāneōs suōs in eōrum collēgiō, ita ut attonitī sīc dīcerent: “Unde huic ea sapientia atque vīrēs?		Et in suam patriam profectus, docēbat conterrāneōs suōs in eōrum collēgiō, ita ut attonitī sīc dīcerent: “Unde huic ea sapientia atque vīrēs?
-Matt.13.55	Nōnne hic est fabrī fīlius? Nōnne ejus māter ea est quæ Marīa vocātur, ejusque frātrēs Jācōbus, et Jōsēs, et Simon, et Jūdās?		Nōnne hic est fabrī fīlius? Nōnne ejus māter ea est quæ Marīa vocātur, ejusque frātrēs Jācōbus, et Jōsēs, et Simon, et Jūdās?
+Matt.13.55	Nōnne hic est fabrī fīlius? Nōnne ejus māter ea est quæ Marīa vocātur, ejusque frātrēs Jācōbus, et Jōsēs, et Simōn, et Jūdās?		Nōnne hic est fabrī fīlius? Nōnne ejus māter ea est quæ Marīa vocātur, ejusque frātrēs Jācōbus, et Jōsēs, et Simōn, et Jūdās?
 Matt.13.56	Et ejus sorōrēs nōnne sunt omnēs apud nōs? Unde igitur huic hæc omnia?”		Et ejus sorōrēs nōnne sunt omnēs apud nōs? Unde igitur huic hæc omnia?”
 Matt.13.57	Itaque in eō offendēbantur. At Jēsūs: “Nōn est,” inquit illīs, “vātēs inglōrius, nisi in suā patriā atque domō.”		Itaque in eō offendēbantur. \\p At Jēsūs: “Nōn est,” inquit illīs, “vātēs inglōrius, nisi in suā patriā atque domō.”
 Matt.13.58	Itaque nōn multa illīc ēdidit mīrācula, propter eōrum incrēdulitātem.	p	Itaque nōn multa illīc ēdidit mīrācula, propter eōrum incrēdulitātem.

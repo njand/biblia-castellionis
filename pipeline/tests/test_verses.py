@@ -102,6 +102,13 @@ class Decided(unittest.TestCase):
         self.assertEqual(verses.decided_word("ibi", "ībī"), "ībī")           # Deut 14:16–17, the ibis
         self.assertEqual(verses.decided_word("ibi", "ibi"), "ibi")
 
+    def test_vowel_i_against_the_j_rule(self):
+        # decision 88: the -yāh names keep a vocalic i (Banaiās), which the i/j rule would write as j
+        self.assertEqual(verses.vowel_i("Odujas", "Oduiās"), "Oduias")
+        self.assertEqual(verses.decided_word(verses.vowel_i("Banajæ", "Banaiæ"), "Banaiæ"), "Banaiæ")
+        self.assertEqual(verses.vowel_i("Jojada", "Jojāda"), "Jojada")     # the decided form's own j kept
+        self.assertIsNone(verses.vowel_i("Odujas", "Odollās"))
+
 
 class Items(unittest.TestCase):
     def test_an_item_applies_as_any_review_line(self):

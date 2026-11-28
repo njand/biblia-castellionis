@@ -83,6 +83,22 @@ def load_layout(osis):
             for r in tsv.read(path)}                      # `-`: no marker (the draft's \p removed)
 
 
+def vowel_i(token, form):
+    """The token with a vocalic i where the decided form writes i and the i/j rule wrote j: *Banaiās*, *Oduiās*
+    (decision 88, 2026-11-27: the -yāh names keep the Greek and Latin vowel). None if the two spell different words
+    beyond i/j."""
+    target = macronize.plain(rules.unligature(form))
+    if macronize.plain(rules.unligature(token)).replace("æ", "ae").replace("j", "i") != target.replace("j", "i"):
+        return None
+    out, k = [], 0
+    for ch in token:
+        if ch in "jJ" and target[k] == "i":
+            ch = "i" if ch == "j" else "I"
+        out.append(ch)
+        k += len(macronize.plain(rules.unligature(ch)).replace("æ", "ae"))
+    return "".join(out)
+
+
 def decided_word(token, form):
     """The text's word marked as a decided form says: its long vowels, æ/œ for diphthongs, but ae/oe left apart
     where the form writes them apart, a hiatus with neither vowel long (Lev 16:2 *intrō|eat*, 18:23 *co|eundum*:
@@ -351,7 +367,10 @@ def propose(osis, chapters, usfm=None):
         if decided in forms:
             form, why = forms[decided]
             if macronize.plain(rules.unligature(form)) != macronize.plain(rules.unligature(token)).replace("æ", "ae"):
-                raise ValueError(f"{vid}: decided form {form} does not spell {token}")
+                fixed = vowel_i(token, form)              # a vocalic i the decided form keeps against the i/j rule
+                if fixed is None:
+                    raise ValueError(f"{vid}: decided form {form} does not spell {token}")
+                token = fixed
             word = decided_word(token, form)
             note = f"{why} (pipeline: {out.word}, {out.how}; {note})"
             kind = "decided"
