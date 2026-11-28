@@ -74,7 +74,7 @@ Never a note for (as in the NT, and these besides):
   Latin titles, abbreviated: the book's `\h` title in `text/<USFM>.usfm` (a book not yet settled by 1738's running
   head for it), cut after its first syllable or two at a consonant, with its macrons and its number after
   (Nathan, 2026-11-28, "Yes, shorten them"): *Gen.*, *Exod.*, *Lēv.*, *Num.*, *Deut.*, *Jōs.*, *Jūd.*, *Rūth.*,
-  *Sam. I*, *Sam. II*, *Rēg. I*, *Rēg. II*, *Paral. I*, *Esdr. I*, *Jer.*, *Hagg.*, *Matth.*; another book on the same
+  *Sam. I*, *Sam. II*, *Rēg. I*, *Rēg. II*, *Paral. I*, *Esdr. I*, *Jer.*, *Hagg.*, *Matth.*, *Mārc.*; another book on the same
   pattern, added here when first used.
 
 ## 3. The consensus, defined so it can be checked

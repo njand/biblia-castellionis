@@ -426,6 +426,13 @@ unless 1738's are named.
 - **Printing slips**, kept in the printed text: 1738's 14:6 has the margin "5"; 1738's 2:6 a second "5"; 26:6 *cum co*
   (seen by Claude); 30:5 *D uidis*, the *a* fallen out (seen); 29:9 *dininus*; 31:9 *nuntios* (seen; 1750 and Wikisource
   *nuntius*); 12:20 *Iona* (a turned *u*); many commas with no space after them.
+- **1 Sam 13:17 *in fines Saulis*** (2026-11-28, notes pass under decision 88, `data/review/1sam-saulis.md`): 1554
+  prints it so (canvas 159, column 293, line 58; crop read by Claude, *in fines Saulis:al-*), 1573 too (search API:
+  *Ephraim verſus contenderat, in fines Saulis*, canvas 195; note 1573's *Ephraim* where 1554 and 1738 have *Ephram*;
+  not seen on the page), and 1738. The Hebrew is שׁוּעָל, the Vulgate *Sual*; Castellio's King Saul is *Saulus, -i* in
+  every Old Testament verse, and his Shual of 1 Chr 7:36 is *Sualem* (1738, and 1573 by the search API). So *Saulis*
+  looks like a transposition for *Sualis* in 1554 that every later printing kept; the edited text reads *Sūālis*, with a note (Nathan, 2026-11-28). 1573's name index (canvases 960,
+  964: *Cis Saulis pater*, search API) uses *Saulis* as the king's genitive; not Castellio's, unverified.
 
 ### 2 Samuel in 1738 (phase 1, 2026-11-21)
 

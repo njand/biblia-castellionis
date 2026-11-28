@@ -2,6 +2,10 @@
 
 ## Now
 
+- **1 Sam 13:17 emended to *Sūālis*** (2026-11-28, "Yes, emend"; `data/review/1sam-saulis.md`), with a note that every
+  edition prints *Saulis*; the printed text keeps *Saulis*. Not committed.
+- **Samuel and Kings: 31 notes applied** (2026-11-28, "Accept other recommendations"; `samkgs-notes88/SUMMARY.md`):
+  1 Samuel 7, 2 Samuel 13, 1 Kings 5, 2 Kings 6; gold rebuilt. Not committed.
 - **1 Chronicles 1–29 settled for now, with 24 notes** (2026-11-28, your "Accept all 22"; phase 2 begun 2026-11-25):
   `text/1CH.usfm`, titled *Paralīpomenōn / Liber Prior*; `data/review/1chr1-29-edition.md`. 942 verses (937 items
   `ok`, 5 `already`); the psalm 16:8–36 as verse; 21:30 *Dei* restored; the printed text's 21:16 *in Hierosolymam*.
@@ -12,11 +16,8 @@
   *Gōssen-*/*Gōsen-* …); Arad, Jobab, Jeush unmarked by the settled forms; *Johanna* or *Jōhanna*; unify2 §d 3's calls
   (*Arauna*, *Sema-* in 1 Sam, *Jōāchin* for Jeconiah). **Next**: the notes pass on the settled Samuel and Kings
   under the same bar (2 Sam 21:19, 24:1 …).
-- **2 Sam 12:31 *serris*, not *ferris*: accept?** (2026-11-25, `data/review/2sam-orig-serris.md`). Found in 1 Chronicles'
-  phase 1: the parallel 1 Chr 20:3 prints *serris* on the page, and the checker reads a long *ſ* at 2 Samuel's leaf
-  369 too, where both approved texts have *ferris*/*ferrīs*. The KJV has "saws" and the Vulgate *serravit*. At this
-  scan the letter alone is hard to tell from *f*, so the proposal rests on the sense and the parallel as well. It has
-  two items, the printed text and the edited text, and both Apply lines are checked. Not applied.
+- **2 Sam 12:31 *serris*** applied to the printed and edited texts and the read line (2026-11-28, "Accept serris";
+  `data/review/2sam-orig-serris.md`).
 - **2 Kings 1–25 settled for now, with one note** (2026-11-23, your "Apply everything else as recommended", after the
   walk-through of the questions). `data/review/2kgs1-25-edition.md`: `text/2KI.usfm` from the 719 items, titled *Rēgum /
   Liber Posterior*; the note at 3:27 (Castellio's Israelites *permōtī* where the Hebrew has "great wrath upon Israel");
