@@ -2,6 +2,23 @@
 
 ## Now
 
+- **2 Chronicles, Ezra and Nehemiah: decided; printed texts approved; settling waits for decision 88's two passes**
+  (2026-11-28, your "None, go ahead" after the walk-through and its revision after the pull). Each summary's Decision
+  line records the calls (`2chr1-36-`, `ezra1-10-`, `neh1-13-transcription.md` and `-edition.md`). Done: the printed
+  texts moved to `text/orig/2CH.usfm`, `EZR.usfm`, `NEH.usfm`, titled *Paralipomenon / Liber Posterior*, *Esdrae /
+  Liber Primus*, *Esdrae / Liber Secundus*, with the line ends joined (*Solomo*, *homines*, *ad numerum*, *liberos*,
+  *fu.it*; rebuilt from the read lines, they match word for word); draft fixes *genibus*, *ad eōs*, *Bebai*, *et
+  Cadmiēle*; eight rules (*vindicāret*, *surripuit*, *necdum*, the name *Obedī*, *dēditīci-*, *fēnus*, *in prīmīs*,
+  *plēbejī*); final rows (*plateam*, *circumvallābunt*, *Ēdēn*, *Michāēl-*, *Eliōnais*, *Hānūm*, *Hananīās*; Neh
+  paragraphs at 7:8, 9:27); `propose` rerun (822, 280, 406 items all `ok`). Fixes to settled books applied
+  (`settled-fixes-2chr.md` but §6, withdrawn by decision 88's *Michāēl*; §10–11 *platea*, *vallō* added;
+  `settled-fixes-ezra.md`, `-neh.md`); gold rebuilt. **Next, after the weekly reset (2026-12-03)**: the names brought to
+  decision 88's unified spellings (about 60 forms: *Semeiās*, *Ēsāiās*, *Jedūthūn* …), the notes read again under its
+  bar (the other side of Kings' notes in 2 Chronicles; Neh 10:26, 12:36, 13:28; Ezra 2 and Nehemiah 7), then
+  settling. **For you**: `data/review/1chr-orig-lineends.md`, 1 Chronicles' printed *Iezrae litide*, *Some rum* joined
+  by the same rule (2 Apply lines, Decision blank). Not committed.
+- **Esther: the Greek additions stay where Castellio set them** (2026-11-28, option (a), with the Prayer of Manasses;
+  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Not committed.
 - **Names left from 1 Chronicles, decided** (2026-11-28, "Take all four"; `data/review/names-2026-11-28.md`): 22 settled
   words: *Arād-*, *Jōbāb-*, *Jeūs-* marked by the Hebrew (Gen, Num, Josh, Judg, 1 Chr), *Jōhanna* (Luke 8:3, 24:10),
   1 Chr 2:6 *Calchōl* as 1 Kgs 4:31. Kept: the letters of a name shared by different people or places (*Adad-*/*Hadad-*
@@ -22,6 +39,8 @@
   Kings is done.
 - **2 Sam 12:31 *serris*** applied to the printed and edited texts and the read line (2026-11-28, "Accept serris";
   `data/review/2sam-orig-serris.md`).
+- **Job begun: leaves 618–623 read on the page (2 of 10 readers)** (2026-11-27; stopped as the weekly quota neared its
+  end). `data/review/job1-42-readers/STATUS.md` says where it stands; nothing waits on you yet. Not committed.
 - **2 Kings 1–25 settled for now, with one note** (2026-11-23, your "Apply everything else as recommended", after the
   walk-through of the questions). `data/review/2kgs1-25-edition.md`: `text/2KI.usfm` from the 719 items, titled *Rēgum /
   Liber Posterior*; the note at 3:27 (Castellio's Israelites *permōtī* where the Hebrew has "great wrath upon Israel");

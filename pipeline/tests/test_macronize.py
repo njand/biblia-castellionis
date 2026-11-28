@@ -98,6 +98,8 @@ class Finish(unittest.TestCase):
     def test_jv_keeps_names(self):
         self.assertEqual([macronize.jv(w) for w in ("Abius", "Abium", "adiumentum", "tenuium", "cuius", "Gaius")],
                          ["Abius", "Abium", "adjumentum", "tenuium", "cujus", "Gaius"])
+        # the name Uel keeps its vowel U only with its capital; lower-case uel is the word vel
+        self.assertEqual([macronize.jv(w) for w in ("Uel", "Ūēl", "uel", "Uelut")], ["Uel", "Ūēl", "vel", "Velut"])
 
 
 class Normalize(unittest.TestCase):

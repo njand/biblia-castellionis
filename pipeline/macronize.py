@@ -251,7 +251,7 @@ def jv(word):
     """Consonantal i → j and u → v, after e-liber's rules (initial i before a vowel, i between vowels, u
     between vowels or initial before a vowel; not after q/g)."""
     letters = plain(word)
-    if letters in JV_KEEP:
+    if letters in JV_KEEP or word.translate(UNMARK) in JV_KEEP_NAMES:
         return word
     out = list(word)
 
@@ -290,6 +290,10 @@ OBEX = {"obicem", "obice", "obices", "obicibus", "obicum"}
 # (Gaffiot Gāĭus, three syllables: Acts 19:29, 20:4).
 JV_KEEP = {"abius", "abium", "abii", "abio", "gaius", "gaio", "gaium", "gai",
            "tenuium", "tenuia", "tenuior", "tenuiores", "tenuiorem", "tenuiorum", "tenuioribus", "tenuiora"}
+# Names whose initial U is a vowel before a vowel, kept only with their capital (lower-case uel is vel):
+# Uel, Ezra 10:34 (אוּאֵל; ezra1-10-draft-fixes.md §3.3).
+JV_KEEP_NAMES = {"Uel"}
+UNMARK = str.maketrans("āēīōūȳĀĒĪŌŪȲ", "aeiouyAEIOUY")
 # Hidden quantities Gaffiot marks that the edition does not (decision 80, data/review/usque.md): the u of usque
 # and its compounds is short, with Wiktionary and Macronizer (hūcusque keeps hūc's ū).
 NOT_GAFFIOT = {"usque", "adusque", "abusque", "hucusque", "quousque"}
