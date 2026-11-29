@@ -28,7 +28,7 @@ import json
 import shutil
 from dataclasses import dataclass
 
-from pipeline import frontmatter, orig, parallel, paths, publish
+from pipeline import archive, frontmatter, orig, parallel, paths, publish
 
 
 @dataclass(frozen=True)
@@ -691,7 +691,7 @@ JS = """(function () {
 
 # The base edition each Testament is printed from (decision 57): its year and where it was printed, and, for 1573, the
 # page images (data/orig/<osis>.pages.tsv holds each verse's page: MDZ's viewer takes 1573's canvas number;
-# archive.org's takes n<leaf − 1> for 1738's hOCR leaf, as archive.PAGE_IMAGE).
+# archive.org's takes archive.image_number of 1738's hOCR leaf: one below it, less the leaves it skips).
 PRINTED = {"novum": ("1573", "Basel"), "vetus": ("1738", "Leipzig")}
 VIEWER = {"novum": ("https://www.digitale-sammlungen.de/en/view/bsb10141277?page={canvas}", "MDZ, Munich"),
           "vetus": ("https://archive.org/details/bibliasacraexseb01cast/page/n{n}/mode/1up", "Internet Archive")}
@@ -714,7 +714,7 @@ def printed_banner(book, chapter, pages):
     if span and viewer:
         label = "see the page" if span[0] == span[1] else "see the pages"
         url, host = viewer
-        parts.append(f'<a href="{url.format(canvas=span[0], n=span[0] - 1)}" target="_blank" rel="noopener" '
+        parts.append(f'<a href="{url.format(canvas=span[0], n=archive.image_number("1738", span[0]))}" target="_blank" rel="noopener" '
                      f'title="The page images of the {year} edition ({host})">{label}</a>')
     parts.append('<a href="#" class="to-edition">back to the edited text</a>')
     return f'<p class="printed-banner">{" · ".join(parts)}</p>'

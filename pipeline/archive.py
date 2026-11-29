@@ -146,8 +146,8 @@ def fetch_crop(key, word, name):
     if path.exists():
         return path
     page_path = CROPS / f"{key}-page-{word.canvas:04d}.jpg"
-    # archive.org's page images are numbered one below the hOCR's pages (checked on Gen 41:56, 1738).
-    net.download(PAGE_IMAGE.format(item=BY_KEY[key].item, leaf=word.canvas - 1), page_path)
+    # archive.org's page images are numbered one below the hOCR's pages, less the skipped leaves (image_number).
+    net.download(PAGE_IMAGE.format(item=BY_KEY[key].item, leaf=image_number(key, word.canvas)), page_path)
     _, words, (width, height) = pages(key)[word.canvas]
     lines = [w for w in words if abs(w.line - word.line) <= 1]
     own = [w for w in lines if w.line == word.line]
@@ -304,12 +304,27 @@ def indents(key, leaves=None):
 
 
 
+# 1738's skipped leaves, kept here for builds without sources/ (the site's page links, built on GitHub's runner).
+SKIPPED = {"1738": frozenset({386, 387, 388, 389, 410, 411, 412, 413, 424, 425, 830, 831})}
+
+
 def skipped_leaves(key):
     """The hOCR leaves archive.org leaves out of its page images: the gaps in page_numbers.json's leaf list (1738:
-    386–389, 410–413, 424–425 and 830–831, pages photographed again, found when 1 Kings was read, 2026-11-21)."""
-    data = json.loads((paths.SOURCES / "archive" / key / "page_numbers.json").read_text(encoding="utf-8"))
+    386–389, 410–413, 424–425 and 830–831, pages photographed again, found when 1 Kings was read, 2026-11-21).
+    Without the downloaded file, the leaves recorded in SKIPPED."""
+    path = paths.SOURCES / "archive" / key / "page_numbers.json"
+    if not path.exists():
+        return set(SKIPPED.get(key, ()))
+    data = json.loads(path.read_text(encoding="utf-8"))
     kept = sorted(p["leafNum"] for p in data.get("pages", []))
     return {n for a, b in zip(kept, kept[1:]) for n in range(a + 1, b)}
+
+
+def image_number(key, leaf, skipped=None):
+    """archive.org's image number (page/n<N>) for an hOCR leaf: one below the leaf, less the skipped leaves before
+    it (checked on Neh 1, leaf 539 = n528, 2026-11-29)."""
+    skipped = skipped_leaves(key) if skipped is None else skipped
+    return leaf - 1 - sum(1 for s in skipped if s < leaf)
 
 
 def page_image(key, leaf):
@@ -321,7 +336,7 @@ def page_image(key, leaf):
     path = CROPS / f"{key}-page-{leaf:04d}.jpg"
     if not path.exists():
         CROPS.mkdir(parents=True, exist_ok=True)
-        n = leaf - 1 - sum(1 for s in skipped if s < leaf)
+        n = image_number(key, leaf, skipped)
         net.download(PAGE_IMAGE.format(item=BY_KEY[key].item, leaf=n), path)
     return path
 

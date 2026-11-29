@@ -30,3 +30,18 @@ class JpegGeometry(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ImageNumbers(unittest.TestCase):
+    """archive.org's page/n<N> for 1738's hOCR leaves: one below the leaf, less the leaves it shows no image of."""
+
+    def test_before_and_after_the_skipped_leaves(self):
+        skipped = archive.SKIPPED["1738"]
+        self.assertEqual(archive.image_number("1738", 300, skipped), 299)
+        self.assertEqual(archive.image_number("1738", 539, skipped), 528)   # Neh 1, seen on archive.org 2026-11-29
+        self.assertEqual(archive.image_number("1738", 900, skipped), 887)
+
+    def test_recorded_leaves_match_the_download(self):
+        if not (archive.paths.SOURCES / "archive" / "1738" / "page_numbers.json").exists():
+            self.skipTest("sources/archive/1738 not downloaded")
+        self.assertEqual(archive.skipped_leaves("1738"), set(archive.SKIPPED["1738"]))
