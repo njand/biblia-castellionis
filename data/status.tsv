@@ -435,48 +435,48 @@ Esth.7	10	corrected	-	11	-
 Esth.8	17	corrected	-	30	-		
 Esth.9	32	corrected	-	29	-		
 Esth.10	3	corrected	-	18	-		
-Job.1	22	fetched	-	21	-		
-Job.2	13	fetched	-	13	-		
-Job.3	26	fetched	-	25	-		
-Job.4	21	fetched	-	20	-		
-Job.5	27	fetched	-	27	-		
-Job.6	30	fetched	-	28	-		
-Job.7	21	fetched	-	19	-		
-Job.8	22	fetched	-	22	-		
-Job.9	35	fetched	-	35	-		
-Job.10	22	fetched	-	22	-		
-Job.11	20	fetched	-	20	-		
-Job.12	25	fetched	-	24	-		
-Job.13	28	fetched	-	28	-		
-Job.14	22	fetched	-	22	-		
-Job.15	35	fetched	-	34	-	2	
-Job.16	22	fetched	-	22	-		
-Job.17	16	fetched	-	16	-		
-Job.18	21	fetched	-	21	-		
-Job.19	29	fetched	-	29	-		
-Job.20	29	fetched	-	29	-		
-Job.21	34	fetched	-	34	-		
-Job.22	30	fetched	-	30	-		
-Job.23	17	fetched	-	17	-		
-Job.24	25	fetched	-	25	-		
-Job.25	6	fetched	-	6	-		
-Job.26	14	fetched	-	14	-		
-Job.27	23	fetched	-	23	-		
-Job.28	28	fetched	-	28	-		
-Job.29	25	fetched	-	25	-	2	
-Job.30	31	fetched	-	31	-		
-Job.31	40	fetched	-	40	-		
-Job.32	22	fetched	-	22	-		
-Job.33	33	fetched	-	33	-		
-Job.34	37	fetched	-	39	-		
-Job.35	16	fetched	-	16	-		
-Job.36	33	fetched	-	32	-		
-Job.37	24	fetched	-	24	-		
-Job.38	41	fetched	-	38	-		
-Job.39	30	fetched	-	38	-		
-Job.40	24	fetched	-	28	-		
-Job.41	34	fetched	-	25	-		
-Job.42	17	fetched	-	17	-		
+Job.1	22	settled	-	21	-		phase 2: data/review/job1-42-edition.md
+Job.2	13	settled	-	13	-		phase 2: data/review/job1-42-edition.md
+Job.3	26	settled	-	25	-		phase 2: data/review/job1-42-edition.md
+Job.4	21	settled	-	20	-		phase 2: data/review/job1-42-edition.md
+Job.5	27	settled	-	27	-		phase 2: data/review/job1-42-edition.md
+Job.6	30	settled	-	28	-		phase 2: data/review/job1-42-edition.md
+Job.7	21	settled	-	19	-		phase 2: data/review/job1-42-edition.md
+Job.8	22	settled	-	22	-		phase 2: data/review/job1-42-edition.md
+Job.9	35	settled	-	35	-		phase 2: data/review/job1-42-edition.md
+Job.10	22	settled	-	22	-		phase 2: data/review/job1-42-edition.md
+Job.11	20	settled	-	20	-		phase 2: data/review/job1-42-edition.md
+Job.12	25	settled	-	24	-		phase 2: data/review/job1-42-edition.md
+Job.13	28	settled	-	28	-		phase 2: data/review/job1-42-edition.md
+Job.14	22	settled	-	22	-		phase 2: data/review/job1-42-edition.md
+Job.15	35	settled	-	34	-	2	phase 2: data/review/job1-42-edition.md
+Job.16	22	settled	-	22	-		phase 2: data/review/job1-42-edition.md
+Job.17	16	settled	-	16	-		phase 2: data/review/job1-42-edition.md
+Job.18	21	settled	-	21	-		phase 2: data/review/job1-42-edition.md
+Job.19	29	settled	-	29	-		phase 2: data/review/job1-42-edition.md
+Job.20	29	settled	-	29	-		phase 2: data/review/job1-42-edition.md
+Job.21	34	settled	-	34	-		phase 2: data/review/job1-42-edition.md
+Job.22	30	settled	-	30	-		phase 2: data/review/job1-42-edition.md
+Job.23	17	settled	-	17	-		phase 2: data/review/job1-42-edition.md
+Job.24	25	settled	-	25	-		phase 2: data/review/job1-42-edition.md
+Job.25	6	settled	-	6	-		phase 2: data/review/job1-42-edition.md
+Job.26	14	settled	-	14	-		phase 2: data/review/job1-42-edition.md
+Job.27	23	settled	-	23	-		phase 2: data/review/job1-42-edition.md
+Job.28	28	settled	-	28	-		phase 2: data/review/job1-42-edition.md
+Job.29	25	settled	-	25	-	2	phase 2: data/review/job1-42-edition.md
+Job.30	31	settled	-	31	-		phase 2: data/review/job1-42-edition.md
+Job.31	40	settled	-	40	-		phase 2: data/review/job1-42-edition.md
+Job.32	22	settled	-	22	-		phase 2: data/review/job1-42-edition.md
+Job.33	33	settled	-	33	-		phase 2: data/review/job1-42-edition.md
+Job.34	37	settled	-	39	-		phase 2: data/review/job1-42-edition.md
+Job.35	16	settled	-	16	-		phase 2: data/review/job1-42-edition.md
+Job.36	33	settled	-	32	-		phase 2: data/review/job1-42-edition.md
+Job.37	24	settled	-	24	-		phase 2: data/review/job1-42-edition.md
+Job.38	41	settled	-	38	-		phase 2: data/review/job1-42-edition.md
+Job.39	30	settled	-	38	-		phase 2: data/review/job1-42-edition.md
+Job.40	24	settled	-	28	-		phase 2: data/review/job1-42-edition.md
+Job.41	34	settled	-	25	-		phase 2: data/review/job1-42-edition.md
+Job.42	17	settled	-	17	-		phase 2: data/review/job1-42-edition.md
 Ps.1	6	fetched	-	6	-		
 Ps.2	12	fetched	-	12	-	1	
 Ps.3	8	fetched	-	8	-		
