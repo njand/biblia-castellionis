@@ -1,0 +1,454 @@
+ctx	unassim	assim	u_class	u_cic	a_class	a_cic	decision	by	gold_unassim	gold_assim	flips	flip_words
+adc	adcad	accad	0	0	0	0	assim	pattern	0	1	0	
+adc	adcan	accan	1	0	2	0	assim	pattern	0	1	0	
+adc	adcar	accar	0	0	30	0	assim	classical	0	19	0	
+adc	adced	acced	6	0	892	301	assim	classical	0	97	0	
+adc	adcen	accen	3	0	624	0	assim	classical	0	16	0	
+adc	adcep	accep	1	0	2552	751	assim	classical	0	188	0	
+adc	adcer	accer	0	0	150	0	assim	classical	0	4	0	
+adc	adces	acces	1	0	853	249	assim	classical	0	60	0	
+adc	adcid	accid	2	0	1135	426	assim	classical	0	141	0	
+adc	adcin	accin	9	0	74	0	assim	classical	0	15	0	
+adc	adcip	accip	1	0	1907	290	assim	classical	0	121	0	
+adc	adcis	accis	0	0	11	0	assim	pattern	0	3	0	
+adc	adciu	acciu	0	0	68	26	assim	classical	0	1	0	
+adc	adcla	accla	37	0	29	8	assim	pattern	0	3	0	
+adc	adcli	accli	20	0	21	0	assim	pattern	0	1	0	
+adc	adcol	accol	7	0	123	0	assim	classical	0	3	0	
+adc	adcom	accom	23	15	273	140	assim	classical	0	22	0	
+adc	adcon	accon	3	0	70	1	assim	classical	0	1	0	
+adc	adcre	accre	24	0	12	0	ad-	classical	0	1	1	accreuerint
+adc	adcub	accub	3	0	57	11	assim	classical	0	26	0	
+adc	adcum	accum	4	0	52	8	assim	classical	0	16	0	
+adc	adcur	accur	25	3	203	107	assim	classical	0	16	0	
+adc	adcus	accus	1	0	1740	774	assim	classical	0	35	0	
+adf	adfab	affab	16	2	4	0	ad-	classical	0	2	2	affabiles affabor
+adf	adfan	affan	1	0	0	0	ad-	pattern	0	2	2	affando affantem
+adf	adfar	affar	11	2	1	0	ad-	pattern	0	1	1	affare
+adf	adfat	affat	111	9	18	0	ad-	classical	0	19	19	affatim affatur affatus
+adf	adfec	affec	725	131	290	78	ad-	classical	0	95	95	affecerat affecerim affecerit affeceritis affecero affecerunt affeci affecimus affecissent affecisset affecisti affecit affectante affectate affectatores affectetis affecti affectio affectione affectionem affectionibus affectis affectos affectu affectum affecturus affectus
+adf	adfer	affer	721	352	279	117	ad-	classical	0	100	100	affer afferam afferant afferat afferebant afferebantur afferebat afferebatur afferemus afferenda afferendae afferendum afferent afferentes afferentibus afferes afferet afferimus affero afferre afferremus afferrent afferrentur afferret afferretur afferri affers afferte affertis afferto affertote affe
+adf	adfic	affic	193	83	83	39	ad-	classical	0	66	66	afficere afficerentur afficerer afficeret afficeretur affici afficiam afficiamini afficiantur afficiar afficias afficiat afficiatur afficiebant afficiebantur afficiemini afficiemus afficiendi afficiendos afficiendum afficientur afficiet afficietur afficimur afficio afficis afficit afficite afficitis
+adf	adfig	affig	24	2	10	0	ad-	classical	0	8	8	affigam affigas affigere affigeris affigit affigito
+adf	adfin	affin	165	61	50	17	ad-	classical	0	7	7	affinis affinitatem affinitatis
+adf	adfir	affir	302	52	123	29	ad-	classical	0	8	8	affirmabant affirmabat affirmantes affirmat affirmauit affirment
+adf	adfix	affix	99	7	15	0	ad-	classical	0	8	8	affixa affixam affixaque affixeris affixerunt affixo affixum
+adf	adfla	affla	78	8	20	0	ad-	classical	0	31	31	afflabo afflaret afflata afflati afflato afflatu afflatus afflauit
+adf	adfle	affle	5	0	0	0	ad-	pattern	0	2	2	affletur
+adf	adfli	affli	276	123	86	17	ad-	classical	0	24	24	afflicta afflictate afflictio afflictione afflictionem afflictis afflictum afflicturum affligat affligente affligentibus affligeremur affligeret affligimini affligimur affligitur afflixerit afflixit
+adf	adflu	afflu	45	11	37	8	ad-	pattern	0	7	7	affluebat affluentem affluentiae affluentiam afflueret
+adf	adfor	affor	32	0	4	1	ad-	classical	1	0	0	
+adf	adfue	affue	60	16	7	3	ad-	classical	13	0	0	
+adf	adfui	affui	138	41	28	14	ad-	classical	25	0	0	
+adf	adful	afful	21	0	3	0	ad-	classical	0	1	1	affulgebit
+adf	adfun	affun	4	0	11	0	ad-	pattern	0	1	1	affundi
+adf	adfut	affut	30	9	3	0	ad-	classical	14	0	0	
+adg	adger	agger	4	0	335	0	assim	classical	0	4	0	
+adg	adges	agges	9	0	9	0	ad-	pattern	0	1	1	aggesserunt
+adg	adgra	aggra	20	0	5	0	ad-	classical	0	1	1	aggrauandum
+adg	adgre	aggre	449	35	154	0	ad-	classical	0	148	148	aggredere aggrederentur aggrederetur aggrederis aggredi aggrediamur aggrediantur aggrediar aggrediare aggrediaris aggrediarne aggrediatur aggrediendis aggrediendum aggredimini aggredimur aggredior aggreditur aggrediuntur aggregabitur aggregabor aggregandus aggregare aggregarentur aggregarunt aggrega
+adl	adlai	allai	0	0	2	0	ad-	pattern	1	0	0	
+adl	adlat	allat	136	54	161	27	ad-	Cicero	0	13	13	allata allatam allato allatoque allatumque allaturos allaturum allaturus allatus
+adl	adlec	allec	10	1	22	0	assim	classical	0	3	0	
+adl	adleg	alleg	29	8	41	0	ad-	pattern	0	1	1	allegarunt
+adl	adleu	alleu	42	7	26	2	ad-	pattern	0	9	9	alleua alleuabit alleuarem alleuato alleuauit
+adl	adlic	allic	19	11	27	17	ad-	pattern	0	1	1	alliciat
+adl	adlig	allig	36	17	265	0	ad-	pattern (classical and Cicero disagree)	0	16	16	alligabant alligabat alligabis alligabit alligarunt alligate alligato alligatote alligatum alligauit alligetur
+adl	adlio	allio	0	0	0	0	ad-	pattern	0	1	1	alliorum
+adl	adloc	alloc	31	0	11	0	ad-	classical	0	116	116	allocuta allocuti allocuto allocutum allocutus
+adl	adlon	allon	0	0	10	1	ad-	pattern	0	2	2	allone allonis
+adl	adloq	alloq	88	0	30	0	ad-	classical	0	167	167	alloquamur alloquar alloquatur alloquebamur alloquebatur alloquens alloquente alloquentes alloquentis alloquere alloquerer alloqueretur alloqueris alloqui alloquimini alloquitur alloquor alloquuntor alloquuntur
+adl	adlue	allue	8	0	2	0	ad-	pattern	0	1	1	allueretur
+adn	adnae	annae	0	0	96	0	assim	classical	0	2	0	
+adn	adnal	annal	0	0	148	39	assim	classical	0	35	0	
+adn	adnam	annam	1	0	6	0	ad-	pattern	0	3	3	annam
+adn	adnas	annas	1	0	3	0	ad-	pattern	0	2	2	annas
+adn	adnec	annec	28	3	3	0	ad-	classical	0	1	1	annectebant
+adn	adnex	annex	28	2	59	2	assim	classical	3	1	3	adnexa adnexo
+adn	adnic	annic	0	0	27	0	assim	classical	0	27	0	
+adn	adnis	annis	10	0	655	112	assim	classical	0	48	0	
+adn	adniu	anniu	0	0	80	31	assim	classical	0	4	0	
+adn	adnon	annon	0	0	152	43	assim	classical	0	18	0	
+adn	adnor	annor	0	0	217	33	assim	classical	0	21	0	
+adn	adnos	annos	3	0	1115	145	assim	classical	0	214	0	
+adn	adnua	annua	8	1	106	13	assim	classical	0	1	0	
+adn	adnue	annue	48	0	9	0	ad-	classical	0	1	1	annuerit
+adn	adnui	annui	49	5	44	12	assim	Cicero	0	1	0	
+adn	adnul	annul	6	0	64	0	assim	classical	0	1	0	
+adn	adnum	annum	55	12	542	62	assim	classical	0	74	0	
+adn	adnun	annun	9	0	4	0	ad-	pattern	2	0	0	
+adn	adnus	annus	0	0	270	49	assim	classical	0	5	0	
+adp	adpar	appar	46	5	1351	212	assim	classical	0	96	0	
+adp	adpel	appel	53	4	2238	727	assim	classical	0	100	0	
+adp	adpen	appen	4	0	83	14	assim	classical	0	7	0	
+adp	adpet	appet	188	59	238	123	assim	Cicero	0	7	0	
+adp	adpha	appha	0	0	1	0	assim	pattern	0	2	0	
+adp	adpia	appia	0	0	78	21	assim	classical	0	1	0	
+adp	adpiu	appiu	0	0	139	66	assim	classical	0	1	0	
+adp	adpli	appli	93	7	110	0	assim	pattern	0	22	0	
+adp	adpon	appon	33	5	28	7	assim	pattern	0	23	0	
+adp	adpor	appor	22	5	16	3	assim	pattern	0	1	0	
+adp	adpos	appos	112	12	77	17	assim	pattern	0	31	0	
+adp	adpre	appre	63	0	29	0	ad-	classical	0	1	1	appressit
+adp	adpro	appro	250	78	234	84	assim	pattern	0	17	0	
+adp	adpul	appul	56	10	71	19	assim	pattern	0	8	0	
+adq	adqui	acqui	148	0	60	25	ad-	pattern (classical and Cicero disagree)	3	3	3	acquiescatis acquiescis acquieuerunt
+adr	adrab	arrab	0	0	15	0	assim	pattern	0	5	0	
+adr	adram	arram	8	3	7	0	assim	pattern	3	0	3	adramelecho adramelechus adramyttina
+adr	adrec	arrec	2	0	53	0	assim	classical	0	2	0	
+adr	adrep	arrep	34	3	62	0	assim	pattern	0	1	0	
+adr	adrha	arrha	0	0	19	0	assim	pattern	0	0	0	
+adr	adria	arria	10	0	20	0	assim	classical	1	0	1	adria
+adr	adrid	arrid	24	6	8	0	ad-	classical	0	1	1	arridebit
+adr	adrie	arrie	0	0	0	0	assim	pattern	2	0	2	adriele adrieli
+adr	adrip	arrip	20	16	104	35	assim	classical	0	1	0	
+adr	adrog	arrog	126	57	73	29	assim	pattern	0	12	0	
+ads	adsam	assam	0	0	2	0	ad-	pattern	0	2	2	assamenta assamentis
+ads	adsan	assan	0	0	3	0	ad-	pattern	0	1	1	assandam
+ads	adsar	assar	0	0	20	0	assim	classical	0	1	0	
+adsc	adscal	ascal	0	0	10	0	assim	pattern	0	5	0	
+adsc	adscan	ascan	0	0	69	0	assim	classical	0	2	0	
+adsc	adscen	ascen	30	4	251	46	assim	classical	0	172	0	
+adsc	adscie	ascie	0	0	1	0	assim	pattern	0	0	0	
+adsc	adscis	ascis	34	12	4	3	ad-	classical	0	13	13	asciscant asciscas asciscat asciscatis asciscebat asciscendum asciscere asciscerem ascisceremus asciscito
+adsc	adscit	ascit	54	8	13	0	ad-	classical	0	11	11	asciti ascitis ascitisque ascitum ascituros asciturum ascitus
+adsc	adsciu	asciu	31	10	12	6	ad-	classical	0	9	9	asciuerant asciuerim asciuerunt asciui asciuisti asciuit asciuitque
+adsc	adscri	ascri	122	49	67	37	assim	pattern	0	2	0	
+ads	adsec	assec	123	51	39	12	ad-	classical	34	0	0	
+ads	adsed	assed	28	13	3	0	ad-	classical	0	3	3	assedisset assedit
+ads	adsen	assen	378	188	132	89	ad-	classical	0	6	6	assenserunt assensoque assensus assentator assentatoria assentiuntur
+ads	adseq	asseq	209	130	63	46	ad-	classical	11	0	0	
+ads	adser	asser	135	0	82	0	ad-	pattern	0	31	31	asseratur asserendam asseres asseribus asseris asserti assertore asserturum asseruandum asseruaretur asseruari asseruisti asseruit asserum
+ads	adses	asses	2	1	28	0	assim	classical	0	1	0	
+ads	adseu	asseu	71	0	17	0	ad-	classical	0	1	1	asseuerare
+ads	adsid	assid	434	82	301	0	ad-	Cicero	0	25	25	assideamus assideant assideatur assidens assidente assidentibus assiderent assiduam assidue assidui assiduis assiduo assiduum assiduus
+ads	adsig	assig	195	26	41	8	ad-	classical	27	0	0	
+ads	adsim	assim	54	6	10	0	ad-	classical	0	3	3	assimilabimus assimulem
+ads	adsin	assin	27	8	7	0	ad-	classical	7	0	0	
+ads	adsir	assir	1	0	7	0	ad-	pattern	0	6	6	assir assiris
+ads	adsis	assis	103	8	31	0	ad-	classical	5	0	0	
+ads	adsit	assit	92	26	18	2	ad-	classical	33	0	0	
+adsp	adspec	aspec	32	2	273	70	assim	classical	0	26	0	
+adsp	adsper	asper	27	5	1156	186	assim	classical	0	21	0	
+adsp	adspex	aspex	24	5	142	38	assim	classical	0	9	0	
+adsp	adspic	aspic	61	6	593	80	assim	classical	1	63	1	adspiciunt
+adsp	adspid	aspid	0	0	15	4	assim	pattern	0	2	0	
+adsp	adspir	aspir	35	10	39	11	assim	pattern	0	3	0	
+adsp	adspor	aspor	0	0	30	13	assim	classical	0	2	0	
+adst	adstab	astab	11	0	11	0	ad-	pattern	29	0	0	
+adst	adstam	astam	2	0	3	0	ad-	pattern	0	0	0	
+adst	adstan	astan	18	0	31	0	ad-	pattern	50	0	0	
+adst	adstar	astar	8	0	11	0	ad-	pattern	7	16	16	astarotha astarothensis astarothi astarothis astarotho astarothum astarothumque
+adst	adstas	astas	2	0	2	0	ad-	pattern	1	0	0	
+adst	adstat	astat	5	0	9	0	ad-	pattern	5	0	0	
+adst	adstem	astem	1	0	0	0	ad-	pattern	0	0	0	
+adst	adsten	asten	0	0	13	0	ad-	pattern	0	0	0	
+adst	adstes	astes	0	0	1	0	ad-	pattern	0	0	0	
+adst	adstet	astet	7	0	0	0	ad-	pattern	0	0	0	
+adst	adstha	astha	0	0	7	0	ad-	pattern	0	1	1	asthamoa
+adst	adstit	astit	44	0	21	0	ad-	classical	12	0	0	
+adst	adsto	assto	1	0	0	0	ad-	pattern	2	0	0	
+adst	adstor	astor	0	0	4	0	ad-	pattern	0	2	2	astorethum
+adst	adstri	astri	114	15	261	37	assim	classical	2	0	2	adstrinxerat adstrinxit
+adst	adstro	astro	0	0	139	35	assim	classical	0	1	0	
+adst	adstru	astru	23	0	40	0	ad-	pattern	2	0	0	
+adst	adstut	astut	0	0	49	19	assim	classical	0	2	0	
+ads	adsue	assue	231	0	65	0	ad-	classical	2	1	1	assueri
+ads	adsui	assui	3	0	10	0	ad-	pattern	0	1	1	assuit
+ads	adsum	assum	246	62	110	53	ad-	classical	13	47	47	assum assumam assume assumendum assumere assumeretur assumetur assumit assumito assumpsit assumpta assumptionis assumptis assumptisque assumpto assumptoque assumptum assumunt
+ads	adsun	assun	98	49	12	1	ad-	classical	11	0	0	
+ads	adsur	assur	84	0	25	0	ad-	classical	10	5	5	assur assuraeos assurin
+ads	adsyr	assyr	0	0	56	0	assim	classical	0	65	0	
+adt	adtac	attac	9	0	8	0	assim	pattern	0	1	0	
+adt	adtai	attai	0	0	0	0	assim	pattern	0	4	0	
+adt	adtal	attal	0	0	142	8	assim	classical	0	1	0	
+adt	adtel	attel	0	0	5	0	assim	pattern	0	1	0	
+adt	adten	atten	44	14	284	155	assim	classical	0	31	0	
+adt	adter	atter	3	0	21	0	assim	classical	0	1	0	
+adt	adtes	attes	42	0	147	0	assim	classical	0	1	0	
+adt	adtig	attig	7	0	199	77	assim	classical	0	12	0	
+adt	adtin	attin	62	9	474	189	assim	classical	0	45	0	
+adt	adtol	attol	16	0	283	0	assim	classical	0	14	0	
+adt	adton	atton	10	0	272	0	assim	classical	0	27	0	
+adt	adtre	attre	8	0	13	4	assim	pattern	0	4	0	
+adt	adtri	attri	75	32	216	47	assim	classical	0	18	0	
+adt	adtul	attul	38	14	529	212	assim	classical	0	31	0	
+conb	conbib	combib	10	1	14	0	assim	pattern	0	1	0	
+conb	conbur	combur	5	0	27	8	assim	classical	0	12	0	
+conb	conbus	combus	4	0	23	9	assim	classical	0	14	0	
+conl	conlac	collac	4	3	2	1	ad-	pattern	0	3	3	collacrimans collacrimarunt collacrimatus
+conl	conlap	collap	59	0	12	0	ad-	classical	0	11	11	collapsa collapsae collapsis collapsisque collapso collapsum collapsus
+conl	conlat	collat	191	27	145	0	ad-	Cicero	0	27	27	collata collati collatione collationem collatis collatisque collato collatum collaturum
+conl	conlau	collau	39	11	30	5	ad-	Cicero	0	30	30	collaudabant collaudabunt collaudamus collaudandum collaudandus collaudans collaudantes collaudantium collaudare collaudarent collaudarunt collaudate collaudatur collaudauit collaudauitque collaudent collaudentur
+conl	conlec	collec	29	18	202	24	assim	classical	0	10	0	
+conl	conleg	colleg	170	153	851	156	assim	classical	0	83	0	
+conl	conlem	collem	0	0	75	0	assim	classical	0	3	0	
+conl	conles	colles	0	0	148	0	assim	classical	0	0	0	
+conl	conlib	collib	7	1	101	0	assim	classical	0	11	0	
+conl	conlid	collid	11	0	20	0	ad-	pattern	0	2	2	collidetur collidunt
+conl	conlig	collig	84	47	450	67	assim	classical	0	42	0	
+conl	conlin	collin	4	2	32	2	assim	classical	0	3	0	
+conl	conlis	collis	12	0	135	0	assim	classical	0	5	0	
+conl	conliu	colliu	0	0	7	0	ad-	pattern	0	2	2	collium
+conl	conloc	colloc	528	166	281	78	ad-	Cicero	0	125	125	colloca collocabant collocabat collocabo collocanda collocandam collocandis collocando collocandum collocant collocare collocaret collocaretur collocarunt collocas collocasse collocastis collocat collocata collocatae collocatam collocate collocati collocatis collocato collocatos collocatum collocatu
+conl	conloq	colloq	169	27	145	17	ad-	pattern	0	41	41	colloquar colloquebantur colloquebatur colloquemur colloquendi colloquendum colloquens colloquente colloquentem colloquentes colloquentibus colloquentis colloquere colloquerentur colloqueris colloqui colloquia colloquii colloquimini colloquio colloquitur colloquium
+conl	conluc	colluc	44	3	22	0	ad-	classical	0	2	2	colluctando colluctatus
+conl	conlum	collum	1	0	59	9	assim	classical	0	7	0	
+conl	conlus	collus	30	14	7	0	ad-	classical	0	13	13	collustrabit collustrandas collustrarent collustrares collustrat collustrata collustrati collustrauit collustret
+conl	conlyr	collyr	0	0	7	0	ad-	pattern	0	2	2	collyridas collyrio
+conm	conmea	commea	10	0	405	0	assim	classical	0	28	0	
+conm	conmem	commem	15	0	410	250	assim	classical	0	7	0	
+conm	conmen	commen	16	0	999	452	assim	classical	0	37	0	
+conm	conmer	commer	14	0	125	0	assim	classical	0	8	0	
+conm	conmic	commic	0	0	4	0	assim	pattern	0	2	0	
+conm	conmil	commil	35	0	111	0	assim	classical	0	2	0	
+conm	conmin	commin	16	0	321	0	assim	classical	0	14	0	
+conm	conmis	commis	29	0	622	169	assim	classical	0	144	0	
+conm	conmit	commit	16	0	499	143	assim	classical	0	62	0	
+conm	conmod	commod	7	0	1084	498	assim	classical	0	13	0	
+conm	conmol	commol	2	0	4	1	assim	pattern	0	1	0	
+conm	conmon	common	10	0	67	29	assim	classical	0	24	0	
+conm	conmor	commor	18	0	133	63	assim	classical	0	31	0	
+conm	conmot	commot	10	0	283	127	assim	classical	0	8	0	
+conm	conmou	commou	1	0	354	210	assim	classical	0	4	0	
+conm	conmun	commun	2	1	1928	826	assim	classical	0	31	0	
+conm	conmut	commut	7	1	276	129	assim	classical	0	1	0	
+conp	conpac	compac	10	0	27	0	assim	classical	0	4	0	
+conp	conpag	compag	30	0	48	0	assim	pattern	0	1	0	
+conp	conpar	compar	152	15	985	342	assim	classical	0	78	0	
+conp	conped	comped	10	0	38	0	assim	classical	0	4	0	
+conp	conpeg	compeg	11	0	7	0	assim	pattern	0	2	0	
+conp	conpel	compel	39	0	137	0	assim	classical	0	1	0	
+conp	conpen	compen	16	0	100	29	assim	classical	0	1	0	
+conp	conper	comper	75	0	360	44	assim	classical	0	33	0	
+conp	conpes	compes	41	0	115	0	assim	classical	0	5	0	
+conp	conpet	compet	14	0	110	0	assim	classical	0	1	0	
+conp	conpil	compil	5	2	19	9	assim	classical	0	1	0	
+conp	conpin	compin	20	0	5	0	ad-	classical	0	4	4	compingerent compingerer compingit
+conp	conpla	compla	6	0	11	0	assim	pattern	0	3	0	
+conp	conple	comple	240	30	935	258	assim	classical	0	63	0	
+conp	conplo	complo	7	0	37	0	assim	classical	0	4	0	
+conp	conplu	complu	68	0	399	89	assim	classical	0	13	0	
+conp	conpon	compon	75	0	400	29	assim	classical	0	11	0	
+conp	conpor	compor	7	0	54	9	assim	classical	0	7	0	
+conp	conpos	compos	118	0	821	75	assim	classical	0	19	0	
+conp	conpot	compot	6	0	57	17	assim	classical	0	1	0	
+conp	conpre	compre	165	0	518	140	assim	classical	0	85	0	
+conp	conpri	compri	20	3	97	21	assim	classical	0	6	0	
+conp	conpro	compro	24	9	166	108	assim	classical	0	13	0	
+conp	conpsi	compsi	0	0	2	0	assim	pattern	0	1	0	
+conp	conpul	compul	49	0	199	17	assim	classical	0	2	0	
+conp	conpun	compun	7	0	2	0	assim	pattern	0	4	0	
+conp	conput	comput	29	0	75	0	assim	classical	0	3	0	
+conr	conrec	correc	4	0	49	20	assim	classical	0	15	0	
+conr	conrep	correp	3	1	134	0	assim	classical	0	28	0	
+conr	conrex	correx	0	0	25	9	assim	classical	0	2	0	
+conr	conrig	corrig	0	0	154	50	assim	classical	0	15	0	
+conr	conrip	corrip	1	0	221	0	assim	classical	0	11	0	
+conr	conrob	corrob	10	5	24	11	assim	classical	0	9	0	
+conr	conrod	corrod	2	0	18	0	assim	classical	0	2	0	
+conr	conrog	corrog	3	0	13	3	assim	pattern	0	1	0	
+conr	conrua	corrua	3	0	10	2	assim	pattern	0	1	0	
+conr	conrue	corrue	3	1	26	5	assim	classical	0	1	0	
+conr	conrug	corrug	4	0	1	0	assim	pattern	0	0	0	
+conr	conrui	corrui	3	0	46	6	assim	classical	0	4	0	
+conr	conrum	corrum	8	1	269	51	assim	classical	0	24	0	
+conr	conrup	corrup	1	0	514	107	assim	classical	0	32	0	
+inb	inbec	imbec	111	30	146	63	assim	Cicero	0	12	0	
+inb	inbel	imbel	50	0	58	0	assim	pattern	0	3	0	
+inb	inber	imber	7	2	105	7	assim	classical	0	2	0	
+inb	inbib	imbib	1	0	7	3	assim	pattern	0	0	0	
+inb	inbre	imbre	0	0	239	0	assim	classical	0	4	0	
+inb	inbri	imbri	2	0	211	16	assim	classical	0	2	0	
+inb	inbui	imbui	11	0	23	0	assim	classical	0	5	0	
+inb	inbut	imbut	32	6	56	14	assim	Cicero	0	2	0	
+inl	inlac	illac	18	2	22	3	ad-	pattern	0	5	5	illac illace
+inl	inlae	illae	32	0	287	94	assim	classical	0	20	0	
+inl	inlam	illam	1	0	1457	556	assim	classical	0	77	0	
+inl	inlap	illap	7	1	4	0	ad-	pattern	0	3	3	illapsi illapsum illapsus
+inl	inlaq	illaq	9	1	48	0	assim	classical	0	1	0	
+inl	inlar	illar	0	0	64	25	assim	classical	0	9	0	
+inl	inlas	illas	0	0	340	53	assim	classical	0	30	0	
+inl	inlat	illat	148	13	45	0	ad-	classical	0	27	27	illata illatae illatam illatas illatis illato illatum illaturos illaturum illaturus illatus
+inl	inlec	illec	55	12	20	0	ad-	classical	0	1	1	illectam
+inl	inlen	illen	0	0	1	0	ad-	pattern	0	1	1	illene
+inl	inleu	illeu	1	0	1	0	ad-	pattern	0	2	2	illeuit
+inl	inlic	illic	65	0	612	0	assim	classical	0	162	0	
+inl	inlid	illid	19	1	5	0	ad-	classical	0	3	3	illidant illidas illides
+inl	inlig	illig	53	9	14	0	ad-	classical	0	2	2	illigatarum illiget
+inl	inlin	illin	11	0	224	30	assim	classical	0	69	0	
+inl	inliq	illiq	1	1	21	0	assim	classical	0	7	0	
+inl	inlis	illis	42	0	2127	520	assim	classical	0	300	0	
+inl	inlit	illit	36	3	11	0	ad-	classical	0	7	7	illita illitam illitas illitterati illitteratos illitteratus
+inl	inliu	illiu	0	0	1049	512	assim	classical	0	197	0	
+inl	inloq	illoq	0	0	17	1	ad-	pattern	0	3	3	illoque
+inl	inlor	illor	0	0	439	212	assim	classical	0	123	0	
+inl	inlos	illos	0	0	964	204	assim	classical	0	181	0	
+inl	inlot	illot	5	0	6	0	ad-	pattern	0	3	3	illotis
+inl	inluc	illuc	4	0	301	55	assim	classical	0	27	0	
+inl	inlud	illud	44	16	3251	1660	assim	classical	0	126	0	
+inl	inlum	illum	35	13	2605	929	assim	classical	0	181	0	
+inl	inlus	illus	409	156	131	56	ad-	classical	0	41	41	illuserunt illusores illustra illustrabat illustrabit illustrabo illustraret illustrati illustratis illustratur illustraturus illustratus illustraui illustrauit illustre illustrem illustres illustret illustretur illustribus illustrissimi illustro illusum
+inl	inluu	illuu	16	0	10	0	ad-	pattern	0	1	1	illuuiem
+inl	inlux	illux	37	11	7	0	ad-	classical	0	1	1	illuxit
+inl	inlyr	illyr	2	0	259	0	assim	classical	0	1	0	
+inm	inmam	immam	0	0	1	0	assim	pattern	0	1	0	
+inm	inman	imman	154	26	367	103	assim	classical	0	6	0	
+inm	inmat	immat	36	0	54	0	assim	pattern	0	0	0	
+inm	inmem	immem	61	0	107	16	assim	Cicero	0	4	0	
+inm	inmen	immen	188	19	265	19	assim	pattern	0	7	0	
+inm	inmer	immer	116	0	112	0	assim	pattern	0	6	0	
+inm	inmig	immig	3	2	7	3	assim	pattern	0	4	0	
+inm	inmin	immin	116	0	398	60	assim	classical	0	15	0	
+inm	inmis	immis	108	13	195	0	ad-	Cicero	0	31	31	immiserat immisericordes immiseris immisero immiserunt immisi immisisse immisisti immisit immissa immissaque immissis immisso immissurum immissus
+inm	inmit	immit	87	0	164	0	assim	pattern	0	23	0	
+inm	inmob	immob	31	0	62	0	assim	classical	0	4	0	
+inm	inmod	immod	121	0	126	18	assim	Cicero	0	5	0	
+inm	inmol	immol	8	3	139	35	assim	classical	0	90	0	
+inm	inmor	immor	277	118	652	381	assim	classical	0	45	0	
+inm	inmun	immun	64	0	145	0	assim	classical	0	68	0	
+inm	inmut	immut	64	19	72	47	assim	Cicero	0	7	0	
+inp	inpac	impac	9	0	23	0	assim	classical	0	2	0	
+inp	inpar	impar	75	0	171	14	assim	classical	0	4	0	
+inp	inpat	impat	92	0	111	0	assim	pattern	0	2	0	
+inp	inpau	impau	15	0	9	0	assim	pattern	0	3	0	
+inp	inped	imped	190	20	877	263	assim	classical	0	20	0	
+inp	inpeg	impeg	6	0	12	0	assim	pattern	0	5	0	
+inp	inpel	impel	94	8	226	56	assim	classical	0	6	0	
+inp	inpen	impen	171	16	422	111	assim	classical	0	20	0	
+inp	inper	imper	139	18	5850	1291	assim	classical	0	180	0	
+inp	inpet	impet	78	0	1832	317	assim	classical	0	33	0	
+inp	inpia	impia	32	0	176	14	assim	classical	0	9	0	
+inp	inpie	impie	10	2	58	13	assim	classical	0	21	0	
+inp	inpig	impig	25	0	125	0	assim	classical	0	1	0	
+inp	inpii	impii	7	1	37	26	assim	classical	0	7	0	
+inp	inpin	impin	18	0	23	0	assim	pattern	0	13	0	
+inp	inpio	impio	6	1	64	28	assim	classical	0	6	0	
+inp	inpiu	impiu	13	1	104	21	assim	classical	0	6	0	
+inp	inple	imple	162	0	533	0	assim	classical	0	11	0	
+inp	inpli	impli	60	0	221	42	assim	classical	0	3	0	
+inp	inplo	implo	28	0	172	67	assim	classical	0	12	0	
+inp	inpol	impol	5	0	14	7	assim	pattern	0	4	0	
+inp	inpon	impon	144	17	314	63	assim	classical	0	84	0	
+inp	inpor	impor	50	16	107	54	assim	classical	0	23	0	
+inp	inpos	impos	233	0	535	53	assim	classical	0	136	0	
+inp	inpot	impot	66	7	117	11	assim	pattern	0	4	0	
+inp	inpre	impre	45	0	95	17	assim	classical	0	22	0	
+inp	inpri	impri	30	9	34	9	assim	pattern	0	1	0	
+inp	inpro	impro	286	59	1011	500	assim	classical	0	77	0	
+inp	inpru	impru	71	20	163	57	assim	classical	0	23	0	
+inp	inpub	impub	10	0	15	0	assim	pattern	0	9	0	
+inp	inpud	impud	82	25	342	201	assim	classical	0	25	0	
+inp	inpul	impul	143	22	320	80	assim	classical	0	11	0	
+inp	inpun	impun	107	12	260	72	assim	classical	0	8	0	
+inp	inpur	impur	17	9	84	69	assim	classical	0	46	0	
+inp	input	imput	57	0	84	0	assim	pattern	0	7	0	
+inr	inrel	irrel	5	0	18	0	assim	classical	0	3	0	
+inr	inrem	irrem	7	0	13	0	ad-	pattern	0	2	2	irremediabili irremisso
+inr	inrep	irrep	56	6	12	0	ad-	classical	0	4	4	irreprehensi irreprehensibilis irrepserunt
+inr	inreq	irreq	12	0	2	0	ad-	pattern	0	0	0	
+inr	inret	irret	11	9	5	0	ad-	pattern	0	1	1	irretirent
+inr	inreu	irreu	19	0	56	0	assim	classical	0	1	0	
+inr	inrig	irrig	49	0	28	0	ad-	pattern	0	10	10	irrigabatis irrigabo irrigandum irrigato irrigator irrigauit irriguam
+inr	inris	irris	41	18	9	0	ad-	classical	0	1	1	irrisione
+inr	inrit	irrit	223	0	107	0	ad-	classical	0	38	38	irrita irritabat irritabiles irritabilis irritabo irritam irritandi irritando irritandum irritandusne irritare irritarent irritaretis irritarunt irritastis irritate irritato irritatus irritauerant irritaueritis irritauit irriti irritum
+inr	inrog	irrog	27	9	8	0	ad-	classical	0	10	10	irrogabo irroganda irrogandas irrogarunt irrogat irrogata irrogaturus irroget
+inr	inror	irror	7	0	15	0	assim	classical	0	2	0	
+inr	inrue	irrue	20	5	3	0	ad-	classical	0	1	1	irruentibus
+inr	inrui	irrui	19	4	108	0	assim	classical	0	2	0	
+inr	inrum	irrum	97	0	47	0	ad-	classical	0	1	1	irrumpunt
+inr	inrup	irrup	119	13	24	0	ad-	classical	0	3	3	irrupturum
+obc	obcae	occae	12	2	10	5	assim	pattern	0	1	0	
+obc	obcal	occal	1	0	5	1	assim	pattern	0	3	0	
+obc	obcas	occas	0	0	760	0	assim	classical	0	27	0	
+obc	obcet	occet	0	0	0	0	assim	pattern	0	0	0	
+obc	obcid	occid	0	0	1656	202	assim	classical	0	177	0	
+obc	obcis	occis	0	0	575	79	assim	classical	0	48	0	
+obc	obcla	occla	3	0	0	0	assim	pattern	0	2	0	
+obc	obclu	occlu	6	0	5	2	assim	pattern	0	2	0	
+obc	obcub	occub	1	0	48	0	assim	classical	0	15	0	
+obc	obcul	occul	0	0	924	197	assim	classical	0	41	0	
+obc	obcum	occum	0	0	37	0	assim	classical	0	3	0	
+obc	obcup	occup	1	0	1348	187	assim	classical	0	97	0	
+obc	obcur	occur	1	0	871	111	assim	classical	0	59	0	
+obf	obfas	offas	0	0	9	0	assim	pattern	0	2	0	
+obf	obfen	offen	0	0	806	281	assim	classical	0	110	0	
+obf	obfer	offer	1	0	299	0	assim	classical	0	18	0	
+obf	obfic	offic	0	0	1840	797	assim	classical	0	38	0	
+obf	obfir	offir	2	0	8	1	assim	pattern	12	0	12	obfirmabo obfirmante obfirmare obfirmarunt obfirmata obfirmatis obfirmato obfirmaui obfirmauit obfirmetis
+obf	obfud	offud	3	2	4	0	assim	pattern	0	0	0	
+obf	obfus	offus	1	0	24	4	assim	classical	1	1	1	obfuscata
+obp	obpan	oppan	1	0	8	0	assim	pattern	0	1	0	
+obp	obper	opper	0	0	115	0	assim	classical	0	1	0	
+obp	obpet	oppet	0	0	43	21	assim	classical	0	4	0	
+obp	obpid	oppid	0	0	1912	191	assim	classical	0	464	0	
+obp	obpig	oppig	2	0	3	0	assim	pattern	0	1	0	
+obp	obpil	oppil	0	0	3	1	assim	pattern	0	1	0	
+obp	obple	opple	2	0	34	5	assim	classical	0	2	0	
+obp	obpon	oppon	10	0	211	52	assim	classical	0	4	0	
+obp	obpor	oppor	0	0	379	60	assim	classical	0	8	0	
+obp	obpos	oppos	5	0	278	32	assim	classical	0	2	0	
+obp	obpre	oppre	4	0	576	172	assim	classical	0	18	0	
+obp	obpri	oppri	3	1	319	74	assim	classical	0	16	0	
+obp	obpro	oppro	14	0	29	0	assim	classical	0	1	0	
+obp	obpug	oppug	29	0	533	130	assim	classical	0	21	0	
+subc	subced	succed	0	0	288	42	assim	classical	0	10	0	
+subc	subcen	succen	2	0	69	0	assim	classical	0	11	0	
+subc	subces	succes	0	0	426	0	assim	classical	0	48	0	
+subc	subcid	succid	1	0	57	0	assim	classical	0	11	0	
+subc	subcin	succin	22	0	101	0	assim	classical	0	8	0	
+subc	subcis	succis	1	0	28	0	assim	classical	0	3	0	
+subc	subcre	succre	5	0	9	0	assim	pattern	0	2	0	
+subc	subcub	succub	5	0	37	0	assim	classical	0	2	0	
+subc	subcul	succul	1	0	4	0	assim	pattern	0	0	0	
+subc	subcum	succum	16	0	87	17	assim	classical	0	0	0	
+subc	subcur	succur	3	0	273	16	assim	classical	0	10	0	
+subc	subcus	succus	0	0	20	0	assim	classical	0	1	0	
+subf	subfec	suffec	0	0	118	0	assim	classical	0	2	0	
+subf	subfia	suffia	0	0	0	0	assim	pattern	0	1	0	
+subf	subfic	suffic	0	0	455	0	assim	classical	0	4	0	
+subf	subfie	suffie	0	0	1	0	assim	pattern	0	7	0	
+subf	subfim	suffim	0	0	3	1	assim	pattern	0	26	0	
+subf	subfir	suffir	0	0	2	0	assim	pattern	0	1	0	
+subf	subfit	suffit	1	0	5	0	assim	pattern	0	33	0	
+subf	subfiu	suffiu	0	0	0	0	assim	pattern	0	1	0	
+subf	subfoc	suffoc	0	0	11	0	assim	pattern	0	12	0	
+subf	subfra	suffra	2	1	378	135	assim	classical	0	1	0	
+subg	subger	sugger	2	0	48	0	assim	classical	0	11	0	
+subg	subges	sugges	0	0	36	0	assim	classical	0	8	0	
+subm	submae	summae	2	0	203	51	assim	classical	0	2	0	
+subm	submam	summam	0	0	608	183	assim	classical	0	16	0	
+subm	submaq	summaq	0	0	67	18	assim	classical	0	3	0	
+subm	submas	summas	0	0	116	14	assim	classical	0	2	0	
+subm	submat	summat	0	0	38	9	assim	classical	0	3	0	
+subm	submer	summer	23	0	18	0	assim	pattern	1	2	1	submergeret
+subm	submin	summin	54	0	10	0	ad-	classical	9	0	0	
+subm	submiq	summiq	0	0	12	3	assim	pattern	0	1	0	
+subm	submis	summis	59	0	462	103	assim	classical	37	13	37	submiserint submiserunt submisisse submisisset submisisti submisit submisse submissi submissioni submissius submisso submissus
+subm	submit	summit	112	5	114	0	assim	pattern	10	2	10	submittat submittebant submittere submittet submittit submittite submittitor submitto submittunt
+subm	submoe	summoe	0	0	0	0	assim	pattern	1	0	1	submoenia
+subm	submon	summon	1	0	16	0	assim	pattern	0	4	0	
+subm	submop	summop	0	0	60	0	assim	classical	0	3	0	
+subm	submos	summos	0	0	87	27	assim	classical	0	2	0	
+subm	submot	summot	28	0	86	0	assim	classical	2	0	2	submota submoto
+subm	submou	summou	78	0	135	0	assim	pattern	3	1	3	submoueat submouendam submouerit
+subm	submum	summum	0	0	666	254	assim	classical	0	9	0	
+subm	submus	summus	0	0	130	45	assim	classical	0	4	0	
+subp	subped	supped	5	2	120	61	assim	classical	0	22	0	
+subp	subpet	suppet	13	0	89	20	assim	classical	0	17	0	
+subp	subpla	suppla	3	0	40	0	assim	classical	0	2	0	
+subp	subple	supple	3	0	366	30	assim	classical	0	11	0	
+subp	subpli	suppli	9	1	1326	340	assim	classical	0	204	0	
+subp	subpon	suppon	12	5	45	0	assim	classical	0	11	0	
+subp	subpos	suppos	22	2	84	0	assim	classical	0	5	0	
+subp	subpre	suppre	2	0	59	7	assim	classical	0	1	0	
+subp	subpri	suppri	3	0	47	0	assim	classical	0	1	0	
+subr	subrec	surrec	10	0	4	0	ad-	pattern	0	5	5	surrectum
+subr	subrep	surrep	38	0	6	0	ad-	classical	0	3	3	surreptum surreptus
+subr	subrex	surrex	2	0	82	27	assim	classical	0	114	0	
+subr	subrid	surrid	18	0	1	0	ad-	pattern	1	0	0	
+subr	subrip	surrip	43	5	36	9	ad-	pattern	0	8	8	surripiendo surripuerant surripuerat surripuerimus surripuisse surripuit
+subr	subrog	surrog	28	0	8	0	ad-	classical	2	0	0	
+subr	subrue	surrue	8	0	0	0	ad-	pattern	1	0	0	
+subr	subrui	surrui	14	0	0	0	ad-	pattern	0	0	0	
+subr	subrum	surrum	4	0	0	0	ad-	pattern	2	0	0	

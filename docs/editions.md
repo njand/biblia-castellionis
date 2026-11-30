@@ -867,6 +867,44 @@ Read on the page images by the notes reader (`data/review/neh1-13-phase2/notes-1
   checked, so 1726's or 1738's). 4:23 1554 and 1573 *dextera*, 1738 *dextra* (the annotation's lemma *dextra* in both):
   spelling.
 
+### Job in 1738, 1554 and 1573 (phases 1–2, 2026-11-29/30)
+
+From Job's two notes readers (`data/review/job1-42-phase2/notes-a.md`, `notes-b.md`, §H), the verse readers, the draft
+fixes (`data/review/job1-42-draft-fixes.md`) and Claude's checks; 1573 from its hOCR (canvases 355–374, cached in
+`sources/mdz-1573/`) and page images where said, 1554 from its hOCR and the MDZ search API. Unverified on the page
+unless said.
+
+- **Castellio's preface**: 1554 (Basel, Oporinus) prints *IN IOBVM* (beginning *Qui hanc Iobi narrationem et
+  disputationem fictam esse putant, id mihi nulla ratione facere uidentur*) at the end of the volume, at the head of
+  Job's annotations (canvas 835); 1573 (Basel, Perna) prints it as *IN IOBVM PRAEFATIO* at the head of the book (canvas
+  355; not compared word for word). Its argument: Job is true history, not fiction (Ezekiel and James name Job); he
+  lived after Moses (ch. 15 seems to recall the conquest, 12:21 is Ps 107 almost word for word, *qua de re ego nolo
+  contendere*); the friends hold that only the wicked suffer, Job that the good suffer too; God rebukes Job's error of
+  ignorance and the friends more severely; Job saw that God's justice is judged from the life to come (ch. 19, the
+  resurrection). 1573 adds an *ARGVMENTVM IN TOTVM IOBVM* (whether 1554 has it was not checked).
+- **Annotations**: 23 in Job (8 in 1–21, 15 in 22–42), after the chapters in 1573, at the end of the volume in 1554
+  (canvases 835–838): so 1573's placement is the posthumous edition's layout. The one on 42:13 ends *Hanc rem me docuit
+  Italus quidam* (an Italian taught him that Job's children were not doubled because the first ten still lived). The
+  22:20 margin (*Per tertiam personam transtuli, … quum tamen in Hebræo sit prima*) and the 41:9 annotation say where
+  he left the Hebrew's person for the sense.
+- **Margins**: lettered glosses on each page, a few cross-references, and in God's speeches (38–41) topic heads naming
+  each creature (*Leæna*, *Corui*, …, *Elephas*), in 1554 and 1573 alike.
+- **1738 (Leipzig)** prints the chapter summaries and 1573's glosses as footnotes (231 in Job, all 1573's margins where
+  compared), but not the preface, the *Argumentum*, the cross-references, the topic heads or the annotations, whose
+  places it keeps with bare asterisks (21 of the 23 seen; two lines in the gutter). Job runs from leaf 618 (below the
+  end of Esther, under *IOBVS.*) to leaf 646, ending with 42:17 and the catchword *PSAL.*, no *FINIS*.
+- **Readings 1738 alone prints** (1554 or 1573 and 1750 otherwise; the draft fixes §5, for Nathan): 6:20 *venirent*
+  (1573 *venerint*), 8:2 *vehementis* (*vehementius*), 20:10 without *suas*, 21:14 *vobis* (1554, 1573 *nobis*), 26:11
+  *labefiant* (*labefiunt*), 27:16 *Si tantum argenti* (*Si argenti*), 36:12 *annis* (1554, 1573 *armis*), 36:17 *Sed
+  si* (*Si*), 42:14 *Iemiam* (*Ieminam*), 25:1 *Suitha* (elsewhere and 1573 *Suhita*). And 1738's misprints (*quanstum*,
+  *ilios*, *corum … cis*, *intelligaet*, *tecnm*, *infectamini*: 1573's page *inſectamini*, seen by a verse reader).
+- **Changed after Castellio's death**: 15:23 1554 *scit ſibi ad manum*, 1573 and 1738 *tibi* (§5.10).
+- **Kept by all**: 6:10 *Augusti* for God, 7:20 *mihi sim oneri*, 33:14 *iterare nescit*, 34:9 *cursu contendat*, 40:15
+  *elephas* and 41:1 *balænam* for Behemoth and Leviathan, 42:11 *quessitas*, 28:18 *Ramot et gabis*, 3:3 *dies* (1750
+  lacks it), 29:8 *abdebant*, 39:12 *ſata* (1554, 1573 and 1738: misread *fata* in phase 1 and by Wikisource, as 39:6
+  *ſalſas*, 39:10 *ſulcis* and 10:7 *ſontem*, all seen on 1738's pages by Claude). 42:3 1573 *Qui* with a note call
+  (page image; the hOCR's *Quia* is wrong).
+
 ### Exodus: readings in every printing from 1551 (notes search, 2026-11-18)
 
 Five places where Castellio's text departs from the Hebrew stand in 1551 (Google Books BrlIAAAAcAAJ, read by Nathan),
