@@ -88,7 +88,7 @@ decided: several questions are the same).*
 
 Three verse readers (1–3, 4–7, 8–10) under one brief (`ezra1-10-phase2/BRIEF.md`), each verse beside the KJV, the BSB
 (with its layout), the Hebrew and Aramaic and the printed text; a names reader across the book; one notes reader
-(`NOTES.md`: the candidates of `pipeline notes Ezra`, the NRSVue, the LXX, the Vulgate, 1738's footnotes and asterisks,
+(`ezra1-10-phase2/notes-brief.md`: the candidates of `pipeline notes Ezra`, the NRSVue, the LXX, the Vulgate, 1738's footnotes and asterisks,
 and Castellio's 1554 text and annotations read on the page: `notes-1554.md`); then two proofreaders (1–5, 6–10;
 `PROOF.md`) who compared the preview with 1738 word by word and read every verse again: 4 forms rows and one spelling
 gap. The quota was checked before each. Their files and `STATUS.md`: `ezra1-10-phase2/`.
