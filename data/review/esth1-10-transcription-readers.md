@@ -2,7 +2,7 @@
 
 The four readers' notes as written (2026-11-27), three or four leaves each, for `esth1-10-transcription.md`. Row numbers
 are those of `data/witnesses/read-1738/Esth1-10.voted.tsv`; verse numbers are 1738's. The readers' rows, the brief,
-`STATUS.md` and `merge.py` are in `data/review/esth1-10-readers/`. No aligner yet: the versification waits for Nathan's
+`STATUS.md` and `merge.py` are in `data/review/esth1-10-readers/`. The versification, made 2026-11-30 after Nathan's
 call on the Greek additions.
 
 ## Settled by Claude at the merge (2026-11-27)

@@ -17,3 +17,7 @@ Merged 2026-11-27 (`merge.py --write`: 1,189 rows, 877 changed, 11 added, 16 rem
 `text/draft/EST.usfm`, `orig Esth 1-10 --read-lines` → `text/orig/draft/EST.usfm`, both in **1738's numbering**
 (ch. 1–10: 21, 22, 19, 38, 18, 14, 11, 30, 29, 18 verses; the KJV's 22, 23, 15, 17, 14, 14, 10, 17, 32, 3). Stopped
 here: the versification waits for Nathan's call on the Greek additions (`../esth1-10-transcription.md`).
+
+**2026-11-30**: the versification made and applied (`align-1.md`); the printed draft rebuilt, its paragraphs checked on
+the page. Phase 1 waits on Nathan's approval of the printed text (`../esth1-10-transcription.md`, points 11–13).
+Approved for now 2026-11-30: `text/orig/EST.usfm`. Phase 1 is done.

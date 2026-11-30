@@ -927,6 +927,35 @@ not checked (`data/review/deut-notes-1554.md`). Castellio's 1554 annotations on 
 338, to canvas 824, column 343; two chapter heads there are wrong (the 7:10 note under *CAP. VIII.*, 21:19 under *CAP.
 XX.*).
 
+### Esther in 1554 and 1573 (checked for the open questions, 2026-11-30)
+
+1554 = MDZ bsb10196330, hOCR of canvases 300–307, and crops read by Claude (301, 305, 306, 307); 1573 = MDZ
+bsb10141277, hOCR of canvases 348–354 and crops read of 349 and 354. Canvases 350 and 352 print the same
+8:9–10 lines in the OCR (one page photographed twice). The rest of the wording was not collated: the marginal notes
+mixed into the OCR made a first try useless.
+
+- **The Greek additions stand where 1738 has them**: in 1554, C (*G. Deumque tot eius opera …* to *… metu libera. H.*),
+  D (*G.*, *L.*, *H.* interleaved as in 1738, as far as *G. magnifice ornatus*) and E (*G. Est autem eius epistolæ
+  exemplum infra scriptum* … *aduersarios. H. Igitur ueredarii*, with *L. Nec uerò* and *G. Cum Aman* inside) are in
+  the hOCR of canvases 303 and 305. 1573 has E's *L.* and *G.* at its verses 17–18 (canvas 353, hOCR) and ends with
+  the same chapter 10 of 18 verses.
+- **The notice before Mordecai's dream is Castellio's, and stood in the text.** 1554 (canvas 306, read) sets it in
+  small type between *saluti consulens.* and *Anno secundo*, with a drop capital for each: *Quod sequitur, id in Græca
+  lingua partim principium est totius libri, partim finis. In Hebræa nō extat. quod quia parum principio quadrare
+  uidebatur, huc adiecimus.* 1573 (canvas 354, read) sets it there too, in italic, before verse 4. 1738 moved it to the
+  foot of the page under an asterisk (leaf 617, read). Neither has any mark (*G.*, *H.*) in what follows.
+- **The notice and the colophon at the end are Castellio's too**: 1554 (canvas 307, read) and 1573 (canvas 354, hOCR)
+  print *ESTERAE FINIS.*, the small-type *Quod sequitur, ab autore scriptum non est …* and *Anno quarto regni …
+  Hierosolymitanum.*, as 1738 does. Their absence from 1750 and Wikisource is those texts' loss.
+- **In the end notice** 1554 has *in Ptolemæi Bibliothecam* (read; 1573's OCR *Ptolemai*), 1738 *Ptolomæi*
+  (read, leaf 618), though 1738's colophon has *Ptolemæi*, *Ptolemæus*.
+- **8:9 *decimotertio die mensis tertij, qui est Siuan*** in 1554 (canvas 305, read) and 1573 (canvas 352, hOCR): the
+  13th is Castellio's own, against the Hebrew's 23rd.
+- **2:7 *Hadassæ*** in 1554 (canvas 301, read) and 1573 (canvas 349, read); 1738 *Hadasæ* (reader 01).
+- **9:8 *Phoratham*** in 1554 (canvas 306, read); 1573's OCR *Phoratam*, as 1738.
+- **1:5** 1554's hOCR *rex idem omnes*, as 1738; 1573's hOCR *idem omnes*, without *rex*, as 1750.
+- **10:10 (1738's) *idque regi indicauit*** in 1554's hOCR, as 1738; 1750 *regi idque*.
+
 ### Joshua in 1738, 1750, 1573 and Wikisource (stage 2, 2026-11-18/19)
 
 Every line of 1738's Joshua was read on its archive.org leaves (267–292) and compared word by word with Wikisource and
