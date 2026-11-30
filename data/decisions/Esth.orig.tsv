@@ -1,0 +1,5 @@
+id	settled	printed	reason
+Esth.3.13	REX	¶-	1738 leaf 609, left column, read on the page image (Claude, 2026-11-30): 'REX MAGNVS ARTAXERXES,' is flush with the lines around it; the hOCR took its capitals for an indent (row 287; reader 02 lists no indent)
+Esth.10.3	est	¶-	1738 leaf 618, right column, read on the page image (Claude, 2026-11-30): 'est, sed ab his,' goes on the small-type notice from the left column's foot; its lines are set in from the margin, not a paragraph (row 1180)
+Esth.10.3	Quod#3	¶	1738 leaf 618, left column, read on the page image (Claude, 2026-11-30): 'Quod sequitur, ab auctore scriptum non', in small type, begins after the centred 'ESTERAE FINIS.' (row 1179; Nathan, 2026-11-28, `esth1-10-transcription.md` point 2)
+Esth.10.3	Anno#2	¶	1738 leaf 618, right column, read on the page image (Claude, 2026-11-30): 'Anno quarto regni Ptolemæi et', the colophon, is indented, in the text's own type (row 1183; reader 04 the same)

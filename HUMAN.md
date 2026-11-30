@@ -45,7 +45,13 @@
   settling. **For you**: `data/review/1chr-orig-lineends.md`, 1 Chronicles' printed *Iezrae litide*, *Some rum* joined
   by the same rule (2 Apply lines, Decision blank). Committed (dc9a3ed).
 - **Esther: the Greek additions stay where Castellio set them** (2026-11-28, option (a), with the Prayer of Manasses;
-  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Committed (dc9a3ed).
+  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Committed (dc9a3ed). Second round
+  (2026-11-30, "Accept all seven"; points 4–10 there): E closes 8:12; 5:1–3 divided; the notice before the dream a
+  paragraph of the edited text; five notes on the additions and one at 8:9; *Hadassæ*, *Ptolemæī* restored; *Estēra*.
+  The notes' wording comes with the edition summary. Then, on your "Run it now" (2026-11-30), the aligner: 132 edits,
+  applied to the draft and the printed draft, 165 verse ids (1:9–11 one verse). Printed text approved for now (2026-11-30,
+  "Approve the printed text"): moved unchanged to `text/orig/EST.usfm`. Its title then set to 1738's
+  *ESTERA.* ("Yes, set it"; `data/review/esth-orig-title.md`). Phase 2 next. Committed.
 - **Names left from 1 Chronicles, decided** (2026-11-28, "Take all four"; `data/review/names-2026-11-28.md`): 22 settled
   words: *Arād-*, *Jōbāb-*, *Jeūs-* marked by the Hebrew (Gen, Num, Josh, Judg, 1 Chr), *Jōhanna* (Luke 8:3, 24:10),
   1 Chr 2:6 *Calchōl* as 1 Kgs 4:31. Kept: the letters of a name shared by different people or places (*Adad-*/*Hadad-*
