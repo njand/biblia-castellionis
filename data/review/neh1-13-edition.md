@@ -82,7 +82,7 @@ notes → `text/NEH.usfm`. Modelled on Ezra (`ezra1-10-edition.md`, not yet deci
 
 Four verse readers (1–3, 4–7, 8–9, 10–13) under one brief (`neh1-13-phase2/BRIEF.md`), each verse beside the KJV, the
 BSB (with its layout), the Hebrew, Ezra (for ch. 7) and the printed text; a names reader across the book; one notes
-reader (`NOTES.md`: the candidates of `pipeline notes Neh`, the NRSVue, Brenton's 2 Esdras, the Vulgate, 1738's footnotes
+reader (`neh1-13-phase2/notes-brief.md`: the candidates of `pipeline notes Neh`, the NRSVue, Brenton's 2 Esdras, the Vulgate, 1738's footnotes
 and asterisk, and Castellio's 1554 text and annotations read on the page: `notes-1554.md`); then two proofreaders (1–6,
 7–13; `PROOF.md`) who compared the preview with 1738 word by word and read every verse again: 13 forms rows, one layout
 row and the spelling gaps of point 8. The quota was checked before each. Their files and `STATUS.md`: `neh1-13-phase2/`.
