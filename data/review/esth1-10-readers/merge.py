@@ -13,6 +13,7 @@ MOVED = set()
 # Claude's corrections after reading the readers' doubtful places on the page (esth1-10-transcription-readers.md):
 # row -> (reader's text, text as corrected)
 FIXES = {
+    880: ("nim pacto sperabat, se, quum defer-", "nim pacto sperabat, se, quum deser-"),   # long s, leaf 615 (2026-11-30)
 }
 
 out, corr, seen, problems = [], [], set(), []
