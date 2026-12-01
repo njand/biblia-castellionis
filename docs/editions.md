@@ -955,6 +955,15 @@ mixed into the OCR made a first try useless.
 - **9:8 *Phoratham*** in 1554 (canvas 306, read); 1573's OCR *Phoratam*, as 1738.
 - **1:5** 1554's hOCR *rex idem omnes*, as 1738; 1573's hOCR *idem omnes*, without *rex*, as 1750.
 - **10:10 (1738's) *idque regi indicauit*** in 1554's hOCR, as 1738; 1750 *regi idque*.
+- **The whole book collated in phase 2** (2026-11-30; both hOCRs aligned to the draft word by word, f and ſ not told
+  apart; 1554's hOCR has a word for 5,217 of the 5,412, 1573's for only 2,994, its 3:13–6:5 missing or out of order; 122
+  words, mostly *quum*, *neque* and numerals, have one in neither): where they can be compared, the wording agrees but for spelling, 1:5 above, **6:13**, where
+  1554 has *quoniam tamen eo inferior esse* and 1573 and 1738 *tamen ipse eo*, and two names 1738 alone changes: **1:10
+  *Bazathæ*** (1554 canvas 301, read; 1573 canvas 348, hOCR; 1738 *Bezathæ*), **9:7 *Asphatham*** (1554 canvas 306, 1573
+  canvas 353 *Asphathã*, both read; 1738 *Asphatam*), both restored in the edited text (Nathan, 2026-11-30). 1573 itself prints 9:8 *Phoratam* (read), where 1554 has
+  *Phoratham*. The pages were not read but at these places.
+- **4:11 *triduo*** for the Hebrew's thirty days: 1554 (canvas 303, hOCR) as 1738, so Castellio's own.
+- **No 1554 annotation on Esther**: on canvas 835 (hOCR) *IN NEHEMIAM* is followed by *IN IOBVM*.
 
 ### Joshua in 1738, 1750, 1573 and Wikisource (stage 2, 2026-11-18/19)
 

@@ -51,7 +51,14 @@
   The notes' wording comes with the edition summary. Then, on your "Run it now" (2026-11-30), the aligner: 132 edits,
   applied to the draft and the printed draft, 165 verse ids (1:9–11 one verse). Printed text approved for now (2026-11-30,
   "Approve the printed text"): moved unchanged to `text/orig/EST.usfm`. Its title then set to 1738's
-  *ESTERA.* ("Yes, set it"; `data/review/esth-orig-title.md`). Phase 2 next. Committed.
+  *ESTERA.* ("Yes, set it"; `data/review/esth-orig-title.md`). Committed (c5dba47).
+  Phase 2 made the same day, independently proofread ("Yes, run it").
+- **Esther 1–10 settled for now, with ten notes** (2026-11-30, "Accept all, settle": the nine points of
+  `data/review/esth1-10-edition.md`): `text/EST.usfm` from the 165 items, titled *Estēra*; four draft words (*Bazathæ*,
+  *Asphātham*, *Jāīris*, *meæne*); the printed text's 8:12 *desertos* (`esth-orig-desertos.md`); 22 fixes to 13
+  settled books (`settled-fixes-esth.md`); rules *multīcia*, *pedisequ-*. Left for later: *diciō*/*ditiō* across the
+  edition; *Agāg-* (Esther) beside *Agag-* (1 Sam 15); phase 1's small page queries (accents, 2:15 *spatio,*, footnote
+  letters); the NET's notes unread. Committed.
 - **Names left from 1 Chronicles, decided** (2026-11-28, "Take all four"; `data/review/names-2026-11-28.md`): 22 settled
   words: *Arād-*, *Jōbāb-*, *Jeūs-* marked by the Hebrew (Gen, Num, Josh, Judg, 1 Chr), *Jōhanna* (Luke 8:3, 24:10),
   1 Chr 2:6 *Calchōl* as 1 Kgs 4:31. Kept: the letters of a name shared by different people or places (*Adad-*/*Hadad-*
