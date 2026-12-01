@@ -6,12 +6,12 @@ a word the page breaks there (*Solomo*, *homines*, *liberos*). 1 Chronicles' pri
 the rule, keeps two such breaks as two words; its draft fixes §3.2–3 already join them in the edited text, where the
 phase 1 reader zoomed and found no hyphen printed (leaf 463, rows 224–225; leaf 468).
 
-**Decision:**
+**Decision:** accept all (Nathan, 2026-11-30, "Yes, settle all three")
 
 1. **3:1, printed text** (`text/orig/1CH.usfm`).
     **Apply:** `1Chr.3.1` la: `Iezrae litide` → `Iezraelitide`
 2. **7:32, printed text**.
     **Apply:** `1Chr.7.32` la: `Some rum et` → `Somerum et`
 
-To apply once accepted: `python -m pipeline review apply data/review/1chr-orig-lineends.md --to text/orig/1CH.usfm
+Applied 2026-11-30: `python -m pipeline review apply data/review/1chr-orig-lineends.md --to text/orig/1CH.usfm
 --write`.

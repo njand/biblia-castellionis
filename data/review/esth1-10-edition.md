@@ -8,7 +8,7 @@ approved for now (`esth1-10-transcription.md`). This is gate 2: the book settled
 **Decision:** all nine points as recommended, the book settled with its ten notes (Nathan, 2026-11-30, "Accept all, settle").
 Done the same day: draft fixes §5 applied, `propose` rerun (165 items, the preview differing only in the accepted words and
 spellings), `text/EST.usfm` from them with the ten notes, titled *Estēra*; `esth-orig-desertos.md` applied; `settled-fixes-esth.md`
-applied (22 lines, its item 6 *pedisequīs* added by point 9's rule); rules *multicia*, *multiciis*, *pedisequ-*; *ditiōne* left; gold
+applied (22 lines, its item 6 *pedisequīs* added by point 9's rule); rules *multicia*, *multiciis*, *pedisequ-*; *ditiōne* left (since *diciōne*, `dicio-2026-11-30.md`); gold
 rebuilt, ledger settled, the draft and its preview removed.
 
 ## For you (9 points)
