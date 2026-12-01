@@ -16,9 +16,8 @@
   21:8, 1 Kgs 2:7 (names file § e). So 2 Chronicles has 20 notes, Ezra 6, Nehemiah 7. **Titled *Esdrās*, *Nehemiās*** (your choice, replacing
   *Esdræ I, II*; the printed texts keep 1738's *Esdrae*; four notes' references changed: `esdras-nehemias-titles.md`).
   Gold rebuilt. Chronicles' web addresses are `paralipomenon-i`, `-ii` ("Yes, do
-  all"). Not yet decided: *platea* (below);
-  `1chr-orig-lineends.md`.
-- **To investigate later: *platea*, long or short *e*?** (2026-11-28, Nathan: "note it so that we can come back").
+  all").
+- ***platea* decided: the short *e* kept, no text changed** (2026-11-30, "Yes, settle all three"). Noted 2026-11-28 (Nathan: "note it so that we can come back").
   Applied under `2chr1-36-edition.md` point 9 on Gaffiot alone (*plătĕa*): 2 Chr 32:6 *plateam* and
   `settled-fixes-2chr.md` §10 (Matt 6:5, 12:19, Luke 13:26 made short). Against it: Lewis & Short *plătēa*,
   Wiktionary and Macronizer *platēa*, the Greek πλατεῖα (ει → ē); the short *e* is probably a later poetic scansion
@@ -28,7 +27,7 @@
   Lewis & Short cites under its *plătēa*), nor in Plautus, Capt. 795 *… plateam negōtī cōnferat …* and Mil. 609 *… ad
   ultumam est plateam probe*; Catullus 15.7 has *plătĕā*; so the short *e* is not late. *Piazza, place, plaza* go back to
   a stress on *pla-*, which needs it; Gaffiot keeps *chŏrēa* long, so it does not shorten every -εια. Recommended: keep
-  *plateam*, *plateīs*. Waits for your word.
+  *plateam*, *plateīs*. So decided.
 - **2 Chronicles, Ezra and Nehemiah: decided; printed texts approved; since settled (above)**
   (2026-11-28, your "None, go ahead" after the walk-through and its revision after the pull). Each summary's Decision
   line records the calls (`2chr1-36-`, `ezra1-10-`, `neh1-13-transcription.md` and `-edition.md`). Done: the printed
@@ -43,7 +42,7 @@
   decision 88's unified spellings (about 60 forms: *Semeiās*, *Ēsāiās*, *Jedūthūn* …), the notes read again under its
   bar (the other side of Kings' notes in 2 Chronicles; Neh 10:26, 12:36, 13:28; Ezra 2 and Nehemiah 7), then
   settling. **For you**: `data/review/1chr-orig-lineends.md`, 1 Chronicles' printed *Iezrae litide*, *Some rum* joined
-  by the same rule (2 Apply lines, Decision blank). Committed (dc9a3ed).
+  by the same rule: accepted 2026-11-30 ("Yes, settle all three") and applied. Committed (dc9a3ed).
 - **Esther: the Greek additions stay where Castellio set them** (2026-11-28, option (a), with the Prayer of Manasses;
   `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Committed (dc9a3ed). Second round
   (2026-11-30, "Accept all seven"; points 4–10 there): E closes 8:12; 5:1–3 divided; the notice before the dream a
@@ -56,8 +55,10 @@
 - **Esther 1–10 settled for now, with ten notes** (2026-11-30, "Accept all, settle": the nine points of
   `data/review/esth1-10-edition.md`): `text/EST.usfm` from the 165 items, titled *Estēra*; four draft words (*Bazathæ*,
   *Asphātham*, *Jāīris*, *meæne*); the printed text's 8:12 *desertos* (`esth-orig-desertos.md`); 22 fixes to 13
-  settled books (`settled-fixes-esth.md`); rules *multīcia*, *pedisequ-*. Left for later: *diciō*/*ditiō* across the
-  edition; *Agāg-* (Esther) beside *Agag-* (1 Sam 15); phase 1's small page queries (accents, 2:15 *spatio,*, footnote
+  settled books (`settled-fixes-esth.md`); rules *multīcia*, *pedisequ-*. Then *diciō* for *ditiō* in four
+  settled places, Esther's 8:5 among them, with seven word rules ("Yes, settle all three"; `dicio-2026-11-30.md`;
+  committed). *Agāg-* (Esther) beside *Agag-* (1 Sam 15, Num 24:7) stays: the Hebrew has a qamets in the gentilic (3:1, 8:3), a patah
+  in the king's name (1 Sam 15:20, 15:32, Num 24:7). Left for later: phase 1's small page queries (accents, 2:15 *spatio,*, footnote
   letters); the NET's notes unread. Committed.
 - **Names left from 1 Chronicles, decided** (2026-11-28, "Take all four"; `data/review/names-2026-11-28.md`): 22 settled
   words: *Arād-*, *Jōbāb-*, *Jeūs-* marked by the Hebrew (Gen, Num, Josh, Judg, 1 Chr), *Jōhanna* (Luke 8:3, 24:10),
