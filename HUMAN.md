@@ -22,6 +22,16 @@
   (`book_parts`, with a test); `fetch parallel lxx` rerun. Nehemiah takes the Hebrew's shifts (3:33–37 → 4:1, 4 → 4:7,
   10 → 9:38/10:1; Brenton lacks KJV 4:6); Esther numbers as the KJV, its additions as lettered verses inside the
   verses they follow, as in Castellio. So the Septuagint is beside all 16 books. Committed.
+- **Psalms, phase 1 set up** (2026-11-30, "Pull, then start the next set of transcriptions"; "just setting up the
+  sheets"): 1738's leaves 647–717 voted (`data/witnesses/read-1738/Ps1-150.voted.tsv`, 6,287 lines, 75 doubts), 439
+  reading sheets, page images; `ocrdraft.classify` now knows the *PSALMVS I.* / *PSAL. II.* heading (with a test).
+  Each psalm's roman-type title is kept as text (`#0`, for `\d`); its italic summary is taken off. Brief and the 24
+  readers' ranges in `data/review/ps1-150-readers/` (`BRIEF.md`, `STATUS.md`). **Read 2026-12-01/02** by 24 readers,
+  aligned to the KJV by four aligners (242 edits), the doubtful places read on the page by three checkers (seven
+  fixes); both drafts built. **Printed text approved for now** (2026-12-02, your "Yes, approve", with the summary's
+  recommendations): `text/orig/PSA.usfm`, titles as `\d`, the book headings as `\ms` (new; site, EPUB, PDF, TXT),
+  Psalm 151 as `\c 151` with its notice as `\d` (`data/review/ps1-150-transcription.md`). Phase 2 next. Not
+  committed.
 - **The printed texts' titles as printed** (2026-11-28, your "Yes, add them" and "Yes, approve and push";
   `data/review/orig-titles.md`): all 43 read on the page (1573, 1738) and set in `text/orig/` (`\mt` lines only); the
   site's "As printed" view shows them as its heading, the edition's name in the line above the text. Committed.

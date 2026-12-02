@@ -40,6 +40,11 @@ CHAPTER_LOOSE = re.compile(r"^[Cc]\s*[Aa]\s*[Pp]\s*[VvUu]\s*[Tt]\s*([IVXLivxl]+)
 # The heading with specks read into it (1738 leaf 347, 1 Sam 23: "~~ i Ca Tp VT _ XXIII.-"): its letters squashed
 # together and capitalized, a stray letter allowed between those of CAPVT, on a short line.
 CHAPTER_SPECKED = re.compile(r"C.?A.?P.?[VU].?T([IVXL]+)$")
+# A psalm's heading (1738 leaf 647: "PSALMVS I.", then "PSAL. II."), in capitals, its numeral after it; a text line
+# opening with *Psallite* is not one.
+PSALM = re.compile(r"^[Pp][\W_]*[Ss][\W_]*[Aa][\W_]*[Ll](?:\s*[Mm]\s*[VUvu]\s*[Ss])?(?=[\s.,~r\"]|$)[\s.,~r\"]*(.*)$")
+# A psalm numeral's letters as the OCR reads them small: e, c (C), r, i, l (I), m (III: "mi." for IIII)
+PSALM_DIGITS = str.maketrans({"e": "C", "c": "C", "r": "I", "i": "I", "l": "I", "v": "V", "x": "X", "m": "III"})
 # A chapter's first line, opening with its drop capital: two capitals then small letters (PAlæstini), or the capital
 # read apart from its word (T Dauid).
 DROP_START = re.compile(r"^(?:[A-Z]{2}[a-zæœ]|[A-Z]\s+[A-Z]?[a-zæœ])")
@@ -118,6 +123,11 @@ def classify(words, size):
             line.kind = "head"
         elif CHAPTER.match(bare):
             line.kind, line.chapter = "chapter", roman(CHAPTER.match(bare).group(1))
+        elif (m := PSALM.match(bare)) and len(ws) <= 6 and len(m.group(1)) <= 12:
+            # a numeral read as letters ("PSAL. mi."): a heading still, numbered in sequence (0); "PSAL." alone at
+            # the foot is the catchword
+            rest = m.group(1).strip().translate(PSALM_DIGITS)
+            line.kind, line.chapter = "chapter", (roman(rest) or 0) if rest else None
         elif CHAPTER_LOOSE.match(bare):
             line.kind, line.chapter = "chapter", roman(CHAPTER_LOOSE.match(bare).group(1).upper())
         elif len(ws) <= 8 and len(squashed := re.sub(r"[^A-Za-z]", "", line.text)) <= 16 \
@@ -661,7 +671,12 @@ def modern_text(text, forms):
 
 def drop_capital(text):
     """A chapter's first word as 1738 prints it beside a drop capital (INterea, HAec, EX) in lower case after its
-    first letter."""
+    first letter. A drop capital O before a capitalized word is the interjection (1738 Ps 79:1 *ODeus*, 80:1
+    *OPastor*, 84:1 *OAmabiles*: O Deus, O pastor, O amabiles; the word's capital is the small capital beside the
+    drop capital, kept only for God's names), but not before V, the small capital of a word (*OVate*: Ovate)."""
+    text = re.sub(r"^O([A-UW-Z])([a-z]+)",
+                  lambda m: "O " + (m.group(1) if re.match(r"(?:Deu|Dom|Iou|Jov)", m.group(0)[1:]) else
+                                    m.group(1).lower()) + m.group(2), text)
     return re.sub(r"^([A-Z])([A-Z]+)(?=[a-z]|\b)", lambda m: m.group(1) + m.group(2).lower(), text)
 
 
@@ -671,14 +686,27 @@ def to_usfm(lines, header, forms, bsb, osis):
     paragraph, as `collate.draft_usfm` sets a Wikisource draft."""
     from pipeline import structure
     verses, _ = verses_of(lines)
-    out, chapter = list(header) + [""], None
+    out, chapter, capital = list(header) + [""], None, False
     for (c, v), text in verses.items():
         if c != chapter:
             out += ([""] if chapter else []) + [rf"\c {c}"]
-            chapter = c
-        if v == 1:
-            text = drop_capital(text)
-        if v == 1 or structure.starts(bsb.get(f"{osis}.{c}.{v}", {}).get("marks", "")):
+            chapter, opening, capital = c, True, False
+        else:
+            opening = False
+        # the drop capital opens verse 1; in the Psalms, the verse after the title (1738 numbers most titles 1,
+        # as the Hebrew does: the drop capital is then on its verse 2; a title left unnumbered is verse 0)
+        if not capital and (v == 1 or (v == 2 and re.match(r"[A-Z]{2}", text))):
+            if v == 1 and osis == "Ps" and not re.match(r"O?[A-Z]{2}", text) and (c, 2) in verses \
+                    and re.match(r"O?[A-Z]{2}", verses[(c, 2)]):
+                pass                                  # a title numbered 1: the capital is verse 2's
+            elif v == 1 and osis == "Ps" and not re.match(r"O?[A-Z]{2}", text) \
+                    and (m := re.search(r"(?<=[.:] )(?=O?[A-Z]{2})", text)):
+                # the title and the psalm's opening in one verse (1738 Ps 25:1 *Dauidis. AD te, Ioua*): the
+                # capital is inside it, after the title
+                text, capital = text[:m.start()] + drop_capital(text[m.start():]), True
+            else:
+                text, capital = drop_capital(text), True
+        if opening or structure.starts(bsb.get(f"{osis}.{c}.{v}", {}).get("marks", "")):
             out.append(r"\p")
         out.append(rf"\v {v} {modern_text(text, forms)}")
     return "\n".join(out) + "\n"

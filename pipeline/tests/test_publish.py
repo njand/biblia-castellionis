@@ -53,6 +53,19 @@ class Model(unittest.TestCase):
         self.assertEqual([b.kind for b in first.blocks], ["p", "q1", "q2", "m", "q1", "b", "q2"])
         self.assertEqual([b.kind for b in second.blocks], ["nb"])
 
+    def test_part_heading(self):
+        # \ms before a \c heads that chapter (the Psalms' PSALMORVM LIBER II.), in every format
+        usfm = ("\\id PSA x\n\\h Psalterium\n\\mt1 PSALMORVM\n\\c 1\n\\p\n\\v 1 Beatus.\n"
+                "\\ms PSALMORVM LIBER II.\n\\c 2\n\\d Asaphi cantio.\n\\p\n\\v 1 Quid.\n")
+        book = publish.parse(usfm, books.BY_OSIS["Ps"])
+        self.assertEqual([(c.part, c.title) for c in book.chapters], [("", ""), ("PSALMORVM LIBER II.", "Asaphi cantio.")])
+        self.assertIn('<p class="ms">PSALMORVM LIBER II.</p>', site.chapter_html(book.chapters[1], str, "c"))
+        self.assertIn("\\Pars{PSALMORVM LIBER II.}\n\n\\Titulus{Asaphi cantio.}", latex.to_latex(usfm))
+        for bad in ("\\ms\n\\c 2", "\\ms A\n\\p", "\\ms A\n\\ms B\n\\c 2"):
+            with self.subTest(bad=bad), self.assertRaises(publish.UsfmError):
+                publish.parse(usfm.replace("\\c 2", bad, 1).replace("\\ms PSALMORVM LIBER II.\n", "", 1)
+                              if bad.startswith("\\ms") else usfm, books.BY_OSIS["Ps"])
+
     def test_verses(self):
         rows = {vid: text for vid, _, _, text in publish.verses(sample())}
         self.assertEqual(rows["Matt.1.0"], "Generis Chrīstī ēnumerātiō.")

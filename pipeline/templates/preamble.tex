@@ -129,7 +129,10 @@
 
 % A chapter: one blank line before it (none at a book's start), then the drop numeral. Its first paragraph never
 % leaves fewer than three lines at the foot of a column (\clubpenalties, for that paragraph only); a column may
-% end up to two lines short instead. (Not \needspace, which measures the page and so breaks multicols.)
+% end up to two lines short instead. (Not \needspace, which measures the page and so breaks multicols.) The penalties
+% are lifted in the para/after hook below, which knows the chapter's own paragraph: a one-time hook here had been
+% taken by the paragraph the output routine sets when the first paragraph filled a column, and lifted them only
+% inside the output routine, so they held for the rest of such a chapter (Deut 27; 2026-12-02).
 \newcommand{\Caput}{%
     \stepcounter{caputcount}%
     \par
@@ -137,9 +140,82 @@
         \vskip 0pt plus 2\baselineskip \penalty0 \vskip 0pt plus -2\baselineskip
         \vspace{\baselineskip}\fi
     \clubpenalties 3 10000 10000 \clubpenalty
-    \AddToHookNext{para/after}{\clubpenalties 0 }%
+    \CaputAperi
     \lettrine[findent=.4em,nindent=0pt]{\thecaputcount}{}%
 }
+% A first paragraph shorter than the numeral (Job 16:1 "At Jōbus contrā," and the poem after it; Nathan,
+% 2026-12-02): lettrine's indent is that paragraph's \parshape, so the next paragraph began at the margin, under the
+% numeral, and its verse number ran into it. Now the next paragraph's lines beside the numeral start clear of it,
+% and no column breaks before them. Only the next paragraph: the numeral is two lines deep and the first paragraph
+% has at least one. A poem keeps its own indents, moved right only as far as it takes to clear the numeral (its
+% lines start a \vindent left of \@totalleftmargin); prose keeps its paragraph indent after the numeral.
+% A list (memoir's verse) ends each paragraph inside a group, so that its \parshape outlives the paragraph: the
+% shape set here would have stayed for the rest of the poem, and is undone at the next paragraph instead.
+% Each such chapter is named in the log ("Caput breve"). The hooks act on the chapter's own paragraphs only: the
+% first is the one with lettrine's \parshape; a footnote's paragraphs are left alone (\@makefntext).
+\makeatletter
+\newif\ifCaput@apert          % the chapter's first paragraph has not ended yet
+\newif\ifCaput@mensum         % ... and has just been measured (para/end)
+\newif\ifCaput@reddere        % the shape set at the last paragraph's start is to be undone
+\newcount\Caput@restant       % lines still beside the numeral
+\newcount\Caput@i
+\newdimen\Caput@indent        % where they start: lettrine's second line
+\newdimen\Caput@shift
+\newdimen\Caput@hsize         % the column's width, and the group level, where the first paragraph ended
+\def\Caput@gradus{0}
+\newcommand{\CaputAperi}{\global\Caput@aperttrue \global\Caput@mensumfalse \global\Caput@restant\z@}
+\AddToHook{para/end}{%
+    \ifCaput@apert\ifnum\parshape>\@ne
+        \global\Caput@indent=\dimexpr\parshapeindent\tw@-\@totalleftmargin\relax
+        \global\Caput@hsize=\hsize \xdef\Caput@gradus{\the\currentgrouplevel}%
+        \global\Caput@mensumtrue
+    \fi\fi}
+\AddToHook{para/after}{%
+    \ifCaput@mensum\ifnum\currentgrouplevel=\Caput@gradus\relax
+        \global\Caput@apertfalse \global\Caput@mensumfalse
+        \clubpenalties 0 \relax
+        \ifnum\prevgraf<\c@DefaultLines
+            \global\Caput@restant=\numexpr\c@DefaultLines-\prevgraf\relax
+            \typeout{Caput breve: \libernameshort\space\thecaputcount}%
+            \nobreak
+        \fi
+    \fi\fi}
+% The hooks act only on the chapter's own paragraphs, never on one the output routine sets while the page is made up
+% (the running head, at the page's full width, some fifteen groups deeper): that one had come between the first
+% paragraph's end and its para/after, and chapters whose first paragraph filled a column were taken for short ones
+% (Deut 7, 8; 2026-12-02). So para/after asks for the group level para/end saw, and para/begin for the column's
+% width and a level not far below it.
+\AddToHook{para/begin}{%
+    \ifdim\hsize=\Caput@hsize \ifnum\currentgrouplevel<\numexpr\Caput@gradus+8\relax
+    \ifCaput@reddere
+        \global\Caput@redderefalse
+        \ifnum\currentgrouplevel=\Caput@vetusgradus\relax \parshape=\Caput@vetus\relax \fi
+    \fi
+    \ifnum\Caput@restant>\z@
+        \xdef\Caput@vetusgradus{\the\currentgrouplevel}%
+        \Caput@i=\z@ \xdef\Caput@vetus{\the\parshape}%
+        \loop\ifnum\Caput@i<\parshape \advance\Caput@i\@ne
+            \xdef\Caput@vetus{\Caput@vetus\space\the\parshapeindent\Caput@i\space\the\parshapelength\Caput@i}%
+        \repeat
+        \ifnum\parshape>\z@ \global\Caput@redderetrue \fi
+        \ifnum\@listdepth>\z@
+            \Caput@shift=\dimexpr\Caput@indent-\@totalleftmargin-\parindent\relax
+            \ifdim\Caput@shift<\z@ \Caput@shift\z@ \fi
+        \else \Caput@shift=\Caput@indent \fi
+        \parshape=\numexpr\Caput@restant+\@ne\relax
+            \Caput@shape \@totalleftmargin \linewidth
+        \global\Caput@restant\z@
+    \fi
+    \fi\fi}
+\def\Caput@shape{\Caput@shape@{\Caput@restant}}
+\def\Caput@shape@#1{\ifnum#1>\z@
+    \dimexpr\@totalleftmargin+\Caput@shift\relax \dimexpr\linewidth-\Caput@shift\relax
+    \expandafter\Caput@shape@\expandafter{\the\numexpr#1-\@ne\relax}\fi}
+\AtBeginDocument{%
+    \let\Caput@makefntext\@makefntext
+    \long\def\@makefntext#1{\Caput@restant\z@ \Caput@apertfalse \Caput@mensumfalse \Caput@redderefalse
+        \Caput@makefntext{#1}}}
+\makeatother
 % The numeral's gap: every line beside it starts .4em after it (findent; nindent 0, so the first line starts where
 % the second does). The text is not lettrine's argument: its first \Versus (verse 1) prints no space, which as
 % interword glue had stretched with the line, so the first line's start varied (Nathan, 2026-11-16).
