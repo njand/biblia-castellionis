@@ -965,6 +965,92 @@ mixed into the OCR made a first try useless.
 - **4:11 *triduo*** for the Hebrew's thirty days: 1554 (canvas 303, hOCR) as 1738, so Castellio's own.
 - **No 1554 annotation on Esther**: on canvas 835 (hOCR) *IN NEHEMIAM* is followed by *IN IOBVM*.
 
+### Proverbs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-02)
+
+From the notes readers (`data/review/prov1-31-phase2/notes-a.md` §H, chapters 1–15; reader B adds 16–31 below), the
+transcription (`prov1-31-transcription.md`, `prov1-31-transcription-readers.md`) and the draft fixes. 1554 = MDZ
+bsb10196330, its hOCR of canvases 366–373 and 836–846 (cached in `sources/mdz-1554/`), the search API, and one crop
+read (canvas 369, 10:1, `z369-prov10_1.jpg`); 1573 = MDZ bsb10141277, its hOCR of canvases 424–440
+(`sources/mdz-1573/`), no page image looked at by reader A; 1738 from the lines read on its pages in phase 1. Unverified
+on the page unless said.
+
+- **Where**: 1554 prints *SOLOMONIS PROVERBIA* on canvas 366 (column 708), straight after the Greek Psalm 151 and its
+  notice *Hactenus ex Hebræo …*; chapters 1–15 fill canvases 366–372, chapter 17 begins on 373 and the running head
+  *PROVERBIA* runs to canvas 379 (search API). 1573: canvases 425–439, title *SOLOMONIS PROVERBIA.* (canvas 425).
+- **No annotations on Proverbs, in 1554 or 1573.** 1554's annotations at the end of the volume pass from *IN PSALMOS*
+  (its last, *EX PSAL. CXXXVIII*, canvas 842) straight to *IN ECCLESIASTEN* (canvas 842; hOCR of 836–846); the search
+  API finds *PROVERBIA* only in the running heads and the index (canvas 10). 1573 has one *ANNOTATIO* in Proverbs,
+  on 24:16, after chapter 24 (canvas 436; reader B, below); none in chapters 1–15. 1738 has no asterisk in chapters
+  1–15 (its one, at 24:16, marks that annotation).
+- **Chapter summaries came after 1554.** 1554 sets each *CAPVT* straight above its text, with no summary (hOCR of 1–4,
+  and chapter 10 seen). 1573 prints summaries for chapters 1–8 (*Qui sit verbi Diuini usus …* for chapter 1), and
+  under *CAPVT IX.* the notice *A IX. Capite ad XXXI. argumenta confici non possunt, ea est promiscuorum sensorum
+  confusio* (hOCR, canvas 429), which 1738 prints too (the phase-1 readers). Whether 1556 already had them: not checked.
+- **10:1's heading *Solomonis sententiæ.*** (the Hebrew's מִשְׁלֵי שְׁלֹמֹה, "the proverbs of Solomon", which begins the
+  second collection) stands under *CAPVT X.* in 1554 (canvas 369, seen: italic, centred, above the drop capital *F*),
+  in 1573 (canvas 429, hOCR *Solomonis sententia.*) and in 1738 (read in phase 1, but taken there for the chapter's
+  summary, so the printed text and the draft lack it). Castellio's own, and part of the text, like 25:1.
+- **Castellio's Greek additions** in 1–15 (3:28, 4:10, 4:27, 6:8, 6:11, 9:6, 9:12, 9:18) all stand in 1554 with the
+  marks 1738 prints (*G.*, *G. L.* at 4:27 and 6:11, *H.*; hOCR and search API), so they are his lifetime text, not a
+  later printer's.
+- **The margins are 1738's footnotes.** 1738 prints 66 lettered footnotes in chapters 1–15 (leaves 718–728). 63 of them
+  stand as lettered margins in 1554 beside the same words, word for word but for spelling, and none found differs; the
+  other three (6:11, 6:31, 9:12) are not legible in the hOCR's broken margin lines (verses in the KJV's numbering: 1:17
+  *ut auis uisum rete uolatu, sic tu malorum insidias præmonitus facile potes effugere*, 1:18, 1:31, 2:17 (two), 2:19,
+  3:18, 3:20, 3:27, 4:17, 4:24, 4:27 *Gr. mala uia*, 5:3, 5:15, 6:10, 6:26, 6:30, 6:31, 7:9, 8:26, 8:27, 9:1 *quid sint
+  hæ columnæ, ego nescio* (the hOCR *hæ colũne*), and 41 in 10:6–15:27, among them **14:33 *c. negationẽ ex Gręco
+  adieci.*** (canvas 372, seen) and 14:34 *peccata expiat* (seen)), and in 1573 (the ones looked at: 1:17, 1:18, 1:31,
+  3:18, 3:20, 4:17, 9:12, 13:19, 14:33, 14:34). 1738 leaves out the
+  cross-references of both (1554: 1:7 *Psal. 111*, *Eccl. 1*, 1:16 *Esa. 59*, 3:7 *Rom. 12*, 3:9 *Tob. 4*, *Luc. 14*, 3:11
+  *Heb. 12*, *Apoc. 3*, 3:31 *Psal. 36*, 10:12 *1. Pet. 4*; 1573: 1:7 *Psal. 11.10* [111:10], *Eccl. 1.16*, 1:16 *Esa.
+  59.7*, 1:24 *Esa. 65.12*, *Ier. 7.13*, 14:31 *Infra 17.5*).
+- **Readings** (1–15):
+  - **3:20** 1554 *& ore fluit æthra* (canvas 367, seen: *ore*, a slip for *rore*; *æthra*, the clear sky, the
+    subject), 1573 *& rore fluit … æthra* (hOCR, canvas 426);
+    1738 *æthera* (read on the page) and 1750 (OCR *fuitacthera*): the accusative form, which leaves the clause without a
+    subject. A slip of a later printing, kept by 1738 and 1750.
+  - **4:17** 1554 *& inhumanitatis uinum bibunt*; 1573 and 1738 *iniustitiæ* (hOCR): revised after 1554.
+  - **9:18** (the Greek addition) 1554 *tranſibis in alienam aquam, & alienũ fluuium* (canvas 369, seen); 1573 *in
+    alienam aquam, & alium fluuium* (hOCR), 1738 *vt alienam aquam, et alium fluuium*: *in* is Castellio's (1554, 1573,
+    1750), 1738's *vt* its own (draft fixes §5); *alium* for *alienum* a revision after 1554.
+  - **10:3** 1554 *Non ſinit famere Ioua uirum bonum, at im-* (seen; *famere* as printed), 1573 and 1738 *Non sinit fame
+    laborare Ioua hominem iustum*: revised after 1554.
+  - **13:22** 1554 and 1573 *relinquet* (hOCR), 1738 and 1750 *relinquit*.
+  - **14:33** *ignoratur* with the margin on the negation taken from the Greek, in 1554, 1573 and 1738 alike.
+  - **Kept by all**: 1:18 *suam ipsorum uitam insidentes* and 1:23 *quæ uos afflabo spiritu meo* (1554, search API;
+    1573 and 1738 the same), Castellio's own wording.
+  - **Spelling**: 1554 and 1573 print 1:10 *allicient*, 1:23 *afflabo*, 2:19 *assequatur*, 3:3 *illiga* (assimilated),
+    where 1738 has *adlicient*, *adflabo*, *adsequatur*, *inliga*: 1738's unassimilated prefixes are its own spelling.
+- **Chapters 16–31** (reader B, `data/review/prov1-31-phase2/notes-b.md` §F–H): 1554's hOCR of canvases 373–380 (cached;
+  31 begins on 380) and 838–842, two crops read (canvas 377: 24:16, `z377-24_16.jpg`; 25:7–8, `z377-25_7-8.jpg`); 1573's
+  hOCR of canvases 432–439 (16 and 17 begin on 432, 31 on 439, followed by *IN ECCLESIASTEM*) and two page images read
+  (canvas 435, 23:30–31; canvas 436, 24:16 and its annotation).
+  - **1573's one annotation**, after chapter 24 under *ANNOTATIO* (canvas 436, seen): *16 Nam licet ſepties.) Ita
+    alicubi interpres hunc locum explicuit. Etiamſi in plurima pericula cadant iuſti (qualia eis impij creare ſolent)
+    tamen euadunt …*: the just "fall" into dangers, not into sin, as *casus* in the next verse means adversity sent by
+    God's anger. 1554 has no annotation on Proverbs (above), so it is later than 1554 (1556 not checked). 1738's
+    asterisk at 24:16 keeps its place.
+  - **24:16 *in die*** (*Nam ª licet ſepties G. L. in die H. cadat iuſtus*) is in 1573 (seen) and 1738, **not in 1554**
+    (*Nam ª licet ſepties cadat iuſtus, reſurgit: cùm impij corruant in malum.*, seen): added after 1554, with the marks
+    for the Greek and the Latin, though Brenton's Greek and the Clementine Vulgate lack it. The margin *a. ex omnibus
+    periculis emergunt* (1738 *h)*, *… boni*) is in both.
+  - **25:8** 1554 *ne poſtremò non habeas quod agas, turpatus ab altero* (*ne poſtremò* seen, the rest hOCR), 1573 and
+    1738 *ne tandem nescias quo te vertas*: revised after 1554. **25:7** 1554 (seen) and 1573 *cernas ipſe tuis oculis*;
+    1738 and 1750 lack *tuis* (verse reader r7): a word 1738 drops.
+  - **The Greek additions of 16–31** (17:16, 22:9, 23:30, 24:22, 25:10, 25:22, 27:21) stand with their marks (*G.*, or
+    *G. L.*, … *H.*; none after 25:22's) in 1554 (canvases 373–378), 1573 (433–437) and 1738 alike. In 23:30 Castellio
+    marks *H. et se probe gerentibus G.* inside the Greek's sentence, with the margin (1554 canvas 376, hOCR; 1573 canvas
+    435, seen; 1738 footnote *f)*) *Hoc in Hebræo parum aptè positum, interposui Græco*: the Hebrew's בְּמֵישָׁרִים of
+    23:31 moved into the addition. 25:22's line is the Greek's and the Vulgate's 25:20, which he set two verses later.
+    His 1554 preface explains the marks (canvas 7, search API: *quod in Hebræo non esset, id interſeruimus, & græca
+    prænotauimus litera G. latina autem litera L. aut utraque … ad H.*).
+  - **Margins**: 1738's 140 footnotes in 16–31 (leaves 729–741) are 1554's and 1573's lettered margins wherever
+    compared (24:16, 25:2 *Deus vt magister rem celat …*, 25:8, 25:22 *in causa eris vt Ioua illum vrat ac puniat*, 21:4
+    *Lege autem Nereum Gr. et Lat. non Nir.*, 30:31 *Heb. Gallus lumborum, hoc est non castratus*, …); 1738 leaves out
+    their cross-references (1573 *Pfal.82.10* by 24:11, *Leuit.19.15* by 24:23, *Rom.12.* by 25:22, hOCR).
+  - **Kept by all three** (1554 hOCR): 19:19 *Tardus ad bilem*, 21:12 *Moderatus erga genus impium*, 22:20 *magnopere*,
+    24:22 *ei quisquis* (1750 *et*), 28:8 *benefico*, 31:5 *ne potus*.
+
 ### Joshua in 1738, 1750, 1573 and Wikisource (stage 2, 2026-11-18/19)
 
 Every line of 1738's Joshua was read on its archive.org leaves (267–292) and compared word by word with Wikisource and

@@ -1,0 +1,52 @@
+# Proverbs phase 2: where it stands
+
+Begun 2026-12-02, straight after phase 1's approval (Nathan: "Commit and push, then start phase 2").
+
+Done:
+- `../prov1-31-draft-fixes.md`: §1–3 applied to `text/draft/PRO.usfm` (8 slips: *multorum*, *remissa*, *ferinam*,
+  *fundae*, *mi fili*, *surrexit*, *oculis*, and *reservat*, a phase-1 misreading of *reſeruat*; 41 marks dropped; 3
+  u/v); §5 (9:18 *in alienam*, 1573 and 1750) waits on Nathan. 1573's hOCR for canvases 424–440 cached in
+  `sources/mdz-1573/`. `../prov-orig-fixes.md`: the printed text's *reseruat* (2:7) and *oculis* (22:12), for Nathan;
+  the read lines corrected (`../prov1-31-readers/merge.py` FIXES 94).
+- `python -m pipeline propose Prov 1-31` → `../prov1-31-ch01.md` … `-ch31.md`, `text/draft/PRO.preview.usfm` (915
+  items; 2,460 flags; 38 words unknown); `python -m pipeline notes Prov` → `../prov-notes-candidates.md`.
+- `BRIEF.md` for the verse readers. Two readers at a time, the quota checked before each (Nathan: go until the next run
+  would pass 95% of the 5-hour quota, then wait for the reset).
+
+- Spelling gaps the readers listed, checked against decision 89's key decisions
+  (`../assimilation-classical/decisions.tsv`): nine word rules added to `data/rules/orthography.tsv` (*accumbes, annuit,
+  apparent, appetentia, appetit, appetitioni, appetitus, aspernati, aspersione*; the readers' other *ad-* words are
+  keys decided *ad-*, as the draft has them, and *immisericors* the override's *imm-*); draft fix §1.9 *in posterum*
+  (29:11, 1573; 1738 one word, seen). Five *intelleg-*/*negleg-* word rules (decision 37) and three *-mpt-* (*contemptus, emptor, redemptio*) added the same day, and *submove → summove* (the stem rule *submou* is written with *u*). **For Nathan**: settled Job 24:2 *Submoventur* escaped the same rule (`text/JOB.usfm`).
+
+| id | chapters | state |
+|---|---|---|
+| r1 | 1–4 | done (2026-12-02; 117 layout, 35 forms; 1:11–14, 1:22–33, 4:4–9 quoted; the additions as verse lines (4:10 a `q2` line ending its sentence); stops added 1:6, 3:34, 4:27 (*Dextras* capital as 1738); 1:28 the BSB's stanza break dropped (*Quum … tunc* runs on); 1:1 as verse, as the BSB; found: the rule *colloq → conloq* caught *colloque* (*collō* + *-que*) at 1:9, 3:22: two rows added to `data/rules/exceptions.tsv`; spelling gaps *intelligenda(s)* beside *intellegentiam*, *adlicient, adflabo, adspernati, adsequatur, adspersione* beside *applica*) |
+| r2 | 5–8 | done (2026-12-02; 121 layout, 34 forms; 5:12–14, 7:14–20, 8:4–36 quoted; 6:10 and 7:4 unquoted (Castellio's own sentence; not direct speech); 6:16 `m`, 6:17–19 the seven things as verse, one per line (the BSB's `li1`; no settled `\li`); 5:14 *Propemodum* capital after 13's ?, 7:16 *Ægyptiacīs* as Exod 6:5; additions 6:8, 6:11 as verse, no stanza break; no stop changed; spelling gaps *intelligentibus, negligentēs, adpetītiōnī, adnuit*) |
+| r3 | 9–12 | done (2026-12-02; 109 layout, 28 forms; 9:4–6 Wisdom quoted, *(inquit iīs.)* inside the marks; 9:7–12 unquoted as the BSB (9:11 *per mē* is Wisdom's: a question); 9:16–17 Folly quoted in two pieces; 9:6's addition mid-verse (four lines); 9:18 full stop after *orcō* (*Verum* capital; 1573 the stop, canvas 429), 11:21 colon → full stop, *Monīle* capital (1573 *Monile*); 10:1 no heading (no Latin); forms: prohibitions *fuerīs, adjēcerīs, biberīs* 9:18, singular *manus* 10:4, 11:21, 12:24, *fētus* 10:16, *suis* 11:22; spelling gaps *adquīret, adloquēns, adfert, adfectiōnēs, adflīgit* beside the rules' *inrigat, inrētītur*) |
+| r4 | 13–16 | done (2026-12-02; 126 layout, 27 forms; no quotations, no additions; 13:4 *adpetitus:* for 1738's ? (1573 colon, canvas 431, seen by r4; 1750 colon); one line for the BSB's two at 13:14, 14:14, 15:3, 16:31; forms *congesta* 13:11 (neuter plural subject), *optāverīs* 13:19, *īdemque* 15:8, *mōrātōs* 13:6; spelling gaps *Adpetit, adpetītus, adpetītūs* (`text/` only *appet-*); for the notes: 13:23 *quæ* (1750 *quī*), 14:33 *ignōrātur* (LXX), 14:34 *benignitās est piāculum*) |
+| r5 | 17–20 | done (2026-12-02; 111 layout, 30 forms; no quotations (the BSB's 20:9, 20:14, 20:22 are not direct speech in the Latin); 17:16's addition a q1/q2 pair; 19:25 colon → full stop, *Patrem* capital (1573 *discet:* but *Patrem*, canvas 434, seen by r5); *famēbit* 19:15 (no source: -ēbit, short *a*); 18:22 *invēnit* perfect ×2; ten case fixes; nine readings for the notes reader in `r5.md`) |
+| r6 | 21–24 | done (2026-12-02; 129 layout, 38 forms; 24:23 `m` with `\\q1` at *Habere* (1738's paragraph); stops: 21:19 full stop added (1573, canvas 434), 23:33 comma → full stop (*Erisque* capital as 1738; 1573 *loquetur.*, canvas 435); 22:13 and 23:35 quoted, 23:7, 24:12, 24:24, 24:29, 24:33 unquoted (reported speech); the Thirty Sayings' heads as stanza breaks; additions 22:9, 23:30 one pair each, 24:22a–e four groups, 24:16 *in die* in place; forms *impie* 24:15 vocative, 24:31 ablative absolute, *cūpēdiās* (W)) |
+| r7 | 25–28 | done (2026-12-02; 111 layout, 26 forms; 25:1 `m`, 25:2 `b q1`; stops 25:3, 27:22 (1573), 25:11 (on 25:12's capital) → full stops; 25:8 `b q1` for the BSB's break inside 25:7; 25:7 and 26:13 quoted, 26:19, 28:24 not; additions 25:10, 25:22, 27:21 one pair each; found: 26:27 *voluit* → *volvit* (§3.4), 25:1 *Hezechiae* → *Ezechiae* (§4.1, decision 88; both carried by `merge.py` `CLAUDE`); 1573 *ipse tuis oculis* 25:7 (1750 as 1738: kept, for the notes reader)) |
+| r8 | 29–31 | done (2026-12-02; 91 layout, 26 forms; 30:1 `m` with `\\q1` at *Ait*; 31:1 `m`, 31:2 `b q1`; Agur 30:2–33 quoted (*Equidem* capital, 1573 the same, canvas 438), Lemuel's mother 31:2–9 not, 31:29 quoted; 30:31 full stop after *rex* (1573); 31:16–17 *vineam; sua* kept; numerical sayings' heads `m` as r2's 6:16; names *Āgūris, Jācæ, Īthīēlī, Uchālī, Lamūēlis/Lamūēl* on the Hebrew (as the settled *Īthīēlis* Neh 11:7, *Ragūēlis*); 30:19 *āere* (air); spelling gap *quatuorve* → rule added; 31:29 *transscendis* (settled *trānsscend-* 1, *trānscend-* 1)) |
+
+Then: merge (`merge.py`, from Job's), names, notes readers (1–15, 16–31), proofreaders, the edition summary
+`../prov1-31-edition.md`.
+
+**Merged 2026-12-02** (`merge.py --write`: 915 layout rows, 244 forms rows; §3.4 *volvit* and §4.1 *Ezechiae* carried into r7's rows). `propose` rerun: 915 layout lines, 244 forms decided, 15 “ balanced; 8 words unknown. Then the notes readers A (1–15) and B (16–31), `notes-brief.md`.
+
+**Notes reader B** (16–31) done 2026-12-02 (`notes-b.md`): 7 notes, one per Greek addition (17:16, 22:9, 23:30, 24:22, 25:10, 25:22, 27:21), the settled 1 Samuel wording (*ex Græcō addit, ut Vulgāta*); 24:16 *in diē* left out (only-if line; 1554 lacks it); left out near the bar 22:20, 21:12, 19:19, 20:25, 27:17, 18:8/26:22. Found: 25:7 *tuis* in 1554 and 1573 (1738, 1750 lack it): draft fix §5.2 for Nathan. 1738's 140 footnotes in 16–31 are 1554's margins; 1554 has no annotations on Proverbs; 1573's one *Annotatio* is on 24:16 (1738's asterisk). 1554 hOCR cached in `sources/mdz-1554/`.
+
+**Notes reader A** (1–15) done 2026-12-02 (`notes-a.md`): 10 notes (8 additions; 14:33 *ignōrātur* from the Greek, 1554's own margin says so; 14:34 *benignitās est piāculum*, kind B); its two *ex Græcō et Vulgātā* changed by Claude to the settled *ex Græcō addit, ut Vulgāta*; left out 9:10 (only-if line), 8:22, 8:30, 8:16, 7:22, 1:19, 5:16, 11:31, 12:28. Found: **10:1's heading *Solomonis sententiæ.*** left out in phase 1 (1738 sets it in italic where its summaries stand; 1554 and 1573 print it as text; seen by Claude): restored in the read lines (`../prov1-31-readers/merge.py` INSERT), the draft (§1.10), the layout (`final-layout.tsv`), and proposed for the printed text (`../prov-orig-fixes.md` item 3); 3:20 *æthra* (1554, 1573) against 1738/1750 *æthera*: §5.3 for Nathan. `docs/editions.md` § "Proverbs in 1738, 1554 and 1573" written by A and B.
+
+Re-merged (final-layout 10:1), `propose` rerun; both notes files `ok` against the preview (17 lines). **Proofreader p1** (1–15) begun 2026-12-02 at 77% of the 5-hour quota; p2 (16–31) after the 21:30 UTC reset.
+
+**Proofreader p1** (1–15) done 2026-12-02 (`p1.md`, 9 forms rows, no layout change): *collōque* 1:9, 3:22 (the exception left it unmarked), *vīctūque* 5:11, *fidējusseris/fidējubet/fidējussōrēs* 6:1, 11:15, *lectum* 7:16, *mōrātī* 11:20, *appetītūs* 13:25; no misreading, no u/v, no spelling gap. Found: five merged forms rows written before the 2026-12-02 rules no longer matched their word: `merge.py` `RESPELL` rewrites them (*aspernātī, aspersiōne, appetītūs, redēmptiō, appārent*). Merged (252 forms rows), `propose` rerun (257 decided), notes files `ok`.
+
+**Paused 2026-12-02 (UTC ~17:07) at 92% of the 5-hour quota** (resets 21:30 UTC). Next: proofreader p2 (16–31; tell it p1's *fidējubēns* note for 17:18), merge, `propose`, then the edition summary `../prov1-31-edition.md` (points: settle with notes; the 17 notes; §5's three words; `prov-orig-fixes.md`'s three readings; the title; footnotes not printed; names (r8's *Āgūris, Jācæ, Īthīēlī, Uchālī, Lamūēlis*; 25:1 *Ezechiæ*); layout calls; settled Job 24:2 *Submoventur*; the rules added).
+
+Resumed 2026-12-02 (UTC 21:31, the reset). **Proofreader p2** (16–31) done (`p2.md`, 1 layout row (23:14 *tu*, 1573), 8 forms: *ā Jōvā* 16:1, 16:33, *fidējubēns*, *plāgæ/Plāgārum*, 20:28 *clēmentia#1*, *vīlipenditō*, *īdem*); found for p1's range 12:2 *ā Jōvā*, 6:33 *plāgās* (Claude's rows, `final-forms.tsv`); *irrīdet* → rule *inridet* (pattern); **Claude's Esther rules *irrevocabili/-e → inrevocabil-* rejected** (decision 89's key *inreu* decided *assim*); for Nathan: settled Esth 1:19, 8:8 *inrevocābil-*, Num 10:32 *ā Jōva*. Merged (915 layout, 262 forms), `propose` rerun: 915 items `ok`, 266 decided, notes 17 `ok`.
+
+**Edition summary written 2026-12-02**: `../prov1-31-edition.md` (10 points for Nathan); ledger in-review; HUMAN.md updated. Phase 2 through stage 5; waits on Nathan.
+
+**Settled 2026-12-02** (Nathan: "Accept all, settle"): §5 applied (merge `SECTION5 = True`; 3:20 *æthra* nominative in `final-forms.tsv`), `propose` rerun (915 `ok`), `text/PRO.usfm` from the items and the 17 notes, titled *Solomōnis Prōverbia*; `../prov-orig-fixes.md` and `../settled-fixes-prov.md` applied; gold rebuilt; ledger settled; `text/draft/PRO.usfm` and its preview removed (the scripts here no longer run: they read the draft). The site builds.

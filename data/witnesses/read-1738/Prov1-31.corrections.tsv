@@ -81,7 +81,7 @@ row	voted	read
 90	e ita Ionae metum percipies , Deique	#5 ita Iouæ metum percipies, Deique
 91	cognitionem inuenies. Etenim	cognitionem inuenies. #6 Etenim
 93	* scientia est atque prudentia, #5 isque in omnibus tuis actionibus agno-	scientia est atque prudentia, #7 isque
-94	probisprofeclumreferuat, prote- fee, etistuadiriget instituta. Ne	probis profectum referuat, prote-
+94	probisprofeclumreferuat, prote- fee, etistuadiriget instituta. Ne	probis profectum reseruat, prote-
 95	g gens gerentes se sincere , mores	gens gerentes se sincere, #8 mores
 96	aequos piorumque suorum inftitu-	æquos piorumque suorum institu-
 97	g tum tuens atque conseruans. #6 Ita	tum tuens atque conseruans. #9 Ita
@@ -531,7 +531,8 @@ row	voted	read
 597	alieno fonte biberis , vt longo vi.	alieno fonte biberis, vt longo vi-
 598	uas tempore, multorunique anno*	uas tempore, multorumque anno-
 599	rum vitamconfequare. H.	rum vitam consequare. H.
-601	#1 Filius sapiens patrem exhila-	#1 FIlius sapiens patrem exhila-
+600+		#1 Solomonis sententiæ.
+601	#1 Filius sapiens patrem exhila-	FIlius sapiens patrem exhila-
 603	m es. Nihil prosunt im-	mæror est. #2 Nihil prosunt im-
 604	probe parta: atiuftitiaamortede-	probe parta: at iustitia a morte de-
 605	fendit. #2 Non sinit fame laborare	fendit. #3 Non sinit fame laborare
