@@ -88,6 +88,8 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
     """The chapter's paragraphs and poetry as HTML. `verse_id(n)` names a verse's anchor, `chapter_id` the drop
     cap's; `filt` is applied to every piece of text (strip_macrons for the edition without macrons)."""
     out = []
+    if chapter.part:
+        out.append(f'<p class="ms">{esc(filt(chapter.part))}</p>')
     if chapter.title:
         out.append(f'<p class="d">{esc(filt(chapter.title))}</p>')
     if chapter.summary:
@@ -248,6 +250,7 @@ aside.fn:first-of-type { border-top: 1px solid currentColor; padding-top: .3rem;
 aside.fn p { text-indent: 0; margin: 0; }
 aside.fn a { font-style: italic; text-decoration: none; color: inherit; }
 .chapter p.d { font-style: italic; text-indent: 0; margin-bottom: .5rem; }
+.chapter p.ms { text-align: center; text-indent: 0; font-variant: small-caps; letter-spacing: .06em; margin: .5rem 0 1rem; }
 .chapter .poem { margin: .45em 0; }
 .chapter .q1, .chapter .q2, .chapter .q3 { padding-left: 2em; text-indent: -1em; }
 .chapter .q2 { padding-left: 3.5em; }

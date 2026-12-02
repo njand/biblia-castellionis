@@ -58,6 +58,7 @@ class Chapter:
     number: int
     summary: str = ""                           # \cd: the argumentum (verse 0)
     title: str = ""                             # \d: a psalm title (verse 0)
+    part: str = ""                              # \ms before the chapter: a part's heading (the Psalms' LIBER II. …)
     closing: str = ""                           # \cls: a letter's subscription, after the last verse
     blocks: list = field(default_factory=list)
 
@@ -86,6 +87,7 @@ def parse(usfm, info):
     paragraph, on verses out of order and on an unclosed \\qt."""
     header, chapters, chapter, verse = {}, [], None, 0
     titles = []                         # [(line, minor)] of \mt, \mt1, \mt2, \mt3
+    part = ""                           # an \ms waiting for its \c
 
     def fail(message, line_no):
         raise UsfmError(f"{info.usfm}.usfm line {line_no}: {message}")
@@ -101,13 +103,21 @@ def parse(usfm, info):
             if marker in ("mt", "mt1", "mt2", "mt3"):
                 titles.extend((part.strip(), marker in ("mt2", "mt3")) for part in rest.split("//"))
             continue
+        if marker == "ms":                              # a part's heading: belongs to the chapter it stands before
+            if part or not rest:
+                fail("\\ms empty, or a second one before a \\c", line_no)
+            part = rest
+            continue
         if marker == "c":
             number = int(rest)
             if number != len(chapters) + 1:
                 fail(f"\\c {number} where chapter {len(chapters) + 1} was expected", line_no)
-            chapter, verse = Chapter(number), 0
+            chapter, verse = Chapter(number, part=part), 0
             chapters.append(chapter)
+            part = ""
             continue
+        if part:
+            fail("\\ms not followed by \\c", line_no)
         if chapter is None:
             fail(f"{stripped[:40]!r} before the first \\c", line_no)
         if chapter.closing:
@@ -387,6 +397,8 @@ def reading_text(book):
     as superscript digits, each chapter under "Caput <n>"."""
     out = [" ".join(line for line, _ in book.title).upper(), ""]
     for chapter in book.chapters:
+        if chapter.part:
+            out += [chapter.part, ""]
         out.append(f"Caput {chapter.number}")
         out.append("")
         if chapter.title or chapter.summary:

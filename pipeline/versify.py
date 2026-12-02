@@ -17,6 +17,11 @@ boundary, with `at` the verse id in the book's current numbering:
            (tsv.Verse). For text whose order cannot follow the KJV's: Castellio's Num 7:12–30 gives the princes'
            offering once and then the twelve princes, where the KJV repeats it twelve times (12–83); his
            13–30 are merged into 12, and his 31 goes on as the KJV's 84
+  title    `at` is a psalm's title, which the text numbers as a verse (1738 numbers most titles 1, as the Hebrew
+           does, where the KJV gives them no number): it becomes the psalm's verse 0 (`\\v 0`, set as `\\d` when the
+           book is settled), and the verses after it are numbered from 1. A title the text leaves unnumbered (`#0`
+           in the read lines) is verse 0 already. Where the title and the psalm's opening share a verse, `split`
+           first (its row before the `title` row)
   absent   `at` is a KJV verse the text has no verse for (its sense folded into a neighbour, as Castellio's Gen
            41:56 holds the KJV's 41:57): nothing moves, and the chapter is checked against the KJV's count less one
 
@@ -90,7 +95,9 @@ def apply_edits(usfm, osis, edits):
             spans[at] = int(anchor)
             continue
         v = _find(seq, "v", at)
-        if op == "merge":
+        if op == "title":
+            seq[v] = ("v", f"{at}+title")
+        elif op == "merge":
             seq[v] = ("merged", at)
         elif op == "split":
             t, offset = _split_at(seq, v, anchor, at)
@@ -138,6 +145,11 @@ def apply_edits(usfm, osis, edits):
         if kind == "c":
             chapter, verse = value, 0
             out.append(f"\\c {chapter}")
+        elif kind == "v" and (value.endswith("+title") or tsv.parse_id(value.split("+")[0])[2] == 0):
+            new = f"{osis}.{chapter}.0"                  # a psalm's title: verse 0, not counted
+            if value.split("+")[0] != new:
+                changes.append((value.split("+")[0], new, "title"))
+            out.append("\\v 0 ")
         elif kind == "v":
             verse += 1
             first = verse
@@ -176,6 +188,8 @@ def verse_counts(usfm, osis):
             chapter = value
         elif kind == "v":
             number = tsv.parse_id(value)[2]          # a range counts as all the verses it stands for
+            if number == 0:                          # a psalm's title: not a verse in the KJV's count
+                continue
             counts[chapter] = counts.get(chapter, 0) + number.last - number + 1
     return counts
 
@@ -197,7 +211,7 @@ def report(usfm, osis, edits, gold_rows, kjv_rows):
         new_ids = sorted({new for old, new, how in changes if old == at or old.startswith(at + " ")},
                          key=lambda vid: tuple(int(x) for x in vid.split(".")[1:]))
         label = {"split": "split", "merge": "merge into the verse before", "chapter": "chapter break moves",
-                 "opens": "opens the next chapter", "absent": "absent"}[op]
+                 "opens": "opens the next chapter", "absent": "absent", "title": "the psalm's title"}[op]
         lines += [f"## {number}. {at}: {label}", "", f"> {shown}", ""]
         if op == "merge":
             lines.append(f"Joins {new_ids[0] if new_ids else '?'}.")
@@ -225,7 +239,7 @@ def _kjv_ids(at, op, changes):
         return [next(new for old, new, how in changes if old == at)]
     if op == "opens":
         return [f"{osis}.{chapter + 1}.1"]
-    if op == "absent":
+    if op in ("absent", "title"):
         return [at]
     last = parallel.kjv_counts()[(osis, chapter - 1)]          # chapter: the previous chapter's new last verse
     return [f"{osis}.{chapter - 1}.{last}", at]

@@ -36,6 +36,23 @@ class Classify(unittest.TestCase):
         line = ocrdraft.classify(words, size)[0]
         self.assertEqual((line.kind, line.chapter), ("chapter", 23))
 
+    def test_psalm_headings(self):
+        # 1738 leaves 647–708: PSALMVS I., then PSAL. II. …, as the OCR reads them; Psallite is the text
+        size = (1680, 2742)
+
+        def first(*texts, y=1000):
+            words = [word(t, 900 + 120 * i, y, 1) for i, t in enumerate(texts)]
+            line = ocrdraft.classify(words, size)[0]
+            return line.kind, line.chapter
+        self.assertEqual(first("PSALMVS", "I."), ("chapter", 1))
+        self.assertEqual(first("~P~SAL.", "XLIII."), ("chapter", 43))
+        self.assertEqual(first("P", "S", "A", "L.", "LII,"), ("chapter", 52))
+        self.assertEqual(first("PSAL,", "LXXXIX."), ("chapter", 89))
+        self.assertEqual(first("psal.", "evir."), ("chapter", 107))
+        self.assertEqual(first("PSAL.", "mi.", "4-"), ("chapter", 4))
+        self.assertEqual(first("Psallite", "Iouæ", "omnes"), ("body", None))
+        self.assertEqual(first("PSAL.", y=2600), ("catch", None))   # the catchword at the foot
+
     def test_chapter_number_read_in_sequence(self):
         def heading(text):
             line = ocrdraft.Line(1, 0, 1, 400, [(t, (0, 0, 1, 1)) for t in text.split()])

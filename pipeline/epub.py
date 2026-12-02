@@ -25,6 +25,7 @@ sup.fn a { text-decoration: none; }
 aside.fn { font-size: .8em; margin: .2em 0 0; }
 aside.fn p { text-indent: 0; margin: 0; }
 p.d { font-style: italic; text-indent: 0; margin: .5em 0; }
+p.ms { text-align: center; text-indent: 0; font-variant: small-caps; letter-spacing: .06em; margin: .5em 0 1em; }
 div.poem { margin: .4em 0; }
 div.q1, div.q2, div.q3 { margin-left: 2em; text-indent: -1em; }
 div.q2 { margin-left: 3.5em; }

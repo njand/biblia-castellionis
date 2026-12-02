@@ -844,11 +844,18 @@ def marked_anchor(edit, usfm):
     anchor = edit.get("anchor") or ""
     if edit.get("op") not in ("split", "chapter", "opens") or not anchor:
         return edit
+    # sought in the edit's own verse where it can be found (1738 Ps 104:9 "vnde ⁅697⁆ omnia", the same words
+    # unbroken elsewhere in the book)
+    _, chapter, verse = tsv.parse_id(edit["at"].split("+")[0])
+    within = usfm
+    if m := re.search(rf"\\c {chapter}\n(.*?)(?=\\c |\Z)", usfm, re.S):
+        if v := re.search(rf"\\v {verse} (.*?)(?=\\v |\Z)", m.group(1), re.S):
+            within = v.group(1)
     forms = []
     for form in anchor.split("|"):
-        if form not in usfm:
+        if form not in within:
             words = form.split()
-            found = re.findall(r"\s+(?:⁅\d+⁆\s*)?".join(map(re.escape, words)), usfm) if words else []
+            found = re.findall(r"\s+(?:⁅\d+⁆\s*)?".join(map(re.escape, words)), within) if words else []
             if len(found) == 1:
                 form = found[0]
         forms.append(form)
@@ -871,7 +878,10 @@ def from_read_lines(book, chapters, source, edits=()):
         if on:
             keep.append(row)
     leaves = sorted({int(r[0]) for r in keep if str(r[0]).isdigit()})
-    starts = paragraph_starts(keep, archive.indents("1738", leaves))
+    # 1738 sets each psalm as running prose with no indent inside it (readers 01–24 checked every column's left edge,
+    # data/review/ps1-150-transcription.md): the hOCR's indents there are the lines beside a drop capital and a
+    # title's second line, so the Psalms take none (each psalm still opens a paragraph)
+    starts = set() if book.osis == "Ps" else paragraph_starts(keep, archive.indents("1738", leaves))
     marked, previous = [], None
     for leaf, column, line, text in keep:
         if text.strip().startswith(("\\c", "%")):
@@ -881,11 +891,15 @@ def from_read_lines(book, chapters, source, edits=()):
         previous = leaf
         para = PARAGRAPH_MARK + " " if (int(leaf), int(line)) in starts else ""
         body = text.strip()
-        if lead and marked and marked[-1][3].rstrip().endswith("-") and not body.startswith("#") \
-                and (w := re.match(r"^(.*?)(\S+-)\s*$", marked[-1][3])):
+        # the last text row before this one (footnotes and the catchword at the leaf's foot come between: 1738
+        # leaf 695/696, Ps 104:11 "o-|mnia")
+        last = next((i for i in range(len(marked) - 1, -1, -1)
+                     if not marked[i][3].strip().startswith(("\\c", "%"))), None)
+        if lead and last is not None and marked[last][3].rstrip().endswith("-") and not body.startswith("#") \
+                and (w := re.match(r"^(.*?)(\S+-)\s*$", marked[last][3])):
             # a word broken across the leaf (1738 leaf 370/371, 2 Sam 13:34 "Absa-|lomus"): the mark before the
             # word, so that an anchor beginning there is found whole
-            marked[-1] = (*marked[-1][:3], f"{w.group(1)}{lead}{w.group(2)}")
+            marked[last] = (*marked[last][:3], f"{w.group(1)}{lead}{w.group(2)}")
             lead = ""
         if m := re.match(r"(#\d+)\s*(.*)$", body):          # a verse number first: the mark goes after it
             body = f"{m.group(1)} {para}{lead}{m.group(2)}"
@@ -898,9 +912,16 @@ def from_read_lines(book, chapters, source, edits=()):
         if c != chapter:
             lines += [f"\\c {c}"]
             chapter = c
-        if v == 1:
-            text = re.sub(r"^((?:¶\s*)?(?:⁅\d+⁆\s*)*)(\S+)",
-                          lambda m: m.group(1) + opening_word(m.group(2)), text)
+        opening = re.compile(r"^((?:¶\s*)?(?:⁅\d+⁆\s*)*)(\S+)")
+        if v == 1 or (v == 2 and book.osis == "Ps" and (m := opening.match(verses.get((c, 1), "")))
+                      and opening_word(m.group(2)) == m.group(2)):
+            # the drop capital opens verse 1; in the Psalms, verse 2 where 1738 numbers the title 1 (as the Hebrew)
+            new = opening.sub(lambda m: m.group(1) + opening_word(m.group(2)), text)
+            if new == text and v == 1 and book.osis == "Ps":
+                # the title and the opening in one verse (1738 Ps 25:1 *Dauidis. AD te*): the capital after the title
+                new = re.sub(r"(?<=[.:] )((?:¶\s*)?(?:⁅\d+⁆\s*)*)(O?[A-Z]{2}[^\W\d_]*)",
+                             lambda m: m.group(1) + opening_word(m.group(2)), text, count=1)
+            text = new
         lines.append(f"\\v {v} {text}")
     usfm = "\n".join(lines) + "\n"
     if edits:
@@ -1138,10 +1159,17 @@ def opening_word(word):
     """A chapter's first word beside its drop capital, which the print sets with a small capital or two after the
     initial (AVditionem, AD, CVm), as a normal capitalized word, with the printers' u inside a word for the small
     capital V (Auditionem, Ad, Cum; Nathan, 2026-11-15, data/review/exod31-40-orig.md). A word wholly in capitals
-    beyond two letters (PRINCIPIO, PRIMVM, a book's first word) is the print's own convention and is kept."""
+    beyond two letters (PRINCIPIO, PRIMVM, a book's first word) is the print's own convention and is kept. A drop
+    capital O before a word in small capitals is the interjection, set tight (1738 Ps 79:1 *ODeus*, 84:1
+    *OAmabiles*: O Deus, O amabiles, as `ocrdraft.drop_capital`); *OVate* is one word."""
+    if re.match(r"^O[A-UW-Z][a-z]", word):
+        rest = word[1:]
+        return "O " + (rest if re.match(r"(?:Deu|Dom|Iou|Jov)", rest) else rest[0].lower() + rest[1:])
     if re.match(r"^[A-Z]{2,}[a-zæœàèìòùáéíóú]", word) or re.match(r"^[A-Z]v[a-z]", word) or \
             (word.isupper() and len(word) == 2):
-        return word[0] + word[1:].lower().replace("v", "u")
+        # only the first word's letters: the print may set the next word tight after a comma (Ps 17:1 *AVdi,Ioua,*)
+        head, tail = re.match(r"^([^\W\d_]+)(.*)$", word, re.S).groups()
+        return head[0] + head[1:].lower().replace("v", "u") + tail
     return word
 
 
