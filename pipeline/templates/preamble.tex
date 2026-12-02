@@ -77,6 +77,9 @@
 % No widows: a paragraph's last line never stands alone at the top of a column (Gen 25:33's "inquit" overleaf;
 % Nathan, 2026-11-16). A column ends a line short instead, as at a chapter's opening.
 \widowpenalty=10000
+% No orphans either: a paragraph's first line never stands alone at the foot of a column (Deut 27:20; Nathan,
+% 2026-12-02). A column ends a line short instead.
+\clubpenalty=10000
 % \sloppy
 
 \renewcommand*\footnoterule{}
@@ -139,7 +142,8 @@
     \ifnum\value{caputcount}>1
         \vskip 0pt plus 2\baselineskip \penalty0 \vskip 0pt plus -2\baselineskip
         \vspace{\baselineskip}\fi
-    \clubpenalties 3 10000 10000 \clubpenalty
+    \clubpenalties 3 10000 10000 0 % (the last applies to every later line: \clubpenalty there, once 10000, had made
+                                   % the whole paragraph unbreakable; Deut 5, 2026-12-02)
     \CaputAperi
     \lettrine[findent=.4em,nindent=0pt]{\thecaputcount}{}%
 }
