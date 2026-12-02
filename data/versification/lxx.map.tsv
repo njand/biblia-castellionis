@@ -1,6 +1,22 @@
 source	target	note
 Gen	=	checked against the KJV 2026-11-11 (verse counts; Exodus 35-40 read beside it)
 Exod	=	checked against the KJV 2026-11-11 (verse counts; Exodus 35-40 read beside it)
+Lev	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Num	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Deut	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Josh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Judg	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Ruth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+1Sam	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+2Sam	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+1Kgs	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+2Kgs	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+1Chr	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+2Chr	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Ezra	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Neh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading); Brenton's 2 Esdras 11-23
+Esth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading); Brenton's Greek Esther, its additions inside the verses they follow
+Job	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
 Gen.32.1	Gen.31.55	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Gen.32.2-33	Gen.32.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.7.26-29	Exod.8.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
@@ -9,3 +25,54 @@ Exod.21.37	Exod.22.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.22.1-30	Exod.22.2	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.36.8-38	-	the Septuagint orders the account of the making of the tabernacle (Exodus 36:8-39:43) differently; not aligned verse by verse
 Exod.37-39	-	the Septuagint orders the account of the making of the tabernacle (Exodus 36:8-39:43) differently; not aligned verse by verse
+Lev.5.20-26	Lev.6.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Lev.6.1-23	Lev.6.8	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Num.17.1-15	Num.16.36	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Num.17.16-28	Num.17.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Num.30.1	Num.29.40	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Num.30.2-17	Num.30.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Deut.13.1	Deut.12.32	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Deut.13.2-19	Deut.13.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Deut.23.1	Deut.22.30	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Deut.23.2-26	Deut.23.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Sam.21.1	1Sam.20.42	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Sam.21.2-16	1Sam.21.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Sam.24.1	1Sam.23.29	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Sam.24.2-23	1Sam.24.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Sam.19.1	2Sam.18.33	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Sam.19.2-44	2Sam.19.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Kgs.12.1	2Kgs.11.21	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Kgs.12.2-22	2Kgs.12.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Chr.5.27-41	1Chr.6.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Chr.6.1-66	1Chr.6.16	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+1Chr.12.5-41	1Chr.12.4	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Chr.1.18	2Chr.2.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Chr.2.1-17	2Chr.2.2	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Chr.13.23	2Chr.14.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+2Chr.14.1-14	2Chr.14.2	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Job.40.25-32	Job.41.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Job.41.1-26	Job.41.9	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Num.26.15-18	Num.26.19	the Septuagint lists the tribes of Numbers 26:15-47 in another order (Judah, Issachar, Zebulun, Gad, Asher, Joseph, Benjamin, Dan); each moved to the KJV's place
+Num.26.19-21	Num.26.23	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+Num.26.22-23	Num.26.26	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+Num.26.24-27	Num.26.15	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+Num.26.28-31	Num.26.44	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+Num.26.32-41	Num.26.28	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+Num.26.42-45	Num.26.38	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+Num.26.46-47	Num.26.42	the Septuagint lists the tribes of Numbers 26:15-47 in another order; each moved to the KJV's place
+1Kgs.4.17	1Kgs.4.18	the Septuagint names Solomon's last three officers (1 Kings 4:17-19) in another order
+1Kgs.4.18	1Kgs.4.19	the Septuagint names Solomon's last three officers (1 Kings 4:17-19) in another order
+1Kgs.4.19	1Kgs.4.17	the Septuagint names Solomon's last three officers (1 Kings 4:17-19) in another order
+1Kgs.5.1	1Kgs.4.27	Brenton's 5:1-4 are KJV 4:27, 4:22-24
+1Kgs.5.2-4	1Kgs.4.22	Brenton's 5:1-4 are KJV 4:27, 4:22-24
+1Kgs.5.9-14	1Kgs.4.29	as the Hebrew: Brenton's 5:9-14 are KJV 4:29-34
+1Kgs.5.15-30	1Kgs.5.1	as the Hebrew: Brenton's 5:15-32 are KJV 5:1-18
+1Kgs.5.32	1Kgs.5.18	as the Hebrew: Brenton's 5:15-32 are KJV 5:1-18
+1Kgs.7	-	the Septuagint gives the temple's furnishings (KJV 7:13-51) first and Solomon's palace (KJV 7:1-12) after them, in a shorter text; not aligned verse by verse
+1Kgs.20.1-29	1Kgs.21.1	the Septuagint has Naboth's vineyard (KJV 21) as its chapter 20, and the Syrian war (KJV 20) as its chapter 21
+1Kgs.21.1-43	1Kgs.20.1	the Septuagint has Naboth's vineyard (KJV 21) as its chapter 20, and the Syrian war (KJV 20) as its chapter 21
+1Kgs.22.44-54	1Kgs.22.43	as the Hebrew: Brenton 22:43-44 = KJV 22:43 (Brenton lacks KJV 22:46-49)
+Neh.3.33-37	Neh.4.1	as the Hebrew (OSHB VerseMap, CC BY 4.0); Brenton lacks KJV 4:6
+Neh.4.1-17	Neh.4.7	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Neh.10.1	Neh.9.38	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Neh.10.2-40	Neh.10.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)

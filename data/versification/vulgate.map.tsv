@@ -28,6 +28,22 @@ Jas	=	checked against the KJV 2026-11-11 (verse counts and verse lengths)
 3John	=	checked against the KJV 2026-11-11 (verse counts and verse lengths)
 Jude	=	checked against the KJV 2026-11-11 (verse counts and verse lengths)
 Rev	=	checked against the KJV 2026-11-11 (verse counts and verse lengths)
+Lev	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Num	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Deut	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Josh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Judg	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Ruth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+1Sam	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+2Sam	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+1Kgs	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+2Kgs	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+1Chr	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+2Chr	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Ezra	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Neh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Esth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Job	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
 Gen.49.32	Gen.49.33	Vulgate 49:31 holds KJV 49:31-32
 Gen.50.23-25	Gen.50.24	Vulgate 50:22 holds KJV 50:22-23
 Exod.39	-	the Vulgate divides Exodus 39 differently (shorter account); not aligned verse by verse
@@ -41,3 +57,27 @@ Acts.7.56-59	Acts.7.57	Vulgate 7:55 holds KJV 7:55-56
 Acts.14.7-27	Acts.14.8	Vulgate 14:6 holds KJV 14:6-7
 2Cor.13.13	2Cor.13.14	Vulgate 13:12 holds KJV 13:12-13
 Rev.12.18	Rev.13.1	Vulgate 12:18 (Et stetit supra arenam maris) opens KJV 13:1
+Num.13.1	Num.12.16	Vulgate 13:1 (Profectusque est populus de Haseroth) is KJV 12:16
+Num.13.2-34	Num.13.1	Vulgate 13:1 is KJV 12:16
+Num.20.29	Num.20.28	Vulgate 20:28-29 = KJV 20:28
+Num.20.30	Num.20.29	Vulgate 20:28-29 = KJV 20:28
+Num.30.1	Num.29.40	as the Hebrew: Vulgate 30:1 is KJV 29:40
+Num.30.2-17	Num.30.1	as the Hebrew: Vulgate 30:1 is KJV 29:40
+Josh.4.24-25	Josh.4.23	Vulgate 4:23-24 = KJV 4:23
+Josh.5.15-16	Josh.5.14	Vulgate 5:14-15 = KJV 5:14
+Josh.21.37	Josh.21.38	Vulgate 21:36 holds KJV 21:36-37, 21:37 holds KJV 21:38-39
+Josh.21.38-43	Josh.21.40	Vulgate 21:36 holds KJV 21:36-37, 21:37 holds KJV 21:38-39
+Judg.5.32	Judg.5.31	Vulgate 5:31-32 = KJV 5:31
+1Sam.20.43	1Sam.20.42	Vulgate 20:42-43 = KJV 20:42
+1Sam.24.1	1Sam.23.29	as the Hebrew: Vulgate 24:1 is KJV 23:29
+1Sam.24.2-23	1Sam.24.1	as the Hebrew: Vulgate 24:1 is KJV 23:29
+1Kgs.22.44-54	1Kgs.22.43	as the Hebrew: Vulgate 22:43-44 = KJV 22:43
+Neh.3.31	Neh.3.32	Vulgate 3:30 holds KJV 3:30-31
+Neh.12.34-46	Neh.12.35	Vulgate 12:33 holds KJV 12:33-34
+Esth.10.4-13	-	the Vulgate sets the Greek additions apart (10:4-16:24), where Castellio has them inside the verses they follow; not aligned
+Job.16.5-23	Job.16.4	Vulgate 16:4-5 = KJV 16:4
+Job.39.31-35	Job.40.1	the Vulgate's 39:31-35 are KJV 40:1-5
+Job.40.1-19	Job.40.6	the Vulgate's 39:31-35 are KJV 40:1-5
+Job.40.20-28	Job.41.1	the Vulgate's 40:20-28 are KJV 41:1-9
+Job.41.1-25	Job.41.10	the Vulgate's 40:20-28 are KJV 41:1-9
+Esth.11-16	-	the Vulgate sets the Greek additions apart (10:4-16:24), where Castellio has them inside the verses they follow; not aligned
