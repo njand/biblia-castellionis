@@ -2,6 +2,13 @@
 
 ## Now
 
+- **Proverbs' printed text approved for now** (2026-12-02, your "Yes, approve"; begun 2026-12-01 on "Another
+  workstation is currently working on Psalms. Start work on the next book."): `text/orig/PRO.usfm`, titled
+  *SOLOMONIS PROVERBIA* as the page prints it (`data/review/prov1-31-transcription.md`). 1738's leaves 718–741 read
+  line by line by eight readers (no Wikisource or 1726; 324 lines the OCR lost restored, 206 footnotes); 56
+  versification edits onto the KJV's 915 verses, Castellio's sixteen Greek additions each inside the KJV verse it
+  follows (your Esther rule); paragraphs at the four headings. Next: phase 2 (`propose` and the notes) on
+  `text/draft/PRO.usfm`. Nothing committed.
 - **The Vulgate and Septuagint beside Leviticus–Job** (2026-12-01, "Yes, check them"): until now both maps in
   `data/versification/` checked only Genesis–Exodus (and the NT for the Vulgate), so the site left them out of every
   later book. Checked by verse counts, then the differing chapters read beside the KJV, then every verse's length
