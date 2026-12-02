@@ -17,9 +17,21 @@ FIXES: dict[int, tuple[str, str]] = {
     # 4:27 (720 col. 1 line 97): a comma, its tail dropping below the line as *flecte,*'s in the row above, unlike the
     # round point of *G.* beside it (4×; Claude 2026-12-01)
     259: ("des tuos a maleficio. #28 G. L. Dex-", "des tuos a maleficio, #28 G. L. Dex-"),
+    # 2:7 (719 col. 0 line 36): *reſeruat*, a long s with no crossbar to the right (6×), as 1573 prints it (canvas 426);
+    # found by Claude's phase-2 sweep of the read lines' f-words with u/v folded (2026-12-02)
+    94: ("probis profectum referuat, prote-", "probis profectum reseruat, prote-"),
+    601: ("#1 FIlius sapiens patrem exhila-", "FIlius sapiens patrem exhila-"),   # 10:1: its #1 moves to the heading (INSERT)
 }
 # the same for rows a reader added: (leaf, column, line) -> (reader's text, text as corrected)
 ADDED: dict[tuple[str, str, str], tuple[str, str]] = {}
+# rows Claude inserts before a reader's row: row -> (leaf, column, line, text)
+INSERT: dict[int, tuple[str, str, str, str]] = {
+    # 10:1 (724 col. 1 line 67): *Solomonis sententiæ.*, set in italic under *CAPVT X.* where 1738's summaries stand, so
+    # reader 03 took it for one and left it out; it is Castellio's 10:1a (Hebrew מִשְׁלֵי שְׁלֹמֹה, KJV "The proverbs
+    # of Solomon"), printed in the text of 1554 (which has no chapter summaries) and 1573 (found by notes reader A;
+    # seen by Claude at 2.5×, 2026-12-02). The margin's 1 stands beside *FIlius*: the verse begins at the heading
+    601: ("724", "1", "67", "#1 Solomonis sententiæ."),
+}
 
 out, corr, seen, problems = [], [], set(), []
 last = 1
@@ -37,6 +49,10 @@ for k in range(1, 9):
             problems.append(f"{p.name}:{i}: {len(f)} fields: {line[:60]}")
             continue
         row, leaf, col, ln, text = f
+        if row != "+" and int(row) in INSERT:
+            extra = INSERT.pop(int(row))
+            out.append(extra)
+            corr.append((f"{last}+", "", extra[3]))
         if row != "+" and int(row) in FIXES:
             was, now = FIXES.pop(int(row))
             if text != was:
@@ -63,8 +79,8 @@ for k in range(1, 9):
                 problems.append(f"{p.name}: row {n} place {v[:3]} -> {(leaf, col, ln)}")
             if v[3] != text:
                 corr.append((str(n), v[3], text))
-if FIXES or ADDED:
-    problems.append(f"fixes not used: {sorted(FIXES)} {sorted(ADDED)}")
+if FIXES or ADDED or INSERT:
+    problems.append(f"fixes not used: {sorted(FIXES)} {sorted(ADDED)} {sorted(INSERT)}")
 removed = sorted(set(vrows) - seen)
 for n in removed:
     corr.append((f"{n}-", vrows[n][3], ""))

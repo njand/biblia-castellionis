@@ -2,6 +2,14 @@
 
 ## Now
 
+- **Proverbs 1–31 settled for now, with 17 notes** (2026-12-02, your "Accept all, settle"; phase 2 begun the same day):
+  `text/PRO.usfm`, titled *Solomōnis Prōverbia*; `data/review/prov1-31-edition.md`. Verse on the BSB's lines;
+  Castellio's sixteen Greek additions inside their verses, fifteen noted (*Castelliō ex Græcō addit*), and notes at
+  14:33, 14:34; 9:18 *in*, 25:7 *tuīs*, 3:20 *æthra* from 1554/1573; the printed text corrected at 2:7, 10:1 (its
+  heading *Solomonis sententiæ.*, lost in phase 1) and 22:12; settled slips fixed in Esther 1:19, 8:8, Job 24:2, Num
+  10:32 (`settled-fixes-prov.md`); spelling rules added (`orthography.tsv`, *Proverbs (Claude, 2026-12-02)*), two of
+  Claude's Esther rules rejected. The site offers no Vulgate or Septuagint beside Proverbs yet (their maps unchecked
+  for it; a side session is checking them). Committed.
 - **Proverbs' printed text approved for now** (2026-12-02, your "Yes, approve"; begun 2026-12-01 on "Another
   workstation is currently working on Psalms. Start work on the next book."): `text/orig/PRO.usfm`, titled
   *SOLOMONIS PROVERBIA* as the page prints it (`data/review/prov1-31-transcription.md`). 1738's leaves 718–741 read
