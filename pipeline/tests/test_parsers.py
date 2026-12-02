@@ -103,6 +103,14 @@ class Usfm(unittest.TestCase):
         self.assertEqual(rows[1][:4], (1, 2, "But his delight is in the law.", "q1"))
         self.assertEqual(rows[2][:4], (2, 1, "Why do the nations rage?", "p"))
 
+    def test_book_parts(self):
+        rows = [(10, 44, "a", "", "a"), (11, 1, "b", "", "b"), (23, 31, "c", "", "c")]
+        self.assertEqual(parallel.book_parts("lxx", "EZR", rows),
+                         [("Ezra", rows[:1]), ("Neh", [(1, 1, "b", "", "b"), (13, 31, "c", "", "c")])])
+        self.assertEqual(parallel.book_parts("vulgate", "EZR", rows), [("Ezra", rows)])
+        self.assertEqual(parallel.book_parts("lxx", "ESG", rows), [("Esth", rows)])
+        self.assertEqual(parallel.book_parts("kjv", "ESG", rows), [])
+
 
 if __name__ == "__main__":
     unittest.main()

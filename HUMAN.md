@@ -2,6 +2,19 @@
 
 ## Now
 
+- **The Vulgate and Septuagint beside Leviticus–Job** (2026-12-01, "Yes, check them"): until now both maps in
+  `data/versification/` checked only Genesis–Exodus (and the NT for the Vulgate), so the site left them out of every
+  later book. Checked by verse counts, then the differing chapters read beside the KJV, then every verse's length
+  against the KJV's (runs of outliers read). **Vulgate**: all 16 books; 23 shift rows (Num 12–13, 20, 29–30; Josh 4–5,
+  21; Judg 5; 1 Sam 20, 23–24; 1 Kgs 22; Neh 3, 12; Job 16, 39–41), Esther's Greek additions (Vulgate 10:4–16:24) not
+  aligned. **Septuagint** (Brenton): 14 books, the Hebrew's shifts where Brenton follows them, Numbers 26's tribes
+  reordered to the KJV's places, 1 Kings 4:17–19, 5 and the swapped chapters 20/21 mapped, **1 Kings 7 not aligned**
+  (another order, shorter text). Brenton's lettered additions (1 Kgs 2:35a–o, 12:24a–z, Josh 9:2a–f = KJV 8:30–35,
+  etc.) show inside the verse they follow, since the parser drops the letters. **Then** ("Yes, do it"):
+  `parallel.fetch` now files Brenton's 2 Esdras 11–23 as Nehemiah 1–13 and his Greek Esther (`ESG`) as Esther
+  (`book_parts`, with a test); `fetch parallel lxx` rerun. Nehemiah takes the Hebrew's shifts (3:33–37 → 4:1, 4 → 4:7,
+  10 → 9:38/10:1; Brenton lacks KJV 4:6); Esther numbers as the KJV, its additions as lettered verses inside the
+  verses they follow, as in Castellio. So the Septuagint is beside all 16 books. Committed.
 - **The printed texts' titles as printed** (2026-11-28, your "Yes, add them" and "Yes, approve and push";
   `data/review/orig-titles.md`): all 43 read on the page (1573, 1738) and set in `text/orig/` (`\mt` lines only); the
   site's "As printed" view shows them as its heading, the edition's name in the line above the text. Committed.

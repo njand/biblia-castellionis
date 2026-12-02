@@ -114,13 +114,32 @@ def fetch(text: Text, refresh=False):
     count = 0
     for usfm_file in sorted(unpacked.rglob("*.usfm")) + sorted(unpacked.rglob("*.SFM")):
         code, rows = parse_usfm(usfm_file.read_text(encoding="utf-8-sig"))
-        book = books.BY_USFM.get(code)
-        if not book or not rows:
-            continue
-        tsv.write(folder / f"{book.osis}.tsv", [(tsv.verse_id(book.osis, c, v), t, m, layout)
-                                               for c, v, t, m, layout in rows], header=("id", "text", "marks", "layout"))
-        count += 1
+        for osis, part in book_parts(text.key, code, rows):
+            tsv.write(folder / f"{osis}.tsv", [(tsv.verse_id(osis, c, v), t, m, layout) for c, v, t, m, layout in part],
+                      header=("id", "text", "marks", "layout"))
+            count += 1
     return count
+
+
+# Books a text files under another code: Brenton's Greek Esther (ESG, its additions as lettered verses inside
+# chapters 1-10, where Castellio has them too) stands for Esther.
+OTHER_CODES = {("lxx", "ESG"): "Esth"}
+# Books a text joins: Brenton's 2 Esdras (EZR) is Ezra 1-10 and, from chapter 11, Nehemiah 1-13.
+JOINED = {("lxx", "EZR"): (11, "Neh")}
+
+
+def book_parts(key, code, rows):
+    """[(osis, rows)] for one parsed USFM file of the text `key`: one book, or two where JOINED splits it; [] when
+    the code names no book of this edition."""
+    osis = OTHER_CODES.get((key, code)) or (books.BY_USFM[code].osis if code in books.BY_USFM else None)
+    if not osis or not rows:
+        return []
+    if (key, code) not in JOINED:
+        return [(osis, rows)]
+    first, second = JOINED[(key, code)]
+    parts = [(osis, [row for row in rows if row[0] < first]),
+             (second, [(c - first + 1,) + tuple(row[1:]) for row in rows if (c := row[0]) >= first])]
+    return [(name, part) for name, part in parts if part]
 
 
 def write_kjv_versification():
