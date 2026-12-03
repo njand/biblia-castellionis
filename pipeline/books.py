@@ -53,7 +53,7 @@ BOOKS = [
     _ot("Neh", "NEH", "nehemias", None),
     _ot("Esth", "EST", "estera", "Estera"),
     _ot("Job", "JOB", "jobus", "Jobus"),
-    _ot("Ps", "PSA", "psalterium", "Psalterium"),
+    _ot("Ps", "PSA", "psalterium", "Psalterium", web="psalmi"),   # the edition calls the book Psalmī
     _ot("Prov", "PRO", "proverbia", None),
     _ot("Eccl", "ECC", "ecclesiastes", "Ecclesiastes"),
     _ot("Song", "SNG", "canticum canticorum", "Canticum canticorum"),

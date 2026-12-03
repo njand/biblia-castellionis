@@ -1,6 +1,6 @@
 """The website (build/site/): static HTML for GitHub Pages, replacing the 2019 WordPress site.
 
-  index.html                    the books and their chapters
+  index.html                    the books, by testament (the front matter and downloads beside them)
   <slug>/index.html             one book's chapters
   <slug>/<n>.html               a chapter: verse anchors (matthaeus/14.html#3; Pages also serves matthaeus/14#3),
                                 a choice under the title between the edited text and Castellio's text as printed
@@ -284,6 +284,12 @@ i, em, .qt, .chapter p.argumentum, .chapter p.cls, .chapter p.d, sup.fn, aside.f
 .chapters { display: flex; flex-wrap: wrap; gap: .35rem; padding: 0; list-style: none; }
 .chapters a { display: inline-block; min-width: 2.4em; text-align: center; padding: .2em .3em;
   border: 1px solid var(--rule); border-radius: 4px; text-decoration: none; }
+p.front { text-align: center; font-variant: small-caps; letter-spacing: .04em; margin: 1.5rem 0; }
+p.front a { text-decoration: none; }
+.libri h2 { text-align: center; border-top: 1px solid var(--rule); padding-top: 1.2rem; }
+.libri ul { list-style: none; padding: 0; margin: 0; columns: 3 10rem; column-gap: 1.5rem; }
+.libri li { padding: .15em 0; break-inside: avoid; }
+.libri a { text-decoration: none; }
 .pager { display: flex; justify-content: space-between; margin-top: 2.5rem; font-size: .9rem; }
 .pager a { text-decoration: none; }
 #verse-bar { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 3; display: flex;
@@ -1038,16 +1044,22 @@ def write(selected, folder, title, version, references=tuple(BY_REF), sources=No
             page(f"{book.short} · Biblia Sacra (Castellio)", body, "../", f" › {esc(book.short)}",
                  data={"slug": book.slug}),
             encoding="utf-8", newline="\n")
-    sections = "\n".join(f'<h2><a href="{book.slug}/index.html">{esc(book.long)}</a></h2>\n'
-                         f'{chapter_grid(book, book.slug + "/")}' for book in selected)
+    # The home page lists the books only, by testament (2026-12-03: the chapter grids of every book made it ~1,000
+    # links long); a book's own page has its chapters, and a book of one chapter links straight to it
+    def book_link(book):
+        href = f"{book.slug}/1.html" if len(book.chapters) == 1 else f"{book.slug}/index.html"
+        return f'<li><a href="{href}" title="{esc(book.long)}">{esc(book.short)}</a></li>'
+    sections = "\n".join(
+        f'<section class="libri"><h2>{name}</h2>\n<ul>{"".join(book_link(b) for b in group_books)}</ul></section>'
+        for name, testament in (("Vetus Fœdus", "vetus"), ("Novum Fœdus", "novum"))
+        if (group_books := [b for b in selected if b.info.testament == testament]))
     edition = f"<br/><small>{esc(version)}</small>" if version else ""
-    # The front matter listed first, as a book is: its name, then its sections as the chapter grid's buttons
     blocks = frontmatter.load(selected)
     group = esc(frontmatter.GROUP)
-    front = f'<h2><a href="praefatio.html">{group}</a></h2>\n{frontmatter.contents_html(blocks, "praefatio.html")}\n'
+    front = f'<p class="front"><a href="praefatio.html">{group}</a></p>\n'
     home = (f"<h1>Biblia Sacra<small>ex Sēbastiānī Castelliōnis interpretātiōne</small></h1>\n"
             f'<p style="text-align:center">{esc(title)}{edition}</p>\n'
-            f'{downloads_html(files, parts)}{front}{sections}')
+            f'{front}{sections}\n{downloads_html(files, parts)}')
     (folder / "index.html").write_text(page("Biblia Sacra ex Sebastiani Castellionis interpretatione", home, ""),
                                        encoding="utf-8", newline="\n")
     (folder / "search.html").write_text(page("Quærere · Biblia Sacra (Castellio)", SEARCH, "", " › Quærere"),
