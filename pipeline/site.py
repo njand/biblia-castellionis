@@ -287,9 +287,9 @@ i, em, .qt, .chapter p.argumentum, .chapter p.cls, .chapter p.d, sup.fn, aside.f
 p.front { text-align: center; font-variant: small-caps; letter-spacing: .04em; margin: 1.5rem 0; }
 p.front a { text-decoration: none; }
 .libri h2 { text-align: center; border-top: 1px solid var(--rule); padding-top: 1.2rem; }
-.libri ul { list-style: none; padding: 0; margin: 0; columns: 3 10rem; column-gap: 1.5rem; }
+.libri ul { list-style: none; padding: 0; margin: 0; columns: 3 9em; column-gap: 1.1em; }
 .libri li { padding: .15em 0; break-inside: avoid; }
-.libri a { text-decoration: none; }
+.libri a { text-decoration: none; white-space: nowrap; }   /* "Ad Thessalonīcēnsēs II" never breaks after "Ad" */
 .pager { display: flex; justify-content: space-between; margin-top: 2.5rem; font-size: .9rem; }
 .pager a { text-decoration: none; }
 #verse-bar { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 3; display: flex;
