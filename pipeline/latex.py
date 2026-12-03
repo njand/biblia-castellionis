@@ -349,6 +349,12 @@ def to_latex(usfm):
     body = [(m, c) for m, c in parsed if m not in HEADER]
     poem, start, stanza, verse = False, True, False, 0
     closed_at = None      # where the last \emph{…} closed, while only line breaks and verse numbers follow it
+    caput_at, head = None, ""   # where the chapter's \Caput stands in out, and its head (a title, a speaker)
+
+    def caput(verse_first=False):
+        """The chapter's \\Caput: its head in [ ], set between the blank line and the numeral, and * when the chapter
+        opens in verse, whose first line then sets the numeral (\\NumerusCapitis; preamble.tex)."""
+        return f"\n\n\\Caput{'*' if verse_first else ''}{f'[{head}]' if head else ''}\n"
 
     def close_poem():
         nonlocal poem
@@ -359,11 +365,13 @@ def to_latex(usfm):
     for index, (marker, content) in enumerate(body):
         if marker == "c":
             close_poem()
-            out.append("\n\n\\Caput\n")
+            head = ""
+            out.append(caput())
+            caput_at = len(out) - 1
             verse, start = 0, True
             continue
         if marker in TITLES:                     # printed above the chapter's drop cap
-            if out[-1] != "\n\n\\Caput\n":
+            if caput_at != len(out) - 1 or head:
                 raise LatexError(f"\\{marker} must follow \\c directly")
             pieces = []                          # its text, and its footnotes (a psalm title's, 2026-12-03)
             for kind, value in _inline(content):
@@ -373,7 +381,8 @@ def to_latex(usfm):
                                   f"{note_to_latex(note)}}}")
                 elif kind == "text":
                     pieces.append(unicode_to_latex(value))
-            out[-1] = f"\n\n\\{TITLES[marker]}{{{''.join(pieces).strip()}}}\n\\Caput\n"
+            head = f"\\{TITLES[marker]}{{{''.join(pieces).strip()}}}"
+            out[-1] = caput()
             continue
         if marker == "ms":                       # a part's heading (the Psalms' LIBER II. …), before its chapter
             close_poem()
@@ -383,8 +392,9 @@ def to_latex(usfm):
         if marker == "sp":                       # a speaker's label (the Song, Castellio's of 1554): its own line
             close_poem()
             text = unicode_to_latex(re.sub(r"\\\+?[a-z]+\d*\*?\s?", "", content))
-            if out[-1].endswith("\\Caput\n"):     # at a chapter's start: above the drop cap, as a psalm title
-                out[-1] = f"\n\n\\Loquens{{{text}}}\n\\Caput\n"
+            if caput_at == len(out) - 1 and not head:   # at a chapter's start: its head, as a psalm title
+                head = f"\\Loquens{{{text}}}"
+                out[-1] = caput()
             else:
                 out.append(f"\n\n\\Loquens{{{text}}}\n")
                 start = True                     # the poem or paragraph after it opens without a blank line
@@ -412,8 +422,11 @@ def to_latex(usfm):
                 if not later.startswith("q"):
                     break
                 levels.append(str(int(later[1:]) - 1))
+            opens = caput_at == len(out) - 1     # the chapter opens in verse: the numeral goes in its first line
+            if opens:
+                out[-1] = caput(verse_first=True)
             out.append(("" if start else "\n\n") + f"\\indentpattern{{{''.join(levels)}}}\n"
-                       "\\begin{verse}\n\\begin{patverse*}\n")
+                       "\\begin{verse}\n\\begin{patverse*}\n" + ("\\NumerusCapitis\n" if opens else ""))
             poem = True
         elif not stanza:
             out.append("\\\\\n")

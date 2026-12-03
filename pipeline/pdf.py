@@ -65,10 +65,11 @@ ADDITIONS = r"""
 \AtBeginDocument{\lefthyphenmin=3 \righthyphenmin=3 \hyphenpenalty=2000 \exhyphenpenalty=2000
   \doublehyphendemerits=300000 }
 \urlstyle{same}                     % web addresses in the text face, not typewriter type
-\newcommand{\Argumentum}[1]{\par\medskip{\small\itshape #1\par}\smallskip}
-\newcommand{\Titulus}[1]{\par{\itshape #1\par}\smallskip}
-\newcommand{\Pars}[1]{\par\bigskip{\centering\scshape #1\par}\medskip}
-\newcommand{\Loquens}[1]{\par\smallskip{\noindent\small\scshape #1\par}\nobreak}
+% A chapter's heads, set by \Caput[…] between its blank line and its numeral (preamble.tex), which spaces them
+\newcommand{\Argumentum}[1]{{\small\itshape #1\par}}
+\newcommand{\Titulus}[1]{{\itshape #1\par}}
+\newcommand{\Pars}[1]{\par\bigskip{\centering\scshape #1\par}\nobreak\medskip\global\PostPartemtrue}
+\newcommand{\Loquens}[1]{\ifInCapite\else\par\smallskip\fi{\noindent\small\scshape #1\par}\ifInCapite\else\nobreak\fi}
 \newcommand{\Subscriptio}[1]{\par\medskip{\small\itshape\noindent #1\par}}
 """
 

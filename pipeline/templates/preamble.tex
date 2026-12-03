@@ -136,17 +136,58 @@
 % are lifted in the para/after hook below, which knows the chapter's own paragraph: a one-time hook here had been
 % taken by the paragraph the output routine sets when the first paragraph filled a column, and lifted them only
 % inside the output routine, so they held for the rest of such a chapter (Deut 27; 2026-12-02).
-\newcommand{\Caput}{%
+% A chapter's head (2026-12-03), \Caput[\Titulus{…}]: a psalm title, a speaker's label, a summary, set between the
+% blank line and the numeral, and kept with them: the head's paragraph is not broken after its first line or before
+% its last, and no column ends between it and the numeral. (It had been set before \Caput, so the blank line fell
+% between a title and its own numeral, the title ran on from the chapter before, and a column could end under it:
+% Psalm 151's notice; Nathan.) After a \Pars (the Psalms' LIBER II.) the chapter adds no blank line of its own.
+% \Caput* (2026-12-03): a chapter that opens in verse. The numeral is set by \NumerusCapitis inside the poem, in its
+% first line: set by \Caput, it had been a paragraph of its own that the poem's list ended, an empty line beside
+% the numeral's top half, so that the numeral stood a line above the poem (Nathan). The poem's first line opens no
+% column either (memoir's \@beginparpenalty, lifted for that poem in the verse hook below).
+\makeatletter
+\newif\ifInCapite                 % a chapter's head is being set (\Loquens, pdf.py, sets itself accordingly)
+\newif\ifPostPartem               % a \Pars has just been set (\Pars, pdf.py)
+\newif\ifCaput@carmen             % the next poem opens the chapter
+\NewDocumentCommand{\Caput}{s o}{%
     \stepcounter{caputcount}%
     \par
-    \ifnum\value{caputcount}>1
+    \ifPostPartem \global\PostPartemfalse
+    \else\ifnum\value{caputcount}>1
         \vskip 0pt plus 2\baselineskip \penalty0 \vskip 0pt plus -2\baselineskip
-        \vspace{\baselineskip}\fi
+        \vspace{\baselineskip}\fi\fi
+    \IfValueT{#2}{{\InCapitetrue \clubpenalties 1 10000 \widowpenalties 1 10000 #2\par}%
+        \nobreak\vskip\dimexpr\smallskipamount\relax \global\Caput@caputtrue}%
+    \IfBooleanTF{#1}{\global\Caput@carmentrue}{\NumerusCapitis}%
+}
+% The space between a head and its numeral does not stretch (a \dimexpr drops a skip's stretch; the numeral's
+% paragraph's \parskip likewise): a poem's lines and stanzas are set rigidly, so a full column that had to reach the
+% page's foot gave that gap all its slack, two lines' worth (Psalms 149, 150; 2026-12-03). It goes above the head.
+\newif\ifCaput@caput
+\newskip\Caput@parskip
+% The numeral, and the first paragraph's protection against a column break. In a poem (a list) the numeral stands
+% at the column's edge, as in prose, not at the poem's margin: lettrine's `ante' takes back \@totalleftmargin, which
+% lettrine adds to the line's indent, and the list's \itemindent (-\vindent), which the item adds to its first line.
+% The line then starts at its own margin (\vleftmargin, where the poem's other lines start: 22.5pt in from the
+% column's edge), or just clear of the numeral if that is further right, as the lines beside it after it do (the
+% para/begin hook below): a kern, since lettrine's gap is fixed before the numeral is measured.
+\newcommand{\NumerusCapitis}{%
     \clubpenalties 3 10000 10000 0 % (the last applies to every later line: \clubpenalty there, once 10000, had made
                                    % the whole paragraph unbreakable; Deut 5, 2026-12-02)
     \CaputAperi
-    \lettrine[findent=.4em,nindent=0pt]{\thecaputcount}{}%
+    \Caput@parskip=\parskip
+    \ifCaput@caput \global\Caput@caputfalse \parskip=\dimexpr\parskip\relax \fi
+    \ifnum\@listdepth>\z@
+        \lettrine[findent=.4em,nindent=0pt,ante=\hspace*{-\dimexpr\@totalleftmargin+\itemindent\relax}]%
+            {\thecaputcount}{}%
+        \Caput@shift=\dimexpr\@totalleftmargin+\itemindent-\LettrineWidth-.4em\relax
+        \ifdim\Caput@shift>\z@ \kern\Caput@shift \fi
+    \else
+        \lettrine[findent=.4em,nindent=0pt]{\thecaputcount}{}%
+    \fi
+    \parskip=\Caput@parskip      % (the paragraph has begun: lettrine's \noindent)
 }
+\makeatother
 % A first paragraph shorter than the numeral (Job 16:1 "At Jōbus contrā," and the poem after it; Nathan,
 % 2026-12-02): lettrine's indent is that paragraph's \parshape, so the next paragraph began at the margin, under the
 % numeral, and its verse number ran into it. Now the next paragraph's lines beside the numeral start clear of it,
@@ -170,7 +211,9 @@
 \newcommand{\CaputAperi}{\global\Caput@aperttrue \global\Caput@mensumfalse \global\Caput@restant\z@}
 \AddToHook{para/end}{%
     \ifCaput@apert\ifnum\parshape>\@ne
-        \global\Caput@indent=\dimexpr\parshapeindent\tw@-\@totalleftmargin\relax
+        % from the column's edge: in a poem (\NumerusCapitis) lettrine's second line hangs a \vindent
+        % (-\parindent) further in than where a line beside the numeral starts
+        \global\Caput@indent=\dimexpr\parshapeindent\tw@\ifnum\@listdepth>\z@+\parindent\fi\relax
         \global\Caput@hsize=\hsize \xdef\Caput@gradus{\the\currentgrouplevel}%
         \global\Caput@mensumtrue
     \fi\fi}
@@ -351,6 +394,7 @@
 \AtBeginEnvironment{verse}{%
   \def\@listi{\leftmargin\leftmargini \topsep\z@ \partopsep\z@ \parsep\z@ \itemsep\z@}%
   \let\@listI\@listi
+  \ifCaput@carmen \global\Caput@carmenfalse \@beginparpenalty\@M \fi   % a poem that opens its chapter (\Caput*)
   \hyphenpenalty=10000 \exhyphenpenalty=10000
   \@rightskip=0pt plus 3em\relax}        % (\list sets \rightskip from it) a long line turns over ragged
 \makeatother
