@@ -123,8 +123,9 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
             out.append(f'<p class="sp">{esc(filt(block.content[0][1]))}</p>')
             continue
         parts = ['<i class="qt">'] if italic else []
-        if first:
-            parts.append(f'<span class="c" id="{chapter_id}">{chapter.number}</span>')
+        if first:                               # in a poem, before its first line, clear of the line's -1em indent
+            numeral = f'<span class="c" id="{chapter_id}">{chapter.number}</span>'
+            (poem if block.kind.startswith("q") else parts).append(numeral)
         for kind, value in block.content:
             if kind == "v":
                 if value == 1 and verse_link:   # on screen the drop cap is hidden, so verse 1 is numbered (and selectable)
@@ -269,6 +270,7 @@ aside.fn a { font-style: italic; text-decoration: none; color: inherit; }
 .chapter .q3 { padding-left: 5em; }
 .chapter .b { height: .6em; }
 .c { float: left; font-size: 3.3em; line-height: .9; margin: .04em .14em 0 0; color: var(--accent); text-indent: 0; }
+.chapter .poem > .c { margin-right: .443em; }   /* a poem's numeral (printed): as epub.py */
 @media screen { .chapter .c { display: none; } }      /* the "Caput" heading names the chapter on screen */
 .v { font-size: .62em; vertical-align: super; line-height: 0; color: var(--muted); text-decoration: none;
   padding: .2em .15em .2em .2em; cursor: pointer; }

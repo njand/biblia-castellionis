@@ -33,6 +33,11 @@ div.q2 { margin-left: 3.5em; }
 div.q3 { margin-left: 5em; }
 div.b { height: .6em; }
 span.c { float: left; font-size: 3em; line-height: .9; margin: .05em .12em 0 0; }
+/* A chapter that opens in verse: the numeral stands before the poem's first line, at the column's edge as in prose,
+   and each line beside it starts .12em clear of it, the lines' -1em first-line indent made up in the numeral's margin
+   (in em of the numeral, a third of the text's). It had stood inside the first line, whose indent pulled that line
+   and the next into it (Psalm 148). */
+div.poem > span.c { margin-right: .4533em; }
 div.chapter { clear: both; margin-top: .8em; }
 sup.v { font-size: .6em; line-height: 0; vertical-align: super; }
 i.qt { font-style: italic; }
