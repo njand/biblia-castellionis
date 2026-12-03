@@ -2,6 +2,60 @@
 
 ## Now
 
+- **Song of Songs' printed text approved for now** (2026-12-03, your "Yes, approve"): `text/orig/SNG.usfm`, titled
+  *CANTICVM CANTICORVM.* as the page prints it (`data/review/song1-8-transcription.md`). Next: phase 2 (`propose` and
+  the notes search; the draft's `vj` spellings first, see the summary's last section). How phase 1 went, begun on
+  your "start work on the next book": 1738 leaves **751–755**
+  (751 col. 1 to 755; Wisdom begins on 756). Voted with `pipeline lines Song 1-8 --leaves 751-755`: 394 lines; 1,537
+  words from the OCR, 64 from 1750, 30 from Wikisource, 185 unknown; 31 doubts. The vote found `\c` rows for 1, 4–8
+  only: **chapters 2 and 3 to be placed on the page**. Three readers began on the sheets in the last minutes before the
+  quota reset (sheets 1–10, 11–19, 20–28), saving after each sheet to `data/witnesses/read-1738/partial/Song-r1…r3.tsv`
+  (`row leaf column line text`, row = the voted file's line) with notes beside them. Not yet merged into
+  `Song1-8.tsv`; check which sheets each finished, read the rest, then merge.
+  - Reader 1 finished (sheets 1–10, rows 2–142, 1738's 1:1–3:11). For the merge: add `\c 2` (its CAPVT II. heading is
+    above 752 col. 0 l. 45, not in the vote) and `\c 3` (row 102); a printed line lost after row 101 (*ba-/thr…*, 2:17,
+    752 col. 0 l. 93) to read on the page; footnotes p–r (rows 26–28) cut off at the right, their ends rebuilt from the
+    vote, to check on the full page; 2:10's margin number stands beside a parenthesis, #10 put at *et surge* (row 78).
+    1738 numbers chapter 1 to 18 (*Ego flos saronius* = KJV 2:1), so chapter 2 runs one ahead: for `versify`.
+  - Reader 2 finished (sheets 11–19, rows 144–271, chapters 4:1–6:2). For the merge: chapter 4's margin numbers
+    (753 col. 0) are cut off at the crops' left edge, the vote's #1–#10 kept, marks seen at rows 149, 156, 160, 162, 165,
+    167, 172, 175, 184, 187, 189, 194, 196: read the digits on the leaf image; chapter 5's summary has lost its first
+    line(s) (ending *…Ec-*; not text, but #1 moved to *VEnio*, row 206); 1738's chapter 5 numbering differs from the
+    KJV (*Aperi mihi* its 3): for `versify`; a raised mark in row 247 (*quæ lacte*), probably footnote a)'s, left out.
+  - Reader 3 finished (sheets 20–28, rows 272–395 plus 11 added, 6:2–8:14). For the merge: 754 col. 0 ll. 64–65 and
+    73–81 (6:5, 6:8–10a) were run into col. 1's rows by the OCR; added as 276a–b and 283a–i, but only their line ends
+    were in the crops, the rest from the OCR: **read on the leaf image**; row 362 *riferis.* (the book's last line)
+    goes after 394; row 395 *vt* ends footnote 363; footnote 331's continuation not found; row 341, an italic line
+    between `\c 8` and the drop capital, to check (summary's end?); 8:2–6's margin numbers hidden in the gutter, placed by
+    sense; footnote marks seen at rows 291, 322, 342, 374, 389, left out of the text. 1738 numbers chapter 6 to 14 and
+    chapter 7 to 11 (no number at *et tuum guttur*): for `versify`.
+  - **Merged, first pass** (your "Yes, go ahead"): `Song1-8.tsv` (400 rows, `\c 1`–`\c 8`) and `.corrections.tsv`
+    from the three readings by `partial/merge.py` (+ `fix.py`; the overrides are written in it), and
+    `text/draft/SNG.usfm` drafted from it (`draft --from-ocr`). Checked on the full leaves by Claude
+    (`partial/Song-claude.notes.md`): CAPVT II. at the head of 752 col. 0; 2:17's lost line *thrios.*; footnote q)
+    *meretrice, nam* (lower case); *hac* in footnote p) blotted (kept). Headings and summaries dropped, as in Eccl.
+    **Chapter 4's margin numbers are cut off by the gutter in the scan itself**: the vote's #1–#10 stand, to be placed
+    by sense and noted as a doubt. Three checks on the full leaves (`partial/Song-754c0.*`, `Song-755.notes.md`,
+    `Song-753.notes.md`), folded into `fix.py` and the draft rebuilt: 6:5 and 6:8–10's lost lines confirmed word for
+    word; footnote **t) … u)** on 754 l. 83 (Claude at 2.5×; the 755 check read v) w), so a doubt; x) y) z) follow), its
+    end *tor, et amicæ voces imitatur.* moved after it; 7:13 *punicæ.* a full stop (rechecked at 3× on your 5:16 call: the tail is the line's spotting, *Illic* follows); 8:14 *odo-/riferos.*;
+    8's summary line dropped; 5:16 *legans.* a full stop with a smudge under it, as the capital *Is* after it shows
+    (your call, 2026-12-03; the 753 check and Claude had read a comma). Kept against a checker: footnote y) *læderet.* (final *t* at 2.5×). Footnote marks seen
+    in the text (5:12 a) at *quæ lacte*; t, u, x, y, z) are not written in the read lines, as in Ruth. 8:2–6's margin
+    numbers are in the gutter too: placed by sense. **Verse counts of the draft against the KJV** (draft/KJV):
+    1 18/17 (1738's 1:18 *Ego flos saronius* = KJV 2:1), 2 17/17 (but runs one ahead, so one more verse boundary
+    differs), 3 11/11, **4 10/16** (the vote's #1–#10 kept where the gutter hides the margin: place 4:1–16 from the
+    KJV by sense, at the marks reader 2 and Claude saw), 5 17/16, 6 14/13 (3–7 one behind: *Auerte* + *Tuus capillus*
+    = KJV 6:5), 7 11/13 (no number at *et tuum guttur*, KJV 7:9; from 9 one behind), 8 14/14. These go in
+    `data/versification/Song.draft.edits.tsv` (format as `Eccl1-12.draft.edits.tsv`). **Done since**: footnote marks
+    q) and r) taken out of 1:7 and 1:14 (`fix.py`); **19 versification edits** (2 opens, 8 merges, 9 splits;
+    `data/versification/Song1-8.draft.edits.tsv`, renamed from `Song.draft.edits.tsv` after `versify --draft --apply`
+    so `orig --read-lines` finds it, as Eccl's): checks passed (same words, KJV verse counts); chapter 4's six splits
+    placed by sense at the marks seen in the gutter. `text/draft/SNG.usfm` and `text/orig/draft/SNG.usfm` (with
+    `data/orig/Song.pages.tsv`) built on the KJV's numbering; 2:2's paragraph set and 2:3's taken away (`data/decisions/Song.orig.tsv`, seen).
+    **Waiting on you**: the transcription summary, `data/review/song1-8-transcription.md` (approve the printed text
+    for now; the title `\mt1 CANTICVM CANTICORVM.`).
+
 - **The Vulgate and Septuagint beside Ecclesiastes** (2026-12-03, side session): both maps in `data/versification/`
   now check Ecclesiastes, so `pipeline build Eccl --only site` offers both. Checked as Proverbs was: verse counts, the
   differing chapters read beside the KJV, then every verse's length against the KJV's (no unexplained runs; Vulgate

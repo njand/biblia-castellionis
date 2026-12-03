@@ -1,0 +1,25 @@
+# Song 1-8, reader r1 notes
+
+- The vote's #N are misplaced throughout; #N here follow 1738's margin numbers (1:1 = title line, 1:2 Dis-suauiare, 1:3 Ad tuorum, 1:4 Trahe, 1:5 Fusca).
+- Row 3: drop capital C written with CANTICVM.
+- Rows 26-28: footnotes (p belongs to Ecclesiastes' end; q, r to Song 1:7, 1:14). The crop cuts them off at the right: visible only "p) Totius libri conclusio. Reddenda omni", "id in hac vita non fieri, demonstratum est.", "lantur. r) Est generosum aliquod genus". The rest ("um ratio est, sed in altera vita. Nam"; "q) meretrice, Nam meretrices ve-"; "vuæ.") is reconstructed from the vote's garble, NOT seen: check on the full page (the vote has "Hem" — likely "Nam" or "Item"; "vne," likely "vuæ.").
+- Row 29: footnote mark q printed as superior q before velata ("pro q velata").
+- Column 1 margin numbers stand at the right edge of the column (row 30: 8).
+- Row 36 (doubt 751/1/69): page prints "amica" (not amice). Row 35 "adsimilo" (vote assimilo). Row 33 "hædos". Rows 43-44 "mam-/millas." (vote "ma-/millas,"). Row 44 "meus" (vote mens); footnote mark r before cypria.
+- Row 46 (doubt 751/1/79): "amica" printed. "o te" printed with a narrow space (vote "ote"). Row 47: no comma after formosam.
+- 1738's margin numbers chapter 1 to 18: "Ego flos saronius" (KJV 2:1) is 1:18 in 1738, and "Qualis rosa" is 2:1 (KJV 2:2). #N here follow the margin as instructed; versify must move them.
+- Row 53: signature "Vu 4" and catchword "CAPVT" at the foot of the column (leaf 751).
+- MISSING: no "\c 2" row and no "CAPVT II." heading line in the vote between row 53 and the argumentum (row 54, italic). The heading is not in my crops; it is presumably at the top of leaf 752 col 0 (above line 45). Add \c 2 before row 54.
+- Row 54: "lilium" (italic; vote "filium").
+- Row 56: drop capital Q written with QValis.
+- Row 58: "malus" (vote maius); margin 2. Row 67 (doubt 752/0/58): "subiicit" printed (vote subiicis).
+- Chapter 2 margin numbers (1738 = KJV + 1): 7 Ecce vox (row 72), 8 Similis (74), 9 at row 75 (En is post), 10 stands beside row 79 "(inquit ...", 11 beside row 80 (Nam ecce), 12 beside row 84 (ficus). No verse can begin inside row 79, so I put #10 before "et surge" at the end of row 78 (the number stands one line lower): CHECK. 1738 thus has no number for "adparent humi flosculi" (KJV 2:12), which falls inside its v11.
+- Row 79 (doubt 752/0/70): "meus" printed. Row 82 (doubt 752/0/73): "adparent" printed. Row 78 "cancel-/los" (vote "led"). Row 83 "cantandi"; row 84 "turis".
+- Rows 87-100 differ much from the vote's line breaks (the vote shifted words across lines): read as printed. Row 96 (doubt 752/0/87): "florent" printed. Row 99 "vmbræ". Row 98 "adflet" (f with crossbar).
+- Row 101: "ba-" (vote "be."); the line ends with a hyphen and the next printed line (the end of 2:17, presumably "thrios." or similar, partly visible below the crop as "thr...") is MISSING from the vote: check the page, leaf 752 col 0 line 93.
+- Row 102: the heading "CAPVT III." is printed; the vote has no "\c 3" row: add \c 3 before row 102/103.
+- Rows 103-104: italic argumentum "Ecclesia sponso adnexa. Coniugatorum can-/ticum. Christi Solomo typus."
+- Row 105: drop capital I written with IN; "quæro," with comma. Row 106 (doubt 752/1/8): "meus" printed. Row 112 (doubt 752/1/14): "amat" printed. Row 113: "eos" printed (vote lacks it).
+- Chapter 3 margin numbers stand at the right of column 1: 1 row 105, 2 row 107, 3 row 110, 4 row 113.
+- Row 115 (doubt 752/1/17): "nec" printed. Rows 116-117 "matercu-/læ".
+- Row 133 (doubt 752/1/35): "sibi" printed. Row 140 (doubt 752/1/42): "eum" printed. Row 134: margin 10 beside the line; v10 begins at "cuius" (vote put #29 before "gnis").
