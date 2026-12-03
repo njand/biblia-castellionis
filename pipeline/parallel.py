@@ -62,6 +62,13 @@ def parse_usfm(source, keep=(), ranges=False, letters=False):
     With `letters`, each row ends with the letter of a lettered verse (Brenton's \\v 22f, "" for none): the verse
     itself is 22, so an addition stays inside the verse it follows unless the text's map moves it."""
     code, chapter, rows, marks = None, 0, [], []
+
+    def close_chapter():
+        # a \d after a chapter's last verse (the TR's subscription to an epistle) ends that verse, as it did before
+        # \d inside a chapter became a heading for the next verse (2026-12-03), which had dropped these
+        if rows and rows[-1][0] == chapter:
+            rows[-1][2] += "".join(" " + m[2:] for m in marks if m.startswith("d:"))
+
     # A verse can start mid-line ("\q1 \v 2 …"), so each \v begins a line of its own.
     lines = [piece for line in source.splitlines() for piece in re.split(r"(?=\\v\s)", line)]
     for line in lines:
@@ -74,6 +81,7 @@ def parse_usfm(source, keep=(), ranges=False, letters=False):
         if marker == "id":
             code = rest.split()[0]
         elif marker == "c":
+            close_chapter()
             chapter = int(rest.split()[0])
             marks = []
         elif marker == "v":
@@ -102,6 +110,7 @@ def parse_usfm(source, keep=(), ranges=False, letters=False):
             marks.append(f"{marker}:{strip_inline(rest)}")
         elif rows and marker not in ("toc1", "toc2", "toc3", "h", "mt", "mt1", "mt2", "ide", "rem", "cl", "cp", "cls"):
             rows[-1][2] += " " + line.strip()
+    close_chapter()
     out = []
     for c, v, raw, m, letter in rows:
         # parts = [text, marker, text, marker, text, …]
@@ -181,11 +190,19 @@ def write_wlc_map():
     found = sorted((paths.SOURCES / "parallel" / "oshb" / "files").rglob("VerseMap.xml"))
     if not found:
         return []
-    # a verse divided between two ("Ps.13.6!a") goes whole to the KJV verse its first part is in
+    # a verse divided between two ("Ps.13.6!a") goes whole to the KJV verse its first part is in, unless that part
+    # only ends the KJV verse before ("1Kgs.18.34!a" = "1Kgs.18.33!b") and the rest is unlisted, so stays; a verse's
+    # later part ("1Kgs.22.21!b") never moves it (2026-12-03: these had left KJV 18:34, 20:3 and 22:21 empty)
+    entries = [(v.get("wlc"), v.get("kjv")) for book in ET.parse(found[0]).getroot() for v in book]
+    parts = {}
+    for wlc, _ in entries:
+        parts.setdefault(wlc.split("!")[0], set()).add(wlc.partition("!")[2])
     pairs = {}
-    for book in ET.parse(found[0]).getroot():
-        for v in book:
-            pairs.setdefault(tsv.parse_id(v.get("wlc").split("!")[0]), tsv.parse_id(v.get("kjv").split("!")[0]))
+    for wlc, kjv in entries:
+        whole, _, part = wlc.partition("!")
+        if part == "b" or part == "a" and kjv.endswith("!b") and parts[whole] == {"a"}:
+            continue
+        pairs.setdefault(tsv.parse_id(whole), tsv.parse_id(kjv.split("!")[0]))
     # A psalm whose title the Hebrew numbers as verses of its own (VerseMap folds them into KJV verse 1, with the
     # first verse after them): the title's verses go to verse 0, where the KJV, the BSB, the WEB and the edition
     # have their titles (2026-12-03). A title sharing Hebrew verse 1 with the psalm's first words stays there.
@@ -278,7 +295,7 @@ def aligned(key, osis, sources=None):
     return realign(key, osis, [(row["id"] + row.get("letter", ""), row["text"]) for row in tsv.read(path)])
 
 
-def realign(key, osis, rows, join=lambda a, b: f"{a} {b}"):
+def realign(key, osis, rows, join=lambda a, b: " ".join(x for x in (a, b) if x)):
     """[(source id, value)] numbered as the text `key` numbers them → ({kjv id: value}, {chapter: note}) as `aligned`
     gives, or None when the text's numbering is unchecked for this book. A source id may end in a letter (Brenton's
     `Prov.24.22f`): unless the map moves it, the addition joins the verse it follows. `join` merges two verses the KJV

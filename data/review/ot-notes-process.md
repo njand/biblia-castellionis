@@ -99,7 +99,7 @@ check for "disputed".
 
 `python -m pipeline notes BOOK` now takes Old Testament books (`pipeline/otnotes.py`; the NT's tests are unchanged).
 It writes `data/review/<book>-notes-candidates.md` with three sections, each verse given with the Latin, 1738's text,
-the WLC, the Vulgate, the LXX (where its numbering is checked: Genesis and Exodus so far), the BSB and the KJV:
+the WLC, the Vulgate, the LXX (each map checked for the book first, PLAN.md §4 phase 2; `notes` warns while unchecked), the BSB and the KJV:
 
 - **Versions:** the BSB's own footnotes that name an ancient version, ranked *against MT* (the BSB's text follows the
   version: candidates for kind A), *with MT* (the BSB keeps the Hebrew but gives the version: Castellio may follow the

@@ -120,6 +120,36 @@ class Usfm(unittest.TestCase):
                                  "Prov.16.9": "f", "Prov.15.29": "g"})
         self.assertEqual(gaps, {})
 
+    def test_subscription_ends_last_verse(self):
+        # the TR's \d after an epistle's last verse stays with that verse; a \d before a verse is its heading
+        source = "\\id ROM\n\\c 16\n\\v 26 A.\n\\d Heading\n\\v 27 B.\n\\d Πρὸς Ῥωμαίους ἐγράφη.\n"
+        _, rows = parallel.parse_usfm(source)
+        self.assertEqual([(v, t, m) for _, v, t, m, _ in rows],
+                         [(26, "A.", ""), (27, "B. Πρὸς Ῥωμαίους ἐγράφη.", "d:Heading")])
+
+    def test_wlc_map_partial_verses(self):
+        # OSHB VerseMap: a verse whose first part only ends the KJV verse before, or whose later part runs into the
+        # next, keeps its number; one whose first part fills a KJV verse goes there whole (Ps 13:6 → 13:5)
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        from pipeline import paths, tsv
+        xml = ('<verseMap><book name="x">'
+               '<verse wlc="1Kgs.18.34!a" kjv="1Kgs.18.33!b" type="partial"/>'
+               '<verse wlc="1Kgs.22.21!b" kjv="1Kgs.22.22!a" type="partial"/>'
+               '<verse wlc="Ps.13.5" kjv="Ps.13.4" type="full"/>'
+               '<verse wlc="Ps.13.6!a" kjv="Ps.13.5" type="partial"/>'
+               '<verse wlc="Ps.13.6!b" kjv="Ps.13.6" type="partial"/>'
+               '</book></verseMap>')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "parallel" / "oshb" / "files").mkdir(parents=True)
+            (root / "parallel" / "oshb" / "files" / "VerseMap.xml").write_text(xml, encoding="utf-8")
+            with mock.patch.object(paths, "SOURCES", root), mock.patch.object(paths, "VERSIFICATION", root):
+                rows = parallel.write_wlc_map()
+                self.assertTrue((root / "wlc.map.tsv").exists())
+        self.assertEqual([(a, b) for a, b, _ in rows], [("Ps.13.5-6", "Ps.13.4")])
+
     def test_book_parts(self):
         rows = [(10, 44, "a", "", "a"), (11, 1, "b", "", "b"), (23, 31, "c", "", "c")]
         self.assertEqual(parallel.book_parts("lxx", "EZR", rows),

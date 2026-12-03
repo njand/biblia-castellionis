@@ -4,517 +4,574 @@ Built by `python -m pipeline notes Ps` (pipeline/otnotes.py); the process and it
 `data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
 before a note is put to Nathan in `ps-notes.md`.
 
-Latin: 2612 verses (settled and draft); already noted: 0. BSB notes naming a version: 50 verses (against MT 16, with MT 7, other 27); WEB notes besides: 1. Numerals differing from the Hebrew: 9. Latin far shorter than the Hebrew: 8. Castellio's G. … H. marks: 23.
+Latin: 2612 verses (settled); already noted: 60. BSB notes naming a version: 39 verses (against MT 6, with MT 7, other 26); WEB notes besides: 1. Numerals differing from the Hebrew: 10. Latin far shorter than the Hebrew: 1. Castellio's G. … H. marks: 22.
 
-## Castellio's marks (23 verses)
+## Castellio's marks (22 verses)
 
 *G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
 
 - **1:0** 1738: G.  Dauidis  vatis  ct  regis  carmen.//. / 
-   - Latin: G. Davidis vatis et regis carmen.H.
+   - Latin: Dāvīdis vātis et rēgis carmen.
+   - 1738: G. Dauidis vatis et regis carmen. H.
 - **27:0** 1750: Dauidis, G. cantio priusquam / vngeretur, H.
-   - Latin: Davidis, G. cantio priusquam ungeretur, H.
+   - Latin: Dāvīdis, cantiō priusquam ungerētur.
+   - 1738: Dauidis, G. cantio priusquam vngeretur, H.
+   - BSB: Of David.
+   - KJV: A Psalm of David.
 - **29:0** 1750: Dauidis cantio, G. incentionis / tabernaculi, H.
-   - Latin: Davidis cantio, G. incentionis tabernaculi, H.
+   - Latin: Dāvīdis cantiō, incentiōnis tabernāculī.
+   - 1738: Dauidis cantio, G. incentionis tabernaculi, H.
+   - BSB: A Psalm of David.
+   - KJV: A Psalm of David.
 - **33:1** 1738: I  G.  Dauidis  cantio.  H. / 
-   - Latin: Ovate, justi, in Jova, probos decet laudatio.
+   - Latin: Ovāte, jūstī, in Jōvā, probōs decet laudātiō.
    - 1738: Ouate, iusti, in Ioua, probos decet laudatio.
    - WLC: רַנְּנ֣וּ צַ֭דִּיקִים בַּֽיהוָ֑ה לַ֝יְשָׁרִ֗ים נָאוָ֥ה תְהִלָּֽה׃
+   - Vulgate: Psalmus David. [Exsultate, justi, in Domino; rectos decet collaudatio.
+   - LXX: Τῷ Δαυίδ. Ἀγαλλιᾶσθε δίκαιοι ἐν τῷ Κυρίῳ, τοῖς εὐθέσι πρέπει αἴνεσις.
    - BSB: Rejoice in the LORD, O righteous ones; it is fitting for the upright to praise Him.
    - KJV: Rejoice in the LORD, O ye righteous: for praise is comely for the upright.
 - **37:28** 1750: in aeternum cuftodiantur. G. Im-29 / probi vero dabunt poenas, H, et fe-
-   - Latin: Nam Jova juris amans, pios suos non deserit, quin in aeternum custodiantur. G. Improbi vero dabunt poenas, H. et semen impiorum exscindetur.
+   - Latin: Nam Jōva jūris amāns, piōs suōs nōn dēserit, quīn in æternum custōdiantur. Improbī vērō dabunt pœnās, et sēmen impiōrum exscindētur.
    - 1738: Nam Ioua iuris amans, pios suos non deserit, quin in æternum custodiantur. G. Improbi vero dabunt pœnas, H. et semen impiorum exscindetur.
    - WLC: כִּ֤י יְהוָ֨ה ׀ אֹ֘הֵ֤ב מִשְׁפָּ֗ט וְלֹא־יַעֲזֹ֣ב אֶת־חֲ֭סִידָיו לְעוֹלָ֣ם נִשְׁמָ֑רוּ וְזֶ֖רַע רְשָׁעִ֣ים נִכְרָֽת׃
+   - Vulgate: quia Dominus amat judicium, et non derelinquet sanctos suos: in æternum conservabuntur. Injusti punientur, et semen impiorum peribit.
+   - LXX: Ὅτι Κύριος ἀγαπᾷ κρίσιν, καὶ οὐκ ἐγκαταλείψει τοὺς ὁσίους αὐτοῦ, εἰς τὸν αἰῶνα φυλαχθήσονται· ἄμωμοι ἐκδικηθήσονται, καὶ σπέρμα ἀσεβῶν ἐξολοθρευθήσεται.
    - BSB: For the LORD loves justice and will not forsake His saints. They are preserved forever, but the offspring of the wicked will be cut off.
    - KJV: For the LORD loveth judgment, and forsaketh not his saints; they are preserved for ever: but the seed of the wicked shall be cut off.
 - **48:0** 1750: 1 Coranidarum cantionis carmen. G. / fecunda fabbati. H.
-   - Latin: Coranidarum cantionis carmen. G. secunda sabbati. H.
+   - Latin: Cōrānidārum cantiōnis carmen. Secunda sabbatī.
+   - 1738: Coranidarum cantionis carmen. G. secunda sabbati. H.
+   - WLC: שִׁ֥יר מִ֝זְמוֹר לִבְנֵי־קֹֽרַח׃
+   - Vulgate: Psalmus cantici. Filiis Core, secunda sabbati.
+   - LXX: Ψαλμὸς ᾠδῆς τοῖς υἱοῖς Κορὲ δευτέρᾳ σαββάτου.
+   - BSB: A song. A Psalm of the sons of Korah.
+   - KJV: A Song and Psalm for the sons of Korah.
 - **67:0** 1750: G. carmen Ieremiae et Hezechie- / lis, captiui populi, quum eflent,
-   - Latin: Praecinenda fidibus cantio musica, G. carmen Jeremiae et Hezechielis, captivi populi, quum essent profecturi, H.
+   - Latin: Præcinenda fidibus cantiō mūsica, carmen Jēremīæ et Hezechiēlis, captīvī populī, cum essent profectūrī.
+   - 1738: Præcinenda fidibus cantio musica, G. carmen Ieremiæ et Hezechielis, captiui populi, quum essent profecturi, H.
+   - WLC: לַמְנַצֵּ֥ח בִּנְגִינֹ֗ת מִזְמ֥וֹר שִֽׁיר׃
+   - Vulgate: In finem, in hymnis. Psalmus cantici David.
+   - LXX: Εἰς τὸ τέλος, ἐν ὕμνοις ψαλμὸς τῷ Δαυίδ.
+   - BSB: For the choirmaster. With stringed instruments. A Psalm. A song.
+   - KJV: To the chief Musician on Neginoth, A Psalm or Song.
 - **71:0** 1738: G.  Dauidis  cantio  Ionadabitarum, / eteorura,  qui  primo  in  captiui-
-   - Latin: G. Davidis cantio Ionadabitarum, et eorum, qui primo in captivitatem ducti sunt. H.
+   - Latin: Dāvīdis cantiō Jōnādābītārum, et eōrum, quī prīmō in captīvitātem ductī sunt.
+   - 1738: G. Dauidis cantio Ionadabitarum, et eorum, qui primo in captiuitatem ducti sunt. H.
 - **72:1** 1738: De  Solomone.  G.CantioDauidij.//.  | /  | 1750: t DeSolomone.G. Cantio Dauidis.H, / je. iura tua regi, iuftitiam
-   - Latin: Deus, jura tua regi, justitiam tuam regis filio da.
+   - Latin: Deus, jūra tua rēgī, jūstitiam tuam rēgis fīliō dā.
    - 1738: Deus, iura tua regi, iustitiam tuam regis filio da.
    - WLC: לִשְׁלֹמֹ֨ה ׀ אֱֽלֹהִ֗ים מִ֭שְׁפָּטֶיךָ לְמֶ֣לֶךְ תֵּ֑ן וְצִדְקָתְךָ֥ לְבֶן־מֶֽלֶךְ׃
+   - Vulgate: [Deus, judicium tuum regi da, et justitiam tuam filio regis; judicare populum tuum in justitia, et pauperes tuos in judicio.
+   - LXX: Εἰς Σαλωμών. Ὁ Θεὸς τὸ κρίμα σου τῷ βασιλεῖ δὸς, καὶ τὴν δικαιοσύνην σου τῷ υἱῷ τοῦ βασιλέως·
    - BSB: Endow the king with Your justice, O God, and the son of the king with Your righteousness.
    - KJV: Give the king thy judgments, O God, and thy righteousness unto the king’s son.
 - **76:0** 1738: cantio  G.  in  Asfyriosf/. / 
-   - Latin: Praecinenda fidibus Asaphi musica cantio G. in Assyrios H.
+   - Latin: Præcinenda fidibus Āsāphī mūsica cantiō in Assyriōs.
+   - 1738: Præcinenda fidibus Asaphi musica cantio G. in Assyrios H.
+   - WLC: לַמְנַצֵּ֥חַ בִּנְגִינֹ֑ת מִזְמ֖וֹר לְאָסָ֣ף שִֽׁיר׃
+   - Vulgate: In finem, in laudibus. Psalmus Asaph, canticum ad Assyrios.
+   - LXX: Εἰς τὸ τέλος ἐν ὕμνοις, ψαλμὸς τῷ Ἀσάφ· ᾠδὴ πρὸς τὸν Ἀσσύριον.
+   - BSB: For the choirmaster. With stringed instruments. A Psalm of Asaph. A song.
+   - KJV: To the chief Musician on Neginoth, A Psalm or Song of Asaph.
 - **80:0** 1738: cantionis  Afaphi  G.deAsfyriisH. / Paftor  Israeli  tarura,  aufcuita, | 1750: cantionis Afaphi G. de Affyriis H. / 
-   - Latin: Praecinendum ad rosas oraculum cantionis Asaphi G. de Assyriis H.
+   - Latin: Præcinendum ad rosās ōrāculum cantiōnis Āsāphī dē Assyriīs.
+   - 1738: Præcinendum ad rosas oraculum cantionis Asaphi G. de Assyriis H.
+   - WLC: לַמְנַצֵּ֥חַ אֶל־שֹׁשַׁנִּ֑ים עֵד֖וּת לְאָסָ֣ף מִזְמֽוֹר׃
+   - Vulgate: In finem, pro iis qui commutabuntur. Testimonium Asaph, psalmus.
+   - LXX: Εἰς τὸ τέλος, ὑπὲρ τῶν ἀλλοιωθησομένων, μαρτύριον τῷ Ἀσὰφ, ψαλμὸς ὑπὲρ τοῦ Ἀσσυρίου.
+   - BSB: For the choirmaster. To the tune of “The Lilies of the Covenant.” A Psalm of Asaph.
+   - KJV: To the chief Musician upon Shoshannim-eduth, A Psalm of Asaph.
 - **93:0** 1738: G.  Adpridie  fabbati  quum  inhabi- / tata  terra  eft :  laudatorium  car,
-   - Latin: G, Ad pridie sabbati quum inhabitata terra est: laudatorium carmen Davidis, H.
+   - Latin: Ad prīdiē sabbatī cum inhabitāta terra est: laudātōrium carmen Dāvīdis.
+   - 1738: G, Ad pridie sabbati quum inhabitata terra est: laudatorium carmen Dauidis, H.
 - **94:0** 1750: G. Dauidis cantio ad trinam / fabbati. H.
-   - Latin: G. Davidis cantio ad trinam sabbati. H.
+   - Latin: Dāvīdis cantiō ad trīnam sabbatī.
+   - 1738: G. Dauidis cantio ad trinam sabbati. H.
 - **96:0** 1750: G. Laudatorium carmen dauidi- / cum, quum templum aedificatum
-   - Latin: G. Laudatorium carmen davidicum, quum templum aedificatum esset post captivitatem. H.
-- **103:22** 1750: Dauidis G. cantio H. / 
-   - Latin: Collaudate Jovam universa ejus opera, in universis ejus imperii locis: collauda, anima mea, Jovam.
-   - 1738: Collaudate Iouam vniuersa eius opera, in vniuersis eius imperii locis: collauda, anima mea, Iouam. G. Dauidis cantio super mundi statu. H.
-   - WLC: בָּרֲכ֤וּ יְהוָ֨ה ׀ כָּֽל־מַעֲשָׂ֗יו בְּכָל־מְקֹמ֥וֹת מֶמְשַׁלְתּ֑וֹ בָּרֲכִ֥י נַ֝פְשִׁ֗י אֶת־יְהוָֽה׃
-   - BSB: Bless the LORD, all His works in all places of His dominion. Bless the LORD, O my soul!
-   - KJV: Bless the LORD, all his works in all places of his dominion: bless the LORD, O my soul.
+   - Latin: Laudātōrium carmen Dāvīdicum, cum templum ædificātum esset post captīvitātem.
+   - 1738: G. Laudatorium carmen dauidicum, quum templum ædificatum esset post captiuitatem. H.
 - **104:0** 1750: G. Dauidis cantio fuper mundi fta- / tu. H.
-   - Latin: G. Davidis cantio super mundi statu. H.
+   - Latin: Dāvīdis cantiō super mundī statū.
+   - 1738: G. Dauidis cantio super mundi statu. H.
 - **117:1** 1738: G.  HaUeluia.  H. / Audate Iouam,  gentes omnes, | 1750: G. Hallcluia, H. / audate Iouam, gentes omnes,
-   - Latin: Laudate Jovam, gentes omnes, hunc celebrate, nationes omnes:
+   - Latin: Laudāte Jōvam, gentēs omnēs, hunc celebrāte, nātiōnēs omnēs:
    - 1738: Laudate Iouam, gentes omnes, hunc celebrate, nationes omnes:
    - WLC: הַֽלְל֣וּ אֶת־יְ֭הוָה כָּל־גּוֹיִ֑ם שַׁ֝בְּח֗וּהוּ כָּל־הָאֻמִּֽים ׃
+   - Vulgate: Alleluja. [Laudate Dominum, omnes gentes; laudate eum, omnes populi.
+   - LXX: Ἀλληλούϊα. Αἰνεῖτε τὸν Κύριον πάντα τὰ ἔθνη, ἐπαινέσατε αὐτὸν πάντες οἱ λαοί.
    - BSB: Praise the LORD, all you nations! Extol Him, all you peoples!
    - KJV: O praise the LORD, all ye nations: praise him, all ye people.
-- **118:1** 1738: G.  HaUeluia.  H. / 1  ^""^Elebrate  Iouam,  qui  bonus,
-   - Latin: Celebrate Jovam, qui bonus, qui aeterna clementia est.
+- **118:29** 1738: G.  HaUeluia.  H. / 1  ^""^Elebrate  Iouam,  qui  bonus,
+   - Latin: Celebrāte Jōvam, quī bonus, quī æternā clēmentiā est.
    - 1738: Celebrate Iouam, qui bonus, qui æterna clementia est.
    - WLC: הוֹד֣וּ לַיהוָ֣ה כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃
-   - BSB: Give thanks to the LORD, for He is good; His loving devotion endures forever.
-   - KJV: O give thanks unto the LORD; for he is good: because his mercy endureth for ever.
+   - Vulgate: Confitemini Domino, quoniam bonus, quoniam in sæculum misericordia ejus.]
+   - LXX: Ἐξομολογεῖσθε τῷ Κυρίῳ, ὅτι ἀγαθὸς, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.
+   - BSB: Give thanks to the LORD, for He is good; His loving devotion endures forever. ALEPH
+   - KJV: O give thanks unto the LORD; for he is good: for his mercy endureth for ever.
 - **136:1** 1738: G.  Halleluia.  H. / 
-   - Latin: Celebrate Jovam, quia bonus, quia aeterna benignitate est.
+   - Latin: Celebrāte Jōvam, quia bonus, quia æternā benignitāte est.
    - 1738: Celebrate Iouam, quia bonus, quia æterna benignitate est.
    - WLC: הוֹד֣וּ לַיהוָ֣ה כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃
+   - Vulgate: Alleluja. [Confitemini Domino, quoniam bonus, quoniam in æternum misericordia ejus.
+   - LXX: Ἀλληλούϊα. Ἐξομολογεῖσθε τῷ Κυρίῳ, ὅτι ἀγαθὸς, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.
    - BSB: Give thanks to the LORD, for He is good. His loving devotion endures forever.
    - KJV: O give thanks unto the LORD; for he is good: for his mercy endureth for ever.
 - **137:1** 1750: G. Dauidicum per Ieremjam. H. / & d Babyloniae fluuios fedeba-
-   - Latin: Ad Babyloniae fluvios sedebamus, idque plorantes, quum recordaremur Sionem,
+   - Latin: Ad Babylōniæ fluviōs sedēbāmus, idque plōrantēs, cum recordārēmur Sīōnem,
    - 1738: Ad Babyloniæ fluuios sedebamus, idque plorantes, quum recordaremur Sionem,
    - WLC: עַ֥ל נַהֲר֨וֹת ׀ בָּבֶ֗ל שָׁ֣ם יָ֭שַׁבְנוּ גַּם־בָּכִ֑ינוּ בְּ֝זָכְרֵ֗נוּ אֶת־צִיּֽוֹן׃
+   - Vulgate: Psalmus David, Jeremiæ. [Super flumina Babylonis illic sedimus et flevimus, cum recordaremur Sion.
+   - LXX: Τῷ Δαυὶδ, Ἱερεμίου. Ἐπὶ τῶν ποταμῶν Βαβυλῶνος ἐκεῖ ἐκαθίσαμεν, καὶ ἐκλαύσαμεν ἐν τῷ μνησθῆναι ἡμᾶς τῆς Σιών.
    - BSB: By the rivers of Babylon we sat and wept when we remembered Zion.
    - KJV: By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.
 - **139:0** 1738: Praccinenda  cantio  Dauidis.  G.Za-t / charix ,  quum  esfent  difperfi.  H. | 1750: Praecinenda cantio Dauidis. G. Za- 1 / chariae, quum effent difperfi.H.
-   - Latin: Praecinenda cantio Davidis. G. Zachariae, quum essent dispersi. H.
+   - Latin: Præcinenda cantiō Dāvīdis. Zacharīæ, cum essent dispersī.
+   - 1738: Præcinenda cantio Dauidis. G. Zachariæ, quum essent dispersi. H.
+   - Vulgate: In finem, psalmus David. [Domine, probasti me, et cognovisti me;
+   - BSB: For the choirmaster. A Psalm of David.
+   - KJV: To the chief Musician, A Psalm of David.
 - **143:0** 1738: Cantio  Dauidis ,  G.  quum  eum  per- 1 / fequeretur  Abfalomus  eius  fi. | 1750: Cantio Dauidis, G. quum eum per- / fequeretur Abfolomus eius fi-
-   - Latin: Cantio Davidis, G. quum eum persequeretur Absalomus ejus filius. H.
+   - Latin: Cantiō Dāvīdis, cum eum persequerētur Absālōmus ejus fīlius.
+   - 1738: Cantio Dauidis, G. quum eum persequeretur Absalomus eius filius. H.
+   - BSB: A Psalm of David.
+   - KJV: A Psalm of David.
 - **147:1** 1750: G. Halleluia. H., / óllaudate Iouam: conuenit s
-   - Latin: Collaudate Jovam: convenit enim, Deum cantare nostrum: nam jucunda est laudationis elegantia.
+   - Latin: Conlaudāte Jōvam: convenit enim, Deum cantāre nostrum: nam jūcunda est laudātiōnis ēlegantia.
    - 1738: Collaudate Iouam: conuenit enim, Deum cantare nostrum: nam iucunda est laudationis elegantia.
    - WLC: הַ֥לְלוּ יָ֨הּ ׀ כִּי־ט֭וֹב זַמְּרָ֣ה אֱלֹהֵ֑ינוּ כִּֽי־נָ֝עִים נָאוָ֥ה תְהִלָּֽה׃
+   - Vulgate: Alleluja. [Laudate Dominum, quoniam bonus est psalmus; Deo nostro sit jucunda, decoraque laudatio.
+   - LXX: Ἀλληλούϊα· Ἀγγαίου καὶ Ζαχαρίου. Αἰνεῖτε τὸν Κύριον ὅτι ἀγαθὸν ψαλμός, τῷ Θεῷ ἡμῶν ἡδυνθείη αἴνεσις.
    - BSB: Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him!
    - KJV: Praise ye the LORD: for it is good to sing praises unto our God; for it is pleasant; and praise is comely.
 
-## Versions: the BSB against MT (16 verses)
+## Versions: the BSB against MT (6 verses)
 
 - **18:42** BSB: Some Hebrew manuscripts, LXX, and Syriac (see also 2 Samuel 22:43); MT I poured them out
-   - Latin: dum ego eos quasi pulverem in auras comminuo, et tamquam vicorum lutum contundo.
+   - Latin: dum ego eōs quasi pulverem in aurās comminuō, et tamquam vīcōrum lutum contundō.
    - 1738: dum ego eos quasi puluerem in auras comminuo, et tamquam vicorum lutum contundo.
    - WLC: וְֽאֶשְׁחָקֵ֗ם כְּעָפָ֥ר עַל־פְּנֵי־ר֑וּחַ כְּטִ֖יט חוּצ֣וֹת אֲרִיקֵֽם׃
+   - Vulgate: Et comminuam eos ut pulverem ante faciem venti; ut lutum platearum delebo eos.
+   - LXX: Καὶ λεπτυνῶ αὐτοὺς ὡς χοῦν κατὰ πρόσωπον ἀνέμου, ὡς πηλὸν πλατειῶν λεανῶ αὐτούς.
    - BSB: I ground them as dust in the face of the wind; I trampled them like mud in the streets.
    - KJV: Then did I beat them small as the dust before the wind: I did cast them out as the dirt in the streets.
-- **19:4** BSB: LXX, Syriac, and Vulgate; Hebrew their measuring line
-   - Latin: quorum regula ad omnes terras, quorum oratio ad ultimum pertingat orbem: in illis quidem tabernaculum posuit solis,
-   - 1738: quorum regula ad omnes terras, quorum oratio ad vltimum pertingat orbem: in illis quidem tabernaculum posuit solis,
-   - WLC: בְּכָל־הָאָ֨רֶץ ׀ יָ֘צָ֤א קַוָּ֗ם וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם לַ֝שֶּׁ֗מֶשׁ שָֽׂם־אֹ֥הֶל בָּהֶֽם׃
-   - BSB: their voice has gone out into all the earth, their words to the ends of the world. In the heavens He has pitched a tent for the sun.
-   - KJV: Their line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,
 - **22:16** BSB: DSS, LXX, Vulgate, and Syriac; most MT like a lion at my hands and feet
-   - Latin: Circumsistunt enim me canes, me circumvallat improborum caterva, qui mihi manus et pedes perfoderunt.
+   - Latin: Circumsistunt enim mē canēs, mē circumvāllat improbōrum caterva, quī mihi manūs et pedēs perfōdērunt.
    - 1738: Circumsistunt enim me canes, me circumuallat improborum caterua, qui mihi manus et pedes perfoderunt.
    - WLC: כִּ֥י סְבָב֗וּנִי כְּלָ֫בִ֥ים עֲדַ֣ת מְ֭רֵעִים הִקִּיפ֑וּנִי כָּ֝אֲרִ֗י יָדַ֥י וְרַגְלָֽי׃
+   - Vulgate: Quoniam circumdederunt me canes multi; concilium malignantium obsedit me. Foderunt manus meas et pedes meos;
+   - LXX: Ὅτι ἐκύκλωσάν με κύνες πολλοὶ, συναγωγὴ πονηρευομένων περιέσχον με· ὤρυξαν χεῖράς μου, καὶ πόδας,
    - BSB: For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet.
    - KJV: For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet.
-- **24:6** BSB: LXX, Syriac, and two Hebrew manuscripts; MT who seek your face, O Jacob
-   - Latin: Hoc est genus studiosorum Jovae, videlicet Jacobaeorum, qui sunt ejus praesentiae cupidi. Sela.
-   - 1738: Hoc est genus studiosorum Iouæ, videlicet Iacobæorum, qui sunt eius præsentiæ cupidi. Sela.
-   - WLC: זֶ֭ה דּ֣וֹר דרשו מְבַקְשֵׁ֨י פָנֶ֖יךָ יַעֲקֹ֣ב סֶֽלָה׃
-   - BSB: Such is the generation of those who seek Him, who seek Your face, O God of Jacob. Selah
-   - KJV: This is the generation of them that seek him, that seek thy face, O Jacob. Selah.
-- **38:19** BSB: One DSS manuscript; MT My enemies are vigorous and strong
-   - Latin: At hostes mei vivunt, valentque, et frequentes sunt, qui me injuria oderunt.
-   - 1738: At hostes mei viuunt, valentque, et frequentes sunt, qui me iniuria oderunt.
-   - WLC: וְֽ֭אֹיְבַי חַיִּ֣ים עָצֵ֑מוּ וְרַבּ֖וּ שֹׂנְאַ֣י שָֽׁקֶר׃
-   - BSB: Many are my enemies without cause, and many hate me without reason.
-   - KJV: But mine enemies are lively, and they are strong: and they that hate me wrongfully are multiplied.
-- **49:11** BSB: LXX, Syriac, and Aramaic Targum; Hebrew Their inward thoughts
-   - Latin: Cogitant illi quidem, suas domos aeternas fore, suaque domicilia in alias atque alias aetates duratura, terras ex suis adpellantes nominibus.
-   - 1738: Cogitant illi quidem, suas domos æternas fore, suaque domicilia in alias atque alias ætates duratura, terras ex suis adpellantes nominibus.
-   - WLC: קִרְבָּ֤ם בָּתֵּ֨ימוֹ ׀ לְֽעוֹלָ֗ם מִ֭שְׁכְּנֹתָם לְדֹ֣ר וָדֹ֑ר קָֽרְא֥וּ בִ֝שְׁמוֹתָ֗ם עֲלֵ֣י אֲדָמֽוֹת׃
-   - BSB: Their graves are their eternal homes— their dwellings for endless generations— even though their lands were their namesakes.
-   - KJV: Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
-- **68:28** BSB: LXX and Syriac; most Hebrew manuscripts Your God has summoned your power
-   - Latin: Constituit tuam Deus tuus potentiam: confirma, Deus, quod nobis facis.
-   - 1738: Constituit tuam Deus tuus potentiam: confirma, Deus, quod nobis facis.
-   - WLC: צִוָּ֥ה אֱלֹהֶ֗יךָ עֻ֫זֶּ֥ךָ עוּזָּ֥ה אֱלֹהִ֑ים ז֝֗וּ פָּעַ֥לְתָּ לָּֽנוּ׃
-   - BSB: Summon Your power, O God; show Your strength, O God, which You have exerted on our behalf.
-   - KJV: Thy God hath commanded thy strength: strengthen, O God, that which thou hast wrought for us.
 - **69:23** BSB: LXX; Hebrew and may their loins tremble continually; cited in Romans 11:10
-   - Latin: Caligent oculis, ne videant, eisque latera jugiter obtunde.
+   - Latin: Cālīgent oculīs, nē videant, iīsque latera jūgiter obtunde.
    - 1738: Caligent oculis, ne videant, eisque latera iugiter obtunde.
    - WLC: תֶּחְשַׁ֣כְנָה עֵ֭ינֵיהֶם מֵרְא֑וֹת וּ֝מָתְנֵ֗יהֶם תָּמִ֥יד הַמְעַֽד׃
+   - Vulgate: Obscurentur oculi eorum, ne videant, et dorsum eorum semper incurva.
+   - LXX: Σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν, καὶ τὸν νῶτον αὐτῶν διαπαντὸς σύγκαμψον.
    - BSB: May their eyes be darkened so they cannot see, and their backs be bent forever.
    - KJV: Let their eyes be darkened, that they see not; and make their loins continually to shake.
-- **97:11** BSB: One Hebrew manuscript, LXX, Syriac, and Vulgate; most Hebrew manuscripts Light is sown
-   - Latin: Lux seritur justis, et mente probis gaudium.
-   - 1738: Lux seritur iustis, et mente probis gaudium.
-   - WLC: א֭וֹר זָרֻ֣עַ לַצַּדִּ֑יק וּֽלְיִשְׁרֵי־לֵ֥ב שִׂמְחָֽה׃
-   - BSB: Light shines on the righteous, gladness on the upright in heart.
-   - KJV: Light is sown for the righteous, and gladness for the upright in heart.
-- **105:22** BSB: LXX and Syriac; MT to bind
-   - Latin: ut et proceres ejus arbitratu suo cogeret, et senatores erudiret.
-   - 1738: vt et proceres eius arbitratu suo cogeret, et senatores erudiret.
-   - WLC: לֶאְסֹ֣ר שָׂרָ֣יו בְּנַפְשׁ֑וֹ וּזְקֵנָ֥יו יְחַכֵּֽם׃
-   - BSB: to instruct his princes as he pleased and teach his elders wisdom.
-   - KJV: To bind his princes at his pleasure; and teach his senators wisdom.
-- **105:28** BSB: LXX and Syriac; Hebrew for had they not defied His words?
-   - Latin: Tum tenebrarum obscuritatem invexit, illis ejus mandata non detrectantibus,
-   - 1738: Tum tenebrarum obscuritatem inuexit, illis eius mandata non detrectantibus,
-   - WLC: שָׁ֣לַֽח חֹ֭שֶׁךְ וַיַּחְשִׁ֑ךְ וְלֹֽא־מָ֝ר֗וּ אֶת־דברוו ׃
-   - BSB: He sent darkness, and it became dark— yet they defied His words.
-   - KJV: He sent darkness, and made it dark; and they rebelled not against his word.
 - **107:29** BSB: DSS; MT their waves
-   - Latin: tempestatem tranquillans, illosque fluctus sedans:
+   - Latin: tempestātem tranquillāns, illōsque flūctūs sēdāns:
    - 1738: tempestatem tranquillans, illosque fluctus sedans:
    - WLC: יָקֵ֣ם סְ֭עָרָה לִדְמָמָ֑ה וַ֝יֶּחֱשׁ֗וּ גַּלֵּיהֶֽם׃
+   - Vulgate: Et statuit procellam ejus in auram, et siluerunt fluctus ejus.
+   - LXX: Καὶ ἐπέταξε τῇ καταιγίδι, καὶ ἔστη εἰς αὖραν, καὶ ἐσίγησαν τὰ κύματα αὐτῆς.
    - BSB: He calmed the storm to a whisper, and the waves of the sea were hushed.
    - KJV: He maketh the storm a calm, so that the waves thereof are still.
 - **119:37** BSB: Two MT manuscripts and DSS; most MT manuscripts in Your way
-   - Latin: Averte meos oculos ab intuenda nequitia, vitam mihi in tuo conservans instituto.
+   - Latin: Āverte meōs oculōs ab intuendā nēquitiā, vītam mihi in tuō cōnservāns īnstitūtō.
    - 1738: Auerte meos oculos ab intuenda nequitia, vitam mihi in tuo conseruans instituto.
    - WLC: הַעֲבֵ֣ר עֵ֭ינַי מֵרְא֣וֹת שָׁ֑וְא בִּדְרָכֶ֥ךָ חַיֵּֽנִי׃
+   - Vulgate: Averte oculos meos, ne videant vanitatem; in via tua vivifica me.
+   - LXX: Ἀπόστρεψον τοὺς ὀφθαλμούς μου τοῦ μὴ ἰδεῖν ματαιότητα, ἐν τῇ ὁδῷ σου ζῆσόν με.
    - BSB: Turn my eyes away from worthless things; revive me with Your word.
    - KJV: Turn away mine eyes from beholding vanity; and quicken thou me in thy way.
 - **143:9** BSB: LXX and one Hebrew manuscript; most Hebrew manuscripts in You I take cover
-   - Latin: Libera me a meis hostibus, Jova, ad quem perfugio.
+   - Latin: Līberā mē ā meīs hostibus, Jōva, ad quem perfugiō.
    - 1738: Libera me a meis hostibus, Ioua, ad quem perfugio.
    - WLC: הַצִּילֵ֖נִי מֵאֹיְבַ֥י ׀ יְהוָ֗ה אֵלֶ֥יךָ כִסִּֽתִי׃
+   - Vulgate: Eripe me de inimicis meis, Domine: ad te confugi.
+   - LXX: Ἐξελοῦ με ἐκ τῶν ἐχθρῶν μου Κύριε, ὅτι πρὸς σὲ κατέφυγον.
    - BSB: Deliver me from my enemies, O LORD; I flee to You for refuge.
    - KJV: Deliver me, O LORD, from mine enemies: I flee unto thee to hide me.
-- **144:2** BSB: Many Hebrew manuscripts, DSS, Syriac; most Hebrew manuscripts subdues my people
-   - Latin: In me beneficus, mea arx, meum propugnaculum, meus defensor, meus clipeus, cui confidam: qui meum populum mihi subjicit.
-   - 1738: In me beneficus, mea arx, meum propugnaculum, meus defensor, meus clipeus, cui confidam: qui meum populum mihi subiicit.
-   - WLC: חַסְדִּ֥י וּמְצוּדָתִי֮ מִשְׂגַּבִּ֪י וּֽמְפַלְטִ֫י לִ֥י מָ֭גִנִּי וּב֣וֹ חָסִ֑יתִי הָרוֹדֵ֖ד עַמִּ֣י תַחְתָּֽי׃
-   - BSB: He is my steadfast love and my fortress, my stronghold and my deliverer. He is my shield, in whom I take refuge, who subdues peoples under me.
-   - KJV: My goodness, and my fortress; my high tower, and my deliverer; my shield, and he in whom I trust; who subdueth my people under me.
-- **145:13** BSB: The final two lines are supplied by one MT manuscript, LXX, Syriac, and DSS.
-   - Latin: Regnum tuum, regnum est omnium saeculorum: imperium tuum in omnem durat aetatum seriem.
-   - 1738: Regnum tuum, regnum est omnium sæculorum: imperium tuum in omnem durat ætatum seriem.
-   - WLC: מַֽלְכוּתְךָ֗ מַלְכ֥וּת כָּל־עֹֽלָמִ֑ים וּ֝מֶֽמְשֶׁלְתְּךָ֗ בְּכָל־דּ֥וֹר וָדֽוֹר׃
-   - BSB: Your kingdom is an everlasting kingdom, and Your dominion endures through all generations. The LORD is faithful in all His words and kind in all His actions.
-   - KJV: Thy kingdom is an everlasting kingdom, and thy dominion endureth throughout all generations.
 
 ## Versions: the BSB with MT (7 verses)
 
 - **18:13** BSB: Most Hebrew manuscripts; some Hebrew manuscripts and LXX do not include—hailstones and coals of fire; see 2 Samuel 22:14.
-   - Latin: Tum Jova supremus de caelis intonare, cumque fragore grandinem et igneos agere carbones.
+   - Latin: Tum Jōva suprēmus dē cælīs intonāre, cumque fragōre grandinem et igneōs agere carbōnēs.
    - 1738: Tum Ioua supremus de cælis intonare, cumque fragore grandinem et igneos agere carbones.
    - WLC: וַיַּרְעֵ֬ם בַּשָּׁמַ֨יִם ׀ יְֽהוָ֗ה וְ֭עֶלְיוֹן יִתֵּ֣ן קֹל֑וֹ בָּ֝רָ֗ד וְגַֽחֲלֵי־אֵֽשׁ׃
+   - Vulgate: Et intonuit de cælo Dominus, et Altissimus dedit vocem suam: grando et carbones ignis.
+   - LXX: Καὶ ἐβρόντησεν ἐξ οὐρανοῦ Κύριος, καὶ ὁ ὕψιστος ἔδωκε φωνὴν αὐτοῦ.
    - BSB: The LORD thundered from heaven; the voice of the Most High resounded— hailstones and coals of fire.
    - KJV: The LORD also thundered in the heavens, and the Highest gave his voice; hail stones and coals of fire.
 - **31:6** BSB: MT; one Hebrew manuscript, LXX, and Syriac You hate
-   - Latin: Odi eos, qui improbitatem nequiter retinent, ipse Jovae confidens.
+   - Latin: Ōdī eōs, quī improbitātem nēquiter retinent, ipse Jōvæ cōnfīdēns.
    - 1738: Odi eos, qui improbitatem nequiter retinent, ipse Iouæ confidens.
    - WLC: שָׂנֵ֗אתִי הַשֹּׁמְרִ֥ים הַבְלֵי־שָׁ֑וְא וַ֝אֲנִ֗י אֶל־יְהוָ֥ה בָּטָֽחְתִּי׃
+   - Vulgate: Odisti observantes vanitates supervacue; ego autem in Domino speravi.
+   - LXX: Ἐμίσησας τοὺς διαφυλάσσοντας ματαιότητας διακενῆς· ἐγὼ δὲ ἐπὶ τῷ Κυρίῳ ἤλπισα.
    - BSB: I hate those who cling to worthless idols, but in the LORD I trust.
    - KJV: I have hated them that regard lying vanities: but I trust in the LORD.
 - **40:6** BSB: Hebrew; some LXX manuscripts but a body You prepared for me
-   - Latin: Sacrificium et fertum tibi non placet: aurem mihi vellis, te victimas et piacula non postulare.
+   - Latin: Sacrificium et fertum tibi nōn placet: aurem mihi vellis, tē victimās et piācula nōn postulāre.
    - 1738: Sacrificium et fertum tibi non placet: aurem mihi vellis, te victimas et piacula non postulare.
    - WLC: זֶ֤בַח וּמִנְחָ֨ה ׀ לֹֽא־חָפַ֗צְתָּ אָ֭זְנַיִם כָּרִ֣יתָ לִּ֑י עוֹלָ֥ה וַ֝חֲטָאָ֗ה לֹ֣א שָׁאָֽלְתָּ׃
+   - Vulgate: Sacrificium et oblationem noluisti; aures autem perfecisti mihi. Holocaustum et pro peccato non postulasti;
+   - LXX: Θυσίαν καὶ προσφορὰν οὐκ ἠθέλησας, σῶμα δὲ κατηρτίσω μοι· ὁλοκαύτωμα καὶ περὶ ἁμαρτίας οὐκ ᾔτησας.
    - BSB: Sacrifice and offering You did not desire, but my ears You have opened. Burnt offerings and sin offerings You did not require.
    - KJV: Sacrifice and offering thou didst not desire; mine ears hast thou opened: burnt offering and sin offering hast thou not required.
 - **109:10** BSB: Hebrew; LXX may they be driven
-   - Latin: errantesque mendicent ejus liberi, indigentes, utpote derelicti.
+   - Latin: errantēsque mendīcent ejus līberī, indigentēs, utpote dērelictī.
    - 1738: errantesque mendicent eius liberi, indigentes, vtpote derelicti.
    - WLC: וְנ֤וֹעַ יָנ֣וּעוּ בָנָ֣יו וְשִׁאֵ֑לוּ וְ֝דָרְשׁ֗וּ מֵחָרְבוֹתֵיהֶֽם׃
+   - Vulgate: Nutantes transferantur filii ejus et mendicent, et ejiciantur de habitationibus suis.
+   - LXX: Σαλευόμενοι μεταναστήτωσαν οἱ υἱοὶ αὐτοῦ, καὶ ἐπαιτησάτωσαν, ἐκβληθήτωσαν ἐκ τῶν οἰκοπέδων αὐτῶν.
    - BSB: May his children wander as beggars, seeking sustenance far from their ruined homes.
    - KJV: Let his children be continually vagabonds, and beg: let them seek their bread also out of their desolate places.
 - **115:9** BSB: MT; many Hebrew manuscripts, LXX, and Syriac O house of Israel
-   - Latin: Vos Israelitae confidite Jovae, quorum ille praesidium et propugnaculum est.
+   - Latin: Vōs Isrāēlītæ cōnfīdite Jōvæ, quōrum ille præsidium et prōpugnāculum est.
    - 1738: Vos Israelitæ confidite Iouæ, quorum ille præsidium et propugnaculum est.
    - WLC: יִ֭שְׂרָאֵל בְּטַ֣ח בַּיהוָ֑ה עֶזְרָ֖ם וּמָגִנָּ֣ם הֽוּא׃
+   - Vulgate: Domus Israël speravit in Domino; adjutor eorum et protector eorum est.
+   - LXX: Οἶκος Ἰσραὴλ ἔλπισεν ἐπὶ Κύριον, βοηθὸς καὶ ὑπερασπιστὴς αὐτῶν ἐστιν.
    - BSB: O Israel, trust in the LORD! He is their help and shield.
    - KJV: O Israel, trust thou in the LORD: he is their help and their shield.
 - **139:20** BSB: Hebrew Your enemies take in vain or Your enemies bear up in vain; LXX Your enemies take Your cities in vain
-   - Latin: qui de te nefarie loquuntur adversarii tui nequitia elati.
+   - Latin: quī dē tē nefāriē loquuntur adversāriī tuī nēquitiā ēlātī.
    - 1738: qui de te nefarie loquuntur aduersarii tui nequitia elati.
    - WLC: אֲשֶׁ֣ר יֹ֭אמְרֻךָ לִמְזִמָּ֑ה נָשֻׂ֖א לַשָּׁ֣וְא עָרֶֽיךָ׃
+   - Vulgate: quia dicitis in cogitatione: Accipient in vanitate civitates tuas.
+   - LXX: ὅτι ἐρεῖς εἰς διαλογισμόν· λήψονται εἰς ματαιότητα τὰς πόλεις σου.
    - BSB: who speak of You deceitfully; Your enemies take Your name in vain.
    - KJV: For they speak against thee wickedly, and thine enemies take thy name in vain.
 - **147:20** BSB: MT; DSS and LXX He has not made known to them His judgments
-   - Latin: Id quod non fecit ulli ceterarum gentium, nec illae jura norunt. Halleluja.
-   - 1738: Id quod non fecit vlli ceterarum gentium, nec illæ iura norunt. Halleluia. Halleluia G. Aggæi et Zachariæ. H.
+   - Latin: Id quod nōn fēcit ūllī cēterārum gentium, nec illæ jūra nōrunt. Hallēlūia.
+   - 1738: Id quod non fecit vlli ceterarum gentium, nec illæ iura norunt. Halleluia.
    - WLC: לֹ֘א עָ֤שָׂה כֵ֨ן ׀ לְכָל־גּ֗וֹי וּמִשְׁפָּטִ֥ים בַּל־יְדָע֗וּם הַֽלְלוּ־יָֽהּ׃
+   - Vulgate: Non fecit taliter omni nationi, et judicia sua non manifestavit eis. Alleluja.]
+   - LXX: Οὐκ ἐποίησεν οὕτως παντὶ ἔθνει, καὶ τὰ κρίματα αὐτοῦ οὐκ ἐδήλωσεν αὐτοῖς.
    - BSB: He has done this for no other nation; they do not know His judgments. Hallelujah!
    - KJV: He hath not dealt so with any nation: and as for his judgments, they have not known them. Praise ye the LORD.
 
-## Versions: the BSB other (27 verses)
+## Versions: the BSB other (26 verses)
 
-- **2:9** BSB: LXX You will rule them or You will shepherd them
-   - Latin: quos tu sceptro regens ferreo, tamquam fictile collidas.
-   - 1738: quos tu sceptro regens ferreo, tamquam fictile collidas.
-   - WLC: תְּ֭רֹעֵם בְּשֵׁ֣בֶט בַּרְזֶ֑ל כִּכְלִ֖י יוֹצֵ֣ר תְּנַפְּצֵֽם׃
-   - BSB: You will break them with an iron scepter; You will shatter them like pottery.”
-   - KJV: Thou shalt break them with a rod of iron; thou shalt dash them in pieces like a potter’s vessel.
 - **8:2** BSB: Literally You have ordained strength; LXX You have prepared praise; cited in Matthew 21:16
-   - Latin: per os infantium et lactentium potentiam, propter adversarios tuos, fundas in coercendis hostibus est infestis.
+   - Latin: per ōs īnfantium et lactentium potentiam, propter adversāriōs tuōs, fundās in coercendīs hostibus et īnfestīs.
    - 1738: per os infantium et lactentium potentiam, propter aduersarios tuos, fundas in coercendis hostibus est infestis.
    - WLC: מִפִּ֤י עֽוֹלְלִ֨ים ׀ וְֽיֹנְקִים֮ יִסַּ֪דְתָּ֫ עֹ֥ז לְמַ֥עַן צוֹרְרֶ֑יךָ לְהַשְׁבִּ֥ית א֝וֹיֵ֗ב וּמִתְנַקֵּֽם׃
+   - Vulgate: Ex ore infantium et lactentium perfecisti laudem propter inimicos tuos, ut destruas inimicum et ultorem.
+   - LXX: Ἐκ στόματος νηπίων καὶ θηλαζόντων κατηρτίσω αἶνον· ἕνεκα τῶν ἐχθρῶν σου, τοῦ καταλῦσαι ἐχθρὸν καὶ ἐκδικητήν.
    - BSB: From the mouths of children and infants You have ordained praise on account of Your adversaries, to silence the enemy and avenger.
    - KJV: Out of the mouth of babes and sucklings hast thou ordained strength because of thine enemies, that thou mightest still the enemy and the avenger.
 - **8:5** BSB: Or than God or than the heavenly beings; see also LXX.
-   - Latin: Atqui eum propemodum Deum fecisti, tantaque gloria et auctoritate ornasti,
+   - Latin: Atquī eum propemodum Deum fēcistī, tantāque glōriā et auctōritāte ōrnāstī,
    - 1738: Atqui eum propemodum Deum fecisti, tantaque gloria et auctoritate ornasti,
    - WLC: וַתְּחַסְּרֵ֣הוּ מְּ֭עַט מֵאֱלֹהִ֑ים וְכָב֖וֹד וְהָדָ֣ר תְּעַטְּרֵֽהוּ׃
+   - Vulgate: Minuisti eum paulominus ab angelis; gloria et honore coronasti eum;
+   - LXX: Ἠλάττωσας αὐτὸν βραχύ τι παρʼ ἀγγέλους, δόξῃ καὶ τιμῇ ἐστεφάνωσας αὐτὸν,
    - BSB: You made him a little lower than the angels; You crowned him with glory and honor.
    - KJV: For thou hast made him a little lower than the angels, and hast crowned him with glory and honour.
 - **9:0** BSB: Psalms 9 and 10 together follow an acrostic pattern, each stanza beginning with the successive letters of the Hebrew alphabet. In the LXX they form one psalm.
-   - Latin: Praecinenda ad Muthlabben cantio Davidis.
+   - Latin: Præcinenda ad Mūthlabbēn cantiō Dāvīdis.
+   - 1738: Præcinenda ad Muthlabben cantio Dauidis.
+   - WLC: לַ֭מְנַצֵּחַ עַלְמ֥וּת לַבֵּ֗ן מִזְמ֥וֹר לְדָוִֽד׃
+   - Vulgate: In finem, pro occultis filii. Psalmus David.
+   - LXX: Εἰς τὸ τέλος, ὑπὲρ τῶν κρυφίων τοῦ υἱοῦ, ψαλμὸς τῷ Δαυίδ.
+   - BSB: For the choirmaster. To the tune of “The Death of the Son.” A Psalm of David.
+   - KJV: To the chief Musician upon Muthlabben, A Psalm of David.
 - **10:7** BSB: LXX bitterness; cited in Romans 3:14
-   - Latin: Perjurio plenum os habet, fraudibusque et perfidia: subest ejus linguae facinus atque scelus.
+   - Latin: Perjūriō plēnum ōs habet, fraudibusque et perfidiā: subest ejus linguæ facinus atque scelus.
    - 1738: Periurio plenum os habet, fraudibusque et perfidia: subest eius linguæ facinus atque scelus.
    - WLC: אָלָ֤ה פִּ֣יהוּ מָ֭לֵא וּמִרְמ֣וֹת וָתֹ֑ךְ תַּ֥חַת לְ֝שׁוֹנ֗וֹ עָמָ֥ל וָאָֽוֶן׃
+   - Vulgate: Cujus maledictione os plenum est, et amaritudine, et dolo; sub lingua ejus labor et dolor.
+   - LXX: Οὗ ἀρᾶς τὸ στόμα αὐτοῦ γέμει καὶ πικρίας καὶ δόλου, ὑπὸ τὴν γλῶσσαν αὐτοῦ κόπος καὶ πόνος.
    - BSB: His mouth is full of cursing, deceit, and violence; trouble and malice are under his tongue.
    - KJV: His mouth is full of cursing and deceit and fraud: under his tongue is mischief and vanity.
 - **14:3** BSB: LXX worthless
-   - Latin: Universi, (proh scelu!) deflexerunt, ut non sit, qui recte faciat? ne unus quidem.
+   - Latin: Ūniversī, (prōh scelus!) dēflexērunt, ut nōn sit, quī rēctē faciat? nē ūnus quidem.
    - 1738: Vniuersi, (proh scelu!) deflexerunt, vt non sit, qui recte faciat? ne vnus quidem.
    - WLC: הַכֹּ֥ל סָר֮ יַחְדָּ֪ו נֶ֫אֱלָ֥חוּ אֵ֤ין עֹֽשֵׂה־ט֑וֹב אֵ֝֗ין גַּם־אֶחָֽד׃
+   - Vulgate: Omnes declinaverunt, simul inutiles facti sunt. Non est qui faciat bonum, non est usque ad unum. Sepulchrum patens est guttur eorum; linguis suis dolose agebant. Venenum aspidum sub labiis eorum, quorum os maledictione et amaritudine plenum est; veloces pedes eorum ad effundendum sanguinem. Contritio et infelicitas in viis eorum, et viam pacis non cognoverunt; non est timor Dei ante oculos eorum.
+   - LXX: Πάντες ἐξέκλιναν, ἅμα ἠχρειώθησαν, οὐκ ἔστι ποιῶν χρηστότητα, οὐκ ἔστιν ἕως ἑνός· τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν, ταῖς γλώσσαις αὐτῶν ἐδολιοῦσαν, ἰὸς ἀσπίδων ὑπὸ τὰ χείλη αὐτῶν· ὧν τὸ στόμα ἀρᾶς καὶ πικρίας γέμει, ὀξεῖς οἱ πόδες αὐτῶν ἐκχέαι αἷμα· σύντριμμα καὶ ταλαιπωρία ἐν ταῖς ὁδοῖς αὐτῶν, καὶ ὁδὸν εἰρήνης οὐκ ἔγνωσαν· οὐκ ἔστι φόβος Θεοῦ ἀπέναντι τῶν ὀφθαλμῶν αὐτῶν.
    - BSB: All have turned away, they have together become corrupt; there is no one who does good, not even one.
    - KJV: They are all gone aside, they are all together become filthy: there is none that doeth good, no, not one.
 - **16:8** BSB: LXX I foresaw
-   - Latin: Jovam mihi jugiter habeo propositum, quo mihi dextro non labefiam.
+   - Latin: Jōvam mihi jūgiter habeō prōpositum, quō mihi dextrō nōn labefīam.
    - 1738: Iouam mihi iugiter habeo propositum, quo mihi dextro non labefiam.
    - WLC: שִׁוִּ֬יתִי יְהוָ֣ה לְנֶגְדִּ֣י תָמִ֑יד כִּ֥י מִֽ֝ימִינִ֗י בַּל־אֶמּֽוֹט׃
+   - Vulgate: Providebam Dominum in conspectu meo semper: quoniam a dextris est mihi, ne commovear.
+   - LXX: Προωρώμην τὸν Κύριον ἐνώπιόν μου διαπαντὸς, ὅτι ἐκ δεξιῶν μου ἐστὶν ἵνα μὴ σαλευθῶ.
    - BSB: I have set the LORD always before me. Because He is at my right hand, I will not be shaken.
    - KJV: I have set the LORD always before me: because he is at my right hand, I shall not be moved.
 - **16:9** BSB: LXX will dwell in hope
-   - Latin: Itaque non tantum animo et mente laetor, et exsulto, verum etiam ipsum corpus meum tuto degit:
+   - Latin: Itaque nōn tantum animō et mente lætor, et exsultō, vērum etiam ipsum corpus meum tūtō dēgit:
    - 1738: Itaque non tantum animo et mente lætor, et exsulto, verum etiam ipsum corpus meum tuto degit:
    - WLC: לָכֵ֤ן ׀ שָׂמַ֣ח לִ֭בִּי וַיָּ֣גֶל כְּבוֹדִ֑י אַף־בְּ֝שָׂרִ֗י יִשְׁכֹּ֥ן לָבֶֽטַח׃
+   - Vulgate: Propter hoc lætatum est cor meum, et exsultavit lingua mea; insuper et caro mea requiescet in spe.
+   - LXX: Διὰ τοῦτο ηὐφράνθη ἡ καρδία μου, καὶ ἠγαλλιάσατο ἡ γλῶσσά μου, ἔτι δὲ καὶ ἡ σάρξ μου κατασκηνώσει ἐπʼ ἐλπίδι·
    - BSB: Therefore my heart is glad and my tongue rejoices; my body also will dwell securely.
    - KJV: Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope.
 - **22:22** BSB: LXX I will sing Your praises in the assembly; cited in Hebrews 2:12.
-   - Latin: Praedicabo nomen tuum meis fratribus, in medio te coetu collaudans.
+   - Latin: Prædicābō nōmen tuum meīs frātribus, in mediō tē cœtū conlaudāns.
    - 1738: Prædicabo nomen tuum meis fratribus, in medio te cœtu collaudans.
    - WLC: אֲסַפְּרָ֣ה שִׁמְךָ֣ לְאֶחָ֑י בְּת֖וֹךְ קָהָ֣ל אֲהַלְלֶֽךָּ׃
+   - Vulgate: Narrabo nomen tuum fratribus meis; in medio ecclesiæ laudabo te.
+   - LXX: Διηγήσομαι τὸ ὄνομά σου τοῖς ἀδελφοῖς μου, ἐν μέσῳ ἐκκλησίας ὑμνήσω σε.
    - BSB: I will proclaim Your name to my brothers; I will praise You in the assembly.
    - KJV: I will declare thy name unto my brethren: in the midst of the congregation will I praise thee.
 - **25:21** BSB: Or because my hope is in You; LXX because I wait for You, O Lord
-   - Latin: Conservent me integritas et aequitas, qui in te spem habeam.
+   - Latin: Cōnservent mē integritās et æquitās, quī in tē spem habeam.
    - 1738: Conseruent me integritas et æquitas, qui in te spem habeam.
    - WLC: תֹּם־וָיֹ֥שֶׁר יִצְּר֑וּנִי כִּ֝֗י קִוִּיתִֽיךָ׃
+   - Vulgate: Innocentes et recti adhæserunt mihi, quia sustinui te.
+   - LXX: Ἄκακοι καὶ εὐθεῖς ἐκολλῶντό μοι, ὅτι ὑπέμεινά σε, Κύριε.
    - BSB: May integrity and uprightness preserve me, because I wait for You.
    - KJV: Let integrity and uprightness preserve me; for I wait on thee.
 - **32:1** BSB: LXX Blessed is he whose lawless acts are forgiven, whose sins are covered; cited in Romans 4:7
-   - Latin: Beatus, cui remissum delictum, cujus obductum est peccatum.
+   - Latin: Beātus, cui remissum dēlictum, cujus obductum est peccātum.
    - 1738: Beatus, cui remissum delictum, cuius obductum est peccatum.
    - WLC: לְדָוִ֗ד מַ֫שְׂכִּ֥יל אַשְׁרֵ֥י נְֽשׂוּי־פֶּ֗שַׁע כְּס֣וּי חֲטָאָֽה׃
+   - Vulgate: Ipsi David intellectus. [Beati quorum remissæ sunt iniquitates, et quorum tecta sunt peccata.
+   - LXX: Συνέσεως τῷ Δαυίδ. Μακάριοι ὧν ἀφέθησαν αἱ ἀνομίαι, καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι.
    - BSB: Blessed is he whose transgressions are forgiven, whose sins are covered.
    - KJV: Blessed is he whose transgression is forgiven, whose sin is covered.
 - **32:2** BSB: LXX Blessed is the man whose sin the LORD does not count against him; cited in Romans 4:8
-   - Latin: Beatus homo, cui non imputat Jova culpam, et cujus in animo dolus non est.
+   - Latin: Beātus homō, cui nōn imputat Jōva culpam, et cujus in animō dolus nōn est.
    - 1738: Beatus homo, cui non imputat Ioua culpam, et cuius in animo dolus non est.
    - WLC: אַ֥שְֽׁרֵי אָדָ֗ם לֹ֤א יַחְשֹׁ֬ב יְהוָ֣ה ל֣וֹ עָוֺ֑ן וְאֵ֖ין בְּרוּח֣וֹ רְמִיָּה׃
+   - Vulgate: Beatus vir cui non imputavit Dominus peccatum, nec est in spiritu ejus dolus.
+   - LXX: Μακάριος ἀνὴρ ᾧ οὐ μὴ λογίσηται Κύριος ἁμαρτίαν, οὐδέ ἐστιν ἐν τῷ στόματι αὐτοῦ δόλος.
    - BSB: Blessed is the man whose iniquity the LORD does not count against him, in whose spirit there is no deceit.
    - KJV: Blessed is the man unto whom the LORD imputeth not iniquity, and in whose spirit there is no guile.
 - **34:15** BSB: LXX to their prayer
-   - Latin: Habet Jova intentos oculos in justos: et aures ad eorum implorationem.
+   - Latin: Habet Jōva intentōs oculōs in jūstōs: et aurēs ad eōrum implōrātiōnem.
    - 1738: Habet Ioua intentos oculos in iustos: et aures ad eorum implorationem.
    - WLC: עֵינֵ֣י יְ֭הוָה אֶל־צַדִּיקִ֑ים וְ֝אָזְנָ֗יו אֶל־שַׁוְעָתָֽם׃
+   - Vulgate: Oculi Domini super justos, et aures ejus in preces eorum.
+   - LXX: Οφθαλμοὶ Κυρίου ἐπὶ δικαίους, καὶ ὦτα αὐτοῦ εἰς δέησιν αὐτῶν·
    - BSB: The eyes of the LORD are on the righteous, and His ears are inclined to their cry.
    - KJV: The eyes of the LORD are upon the righteous, and his ears are open unto their cry.
 - **51:4** BSB: LXX and victorious when You judge; cited in Romans 3:4
-   - Latin: In te, in solum te peccavi, teque offendi, ut dictorum tuorum aequitas, judiciique puritas adpareat.
+   - Latin: In tē, in sōlum tē peccāvī, tēque offendī, ut dictōrum tuōrum æquitās, jūdiciīque pūritās appāreat.
    - 1738: In te, in solum te peccaui, teque offendi, vt dictorum tuorum æquitas, iudiciique puritas adpareat.
    - WLC: לְךָ֤ לְבַדְּךָ֨ ׀ חָטָאתִי֮ וְהָרַ֥ע בְּעֵינֶ֗יךָ עָ֫שִׂ֥יתִי לְ֭מַעַן תִּצְדַּ֥ק בְּדָבְרֶ֗ךָ תִּזְכֶּ֥ה בְשָׁפְטֶֽךָ׃
+   - Vulgate: Tibi soli peccavi, et malum coram te feci; ut justificeris in sermonibus tuis, et vincas cum judicaris.
+   - LXX: Σοὶ μόνῳ ἥμαρτον, καὶ τὸ πονηρὸν ἐνώπιόν σου ἐποίησα· ὅπως ἂν δικαιωθῇς ἐν τοῖς λόγοις σου, καὶ νικήσῃς ἐν τῷ κρίνεσθαί σε.
    - BSB: Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.
    - KJV: Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest.
 - **53:3** BSB: LXX worthless
-   - Latin: Omnes pari improbitate deflectunt, adeo ut non sit, qui recte faciat, ne unus quidem.
+   - Latin: Omnēs parī improbitāte dēflectunt, adeō ut nōn sit, quī rēctē faciat, nē ūnus quidem.
    - 1738: Omnes pari improbitate deflectunt, adeo vt non sit, qui recte faciat, ne vnus quidem.
    - WLC: כֻּלּ֥וֹ סָג֮ יַחְדָּ֪ו נֶ֫אֱלָ֥חוּ אֵ֤ין עֹֽשֵׂה־ט֑וֹב אֵ֝֗ין גַּם־אֶחָֽד׃
+   - Vulgate: Omnes declinaverunt; simul inutiles facti sunt: non est qui faciat bonum, non est usque ad unum.
+   - LXX: Πάντες ἐξέκλιναν, ἅμα ἠχρειώθησαν, οὐκ ἔστι ποιῶν ἀγαθὸν, οὐκ ἔστιν ἕως ἑνός.
    - BSB: All have turned away, they have together become corrupt; there is no one who does good, not even one.
    - KJV: Every one of them is gone back: they are altogether become filthy; there is none that doeth good, no, not one.
 - **69:22** BSB: A slight revocalization of the Hebrew (see also LXX, Syriac, and Vulgate); literally may their prosperity be a trap; cited in Romans 11:9
-   - Latin: Sit eis apposita mensa laqueus, et pacatissima quaeque detrimentosa.
+   - Latin: Sit iīs apposita mēnsa laqueus, et pācātissima quæque dētrīmentōsa.
    - 1738: Sit eis apposita mensa laqueus, et pacatissima quæque detrimentosa.
    - WLC: יְהִֽי־שֻׁלְחָנָ֣ם לִפְנֵיהֶ֣ם לְפָ֑ח וְלִשְׁלוֹמִ֥ים לְמוֹקֵֽשׁ׃
+   - Vulgate: Fiat mensa eorum coram ipsis in laqueum, et in retributiones, et in scandalum.
+   - LXX: Γενηθήτω ἡ τράπεζα αὐτῶν ἐνώπιον αὐτῶν εἰς παγίδα, καὶ εἰς ἀνταπόδοσιν, καὶ εἰς σκάνδαλον.
    - BSB: May their table become a snare; may it be a retribution and a trap.
    - KJV: Let their table become a snare before them: and that which should have been for their welfare, let it become a trap.
 - **72:5** BSB: LXX He shall endure
-   - Latin: Atque ita dum sol, et diutius, quam luna durabit, aeternis timebere saeculis.
+   - Latin: Atque ita dum sōl, et diūtius, quam lūna dūrābit, æternīs timēbere sæculīs.
    - 1738: Atque ita dum sol, et diutius, quam luna durabit, æternis timebere sæculis.
    - WLC: יִֽירָא֥וּךָ עִם־שָׁ֑מֶשׁ וְלִפְנֵ֥י יָ֝רֵ֗חַ דּ֣וֹר דּוֹרִֽים׃
+   - Vulgate: Et permanebit cum sole, et ante lunam, in generatione et generationem.
+   - LXX: καὶ συμπαραμενεῖ τῷ ἡλίῳ, καὶ πρὸ τῆς σελήνης γενεὰς γενεῶν.
    - BSB: May they fear him as long as the sun shines, as long as the moon remains, through all generations.
    - KJV: They shall fear thee as long as the sun and moon endure, throughout all generations.
 - **73:7** BSB: Literally Their eye bulges with fatness; Syriac From their callous heart proceeds iniquity
-   - Latin: Eis oculi prae obesitate prominent, animi vota superant.
+   - Latin: Iīs oculī præ obēsitāte prōminent, animī vōta superant.
    - 1738: Eis oculi præ obesitate prominent, animi vota superant.
    - WLC: יָ֭צָא מֵחֵ֣לֶב עֵינֵ֑מוֹ עָ֝בְר֗וּ מַשְׂכִּיּ֥וֹת לֵבָֽב׃
+   - Vulgate: Prodiit quasi ex adipe iniquitas eorum; transierunt in affectum cordis.
+   - LXX: Ἐξελεύσεται ὡς ἐκ στέατος ἡ ἀδικία αὐτῶν· διῆλθον εἰς διάθεσιν καρδίας.
    - BSB: From their prosperity proceeds iniquity; the imaginations of their hearts run wild.
    - KJV: Their eyes stand out with fatness: they have more than heart could wish.
 - **78:2** BSB: Or from ancient times; see also LXX; cited in Matthew 13:35
-   - Latin: aperiam os meum in sententiam, antiqua eloquens aenigmata.
+   - Latin: aperiam ōs meum in sententiam, antīqua ēloquēns ænigmata.
    - 1738: aperiam os meum in sententiam, antiqua eloquens ænigmata.
    - WLC: אֶפְתְּחָ֣ה בְמָשָׁ֣ל פִּ֑י אַבִּ֥יעָה חִ֝יד֗וֹת מִנִּי־קֶֽדֶם׃
+   - Vulgate: Aperiam in parabolis os meum; loquar propositiones ab initio.
+   - LXX: Ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου, φθέγξομαι προβλήματα ἀπʼ ἀρχῆς.
    - BSB: I will open my mouth in parables; I will utter things hidden from the beginning,
    - KJV: I will open my mouth in a parable: I will utter dark sayings of old:
 - **95:8** BSB: LXX as you did in the rebellion; Meribah means quarreling; see Exodus 17:7; cited in Hebrews 3:15 and Hebrews 4:7. | BSB: LXX in the day of testing in the wilderness; Massah means testing; see Exodus 17:7.
-   - Latin: nolite indurare corda vestra, ut in illo jurgio, ut in die tentationis in solitudine,
+   - Latin: nōlīte indūrāre corda vestra, ut in illō jūrgiō, ut in diē temptātiōnis in sōlitūdine,
    - 1738: nolite indurare corda vestra, vt in illo iurgio, vt in die tentationis in solitudine,
    - WLC: אַל־תַּקְשׁ֣וּ לְ֭בַבְכֶם כִּמְרִיבָ֑ה כְּי֥וֹם מַ֝סָּ֗ה בַּמִּדְבָּֽר׃
+   - Vulgate: sicut in irritatione, secundum diem tentationis in deserto, ubi tentaverunt me patres vestri: probaverunt me, et viderunt opera mea.
+   - LXX: σήμερον ἐὰν τῆς φωνῆς αὐτοῦ ἀκούσητε, μὴ σκληρύνητε τὰς καρδίας ὑμῶν, ὡς ἐν τῷ παραπικρασμῷ, κατὰ τὴν ἡμέραν τοῦ πικρασμοῦ ἐν τῇ ἐρήμῳ,
    - BSB: do not harden your hearts as you did at Meribah, in the day at Massah in the wilderness,
    - KJV: Harden not your heart, as in the provocation, and as in the day of temptation in the wilderness:
 - **95:10** BSB: LXX They always go astray in the heart
-   - Latin: Quorum generis ego quadraginta pertaesus annos, cogitans homines esse socordes, meaeque ignaros viae,
+   - Latin: Quōrum generis ego quadrāgintā pertæsus annōs, cōgitāns hominēs esse socordēs, meæque ignārōs viæ,
    - 1738: Quorum generis ego quadraginta pertæsus annos, cogitans homines esse socordes, meæque ignaros viæ,
    - WLC: אַרְבָּ֘עִ֤ים שָׁנָ֨ה ׀ אָ֘ק֤וּט בְּד֗וֹר וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם וְ֝הֵ֗ם לֹא־יָדְע֥וּ דְרָכָֽי׃
+   - Vulgate: Quadraginta annis offensus fui generationi illi, et dixi: Semper hi errant corde.
+   - LXX: Τεσσαράκοντα ἔτη προσώχθισα τῇ γενεᾷ ἐκείνῃ, καὶ εἶπα, ἀεὶ πλανῶνται τῇ καρδίᾳ, καὶ αὐτοὶ οὐκ ἔγνωσαν τὰς ὁδούς μου.
    - BSB: For forty years I was angry with that generation, and I said, “They are a people whose hearts go astray, and they have not known My ways.”
    - KJV: Forty years long was I grieved with this generation, and said, It is a people that do err in their heart, and they have not known my ways:
 - **104:4** BSB: LXX He makes His angels winds, His servants flames of fire. Cited in Hebrews 1:7
-   - Latin: Facis tibi ex spiritibus nuntios, ex igne flammanti ministros.
+   - Latin: Facis tibi ex spīritibus nūntiōs, ex igne flammantī ministrōs.
    - 1738: Facis tibi ex spiritibus nuntios, ex igne flammanti ministros.
    - WLC: עֹשֶׂ֣ה מַלְאָכָ֣יו רוּח֑וֹת מְ֝שָׁרְתָ֗יו אֵ֣שׁ לֹהֵֽט׃
+   - Vulgate: qui facis angelos tuos spiritus, et ministros tuos ignem urentem.
+   - LXX: Ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα, καὶ τοὺς λειτουργοὺς αὐτοῦ πῦρ φλέγον·
    - BSB: He makes the winds His messengers, flames of fire His servants.
    - KJV: Who maketh his angels spirits; his ministers a flaming fire:
 - **116:10** BSB: LXX therefore I have spoken; cited in 2 Corinthians 4:13
-   - Latin: Equidem credidi, ideoque locutus sum, quum tantopere vexarer.
+   - Latin: Equidem crēdidī, ideōque locūtus sum, cum tantopere vexārer.
    - 1738: Equidem credidi, ideoque locutus sum, quum tantopere vexarer.
    - WLC: הֶ֭אֱמַנְתִּי כִּ֣י אֲדַבֵּ֑ר אֲ֝נִ֗י עָנִ֥יתִי מְאֹֽד׃
+   - Vulgate: Alleluja. [Credidi, propter quod locutus sum; ego autem humiliatus sum nimis.
+   - LXX: Ἀλληλούϊα. Ἐπιστεύσα, διὸ ἐλάλησα, ἐγὼ δὲ ἐταπεινώθην σφόδρα.
    - BSB: I believed, therefore I said, “I am greatly afflicted.”
    - KJV: I believed, therefore have I spoken: I was greatly afflicted:
 - **118:2** BSB: LXX the house of Israel
-   - Latin: Dicant Israelitae ejus aeternam clementiam.
+   - Latin: Dīcant Isrāēlītæ ejus æternam clēmentiam.
    - 1738: Dicant Israelitæ eius æternam clementiam.
    - WLC: יֹֽאמַר־נָ֥א יִשְׂרָאֵ֑ל כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃
+   - Vulgate: Dicat nunc Israël: Quoniam bonus, quoniam in sæculum misericordia ejus.
+   - LXX: Εἰπάτω δὴ οἶκος Ἰσραὴλ, ὅτι ἀγαθὸς, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.
    - BSB: Let Israel say, “His loving devotion endures forever.”
    - KJV: Let Israel now say, that his mercy endureth for ever.
 - **118:6** BSB: Or The LORD is with me; also in verse 7; LXX The Lord is my helper
-   - Latin: Jovam habens non metuo, ne quid mihi faciant homines.
+   - Latin: Jōvam habēns nōn metuō, nē quid mihi faciant hominēs.
    - 1738: Iouam habens non metuo, ne quid mihi faciant homines.
    - WLC: יְהוָ֣ה לִ֭י לֹ֣א אִירָ֑א מַה־יַּעֲשֶׂ֖ה לִ֣י אָדָֽם׃
+   - Vulgate: Dominus mihi adjutor; non timebo quid faciat mihi homo.
+   - LXX: Κύριος ἐμοὶ βοηθὸς, καὶ οὐ φοβηθήσομαι τί ποιησει μοι ἄνθρωπος.
    - BSB: The LORD is on my side; I will not be afraid. What can man do to me?
    - KJV: The LORD is on my side; I will not fear: what can man do unto me?
 - **132:5** BSB: LXX for the God of Jacob; see Acts 7:46.
-   - Latin: quin Jovae locum, quin Jacobidarum numini domicilium invenero.
+   - Latin: quīn Jōvæ locum, quīn Jācōbidārum nūminī domicilium invēnerō.”
    - 1738: quin Iouæ locum, quin Iacobidarum numini domicilium inuenero.
    - WLC: עַד־אֶמְצָ֣א מָ֭קוֹם לַיהוָ֑ה מִ֝שְׁכָּנ֗וֹת לַאֲבִ֥יר יַעֲקֹֽב׃
+   - Vulgate: et requiem temporibus meis, donec inveniam locum Domino, tabernaculum Deo Jacob.
+   - LXX: Ἕως οὗ εὕρω τόπον τῷ Κυρίῳ, σκήνωμα τῷ Θεῷ Ἰακώβ.
    - BSB: until I find a place for the LORD, a dwelling for the Mighty One of Jacob.”
    - KJV: Until I find out a place for the LORD, an habitation for the mighty God of Jacob.
 - **135:14** BSB: Or will judge His people; see also LXX; cited in Hebrews 10:30.
-   - Latin: Patrocinatur enim suo populo Jova, sui cultoribus reconciliatus,
+   - Latin: Patrōcinātur enim suō populō Jōva, suī cultōribus reconciliātus,
    - 1738: Patrocinatur enim suo populo Ioua, sui cultoribus reconciliatus,
    - WLC: כִּֽי־יָדִ֣ין יְהוָ֣ה עַמּ֑וֹ וְעַל־עֲ֝בָדָ֗יו יִתְנֶחָֽם׃
+   - Vulgate: Quia judicabit Dominus populum suum, et in servis suis deprecabitur.
+   - LXX: Ὅτι κρινεῖ Κύριος τὸν λαὸν αὐτοῦ, καὶ ἐπὶ τοῖς δούλοις αὐτοῦ παρακληθήσεται.
    - BSB: For the LORD will vindicate His people and will have compassion on His servants.
    - KJV: For the LORD will judge his people, and he will repent himself concerning his servants.
 
 ## Versions: the WEB's notes (1 verses)
 
 - **97:7** WEB: LXX reads “angels” instead of “gods”.
-   - Latin: Pudeat omnes simulacricolas, de deastris gloriantes: eum veneramini omnes dii.
+   - Latin: Pudeat omnēs simulācricolās, dē deastrīs glōriantēs: eum venerāminī omnēs diī.
    - 1738: Pudeat omnes simulacricolas, de deastris gloriantes: eum veneramini omnes dii.
    - WLC: יֵבֹ֤שׁוּ ׀ כָּל־עֹ֬בְדֵי פֶ֗סֶל הַמִּֽתְהַלְלִ֥ים בָּאֱלִילִ֑ים הִשְׁתַּחֲווּ־ל֝וֹ כָּל־אֱלֹהִֽים׃
+   - Vulgate: Confundantur omnes qui adorant sculptilia, et qui gloriantur in simulacris suis. Adorate eum omnes angeli ejus.
+   - LXX: Αἰσχυνθήτωσαν πάντες οἱ προσκυνοῦντες τοῖς γλυπτοῖς, οἱ ἐγκαυχώμενοι ἐν τοῖς εἰδώλοις αὐτῶν· προσκυνήσατε αὐτῷ πάντες ἄγγελοι αὐτοῦ.
    - BSB: All worshipers of images are put to shame— those who boast in idols. Worship Him, all you gods!
    - KJV: Confounded be all they that serve graven images, that boast themselves of idols: worship him, all ye gods.
 
-## Numbers (9 verses)
+## Numbers (10 verses)
 
 Values of the numerals (one and first left out); a word may stand for a number on one side only (*bīnī*, a week, a tithe), so most are nothing.
 
 - **3:6** Hebrew 10000; Latin none
-   - Latin: ut hominum legiones, quae me circumsideant, non reformidem.
+   - Latin: ut hominum legiōnēs, quæ mē circumsideant, nōn reformīdem.
    - 1738: vt hominum legiones, quæ me circumsideant, non reformidem.
    - WLC: לֹֽא־אִ֭ירָא מֵרִבְב֥וֹת עָ֑ם אֲשֶׁ֥ר סָ֝בִ֗יב שָׁ֣תוּ עָלָֽי׃
+   - Vulgate: Non timebo millia populi circumdantis me. Exsurge, Domine; salvum me fac, Deus meus.
+   - LXX: Οὐ φοβηθήσομαι ἀπὸ μυριάδων λαοῦ, τῶν κύκλῳ ἐπιτιθεμένων μοι.
    - BSB: I will not fear the myriads set against me on every side.
    - KJV: I will not be afraid of ten thousands of people, that have set themselves against me round about.
+- **6:0** Hebrew none; Latin 8
+   - Latin: Præcinenda fidibus ad octāvam cantiō Dāvīdis.
+   - 1738: Præcinenda fidibus ad octauam cantio Dauidis.
+   - WLC: לַמְנַצֵּ֣חַ בִּ֭נְגִינוֹת עַֽל־הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד׃
+   - Vulgate: In finem, in carminibus. Psalmus David. Pro octava.
+   - LXX: Εἰς τὸ τέλος, ἐν ὕμνοις ὑπὲρ τῆς ὀγδόης, ψαλμὸς τῷ Δαυίδ.
+   - BSB: For the choirmaster. With stringed instruments, according to Sheminith. A Psalm of David.
+   - KJV: To the chief Musician on Neginoth upon Sheminith, A Psalm of David.
+- **12:0** Hebrew none; Latin 8
+   - Latin: Præcinenda ad octāvam cantiō Dāvīdis.
+   - 1738: Præcinenda ad octauam cantio Dauidis.
+   - WLC: לַמְנַצֵּ֥חַ עַֽל־הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד׃
+   - Vulgate: In finem, pro octava. Psalmus David.
+   - LXX: Εἰς τὸ τέλος, ὑπὲρ τῆς ὀγδόης, ψαλμὸς τῷ Δαυίδ.
+   - BSB: For the choirmaster. According to Sheminith. A Psalm of David.
+   - KJV: To the chief Musician upon Sheminith, A Psalm of David.
 - **12:2** Hebrew none; Latin 2
-   - Latin: Nequiter loquuntur inter sese blandis labris, mente duplici loquuntur.
+   - Latin: Nēquiter loquuntur inter sēsē blandīs labrīs, mente duplicī loquuntur.
    - 1738: Nequiter loquuntur inter sese blandis labris, mente duplici loquuntur.
    - WLC: שָׁ֤וְא ׀ יְֽדַבְּרוּ֮ אִ֤ישׁ אֶת־רֵ֫עֵ֥הוּ שְׂפַ֥ת חֲלָק֑וֹת בְּלֵ֖ב וָלֵ֣ב יְדַבֵּֽרוּ׃
+   - Vulgate: Vana locuti sunt unusquisque ad proximum suum; labia dolosa, in corde et corde locuti sunt.
+   - LXX: Μάταια ἐλάλησεν ἕκαστος πρὸς τὸν πλησίον αὐτοῦ, χείλη δόλια, ἐν καρδίᾳ καὶ ἐν καρδίᾳ ἐλάλησαν.
    - BSB: They lie to one another; they speak with flattering lips and a double heart.
    - KJV: They speak vanity every one with his neighbour: with flattering lips and with a double heart do they speak.
 - **33:2** Hebrew none; Latin 10
-   - Latin: Celebrate Jovam cithara: hunc nablio cantate decem chordarum.
+   - Latin: Celebrāte Jōvam citharā: hunc nabliō cantāte decem chordārum.
    - 1738: Celebrate Iouam cithara: hunc nablio cantate decem chordarum.
    - WLC: הוֹד֣וּ לַיהוָ֣ה בְּכִנּ֑וֹר בְּנֵ֥בֶל עָ֝שׂ֗וֹר זַמְּרוּ־לֽוֹ׃
+   - Vulgate: Confitemini Domino in cithara; in psalterio decem chordarum psallite illi.
+   - LXX: Ἐξομολογεῖσθε τῷ Κυρίῳ ἐν κιθάρᾳ, ἐν ψαλτηρίῳ δεκαχόρδῳ ψάλατε αὐτῷ.
    - BSB: Praise the LORD with the harp; make music to Him with ten strings.
    - KJV: Praise the LORD with harp: sing unto him with the psaltery and an instrument of ten strings.
-- **60:1** Hebrew 2, 10, 1000; Latin none
-   - Latin: Deus, qui nos adspernatus iracunde dissipasti, reconciliare nobis.
-   - 1738: Deus, qui nos adspernatus iracunde dissipasti, reconciliare nobis.
-   - WLC: לַ֭מְנַצֵּחַ עַל־שׁוּשַׁ֣ן עֵד֑וּת מִכְתָּ֖ם לְדָוִ֣ד לְלַמֵּֽד׃ בְּהַצּוֹת֨וֹ ׀ אֶ֥ת אֲרַ֣ם נַהֲרַיִם֮ וְאֶת־אֲרַ֪ם צ֫וֹבָ֥ה וַיָּ֤שָׁב יוֹאָ֗ב וַיַּ֣ךְ אֶת־אֱד֣וֹם בְּגֵיא־מֶ֑לַח שְׁנֵ֖ים עָשָׂ֣ר אָֽלֶף׃ אֱ֭לֹהִים זְנַחְתָּ֣נוּ פְרַצְתָּ֑נוּ אָ֝נַ֗פְתָּ תְּשׁ֣וֹבֵ֥ב לָֽנוּ׃
-   - BSB: You have rejected us, O God; You have broken us; You have been angry; restore us!
-   - KJV: O God, thou hast cast us off, thou hast scattered us, thou hast been displeased; O turn thyself to us again.
 - **62:11** Hebrew 2; Latin none
-   - Latin: Unum pronuntiat Deus, id quod ego non semel audivi, Dei esse potentiam.
+   - Latin: Ūnum prōnūntiat Deus, id quod ego nōn semel audīvī, Deī esse potentiam.
    - 1738: Vnum pronuntiat Deus, id quod ego non semel audiui, Dei esse potentiam.
    - WLC: אַחַ֤ת ׀ דִּבֶּ֬ר אֱלֹהִ֗ים שְׁתַּֽיִם־ז֥וּ שָׁמָ֑עְתִּי כִּ֥י עֹ֝֗ז לֵאלֹהִֽים׃
+   - Vulgate: Semel locutus est Deus; duo hæc audivi: quia potestas Dei est,
+   - LXX: Ἅπαξ ἐλάλησεν ὁ Θεὸς, δύο ταῦτα ἤκουσα, ὅτι τὸ κράτος τοῦ Θεοῦ·
    - BSB: God has spoken once; I have heard this twice: that power belongs to God,
    - KJV: God hath spoken once; twice have I heard this; that power belongeth unto God.
 - **68:17** Hebrew 1000, 10000; Latin 10, 1000
-   - Latin: Jovae quadrigae sunt non semel decem millia: multiplicia millia, in quibus est Dominus sinajensis in fano.
+   - Latin: Jōvæ quadrīgæ sunt nōn semel decem mīllia: multiplicia mīllia, in quibus est Dominus Sīnajēnsis in fānō.
    - 1738: Iouæ quadrigæ sunt non semel decem millia: multiplicia millia, in quibus est Dominus sinaiensis in fano.
    - WLC: רֶ֤כֶב אֱלֹהִ֗ים רִבֹּתַ֣יִם אַלְפֵ֣י שִׁנְאָ֑ן אֲדֹנָ֥י בָ֝֗ם סִינַ֥י בַּקֹּֽדֶשׁ׃
+   - Vulgate: Currus Dei decem millibus multiplex, millia lætantium; Dominus in eis in Sina, in sancto.
+   - LXX: Τὸ ἅρμα τοῦ Θεοῦ μυριοπλάσιον, χιλιάδες εὐθηνούντων· Κύριος ἐν αὐτοῖς ἐν Σινὰ ἐν τῷ ἁγίῳ.
    - BSB: The chariots of God are tens of thousands— thousands of thousands are they; the Lord is in His sanctuary as He was at Sinai.
    - KJV: The chariots of God are twenty thousand, even thousands of angels: the Lord is among them, as in Sinai, in the holy place.
 - **91:7** Hebrew 1000, 10000; Latin 10, 1000
-   - Latin: Etiamsi tibi ad laevam mille, ad dextram decem millia occumbant, non modo id te non attinget,
+   - Latin: Etiamsī tibi ad lævam mīlle, ad dextram decem mīllia occumbant, nōn modo id tē nōn attinget,
    - 1738: Etiamsi tibi ad læuam mille, ad dextram decem millia occumbant, non modo id te non attinget,
    - WLC: יִפֹּ֤ל מִצִּדְּךָ֨ ׀ אֶ֗לֶף וּרְבָבָ֥ה מִימִינֶ֑ךָ אֵ֝לֶ֗יךָ לֹ֣א יִגָּֽשׁ׃
+   - Vulgate: Cadent a latere tuo mille, et decem millia a dextris tuis; ad te autem non appropinquabit.
+   - LXX: Πεσεῖται ἐκ τοῦ κλίτους σου χιλιὰς, καὶ μυριὰς ἐκ δεξιῶν σου, πρὸς σὲ δὲ οὐκ ἐγγιεῖ.
    - BSB: Though a thousand may fall at your side, and ten thousand at your right hand, no harm will come near you.
    - KJV: A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee.
 - **107:32** Hebrew none; Latin 6
-   - Latin: eum in hominum coetu extollentes, et in senum consessu collaudantes,
+   - Latin: eum in hominum cœtū extollentēs, et in senum cōnsessū conlaudantēs,
    - 1738: eum in hominum cœtu extollentes, et in senum consessu collaudantes,
    - WLC: וִֽ֭ירֹמְמוּהוּ בִּקְהַל־עָ֑ם וּבְמוֹשַׁ֖ב זְקֵנִ֣ים יְהַלְלֽוּהוּ׃
+   - Vulgate: Et exaltent eum in ecclesia plebis, et in cathedra seniorum laudent eum.
+   - LXX: Ὑψωσάτωσαν αὐτὸν ἐν ἐκκλησίᾳ λαοῦ, καὶ ἐν καθέδρᾳ πρεσβυτέρων αἰνεσάτωσαν αὐτόν.
    - BSB: Let them exalt Him in the assembly of the people and praise Him in the council of the elders.
    - KJV: Let them exalt him also in the congregation of the people, and praise him in the assembly of the elders.
 - **144:13** Hebrew none; Latin 10
-   - Latin: Penaria nostra alte referta sunt, ab alia annona in aliam: balantes nostrae millecuplis, decies millecuplis per vicos nostros fetibus augentur.
+   - Latin: Penāria nostra altē referta sunt, ab aliā annōnā in aliam: bālantēs nostræ millecuplīs, deciēs millecuplīs per vīcōs nostrōs fētibus augentur.
    - 1738: Penaria nostra alte referta sunt, ab alia annona in aliam: balantes nostræ millecuplis, decies millecuplis per vicos nostros fetibus augentur.
    - WLC: מְזָוֵ֣ינוּ מְלֵאִים֮ מְפִיקִ֥ים מִזַּ֗ן אֶ֫ל־זַ֥ן צֹאונֵ֣נוּ מַ֭אֲלִיפוֹת מְרֻבָּב֗וֹת בְּחוּצוֹתֵֽינוּ׃
+   - Vulgate: Promptuaria eorum plena, eructantia ex hoc in illud; oves eorum fœtosæ, abundantes in egressibus suis;
+   - LXX: Τὰ ταμεῖα αὐτῶν πλήρη, ἐξερευγόμενα ἐκ τούτου εἰς τοῦτο· τὰ πρόβατα αὐτῶν πολυτόκα, πληθύνοντα ἐν ταῖς ἐξόδοις αὐτῶν·
    - BSB: Our storehouses will be full, supplying all manner of produce; our flocks will bring forth thousands, tens of thousands in our fields.
    - KJV: That our garners may be full, affording all manner of store: that our sheep may bring forth thousands and ten thousands in our streets:
 
-## Short (8 verses)
+## Short (1 verses)
 
 Latin words against Hebrew words, below 0.5 of the book's median ratio.
 
-- **47:1** 7 Latin words, 12 Hebrew
-   - Latin: Omnes nationes, adplaudite, acclamantes ovante voce Deo.
-   - 1738: Omnes nationes, adplaudite, acclamantes ouante voce Deo.
-   - WLC: לַמְנַצֵּ֬חַ ׀ לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃ כָּֽל־הָ֭עַמִּים תִּקְעוּ־כָ֑ף הָרִ֥יעוּ לֵ֝אלֹהִ֗ים בְּק֣וֹל רִנָּֽה׃
-   - BSB: Clap your hands, all you peoples; shout unto God with a voice of triumph.
-   - KJV: O clap your hands, all ye people; shout unto God with the voice of triumph.
-- **52:1** 12 Latin words, 23 Hebrew
-   - Latin: Quid gloriaris in prave factis, o ferox? quum quotidiana sit Dei clementia.
-   - 1738: Quid gloriaris in praue factis, o ferox? quum quotidiana sit Dei clementia.
-   - WLC: לַמְנַצֵּ֗חַ מַשְׂכִּ֥יל לְדָוִֽד׃ בְּב֤וֹא ׀ דּוֹאֵ֣ג הָאֲדֹמִי֮ וַיַּגֵּ֪ד לְשָׁ֫א֥וּל וַיֹּ֥אמֶר ל֑וֹ בָּ֥א דָ֝וִ֗ד אֶל־בֵּ֥ית אֲחִימֶֽלֶךְ׃ מַה־תִּתְהַלֵּ֣ל בְּ֭רָעָה הַגִּבּ֑וֹר חֶ֥סֶד אֵ֝֗ל כָּל־הַיּֽוֹם׃
-   - BSB: Why do you boast of evil, O mighty man? The loving devotion of God endures all day long.
-   - KJV: Why boastest thou thyself in mischief, O mighty man? the goodness of God endureth continually.
-- **54:1** 11 Latin words, 17 Hebrew
-   - Latin: Deus, per tuum nomen serva me, per tuas vires patrocinare mihi.
-   - 1738: Deus, per tuum nomen serua me, per tuas vires patrocinare mihi.
-   - WLC: לַמְנַצֵּ֥חַ בִּנְגִינֹ֗ת מַשְׂכִּ֥יל לְדָוִֽד׃ בְּב֣וֹא הַ֭זִּיפִים וַיֹּאמְר֣וּ לְשָׁא֑וּל הֲלֹ֥א דָ֝וִ֗ד מִסְתַּתֵּ֥ר עִמָּֽנוּ׃ אֱ֭לֹהִים בְּשִׁמְךָ֣ הוֹשִׁיעֵ֑נִי וּבִגְבוּרָתְךָ֥ תְדִינֵֽנִי׃
-   - BSB: Save me, O God, by Your name, and vindicate me by Your might!
-   - KJV: Save me, O God, by thy name, and judge me by thy strength.
-- **60:1** 8 Latin words, 27 Hebrew
-   - Latin: Deus, qui nos adspernatus iracunde dissipasti, reconciliare nobis.
-   - 1738: Deus, qui nos adspernatus iracunde dissipasti, reconciliare nobis.
-   - WLC: לַ֭מְנַצֵּחַ עַל־שׁוּשַׁ֣ן עֵד֑וּת מִכְתָּ֖ם לְדָוִ֣ד לְלַמֵּֽד׃ בְּהַצּוֹת֨וֹ ׀ אֶ֥ת אֲרַ֣ם נַהֲרַיִם֮ וְאֶת־אֲרַ֪ם צ֫וֹבָ֥ה וַיָּ֤שָׁב יוֹאָ֗ב וַיַּ֣ךְ אֶת־אֱד֣וֹם בְּגֵיא־מֶ֑לַח שְׁנֵ֖ים עָשָׂ֣ר אָֽלֶף׃ אֱ֭לֹהִים זְנַחְתָּ֣נוּ פְרַצְתָּ֑נוּ אָ֝נַ֗פְתָּ תְּשׁ֣וֹבֵ֥ב לָֽנוּ׃
-   - BSB: You have rejected us, O God; You have broken us; You have been angry; restore us!
-   - KJV: O God, thou hast cast us off, thou hast scattered us, thou hast been displeased; O turn thyself to us again.
-- **84:1** 6 Latin words, 11 Hebrew
-   - Latin: O amabiles tuas sedes, Jova armipotens.
-   - 1738: O amabiles tuas sedes, Ioua armipotens.
-   - WLC: לַמְנַצֵּ֥חַ עַֽל־הַגִּתִּ֑ית לִבְנֵי־קֹ֥רַח מִזְמֽוֹר׃ מַה־יְּדִיד֥וֹת מִשְׁכְּנוֹתֶ֗יךָ יְהוָ֥ה צְבָאֽוֹת׃
-   - BSB: How lovely is Your dwelling place, O LORD of Hosts!
-   - KJV: How amiable are thy tabernacles, O LORD of hosts!
-- **88:1** 9 Latin words, 18 Hebrew
-   - Latin: Jova meae Deus salutis, apud quem dies noctesque conqueror,
-   - 1738: Ioua meæ Deus salutis, apud quem dies noctesque conqueror,
-   - WLC: שִׁ֥יר מִזְמ֗וֹר לִבְנֵ֫י קֹ֥רַח לַמְנַצֵּ֣חַ עַל־מָחֲלַ֣ת לְעַנּ֑וֹת מַ֝שְׂכִּ֗יל לְהֵימָ֥ן הָאֶזְרָחִֽי׃ יְ֭הוָה אֱלֹהֵ֣י יְשׁוּעָתִ֑י יוֹם־צָעַ֖קְתִּי בַלַּ֣יְלָה נֶגְדֶּֽךָ׃
-   - BSB: O LORD, the God of my salvation, day and night I cry out before You.
-   - KJV: O LORD God of my salvation, I have cried day and night before thee:
-- **102:1** 8 Latin words, 14 Hebrew
-   - Latin: Jova, audi meas preces, et meam admitte querimoniam.
-   - 1738: Ioua, audi meas preces, et meam admitte querimoniam.
-   - WLC: תְּ֭פִלָּה לְעָנִ֣י כִֽי־יַעֲטֹ֑ף וְלִפְנֵ֥י יְ֝הוָ֗ה יִשְׁפֹּ֥ךְ שִׂיחֽוֹ׃ יְ֭הוָה שִׁמְעָ֣ה תְפִלָּתִ֑י וְ֝שַׁוְעָתִ֗י אֵלֶ֥יךָ תָבֽוֹא׃
-   - BSB: Hear my prayer, O LORD; let my cry for help come before You.
-   - KJV: Hear my prayer, O LORD, and let my cry come unto thee.
 - **124:1** 6 Latin words, 10 Hebrew
-   - Latin: Nisi Jova nobis adfuisset,(dicant Israelitae,)
+   - Latin: Nisi Jōva nōbīs adfuisset, (dīcant Isrāēlītæ,)
    - 1738: Nisi Ioua nobis adfuisset,(dicant Israelitæ,)
    - WLC: שִׁ֥יר הַֽמַּעֲל֗וֹת לְדָ֫וִ֥ד לוּלֵ֣י יְ֭הוָה שֶׁהָ֣יָה לָ֑נוּ יֹֽאמַר־נָ֝א יִשְׂרָאֵֽל׃
+   - Vulgate: Canticum graduum. [Nisi quia Dominus erat in nobis, dicat nunc Israël,
+   - LXX: Ὠδὴ τῶν ἀναβαθμῶν. Εἰ μὴ ὅτι Κύριος ἦν ἐν ἡμῖν, εἰπάτω δὴ Ἰσραὴλ,
    - BSB: If the LORD had not been on our side— let Israel now declare—
    - KJV: If it had not been the LORD who was on our side, now may Israel say;

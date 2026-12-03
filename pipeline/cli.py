@@ -375,6 +375,12 @@ def main(argv):
     elif args.command == "notes":
         for name in args.names:
             print(f"→ {notes.write(name).relative_to(paths.ROOT).as_posix()}")
+            book = books.select([name])[0]
+            if book.testament != "novum":
+                from pipeline import otnotes
+                for key in otnotes.unchecked(book.osis):
+                    print(f"warning: the {otnotes.NAMES[key]}'s numbering is unchecked for {book.osis} "
+                          f"(data/versification/{key}.map.tsv): check it before reading the candidates")
     elif args.command == "gold":
         for osis, rows in gold.build(args.names).items():
             chapters = len({vid.rsplit(".", 1)[0] for vid, *_ in rows})
