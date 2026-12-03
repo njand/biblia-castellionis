@@ -2,14 +2,29 @@
 
 ## Now
 
+- **The Vulgate and Septuagint beside Proverbs** (2026-12-02, side session): both maps in `data/versification/`
+  now check Proverbs, so `pipeline build Prov --only site` offers both. Checked as Leviticus–Job were: verse counts,
+  the differing chapters read beside the KJV, then every verse's length against the KJV's (no unexplained runs).
+  **Vulgate**: numbered as the KJV in all 31 chapters, no shift rows; its additions, most from the Greek (4:27, 6:11,
+  10:4, 13:13, 15:5, 18:22, 25:10, 27:21 etc.), stay inside their verses; 2:17's second half opens its 2:18 (left as
+  is). **Septuagint** (Brenton): numbered as the Hebrew, with gaps where it lacks verses (1:16, 4:7, 8:33, 11:4, 13:6,
+  15:31, 16:1, 16:3, 18:23–24, 19:1–2, 20:14–19, 21:5, 22:6, 23:23; empty beside the Latin). Everything else is now
+  aligned, including the reordered chapters: Brenton's 24:22f–t → KJV 30:1–14, 24:35–53 → 30:15–33, 24:54–62 →
+  31:1–9; 15:27a, 28a, 29a–b → 16:6–9; 16:9 → 16:4 (its 16:7–8, sayings the Hebrew lacks, inside 16:5); 20:9a–c →
+  20:20–22; 31:26 and 31:27 swapped. His other lettered additions (24:22a–e, 9:18a–d, etc.) show inside the verse they
+  follow. **Code**: so that lettered verses can be moved, `parallel.parse_usfm(letters=True)` keeps the letter,
+  `fetch` writes it as a `letter` column in `sources/parallel/<key>/*.tsv` (`fetch parallel lxx` rerun; other texts
+  pick it up on their next fetch), and a map row may name one (`Prov.24.22f-t  Prov.30.1`; Brenton letters without
+  j); two tests. Small leftovers of Brenton's own text: KJV 30:1 begins with the end of his bracketed addition
+  (*… μετανόει.]*), and his 31:27 (now at 31:26) ends with *Ἡ δὲ ἐλεημοσύνη αὐτῆς*, which runs on into 31:28. Tests
+  pass. Committed.
 - **Proverbs 1–31 settled for now, with 17 notes** (2026-12-02, your "Accept all, settle"; phase 2 begun the same day):
   `text/PRO.usfm`, titled *Solomōnis Prōverbia*; `data/review/prov1-31-edition.md`. Verse on the BSB's lines;
   Castellio's sixteen Greek additions inside their verses, fifteen noted (*Castelliō ex Græcō addit*), and notes at
   14:33, 14:34; 9:18 *in*, 25:7 *tuīs*, 3:20 *æthra* from 1554/1573; the printed text corrected at 2:7, 10:1 (its
   heading *Solomonis sententiæ.*, lost in phase 1) and 22:12; settled slips fixed in Esther 1:19, 8:8, Job 24:2, Num
   10:32 (`settled-fixes-prov.md`); spelling rules added (`orthography.tsv`, *Proverbs (Claude, 2026-12-02)*), two of
-  Claude's Esther rules rejected. The site offers no Vulgate or Septuagint beside Proverbs yet (their maps unchecked
-  for it; a side session is checking them). Committed.
+  Claude's Esther rules rejected. The Vulgate and Septuagint beside it: the entry above. Committed.
 - **Proverbs' printed text approved for now** (2026-12-02, your "Yes, approve"; begun 2026-12-01 on "Another
   workstation is currently working on Psalms. Start work on the next book."): `text/orig/PRO.usfm`, titled
   *SOLOMONIS PROVERBIA* as the page prints it (`data/review/prov1-31-transcription.md`). 1738's leaves 718–741 read

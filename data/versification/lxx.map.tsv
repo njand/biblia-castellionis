@@ -17,6 +17,7 @@ Ezra	=	checked against the KJV 2026-12-01 (verse counts, then the differing chap
 Neh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading); Brenton's 2 Esdras 11-23
 Esth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading); Brenton's Greek Esther, its additions inside the verses they follow
 Job	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
+Prov	=	checked against the KJV 2026-12-02 (verse counts, then the differing chapters by reading); Brenton lacks verses the Hebrew has (1:16, 4:7, 8:33, 11:4, 13:6, 15:31, 16:1, 16:3, 18:23-24, 19:1-2, 20:14-19, 21:5, 22:6, 23:23), and his lettered additions show inside the verses they follow
 Gen.32.1	Gen.31.55	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Gen.32.2-33	Gen.32.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.7.26-29	Exod.8.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
@@ -76,3 +77,15 @@ Neh.3.33-37	Neh.4.1	as the Hebrew (OSHB VerseMap, CC BY 4.0); Brenton lacks KJV 
 Neh.4.1-17	Neh.4.7	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Neh.10.1	Neh.9.38	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Neh.10.2-40	Neh.10.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Prov.15.27a	Prov.16.6	Brenton's 15:27a, 28a, 29a-b are KJV 16:6-9, each moved to the KJV's place
+Prov.15.28a	Prov.16.7	Brenton's 15:27a, 28a, 29a-b are KJV 16:6-9, each moved to the KJV's place
+Prov.15.29a-b	Prov.16.8	Brenton's 15:27a, 28a, 29a-b are KJV 16:6-9, each moved to the KJV's place
+Prov.16.7	Prov.16.5	Brenton's 16:7-8 (sayings the Hebrew lacks) show inside 16:5, the verse they follow
+Prov.16.8	Prov.16.5	Brenton's 16:7-8 (sayings the Hebrew lacks) show inside 16:5, the verse they follow
+Prov.16.9	Prov.16.4	Brenton's 16:9 is KJV 16:4
+Prov.20.9a-c	Prov.20.20	Brenton's 20:9a-c are KJV 20:20-22 (he lacks KJV 20:14-19)
+Prov.24.22f-t	Prov.30.1	the Septuagint has KJV 30:1-14 after 24:22 (Brenton's 24:22f-t), 24:23-34 after them
+Prov.24.35-53	Prov.30.15	the Septuagint has KJV 30:15-33 after 24:34 (Brenton's 24:35-53)
+Prov.24.54-62	Prov.31.1	the Septuagint has KJV 31:1-9 after 30:33 (Brenton's 24:54-62), then chapters 25-29, then 31:10-31
+Prov.31.26	Prov.31.27	Brenton's 31:26 is KJV 31:27, his 31:27 KJV 31:26
+Prov.31.27	Prov.31.26	Brenton's 31:26 is KJV 31:27, his 31:27 KJV 31:26

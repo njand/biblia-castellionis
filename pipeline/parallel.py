@@ -52,13 +52,15 @@ def strip_inline(text, keep=()):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def parse_usfm(source, keep=(), ranges=False):
+def parse_usfm(source, keep=(), ranges=False, letters=False):
     """Return (usfm book code, [(chapter, verse, text, marks, layout)]).
 
     `marks` are the markers met between the previous verse and this one (paragraph, poetry, headings);
     `layout` is the verse text with the layout markers that fall inside it kept inline ("… wicked, \\q2 or …"),
     and the character markers named in `keep` (e.g. "qt" keeps \\qt …\\qt*). With `ranges`, a verse range \\v 12-83
-    keeps its range (tsv.Verse: the edition's own USFM, Num 7); otherwise it is its first verse (the parallel texts)."""
+    keeps its range (tsv.Verse: the edition's own USFM, Num 7); otherwise it is its first verse (the parallel texts).
+    With `letters`, each row ends with the letter of a lettered verse (Brenton's \\v 22f, "" for none): the verse
+    itself is 22, so an addition stays inside the verse it follows unless the text's map moves it."""
     code, chapter, rows, marks = None, 0, [], []
     # A verse can start mid-line ("\q1 \v 2 …"), so each \v begins a line of its own.
     lines = [piece for line in source.splitlines() for piece in re.split(r"(?=\\v\s)", line)]
@@ -76,8 +78,8 @@ def parse_usfm(source, keep=(), ranges=False):
             marks = []
         elif marker == "v":
             number, _, text = rest.partition(" ")
-            found = re.match(r"\d+(?:-\d+)?", number).group()
-            rows.append([chapter, tsv.parse_number(found) if ranges else int(found.split("-")[0]), text, marks])
+            found, letter = re.match(r"(\d+(?:-\d+)?)([a-z]?)", number).groups()
+            rows.append([chapter, tsv.parse_number(found) if ranges else int(found.split("-")[0]), text, marks, letter])
             marks = []
         elif marker in LAYOUT:
             if rest.strip() and rows:
@@ -91,13 +93,13 @@ def parse_usfm(source, keep=(), ranges=False):
         elif rows and marker not in ("toc1", "toc2", "toc3", "h", "mt", "mt1", "mt2", "ide", "rem", "cl", "cp", "cls"):
             rows[-1][2] += " " + line.strip()
     out = []
-    for c, v, raw, m in rows:
+    for c, v, raw, m, letter in rows:
         # parts = [text, marker, text, marker, text, …]
         parts = LAYOUT_SPLIT.split(raw)
         texts = [strip_inline(part) for part in parts[0::2]]
         kept = [strip_inline(part, keep) for part in parts[0::2]] if keep else texts
         layout = kept[0] + "".join(f" \\{marker} {text}" for marker, text in zip(parts[1::2], kept[1:]))
-        out.append((c, v, " ".join(t for t in texts if t), " ".join(m), layout.strip()))
+        out.append((c, v, " ".join(t for t in texts if t), " ".join(m), layout.strip()) + ((letter,) if letters else ()))
     return code, out
 
 
@@ -113,10 +115,11 @@ def fetch(text: Text, refresh=False):
         return 0
     count = 0
     for usfm_file in sorted(unpacked.rglob("*.usfm")) + sorted(unpacked.rglob("*.SFM")):
-        code, rows = parse_usfm(usfm_file.read_text(encoding="utf-8-sig"))
+        code, rows = parse_usfm(usfm_file.read_text(encoding="utf-8-sig"), letters=True)
         for osis, part in book_parts(text.key, code, rows):
-            tsv.write(folder / f"{osis}.tsv", [(tsv.verse_id(osis, c, v), t, m, layout) for c, v, t, m, layout in part],
-                      header=("id", "text", "marks", "layout"))
+            tsv.write(folder / f"{osis}.tsv", [(tsv.verse_id(osis, c, v), t, m, layout, letter)
+                                               for c, v, t, m, layout, letter in part],
+                      header=("id", "text", "marks", "layout", "letter"))
             count += 1
     return count
 
@@ -203,11 +206,18 @@ def _parse_ref(text):
     return book, int(chapter), int(first), int(last or first)
 
 
+# Brenton letters the verses he adds without j (1 Kgs 12:24a-z, Prov 24:22a-t).
+LETTERS = "abcdefghiklmnopqrstuvwxyz"
+LETTERED = re.compile(r"(\w+)\.(\d+)\.(\d+)([a-z])(?:-([a-z]))?$")
+
+
 def verse_map(key):
     """The rows of data/versification/<key>.map.tsv as ({book: note} of books checked against the KJV,
-    [(book, chapter, first, last, target book, target chapter, target first)], {(book, chapter): (note, first verse,
-    last verse)} of the verses that cannot be aligned: a target `-`; `Exod.37-39` names whole chapters, `Exod.36.8-38`
-    verses). None when the text has no map (it is numbered as the KJV throughout)."""
+    [(book, chapter, first, last, target book, target chapter, target first, letters)], {(book, chapter): (note, first
+    verse, last verse)} of the verses that cannot be aligned: a target `-`; `Exod.37-39` names whole chapters,
+    `Exod.36.8-38` verses). `letters` is None for verses, or (first, last) for a lettered verse's additions:
+    `Prov.24.22f-t` moves Brenton's 24:22f-t (KJV 30:1-14), and its 24:22 and 22a-e stay. None when the text has no
+    map (it is numbered as the KJV throughout)."""
     path = paths.VERSIFICATION / f"{key}.map.tsv"
     if not path.exists():
         return None
@@ -216,6 +226,13 @@ def verse_map(key):
         source, target = row["source"], row["target"]
         if target == "=":
             checked[source] = row["note"]
+            continue
+        lettered = LETTERED.match(source)
+        if lettered:
+            book, chapter, verse, first_letter, last_letter = lettered.groups()
+            tbook, tchapter, tfirst, _ = _parse_ref(target)
+            shifts.append((book, int(chapter), int(verse), int(verse), tbook, tchapter, tfirst,
+                           (first_letter, last_letter or first_letter)))
             continue
         book, chapter, first, last = _parse_ref(source)
         if target == "-":
@@ -226,7 +243,9 @@ def verse_map(key):
                 unaligned[(book, chapter)] = (row["note"], first, last)
             continue
         tbook, tchapter, tfirst, _ = _parse_ref(target)
-        shifts.append((book, chapter, first, last, tbook, tchapter, tfirst))
+        shifts.append((book, chapter, first, last, tbook, tchapter, tfirst, None))
+    # a lettered verse's own row comes first, so it wins over a row for its verse number
+    shifts.sort(key=lambda shift: shift[7] is None)
     return checked, shifts, unaligned
 
 
@@ -236,13 +255,14 @@ def aligned(key, osis, sources=None):
     path = (sources or paths.SOURCES) / "parallel" / key / f"{osis}.tsv"
     if not path.exists():
         return None
-    return realign(key, osis, [(row["id"], row["text"]) for row in tsv.read(path)])
+    return realign(key, osis, [(row["id"] + row.get("letter", ""), row["text"]) for row in tsv.read(path)])
 
 
 def realign(key, osis, rows, join=lambda a, b: f"{a} {b}"):
     """[(source id, value)] numbered as the text `key` numbers them → ({kjv id: value}, {chapter: note}) as `aligned`
-    gives, or None when the text's numbering is unchecked for this book. `join` merges two verses the KJV joins (the
-    OT notes' Hebrew word lists, from the OSHB, which numbers as the WLC)."""
+    gives, or None when the text's numbering is unchecked for this book. A source id may end in a letter (Brenton's
+    `Prov.24.22f`): unless the map moves it, the addition joins the verse it follows. `join` merges two verses the KJV
+    joins (the OT notes' Hebrew word lists, from the OSHB, which numbers as the WLC)."""
     mapping = verse_map(key)
     if mapping is None:
         return dict(rows), {}
@@ -251,13 +271,20 @@ def realign(key, osis, rows, join=lambda a, b: f"{a} {b}"):
         return None
     out = {}
     for vid, text in rows:
+        letter = vid[-1] if vid[-1].isalpha() else ""
+        vid = vid.rstrip(LETTERS)
         book, chapter, verse = tsv.parse_id(vid)
         gap = unaligned.get((book, chapter))
         if gap and gap[1] <= verse <= gap[2]:
             continue
-        for sbook, sc, first, last, tbook, tc, tfirst in shifts:
-            if (sbook, sc) == (book, chapter) and first <= verse <= last:
+        for sbook, sc, first, last, tbook, tc, tfirst, letters in shifts:
+            if (sbook, sc) != (book, chapter) or not first <= verse <= last:
+                continue
+            if letters is None:
                 vid = tsv.verse_id(tbook, tc, tfirst + verse - first)
+                break
+            if letter and letters[0] <= letter <= letters[1]:
+                vid = tsv.verse_id(tbook, tc, tfirst + LETTERS.index(letter) - LETTERS.index(letters[0]))
                 break
         out[vid] = join(out[vid], text) if vid in out else text       # two verses joined in the KJV
     gaps = {c: note for (book, c), (note, _, _) in unaligned.items() if book == osis}
