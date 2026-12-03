@@ -103,6 +103,23 @@ class Usfm(unittest.TestCase):
         self.assertEqual(rows[1][:4], (1, 2, "But his delight is in the law.", "q1"))
         self.assertEqual(rows[2][:4], (2, 1, "Why do the nations rage?", "p"))
 
+    def test_lettered_verses(self):
+        source = ("\\id PRO\n\\c 24\n\\v 22 For their calamity\n\\v 22a A son that keepeth\n\\v 22f Fear my words\n"
+                  "\\v 23 These things")
+        code, rows = parallel.parse_usfm(source, letters=True)
+        self.assertEqual([(c, v, letter) for c, v, *_, letter in rows],
+                         [(24, 22, ""), (24, 22, "a"), (24, 22, "f"), (24, 23, "")])
+        self.assertEqual(len(parallel.parse_usfm(source)[1][0]), 5)
+
+    def test_lettered_verses_realigned(self):
+        # Brenton's 24:22a stays inside 24:22; 24:22f-t are KJV 30:1-14 (lxx.map.tsv)
+        rows = [("Prov.24.22", "a"), ("Prov.24.22a", "b"), ("Prov.24.22f", "c"), ("Prov.24.22t", "d"),
+                ("Prov.24.35", "e"), ("Prov.15.29b", "f"), ("Prov.15.29", "g")]
+        found, gaps = parallel.realign("lxx", "Prov", rows)
+        self.assertEqual(found, {"Prov.24.22": "a b", "Prov.30.1": "c", "Prov.30.14": "d", "Prov.30.15": "e",
+                                 "Prov.16.9": "f", "Prov.15.29": "g"})
+        self.assertEqual(gaps, {})
+
     def test_book_parts(self):
         rows = [(10, 44, "a", "", "a"), (11, 1, "b", "", "b"), (23, 31, "c", "", "c")]
         self.assertEqual(parallel.book_parts("lxx", "EZR", rows),
