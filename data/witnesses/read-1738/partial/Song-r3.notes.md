@@ -1,0 +1,55 @@
+# Song of Songs, reader 3 (sheets 020-028, rows 272-395)
+
+- Margin numbers in this stretch sit slightly below the line where the verse begins (the digit straddles the next line). I put #N on the line where the sense begins: #3 Tu Tirsa (273), #4 Auerte (276), #6 dentes (278), #7 Putamini (282). The vote's #2 at "tu Hiero-" (274) removed: the 2 stands at row 271/272 (6:2 begins earlier).
+- 1738's numbers here do not follow KJV: 3 at Tu Tirsa (KJV 6:4), 4 at Auerte (KJV 6:5), 5 at "Tuus capillus" (mid KJV 6:5), 6 dentes, 7 Putamini (= KJV 6:6, 6:7).
+- A line is missing from the vote between rows 276 and 277 (754/0 l.64-65: "los ex meo conspectu, qui me sub-/limem tollunt. Tuus capillus"; its text is merged into rows 312-313 with column 1). #5 stands by "Tuus capillus".
+- Row 284: small type, a footnote line (end of a note: "...tor, et amicæ voces imitatur."); written as %.
+- Row 285: the crop shows "ma-" to the left of "pulchrior": from the neighbouring line/column, not part of this row.
+- Row 286: right-margin 11 on this line; #11 at "In nucum" (vote had #3 at line start, wrong).
+- Row 290: margin 12 on this line; #12 at "Inscientem".
+- Row 291: a superscript footnote mark (a small italic letter, looks like l or t) before "meus"; it keys the footnote at row 331 "l) velocissimam." (Aminadabi quadrigarum). Not written in the text column; please add in the house mark form if marks are kept inline.
+- Row 292: margin 13 at "Reuertere".
+- Row 294: margin 14 at "Quid Sulamitham": 1738 numbers 14 verses in ch. 6 (KJV 6:13b = 1738's 6:14). Vote had #5.
+- Rows 286-296: the crops show the ends of column 0's lines on the left (turri-, miles:, myrrha, aureæ, ...): not part of these rows.
+- Rows 276a, 276b (added): 754/0 lines 64-65, missing from the vote as rows of their own (the OCR merged them into rows 312-313 with column 1). Read from the left edge of the crops of 312-313 ("me sub-", "capillus") and the OCR ("losexmeoconfpediu, qui me Tub-" / "limem tollunt. Tuus capillus"): "los ex meo conspectu, qui me sub- / limem tollunt. #5 Tuus capillus". The start of 276a ("los ex meo conspectu") is not visible in my crops; check on the page. #5 here from the margin 5 seen beside row 277.
+- Row 297 \c 7 kept; 298 drop capital Q with "Vam" (QVam).
+- Ch. 7 margin numbers: 2 Vmbilicus (302), 3 Duæ (305), 4 Ceruicula (307), 5 Capitulum (311), 6 Quam formosa (314; vote had #4 mid-line). 
+- Row 312-313: column 1 text only kept (bes Carmeli ... / los regiæ purpuræ fistulis vinctæ,).
+- Row 314: the line runs on to "amo-" (vote cut it at "es"); next row 315 begins "re delicatula".
+- Rows 283a-283i (added): 754/0 lines 73-81 (6:8-10a), which the OCR merged into rows 321-329 with column 1's lines. Their place is after row 283 (before footnote row 284). Only the line ends are visible in my crops (o-, ...numeræ, ...olumbu-, ...matercu-, lectissi-, ...am præ-, reginæ, Quæ est); the rest is from the OCR, normalized to the obvious reading: check on the page. Uncertain: "Quum" (OCR ",Qmim"; could be "Quum" or "Quam"), "pedissequæ" (OCR "pedisffequx", i.e. long-s ss), "mulierculæ" (OCR "roulierculx").
+- Margin numbers in 283a-i not seen. #8 at "Quum sint", #10 at "Quæ est ista" inferred from 1738's run (7 Putamini ... 11 In nucum); the OCR shows "9" at the start of line 77 (283e), placed at "hæc vna mea columbu-" (283c) by sense: check.
+- Ch. 7 right-margin numbers: 7 Ista tua statura (315), 8 Volo (317), 9 Ego sum amici mei (324), 10 Ad-/es (325), 11 Mane visemus (327). 1738 has no number at "et tuum guttur" (KJV 7:9), so from 9 on it runs one behind KJV. Vote's #5, #6, #7 misplaced.
+- Row 322: a superscript footnote mark (n) before "amico", keying footnote "n) mihi, qui tuus sum amicus..." (row 331); not written inline.
+- Row 316: no parenthesis before "similis" (the vote's "(" is noise).
+- Row 318: "prehendere" (the print looks like "prchendere"? the e is slightly broken; read prehendere).
+- Row 329: column 1 part only ("an flores explicauerint vites, an"); its column 0 part ("ista, quæ emergit vt aurora, luna") is row 283i.
+- Row 330 "flore-" stands alone at the right foot of the column: the catchword, written as %. Row 334 then begins "floreant punicæ." The f is lost in the gutter (only "loreant" visible); "floreant" (subjunctive, not "florerent") as printed. Full stop after punicæ? The mark looks like a comma or full stop, read "." ; check.
+- Row 331: footnote line; the start ("l) velocissimam. n) mihi, q-") is from the OCR, my crop shows from "...ui tuus sum amicus; sed balbutit hic dormitans ama-". The note continues on the next page (not found among my rows; maybe rows 362-364). The mark "l)" (OCR "1)") uncertain: l or t.
+- Rows 332-333: running head CANTICORVM and "Cap. 7. 8." (C cut off in the crop), written as %.
+- Row 335: a mark over the final o of "indulgebo" (looks like a grave accent, indulgebò); written plain; check on the page.
+- Row 337: "omnis" (doubts list: vote "omnia", 1750 omnis): the crop reads omnis.
+- Row 338: "tum" (t cut off in the gutter; "um" visible).
+- Row 341: an italic line between \c 8 (row 340) and the drop capital V: "est fructum ferens vberiorem." Not verse text; perhaps the end of a footnote or a gloss carried over. Written as %; the vote's #1 moved to VTinam. Check on the page.
+- Row 342: drop capital V; a superscript mark (y?) after "VTinam", keying footnote y) (row 363); not inline. "mihi" (vote "mini").
+- Rows 344-361 (755 col 0): the left margin is lost in the gutter in my crops, so the verse numbers were not seen. #2 Te ego (347), #3 tu me tua sinistra (351), #4 Obtestor (353), #5 Quæ est ista (356), #6 Admoue (361) placed by sense (KJV 8:2-6), unverified: check the margin on the page.
+- Row 351: "darem" (doubts: vote "arem"; d visible), "sini-" / 352 "stra" (vote "fini-/ta").
+- Row 351 crop: a wide gap between "bibere:" and "tu" (spacing only).
+- Row 358: "innixa" lower case (vote "Innixa").
+- Row 359: "enixa" (doubts: vote "eutæa"); the crop reads enixa, so lines 359 and 360 both have "enixa": as printed.
+- Row 362 "riferis.": its crop repeats row 361; "rif" shows at the right edge of the 361 crop, i.e. it is column 1's last line, completing "odo-" (row 394) at the end of the book; the OCR's "riferoi." read as "riferis." (unseen whole). Its place is after row 394.
+- Rows 363-364: footnotes. The mark of 363 looks like x) (OCR "j»)"); the y) and z) after it. 363 "suspicione osculari" from the OCR (my crop ends at "sine cui"): check. 364 "læderet" (end partly hidden), "laboret" and the z) note from the OCR (crop ends at "labo"). The note l)/n) on 754 (row 331) ends "ama-" and its continuation was not found in my rows.
+- Row 368: "(feruor)" in italics.
+- Row 369: "iouano" lower case as printed; right-margin 7 at "Non".
+- Row 372: "domus" (vote "domui"). 373: "cultates" (fa-/cultates; vote "cilitates"), "ta-/men".
+- Row 374: superscript mark y before "despectui" (keys "y) frustra laboret"), not inline; margin 8 at "Est nobis".
+- Row 375: "mammulas" (doubts: vote "mammulae"; the crop reads mammulas).
+- Margin numbers: 9 Si murus (378), 10 Ego sum murus (381), 11 Vi-/neam (383). Vote's #2/#3 wrong.
+- Row 381: "meæ" (doubts: vote "me").
+- Row 382: ends with a colon "turriculæ:".
+- Row 384: "Baalhamo-/ne" (hyphen; vote "."), row 385 "le-/ge".
+- Row 388: margin 12 at "Vinea mea"; "mea," (vote "mea.,": only a comma seen; a speck before it).
+- Row 389: superscript mark z before "mille" (keys "z) scilicet argenteos pendet"), not inline.
+- Margin 13 at "Quæ sedes" (390), 14 at "Fuge" (392). So 1738's ch. 8 has 14 verses as KJV, but its 8:1-7 numbering was not seen (gutter); 8 = Est nobis paruula, as KJV.
+- Row 394: "odo-" with hyphen; it continues in row 362 "riferis." (the book's last line).
+- Row 395 "vt": its crop shows the footnote line "...e cuiusquam suspicione deosculari, ita vt" (755/0): "vt" is the last word of footnote row 363, which reads "...suspicione deosculari, ita" + "vt". Row 363's "deosculari" (not "osculari") confirmed from this crop. Written as "% vt" to keep the row; merge with 363 when assembling.
+- Row 340 \c 8 kept as voted (no crop on my sheets; the chapter starts with the drop capital V at row 342).
