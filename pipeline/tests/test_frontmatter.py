@@ -49,6 +49,12 @@ class Conditions(unittest.TestCase):
         self.assertNotIn("apocryphōs", out)                               # no Apocrypha built yet
         self.assertIn("apocryphōs", text([VETUS, APOC, NOVUM]))
 
+    def test_the_song(self):
+        """The sentence on the Song's speakers (Castellio's labels of 1554) only with the Song."""
+        song = SimpleNamespace(info=SimpleNamespace(testament="vetus", apocrypha=False, osis="Song"))
+        self.assertNotIn("Canticō Canticōrum quis loquātur", text([VETUS, NOVUM]))
+        self.assertIn("nōnnumquam mūtāvī. In Canticō Canticōrum quis loquātur", text([VETUS, song]))
+
     def test_without_macrons(self):
         out = text([VETUS, NOVUM], macrons=False)
         self.assertEqual(out, publish.strip_macrons(out))

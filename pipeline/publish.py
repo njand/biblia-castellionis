@@ -48,7 +48,7 @@ class UsfmError(ValueError):
 
 @dataclass
 class Block:
-    kind: str                                   # p, m, nb, b (stanza break), q1–q3
+    kind: str                                   # p, m, nb, b (stanza break), q1–q3, sp (a speaker's label)
     content: list = field(default_factory=list)  # ("v", n), ("text", s), ("qt", True|False),
                                                  # ("note", (reference, text)): a footnote (decision 53)
 
@@ -129,6 +129,13 @@ def parse(usfm, info):
                 fail("\\cls before the chapter's text, or empty", line_no)
             chapter.closing = rest
             continue
+        if marker == "sp":                              # who speaks next (Castellio's 1554 labels in the Song, 2026-12-03):
+            if not rest:                                # a line of its own between paragraphs, outside every verse
+                fail("\\sp empty", line_no)
+            chapter.blocks.append(Block("sp", [("text", rest)]))
+            continue
+        if chapter.blocks and chapter.blocks[-1].kind == "sp" and marker not in PARAGRAPHS:
+            fail("\\sp not followed by a paragraph or poetry line", line_no)
         if marker in ("cd", "d"):
             if chapter.blocks:
                 fail(f"\\{marker} after the chapter's text began", line_no)
@@ -218,6 +225,8 @@ def verse_segments(chapter):
     if chapter.title or chapter.summary:
         out[0] = [(chapter.title or chapter.summary, False, False)]
     for block in chapter.blocks:
+        if block.kind == "sp":                          # a speaker's label: not part of any verse
+            continue
         new_line = True
         for kind, value in block.content:
             if kind == "v":
@@ -424,7 +433,7 @@ def reading_text(book):
                 lines.append("")
             else:
                 poetry = block.kind.startswith("q")
-                if lines and lines[-1] and not (poetry and previous.startswith("q")):
+                if lines and lines[-1] and previous != "sp" and not (poetry and previous.startswith("q")):
                     lines.append("")                    # a blank line between paragraphs, not between poetry lines
                 pieces = []
                 for kind, value in block.content:

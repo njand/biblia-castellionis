@@ -68,6 +68,7 @@ ADDITIONS = r"""
 \newcommand{\Argumentum}[1]{\par\medskip{\small\itshape #1\par}\smallskip}
 \newcommand{\Titulus}[1]{\par{\itshape #1\par}\smallskip}
 \newcommand{\Pars}[1]{\par\bigskip{\centering\scshape #1\par}\medskip}
+\newcommand{\Loquens}[1]{\par\smallskip{\noindent\small\scshape #1\par}\nobreak}
 \newcommand{\Subscriptio}[1]{\par\medskip{\small\itshape\noindent #1\par}}
 """
 

@@ -134,6 +134,23 @@ class Model(unittest.TestCase):
         with self.assertRaisesRegex(publish.UsfmError, "after the chapter's"):
             publish.parse(usfm + "\\p\n\\v 2 Plūs.\n", MATT)
 
+    def test_speaker(self):
+        """\\sp: a speaker's label (the Song, Castellio's of 1554), a line of its own outside every verse."""
+        usfm = ("\\id SNG\n\\c 1\n\\sp Amīca\n\\q1 \\v 1 Ā.\n\\q2 Bē.\n\\sp Solomō\n\\q1 Cē.\n"
+                "\\c 2\n\\sp Fēminæ\n\\q1 \\v 1 Dē.\n")
+        song = books.BY_OSIS["Song"]
+        book = publish.parse(usfm, song)
+        rows = {vid: text for vid, _, _, text in publish.verses(book)}
+        self.assertEqual(rows["Song.1.1"], "Ā. Bē. Cē.")
+        self.assertEqual([r[1] for r in gold.rows(usfm, "Song")], ["Ā. Bē. Cē.", "Dē."])
+        self.assertIn("Solomō\n    Cē.", publish.reading_text(book))
+        self.assertIn('<p class="sp">Solomō</p>', site.chapter_html(book.chapters[0], str, "c"))
+        tex = latex.to_latex(usfm)
+        self.assertIn("\\Loquens{Fēminæ}\n\\Caput", tex)                # above the drop cap
+        self.assertIn("\n\n\\Loquens{Solomō}\n\\indentpattern", tex)
+        with self.assertRaisesRegex(publish.UsfmError, "sp not followed"):
+            publish.parse(usfm.replace("\\sp Solomō\n\\q1 Cē.", "\\sp Solomō\nCē."), song)
+
     def test_strip_macrons(self):
         self.assertEqual(publish.strip_macrons("Ēvangelium Jēsū ȳ æ œ “‘’”"), "Evangelium Jesu y æ œ “‘’”")
 

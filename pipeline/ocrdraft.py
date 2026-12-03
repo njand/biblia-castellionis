@@ -614,8 +614,14 @@ def modern(word, forms):
         return modern(plain.lower(), forms).upper()
     found = forms.get(align.fold(plain))
     if found:
+        # a book that keeps u for v (Wikisource's Song: aceruus, inuentrix, uuis): the rules below for a u that is
+        # always a consonant, which jv does not reach
+        found = _consonant_u(found)
         # a book that keeps u and i (Malachi's Iacobeis; ouatu): j/v as everywhere, coeō's i kept (coierunt)
         found = re.sub(r"^([Cc]o)j(?=[ei])", r"\1i", macronize.jv(found))
+        # a book that keeps u for v (Wikisource's Song: suauiare, conclauia): jv reads the i after the new v as
+        # between vowels (suavjare), as below
+        found = re.sub(r"(?<=[vV])j", "i", found)
         return (found[0].upper() + found[1:]) if plain[:1].isupper() else found
     # the enclitic -ue (Lev 11:3 ouemue, 27:33 malumue): a known word, or an accusative or -tor imperative, + ve
     stem = plain[:-2]
@@ -623,18 +629,25 @@ def modern(word, forms):
         return modern(stem, forms) + "ve"
     w = re.sub(r"^([Vv])(?=[^aeiouAEIOU]|$)", lambda m: "U" if m.group(1) == "V" else "u", plain)
     w = re.sub(r"(?<=.)v", "u", w)
-    # u after a prefix or in a stem where it is always a consonant: ob|uelauit, sub|uehebat, super|uacaneas,
-    # con|seruanto, ab|soluere, ceruix, paruus (the forms Wikisource lacks; jv reaches only u between vowels)
-    w = re.sub(r"^(ab|ad|animad|circum|con|in|ob|per|sub|super|trans)u(?=[aeiou])", r"\1v", w, flags=re.I)
-    # (not pāreō's perfect: Lev 26:15 paru|eritis, paruit)
-    w = re.sub(r"(ser|cer|ner|par|sal|sil|sol|cal|ful)u(?=[aeiou])(?!(?<=paru)(?:er|it\b|isse|imus|istis))", r"\1v",
-               w, flags=re.I)
-    w = re.sub(r"^([iI])uu(?=[aeiou])", r"\1uv", w)              # iuuatote (Lev 25:35): ju|v, not jvv
-    # eō's perfect and its compounds: iuissent (Num 14:7), co|iuistis (16:11), ex|iuit: i|v, not jv
-    w = re.sub(r"^((?:ab|ad|co|ex|in|ob|per|prae|red|sub|trans)?[iI])u(?=[ie])", r"\1v", w)
+    w = _consonant_u(w)
     w = re.sub(r"(?<=[vV])j", "i", macronize.jv(w))          # sæuies: jv reads the i after u as between vowels
     w = re.sub(r"^([Cc]o)j(?=[ei])", r"\1i", w)                   # coeō's coierit (Lev 20:12), not cojerit
     return re.sub(r"^([Ss]ub)iug", r"\1jug", w)                    # subiugiis (Lev 26:13): sub|jug-
+
+
+def _consonant_u(w):
+    """A word with u for v, its u made v where it is always a consonant and `macronize.jv` (u between vowels) does not
+    reach it."""
+    # u after a prefix or in a stem where it is always a consonant: ob|uelauit, sub|uehebat, super|uacaneas,
+    # con|seruanto, ab|soluere, ceruix, paruus, feruor (the forms Wikisource lacks or keeps with u)
+    w = re.sub(r"^(ab|ad|animad|circum|con|in|ob|per|sub|super|trans)u(?=[aeiou])", r"\1v", w, flags=re.I)
+    # (not pāreō's perfect: Lev 26:15 paru|eritis, paruit)
+    w = re.sub(r"(ser|cer|ner|par|sal|sil|sol|cal|ful|fer)u(?=[aeiou])(?!(?<=paru)(?:er|it\b|isse|imus|istis))",
+               r"\1v", w, flags=re.I)
+    w = re.sub(r"^([iI])uu(?=[aeiou])", r"\1uv", w)              # iuuatote (Lev 25:35): ju|v, not jvv
+    w = re.sub(r"^([uU])u(?=[aeiou])", r"\1v", w)                # uuis, uuas (Song 7:7, 7:8): u|v, not vv
+    # eō's perfect and its compounds: iuissent (Num 14:7), co|iuistis (16:11), ex|iuit: i|v, not jv
+    return re.sub(r"^((?:ab|ad|co|ex|in|ob|per|prae|red|sub|trans)?[iI])u(?=[ie])", r"\1v", w)
 
 
 def wikisource_forms():

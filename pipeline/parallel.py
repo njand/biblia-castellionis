@@ -92,7 +92,9 @@ def parse_usfm(source, keep=(), ranges=False, letters=False):
         elif marker in LAYOUT:
             if rest.strip() and rows:
                 # a new line inside the current verse; a bare marker just before it (\b) belongs there too
-                rows[-1][2] += "".join(f" \\{m}" for m in marks) + f" \\{marker} {rest}"
+                # a heading inside the verse (the Song's \sp at 5:2, 6:13) joins the verse's marks, not its text
+                rows[-1][3] += [m for m in marks if ":" in m]
+                rows[-1][2] += "".join(f" \\{m}" for m in marks if ":" not in m) + f" \\{marker} {rest}"
                 marks = []
             else:
                 marks.append(marker)                     # layout before the next verse

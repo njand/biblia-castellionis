@@ -4,7 +4,7 @@ and the reading list, rendered for every format (PDF, EPUB, site, plain text).
 The master uses the USFM introduction markers (\\is1 and \\is2 headings, \\ip paragraphs, \\ipr the signature, \\ili
 the reading list, \\tr \\tc1 \\tc2 the table of signs) with \\it …\\it* for italics, and user markers (USFM's \\z…)
 for what depends on the edition: \\zvt …\\zvt* is kept only when the selection holds Old Testament books, \\znt
-only with the New, \\zboth with both, \\zntonly with the New alone, \\zapoc with the Apocrypha, \\zmac with macrons and
+only with the New, \\zboth with both, \\zntonly with the New alone, \\zapoc with the Apocrypha, \\zsong with the Song of Songs (its speakers), \\zmac with macrons and
 \\znomac without (the EPUB and text file sine macronibus). Any other marker stops the build, as in publish.parse."""
 
 import html
@@ -16,7 +16,7 @@ from pipeline import latex, paths, publish
 
 PATH = paths.ROOT / "text" / "FRT.usfm"
 MARKERS = {"id", "rem", "is1", "is2", "ip", "ipr", "ili", "tr"}
-CONDITION = re.compile(r"\\z(vt|nt|both|ntonly|apoc|mac|nomac) (.*?)\\z\1\*", re.S)
+CONDITION = re.compile(r"\\z(vt|nt|both|ntonly|apoc|song|mac|nomac) (.*?)\\z\1\*", re.S)
 ITALIC = re.compile(r"\\it (.*?)\\it\*", re.S)
 
 
@@ -31,7 +31,8 @@ def flags(selected, macrons=True):
     vetus = any(book.info.testament == "vetus" and not book.info.apocrypha for book in selected)
     novum = any(book.info.testament == "novum" for book in selected)
     return {"vt": vetus, "nt": novum, "both": vetus and novum, "ntonly": novum and not vetus,
-            "apoc": any(book.info.apocrypha for book in selected), "mac": macrons, "nomac": not macrons}
+            "apoc": any(book.info.apocrypha for book in selected), "mac": macrons, "nomac": not macrons,
+            "song": any(getattr(book.info, "osis", "") == "Song" for book in selected)}
 
 
 def resolve(text, on):
