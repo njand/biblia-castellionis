@@ -2,6 +2,27 @@
 
 ## Now
 
+- **The Vulgate and Septuagint beside Ecclesiastes** (2026-12-03, side session): both maps in `data/versification/`
+  now check Ecclesiastes, so `pipeline build Eccl --only site` offers both. Checked as Proverbs was: verse counts, the
+  differing chapters read beside the KJV, then every verse's length against the KJV's (no unexplained runs; Vulgate
+  4:2 is only terse). Both number as the Hebrew, KJV 5:1 as 4:17 and 5:2–20 as 5:1–19: two shift rows each.
+  **Vulgate** also has KJV 6:12 as its 7:1 (*Quid necesse est homini…*), so its 7:2–30 are KJV 7:1–29: two more rows.
+  In both, KJV 8:1's first question (*Quis talis ut sapiens est?* / *Τίς οἶδε σοφοὺς*) ends chapter 7 (left as is).
+  All 222 KJV verses filled in each; no code changed. Tests pass. Committed.
+- **Ecclesiastes 1–12 settled for now, with two notes** (2026-12-03, your "Add 10:17's note too", to "Settle
+  Ecclesiastes with the summary's recommendations?"): `text/ECC.usfm`, titled *Ecclēsiastēs / hoc est, Cōntiōnātor*;
+  `data/review/eccl1-12-edition.md`. Notes at **2:25** (the Septuagint's "apart from him", which the moderns follow)
+  and **10:17** (the Hebrew's "son of nobles" for his *rēx cānōs habet*, accepted against the recommendation); 5:12
+  *parum* (1554, 1573, 1750); prose and verse on the BSB's lines; 4:8 and 12:8 quoted; seven spelling rules added
+  (*Ecclesiastes (Claude, 2026-12-03)*); the settled Matt 6:27 *sollicitūdine* fixed (`settled-fixes-eccl.md`). Gold
+  rebuilt (Eccl, Matt); ledger settled; the draft and its preview removed; the site builds. Committed.
+- **Ecclesiastes' printed text approved for now** (2026-12-03, your "Yes, approve"; begun the same day on "Start the
+  next book (Ecclesiastes)."): `text/orig/ECC.usfm`, titled *ECCLESIASTES, / HOC EST, / CONCIONATOR.* as the page
+  prints it (`\mt1`/`\mt2`/`\mt1`), 10:8 *angui.* as the page shows it (`data/review/eccl1-12-transcription.md`). 1738's
+  leaves 742–751 read line by line by three readers (one stopped by the 5-hour limit and resumed at the reset); 839
+  rows, 65 footnotes, the lines the vote lost or mixed on 747 and 748 restored; 23 versification edits (Claude) onto
+  the KJV's 222 verses; one paragraph inside a chapter (1:2, after 1:1's heading line). Ledger `corrected`. Next:
+  phase 2 (`propose` and the notes) on `text/draft/ECC.usfm`. Committed.
 - **The Psalms settled for now, with 60 notes** (2026-12-03, your answers to the eleven points of
   `data/review/ps1-151-edition.md`): `text/PSA.usfm`, titled *Psalmī*, verse on the BSB's lines, each title a `\d`
   (verse 0), *Liber I.*–*V.* as `\ms`, Psalm 151 as `\c 151`. The *G. … H.* marks dropped, each with a note (39); 21

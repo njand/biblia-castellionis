@@ -1021,6 +1021,57 @@ mixed into the OCR made a first try useless.
 - **4:11 *triduo*** for the Hebrew's thirty days: 1554 (canvas 303, hOCR) as 1738, so Castellio's own.
 - **No 1554 annotation on Esther**: on canvas 835 (hOCR) *IN NEHEMIAM* is followed by *IN IOBVM*.
 
+### Ecclesiastes in 1738, 1554 and 1573 (phase 1, 2026-12-03; phase 2 notes search, 2026-12-03)
+
+From the three readers of 1738's leaves 742–751 (`data/review/eccl1-12-transcription.md`,
+`eccl1-12-transcription-readers.md`), the page images seen by Claude where noted; 1554 and 1573 from the notes reader
+(`data/review/eccl1-12-phase2/notes.md` §G): 1554 = MDZ bsb10196330, hOCR of canvases 381–385 and 842 (cached in
+`sources/mdz-1554/`) and the crops named there; 1573 = MDZ bsb10141277, hOCR of canvases 440–445
+(`sources/mdz-1573/`) and four crops.
+
+- **Title** (leaf 742, p. 670, seen): *ECCLESIASTES, / HOC EST, / CONCIONATOR.*, then *IN ECCLESIASTEM TOTVM
+  ARGVMENTVM.* and an italic summary of the whole book (*Rerum omnium vanitas … Qui tandem omnium finis.*), as 1573
+  has an *ARGVMENTVM IN TOTVM IOBVM*. **1573 has it** (*IN ECCLESIASTEM TOTVM Argumentum.*, canvas 440, hOCR) and the
+  chapter summaries (3: *Ioua rebus omnibus tempus proprium constituens. Incertus mortalium finis.*, canvas 441, seen);
+  **1554 has neither**: *ECCLESIASTES, / HOC EST / CONCIONATOR,* and *CAPVT PRIMVM.* straight before 1:1 (canvas 381,
+  hOCR), and chapters 3 and 12 begin with the text (seen). Each chapter in 1738 has its italic summary under *CAPVT*.
+- **Layout**: running prose in two columns; 1:1 (*Dicta concionatoris, Dauidis filii, Hierosolymæ regis.*) is a
+  roman heading line with a hanging indent above the drop capital of 1:2; no other indent. No *G.*, *L.* or *H.*
+  marks. 65 lettered footnotes (glosses, most on 12:3–6's figures of old age), among them on 12:6 *Hæc quatuor ego non
+  intelligo.* (leaf 750, reader 03). Three asterisks with no note (3:1, 3:11, 8:10).
+- **Where, in 1554**: the text on canvases 381–385 (*ECCLESIASTES* from the left column of 381; 12:14 ends in the left
+  column of 385, where *CANTICVM* follows; hOCR); 1573 on canvases 440–445.
+- **The footnotes are Castellio's 1554 margins.** 1554 prints lettered margins beside the text; every one found in the
+  hOCR and the crops (about fifty of 1738's 65, from 3:11 to 12:13) is 1738's footnote at the same words, changed only in
+  spelling: among them 12:2–6's figures (*a. senio cæcutias … h. dentibus parũ mandentibus. a. galli, hoc est parum
+  dormiet …*) and **12:6 *e. Hęc quatuor ego non intelligo.*** (canvas 385, seen, the call before *abrumpatur*), so the
+  admission is Castellio's, in his lifetime; 1573 prints it too (*n Hæc quatuor ego nó intelligo.*, canvas 444,
+  hOCR). Two of 1738's odd notes are 1554's already: 4:5 *b) famet.* (1554 *b.famet.*, seen; for *semet*?) and 4:8 *d)
+  prima persona pro tertia, ut Prou. 23* (1554 *ut Pro. 23.*; 1738 adds *36*). 1738's *f) Hierosolyma.* (8:10, no call)
+  is 1554's margin beside *ex sacro loco* (1573 *e Hierosolyma.*, its call before *sacro*, seen). 11:4 1738 *meter* is
+  1738's slip (1554 *metere*). 1554's cross-references (*Pro. 22.* at 7:1, *Prou. 20.*, canvas 383) are not in 1738.
+  The rest of the 65 were not found in the hOCR's broken margin lines (unverified, none found to differ).
+- **Castellio's 1554 annotations** (*IN ECCLESIASTEM.*, canvas 842, seen): one on the whole book (*HIC Liber est de
+  finibus bonorum, siue de uitæ uanitate scriptus …*: this life is vain, pleasure its one seasoning, the true good
+  awaited in the next life, against readers who take *epulare, pota* as licence) and three on single verses, *EX CAP.
+  III.* 3:1 *Sua cuique rei tempestiuitas* (commentary) and 3:11 *In eorum corda ita uitam indiderit* (*Quod autem
+  uerto Vitam, in Hebræo est Seculum, siue æuum, quod pro uita ponitur*), *EX CAP. VIII.* 8:10 *Commendari in urbe*
+  (*וישתבחו lego cũ Græco & Latino interprete, nõ וישתכחו, hoc est obliuioni tradi*: a reading of the versions against
+  the Masoretic text, which the BSB and the NRSVue follow too). **1573 prints the three verse annotations in the text**,
+  under *ANNOTATIO.* after chapters 3 and 8 (canvases 441, 443, seen), with verse numbers, and leaves out the one on the
+  whole book. Neither marks the lemmas in the text.
+- **1738's three asterisks are the annotations' places**: before *SVa* (3:1), *in eorum corda* (3:11) and *commendari
+  in vrbe* (8:10), exactly the three lemmas; 1738 marked where an annotation belonged and printed none. This supports
+  the reading of Ruth 3:16's lone asterisk as the same thing.
+- **Readings of Castellio's own** (1554 = 1573 = 1738): 2:25 *quis enim plus quam ego comedat aut liguriat?* (canvas
+  381, hOCR), 4:13 *puer eruditus & sapiens* (382), 9:2 *boni puriq; & impuri … boni & improbi* (384), 10:17 *rex
+  canos habet* (384; 1573 canvas 444), all hOCR. **5:12**: 1554 *siue parũ siue multũ* (canvas 382, seen), as 1573 and
+  1750; 1738 alone *paruum*.
+- **1738 against 1750** (1750's OCR): wording differs at 1:6 *abit* (1750 and Wikisource *abiit*), 1:9 *nec est
+  quidquam* (*nec quidquam*), 2:21 *sapientia, scientia officioque* (1750 lacks *scientia*), 7:2 *insinuat*
+  (*insinuet*), 8:17 *inueniat* (*inuenit*), 10:8 1738 *angui.* (1750 *anguis.*). 1573 has 1738's words at 1:6, 1:9,
+  2:21, 7:2 and 8:17, and *anguis* at 10:8 (`data/review/eccl1-12-draft-fixes.md`, hOCR).
+
 ### Proverbs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-02)
 
 From the notes readers (`data/review/prov1-31-phase2/notes-a.md` §H, chapters 1–15; reader B adds 16–31 below), the

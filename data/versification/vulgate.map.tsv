@@ -45,6 +45,7 @@ Neh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapt
 Esth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
 Job	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
 Prov	=	checked against the KJV 2026-12-02 (verse counts, then every verse's length; its additions (most from the Greek) inside their verses, 2:17's second half at the head of 2:18)
+Eccl	=	checked against the KJV 2026-12-03 (verse counts, then the differing chapters by reading, then every verse's length); the first question of KJV 8:1 ends the Vulgate's 7:30 (left as is)
 Gen.49.32	Gen.49.33	Vulgate 49:31 holds KJV 49:31-32
 Gen.50.23-25	Gen.50.24	Vulgate 50:22 holds KJV 50:22-23
 Exod.39	-	the Vulgate divides Exodus 39 differently (shorter account); not aligned verse by verse
@@ -82,3 +83,7 @@ Job.40.1-19	Job.40.6	the Vulgate's 39:31-35 are KJV 40:1-5
 Job.40.20-28	Job.41.1	the Vulgate's 40:20-28 are KJV 41:1-9
 Job.41.1-25	Job.41.10	the Vulgate's 40:20-28 are KJV 41:1-9
 Esth.11-16	-	the Vulgate sets the Greek additions apart (10:4-16:24), where Castellio has them inside the verses they follow; not aligned
+Eccl.4.17	Eccl.5.1	as the Hebrew: Vulgate 4:17 is KJV 5:1
+Eccl.5.1-19	Eccl.5.2	as the Hebrew: Vulgate 4:17 is KJV 5:1
+Eccl.7.1	Eccl.6.12	Vulgate 7:1 (Quid necesse est homini) is KJV 6:12
+Eccl.7.2-30	Eccl.7.1	Vulgate 7:1 is KJV 6:12
