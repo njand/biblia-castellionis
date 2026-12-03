@@ -2,6 +2,15 @@
 
 ## Now
 
+- **Isaiah, phase 1 begun** (2026-12-03, your "Start transcribing the next book. Pace yourself"): the next of the 66
+  books (the Apocrypha after them, decision 55). 1738 leaves **819–873** (819 opens *VATES.* / *ESAIAS.*; Jeremiah
+  begins after 873's catchword *IERE-*). Voted with `pipeline lines Isa 1-66 --leaves 819-873`: 5,079 lines, a rough
+  OCR (2,552 words unknown), 28 doubts; **no `\c 34` or `\c 37` found** (readers to place them); 358 sheets. Readers
+  one at a time, three leaves each (eighteen in all), brief and progress in `data/review/isa1-66-readers/`
+  (`BRIEF.md`, `STATUS.md`). **Done: readers 01–02, leaves 819–824, 1:1–7:24**, about 10% of the 5-hour quota each;
+  stopped at 83% to keep clear of the limit. 1738's verse numbers differ from the KJV's already (its 3:1 = KJV 2:22,
+  its 3:24–25 = KJV 4:1): for `versify`. Next: reader 03 (825–827). Not committed.
+
 - **Song of Songs 1–8 settled for now, with two notes** (2026-12-03, your "Yes, as recommended", to `data/review/song1-8-edition.md`): `text/SNG.usfm`, titled *Canticum canticōrum*. Notes at **7:9** (the old versions' "lips and teeth", which the moderns follow) and **7:5** (*rēgiæ purpuræ* with the Vulgate, no captive king); 8:6 *jōvānō* left out. **Castellio's 1554 speaker labels printed** (*Solomō*, *Amīca*, *Fēminæ*; at 1:2 his key *Sulamītha Solomōnis amīca atque spōnsa*) as `\sp` lines, 30 of them; 7:10 and 8:8 where 1554's page probably puts them. The build now reads `\sp` (site, EPUB, PDF, text), and the front matter's *Ratiō* has one new sentence on them, printed only with the Song (`\zsong`): *In Canticō Canticōrum quis loquātur nōmine suprā verba positō indicāvī, ut Castelliō in ēditiōne annī 1554 in margine fēcit; ēditiō Lipsiēnsis id omittit.* Worth your look. The printed text's 1:13 *sertum* and 8:7 *sit* corrected (`song-orig-fixes.md`). The draft's u/v fixed in `ocrdraft.modern`; one spelling rule added (*adspirat*). Gold rebuilt; ledger settled; the draft and its preview removed; the site and PDF build. Not committed.
 - **Song of Songs' printed text approved for now** (2026-12-03, your "Yes, approve"): `text/orig/SNG.usfm`, titled
   *CANTICVM CANTICORVM.* as the page prints it (`data/review/song1-8-transcription.md`). Next: phase 2 (`propose` and
