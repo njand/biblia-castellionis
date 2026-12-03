@@ -408,8 +408,8 @@ JS = """(function () {
   // A chapter with the printed text carries it in inert templates: the reading view's whole content (with the
   // same verse ids, so links and selection work in either), each verse's Latin for the parallel view, and the
   // book's title as printed. The
-  // choice is the pair of radio buttons under the title (Edition | 1573); the banner over the printed text links
-  // back to the edition.
+  // choice is the pair of radio buttons under the title (Edition | 1573), the only way back to the edition (the
+  // banner's own link back was dropped 2026-12-03 as a duplicate).
   var printedReading = document.getElementById('printed-reading');
   var printedVerses = document.getElementById('printed-verses');
   var printedTitle = document.getElementById('printed-title');
@@ -613,8 +613,6 @@ JS = """(function () {
   document.addEventListener('click', function (event) {
     // the button itself, also when the click lands on text inside it (the theme button's spans)
     var target = (event.target.closest && event.target.closest('button')) || event.target;
-    var back = event.target.closest && event.target.closest('a.to-edition');
-    if (back) { event.preventDefault(); chooseText(false); return; }
     if (target.id === 'theme') {
       theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]; store.set('theme', theme); setTheme(theme);
     }
@@ -726,10 +724,10 @@ def chapter_pages(book, chapter, pages):
 
 
 def printed_banner(book, chapter, pages):
-    """The line over the printed text: what it is, the page image (1573 at MDZ, 1738 at the Internet Archive), and
-    the way back to the edition."""
+    """The line over the printed text: what it is, and the page image (1573 at MDZ, 1738 at the Internet Archive);
+    the choice under the title leads back to the edition."""
     year, place = PRINTED[book.info.testament]
-    parts = [f"{esc(book.short)} {chapter.number}", f"Castellio’s text as printed, {place} {year}"]
+    parts = [f"Castellio’s text as printed, {place} {year}"]   # the heading above names the chapter
     span = chapter_pages(book, chapter, pages)
     viewer = VIEWER.get(book.info.testament)
     if span and viewer:
@@ -737,7 +735,6 @@ def printed_banner(book, chapter, pages):
         url, host = viewer
         parts.append(f'<a href="{url.format(canvas=span[0], n=archive.image_number("1738", span[0]))}" target="_blank" rel="noopener" '
                      f'title="The page images of the {year} edition ({host})">{label}</a>')
-    parts.append('<a href="#" class="to-edition">back to the edited text</a>')
     return f'<p class="printed-banner">{" · ".join(parts)}</p>'
 
 

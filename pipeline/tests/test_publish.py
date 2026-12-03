@@ -216,11 +216,11 @@ class Html(unittest.TestCase):
         printed = publish.parse("\\c 1\n\\p\n\\v 1 Enumeratio generis Iesu,\n\\p\n\\v 2 Abrahamus genuit Isaacum.\n", MATT)
         book = sample()
         reading, verses = site.printed_templates(book, printed.chapters[0], {"Matt.1.1": "749", "Matt.1.2": "749–750"})
-        self.assertTrue(reading.startswith('<template id="printed-reading"><p class="printed-banner">Matthæus 1 · Castellio’s text '
+        self.assertTrue(reading.startswith('<template id="printed-reading"><p class="printed-banner">Castellio’s text '
                                            'as printed, Basel 1573 · <a href="https://www.digitale-sammlungen.de/en/view/'
                                            'bsb10141277?page=749"'))
         self.assertIn(">see the pages</a>", reading)                      # the chapter runs over two pages
-        self.assertIn('class="to-edition">back to the edited text</a>', reading)
+        self.assertNotIn("to-edition", reading)                        # the choice under the title leads back
         self.assertIn('<a class="v" id="2" href="#2">2</a>Abrahamus genuit Isaacum.', reading)
         self.assertIn('<span data-v="1">Enumeratio generis Iesu,</span>', verses)
         titled = publish.parse("\\mt1 EVANGELIVM\n\\mt2 AVTHORE MATTHÆO.\n\\c 1\n\\p\n\\v 1 Enumeratio.\n"
