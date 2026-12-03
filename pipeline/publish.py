@@ -57,8 +57,10 @@ class Block:
 class Chapter:
     number: int
     summary: str = ""                           # \cd: the argumentum (verse 0)
-    title: str = ""                             # \d: a psalm title (verse 0)
-    part: str = ""                              # \ms before the chapter: a part's heading (the Psalms' LIBER II. …)
+    title: str = ""                             # \d: a psalm title (verse 0), its footnotes left out
+    heading: list = field(default_factory=list)  # the \d or \cd as ("text", s) and ("note", …) pieces: a psalm
+                                                 # title's footnotes (the Psalms' G. … H. marks, 2026-12-03)
+    part: str = ""                            # \ms before the chapter: a part's heading (the Psalms' LIBER II. …)
     closing: str = ""                           # \cls: a letter's subscription, after the last verse
     blocks: list = field(default_factory=list)
 
@@ -130,7 +132,12 @@ def parse(usfm, info):
         if marker in ("cd", "d"):
             if chapter.blocks:
                 fail(f"\\{marker} after the chapter's text began", line_no)
-            setattr(chapter, "summary" if marker == "cd" else "title", rest)
+            pieces = latex._inline(rest)
+            if any(kind not in ("text", "note") for kind, _ in pieces):
+                fail(f"\\{marker} holds a marker other than a footnote", line_no)
+            chapter.heading = pieces
+            setattr(chapter, "summary" if marker == "cd" else "title",
+                    re.sub(r"\s+", " ", "".join(v for k, v in pieces if k == "text")).strip())
             continue
         if marker not in PARAGRAPHS and chapter.blocks and chapter.blocks[-1].content:
             stripped = " " + stripped                   # a line break inside a paragraph is a space
@@ -401,9 +408,17 @@ def reading_text(book):
             out += [chapter.part, ""]
         out.append(f"Caput {chapter.number}")
         out.append("")
+        notes = []
         if chapter.title or chapter.summary:
-            out += [chapter.title or chapter.summary, ""]
-        lines, previous, notes = [], "", []
+            pieces = []
+            for kind, value in chapter.heading:
+                if kind == "note":
+                    notes.append(value)
+                    pieces.append(note_letter(len(notes) - 1, superscript=True))
+                else:
+                    pieces.append(value)
+            out += [plain("".join(pieces)), ""]
+        lines, previous = [], ""
         for block in chapter.blocks:
             if block.kind == "b":                       # a stanza break
                 lines.append("")

@@ -365,8 +365,15 @@ def to_latex(usfm):
         if marker in TITLES:                     # printed above the chapter's drop cap
             if out[-1] != "\n\n\\Caput\n":
                 raise LatexError(f"\\{marker} must follow \\c directly")
-            text = re.sub(r"\\\+?[a-z]+\d*\*?\s?", "", content)
-            out[-1] = f"\n\n\\{TITLES[marker]}{{{unicode_to_latex(text)}}}\n\\Caput\n"
+            pieces = []                          # its text, and its footnotes (a psalm title's, 2026-12-03)
+            for kind, value in _inline(content):
+                if kind == "note":
+                    reference, note = value
+                    pieces.append(f"\\footnote{{{f'\\textbf{{{reference}}} ' if reference else ''}"
+                                  f"{note_to_latex(note)}}}")
+                elif kind == "text":
+                    pieces.append(unicode_to_latex(value))
+            out[-1] = f"\n\n\\{TITLES[marker]}{{{''.join(pieces).strip()}}}\n\\Caput\n"
             continue
         if marker == "ms":                       # a part's heading (the Psalms' LIBER II. …), before its chapter
             close_poem()

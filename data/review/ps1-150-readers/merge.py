@@ -43,6 +43,26 @@ FIXES = {
     5420: ("ditandis. #149 Vosem meam exaudi", "ditandis. #149 Vocem meam exaudi"),
     # 145:13 (715 col. 1 line 104): a colon, the lower point round on the baseline with no tail (checker 3, 7–8×)
     6108: ("est omnium sæculorum; imperi-", "est omnium sæculorum: imperi-"),
+    # Found in phase 2 (`../ps1-151-phase2/STATUS.md`, `fsweep-*.md`; `../ps-orig-fixes.md`), 2026-12-03: a long ſ
+    # read as f (no bar right of the stem, against a barred f near it), each seen on the page by a verse reader or a
+    # sweeper and again by a second: 22:21, 26:11 *adſere*, 34:22 *Adſeret*, 78:45 *inſecta*, 119:88 *conſer-*,
+    # 142:5 *ſortem*, 144:10 *adſeras*
+    790: ("nis: adfere me a cornibus monoce-", "nis: adsere me a cornibus monoce-"),
+    940: ("gero innocenter, adfere me, et", "gero innocenter, adsere me, et"),
+    1285: ("storum inimici. #23 Adferet suorum", "storum inimici. #23 Adseret suorum"),
+    3332: ("serat eis et infecta, quæ eos con-", "serat eis et insecta, quæ eos con-"),
+    5297: ("desero. #88 Pro tua clementia confer-", "desero. #88 Pro tua clementia conser-"),
+    5989: ("ciam, te meam adpello fortem in", "ciam, te meam adpello sortem in"),
+    6060: ("dem tuum a noxio adferas gladio.", "dem tuum a noxio adseras gladio."),
+    # 72:14 (680 col. 0 line 4): *eo-*, the e's bar faint (seen by Claude at 5×; ps1-151-draft-fixes.md §1.10)
+    2968: ("fraude et iniuria vindicando, et co-", "fraude et iniuria vindicando, et eo-"),
+    # 114:1 (702 col. 0 line 19): *iacobea*, a dotted i at x-height beside the capitals of *Iudæi*, *Israelitæ*
+    # (verse reader r17, zoomed)
+    4961: ("quum Iacobea domus emi-", "quum iacobea domus emi-"),
+    # 32:8 (660 col. 0 line 26): a comma, its tail curving below the baseline (proofreader p1, zoomed; r4's doubt)
+    1176: ("dum, ostendam. vobis oculo meo", "dum, ostendam, vobis oculo meo"),
+    # 77:8 (682 col. 1 line 55): *ſieruntne* by sense, the page undecided (Nathan, 2026-12-03; ps-orig-fixes.md 13)
+    3194: ("fieruntne eius promissa in omnia", "sieruntne eius promissa in omnia"),
 }
 # the same for rows a reader added: (leaf, column, line) -> (reader's text, text as corrected)
 ADDED = {
