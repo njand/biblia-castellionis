@@ -9,7 +9,9 @@ built; `brief.md` holds the editorial rules; `HUMAN.md` lists what waits on Nath
    Wikisource, then every line read on the page once
    (`data/witnesses/read-1738/`), with paragraphs, footnotes and Castellio's marks; `draft --from-ocr`, `versify
    --draft`, `orig --read-lines`. Gate: the printed text approved (`<osis><CH>-transcription.md`) → `text/orig/`.
-2. **Edit and annotate**: `propose` (spelling, macrons, layout, names) and the notes search side by side, then a
+2. **Edit and annotate**: first the Vulgate's and Septuagint's numbering checked for the book
+   (`data/versification/<key>.map.tsv`; `notes` warns while unchecked), then `propose` (spelling, macrons, layout,
+   names) and the notes search side by side, then a
    proofread. Gate: the book settled with its notes (`<osis><CH>-edition.md`) → `text/`.
 3. **Build and check**.
 

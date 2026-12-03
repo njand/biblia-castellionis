@@ -194,7 +194,12 @@ makes one review item per verse (`data/review/<osis><chapters>-chNN.md`) and the
 - **Names**: a names reader brings each name to the settled form or decides it once (`<osis><chapters>-names.md`).
 
 **The notes, in parallel** (`ot-notes-process.md` §5): they depend only on the words, so they run beside the edit,
-not after settlement. `python -m pipeline notes BOOK` writes the candidates; readers go through each chapter with the
+not after settlement. **First, the parallel numbering**: the Vulgate's and the Septuagint's maps
+(`data/versification/vulgate.map.tsv`, `lxx.map.tsv`) are checked for the book (verse counts against the KJV, the
+differing chapters read beside it, then every verse's length; shift rows where they number otherwise, a `Book = checked
+…` row when done), since the candidates and the site show neither version for a book whose map is unchecked; `notes`
+warns when one is (added 2026-12-03, after the Psalms and the Song went through without it). `python -m pipeline
+notes BOOK` then writes the candidates; readers go through each chapter with the
 Hebrew, the BSB, the NRSVue (read online, never stored) and the NET notes; phase 1's 1738 footnotes and Castellio's
 marks, and his 1554 annotations on the book (read on the page), are among the candidates. Proposals go into
 `data/review/<book>-notes.md` with Apply lines against the preview.

@@ -320,6 +320,17 @@ def candidates(osis):
     return found, counts
 
 
+ANCIENT = ("vulgate", "lxx")   # the ancient versions read beside each candidate
+NAMES = {"vulgate": "Vulgate", "lxx": "Septuagint"}
+
+
+def unchecked(osis):
+    """The ancient versions at hand whose numbering is unchecked for this book (data/versification/<key>.map.tsv): the
+    candidates then show nothing from them, so the map is checked first (PLAN.md §4, phase 2)."""
+    return [key for key in ANCIENT
+            if (paths.SOURCES / "parallel" / key / f"{osis}.tsv").exists() and parallel.aligned(key, osis) is None]
+
+
 def report(osis):
     book = books.select([osis])[0]
     found, counts = candidates(book.osis)
@@ -358,7 +369,9 @@ def report(osis):
            f"{len(found['numbers'])}. Latin far shorter than the Hebrew: {len(found['short'])}. "
            f"Castellio's G. … H. marks: {len(found['marks'])}."
            + ("" if counts["hebrew"] else " **The OSHB's Hebrew is not at hand or its numbering is unchecked: no "
-                                         "numbers or lengths.**"),
+                                         "numbers or lengths.**")
+           + "".join(f" **The {NAMES[key]}'s numbering is unchecked for {book.osis} "
+                     f"(data/versification/{key}.map.tsv): it is left out below.**" for key in unchecked(book.osis)),
            ""]
     if found["marks"]:
         out += [f"## Castellio's marks ({len(found['marks'])} verses)", "",

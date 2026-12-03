@@ -66,6 +66,41 @@
     **Waiting on you**: the transcription summary, `data/review/song1-8-transcription.md` (approve the printed text
     for now; the title `\mt1 CANTICVM CANTICORVM.`).
 
+- **Every parallel text swept against the KJV, settled books** (2026-12-03, your "Are there any other misalignments
+  that we need to fix?"): every settled book in the WLC, Septuagint, Vulgate, BSB, WEB and TR, aligned by its map,
+  for verses missing or extra and runs of length outliers; each finding read beside the KJV. **Fixed**:
+  (1) **The Septuagint's Proverbs**: the parsed `sources/parallel/lxx|vulgate|wlc|tr/*.tsv` had been rewritten at
+  08:04 by an older parser without the `letter` column, so the map's lettered rows (Prov 24:22f–t, 15:27a …) moved
+  nothing and KJV 16:6–9 and 30:1–31:9 showed no Greek; `fetch parallel` rerun from the cached downloads (text
+  unchanged otherwise), its gaps now the 21 verses Brenton lacks. (2) **The TR's subscriptions** to 14 epistles: the
+  Psalms commit's `\d` handling (a heading for the next verse) dropped a `\d` after a book's last verse; it ends that
+  verse again (`parse_usfm` `close_chapter`, with a test). (3) **The WLC in 1 Kings 18:34, 20:3, 22:21** (empty, or
+  22:21's Hebrew in 22:22): `write_wlc_map` moved a whole verse for a partial VerseMap entry; a verse's later part
+  no longer moves it, nor a first part that only ends the KJV verse before (with a test); the map regenerated, those
+  three rows and Isa 63:19 gone (63:19 now stays, KJV 64:1's opening inside it). (4) **The WEB's Romans doxology**
+  (its 14:24–26) moved to 16:25–27 by a new `data/versification/web.map.tsv` (every WEB book `=` as before).
+  (5) **The Vulgate's Numbers 15:16–18** (one verse early) and **Luke 17:36–37**. (6) **The Septuagint's Joshua
+  9:2a–f** to KJV 8:30–35, now the letters are kept. `realign`'s join skips an empty verse. **Left**: the
+  Septuagint's gaps where Brenton lacks verses or reorders (Exod 28, 35–40; 1 Sam 17; 1 Kings, its 2:35a–o, 2:46a–l
+  and 12:24a–z paraphrasing scattered verses or none), the Vulgate's and WLC's joins (one verse for two of the KJV's:
+  Gen 5:31–32, Job 42:16–17, Ps 13:5–6 …), the BSB's NT omissions, and runs in lists and genealogies (word counts,
+  not slides). Tests pass; the site builds. Not committed.
+
+- **The Vulgate and Septuagint beside the Song and the Psalms, and the check made a phase 2 step** (2026-12-03,
+  your "Ok" to checking them): both books had gone through without it (the procedure did not name the step, so the
+  notes candidates showed neither version and the site left both out). Now the first step of phase 2 (PLAN.md §4,
+  CLAUDE.md's phase list), and `python -m pipeline notes BOOK` warns, on the command line and in the candidates file,
+  while a book's Vulgate or Septuagint map is unchecked (`otnotes.unchecked`). **Song**: Vulgate without a title
+  verse (its 1:1 is KJV 1:2), its 5:17 KJV 6:1, its 6:1–12 KJV 6:2–13 (6:13b opens its 7:1, left); Septuagint as
+  the Hebrew (7:1 = KJV 6:13); every verse's length checked. **Psalms**: the Greek numbering (9 = KJV 9–10, 113 =
+  114–115, 114–115 = 116, 146–147 = 147), each psalm aligned by verse length and every join or split read beside the
+  KJV (167 Vulgate rows, 153 Septuagint): a title numbered as verse 1 goes to verse 0, one inside verse 1 stays;
+  Psalm 4 (Vulgate) and 14 (both, misled by 14:3's addition from Romans 3) and 145 (Septuagint, its *nun* verse)
+  corrected by reading; KJV 116:14 shows inside 116:13 in the Septuagint (its source numbers it 115:4 again); Psalm
+  151 not aligned. The Vulgate's speaker rubrics in the Song (*Sponsa*, *Chorus*) are in ebible's file and stay. The
+  notes rerun: the candidates do not depend on the versions (they are evidence lines), and the 13 left-out version
+  candidates in the Psalms, read with both versions, change no call; the Song's notes at 7:5 and 7:9 match the
+  Vulgate and Septuagint as quoted. The site offers both versions for both books. Tests pass. Not committed.
 - **The Vulgate and Septuagint beside Ecclesiastes** (2026-12-03, side session): both maps in `data/versification/`
   now check Ecclesiastes, so `pipeline build Eccl --only site` offers both. Checked as Proverbs was: verse counts, the
   differing chapters read beside the KJV, then every verse's length against the KJV's (no unexplained runs; Vulgate
@@ -101,7 +136,7 @@
   WLC map sends the Hebrew title to verse 0 in the 63 psalms where the Hebrew numbers it as verses of its own
   (`write_wlc_map`; `data/versification/wlc.map.tsv` regenerated, 67 rows). Where the title shares Hebrew verse 1 with
   the first words (Ps 23 …) it stays in verse 1. The Vulgate and Septuagint are not offered for the Psalms (their maps
-  are unchecked there). Committed.
+  are unchecked there; checked since, 2026-12-03, the entry above). Committed.
 - **The Vulgate and Septuagint beside Proverbs** (2026-12-02, side session): both maps in `data/versification/`
   now check Proverbs, so `pipeline build Prov --only site` offers both. Checked as Leviticus–Job were: verse counts,
   the differing chapters read beside the KJV, then every verse's length against the KJV's (no unexplained runs).
