@@ -2,6 +2,7 @@
 
 ## Now
 
+- **Song of Songs 1–8 settled for now, with two notes** (2026-12-03, your "Yes, as recommended", to `data/review/song1-8-edition.md`): `text/SNG.usfm`, titled *Canticum canticōrum*. Notes at **7:9** (the old versions' "lips and teeth", which the moderns follow) and **7:5** (*rēgiæ purpuræ* with the Vulgate, no captive king); 8:6 *jōvānō* left out. **Castellio's 1554 speaker labels printed** (*Solomō*, *Amīca*, *Fēminæ*; at 1:2 his key *Sulamītha Solomōnis amīca atque spōnsa*) as `\sp` lines, 30 of them; 7:10 and 8:8 where 1554's page probably puts them. The build now reads `\sp` (site, EPUB, PDF, text), and the front matter's *Ratiō* has one new sentence on them, printed only with the Song (`\zsong`): *In Canticō Canticōrum quis loquātur nōmine suprā verba positō indicāvī, ut Castelliō in ēditiōne annī 1554 in margine fēcit; ēditiō Lipsiēnsis id omittit.* Worth your look. The printed text's 1:13 *sertum* and 8:7 *sit* corrected (`song-orig-fixes.md`). The draft's u/v fixed in `ocrdraft.modern`; one spelling rule added (*adspirat*). Gold rebuilt; ledger settled; the draft and its preview removed; the site and PDF build. Not committed.
 - **Song of Songs' printed text approved for now** (2026-12-03, your "Yes, approve"): `text/orig/SNG.usfm`, titled
   *CANTICVM CANTICORVM.* as the page prints it (`data/review/song1-8-transcription.md`). Next: phase 2 (`propose` and
   the notes search; the draft's `vj` spellings first, see the summary's last section). How phase 1 went, begun on

@@ -13,3 +13,8 @@ FIX["331a"] = rows["284"]; FIX["284"] = None   # footnote t)-u) goes on at 754 l
 # footnote marks q) and r) on 751, read into the text by reader 1: left out of the read lines, as Ruth's
 FIX["29"] = rows["29"][:3] + [rows["29"][3].replace("pro q velata", "pro velata")]
 FIX["44"] = rows["44"][:3] + [rows["44"][3].replace("Vua r cypria", "Vua cypria")]
+# long s read as f in phase 1, found by proofreader p1 (1:13) and its doubt (8:7), seen by Claude at 2.2-2.4x
+# (leaf 751 l. 75 'ſertum', leaf 755 l. 43 'ſit': the nub on the left only, as the ſ of 'eſt' and 'deſpectui'
+# beside them; data/review/song-orig-fixes.md)
+FIX["42"] = rows["42"][:3] + [rows["42"][3].replace("Myrrheum fertum", "Myrrheum sertum")]
+FIX["374"] = rows["374"][:3] + [rows["374"][3].replace("despectui fit.", "despectui sit.")]

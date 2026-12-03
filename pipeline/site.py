@@ -118,6 +118,10 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
         if block.kind == "b":
             poem.append('<div class="b"></div>')
             continue
+        if block.kind == "sp":                  # a speaker's label (the Song, Castellio's of 1554): its own line
+            flush_poem()
+            out.append(f'<p class="sp">{esc(filt(block.content[0][1]))}</p>')
+            continue
         parts = ['<i class="qt">'] if italic else []
         if first:
             parts.append(f'<span class="c" id="{chapter_id}">{chapter.number}</span>')
@@ -257,6 +261,7 @@ aside.fn:first-of-type { border-top: 1px solid currentColor; padding-top: .3rem;
 aside.fn p { text-indent: 0; margin: 0; }
 aside.fn a { font-style: italic; text-decoration: none; color: inherit; }
 .chapter p.d { font-style: italic; text-indent: 0; margin-bottom: .5rem; }
+.chapter p.sp { text-indent: 0; font-variant: small-caps; letter-spacing: .04em; font-size: .9em; margin: .8rem 0 .1rem; }
 .chapter p.ms { text-align: center; text-indent: 0; font-variant: small-caps; letter-spacing: .06em; margin: .5rem 0 1rem; }
 .chapter .poem { margin: .45em 0; }
 .chapter .q1, .chapter .q2, .chapter .q3 { padding-left: 2em; text-indent: -1em; }

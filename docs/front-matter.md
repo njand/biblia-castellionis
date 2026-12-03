@@ -182,6 +182,7 @@ The master marks them (`text/FRT.usfm`); the build keeps each one only where it 
 | `\zboth` | it has both | *In utrōque Fœdere … leguntur*; the *Nōa* clause; the *aut* joining each pair |
 | `\zntonly` | it has the New alone | *ēditiō* before *Basiliēnsis* (otherwise said once, of Leipzig) |
 | `\zapoc` | it has the Apocrypha | the sentence placing them between the Testaments (none built yet, so it is not printed) |
+| `\zsong` | it has the Song of Songs | the sentence on the speakers' names (Castellio's labels of 1554; added 2026-12-03, `data/review/song1-8-edition.md` point 3) |
 | `\zmac` / `\znomac` | with / without macrons | *vōcālēs longæ omnēs notātæ sunt et* in *Ad lēctōrem* (without: *… accommodāta est*); the macron clause of the *Ratiō* (without: *Orthographiam ad lexicon Fēlīcis Gaffiot accommodāvī.*) |
 
 The edition without macrons (EPUB and text) is then printed with the macrons stripped.
@@ -299,7 +300,9 @@ The edition without macrons (EPUB and text) is then printed with the macrons str
 > which came into use in the sixteenth century, often break off sentences; so I have divided the text into
 > paragraphs, as is done in other books, and kept the verse numbers small, the same as most English Bibles and
 > concordances use, so that any passage can be found easily and compared with other Bibles. I have set poetry in
-> lines, put speech in quotation marks, and sometimes changed the punctuation to make the sense clearer. I have
+> lines, put speech in quotation marks, and sometimes changed the punctuation to make the sense clearer. [Song only:
+> In the Song of Songs I have shown who speaks by a name set above the words, as Castellio did in the margin in
+> the edition of 1554; the Leipzig edition leaves it out.] I have
 > written the names of the Father, Son and Holy Spirit with capitals, which the edition of 1556 does not; and a
 > person who appears in both Testaments is called by the same name as in the Old, as *Nōa*, not *Nōē*. I have left
 > out the chapter summaries, Castellio's notes and the history from Josephus that he set between the Testaments. I

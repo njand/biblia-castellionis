@@ -316,7 +316,7 @@ def blocks(usfm):
             continue
         match = re.match(r"\\([a-z]+\d*)(?:\s+(.*)|$)", stripped)
         marker = match.group(1) if match else None
-        if marker in HEADER or marker in TITLES or marker in ("c", "cls", "ms"):
+        if marker in HEADER or marker in TITLES or marker in ("c", "cls", "ms", "sp"):
             out.append((marker, (match.group(2) or "").strip()))
             continue
         if marker in PARAGRAPHS:
@@ -379,6 +379,15 @@ def to_latex(usfm):
             close_poem()
             text = re.sub(r"\\\+?[a-z]+\d*\*?\s?", "", content)
             out.append(f"\n\n\\Pars{{{unicode_to_latex(text)}}}")
+            continue
+        if marker == "sp":                       # a speaker's label (the Song, Castellio's of 1554): its own line
+            close_poem()
+            text = unicode_to_latex(re.sub(r"\\\+?[a-z]+\d*\*?\s?", "", content))
+            if out[-1].endswith("\\Caput\n"):     # at a chapter's start: above the drop cap, as a psalm title
+                out[-1] = f"\n\n\\Loquens{{{text}}}\n\\Caput\n"
+            else:
+                out.append(f"\n\n\\Loquens{{{text}}}\n")
+                start = True                     # the poem or paragraph after it opens without a blank line
             continue
         if marker == "cls":                      # a letter's subscription, set apart after the last verse
             close_poem()

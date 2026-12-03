@@ -96,6 +96,7 @@ USFM markers used by this edition:
 | Poetry lines and indents | `\q1`, `\q2`, `\q3` | `verse`/`patverse*` with `\indentpattern{…}` |
 | Psalm title | `\d …` | — |
 | A letter's subscription (after its last verse; decision 37) | `\cls …` | `\Subscriptio{…}` |
+| Who speaks (the Song: Castellio's labels of 1554; a line of its own, outside the verses) | `\sp …` | `\Loquens{…}` |
 | Quoted Scripture (italic) | `\qt …\qt*` | `\emph{…}` |
 | Quotation marks, macrons, æ/œ | plain UTF-8 (“…”, ‘…’, ā, æ) | ``…'', `…' |
 

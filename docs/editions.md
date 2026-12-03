@@ -1021,6 +1021,42 @@ mixed into the OCR made a first try useless.
 - **4:11 *triduo*** for the Hebrew's thirty days: 1554 (canvas 303, hOCR) as 1738, so Castellio's own.
 - **No 1554 annotation on Esther**: on canvas 835 (hOCR) *IN NEHEMIAM* is followed by *IN IOBVM*.
 
+### The Song of Songs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-03)
+
+From the notes reader (`data/review/song1-8-phase2/notes.md` §F): 1554 = MDZ bsb10196330, hOCR of canvases 385–387 and
+842 (cached in `sources/mdz-1554/`) and seven crops covering the whole Song and its margins; 1573 = MDZ bsb10141277,
+hOCR of canvases 445–448 (`sources/mdz-1573/`) and two crops. 1738 from phase 1 (`data/review/song1-8-transcription.md`).
+
+- **Where**: 1554 pp. 745–750, canvases 385 (right column, after Ecclesiastes 12:14) to 387; *CANTICVM CANTICORVM.*,
+  *CAPVT I.*, a pictorial initial *C*. 1573 canvases 445–447 (*IN SOLOMONIS SAPIENTIAM* on 448).
+- **Argument and chapter summaries: 1573's, not 1554's.** 1554 has neither (each *CAPVT* runs into the text, seen).
+  1573 prints *IN CANTICVM VNIVERSVM Argumentum.* (*Colloquium Seruatoris & Ecclesiæ. Domestici in Ecclesiæ hostes.
+  Seruator lilium, columba. Solomo Christi imago …*, canvas 445, seen) and a summary to each chapter (2: *Christus
+  lilium, ecclesia rosa …*, hOCR; 6–8 seen, canvas 447), which 1738 reprints. Who wrote them (Castellio before 1563, or
+  Perna's editors) is unverified, as for Ecclesiastes' and Job's.
+- **Castellio's speaker labels (1554).** 1554 sets the Song as a dialogue: each change of speaker begins a paragraph,
+  and the margin names the speaker: beside the opening *Sulamitha Solomonis amica atq; sponsa.*, then *Solomo.*,
+  *Amica.*, *Am.*, and from 2:2 *S.*, *A.*, *F.*/*Fœm.* (all seen; the list by verse in the notes file §F). Among his
+  assignments: 2:7 and 8:4 (the adjurations) to Solomon (3:5 under the bride's turn from 2:8); 5:2 split, *Aperi mihi
+  …* Solomon's; 6:13 split, *Reuertere* the women's, *Quid Sulamitham spectatis* Solomon's, through 7:9; 8:8–9 Solomon's
+  (the *S.* displaced below 8:7's gloss; probable); 8:10–12 the bride's. **1573 keeps labels in chapter 1 only**
+  (*Solomo.*, *Amica.*, by the hOCR; none on canvas 447, seen, for 6–8; 2–5 not seen, the hOCR shows none). **1738 has
+  none.** Not in the edition so far (a question in the edition summary).
+- **No annotations on the Song** in 1554 (canvas 842: *IN ECCLESIASTEM* is followed by *IN ECCLESIASTICVM*, hOCR) or
+  in 1573 (no *ANNOTATIO*, hOCR of 445–447).
+- **1738's eight footnotes are 1554's margins**, word for word but for spelling (all seen in 1554; 1573 the same, seen
+  or hOCR): 1:7 *meretrice, nam meretrices velantur*, 1:14 *Est generosum aliquod genus vuæ*, 5:12 *candidissimæ*,
+  6:12 *velocissimam* (1554's call before *Aminadabi*, 1573's before *meus*), 7:9 *mihi, qui tuus sum amicus; sed
+  balbutit hic dormitans amator, et amicæ voces imitatur* (at *amico*), 8:1 *vtinam te possem quasi fratrem …*, 8:7
+  *frustra laboret*, and *scilicet argenteos pendet*, whose call in 1554 and 1573 is before 8:12's *mille* (*mille tibi
+  Solomo*), not 8:11's (1738's mark not rechecked).
+- **Readings of Castellio's own**, as 1738 and 1573: 7:5 *capituli capillos regiæ purpuræ fistulis uinctæ* (the
+  Vulgate's construal, *purpura regis vincta canalibus*: no captive king), 7:9 *dormitantibus labellis balbutienti*
+  (the Hebrew's sleepers), 8:6 *Iouano inflammata igni* (the Hebrew's -yah read as the divine name; 1738 *iouano*),
+  5:10 *uexillarius legionarius* (canvases 386–387, seen).
+
+**In this edition** (Nathan, 2026-12-03, `data/review/song1-8-edition.md` point 3): 1554's speaker labels are printed as `\sp` lines at his places, written out (*S.* → *Solomō*, *A.*/*Am.* → *Amīca*, *F.*/*Fœm.* → *Fēminæ*; 1:2 his key *Sulamitha Solomonis amica atq; sponsa.*); 7:10 and 8:8 where the page probably places them. The front matter says they are his of 1554 and that 1738 omits them.
+
 ### Ecclesiastes in 1738, 1554 and 1573 (phase 1, 2026-12-03; phase 2 notes search, 2026-12-03)
 
 From the three readers of 1738's leaves 742–751 (`data/review/eccl1-12-transcription.md`,
