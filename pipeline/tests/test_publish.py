@@ -60,7 +60,7 @@ class Model(unittest.TestCase):
         book = publish.parse(usfm, books.BY_OSIS["Ps"])
         self.assertEqual([(c.part, c.title) for c in book.chapters], [("", ""), ("PSALMORVM LIBER II.", "Asaphi cantio.")])
         self.assertIn('<p class="ms">PSALMORVM LIBER II.</p>', site.chapter_html(book.chapters[1], str, "c"))
-        self.assertIn("\\Pars{PSALMORVM LIBER II.}\n\n\\Titulus{Asaphi cantio.}", latex.to_latex(usfm))
+        self.assertIn("\\Pars{PSALMORVM LIBER II.}\n\n\\Caput[\\Titulus{Asaphi cantio.}]\n", latex.to_latex(usfm))
         for bad in ("\\ms\n\\c 2", "\\ms A\n\\p", "\\ms A\n\\ms B\n\\c 2"):
             with self.subTest(bad=bad), self.assertRaises(publish.UsfmError):
                 publish.parse(usfm.replace("\\c 2", bad, 1).replace("\\ms PSALMORVM LIBER II.\n", "", 1)
@@ -146,7 +146,9 @@ class Model(unittest.TestCase):
         self.assertIn("Solomō\n    Cē.", publish.reading_text(book))
         self.assertIn('<p class="sp">Solomō</p>', site.chapter_html(book.chapters[0], str, "c"))
         tex = latex.to_latex(usfm)
-        self.assertIn("\\Loquens{Fēminæ}\n\\Caput", tex)                # above the drop cap
+        # the chapter's head, above the drop cap, which goes in the poem's first line
+        self.assertIn("\\Caput*[\\Loquens{Fēminæ}]\n\\indentpattern{0}\n\\begin{verse}\n\\begin{patverse*}\n"
+                      "\\NumerusCapitis\n\\Versus Dē.", tex)
         self.assertIn("\n\n\\Loquens{Solomō}\n\\indentpattern", tex)
         with self.assertRaisesRegex(publish.UsfmError, "sp not followed"):
             publish.parse(usfm.replace("\\sp Solomō\n\\q1 Cē.", "\\sp Solomō\nCē."), song)
@@ -248,7 +250,7 @@ def open_braces_at_blocks(tex):
 class Latex(unittest.TestCase):
     def test_summary_and_marker_inside_a_line(self):
         out = latex.to_latex(SAMPLE)
-        self.assertIn("\\Argumentum{Generis Chrīstī ēnumerātiō.}\n\\Caput", out)
+        self.assertIn("\\Caput[\\Argumentum{Generis Chrīstī ēnumerātiō.}]\n", out)
         self.assertIn("\\Versus ``Numquam nē lēgistis? \n\n\\indentpattern{01}", out)
         self.assertIn("Jōsē\\-phus", out)
 
