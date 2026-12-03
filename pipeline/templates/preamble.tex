@@ -211,6 +211,22 @@
         \global\Caput@restant\z@
     \fi
     \fi\fi}
+% memoir's \indentpattern stores its digits through \@vsstringtoarray, whose lines end without %: some four spaces
+% a digit. After \Caput the numeral's paragraph is open, so they were set as one invisible line, as wide as the
+% pattern is long (Psalm 119: 1402pt), and every poem that opens a chapter logged an overfull box (72 in the
+% Psalms; 2026-12-03). The same definition with the line ends closed.
+\def\@vsstringtoarray #1#2\@vsend{%
+  \@namedef{\@vsarrayname-\the\c@chrsinstr}{#1}%
+  \@nameedef{\@vsarrayname-high}{\the\c@chrsinstr}%
+  \@ifmtarg{#2}{%
+    \def\@vsinext{}%
+  }{%
+    \advance\c@chrsinstr \@ne
+    \def\@vsinext{%
+      \@vsstringtoarray #2\@vsend%
+    }%
+  }%
+  \@vsinext}
 \def\Caput@shape{\Caput@shape@{\Caput@restant}}
 \def\Caput@shape@#1{\ifnum#1>\z@
     \dimexpr\@totalleftmargin+\Caput@shift\relax \dimexpr\linewidth-\Caput@shift\relax
