@@ -18,6 +18,7 @@ Neh	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapt
 Esth	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading); Brenton's Greek Esther, its additions inside the verses they follow
 Job	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapters by reading)
 Prov	=	checked against the KJV 2026-12-02 (verse counts, then the differing chapters by reading); Brenton lacks verses the Hebrew has (1:16, 4:7, 8:33, 11:4, 13:6, 15:31, 16:1, 16:3, 18:23-24, 19:1-2, 20:14-19, 21:5, 22:6, 23:23), and his lettered additions show inside the verses they follow
+Eccl	=	checked against the KJV 2026-12-03 (verse counts, then the differing chapters by reading, then every verse's length); the first question of KJV 8:1 ends Brenton's 7:29 (left as is)
 Gen.32.1	Gen.31.55	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Gen.32.2-33	Gen.32.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.7.26-29	Exod.8.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
@@ -89,3 +90,5 @@ Prov.24.35-53	Prov.30.15	the Septuagint has KJV 30:15-33 after 24:34 (Brenton's 
 Prov.24.54-62	Prov.31.1	the Septuagint has KJV 31:1-9 after 30:33 (Brenton's 24:54-62), then chapters 25-29, then 31:10-31
 Prov.31.26	Prov.31.27	Brenton's 31:26 is KJV 31:27, his 31:27 KJV 31:26
 Prov.31.27	Prov.31.26	Brenton's 31:26 is KJV 31:27, his 31:27 KJV 31:26
+Eccl.4.17	Eccl.5.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
+Eccl.5.1-19	Eccl.5.2	as the Hebrew (OSHB VerseMap, CC BY 4.0)
