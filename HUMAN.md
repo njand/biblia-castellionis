@@ -2,6 +2,21 @@
 
 ## Now
 
+- **The Psalms settled for now, with 60 notes** (2026-12-03, your answers to the eleven points of
+  `data/review/ps1-151-edition.md`): `text/PSA.usfm`, titled *Psalmī*, verse on the BSB's lines, each title a `\d`
+  (verse 0), *Liber I.*–*V.* as `\ms`, Psalm 151 as `\c 151`. The *G. … H.* marks dropped, each with a note (39); 21
+  other notes; the §5 words, the eight names, the capital rule with the cherubim lower. The printed text corrected in 13
+  verses (`ps-orig-fixes.md`, with 77:8 *Desieruntne*). Settled slips fixed in Job, Genesis, Exodus, 1 Samuel,
+  1 Chronicles, Esther and the front matter (`settled-slips-ps.md`: *narr-* short everywhere, as Gaffiot). The build
+  now sets a title's footnotes (site, EPUB, PDF, text), and the gold reads a title as verse 0 (it had been joining
+  each to the previous psalm's last verse). Gold rebuilt, ledger settled, draft removed. **Then** ("Yes, fix them"):
+  the parallel texts had the same fault, so the KJV, BSB and WEB put each psalm's title on the previous psalm's last
+  verse in the site's column. `parallel.parse_usfm` now reads a title before a chapter's first verse as verse 0 (116
+  each), and a `\d` inside a chapter, or a bare letter name (the WEB's Psalm 119 *ALEPH*, *BETH* …), as a heading. The
+  WLC map sends the Hebrew title to verse 0 in the 63 psalms where the Hebrew numbers it as verses of its own
+  (`write_wlc_map`; `data/versification/wlc.map.tsv` regenerated, 67 rows). Where the title shares Hebrew verse 1 with
+  the first words (Ps 23 …) it stays in verse 1. The Vulgate and Septuagint are not offered for the Psalms (their maps
+  are unchecked there). Committed.
 - **The Vulgate and Septuagint beside Proverbs** (2026-12-02, side session): both maps in `data/versification/`
   now check Proverbs, so `pipeline build Prov --only site` offers both. Checked as Leviticus–Job were: verse counts,
   the differing chapters read beside the KJV, then every verse's length against the KJV's (no unexplained runs).

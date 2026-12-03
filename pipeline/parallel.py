@@ -81,6 +81,14 @@ def parse_usfm(source, keep=(), ranges=False, letters=False):
             found, letter = re.match(r"(\d+(?:-\d+)?)([a-z]?)", number).groups()
             rows.append([chapter, tsv.parse_number(found) if ranges else int(found.split("-")[0]), text, marks, letter])
             marks = []
+        elif marker == "d" and rest.strip():
+            if (not rows or rows[-1][0] != chapter) and not strip_inline(rest).isupper():
+                # a psalm title before the chapter's first verse: verse 0 (as publish.verse_segments), not the end
+                # of the previous psalm's last verse (the BSB, KJV, WEB and the edition, 2026-12-03)
+                rows.append([chapter, tsv.parse_number("0") if ranges else 0, rest, marks, ""])
+                marks = []
+            else:                                        # the WEB's Ps 119 ALEPH, BETH …, or inside a chapter: a heading
+                marks.append(f"d:{strip_inline(rest)}")
         elif marker in LAYOUT:
             if rest.strip() and rows:
                 # a new line inside the current verse; a bare marker just before it (\b) belongs there too
@@ -176,6 +184,16 @@ def write_wlc_map():
     for book in ET.parse(found[0]).getroot():
         for v in book:
             pairs.setdefault(tsv.parse_id(v.get("wlc").split("!")[0]), tsv.parse_id(v.get("kjv").split("!")[0]))
+    # A psalm whose title the Hebrew numbers as verses of its own (VerseMap folds them into KJV verse 1, with the
+    # first verse after them): the title's verses go to verse 0, where the KJV, the BSB, the WEB and the edition
+    # have their titles (2026-12-03). A title sharing Hebrew verse 1 with the psalm's first words stays there.
+    first = {}
+    for (book, c, v), (kbook, kc, kv) in pairs.items():
+        if book == "Ps" and (kbook, kc, kv) == (book, c, 1) and v > 1:
+            first[c] = max(first.get(c, 0), v)
+    for c, v in first.items():
+        for title in range(1, v):
+            pairs[("Ps", c, title)] = ("Ps", c, 0)
     pairs = sorted(pairs.items(), key=lambda pair: (_ORDER.get(pair[0][0], 999),) + pair[0][1:])
     rows, run = [], None
     for (book, c, v), (kbook, kc, kv) in pairs:

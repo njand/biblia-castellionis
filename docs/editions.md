@@ -927,6 +927,62 @@ not checked (`data/review/deut-notes-1554.md`). Castellio's 1554 annotations on 
 338, to canvas 824, column 343; two chapter heads there are wrong (the 7:10 note under *CAP. VIII.*, 21:19 under *CAP.
 XX.*).
 
+### The Psalms in 1573 and 1738 (phase 2, 2026-12-02/03)
+
+From the two notes readers (`data/review/ps1-151-phase2/notes-a.md`, `notes-b.md` §I), the verse readers and the ſ/f
+sweeps (`fsweep-*.md`). 1573 from its hOCR (canvases 374–425), not page images, unless said; 1738 from the leaves
+named (647–717).
+
+- **1573 (Basel, Perna)** opens the Psalms (canvas 375, after Job's last *Annotatio*) with *PSALMORVM LIBER I.* and
+  ***PRÆFATIO IN PSALMOS***, Castellio's preface. In it: the Hebrew calls the book the *Liber laudationum*, and it could
+  be called the *Hymnorum liber*, but since the songs are sung to strings and most are headed *Mizmor*, ψαλμός, he keeps
+  *Psalmi* or *Psalterium*. Psalms without titles he takes for David's; of the titled, some have the title in the Greek
+  only, some in the Hebrew too, and the Greek has sometimes the whole title, sometimes a part (it can say ἀνεπίγραφος
+  παρ' Ἑβραίοις). What he says of the Greek holds for the Latin, since in his judgment the common Latin Psalter was made
+  from the Greek, not the Hebrew. The titles give the occasion, author, argument, kind of song, instrument or singer.
+  The psalms "of the sons of Korah" he takes for David's, written for the *Coranidæ* (his patronymic) to sing; whether
+  Asaph, Heman and Jeduthun wrote theirs he does not know. The kinds of song and instruments are so unknown that he
+  translated what he could and left the rest in Hebrew (*Gitthith*, *Almuth Labben*, *Sela*, which seems a musical term),
+  comparing French verse forms whose names cannot be explained (*Balade*).
+- **Castellio's *G. … H.* marks**: 39 in the book, all in titles but the half verse 37:28 (1573's *Annotatio* there:
+  wanting in the Hebrew *sed est addendus*, for the acrostic). 1–75: 1:0, 27:0, 29:0, 31:0, 33:0, 38:0, 48:0, 67:0,
+  70:0, 71:0, 72:0. 76–151: 76:0, 80:0, 91:0, 93:0–100:0, 103:0, 104:0, 107:0, 114:0, 116:0–119:0, 136:0–139:0, 143:0,
+  146:0–148:0. 1573 and 1738 print every one. Eight are *G. Haleluia. H.*, where the Greek opens the psalm with
+  Ἀλληλούϊα and the Hebrew does not; at 146 and 148 the Hebrew's own *Halleluia* stands outside the marks and only the
+  Greek's *Aggæi et Zachariæ* inside, so he marked word by word what the Hebrew lacks. Some are in neither Brenton's
+  Greek nor the Clementine Vulgate (1:0 *Dauidis vatis et regis carmen*, 100:0 *Dauidis*, 103:0 *cantio*, 104:0 *super
+  mundi statu*, 139:0 *Zachariæ, quum essent dispersi*): his Greek Psalter, not identified, had more than Brenton's text.
+  67:0's Jeremiah and Ezekiel title stands at Psalm 67 in both, where the Clementine Vulgate has it at its 64 (our 65);
+  94:0 *ad trinam sabbati* where the Greek has the fourth day, in both.
+- **1573's margins**: lettered glosses, cross-references to the New Testament and the histories (*Hebr.1.5* at 2:7,
+  *Rom.10.18* at 19:4, *Luc.23.46* at 31:5, *Rom.4.7* at 32:1, *Epheſ 4.8* at 68:18, *2.Reg.8* and *1.Par.18* at 60:0,
+  among others) and to other psalms. **Annotationes** follow the psalm they comment: some twenty in 1–75 (the longest
+  on Psalm 68, read of Christ throughout) and eleven in 76–151 (78:25, 81:6, 84:6, 87:4, 90:11–17, 107:23, 110:3,
+  111:10, 113:5–6, 137:5, 138:2). Each psalm has its italic summary.
+- **1738 (Leipzig)** prints the summaries, the titles with the marks (italic, leaf 679 seen), and 1573's margin glosses
+  as lettered footnotes, keeping the references to other psalms among them (unlike Job). It drops the *Præfatio in
+  Psalmos* (leaf 647 goes from *PSALMORVM LIBER I.* straight to *PSALMVS I.*, seen), the New Testament cross-references
+  (none among 1–75's footnotes; two survive inside glosses, 110:4 *vide Hebr. 5,6. et 6,20.*, 126:5 *vide 1 Cor. 15,
+  43.*) and the annotations, whose places it marks with asterisks (60:4, 64:4, 84:6, 87:4, 107:23, 113:5, 137:5, 138:2
+  seen by the readers). One cross-reference stands in a title: 63:0 *1 Reg. 23, 14.* (1573's margin *1.Reg.22*). 102:1's
+  reference is *Psal. 86* in 1738 against 1573's *85*: corrected. 132:6's gloss *huius loci sntentiam non intelligo* is
+  1573's margin too (1738's *sntentiam* a misprint). 119:83's footnote prints *arco et conta-/tabesco* (leaf 705, seen),
+  misprints of 1573's *areo … contabesco*.
+- **Psalm 151**: 1573 (canvas 425, the foot of *LIBER V.*) prints after 150:6 *Haleluia.* the notice *Hactenus ex
+  Hebræo. Quod sequitur carmen, apud Græcos extat, extra centum quinquaginta carminum numerum, Dauidi ascribitur, cum
+  singulari certamine cum Golia pugnasset.*, then the psalm with a drop capital and numbered verses, no *PSAL.* heading,
+  the margin note *a scilicet Samuele*; then *SOLOMONIS PROVERBIA*. 1738 (leaf 717) prints the notice in italic with *et
+  Dauidi* (1573's hOCR has no *et*: not checked on 1573's page) and the psalm unnumbered, the note as m). Neither marks
+  the psalm *G. … H.*: the notice does it.
+- **1738's own readings against 1573** found in phase 2 (`data/review/ps1-151-draft-fixes.md` §1 and §5; 1750 agrees
+  with 1573 unless said): slips such as 41:1 *liberauit* (1573 *liberabit*), 52:9 *in tua … nomine*, 80:7 *saluti*,
+  92:4 *manum*, 94:3 *quosque*, 60:7 *Gaaladus*, 108:7 *Sochota*, *Iacobæi* three times; and words that read but differ:
+  30:7 *tuo* (*tuto*), 59:5 *vindicantes* (*vindicandas*), 65:3 *Me* (*Nos*), 83:16 *et* (*ut*), 96:12 *tuum* (*tum*;
+  1 Chr 16:33 settled *tum*), 119:77 *tua* added, 8:2 *est* (*et*), 89:18 *Ioua* (*Iouæ*; 1750 with 1738). 1738 prints
+  two stress accents (24:7 *Attóllite*, 55:22 *labéfactari*). Long ſ that phase 1 read as f: 22:21, 26:11 *adſere*, 34:22
+  *Adſeret*, 78:45 *inſecta*, 119:88 *conſerua*, 142:5 *ſortem*, 144:10 *adſeras* (every *f*-word checked against
+  1573; `data/review/ps-orig-fixes.md`).
+
 ### Esther in 1554 and 1573 (checked for the open questions, 2026-11-30)
 
 1554 = MDZ bsb10196330, hOCR of canvases 300–307, and crops read by Claude (301, 305, 306, 307); 1573 = MDZ

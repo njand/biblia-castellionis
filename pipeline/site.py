@@ -88,15 +88,26 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
     """The chapter's paragraphs and poetry as HTML. `verse_id(n)` names a verse's anchor, `chapter_id` the drop
     cap's; `filt` is applied to every piece of text (strip_macrons for the edition without macrons)."""
     out = []
+    notes = []                                  # [(reference, text)]: the chapter's footnotes, listed at its end
+
+    def note_ref(value):                        # a small letter; the note shows on hover and in the EPUB as a pop-up
+        notes.append(value)
+        letter = publish.note_letter(len(notes) - 1)
+        note_id = f"{chapter_id}-n{letter}"
+        return (f'<sup class="fn"><a epub:type="noteref" href="#{note_id}" id="{note_id}-ref" '
+                f'title="{esc(filt(value[1]))}">{letter}</a></sup>')
+
+    def heading():                              # the title or summary, with its footnotes (a psalm title's)
+        return "".join(note_ref(v) if k == "note" else esc(filt(v)) for k, v in chapter.heading).strip()
+
     if chapter.part:
         out.append(f'<p class="ms">{esc(filt(chapter.part))}</p>')
     if chapter.title:
-        out.append(f'<p class="d">{esc(filt(chapter.title))}</p>')
+        out.append(f'<p class="d">{heading()}</p>')
     if chapter.summary:
-        out.append(f'<p class="argumentum" id="{verse_id(0)}">{esc(filt(chapter.summary))}</p>')
+        out.append(f'<p class="argumentum" id="{verse_id(0)}">{heading()}</p>')
     italic, first = False, True
     poem = []                                   # the lines of the poem being gathered
-    notes = []                                  # [(reference, text)]: the chapter's footnotes, listed at its end
 
     def flush_poem():
         if poem:
@@ -123,12 +134,8 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
             elif kind == "qt":
                 italic = value
                 parts.append('<i class="qt">' if value else "</i>")
-            elif kind == "note":                # a small letter; the note shows on hover and in the EPUB as a pop-up
-                notes.append(value)
-                letter = publish.note_letter(len(notes) - 1)
-                note_id = f"{chapter_id}-n{letter}"
-                parts.append(f'<sup class="fn"><a epub:type="noteref" href="#{note_id}" id="{note_id}-ref" '
-                             f'title="{esc(filt(value[1]))}">{letter}</a></sup>')
+            elif kind == "note":
+                parts.append(note_ref(value))
             else:
                 parts.append(esc(filt(value)))
         if italic:
