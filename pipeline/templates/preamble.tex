@@ -182,6 +182,7 @@
             {\thecaputcount}{}%
         \Caput@shift=\dimexpr\@totalleftmargin+\itemindent-\LettrineWidth-.4em\relax
         \ifdim\Caput@shift>\z@ \kern\Caput@shift \fi
+        \everypar=\expandafter{\the\Llist@everypar}\global\Caput@listetrue
     \else
         \lettrine[findent=.4em,nindent=0pt]{\thecaputcount}{}%
     \fi
@@ -198,7 +199,13 @@
 % shape set here would have stayed for the rest of the poem, and is undone at the next paragraph instead.
 % Each such chapter is named in the log ("Caput breve"). The hooks act on the chapter's own paragraphs only: the
 % first is the one with lettrine's \parshape; a footnote's paragraphs are left alone (\@makefntext).
+% In a poem lettrine puts back the list's \parshape itself, at the next paragraph, through \everypar, which runs after
+% the para/begin hook: the shape set here was undone, and a poem's second line (a paragraph of its own in memoir's
+% verse) stayed where it would be with no numeral there, against a numeral of three digits (Psalm 148 "laudāte";
+% Nathan, 2026-12-03). \NumerusCapitis takes lettrine's reset out of \everypar, and the hook puts the list's shape back
+% itself, before it sets its own.
 \makeatletter
+\newif\ifCaput@liste          % the list's \parshape is to be put back at the next paragraph (for lettrine)
 \newif\ifCaput@apert          % the chapter's first paragraph has not ended yet
 \newif\ifCaput@mensum         % ... and has just been measured (para/end)
 \newif\ifCaput@reddere        % the shape set at the last paragraph's start is to be undone
@@ -234,6 +241,7 @@
 % width and a level not far below it.
 \AddToHook{para/begin}{%
     \ifdim\hsize=\Caput@hsize \ifnum\currentgrouplevel<\numexpr\Caput@gradus+8\relax
+    \ifCaput@liste \global\Caput@listefalse \parshape=\@ne \@totalleftmargin \linewidth \relax \fi
     \ifCaput@reddere
         \global\Caput@redderefalse
         \ifnum\currentgrouplevel=\Caput@vetusgradus\relax \parshape=\Caput@vetus\relax \fi
