@@ -6,7 +6,7 @@ page image. The read lines are corrected with it (`data/witnesses/read-1738/Isa1
 rebuilt, so that `isa1-66-draft-fixes.md` §1 stands). To apply once accepted: `python -m pipeline review apply
 data/review/isa-orig-fixes.md --to text/orig/ISA.usfm --write`.
 
-**Decision:** pending (Nathan, in `isa1-66-edition.md`)
+**Decision:** accept all (Nathan, 2026-12-04, "apply your recommendations"; recorded in `isa1-66-edition.md`); applied to `text/orig/ISA.usfm`
 
 1. **Isa 10:14** *tridente* → *stridente*: leaf 827, column 0, line 37, *ſtridente roſtro. Securimne glo-* (seen by
    Claude at 3×). The line's first letters are the *ſt* ligature, the same shape as in *roſtro* beside it, with the long

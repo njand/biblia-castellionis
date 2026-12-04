@@ -23,6 +23,13 @@ CLAUDE: dict[str, tuple[str, str]] = {
     "Isa.44.16": ("incalvit, et euge, inquit, concalvi,", "incaluit, et euge, inquit, concalui,"),
     # 1738's slip, isa1-66-draft-fixes.md §1 item 32 (1573 and 1750 sui)
     "Isa.49.7": ("sancti suis Israelitae", "sancti sui Israelitae"),
+    # 1573's words where 1738 differs, isa1-66-draft-fixes.md §5 (accepted 2026-12-04), and §6's 58:4 caedendum
+    "Isa.3.12": ("magistratus infantes sunt", "magistratus infames sunt"),
+    "Isa.19.4": ("potestati duorum dominorum", "potestati durorum dominorum"),
+    "Isa.47.9": ("Atque evenient", "Atqui evenient"), "Isa.49.23": ("te dimisso ad", "te demisso ad"),
+    "Isa.58.4": ("impie cedendum", "impie caedendum"),
+    # the name as 2 Kgs 19:37, isa1-66-draft-fixes.md §7
+    "Isa.37.38": ("Esaradon", "Esaraddon"),
     # isa1-66-draft-fixes.md §1 items 29-30, applied to the draft after r6 wrote its rows
     "Isa.35.4": ("festi nis:", "festinis:"), "Isa.32.20": ("immitentes", "immittentes"),
     # God's oath after *in haec verba:* quoted, as BRIEF.md's later points and r11's 62:8-9 (Claude, 2026-12-04)
@@ -130,10 +137,23 @@ def over(rows, path, kind):
     print(path.name, len(new), kind, "rows")
 
 
-for name in ["names-forms.tsv", "p1-layout.tsv", "p1-forms.tsv", "final-layout.tsv", "final-forms.tsv"]:
+for name in ["names-forms.tsv"] + [f"p{k}-{kind}.tsv" for k in range(1, 5) for kind in ("layout", "forms")] + [
+        "final-layout.tsv", "final-forms.tsv"]:
     p = HERE / name
     if p.exists():
         over(None, p, "layout" if "layout" in name else "forms")
+
+# the prophet's name, isa1-66-draft-fixes.md §1 item 33: the draft's Esaj- is Esai-, as 1738 and the settled 2 Kings
+# and the later fixes found by proofreader p1 (§1 items 34-35, §7 item 2), in the forms rows too
+SWAP = [("Esaj", "Esai"), ("deserverunt", "deseruerunt"), ("jus que", "jusque"), ("Phacea", "Phaca"), ("Rasin", "Razin"),
+        ("Rasīn", "Razīn"), ("peluibus", "pelvibus"), ("Asotum", "Azotum"), ("Thartan", "Tartan"), ("Thartān", "Tartān"), ("tui alui", "tui alvi"),
+        ("Haranem", "Charram"), ("Nesrochi", "Nisrochi")]
+for r in layout:
+    for a, b in SWAP:
+        r[2] = r[2].replace(a, b)
+for r in forms:
+    for a, b in SWAP:
+        r[1] = r[1].replace(a, b)
 
 # every layout row's words must be the draft's
 from pipeline import verses  # noqa: E402

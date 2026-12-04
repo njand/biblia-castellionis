@@ -1071,8 +1071,9 @@ the items in `data/review/isa1-66-draft-fixes.md`.
   / *ANNOTATIONES.* (canvases 486, 489, 502, 507; e.g. on 43:14 *Mittam Babylonem demolitum claustra.) In Hebreo est,
   Mittam & demoliar*, canvas 507), all hOCR; not compared with 1738's footnotes. Its verse numbers differ from 1738's
   in places (3:12 is its 13, seen; 24:12's *ictaque est vastitate porta* ends its 11, hOCR).
-- **Where, in 1554** (unverified, from the search hits only): Isaiah about canvases 416–447 (3:12 on 422, 19:4 on
-  428, 49:23 on 441).
+- **Where, in 1554** (from the search hits and hOCR, no page image seen): the text about canvases 416–447 (1:8 on 421,
+  3:12 on 422, 8:10 on 424, 19:4 on 428, 30:19 on 433, 47:9 on 440, 49:23 on 441, 56:8 and 58:9 on 444, 65:11 on 447);
+  the annotations *IN ESAIAM* on canvases 842–846.
 - **1738's printing slips are 1573's right words** (hOCR): 10:23 *quidem*, 10:30 *attende*, 19:4 *Dominus*, 24:12
   *vastitate*, 24:16 *agunt*, 37:3 *pariendum*, 41:6 *adiuuant*, 42:20 *nec*, 44:24 *porrexi*, 45:10 *gignat ,*,
   46:3 *omnes*, 49:4 *consumo*, 51:17 *Expergiscere*, 55:11 *in verbo*, 60:21 *quod*, 61:10 *suo*; 16:5 ends with a
@@ -1081,8 +1082,41 @@ the items in `data/review/isa1-66-draft-fixes.md`.
   *Sioniarum* (Wikisource *Sionarum*), 5:10 *reddent* (Wikisource *reddunt*), 33:15 *ſuam manum* (crop; 1750's OCR
   *tuam*), 41:22 *quæ ſint euẽtura* (crop; 1750 *sunt*), 41:23 *prodeste*, 65:7 *suffiuerunt*.
 - **1738 alone against 1573 and 1750**: 3:12 *infantes* (1573 *infames*, crop; 1750 and 1554 *infames*), 19:4
-  *duorum* (*durorum*; 1554 too), 47:9 *Atque* (*Atqui*; 1554 not looked up), 49:23 *dimisso* (*demisso*; 1554 too).
+  *duorum* (*durorum*; 1554 too), 47:9 *Atque* (*Atqui*; 1554's word there not seen, its next words *tantam copiam* for *vim*), 49:23 *dimisso* (*demisso*; 1554 too).
   1738's *infantes* matches the Hebrew's "children"; whether it is a slip or a later editor's correction is not known.
+- **1573's and 1554's margins and annotations on Isaiah** (notes reader, parts 3 and 4, 2026-12-04;
+  `data/review/isa1-66-phase2/notes.md` §D, §E, §H; 1573 hOCR of canvases 485–518 and six crops, seen; 1554 by the
+  search API and the hOCR of canvases 421–446 and 842–846, no 1554 page image seen):
+  - **The footnotes are Castellio's margins.** Nearly every one of 1738's 183 footnotes that 1573's OCR shows stands in
+    1573's margin at the same word with a letter (about two thirds are legible in the OCR; the rest fall in its gaps, not
+    found to differ). 1554 has them in its margin too where the search API's snippets show them: 8:10 *Hebraice, …
+    Emmanuel, … [no]men pueri superius po[situm]* (canvas 424), 10:21 *d. Alludit … Sariasub* (425), 27:7 *a. hos duos …
+    uersus non … intelligo, … deóque de* (431), 58:9 *b. Hoc non … Intelligo.* (444). So Castellio's two admissions in
+    Isaiah are of his lifetime: **27:7 *Hos duos versus non intelligo, ideoque de mea translatione dubito*** and **58:9
+    *Hoc non intelligo*** (1573 *b Hoc non intelligo.*, canvas 515, seen; 1738 leaf 867 *g)*, its letter lost in the
+    gutter).
+  - **1573 completes or places four of 1738's** (seen): 10:34 *h Senacheribi exercitus.* (canvas 491), the note whose foot line
+    the 1738 scan cuts (828 *l)*); 827 *e) milites.* on *virgulta* (10:17; canvas 491) and 873 *i) in vlnis.* on *ad
+    latus* (66:12; 1573 *f in vlnis.*, canvas 518), both without a visible call in 1738; and 1573's call *h* for 872 *a)
+    Adludit ad nomen Meni.* stands at 65:12 *numerabo* (canvas 518), where reader 20 placed 1738's faint call at 65:11
+    *peragitis*.
+  - **858 *d)* (47:9)**, cut by the gutter in the only 1738 scan (*d) copiam* … *edit, n*, seen): 1573 has no note at
+    *tantam vim* (canvas 509, seen); **1554's text reads *ob astrologiæ tuæ tantam copiam*** (canvas 440, search API).
+    So *d)* gives the earlier word, like the *1. ed.* notes; its ending is unread.
+  - **Castellio's 1554 annotations on Isaiah**: *IN ESAIAM … EX CAP. I.* from the foot of canvas 842 to canvas 846
+    (after the annotations on Ecclesiastes; the OCR's page numbers 381–388), about 36 annotations from 1:1 (*Oraculum*,
+    on חזה) to 58:4 (*Isto pacto ieiunaueritis*), each a lemma closed by *)*, with Hebrew points (4:2's ל as a nominative,
+    31:8 and 49:5 readings with *uetus*, 49:24 עריץ for צדיק), Latin authors (Pliny the Younger, Livy, Horace, Terence,
+    Cicero) and Christian readings (7:14's *puella* and Matthew's *virgo*, chapter 9, 56:8 Gog and Magog, 32:15 Judaea
+    wasted from Sennacherib to Titus). **1738 marks each with an asterisk and does not print it**: the 36 asterisks the
+    transcription found "without a note" (1:1 to 58:4) are at the 1554 lemmas, in order (8:2 and 8:11's lemmas not legible
+    in the OCR). **1573 prints the same annotations under the chapters** (*ANNOTATIO.* / *ANNOTATIONES.*, canvases
+    486–515), the wording matching where compared (7:13, ch. 9, 17:4, 43:14, 48:6; OCR only, no word-by-word collation).
+  - **The *1. ed.* notes are not 1554**: at 30:19 1554 already has the later wording (*Nam in Sione habitāte populo,
+    Hierosolymis nõ flebitis*, canvas 433, hOCR) against 1738's *Nam sionio populo … 1. ed.*; at 1:8 1554 has the *1. ed.*
+    wording in its text (*tugurium in horto cucumerum*, canvas 421) and so at 47:9 (*copiam*). So *1. ed.* is presumably
+    1551, and some of its words lasted into 1554 and changed by 1573 (or in a revision between; unverified). 2:18
+    *diuosque* not found in 1554 by the search API.
 - **Oracle headings 1573 lacks** (verse readers r3 and r4, 1573's hOCR; `data/review/isa1-66-phase2/r3.md`, `r4.md`):
   1738 sets *In Moabitas oraculum.* (15:1), *In Damascum oraculum.* (17:1), *In Aegyptum oraculum.* (19:1) and *In Tyrum
   oraculum.* (23:1) as heading lines; 1573 opens those chapters with the verse straight after the chapter summary
@@ -1372,6 +1406,8 @@ Hierosolymis habitante. 1. ed.* (ch. 30) (`data/witnesses/read-1738/Isa1-66.tsv`
 and 10). No such note was found in the books read before (Genesis to the Song of Songs: none in the read lines or
 `text/orig/`). They fit Bünemann's title-page claim to have emended *ex primis editionibus*; whether the notes are his
 or carried over from an earlier printing, and whether 1551 reads so, is **unverified** (1551 not yet compared).
+1554 does not have 30:19's *1. ed.* wording but does have 1:8's (and 47:9's *copiam*, the word of a fourth, cut footnote,
+858 *d)*): see the Isaiah section above (notes reader, 2026-12-04).
 Isaiah's footnotes run to 183; most gloss a word (*scilicet …*) or cite a passage (*2 Regum 8.*).
 
 ### What the 1573 edition says about itself
