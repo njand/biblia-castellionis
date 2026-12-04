@@ -1025,3 +1025,26 @@ of the verse's text in `data/gold` or the TSV/JSON. The later letters will take 
    **Apply:** `Rom.16.27` la: `Āmēn. Scrīpta est Corinthī,` → `Āmēn. \cls Scrīpta est Corinthī,`
 462. **1 Cor 16:24** *Ad Corinthiōs prīma scrīpta est Philippīs …* apart from the verse.
    **Apply:** `1Cor.16.24` la: `Āmēn. Ad Corinthiōs prīma` → `Āmēn. \cls Ad Corinthiōs prīma`
+
+## Found in Isaiah's phase 2: *eādem*, *conlūstr-* and *vīctus* in settled books (6)
+
+*2026-12-04.* Isaiah's readers decided these forms in Isaiah (verse reader r7 and proofreader p3: Isa 37:29 and 37:34
+*eādem*, the ablative with *viā*, in the verses 2 Kings 19:28 and 19:33 repeat; proofreader p3: Isa 42:6
+*conlūstrātiōnī*, *lūstrō* with long *ū* in both lexicon sources, M *lustro*/W *lūstrō*, W *collūstrō*). The settled
+books have them unmarked. Settled chapters change only by Nathan's decision, so these wait for him.
+
+**Decision:** pending (Nathan)
+
+463. **2 Kgs 19:28** *eadem, quā vēnistī, viā retraham*: the ablative with *viā*.
+   **Apply:** `2Kgs.19.28` la: `\q1 eadem, quā vēnistī,` → `\q1 eādem, quā vēnistī,`
+464. **2 Kgs 19:33** *Quā vēnit viā, eadem regrediētur*: the ablative (the same way).
+   **Apply:** `2Kgs.19.33` la: `viā, eadem regrediētur` → `viā, eādem regrediētur`
+465. **Job 29:3** *conlustraret* → *conlūstrāret*.
+   **Apply:** `Job.29.3` la: `conlustraret` → `conlūstrāret`
+466. **Job 33:30** *conlustrāns* → *conlūstrāns*.
+   **Apply:** `Job.33.30` la: `conlustrāns` → `conlūstrāns`
+467. **Job 37:3** *conlustrante* → *conlūstrante*.
+   **Apply:** `Job.37.3` la: `conlustrante` → `conlūstrante`
+468. **1 Kgs 4:22** *Ejus victus erat*: *vīctus*, "food" (from *vīvō*), as Isa 55:2 and 65:25 (proofreader p4); *victus*
+   is "conquered".
+   **Apply:** `1Kgs.4.22` la: `Ejus victus erat` → `Ejus vīctus erat`

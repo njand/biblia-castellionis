@@ -1,14 +1,15 @@
 \id ISA Biblia Sacra ex Sebastiani Castellionis interpretatione
 \usfm 3.0
 \ide UTF-8
-\h Esaias
-\toc1 Esaias
-\toc2 Esaias
-\mt1 Esaias
+\h Ēsāiās
+\toc1 Vātēs Ēsāiās
+\toc2 Ēsāiās
+\mt2 Vātēs
+\mt1 Ēsāiās
 
 \c 1
 \m
-\v 1 Ōrāculum Ēsajæ, Āmōsī fīliī, quod ēdidit dē Jūdæā et Hierosolymīs, temporibus Ozīæ, Jōthamī, Achazī, et Ezechiæ, rēgum Jūdææ.
+\v 1 Ōrāculum Ēsāiæ, Āmōsī fīliī, quod ēdidit dē Jūdæā et Hierosolymīs, temporibus Ozīæ, Jōthamī, Achazī, et Ezechiæ, rēgum Jūdææ.
 \b
 \q1 \v 2 Audīte, ō cælī, attende, ō terra:
 \q2 nam Jōva loquitur.
@@ -24,7 +25,7 @@
 \q2 populum vitiīs onustum,
 \q1 stirpem maleficam,
 \q2 nātōs perditōs,
-\q1 quī Jōvam dēservērunt,
+\q1 quī Jōvam dēseruērunt,
 \q2 sānctum Isrāēlītārum dēspicātī sunt,
 \q2 retrō recessērunt.
 \b
@@ -127,7 +128,7 @@
 \q1 \v 28 sontēs vērō et improbī simul prōflīgābuntur:
 \q2 Jōvæ dēsertōrēs cōnficientur.
 \q1 \v 29 Eōs enim pudēbit dīvōrum,
-\q2 quōs adpetitis,
+\q2 quōs appetitis,
 \q1 et vōs hortōrum pænitēbit,
 \q2 quōs ēligitis.
 \b
@@ -139,7 +140,7 @@
 
 \c 2
 \m
-\v 1 Effātum, quod ēdidit Ēsajās, Āmōsī fīlius, dē Jūdæā et Hierosolymīs.
+\v 1 Effātum, quod ēdidit Ēsāiās, Āmōsī fīlius, dē Jūdæā et Hierosolymīs.
 \b
 \q1 \v 2 Fīet postrēmīs temporibus,
 \q2 ut fīxus sit ædis Jōvæ mōns in culmine montium,
@@ -257,7 +258,7 @@
 \q2 sed dignus suō cujusque ingeniō frūctus percipiētur.
 \q1 \v 11 Væ scelerātīs impiīs:
 \q2 nam præmia digna suīs factīs accipient.
-\q1 \v 12 Meī populī magistrātūs īnfantēs sunt,
+\q1 \v 12 Meī populī magistrātūs īnfāmēs sunt,
 \q2 eīque mulierēs imperant.
 \q1 Ō mī populus, tuī rēctōrēs sunt fraudātōrēs,
 \q2 tuārumque ratiōnum viam pervertunt.
@@ -284,14 +285,14 @@
 \q1 \v 18 aliquandō Dominus ōrnāmentōrum decus auferet,
 \q2 calamistra, lūnulās,
 \q1 \v 19 pāstillōs, ventrālia, calanticās,
-\q2 \v 20 mitrās, brachiālia, lēmniscōs,
+\q2 \v 20 mitrās, bracchiālia, lēmniscōs,
 \q1 monīlia, inaurēs,
 \q2 \v 21 ānulōs, frontālia,
 \q1 \v 22 rīcās, supparōs, pūpās, crumēnās,
 \q2 \v 23 specula, sūdāria, flammea, et multīcia,
 \q1 \v 24 eritque prō odōribus fœtor:
 \q1 prō cingulō, ruptiō:
-\q2 prō calamistrātō capillō, glabretum:
+\q2 prō calamistrātō capillō, glabrētum:
 \q1 prō tenuī interulā, amictus centōnis:
 \q2 adusta cutis, prō pulchritūdine.
 \b
@@ -398,7 +399,7 @@
 \q2 quī peccāta quasi plaustrī lōrīs trahunt,
 \q1 \v 19 atque ita dīcunt: “Acceleret, properet illīus opus,
 \q2 ut id videāmus:
-\q1 adpropinquet ēveniatque sānctī Isrāēlītārum cōnsilium,
+\q1 appropinquet ēveniatque sānctī Isrāēlītārum cōnsilium,
 \q2 ut id cognōscāmus.”
 \b
 \q1 \v 20 Væ, quī malum bonum,
@@ -421,7 +422,7 @@
 \q1 sīc illōrum stirps tamquam putre quiddam erit:
 \q2 illōrum frutex quasi cinis abībit:
 \q1 quī armipotentis Jōvæ repudiāverint lēgem,
-\q2 et Sānctī Isrāēlītārum dicta contemserint.
+\q2 et sānctī Isrāēlītārum dicta contemserint.
 \q1 \v 25 Hāc dē causā incēnsus in suōs Jōva,
 \q2 eōs porrēctā manū tantā clāde adficiet,
 \q1 ut ipsī montēs cohorrēscant:
@@ -509,11 +510,11 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 
 \c 7
 \p
-\v 1 Temporibus Achazī, Jōthamī fīliī, Ozīæ nepōtis, Jūdææ rēgis, Rasin Syriæ rēx, et Phacea, Romeliæ fīlius, Isrāēlītārum rēx, bellum Hierosolymīs intulērunt, neque ea potuērunt expugnāre.
+\v 1 Temporibus Achazī, Jōthamī fīliī, Ozīæ nepōtis, Jūdææ rēgis, Razīn Syriæ rēx, et Phaca, Romeliæ fīlius, Isrāēlītārum rēx, bellum Hierosolymīs intulērunt, neque ea potuērunt expugnāre.
 \v 2 Postquam autem Dāvīdis domī nūntiātum est, cum Ephrāimītīs coīvisse Syrōs: et rēgis et suōrum animī nōn aliter commōtī sunt, quam ventō moventur silvārum arborēs.
 \p
-\v 3 Et Jōva sīc cum Ēsajā locūtus est: “Exī obviam Achazō, ūnā cum Sariasubo fīliō tuō, ad caput aquæ ductūs piscīnæ superiōris, ad sēmitam agrī fullōnis,
-\v 4 et eī sīc dīcitō: ‘Cūrā, ut sīs quiētus, neque metuās, aut animō remollēscās, ob istās duās caudās titiōnum fūmantium, id est, propter īram Rasinis, et Syrōrum, fīliīque Romeliæ,
+\v 3 Et Jōva sīc cum Ēsāiā locūtus est: “Exī obviam Achazō, ūnā cum Sariasubo fīliō tuō, ad caput aquæ ductūs piscīnæ superiōris, ad sēmitam agrī fullōnis,
+\v 4 et eī sīc dīcitō: ‘Cūrā, ut sīs quiētus, neque metuās, aut animō remollēscās, ob istās duās caudās titiōnum fūmantium, id est, propter īram Razīnis, et Syrōrum, fīliīque Romeliæ,
 \v 5 quod tibi Syrī, Ephrāimītæ, et Romeliæ fīlius malum mōliantur,
 \v 6 statuentēs, Jūdæam invādere, et eī negōtium exhibēre, eāque sibi subāctā, rēgem in eā cōnstituere Tabealis fīlium.
 \v 7 Sīc dīcit Dominus Jōva:
@@ -521,8 +522,8 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 id nōn præstābitur,
 \q2 nōn fīet:
 \q1 \v 8 nam et Syriæ caput est Damascus,
-\q2 et Damascī caput est Rasin,
-\q1 et, exāctīs annīs sexagintaquinque,
+\q2 et Damascī caput est Razīn,
+\q1 et, exāctīs annīs sexāgintāquīnque,
 \q2 dēsinet Ephrāimītārum esse populus,
 \q1 \v 9 quōrum Ephrāimītārum caput est Samarīa,
 \q2 et Samarīæ caput est Romeliæ fīlius.’”
@@ -531,9 +532,9 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \v 10 pete tibi signum,” inquit Jōva, Achazum porrō adloquēns, “ā Jōvā Deō tuō,
 \v 11 idque reī quamlibet vel dēpressæ, vel sūrsum ēlātæ.”
 \p
-\v 12 Hīc cum Achazus negāret, sē signum petītūrum, aut Jōvam tentātūrum:
+\v 12 Hīc cum Achazus negāret, sē signum petītūrum, aut Jōvam temptātūrum:
 \v 13 “Audīte,” inquit ille, “Dāvīdidæ: Parumne vōbīs est hominibus exhibēre negōtium, nisi exhibeātis etiam Deō meō?
-\v 14 Ergō dabit vōbīs Dominus ipse signum. Ecce puella prægnāns fīlium pariet, quem nōmine vocābit Emmanuēlem,
+\v 14 Ergō dabit vōbīs Dominus ipse signum. Ecce puella\f + \fr 7:14 \ft Hebraicē הָעַלְמָה, ‘puella’; Septuāgintā παρθένος, ‘virgō’, quod Matthæus 1:23 habet. Castelliō in annotātiōnibus Matthæum Græcum interpretem secūtum esse dīcit, quod Ēsāiās virginis partum ‘nōn verbō, sed rē ipsā et sententiā’ prædīxisset.\f* prægnāns fīlium pariet, quem nōmine vocābit Emmanuēlem,
 \v 15 quī būtȳrō melleque vēscētur, discendō reprobāre malum, et ēligere bonum.
 \v 16 Prius enim quam is puer malum reprobāre, bonumque ēligere sciat, dēsōlābitur terra, cujus ob duōs rēgēs tū es ānxius.
 \v 17 Invehet Jōva tibi tuōque populō et domuī paternæ tempora, quālia nōn fuērunt, ex quō dēfēcērunt ā Jūdæīs Ephrāimītæ: scīlicet Assyriæ rēgem.”
@@ -562,7 +563,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \b
 \q1 \v 6 “Quoniam istī, repudiātā Siloæ aquā,
 \q2 quæ placidē fluit,
-\q1 Rasīne et Romeliæ fīliō dēlectantur,
+\q1 Razīne et Romeliæ fīliō dēlectantur,
 \q1 \v 7 proptereā Dominus est iīs adductūrus aquam fluviī vehementem atque abundantem,
 \q2 hoc est, Assyriæ rēgem cum omnī suō apparātū,
 \q1 quī, superātīs omnibus suīs alveīs,
@@ -637,7 +638,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 et stabiliendum in omnem deinceps æternitātem,
 \q2 id quod armipotēns Jōva suō studiō faciet.
 \b
-\q1 \v 8 Rem mittet Jacobidis Jōva,
+\q1 \v 8 Rem mittet Jācōbidīs Jōva,
 \q2 eaque Isrāēlītīs accidet,
 \q1 \v 9 quam sciet ūniversus Ephrāimītārum populus,
 \q2 et Samarītānī,
@@ -647,7 +648,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 sȳcomorī succīsæ sunt,
 \q2 cedrōs repōnēmus.”
 \b
-\q1 \v 11 Enimvērō ita mūniet miscēbitque Jōva Rasinis hostēs et perduellēs adversus eum,
+\q1 \v 11 Enimvērō ita mūniet miscēbitque Jōva Razīnis hostēs et perduellēs adversus eum,
 \q2 \v 12 ut ā fronte Syrī,
 \q2 ā tergō Palæstīnī Isrāēlītās tōtō ōre dēvorent:
 \b
@@ -677,7 +678,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 adeōque nōn parcent alius aliī,
 \q1 \v 20 ut dextrā lævāque rapiant,
 \q2 quod comedant,
-\q1 et famentes, necdum saturātī,
+\q1 et famentēs, necdum saturātī,
 \q2 suī ipsōrum bracchiī carnem vorent,
 \q1 \v 21 Manassēnsī cum Ephrāimītā,
 \q2 et Ephrāimītā cum Manassēnsī contrā Jūdæum cōnspīrantibus,
@@ -712,14 +713,14 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 sed gentēs nōn paucās ēvertere atque exscindere habēbit in animō.
 \q1 \v 8 Dīcet enim: “Nōnne procerēs habeō plānē rēgēs?
 \q2 \v 9 An nōn idem accidit Calano, quod Charcami?
-\q1 aut Hemāthæ, quod Arphado?
+\q1 aut Hemāthæ, quod Arphādō?
 \q2 aut Samarīæ, quod Damascō?
 \q1 \v 10 Cum ego meā potentiā rēgnīs potītus sim,
 \q2 quæ dīvīs et simulācrīs Hierosolymam Samarīamque vincerent,
 \q1 \v 11 quod Samarīæ ejusque dīvīs fēcī,
 \q2 idem scīlicet Hierosolymæ ejusque statuīs nōn faciam?”
 \p
-\v 12 Enimvērō postquam Dominus suum opus omne in montem Sīōnem Hierosolymamque expedīverit: pūniet, (ut dignum erit,) animī rēgis Assyriæ fāstum, tamque glōriōsum supercilium,
+\v 12 Enimvērō postquam Dominus suum opus omne in montem Sīōnem Hierosolymamque expedīverit: pūniet, (ut dignum erit,) animī rēgis Assyriæ fastum, tamque glōriōsum supercilium,
 \v 13 quī quidem ita dīcat:
 \b
 \q1 “Ego meæ manūs vīribus, meāque sapientiā atque prūdentiā effēcī,
@@ -738,7 +739,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \b
 \q1 \v 16 Quamobrem immittet Dominus Jōva armipotēns illīus obēsīs maciem,
 \q2 ejusque nōbilitātem quasi incendiī rogō succendet,
-\q1 \v 17 ita ut Isrāēlītārum lūx prō igne, et Augustus prō flammā sit,
+\q1 \v 17 ita ut Isrāēlītārum lūx prō igne, et Augustus\f + \fr 10:17 \ft Augustus hīc Deus est; Hebraicē קְדוֹשׁוֹ, ‘Sānctus ejus’.\f* prō flammā sit,
 \q2 quæ illīus virgulta et veprēs ūnō diē cōnsūmet,
 \q1 \v 18 ejusque silvæ et segetis nōbilitātem,
 \q2 tum animās, tum corpora,
@@ -786,7 +787,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 inops Anāthōtha,
 \q1 \v 31 migrat Mademena,
 \q2 cōnfirmant sē Gebimēnsēs.
-\q1 \v 32 Adhūc diēs est, ut nōn sit apud Nob commorandum.
+\q1 \v 32 Adhūc diēs est, ut nōn sit apud Nōb commorandum.
 \q2 Manum suam agit ad montem puellæ Sīōnis,
 \q2 ad collem Hierosolymæ.
 \b
@@ -800,7 +801,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 \v 1 Exsistet autem surculus ex caudice Īsæī,
 \q2 et ab ejus rādīcibus pullulābit stolō,
 \q1 \v 2 in quō residēbit spīritus Jōvæ,
-\q2 spīritus sapientiæ et intelligentiæ,
+\q2 spīritus sapientiæ et intellegentiæ,
 \q2 spīritus cōnsiliī et fortitūdinis,
 \q2 spīritus scientiæ et metus Jōvæ,
 \q1 \v 3 per quem Jōvæ metū adflātus,
@@ -855,7 +856,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 mē, īrā istā cohibitā, cōnsōlātus es.
 \q1 \v 2 Cum sit mihi salūtāris Deus,
 \q2 cōnfīdam intrepidus,
-\q1 postquam mea potentia et cantiō Ja Jōva est,
+\q1 postquam mea potentia et cantiō Ja\f + \fr 12:2 \ft Hebraicē יָהּ: ‘Ja idem quī Jōva dīcitur, dēcurtātō verbō’ (Castelliō).\f* Jōva est,
 \q2 quī mihi salūtī fuit.”
 \m
 \v 3 Et aquam lætī ex fontibus salūtis hauriētis,
@@ -867,12 +868,12 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 ejus tam sublīme recolite nōmen.
 \q1 \v 5 Cantāte Jōvam,
 \q2 quī tam arduam rem fēcerit per omnēs dīvulgandam terrās.
-\q1 \v 6 Exclāmā et ōva Sīōnis habitātrīx:
+\q1 \v 6 Exclāmā et ovā Sīōnis habitātrīx:
 \q2 nam magnus est in tē Augustus Isrāēlītārum.”
 
 \c 13
 \m
-\v 1 In Babylōnem ōrāculum, quod ēdidit Ēsajās, Āmōsī fīlius.
+\v 1 In Babylōnem ōrāculum, quod ēdidit Ēsāiās, Āmōsī fīlius.
 \b
 \q1 \v 2 In ēditō monte tollātur signum,
 \q2 excieantur sublātō clāmōre manūsque significātiōne,
@@ -908,7 +909,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 neque lūna suā lūce splendeat.
 \q1 \v 11 Animadvertamque in orbis perversitātem,
 \q2 in impiōrum noxam:
-\q1 et arrogantium fāstum comprimam,
+\q1 et arrogantium fastum comprimam,
 \q2 superbiamque ferōcium dēprimam,
 \q1 \v 12 efficiēns, ut virī obrizō,
 \q2 ut hominēs Ophīriō præpōnantur aurō.
@@ -988,7 +989,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 \v 13 Atquī sīc cum animō tuō dīcēbās:
 \q2 “Ego cælum scandam:
 \q1 suprā dīvīnās stēllās meum extollam solium,
-\q2 et in monte sollemnitātum septemtriōnālibus sedēbō regiōnibus.
+\q2 et in monte sollemnitātum septentriōnālibus sedēbō regiōnibus.
 \q1 \v 14 Excelsa scandam nūbila suprēmō similis.”
 \b
 \q1 \v 15 Immō vērō ad orcum dēturbāberis,
@@ -1042,7 +1043,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 \v 29 Nē ideō gaudē cūncta Palæstīna,
 \q2 quod frāctus est baculus, quī tē cædēbat:
 \q1 nam ex colubrī stirpe oriētur vīpera,
-\q2 cujus fētus erit prester volucris,
+\q2 cujus fētus erit prēstēr volucris,
 \q1 \v 30 pāscenturque tenuium prīmōgenitī,
 \q2 et pauperēs tūtō cubābunt,
 \q1 perimamque famē tuam stirpem,
@@ -1061,8 +1062,8 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \v 1 In Mōabītās ōrāculum.
 \q1 Nempe noctū periit dēlētum Ār Mōabītārum:
 \q2 nempe noctū periit dēlētum Cir Mōabītārum.
-\q1 \v 2 Ascendit ad templum, Dibonisque sacella ad plōrātum,
-\q2 super Nābōne et Medabā ejulāns Mōabīta,
+\q1 \v 2 Ascendit ad templum, Dībōnisque sacella ad plōrātum,
+\q2 super Nabōne et Mēdabā ejulāns Mōabīta,
 \q1 omnibus ejus capitibus rāsīs,
 \q2 dētōnsīsque mentīs:
 \q1 \v 3 per ejus compita centōnibus indūtī sunt:
@@ -1105,9 +1106,9 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 estō iīs contrā grassātōrēs latebra:
 \q1 nam dēsinunt oppressōrēs, pereunt grassātōrēs,
 \q2 abolentur ex terrā vāstātōrēs,
-\q1 \v 5 componiturque pietāte solium,
+\q1 \v 5 compōniturque pietāte solium,
 \q2 in quō in Dāvīdis tabernāculō fidēliter sedeat,
-\q1 quī jūdicet, jūs que vestīget,
+\q1 quī jūdicet, jūsque vestīget,
 \q2 et jūstitiam properet.
 \b
 \q1 \v 6 Audīmus Mōabītæ adeō fastuōsam superbiam,
@@ -1141,7 +1142,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 Futūrum est, ut Damascus urbs esse dēsinat,
 \q2 in ruīnæ aggerem redācta.
 \q1 \v 2 Dēsertās Arōērēnsēs urbēs habēbunt gregēs,
-\q2 cubantēs, deterrente nūllō,
+\q2 cubantēs, dēterrente nūllō,
 \q1 \v 3 prīvābiturque et Ephrāimīta præsidiō,
 \q2 et Damascus rēgnō,
 \q1 eruntque Syrī reliquī, ut Isrāēlītārum nōbilitās,
@@ -1153,7 +1154,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q1 aut perinde ac sī quis spīcās in valle gigantum legat.
 \q1 \v 6 Relinquētur in iīs, quod racēmētur,
 \q2 ut in oleā stringendā duæ trēsve baccæ in summā arbore,
-\q1 quattuor quinqueve in frūctuāriīs restant flagellīs,
+\q1 quattuor quīnqueve in frūctuāriīs restant flagellīs,
 \q2 inquit Jōva Deus Isrāēlītārum.
 \q1 \v 7 Illō tempore intuēbuntur hominēs in conditōrem suum,
 \q2 oculīsque spectābunt Augustum Isrāēlītārum.
@@ -1194,7 +1195,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 idque in scirpeīs per aquās nāvigiīs.
 \b
 \q1 Īte senēs nūntiī ad distractam dīreptamque gentem,
-\q2 ad populum eōrum, quī sunt ultrā ipsum, formidabilissimum:
+\q2 ad populum eōrum, quī sunt ultrā ipsum, formīdābilissimum:
 \q1 gentem aliōs atque aliōs līmitēs habentem, attrītamque,
 \q2 dēpopulātīs ejus terram flūminibus:
 \q1 \v 3 ō omnēs orbis incolæ,
@@ -1218,7 +1219,7 @@ Et ego, “Ecce mē,” inquam, “mitte mē.”
 \q2 et terrestrēs omnēs hībernābunt bēstiæ.
 \m
 \v 7 Eō tempore adferentur armipotentī Jōvæ mūnera ā distractō dīreptōque populō,
-\q1 ā populō eōrum, quī sunt ultrā ipsum formidabilissimo,
+\q1 ā populō eōrum, quī sunt ultrā ipsum formīdābilissimō,
 \q1 gente līmitibus variante attrītāque,
 \q2 dēpopulātīs ejus terram flūminibus,
 \b
@@ -1238,7 +1239,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 3 et exinānītī mente pectoris Ægyptiī,
 \q2 prōflīgātō ā mē eōrum cōnsiliō,
 \q1 dīvōs, hariolōs, ventriloquōs, magōsque cōnsulant:
-\q1 \v 4 dēdamque Ægyptiōs potestātī duōrum dominōrum,
+\q1 \v 4 dēdamque Ægyptiōs potestātī dūrōrum dominōrum,
 \q2 ferusque rēx iīs imperābit,
 \q2 ait Dominus Jōva armipotēns.
 \q1 \v 5 Ac dēficiente lacūs aquā,
@@ -1292,9 +1293,9 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 
 \c 20
 \p
-\v 1 Quō annō Thartan ā Sargone Assyriæ rēge missus Asōtum adgressus est, idque vī cēpit:
-\v 2 eō tempore locūtus est Jōva per Ēsajam, Āmōsī fīlium, in hunc modum: jussit eī, ut īret exūtum suīs lateribus centōnem, calceōsque sibi dē pedibus dētraheret: quod cum ille fēcisset, nūdusque et discalceātus ambulāsset,
-\v 3 sīc dīxit Jōva: “Quemadmodum ambulāvit meus Ēsajās nūdus et discalceātus trēs annōs, quod in Ægyptiōs et Æthiopēs signum prōdigiumque esset;
+\v 1 Quō annō Tartān ā Sargone Assyriæ rēge missus Azōtum adgressus est, idque vī cēpit:
+\v 2 eō tempore locūtus est Jōva per Ēsāiam, Āmōsī fīlium, in hunc modum: jussit eī, ut īret exūtum suīs lateribus centōnem, calceōsque sibi dē pedibus dētraheret: quod cum ille fēcisset, nūdusque et discalceātus ambulāsset,
+\v 3 sīc dīxit Jōva: “Quemadmodum ambulāvit meus Ēsāiās nūdus et discalceātus trēs annōs, quod in Ægyptiōs et Æthiopēs signum prōdigiumque esset;
 \v 4 sīc abiget Assyriæ rēx captīvōs Ægyptiōs, extorrēsque Æthiopēs juvenēs senēsque, nūdōs et discalceātōs, dētēctīs natibus, ad ignōminiam Ægyptī,
 \v 5 eōsque paventēs pudēbit Æthiopiæ, suæ speī, et Ægyptī, suī decoris:
 \v 6 atque ita tum dīcent istīus habitātōrēs īnsulæ: ‘Cum ejusmodī sit nostra spēs, quō ad auxilium cōnfūgimus, ut contrā Assyriæ rēgem dēfenderēmur, quōnam pactō ēvādēmus nōs?’”
@@ -1304,7 +1305,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \v 1 In silvam marīnam ōrāculum.
 \q1 Similis glīscentī austrālī procellæ venit ex terribilī silvæ terrā.
 \q1 \v 2 Dūrum ōrāculum mihi expositum est:
-\q1 oppressōris oppressor, vāstātōrisque vāstātor proficīscere Elamita, obside Mēde:
+\q1 oppressōris oppressor, vāstātōrisque vāstātor proficīscere Elamīta, obside Mēde:
 \q2 faxō, tot inlātī ab illā gemitūs compescantur.
 \b
 \q1 \v 3 Ergō mihi dolōris plēna sunt latera:
@@ -1324,7 +1325,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 7 Videt autem currūs, bijugēs equitēs,
 \q2 currūs asinōrum, currūs camēlōrum,
 \q1 multumque et dīligenter intentus
-\q2 \v 8 clāmat leō.
+\q2 \v 8 clāmat leō.\f + \fr 21:8 \ft Cōdex Hebræus antīquior habet ‘speculātor’; Castelliō leōnem ipsum speculātōrem intellegit, ‘leōnis mōre speculantem’.\f*
 \b
 \q1 “In speculā, Domine, ego per diem adsiduē stō,
 \q2 inque meā custōdiā tōtās noctēs permaneō.”
@@ -1338,7 +1339,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 quod ex armipotente Jōva, Isrāēlītārum Deō, audīvī,
 \q2 id vōbīs ēnūntiō.
 \m
-\v 11 In Dumam ōrāculum.
+\v 11 In Dūmam ōrāculum.
 \q1 Ad mē clāmātur ex Seire:
 \q2 “Custōs quid dē nocte?
 \q2 custōs quid dē nocte?”
@@ -1349,17 +1350,17 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \m
 \v 13 In Arabiam ōrāculum.
 \q1 In Arabiæ silvā pernoctābitis,
-\q2 quā iter est Dodanim.
+\q2 quā iter est Dodānim.
 \q1 \v 14 Occurrite sitientibus ferentēs aquam,
-\q2 incolæ solī Themani:
+\q2 incolæ solī Thēmānī:
 \q2 excipite pāne profugōs,
 \q1 \v 15 quī arma,
 \q2 quī strictōs ēnsēs,
 \q1 intentōs arcūs,
 \q2 bellum grave fugiunt.
 \m
-\v 16 Nam sīc mihi dīcit Dominus: “Exāctō annō, ut sunt annī mercēnāriī, perībit omnis glōria Cēdāris,
-\v 17 reliquusque numerus arcuum Cedariensium mīlitum erit exiguus”; quoniam Jōva Deus Isrāēlītārum fātur.
+\v 16 Nam sīc mihi dīcit Dominus: “Exāctō annō, ut sunt annī mercēnāriī, perībit omnis glōria Cēdaris,
+\v 17 reliquusque numerus arcuum Cēdariēnsium mīlitum erit exiguus”; quoniam Jōva Deus Isrāēlītārum fātur.
 
 \c 22
 \m
@@ -1413,7 +1414,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \v 21 eumque tuō et vestītū induam, et cīnctū cōnfirmābō, et eī prōvinciam tuam in manum trādam, eritque Hierosolymītānīs et Jūdææ domuī pater,
 \v 22 Dāvīdicæque domūs clāvem ejus umerō impōnam, ita ut, quod aperuerit, nēmō claudat, et quod clauserit, nēmō aperiat:
 \v 23 eumque fīgam tamquam clāvum in locō firmō, eritque suæ domuī patriæ prō glōriōsō soliō,
-\v 24 atque in eō suspendent omnem paternæ domūs glōriam, nepōtēs et posterī, omnem minimam supellectilem ā peluibus vāsīs, ad omnia īnstrūmenta mūsica.
+\v 24 atque in eō suspendent omnem paternæ domūs glōriam, nepōtēs et posterī, omnem minimam supellectilem ā pēlvibus vāsīs, ad omnia īnstrūmenta mūsica.
 \p
 \v 25 Tunc, (inquit armipotēns Jōva,) refīxus clāvus, quī fuerat adfīxus firmō locō, frangētur, et cadet, rumpēturque onus eī impositum, quoniam fātur Jōva.
 
@@ -1491,7 +1492,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 fœdus violantibus æternum:
 \q1 \v 6 ideō terram cōnficit dīra calamitās.
 \q1 Quoniamque ejus dēlīquērunt incolæ,
-\q2 eam ob causam deflagrarunt habitātōrēs terræ superstitibus paucīs hominibus.
+\q2 eam ob causam dēflagrārunt habitātōrēs terræ superstitibus paucīs hominibus.
 \b
 \q1 \v 7 Lūget mustum: interiēre vītēs:
 \q2 gemunt omnēs animō anteā hilarēs:
@@ -1561,11 +1562,11 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 contrā æstum umbra.
 \q1 Nam ferōcium spīritus est quasi parietī inundātiō.
 \q1 \v 5 Ut æstus in æstuōsō locō,
-\q2 tū hostium fāstum dēprimis,
+\q2 tū hostium fastum dēprimis,
 \q1 æstus in umbrā nūbis ferōcium stirpem opprimit.
 \b
 \q1 \v 6 Habēbit autem armipotēns Jōva populīs omnibus in hoc monte adipātum dēfæcātumque convīvium,
-\q1 in quō convīviō medullārum adipēs adpōnentur,
+\q1 in quō convīviō medullārum adipēs appōnentur,
 \q2 et fæx erit expressa.
 \q1 \v 7 Cōnficietque in hoc monte lārvam, quā lārvātī sunt omnēs populī,
 \q2 et tegumentum, quō gentēs omnēs teguntur.
@@ -1583,7 +1584,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 ut tunditur in fimō strāmen,
 \q1 \v 11 passīs in suā ipsōrum regiōne manibus,
 \q2 ut solent natātōrēs ad natandum:
-\q1 usque adeō illōrum fāstum manūsque membrōsās dēprimet,
+\q1 usque adeō illōrum fastum manūsque membrōsās dēprimet,
 \q1 \v 12 arduamque mūrōrum vestrōrum mūnītiōnem ad terram dēmōliētur,
 \q2 dēturbābit, humī pessumdabit.
 
@@ -1597,13 +1598,13 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 3 Nātūrā fīxa pācem pācem tuēbitur,
 \q2 quippe tibi cōnfīdēns.
 \q1 \v 4 Cōnfīdite Jōvæ in perpetuum:
-\q2 nam Ja Jōva nūminis est sempiternī.
+\q2 nam Ja\f + \fr 26:4 \ft Hebraicē יָהּ: ‘Ja idem quī Jōva dīcitur, dēcurtātō verbō’ (Castelliō).\f* Jōva nūminis est sempiternī.
 \q1 \v 5 Dēprimit enim altē habitantēs:
 \q2 urbem ēlātam dējiciet ad terram,
 \q1 dējectam adflīget humī,
 \q2 \v 6 ita ut eam pēs,
 \q2 pedēs inopum,
-\q2 vestīgia tenuium proculcent.
+\q2 vestīgia tenuium prōculcent.
 \b
 \q1 \v 7 Jūstōrum via est æquitās,
 \q2 rēctum jūstōrum callem tū lībrās.
@@ -1649,7 +1650,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \b
 \q1 \v 20 Recipe tē, mī populus, in tua conclāvia,
 \q2 et tē tuīs ōstiīs conclūde:
-\q1 lātē paulīsper,
+\q1 latē paulīsper,
 \q2 subitō dum trānsit sævitia.
 \q1 \v 21 Nam Jōva ex suō prōditūrus est locō,
 \q2 ad vitia habitantium terrās in ipsōs vindicanda:
@@ -1818,15 +1819,15 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 deinde expergēfactus lassum sē, avidīque appetītūs dēprehendit:
 \q1 sīc accidet tot gentium turbæ adversus montem Sīōnem mīlitantium.
 \b
-\q1 \v 9 Dubitāte admirabundi,
+\q1 \v 9 Dubitāte admīrābundī,
 \q2 quī cæcī cæcātis,
 \q1 absque vīnō ēbriī,
 \q2 absque tēmētō titubantēs.
 \q1 \v 10 Nam vōs Jōva eā veternī aurā obruit vōbīsque sīc oculōs obstrūxit,
 \q2 vātēs prīmāriōsque vestrōs fātidicōs obruēns,
 \m
-\v 11 ut sit vōbīs omne ōrāculum perinde ac verba obsignātī librī, quī sī līterārum perītō trādātur, isque jubeātur eum legere, neget sē posse, quippe obsignātum:
-\v 12 rūrsum sī trādātur inlitterato: isque jubeātur legere, neget, sē scīre litterās.
+\v 11 ut sit vōbīs omne ōrāculum perinde ac verba obsignātī librī, quī sī litterārum perītō trādātur, isque jubeātur eum legere, neget sē posse, quippe obsignātum:
+\v 12 rūrsum sī trādātur inlitterātō: isque jubeātur legere, neget, sē scīre litterās.
 \p
 \v 13 Ergō sīc prōnūntiat Dominus:
 \b
@@ -1836,7 +1837,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 estque ejus ergā mē religiō hūmānæ doctrīnæ disciplīna:
 \q1 \v 14 proptereā ego sum īnsuper adeō mīrificē, adeō mīrābiliter ergā populum istum āctūrus,
 \q1 ut ejus sapientum sapientia pereat,
-\q2 prudentumque lateat prūdentia.
+\q2 prūdentumque lateat prūdentia.
 \b
 \q1 \v 15 Væ, quī Jōvam dē cōnsiliīs altē cēlant,
 \q1 quōrumque facta sunt in tenebrīs,
@@ -1844,7 +1845,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 16 Ō vōs perversōs:
 \q2 scīlicet idem dē figulō putētur, quod dē crētā,
 \q1 ut neget, opus sē ab auctōre suō factum:
-\q2 aut figmentum adpellet factōrem suum imperītum.
+\q2 aut figmentum appellet factōrem suum imperītum.
 \b
 \q1 \v 17 Enimvērō admodum paulō post vertētur Libanus in Carmēlum,
 \q2 et Carmēlus silva habēbitur,
@@ -1887,7 +1888,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 4 Fuērunt enim eōrum prīncipēs Xoæ,
 \q2 Hanemque accessēre lēgātī:
 \q1 \v 5 pudet omnēs nōn prōfutūrī iīs populī,
-\q2 neque sōlum nōn auxilium utilitatemve adlātūrī,
+\q2 neque sōlum nōn auxilium ūtilitātemve adlātūrī,
 \q1 vērum etiam probrō et ignōminiæ futūrī.
 \m
 \v 6 In jūmenta austrālia ōrāculum.
@@ -1920,7 +1921,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 quoniam vōs, repudiātā hāc ōrātiōne,
 \q2 calumniīs prāvitātīque cōnfīditis ac innītiminī:
 \q1 \v 13 proptereā accidet vōbīs in istā culpā,
-\q2 quod in rīmōsā, cadūcā, et protumente excelsī mūrī parte,
+\q2 quod in rīmōsā, cadūcā, et prōtumente excelsī mūrī parte,
 \q1 cujus repentīna dē imprōvīsō frāctūra venit,
 \q1 \v 14 et quidem quālis est fictilis urceī frāctūra,
 \q2 quī adeō inclēmenter cōnfringitur,
@@ -1947,7 +1948,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \p
 \v 19 Nam in Sīōne habitante populō, Hierosolymīs nōn flēbitis: ille vōs, audītā querimōniæ vestræ vōce, vestrī miseritus, exaudiet.
 \v 20 Cumque vōbīs dederit Dominus angustiæ pānem, angōrisque aquam, nōn āvolābit amplius doctor vester, quīn et oculīs vestrīs doctōrem vidēbitis vestrum,
-\v 21 et auribus ā tergō hujusmodī vōcem audiētis: “Hæc viā est, īte per eam”: sī ad dextram sinistramve dēflexeritis.
+\v 21 et auribus ā tergō hujusmodī vōcem audiētis: “Hæc via est, īte per eam”: sī ad dextram sinistramve dēflexeritis.
 \v 22 Fœdābitisque argentāta simulācra vestra, et vestīta aurō signa, tamquam mēnstruālem sēparantēs, exīre jubēbitis.
 \p
 \v 23 Dabit autem pluviam sēminī vestrō, quō cōnsēveritis humum, et prōveniēns ex terrā pānificium. Tum pingue opīmumque vestrum pecus amplō pāscētur in pāscuō,
@@ -2100,7 +2101,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 3 Ad turbæ sonitum diffugiunt populī,
 \q2 ad sublīmitātem tuam dissipantur gentēs,
 \q1 \v 4 et tamen legētur præda vestra, ut leguntur multipedæ,
-\q2 ut avidē adpetī solent lōcustæ.
+\q2 ut avidē appetī solent lōcustæ.
 \b
 \q1 \v 5 Extollendus est Jōva, quī altē habitāns,
 \q2 tantō jūre jūstitiāque replet Sīōnem,
@@ -2122,7 +2123,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \b
 \q1 \v 10 Jam surgam, inquit Jōva,
 \q2 jam attollam mē: jam invehar:
-\q1 \v 11 vōs paleā gravidī stipulam parietis:
+\q1 \v 11 vōs paleā gravidī stipulam pariētis:
 \q2 vestrī spīritūs ignis vōs cōnficiet.
 \q1 \v 12 Eruntque populī quasi in calcem cremātī,
 \q2 ut succīsæ spīnæ combūruntur ignī.
@@ -2151,7 +2152,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 ubi scrība castellānus?”
 \q1 \v 19 Potentem populum nōn vidēbis,
 \q2 populum abstrūsiōris sermōnis, quam ut audiātur,
-\q2 rīdiculæque linguæ, et nōn intelligendæ.
+\q2 rīdiculæque linguæ, et nōn intellegendæ.
 \b
 \q1 \v 20 Aspiciēs Sīōnem,
 \q2 urbem nostrōrum sollemnium:
@@ -2271,7 +2272,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 9 Nōn erit ibi leō,
 \q2 nec eam sæva scandet bēstia,
 \q1 aut ibi exstābit:
-\q2 sed ambulābunt redemti,
+\q2 sed ambulābunt redēmptī,
 \q1 \v 10 Jōvæque clientēs reversī venient in Sīōnem, ovantēs:
 \q2 et sempiternā perfūsī caput lætitiā,
 \q1 voluptātem gaudiaque cōnsequentur,
@@ -2307,18 +2308,18 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \c 37
 \p
 \v 1 Hīs audītīs rēx Ezechiās, lacerātīs vestīmentīs suīs, centōne indūtus, Jōvæ templum ingressus est,
-\v 2 mīsitque Eliācīmum domūs præfectum, et Sobnam scrībam, et seniōrēs sacerdōtum, centōnibus amictōs, ad Ēsajam vātem, Āmōsī fīlium, quī eī ita dīcerent:
+\v 2 mīsitque Eliācīmum domūs præfectum, et Sobnam scrībam, et seniōrēs sacerdōtum, centōnibus amictōs, ad Ēsāiam vātem, Āmōsī fīlium, quī eī ita dīcerent:
 \v 3 “Sīc dīcit Ezechiās: ‘Diēs angustiæ, et atrōcitātis, et contumēliæ hodiernus diēs est, jam fētū in artum prōgressō, nec suppetentibus ad pariendum vīribus.
 \v 4 Mīrum, nī audīvit Jōva Deus tuus verba Rabsācis, quem rēx Assyriæ dominus ejus mīsit ad convīciandum Deō vīventī, tam petulantibus verbīs: quæ cum Jōva Deus tuus audierit, fer tū precēs prō reliquiīs, quæ exstant.’”
-\v 5 Hæc postquam Ezechiānī Ēsajæ retulērunt,
-\v 6 Ēsajās illīs respondit in hunc modum: “Hæc dīcētis dominō vestrō. Sīc dīcit Jōva: ‘Nōlī metuere verba, quæ audīstī, quibus Assyriæ rēgis famulī in mē invectī sunt.
+\v 5 Hæc postquam Ezechiānī Ēsāiæ retulērunt,
+\v 6 Ēsāiās illīs respondit in hunc modum: “Hæc dīcētis dominō vestrō. Sīc dīcit Jōva: ‘Nōlī metuere verba, quæ audīstī, quibus Assyriæ rēgis famulī in mē invectī sunt.
 \v 7 Nam ego eum ita adflābō, ut, acceptō nūntiō, terram suam repetat, cūrābōque, ut in terrā suā ferrō cadat.’”
 \p
 \v 8 Rabsācēs autem reversus, Assyriæ rēgem, quem ā Lāchī discessisse accēperat, Lebnam oppugnantem invēnit.
 \v 9 Quī cum audīret, Tharācam Æthiopiæ rēgem in sē expedītiōnem facere, lēgātōs iterum ad Ezechiam mīsit cum hujusmodī mandātō.
 \v 10 “Sīc dīcētis Ezechiæ rēgī Jūdææ: ‘Nē tibi impōnat Deus tuus, cui tū cōnfīdis, quasi Hierosolyma in potestātem rēgis Assyriæ ventūra nōn sint.
 \v 11 Tūtemet audīstī, quid rēgēs Assyriæ in tot dēpopulandīs regiōnibus fēcerint: et tū ēvādēs?
-\v 12 Numquid illōs diī gentīlēs tūtātī sunt, quōs majōrēs meōs ēvertērunt? Gōzānem, Harānem, Resepham, et Edenēnsēs Thelassariānōs?
+\v 12 Numquid illōs diī gentīlēs tūtātī sunt, quōs majōrēs meōs ēvertērunt? Gōzānem, Charram, Resepham, et Edenēnsēs Thelassariānōs?
 \v 13 Ubi sunt rēx Hemāthæ, rēx Arphādī, rēx cīvitātis Sepharvaimī, Hēnæ et Avæ?’”
 \p
 \v 14 Hās ubi litterās ā nūntiīs acceptās lēgit Ezechiās, ascendit in templum Jōvæ, iīsque ante Jōvam explicātīs,
@@ -2329,7 +2330,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \v 19 deōsque flammīs incendērunt, utpote nōn deōs, sed hūmānārum manuum opera lignea et lapidea: itaque ergō illōs perdidērunt.
 \v 20 At tū Jōva, Deus noster, dēfende nōs ab illīus manū, ut intellegant omnia rēgna terrārum, tē, Jōva, sōlum esse.”
 \p
-\v 21 Tum Ēsajās Āmōsī fīlius mīsit ita nūntiātum Ezechiæ. “Sīc dīcit Jōva Deus Isrāēlītārum: quod mē super Senacheribō Assyriæ rēge precātus es:
+\v 21 Tum Ēsāiās Āmōsī fīlius mīsit ita nūntiātum Ezechiæ. “Sīc dīcit Jōva Deus Isrāēlītārum: quod mē super Senacheribō Assyriæ rēge precātus es:
 \v 22 hoc est, quod dīcit ad illum Jōva:
 \q1 ‘Tē contemnit et dērīdet,
 \q2 virgō puella Sīōn,
@@ -2365,9 +2366,9 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 et iste fastus ad aurēs meās pervēnit:
 \q1 ego tē, uncō meō nāribus,
 \q2 lupātō labiīs tuīs injectō,
-\q1 eadem, quā vēnistī, viā retraham.’
+\q1 eādem, quā vēnistī, viā retraham.’
 \m
-\v 30 Tū vērō Ezechiā, hōc signum habētō.
+\v 30 Tū vērō Ezechiā, hoc signum habētō.
 \q1 Vīvite hōc annō segete restibilī:
 \q2 alterō item annō eō, quod sponte suā prōveniet:
 \q1 tertiō annō sēmentim messemque facitōte,
@@ -2384,21 +2385,21 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 nūllum istūc missile jaculābitur,
 \q1 neque eam clipeīs invādet,
 \q2 nec aggere obstruet.
-\q1 \v 34 Quā vēnit viā, eadem regrediētur,
+\q1 \v 34 Quā vēnit viā, eādem regrediētur,
 \q2 neque in urbem istam veniet,’ inquit Jōva,
 \q1 \v 35 ‘mē eam meō præsidiō dēfendente,
 \q2 propter mē, propterque meum Dāvīdem.’”
 \p
 \v 36 Igitur Assyriōrum castra adortus Jōvæ angelus, centum octōgintā quīnque hominum mīllia occīdit. Māne ubi subrēctum est, cōnspectā tantā strāge
 \v 37 dīgressus illinc Senacheribus Assyriæ rēx, Nīnivem repetīvit, ubi postquam cōnsēdit,
-\v 38 eum, in æde Nesrōchī deī suī adōrantem, Adramelechus et Sarasar ipsīus fīliī ferrō obtruncārunt, atque in Armeniam ēvāsērunt, inque ejus locō rēgnāvit Ēsaradōn ejus fīlius.
+\v 38 eum, in æde Nisrōchī deī suī adōrantem, Adramelechus et Sarasar ipsīus fīliī ferrō obtruncārunt, atque in Armeniam ēvāsērunt, inque ejus locō rēgnāvit Ēsaraddōn ejus fīlius.
 
 \c 38
 \p
-\v 1 Per eōs diēs ægrōtāvit Ezechiās lētāliter, ad eumque vēnit Ēsajās, Āmōsī fīlius vātēs, quī eī ita dīxit: “Sīc dīcit Jōva: ‘Facitō testāmentum, nam moriēre, neque convalēscēs.’”
+\v 1 Per eōs diēs ægrōtāvit Ezechiās lētāliter, ad eumque vēnit Ēsāiās, Āmōsī fīlius vātēs, quī eī ita dīxit: “Sīc dīcit Jōva: ‘Facitō testāmentum, nam moriēre, neque convalēscēs.’”
 \v 2 At Ezechiās, vultū ad parietem conversō, Jōvam precātus ita est:
 \v 3 “Quæsō Jōva, mementō, quam ego mē tibi fidēlem sincērīque animī præstiterim, et, quæ tibi placērent, fēcerim”: flēvitque Ezechiās magnā vōce.
-\v 4 Tum Jōva cum Ēsajā sīc locūtus est:
+\v 4 Tum Jōva cum Ēsāiā sīc locūtus est:
 \v 5 “Ī, et Ezechiæ dīcitō; sīc dīcit Jōva Dāvīdis parentis tuī Deus: ‘Tuās et precēs exaudīvī, et lacrimās respexī: ēn ego ætātī tuæ annōs addō quīndecim,
 \v 6 tēque et urbem istam ā manū rēgis Assyriæ tuēbor: eamque prōtegam.
 \v 7 Atque hoc tibi signum erit ā Jōvā, factūrum esse, quod prōmittit:
@@ -2444,16 +2445,16 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 20 Ō Jōva, intende meæ salūtī,
 \q2 et nōs meōs modulōs per omnem vītam nostram in æde Jōvæ modulābimur.
 \m
-\v 21 Jussit autem Ēsajās fīcuum massam sūmī, et ulcerī in cataplasmate impōnī, ut ille convalēsceret.
+\v 21 Jussit autem Ēsāiās fīcuum massam sūmī, et ulcerī in cataplasmate impōnī, ut ille convalēsceret.
 \v 22 Et Ezechiās quæsīvit, quōnam signō scīret, sē ascēnsūrum in Jōvæ templum.
 
 \c 39
 \p
-\v 1 Sub id tempus mīsit Merōdacus Baladan, Baladānis fīlius, Babylōniæ rēx, litterās et mūnus Ezechiæ, quem ægrōtāsse et convaluisse audierat.
+\v 1 Sub id tempus mīsit Merōdacus Baladān, Baladānis fīlius, Babylōniæ rēx, litterās et mūnus Ezechiæ, quem ægrōtāsse et convaluisse audierat.
 \v 2 Quibus dēlectātus Ezechiās, ostendit lēgātīs apparātum suum, argentum, aurum, arōmata, balsamum, armārium ūniversum, dēnique nihil exstābat in ejus thēsaurīs, quod nōn illīs Ezechiās, tum domī suæ, tum in tōtō imperiō suō, ostenderit.
-\v 3 Tum Ēsajās vātēs rēgem Ezechiam hīs verbīs adgressus est: “Quid dīxērunt hominēs illī? aut unde ad tē vēnērunt?” Cui Ezechiās: “Procul terrārum ad mē vēnērunt ā Babylōne.”
+\v 3 Tum Ēsāiās vātēs rēgem Ezechiam hīs verbīs adgressus est: “Quid dīxērunt hominēs illī? aut unde ad tē vēnērunt?” Cui Ezechiās: “Procul terrārum ad mē vēnērunt ā Babylōne.”
 \v 4 “Quid autem domī tuæ vīdērunt?” “Omnia,” inquit ille, “quæ domī meæ sunt, vīdērunt: nihil fuit in meīs thēsaurīs, quod nōn iīs mōnstrāverim.”
-\v 5 Et Ēsajās: “Audī armipotentis Jōvæ dictum,” inquit Ezechiæ.
+\v 5 Et Ēsāiās: “Audī armipotentis Jōvæ dictum,” inquit Ezechiæ.
 \v 6 “‘Scītō, fore tempus, cum omnia, quæ domī tuæ sunt, quæque tuī majōrēs ad hunc diem congessērunt, auferentur Babylōnem, nūllā omissā rē,’ inquit Jōva.
 \v 7 ‘Quīn et dē fīliīs tuīs ā tē ortīs atque genitīs sūmentur, quī in rēgis Babylōniī palātiō sint spadōnēs.’”
 \v 8 Cui Ezechiās: “Nōn recūsō, quod abs tē ex Jōvæ mandātō dictum est: dummodo,” inquit, “sit meō tempore pāx, et prōmissōrum fidēs.”
@@ -2603,7 +2604,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 atque illud firmat compāgibus, nē commoveātur.
 \b
 \q1 \v 8 At tū, serve mī Isrāēlīta,
-\q2 Jacobida, quem ēlēgī,
+\q2 Jācōbida, quem ēlēgī,
 \q2 sēmen Abrāhāmī, amīce mī,
 \q1 \v 9 tū, quem ego ex ultimīs terræ fīnibus adscītum,
 \q2 et ex ejus prīmāriīs ēvocātum,
@@ -2706,7 +2707,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 6 Ego Jōva tē cum jūstitiā vocō,
 \q2 prehēnsumque manū tueor,
 \q1 et hūmānō fœderī,
-\q2 gentiumque conlustrationi dēstinō,
+\q2 gentiumque conlūstrātiōnī dēstinō,
 \q1 \v 7 ad aperiendōs cæcōs oculōs,
 \q2 ad vīnctōs et in tenebrīs habitantēs,
 \q2 ex ergastulō et carcere ēdūcendōs.
@@ -2803,7 +2804,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \b
 \q1 \v 5 Nē metue: nam ego tibi præsēns ex oriente stirpem tuam addūcam,
 \q2 tēque ab occāsū colligam.
-\q1 \v 6 Jubēbō septemtriōnī, ut reddat,
+\q1 \v 6 Jubēbō septentriōnī, ut reddat,
 \q2 et austrō, nē recūset,
 \q1 meōs nātōs longē,
 \q2 meāsque nātās ab ultimīs terrīs addūcere,
@@ -2960,7 +2961,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 habēre sē obductōs et oculōs, nē videant,
 \q2 et animōs, nē sapiant.
 \q1 \v 19 Nōn revocat in mentem,
-\q2 nec tantum intelligentiæ habet, aut sōlertiæ, ut ita cōgitet:
+\q2 nec tantum intellegentiæ habet, aut sōlertiæ, ut ita cōgitet:
 \q1 “Hujus partem ignī cremāvī,
 \q2 ac ejus carbōnibus pānem coxī,
 \q2 carnemque, quā vēscerer, assāvī:
@@ -3139,10 +3140,10 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 ego īdem et fēcī et portābō,
 \q2 īdem et feram et perferam:
 \b
-\q1 \v 5 cui mē adsimilābitis, componētis,
+\q1 \v 5 cui mē adsimilābitis, compōnētis,
 \q2 aut comparābitis, ut similis sim?
 \q1 \v 6 Quī profundunt ex loculīs aurum,
-\q2 et argentum statērā adpendunt,
+\q2 et argentum statērā appendunt,
 \q1 conductō fūsōre, quī deum inde faciat,
 \q2 quem suppliciter adōrent.
 \q1 \v 7 Tollunt eum umerīs,
@@ -3180,7 +3181,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 dēnūdā plantās: dētege crūra:
 \q2 trānsī flūmina.
 \q1 \v 3 Dētegentur verenda tua,
-\q2 adpārēbuntque tua obscēna:
+\q2 appārēbuntque tua obscēna:
 \q1 sūmam pœnās,
 \q2 nec mihi quisquam hominum occurret.
 \b
@@ -3202,7 +3203,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 tē ūnicam illam esse,
 \q1 quæ vidua sessūra nōn sīs,
 \q2 nec orbitātem sēnsūra.
-\q1 \v 9 Atque ēvenient tibi hæc duo repente eōdem diē,
+\q1 \v 9 Atquī ēvenient tibi hæc duo repente eōdem diē,
 \q1 orbitās et viduitās;
 \q2 et plēnē ēvenient,
 \q1 ob tuās tot præstīgiās,
@@ -3303,7 +3304,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 esset tua et pāx flūminī,
 \q2 et jūstitia marīnīs similis undīs:
 \q1 \v 19 esset et tuum sēmen arēnæ simile,
-\q2 et tuī aluī prōgeniēs calculīs,
+\q2 et tuī alvī prōgeniēs calculīs,
 \q1 nōmine numquam apud mē exscindendō aut abolendō.
 \b
 \q1 \v 20 Exīte Babylōne,
@@ -3349,7 +3350,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 ut pateat mea salūs ad extrēma terrārum.”
 \b
 \q1 \v 7 Sīc adloquitur Jōva, sānctī suī Isrāēlītæ vindex,
-\q1 contemtam animam, hominibus abōminātum,
+\q1 contemptam animam, hominibus abōminātum,
 \q2 dominantium servum.
 \b
 \q1 Vīsō et rēgēs adsurgent,
@@ -3392,7 +3393,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 ego tuī nōn oblīvīscar.
 \q1 \v 16 Ego tē palmīs imprimam,
 \q2 tuōs mūrōs in cōnspectū semper habēns.
-\q1 \v 17 Adproperant strūctōrēs tuī,
+\q1 \v 17 Approperant strūctōrēs tuī,
 \q2 ēversōribus populātōribusque tuīs ex tē ēmigrantibus.
 \q1 \v 18 Conjice circumquāque oculōs,
 \q2 et aspice omnēs gregātim ad tē convenientēs.
@@ -3422,7 +3423,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 tuæque nātæ gestābuntur umerīs,
 \q1 \v 23 eruntque rēgēs ēducātōrēs tuī,
 \q2 et eōrum prīncipēs fēminæ, tuæ nūtrīcēs:
-\q1 tē dīmissō ad terram vultū venerābuntur,
+\q1 tē dēmissō ad terram vultū venerābuntur,
 \q2 pedumque tuōrum pulverem lingent,
 \q1 sciēsque, mē Jōvam esse,
 \q2 quem spērantēs nōn frūstrentur.
@@ -3542,7 +3543,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 eia, ut antīquīs prīscōrum sæculōrum temporibus.
 \q1 Nōnne tū is es, quī Ægyptum exscidistī,
 \q2 quī cētum trucīdāstī?
-\q1 \v 10 Nōnne tū is es, quī marīnās vastī pelagī aquās exsiccāstī,
+\q1 \v 10 Nōnne tū is es, quī marīnās vāstī pelagī aquās exsiccāstī,
 \q2 quī maris fundum reddidistī pervium ad redēmptōrum trānsmissiōnem?
 \q1 \v 11 Ergō reversī Jōvæ clientēs, in Sīōnem ovantēs pervenient,
 \q2 æternā circumfūsī lætitiā,
@@ -3652,7 +3653,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 14 Quam fuerint eum mīrātī multī,
 \q2 tam ejus speciēs et fōrma corrumpētur,
 \q2 ut nōn jam sit homō, nōn sit ūnus dē hūmānō genere:
-\q1 \v 15 tam gentēs multās adsperget,
+\q1 \v 15 tam gentēs multās asperget,
 \q2 obmūtēscentibus super eō rēgibus,
 \q1 quippe quī sibi indicta cernent,
 \q2 et inaudīta contemplābuntur.
@@ -3662,7 +3663,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 et Jōvæ bracchium cui patefit?
 \q1 \v 2 Cum crēverit ille cōram eō, ut virgultum, et stirps ex æstuōsā terrā,
 \q2 īnfōrmis, indecōrus, nūllam ut in eō fōrmam cernerēmus,
-\q2 quō eum adpeterēmus.
+\q2 quō eum appeterēmus.
 \q1 \v 3 Contemptus, et minus quam homō:
 \q2 homō dolōrum ægritūdinisque gnārus,
 \q1 quasique aspectū āversandus,
@@ -3671,7 +3672,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 4 Sānē morbōs nostrōs ac dolōrēs ipse tulit ac tolerāvit,
 \q1 et nōs eum exīstimāvimus vulnerātum,
 \q2 cæsum dīvīnitus, et oppressum.
-\q1 \v 5 Atque ipse ob peccāta vitiaque nostra perēmtus atque contūsus, pœnās, nōbīs salūtārēs, dedit,
+\q1 \v 5 Atque ipse ob peccāta vitiaque nostra perēmptus atque contūsus, pœnās, nōbīs salūtārēs, dedit,
 \q2 ejusque vībicibus sānātī sumus.
 \q1 \v 6 Omnēs nōs, ut ovēs, errāvimus,
 \q2 suam quisque viam secūtī,
@@ -3704,7 +3705,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 prōque sontibus interpellāverit.
 
 \c 54
-\q1 \v 1 Ōva sterilis,
+\q1 \v 1 Ovā sterilis,
 \q2 quæ nōn paris:
 \q1 ērumpe in hilarem cantum, et exclāmā,
 \q2 quæ nōn ēnīteris:
@@ -3777,7 +3778,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 1 Heus quīcumque sitītis, venīte ad aquam,
 \q1 et quī pecūniā carētis, venīte ēmptum, quod edātis,
 \q1 venīte ēmptum, nūllā pecūniā aut pretiō, vīnum atque lac.
-\q1 \v 2 Cūr ita pecūniam impenditis, ut tamen victus nōn comparētur?
+\q1 \v 2 Cūr ita pecūniam impenditis, ut tamen vīctus nōn comparētur?
 \q2 aut labōrātis, nōn unde satiēminī?
 \q1 Audīte mē, et bonīs vēscēminī,
 \q2 et opīmīs dēliciīs fruētur appetītus vester.
@@ -3858,11 +3859,11 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 7 hōs ego in meum sacrum montem dūcam,
 \q2 et in meā supplicātiōnis domō exhilarābō,
 \q1 suīs victimīs et sacrificiīs ad āram meam litantēs:
-\q1 nam domus meā domus supplicātiōnis vocābitur omnibus nātiōnibus,
+\q1 nam domus mea domus supplicātiōnis vocābitur omnibus nātiōnibus,
 \q1 \v 8 ait Dominus Jōva,
 \q2 collēctor dissipātōrum Isrāēlītārum:
 \b
-\q1 item præter eōs colligam ad eōrum collectitios,
+\q1 item præter eōs colligam ad eōrum collēctītiōs,\f + \fr 56:8 \ft Hebraicē עוֹד אֲקַבֵּץ עָלָיו לְנִקְבָּצָיו, ‘adhūc colligam ad eum, ad collēctōs ejus’, nec dīcit quōs; Castelliō bēstiās versūs 9 intellegit, ut Ezech. 39:17.\f*
 \q2 \v 9 bēstiās omnēs agrestēs:
 \q1 venīte ad epulandum, omnēs silvestrēs bēstiæ.
 \b
@@ -3872,9 +3873,9 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 lātrāre nōn potentēs,
 \q1 jacentēs, recubantēs,
 \q2 amantēs stertere.
-\q1 \v 11 Et canēs ingluviosi,
+\q1 \v 11 Et canēs ingluviōsī,
 \q2 nesciunt saturitātem,
-\q1 et ipsī pāstōrēs inconsiderantes,
+\q1 et ipsī pāstōrēs incōnsīderantēs,
 \q2 omnēs ad ūnum suam viam, suum quisque lucrum sequuntur.
 \q1 \v 12 “Adeste, sūmam vīnum,
 \q2 pōtābimus tēmētum,
@@ -3931,7 +3932,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 quōs ūniversōs leviculus ventus sublātōs auferet.
 \q1 At mihi frētus terram possidēbit,
 \q2 meumque sacrum montem occupābit,
-\q1 \v 14 dicentque: “Complānāte, complānāte, æquāte viam,
+\q1 \v 14 dīcentque: “Complānāte, complānāte, æquāte viam,
 \q2 tollite impedīmenta dē viā meī populī.”
 \b
 \q1 \v 15 Sīc enim dīcit excelsus et ēlātus,
@@ -3978,17 +3979,17 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 Ēn tum, cum jejūnātis, libīdinī satisfacitis,
 \q2 et omnia, quæ vōbīs dēbentur, exigitis.
 \q1 \v 4 Ēn ad lītēs et jūrgia jejūnātis,
-\q2 et ad pugnīs impiē cēdendum.
+\q2 et ad pugnīs impiē cædendum.
 \q1 Nē istō pactō jejūnāveritis,
 \q2 ut in altō vōx audiātur vestra.
 \b
-\q1 \v 5 Hoccine est jejūnium, quod ego adprobem?
+\q1 \v 5 Hoccine est jejūnium, quod ego approbem?
 \q2 diēs, quō sē ipsum subigat homō?
 \q1 scīlicet ut caput in juncī modum curvet,
 \q2 centōne strātus et pulvere.
 \q1 Hoccine vocandum est jejūnium, et favōrābilis Jōvæ diēs?
 \b
-\q1 \v 6 Enimvērō hoc est, quod ego adprobem jejūnium,
+\q1 \v 6 Enimvērō hoc est, quod ego approbem jejūnium,
 \q2 impietātis aperīre nexūs,
 \q2 jugī nōdōs solvere,
 \q1 quassātōs dīmittere līberōs,
@@ -4165,7 +4166,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 14 Itaque ad tē sēsē recipient humiliter hominēs,
 \q2 quī tē adflīxerint,
 \q1 et tuōrum pedum vestīgia venerābuntur omnēs tuī convīciātōrēs,
-\q1 tēque Jōvæ urbem, Sīōnem Augustī Isrāēlītārum adpellābunt.
+\q1 tēque Jōvæ urbem, Sīōnem Augustī Isrāēlītārum appellābunt.
 \b
 \q1 \v 15 Prō eō, quod dēserta, invīsa, et inaccessa fueris,
 \q2 efficiam ex tē sublīmitātem æternam, voluptātem perennem,
@@ -4181,14 +4182,14 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 18 Nōn jam crūdēlitās in tuā terrā,
 \q2 nōn vāstitās aut calamitās in tuīs fīnibus audiētur,
 \q1 tuōsque mūrōs salūtem,
-\q2 et portās laudem adpellābis.
+\q2 et portās laudem appellābis.
 \b
 \q1 \v 19 Nōn amplius tibi sōl interdiū lūmen præbēbit,
 \q2 neque lūnæ splendor illūcēbit,
 \q1 sed erit tibi Jōva lūx æterna,
 \q2 Deusque tuus decorī.
 \q1 \v 20 Nōn occumbet amplius tuus sōl,
-\q2 tuave lūna occīdet,
+\q2 tuave lūna occidet,
 \q1 nam Jōva tibi lūx erit æterna,
 \q2 fīnītā tuī lūctūs diē.
 \b
@@ -4289,7 +4290,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 “Ecce adventantem servātōrem tuum,
 \q2 ecce suam mercēdem habentem sēcum, suumque præsēns præmium.”
 \b
-\q1 \v 12 Ac vocābuntur sacer populus, Jōvæ redēmtī,
+\q1 \v 12 Ac vocābuntur sacer populus, Jōvæ redēmptī,
 \q2 et tū vocāberis requīsīta, urbs indēserta.
 
 \c 63
@@ -4305,7 +4306,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 3 “Prēlum calcāvī sōlus,
 \q2 neque mihi quisquam ex populīs adfuit:
 \q1 cumque eōs īrā incēnsus calcandō contunderem:
-\q1 adspersa vīnō sunt indūmenta mea,
+\q1 aspersa vīnō sunt indūmenta mea,
 \q2 vestītumque meum omnem īnfēcī.
 \q1 \v 4 Nam mihi ulcīscendī diēs in animō est,
 \q2 meōrumque redimendōrum vēnit annus.
@@ -4323,7 +4324,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 8 Quōs cum populum suum, fīliōs, fidem nōn falsūrōs cōgitāret,
 \q2 iīs sē servātōrem ita præbuit,
 \q1 \v 9 ut in tot perīculīs nōn perīclitārentur,
-\q2 ejus adpāritōre angelō eōs cōnservante:
+\q2 ejus appāritōre angelō eōs cōnservante:
 \q1 prōque suō amōre et indulgentiā eōs redēmit,
 \q2 sublātōsque ōlim tantō tempore pertulit.
 \b
@@ -4440,12 +4441,12 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 meum montem possessūram,
 \q1 quem meī tenēbunt ēlēctī,
 \q2 meīque cultōrēs ibi habitābunt,
-\q1 \v 10 præbēbitque Saron ovibus domicilium,
+\q1 \v 10 præbēbitque Sarōn ovibus domicilium,
 \q2 et vallis Āchōris stabulātiōnem būbus meōrum,
 \q2 quī mihi studēbunt.
 \b
 \q1 \v 11 At vōs, quī relictō Jōvā, meī sacrī montis oblītī, Gadī mēnsam īnstruitis,
-\q2 et Mēnī peragitis lībāmina,
+\q2 et Menī peragitis lībāmina,
 \q1 \v 12 vōs ego gladiō numerābō,
 \q2 cūnctīque necī succumbētis,
 \q1 quod, mē vocante, nōn respondētis,
@@ -4498,7 +4499,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \b
 \q1 \v 25 Lupus et agnus simul pāscentur,
 \q2 et leō ut bōs strāmen comedet,
-\q1 serpentisque victus erit pulvis.
+\q1 serpentisque vīctus erit pulvis.
 \q2 Nōn nocēbitur,
 \q2 neque corruptē agētur in tōtō meō sacrō monte,
 \q2 dīcit Jōva.
@@ -4524,7 +4525,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q2 quī tūre supplicat, commendat improbitātem.
 \q1 Quam ipsī suōs mōrēs dēligunt,
 \q2 suīsque flāgitiīs animō dēlectantur,
-\q1 \v 4 tam ego eōrum īnfantēs dēligam,
+\q1 \v 4 tam ego eōrum īnfantēs\f + \fr 66:4 \ft Hebraicē תַּעֲלֻלֵיהֶם, quod Vulgāta ‘illūsiōnēs eōrum’ vertit; Castelliō ‘īnfantēs’ intellegit, ut 3:4.\f* dēligam,
 \q2 quodque pavent, iīs importābō:
 \q1 quoniam vocantī mihi nēmō respondet,
 \q2 neque loquentem audiunt,
@@ -4581,7 +4582,7 @@ in locum nōminis Jōvæ armipotentis, montem Sīōnem.
 \q1 \v 15 Est enim ventūrus in igne Jōva,
 \q2 similibus turbinī quadrīgīs,
 \q1 ut īram sævitiamque suam, igneīs incandēscēns flammīs, exserat.
-\q1 \v 16 Nam igne Jōvā, gladiōque suō mortālēs omnēs ulcīscētur,
+\q1 \v 16 Nam igne Jōva, gladiōque suō mortālēs omnēs ulcīscētur,
 \q2 eruntque multī ā Jōvā cæsī.
 \p
 \v 17 Quī lūstrātī, pūrificātīque in mediīs hortīs per vicēs carnem suīllam, nefāsque et mūrem comedunt, simul tollentur, inquit Jōva.

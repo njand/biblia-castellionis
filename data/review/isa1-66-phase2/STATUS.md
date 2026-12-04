@@ -55,3 +55,27 @@ Draft fixes: one subagent checks phase 1's misprints and the wording against 157
   compound's *oe* as two vowels (*coeō*, *coerceō*: every settled form, and the proofreaders' forms rows at Ps 2:2, 59:3,
   Deut 33:5), keeping *cœpit* and *cœtus* as settled; a test added, tests pass. 17:2 *Arōērēnsēs* (Aroer, a name in
   hiatus) is a forms row at the merge. Takes effect when `propose` is rerun.
+- **After the reset, 2026-12-04** (Nathan: "do all of the remaining work on Isaiah, apply your recommendations"):
+  `../isa-orig-fixes.md` accepted and applied to `text/orig/ISA.usfm` (the four ſ); `../isa1-66-draft-fixes.md` §5
+  accepted (3:12 *infāmēs*, 19:4 *dūrōrum*, 47:9 *Atquī*, 49:23 *dēmissō*, 1573's words), §6 58:4 *cædendum* (the sense),
+  §1 item 33 the prophet's name *Ēsāiās* as 1738 and the settled 2 Kings (the draft had *Esajas*, 15 places), §7 37:38
+  *Ēsaraddōn* as 2 Kgs 19:37; twenty spelling rules added (the readers' gaps: *adp-*, *adsp-*, *-mt-*, *intellig-*);
+  `merge.py` carries the fixes (18 rows); merged and `propose` rerun. Quotation calls kept as the readers made them:
+  36:4–10 nested, 1738's stops where 2 Kgs differs, 57:19 unquoted, 63:1–6 the answers only, 10:20 *augustō* lower case
+  (as the settled *augustum Deum*). Notes reader in four parts (`notes-brief.md`, `notes.md`); proofreaders p1–p4
+  (`PROOF.md`), whose rows `merge.py` reads.
+- **Proofreader p1** (1–17; `p1.md`): 1 layout row (5:24 *sānctī* lower case as 1:4, 5:19), 20 forms rows (12:6 *ovā*
+  "rejoice", *fastum*, names to settled macrons). Its finds applied by Claude: 1:4 *dēseruērunt* (`BRIEF.md`'s "not a
+  slip" was wrong: 1738 *deseruerunt*, from *dēserō*), 16:5 *jūsque* (1573 *iusque*), *Phaca*/*Razīn* as 2 Kgs 16:5
+  (`../isa1-66-draft-fixes.md` §1 items 34–35, §7 item 2; `merge.py`'s `SWAP`), rules *tentātūrum*,
+  *septemtriōnālibus*, *brachiālia*. Left: *fœtor* (settled *fētor* 1 beside *fœtet*), *Jazērēnsī* (settled
+  *Jazeraēnsis* 1).
+- **Proofreader p2** (18–35; `p2.md`): 21 forms rows (30:21 *via*, 33:11 *pariētis*, 26:20 *latē*, 25:5 and 25:11
+  *fastum*, names to settled macrons). Applied by Claude: 22:24 *pelvibus* (§1 item 36; *pēlvibus* in
+  `names-forms.tsv`), 20:1 *Azōtum*, *Tartān* as the settled (§7 item 3), the rule *līterārum* → *litterārum*. Left:
+  33:23 *mālum … suam* as 1738 prints it (1573's hOCR garbled); *admīrābundī*, *prōtumente* marked by analogy.
+- **Proofreader p3** (36–50; `p3.md`): 7 forms rows (37:29, 37:34 *eādem*; 37:30#1 *hoc*; 42:6 *conlūstrātiōnī*;
+  *compōnētis*, *Jācōbida*, *Baladān*). Applied by Claude: 48:19 *alvī* (§1 item 37), 37:12 *Charram* and 37:38
+  *Nisrōchī* as 2 Kgs 19 (§7 item 4), the rule *septemtriōnī*. 39:1 *Merōdacus* left (the Hebrew differs from Kings').
+  The same *eādem* in the settled 2 Kgs 19:28, 19:33 and Job's *conlustr-* proposed for Nathan in
+  `../edition-fixes.md` items 463–467 (pending).

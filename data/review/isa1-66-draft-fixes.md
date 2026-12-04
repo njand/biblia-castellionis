@@ -25,7 +25,7 @@ The catchword *clu-* (leaf 870) and the footnotes' slips (850 *fitum*, 835 *Aegy
 
 **Applied to the draft** (§1, 2026-12-04, `review apply --to text/draft/ISA.usfm`: 28 ok, 27 lines changed; `propose` rerun) under decision 30's standing rule; §5 waits on Nathan.
 
-## 1. Printing slips (21 items) and u/v, i/j slips of the draft (11)
+## 1. Printing slips (21 items) and u/v, i/j slips of the draft (16)
 
 **Decision:** accept (Claude, under the standing rule of decision 30, 2026-12-04)
 
@@ -46,7 +46,7 @@ The catchword *clu-* (leaf 870) and the footnotes' slips (850 *fitum*, 835 *Aegy
     **Apply:** `Isa.24.12` la: `est vastitáte porta` → `est vastitate porta`
 6. **24:16** *agnnt* → *agunt*: a turned *u* (leaf 838, column 1, line 94); 1573 *perfidi perfidè agunt* (canvas 497,
    hOCR), 1750 *perfide agunt*; the second *agunt* of the verse is printed right.
-    **Apply:** `Isa.24.16` la: `perfidi perfide agnnt` → `perfidi perfide agunt`
+    **Apply:** `Isa.24.16` la: `perfidi perfide agnnt, et perfidiose` → `perfidi perfide agunt, et perfidiose`
 7. **37:3** *Pariendum* → *pariendum*: a capital inside the sentence (leaf 849, column 0, line 4; the transcription
    notes it may be a raised *p*); 1573 *ad pariendum viribus* (canvas 503, hOCR), 1750 *pariendum*.
     **Apply:** `Isa.37.3` la: `ad Pariendum viribus` → `ad pariendum viribus`
@@ -134,9 +134,45 @@ The catchword *clu-* (leaf 870) and the footnotes' slips (850 *fitum*, 835 *Aegy
 where 1573 prints *quique* (canvas 508, seen by r8): 1750 prints *quippe* as 1738 (`sources/archive/1750/text.txt`,
 read by Claude), so the draft keeps it under §5's rule.*
 
+33. **The prophet's name** *Esajas* → *Esaias* (15 places): 1738 prints *Esaias*, *Esaiæ*, *Esaiam*, *Esaia* (`text/orig/ISA.usfm`), and
+   the settled 2 Kings 19–20, which tell the same story, and the New Testament write *Ēsāiās*, *Ēsāiam*, *Ēsāiā* (the lexicon:
+   *Ēsāiās*); the draft's conversion took the *i* between vowels for a consonant. (Claude, 2026-12-04, found on settling.)
+    **Apply:** `Isa.1.1` la: `Esajae` → `Esaiae`
+    **Apply:** `Isa.2.1` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.7.3` la: `Esaja` → `Esaia`
+    **Apply:** `Isa.13.1` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.20.2` la: `Esajam` → `Esaiam`
+    **Apply:** `Isa.20.3` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.37.2` la: `Esajam` → `Esaiam`
+    **Apply:** `Isa.37.5` la: `Esajae` → `Esaiae`
+    **Apply:** `Isa.37.6` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.37.21` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.38.1` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.38.4` la: `Esaja` → `Esaia`
+    **Apply:** `Isa.38.21` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.39.3` la: `Esajas` → `Esaias`
+    **Apply:** `Isa.39.5` la: `Esajas` → `Esaias`
+
+34. **1:4** *deserverunt* → *deseruerunt*: the draft's u/v slip; 1738 prints *deseruerunt*, the perfect of *dēserō* ("they have
+   forsaken"; the lexicon *dēseruērunt*, the settled text *dēseruērunt* 2×, never *-servērunt*). Found by proofreader p1;
+   `BRIEF.md`'s remark that the draft's spelling was right was mistaken. (Claude, 2026-12-04.)
+    **Apply:** `Isa.1.4` la: `deserverunt` → `deseruerunt`
+35. **16:5** *jus que* → *jusque*: 1738 prints *ius que* apart (the printed text keeps it), 1573 *iusque* (hOCR, proofreader
+   p1); the enclitic joined, as 51:9. (Claude, 2026-12-04.)
+    **Apply:** `Isa.16.5` la: `jus que` → `jusque`
+
+36. **22:24** *peluibus* → *pelvibus*: the draft's u/v slip; 1738 prints *peluibus*, from *pelvis* (the settled *pēlvis*,
+   *pēlvēs*, never *pelu-*). Found by proofreader p2. (Claude, 2026-12-04.)
+    **Apply:** `Isa.22.24` la: `peluibus` → `pelvibus`
+
+37. **48:19** *tui alui progenies* → *alvi*: the genitive of *alvus* ("the offspring of thy womb", as *ab alvō* 46:3); 1738
+   and 1573 (canvas 510) print *alui*, their u for v, which the draft kept, so the preview read *aluī* ("I nourished").
+   Found by proofreader p3. (Claude, 2026-12-04.)
+    **Apply:** `Isa.48.19` la: `tui alui progenies` → `tui alvi progenies`
+
 ## 5. Four words 1738 prints otherwise than 1573 (for Nathan: `isa1-66-edition.md`)
 
-**Decision:** pending (Nathan)
+**Decision:** accept all (Nathan, 2026-12-04, "apply your recommendations"; recorded in `isa1-66-edition.md`)
 
 The printed text keeps 1738's word either way. Recommended: the draft follows 1573 where 1750 agrees with it, as the
 edition did for Job, Ezra, Nehemiah, Proverbs and Ecclesiastes. At 3:12, 19:4 and 49:23 1554 has 1573's word too
@@ -161,3 +197,43 @@ look like its printer's (or its editor's).
    demiſſo ad terram vul-/tu* (canvas 511, hOCR), 1750 *te de-/miffo*, 1554 *te demiſſo* (canvas 441, search API);
    *demisso vultu*, "with face cast down" (KJV "with their face toward the earth").
     **Apply:** `Isa.49.23` la: `te dimisso ad terram` → `te demisso ad terram`
+
+## 6. A spelling the sense needs
+
+**Decision:** accept (Nathan, 2026-12-04, "changing spelling where it makes a word sense fit the context better"; recorded in `isa1-66-edition.md`)
+
+1. **58:4** *ad pugnis impie cedendum* → *caedendum*: "to strike with the fists" is *caedō* (the lexicon: *caedendum*
+   ← *caedō*; *cēdendum* ← *cēdō*, "yield"). 1738 prints *ceden-/dum* (leaf 866, column 1, lines 90–91) and 1573
+   *cedendum* (canvas 514, hOCR): the period's *ce-* for *cae-*, which the edition writes *cæ-* (the settled *cædem* 19,
+   *cæde* 15). A word rule would also catch a true *cēdendum*, so the change is made here, for this verse only (verse
+   reader r10's call).
+    **Apply:** `Isa.58.4` la: `impie cedendum.` → `impie caedendum.`
+
+## 7. A name brought to the settled form
+
+**Decision:** accept (Nathan, 2026-12-04, "apply your recommendations"; recorded in `isa1-66-edition.md`)
+
+1. **37:38** *Esaradon* → *Esaraddon*: 1738 prints *Esaradon* here (`text/orig/ISA.usfm`) and 1573 *Eſaradon* (canvas 504,
+   hOCR), but both print *Esaraddon* in 2 Kings 19:37, the same sentence, which the settled text writes *Ēsaraddōn*.
+   Castellio's own inconsistency between the two books; the edition gives a name one form (PLAN.md, phase 2: names
+   brought to the settled form). The printed text keeps *Esaradon*. (Claude, 2026-12-04, found on settling.)
+    **Apply:** `Isa.37.38` la: `Esaradon` → `Esaraddon`
+2. **7:1, 7:4, 7:8, 8:6, 9:11** *Phacea*, *Rasin-* → *Phaca*, *Razin-*: 1738 prints *Phacea* and *Rasin*, *Rasine*, *Rasinis*
+   (`text/orig/ISA.usfm`); 2 Kings 16:5, the same sentence as Isa 7:1, and 15:37 have the settled *Razīn*, *Razīnem*,
+   *Phaca*, *Phacam* (1738 *Phaca* there too). Found by proofreader p1. (Claude, 2026-12-04.)
+    **Apply:** `Isa.7.1` la: `Rasin` → `Razin`
+    **Apply:** `Isa.7.1` la: `Phacea` → `Phaca`
+    **Apply:** `Isa.7.4` la: `Rasinis` → `Razinis`
+    **Apply:** `Isa.7.8` la: `Rasin` → `Razin`
+    **Apply:** `Isa.8.6` la: `Rasine` → `Razine`
+    **Apply:** `Isa.9.11` la: `Rasinis` → `Razinis`
+3. **20:1** *Asotum* → *Azotum*, *Thartan* → *Tartan*: 1738 prints *Thartan* and *Asotum* here; the settled text has *Azōtum*
+   (2×) and, at 2 Kgs 18:17, *Tartānem* (1738 *Tartanem*), the same officer. Found by proofreader p2. (Claude, 2026-12-04.)
+    **Apply:** `Isa.20.1` la: `Asotum` → `Azotum`
+    **Apply:** `Isa.20.1` la: `Thartan` → `Tartan`
+4. **37:12** *Haranem* → *Charram*, **37:38** *Nesrochi* → *Nisrochi*: chapters 36–39 repeat 2 Kings 18–20, whose settled
+   text has *Charram* (2 Kgs 19:12; the city also *Charram* in Genesis, where *Harān* is Abram's brother) and
+   *Nisrōchī* (19:37); the Hebrew has the same names in both books. 39:1 *Merōdacus* is left (the Hebrew of Isaiah has
+   Merodach, of Kings Berodach). Found by proofreader p3. (Claude, 2026-12-04.)
+    **Apply:** `Isa.37.12` la: `Haranem` → `Charram`
+    **Apply:** `Isa.37.38` la: `Nesrochi` → `Nisrochi`
