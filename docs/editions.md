@@ -1057,6 +1057,44 @@ hOCR of canvases 445–448 (`sources/mdz-1573/`) and two crops. 1738 from phase 
 
 **In this edition** (Nathan, 2026-12-03, `data/review/song1-8-edition.md` point 3): 1554's speaker labels are printed as `\sp` lines at his places, written out (*S.* → *Solomō*, *A.*/*Am.* → *Amīca*, *F.*/*Fœm.* → *Fēminæ*; 1:2 his key *Sulamitha Solomonis amica atq; sponsa.*); 7:10 and 8:8 where the page probably places them. The front matter says they are his of 1554 and that 1738 omits them.
 
+### Isaiah in 1738 and 1573 (phase 2, the draft's fixes, 2026-12-04)
+
+From 1573's hOCR of canvases 484–522 (fetched to `sources/mdz-1573/`), three crops (canvases 486, 501, 505, seen),
+1750's OCR (`sources/archive/1750/text.txt`) and MDZ's search API for 1554 (bsb10196330; hits only, no page seen);
+the items in `data/review/isa1-66-draft-fixes.md`.
+
+- **Where, in 1573**: canvases 485–518 (pages 925–992 by the hOCR's running numbers, some misread). Canvas 485 has
+  the title *VATES . / ESAIAS .*, the book's argument *IN TOTVM ESAIAM* (hOCR *Saia vatis feculum . De Iudæorum
+  calamitatibus vaticinium …*, the drop capital lost) and chapter 1; Jeremiah begins on 519 (*IEREMIAS . / IN TOTVM IEREMIAM*); Ecclesiasticus
+  ends on 484 (all hOCR). Chapters carry summaries (*CAPVT X.* with *In legislatores Deus …*, canvas 491), scripture
+  references in the margins (*Rom.9.29* at 1:9, canvas 485) and Castellio's annotations in the text under *ANNOTATIO.*
+  / *ANNOTATIONES.* (canvases 486, 489, 502, 507; e.g. on 43:14 *Mittam Babylonem demolitum claustra.) In Hebreo est,
+  Mittam & demoliar*, canvas 507), all hOCR; not compared with 1738's footnotes. Its verse numbers differ from 1738's
+  in places (3:12 is its 13, seen; 24:12's *ictaque est vastitate porta* ends its 11, hOCR).
+- **Where, in 1554** (unverified, from the search hits only): Isaiah about canvases 416–447 (3:12 on 422, 19:4 on
+  428, 49:23 on 441).
+- **1738's printing slips are 1573's right words** (hOCR): 10:23 *quidem*, 10:30 *attende*, 19:4 *Dominus*, 24:12
+  *vastitate*, 24:16 *agunt*, 37:3 *pariendum*, 41:6 *adiuuant*, 42:20 *nec*, 44:24 *porrexi*, 45:10 *gignat ,*,
+  46:3 *omnes*, 49:4 *consumo*, 51:17 *Expergiscere*, 55:11 *in verbo*, 60:21 *quod*, 61:10 *suo*; 16:5 ends with a
+  stop. 11:10 1573 *Iſæam* and 46:3 *Iacobea*, where 1738 sets the adjectives lower case.
+- **1738 = 1573 against 1750 or Wikisource**: 1:9 *reliquias nobis reliquas* (1750 *reliquias … reliquias*), 4:4
+  *Sioniarum* (Wikisource *Sionarum*), 5:10 *reddent* (Wikisource *reddunt*), 33:15 *ſuam manum* (crop; 1750's OCR
+  *tuam*), 41:22 *quæ ſint euẽtura* (crop; 1750 *sunt*), 41:23 *prodeste*, 65:7 *suffiuerunt*.
+- **1738 alone against 1573 and 1750**: 3:12 *infantes* (1573 *infames*, crop; 1750 and 1554 *infames*), 19:4
+  *duorum* (*durorum*; 1554 too), 47:9 *Atque* (*Atqui*; 1554 not looked up), 49:23 *dimisso* (*demisso*; 1554 too).
+  1738's *infantes* matches the Hebrew's "children"; whether it is a slip or a later editor's correction is not known.
+- **Oracle headings 1573 lacks** (verse readers r3 and r4, 1573's hOCR; `data/review/isa1-66-phase2/r3.md`, `r4.md`):
+  1738 sets *In Moabitas oraculum.* (15:1), *In Damascum oraculum.* (17:1), *In Aegyptum oraculum.* (19:1) and *In Tyrum
+  oraculum.* (23:1) as heading lines; 1573 opens those chapters with the verse straight after the chapter summary
+  (canvases 493, 494, 495, 496). It does print 13:1 *In Babylonem oraculum …*, 14:28, 21:1 *In ſyluam marinam oraculum.*
+  and 22:1 *In fatidicam vallem oraculum.*; at 21:11 and 21:13 the hOCR shows none, but its columns run together there
+  (not certain). 1738's four may be a later editor's, made on the pattern of 13:1; unverified (no page seen; 1554 and
+  1556 not looked at).
+- **Found by the verse readers** (2026-12-04): 49:7 1738 *ſuis* (leaf 860, seen by Claude) where 1573 prints *sui*
+  (canvas 510, seen by r9) and 1750 *ſui* (OCR): a 1738 slip. 44:28 1738 *quippe* (leaf 856, seen by r8) where 1573
+  prints *quique* (canvas 508, seen by r8), 1750 *quippe* as 1738. Four of 1738's long ſ were read as *f* in phase 1
+  (10:14 *ſtridente*, 27:8 *deſerendo*, 33:14 *ſontes*, 42:22 *adſerente*; all seen by Claude), found through 1573.
+
 ### Ecclesiastes in 1738, 1554 and 1573 (phase 1, 2026-12-03; phase 2 notes search, 2026-12-03)
 
 From the three readers of 1738's leaves 742–751 (`data/review/eccl1-12-transcription.md`,

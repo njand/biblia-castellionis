@@ -20,6 +20,7 @@ Job	=	checked against the KJV 2026-12-01 (verse counts, then the differing chapt
 Prov	=	checked against the KJV 2026-12-02 (verse counts, then the differing chapters by reading); Brenton lacks verses the Hebrew has (1:16, 4:7, 8:33, 11:4, 13:6, 15:31, 16:1, 16:3, 18:23-24, 19:1-2, 20:14-19, 21:5, 22:6, 23:23), and his lettered additions show inside the verses they follow
 Eccl	=	checked against the KJV 2026-12-03 (verse counts, then the differing chapters by reading, then every verse's length); the first question of KJV 8:1 ends Brenton's 7:29 (left as is)
 Song	=	checked against the KJV 2026-12-03 (verse counts, then the differing chapters by reading, then every verse's length); the first clause of KJV 1:3 (the savour of ointments) ends Brenton's 1:2 (left as is)
+Isa	=	checked against the KJV 2026-12-04 (verse counts, then the differing chapters by reading, then every verse's length); Brenton lacks 2:22 and 56:12, as the Septuagint does; the first half of KJV 64:1 ends his 63:19 (left as is)
 Ps	=	checked against the KJV 2026-12-03 (verse counts; each psalm's verses aligned by length, every join or split read beside the KJV, then every verse's length): the Greek numbering (9 = KJV 9-10, 113 = 114-115, 114-115 = 116, 146-147 = 147); a title numbered as verse 1 goes to the KJV's verse 0, one inside verse 1 stays there; 14:3's addition from Romans 3 and 145:13's nun verse left in their verses; KJV 116:14 inside 116:13 (the source numbers it 115:4 again); Psalm 151 not aligned
 Gen.32.1	Gen.31.55	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Gen.32.2-33	Gen.32.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
@@ -248,5 +249,8 @@ Ps.144.1-21	Ps.145.1	Greek 144 is KJV 145, its title inside verse 1; the nun ver
 Ps.145.1-10	Ps.146.1	aligned by verse length and read (see the Ps note above)
 Ps.146.1-11	Ps.147.1	aligned by verse length and read (see the Ps note above)
 Ps.147.1-9	Ps.147.12	aligned by verse length and read (see the Ps note above)
+Isa.8.23	Isa.9.1	as the Hebrew (OSHB VerseMap, CC BY 4.0): Brenton's 8:23 is KJV 9:1
+Isa.9.1-20	Isa.9.2	as the Hebrew: Brenton's 8:23 is KJV 9:1
+Isa.64.1-11	Isa.64.2	as the Hebrew: Brenton's 64:1 is KJV 64:2, the first half of KJV 64:1 ending his 63:19
 Ps.151	-	Psalm 151, outside the Hebrew and the KJV
 Josh.9.2a-f	Josh.8.30	Brenton's 9:2a-f (the altar on Mount Ebal) are KJV 8:30-35, moved to the KJV's place now the parser keeps his letters (2026-12-03)

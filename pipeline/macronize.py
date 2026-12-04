@@ -241,10 +241,13 @@ def finish(word, longs, decided=False):
 
 def ligatures(word):
     """ae → æ, oe → œ where neither vowel is marked (a diphthong), in a word already macronized (a long vowel
-    before it does not matter: Marīæ, Nōæ)."""
+    before it does not matter: Marīæ, Nōæ). A co- compound's oe stays two vowels (coeō, coeuntibus, coerceō: every
+    settled form; the proofreaders' Ps 2:2, 59:3, Deut 33:5), except coepī's and coetus' (cœpit, cœtus, as settled)."""
     out = re.sub(r"([Aa])e(?![̄̈])|AE(?![̄̈])", lambda m: "Æ" if m.group()[0] == "A" else "æ", nfc(word))
+    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTt]))", out)
+    head, out = (out[:2], out[2:]) if hiatus else ("", out)
     out = re.sub(r"([Oo])e(?![̄̈])|OE(?![̄̈])", lambda m: "Œ" if m.group()[0] == "O" else "œ", out)
-    return out
+    return head + out
 
 
 def jv(word):
