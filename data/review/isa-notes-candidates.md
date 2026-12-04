@@ -1,0 +1,573 @@
+# Isa: candidates for light notes
+
+Built by `python -m pipeline notes Isa` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `isa-notes.md`.
+
+Latin: 1292 verses (settled and draft); already noted: 0. BSB notes naming a version: 56 verses (against MT 24, with MT 7, other 25); WEB notes besides: 0. Numerals differing from the Hebrew: 13. Latin far shorter than the Hebrew: 0. Castellio's G. … H. marks: 0.
+
+## Versions: the BSB against MT (24 verses)
+
+- **3:24** BSB: DSS; MT branding
+   - Latin: eritque pro odoribus foetor: pro cingulo, ruptio: pro calamistrato capillo, glabretum: pro tenui interula, amictus centonis: adusta cutis, pro pulchritudine.
+   - 1738: eritque pro odoribus fœtor: pro cingulo, ruptio: pro calamistrato capillo, glabretum: pro tenui interula, amictus centonis: adusta cutis, pro pulchritudine.
+   - WLC: וְהָיָה֩ תַ֨חַת בֹּ֜שֶׂם מַ֣ק יִֽהְיֶ֗ה וְתַ֨חַת חֲגוֹרָ֤ה נִקְפָּה֙ וְתַ֨חַת מַעֲשֶׂ֤ה מִקְשֶׁה֙ קָרְחָ֔ה וְתַ֥חַת פְּתִיגִ֖יל מַחֲגֹ֣רֶת שָׂ֑ק כִּי־תַ֖חַת יֹֽפִי׃
+   - Vulgate: Et erit pro suavi odore fœtor, et pro zona funiculus, et pro crispanti crine calvitium, et pro fascia pectorali cilicium.
+   - LXX: Καὶ ἔσται ἀντὶ ὀσμῆς ἡδείας, κονιορτός· καὶ ἀντὶ ζώνης, σχοινίῳ ζώσῃ· καὶ ἀντὶ τοῦ κόσμου τῆς κεφαλῆς τοῦ χρυσίου, φαλάκρωμα ἕξεις διὰ τὰ ἔργα σοῦ· καὶ ἀντὶ τοῦ χιτῶνος τοῦ μεσοπορφύρου, περιζώσῃ σάκκον.
+   - BSB: Instead of fragrance there will be a stench; instead of a belt, a rope; instead of styled hair, baldness; instead of fine clothing, sackcloth; instead of beauty, shame.
+   - KJV: And it shall come to pass, that instead of sweet smell there shall be stink; and instead of a girdle a rent; and instead of well set hair baldness; and instead of a stomacher a girding of sackcloth; and burning instead of beauty.
+- **14:4** BSB: DSS, LXX, and Syriac; MT the golden city
+   - Latin: uteris in babylonium regem hujusmodi sententia: qui fit, ut cesset exactor? cesset tributum?
+   - 1738: vteris in babylonium regem huiusmodi sententia: qui fit, vt cesset exactor? cesset tributum?
+   - WLC: וְנָשָׂ֜אתָ הַמָּשָׁ֥ל הַזֶּ֛ה עַל־מֶ֥לֶךְ בָּבֶ֖ל וְאָמָ֑רְתָּ אֵ֚יךְ שָׁבַ֣ת נֹגֵ֔שׂ שָׁבְתָ֖ה מַדְהֵבָֽה׃
+   - Vulgate: sumes parabolam istam contra regem Babylonis, et dices: Quomodo cessavit exactor; quievit tributum?
+   - LXX: Καὶ λήψῃ τὸν θρῆνον τοῦτον ἐπὶ τὸν βασιλέα Βαβυλῶνος, Πῶς ἀναπέπαυται ὁ ἀπαιτῶν, καὶ ἀναπέπαυται ὁ ἐπισπουδαστής;
+   - BSB: you will sing this song of contempt against the king of Babylon: How the oppressor has ceased, and how his fury has ended!
+   - KJV: ¶ That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
+- **19:13** BSB: LXX; Hebrew Noph
+   - Latin: Delirant Xoitae principes: errant Memphis principes, decipiunt Aegyptum, qui sunt ejus nationum columen.
+   - 1738: Delirant Xoitæ principes: errant Memphis principes, decipiunt Aegyptum, qui sunt eius nationum columen.
+   - WLC: נֽוֹאֲלוּ֙ שָׂ֣רֵי צֹ֔עַן נִשְּׁא֖וּ שָׂ֣רֵי נֹ֑ף הִתְע֥וּ אֶת־מִצְרַ֖יִם פִּנַּ֥ת שְׁבָטֶֽיהָ׃
+   - Vulgate: Stulti facti sunt principes Taneos, emarcuerunt principes Mempheos; deceperunt Ægyptum, angulum populorum ejus.
+   - LXX: Ἐξέλιπον οἱ ἄρχοντες Τάνεως, καὶ ὑψώθησαν οἱ ἄρχοντες Μέμφεως, καὶ πλανήσουσιν Αἴγυπτον κατὰ φυλάς.
+   - BSB: The princes of Zoan have become fools; the princes of Memphis are deceived. The cornerstones of her tribes have led Egypt astray.
+   - KJV: The princes of Zoan are become fools, the princes of Noph are deceived; they have also seduced Egypt, even they that are the stay of the tribes thereof.
+- **19:18** BSB: Some MT manuscripts, DSS, and Vulgate; most MT manuscripts City of Destruction
+   - Latin: Ea tempestate erunt quinque in aegyptia terra civitates sermone utentes chananaeo: perque Jovam armipotentem jurantes: quarum una dicetur Heliopolis.
+   - 1738: Ea tempestate erunt quinque in ægyptia terra ciuitates sermone vtentes chananæo: perque Iouam armipotentem iurantes: quarum vna dicetur Heliopolis.
+   - WLC: בַּיּ֣וֹם הַה֡וּא יִהְיוּ֩ חָמֵ֨שׁ עָרִ֜ים בְּאֶ֣רֶץ מִצְרַ֗יִם מְדַבְּרוֹת֙ שְׂפַ֣ת כְּנַ֔עַן וְנִשְׁבָּע֖וֹת לַיהוָ֣ה צְבָא֑וֹת עִ֣יר הַהֶ֔רֶס יֵאָמֵ֖ר לְאֶחָֽת׃ ס
+   - Vulgate: In die illa erunt quinque civitates in terra Ægypti loquentes lingua Chanaan, et jurantes per Dominum exercituum: Civitas solis vocabitur una.
+   - LXX: Τῇ ἡμέρᾳ ἐκείνῃ ἔσονται πέντε πόλεις ἐν Αἰγύπτῳ λαλοῦσαι τῇ γλώσσῃ τῇ Χαναανίτιδι, καὶ ὀμνῦντες τῷ ὀνόματι Κυρίου σαβαώθ· πόλις ἀσεδὲκ κληθήσεται ἡ μία πόλις.
+   - BSB: In that day five cities in the land of Egypt will speak the language of Canaan and swear allegiance to the LORD of Hosts. One of them will be called the City of the Sun.
+   - KJV: ¶ In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the LORD of hosts; one shall be called, The city of destruction.
+- **21:8** BSB: DSS and Syriac; MT lion
+   - Latin: clamat leo. In specula, Domine, ego per diem adsidue sto, inque mea custodia totas noctes permaneo.
+   - 1738: clamat leo. In specula, Domine, ego per diem adsidue sto, inque mea custodia totas noctes permaneo.
+   - WLC: וַיִּקְרָ֖א אַרְיֵ֑ה עַל־מִצְפֶּ֣ה ׀ אֲדֹנָ֗י אָנֹכִ֞י עֹמֵ֤ד תָּמִיד֙ יוֹמָ֔ם וְעַל־מִ֨שְׁמַרְתִּ֔י אָנֹכִ֥י נִצָּ֖ב כָּל־הַלֵּילֽוֹת׃
+   - Vulgate: Et clamavit leo: Super speculam Domini ego sum, stans jugiter per diem; et super custodiam meam ego sum, stans totis noctibus.
+   - LXX: καὶ κάλεσον Οὐρίαν εἰς τὴν σκοπιάν· Κύριος εἶπεν, ἔστην διαπαντὸς ἡμέρας, καὶ ἐπὶ τῆς παρεμβολῆς ἐγὼ ἔστην ὅλην τὴν νύκτα,
+   - BSB: Then the lookout shouted: “Day after day, my lord, I stand on the watchtower; night after night I stay at my post.
+   - KJV: And he cried, A lion: My lord, I stand continually upon the watchtower in the daytime, and I am set in my ward whole nights:
+- **23:2** BSB: DSS and LXX; MT whom the seafarers have enriched
+   - Latin: Obmutescite habitatores insulae, quam sidonii mercatores, mare peragrantes, implebant,
+   - 1738: Obmutescite habitatores insulæ, quam sidonii mercatores, mare peragrantes, implebant,
+   - WLC: דֹּ֖מּוּ יֹ֣שְׁבֵי אִ֑י סֹחֵ֥ר צִיד֛וֹן עֹבֵ֥ר יָ֖ם מִלְאֽוּךְ׃
+   - Vulgate: Tacete, qui habitatis in insula; negotiatores Sidonis, transfretantes mare, repleverunt te.
+   - LXX: Τίνι ὅμοιοι γεγόνασιν οἱ ἐνοικοῦντες ἐν τῇ νήσῳ, μετάβολοι Φοινίκης, διαπερῶντες τὴν θάλασσαν
+   - BSB: Be silent, O dwellers of the coastland, you merchants of Sidon, whose traders have crossed the sea.
+   - KJV: Be still, ye inhabitants of the isle; thou whom the merchants of Zidon, that pass over the sea, have replenished.
+- **23:10** BSB: DSS and some LXX manuscripts; MT Overflow
+   - Latin: Peragra terram tuam ritu fluminis puella Cilicia: non jam est robur.
+   - 1738: Peragra terram tuam ritu fluminis puella Cilicia: non iam est robur.
+   - WLC: עִבְרִ֥י אַרְצֵ֖ךְ כַּיְאֹ֑ר בַּת־תַּרְשִׁ֕ישׁ אֵ֖ין מֵ֥זַח עֽוֹד׃
+   - Vulgate: Transi terram tuam quasi flumen, filia maris ! non est cingulum ultra tibi.
+   - LXX: Ἐργάζου τὴν γῆν σου, καὶ γὰρ πλοῖα οὐκέτι ἔρχεται ἐκ Καρχηδόνος.
+   - BSB: Cultivate your land like the Nile, O Daughter of Tarshish; there is no longer a harbor.
+   - KJV: Pass through thy land as a river, O daughter of Tarshish: there is no more strength.
+- **30:32** BSB: Some Hebrew manuscripts, Syriac; MT the rod of foundation; DSS the rod of His foundation
+   - Latin: ac quacumque fixa transibit virga, quam illi Jova incutiet, tympana citharaeque audientur, eoque baculo vehementia proelia decernet.
+   - 1738: ac quacumque fixa transibit virga, quam illi Ioua incutiet, tympana citharæque audientur, eoque baculo vehementia prœlia decernet.
+   - WLC: וְהָיָ֗ה כֹּ֤ל מַֽעֲבַר֙ מַטֵּ֣ה מֽוּסָדָ֔ה אֲשֶׁ֨ר יָנִ֤יחַ יְהוָה֙ עָלָ֔יו בְּתֻפִּ֖ים וּבְכִנֹּר֑וֹת וּבְמִלְחֲמ֥וֹת תְּנוּפָ֖ה נִלְחַם־בה׃
+   - Vulgate: Et erit transitus virgæ fundatus, quam requiescere faciet Dominus super eum in tympanis et citharis; et in bellis præcipuis expugnabit eos.
+   - LXX: Καὶ ἔσται αὐτῷ κυκλόθεν, ὅθεν ἦν αὐτῶν ἡ ἐλπὶς τῆς βοηθείας, ἐφʼ ᾗ αὐτὸς ἐπεποίθει, αὐτοὶ μετὰ τυμπάνων καὶ κιθάρας πολεμήσουσιν αὐτὸν ἐκ μεταβολῆς.
+   - BSB: And with every stroke of the rod of punishment that the LORD brings down on them, the tambourines and lyres will sound as He battles with weapons brandished.
+   - KJV: And in every place where the grounded staff shall pass, which the LORD shall lay upon him, it shall be with tabrets and harps: and in battles of shaking will he fight with it.
+- **33:8** BSB: DSS; MT the cities
+   - Latin: desolata sunt itinera: cessant viatores: foedus violat: civitates repudiat: nihili facit homines:
+   - 1738: desolata sunt itinera: cessant viatores: fœdus violat: ciuitates repudiat: nihili facit homines:
+   - WLC: נָשַׁ֣מּוּ מְסִלּ֔וֹת שָׁבַ֖ת עֹבֵ֣ר אֹ֑רַח הֵפֵ֤ר בְּרִית֙ מָאַ֣ס עָרִ֔ים לֹ֥א חָשַׁ֖ב אֱנֽוֹשׁ׃
+   - Vulgate: Dissipatæ sunt viæ, cessavit transiens per semitam: irritum factum est pactum, projecit civitates, non reputavit homines.
+   - LXX: Ἐρημωθήσονται γὰρ αἱ τούτων ὁδοί· πέπαυται ὁ φόβος τῶν ἐθνῶν, καὶ ἡ πρὸς τούτους διαθήκη αἴρεται, καὶ οὐ μὴ λογίσησθε αὐτοὺς ἀνθρώπους.
+   - BSB: The highways are deserted; travel has ceased. The treaty has been broken, the witnesses are despised, and human life is disregarded.
+   - KJV: The highways lie waste, the wayfaring man ceaseth: he hath broken the covenant, he hath despised the cities, he regardeth no man.
+- **36:5** BSB: Literally You speak; see DSS and 2 Kings 18:20; MT I speak.
+   - Latin: verba orationis, credo, consilium, et virtus bellica. Sed qua tandem spe fretus, in me rebellasti?
+   - 1738: verba orationis, credo, consilium, et virtus bellica. Sed qua tandem spe fretus, in me rebellasti?
+   - WLC: אָמַ֙רְתִּי֙ אַךְ־דְּבַר־ שְׂפָתַ֔יִם עֵצָ֥ה וּגְבוּרָ֖ה לַמִּלְחָמָ֑ה עַתָּה֙ עַל־מִ֣י בָטַ֔חְתָּ כִּ֥י מָרַ֖דְתָּ בִּֽי׃
+   - Vulgate: aut quo consilio vel fortitudine rebellare disponis? super quem habes fiduciam, quia recessisti a me?
+   - LXX: Μὴ ἐν βουλῇ καὶ λόγοις χειλέων παράταξις γίνεται; καὶ νῦν ἐπὶ τίνα πέποιθας, ὅτι ἀπειθεῖς μοι;
+   - BSB: You claim to have a strategy and strength for war, but these are empty words. In whom are you now trusting, that you have rebelled against me?
+   - KJV: I say, sayest thou, (but they are but vain words) I have counsel and strength for war: now on whom dost thou trust, that thou rebellest against me?
+- **37:20** BSB: DSS (see also 2 Kings 19:19); MT You alone are the LORD
+   - Latin: At tu Jova, Deus noster, defende nos ab illius manu, ut intelligant omnia regna terrarum, te, Jova, solum esse.
+   - 1738: At tu Ioua, Deus noster, defende nos ab illius manu, vt intelligant omnia regna terrarum, te, Ioua, solum esse.
+   - WLC: וְעַתָּה֙ יְהוָ֣ה אֱלֹהֵ֔ינוּ הוֹשִׁיעֵ֖נוּ מִיָד֑וֹ וְיֵֽדְעוּ֙ כָּל־מַמְלְכ֣וֹת הָאָ֔רֶץ כִּֽי־אַתָּ֥ה יְהוָ֖ה לְבַדֶּֽךָ׃
+   - Vulgate: Et nunc, Domine Deus noster, salva nos de manu ejus, et cognoscant omnia regna terræ quia tu es Dominus solus.
+   - LXX: Νῦν δὲ Κύριε ὁ Θεὸς ἡμῶν σῶσον ἡμᾶς ἐκ χειρὸς αὐτοῦ, ἵνα γνῷ πᾶσα βασιλεία τῆς γῆς, ὅτι σῦ εἶ ὁ Θεὸς μόνος.
+   - BSB: And now, O LORD our God, save us from his hand, so that all the kingdoms of the earth may know that You alone, O LORD, are God.”
+   - KJV: Now therefore, O LORD our God, save us from his hand, that all the kingdoms of the earth may know that thou art the LORD, even thou only.
+- **37:25** BSB: DSS (see also 2 Kings 19:24); MT does not include foreign.
+   - Latin: Ego effodi et epotavi aquas, meorumque pedum vestigiis omnia, aggeribus munita flumina, siccavi.
+   - 1738: Ego effodi et epotaui aquas, meorumque pedum vestigiis omnia, aggeribus munita flumina, siccaui.
+   - WLC: אֲנִ֥י קַ֖רְתִּי וְשָׁתִ֣יתִי מָ֑יִם וְאַחְרִב֙ בְּכַף־פְּעָמַ֔י כֹּ֖ל יְאֹרֵ֥י מָצֽוֹר׃
+   - Vulgate: Ego fodi, et bibi aquam, et exsiccavi vestigio pedis mei omnes rivos aggerum.
+   - LXX: καὶ ἔθηκα γέφυραν, καὶ ἠρήμωσα ὕδατα καὶ πᾶσαν συναγωγὴν ὕδατος.
+   - BSB: I have dug wells and drunk foreign waters. With the soles of my feet I have dried up all the streams of Egypt.”
+   - KJV: I have digged, and drunk water; and with the sole of my feet have I dried up all the rivers of the besieged places.
+- **37:27** BSB: DSS, some MT manuscripts, and some LXX manuscripts (see also 2 Kings 19:26); most MT manuscripts on the rooftops and terraced fields
+   - Latin: earumque incolas, quasi mancos, tam pudendo pavore percellendos esse, ut essent agrestibus herbis similes, stirpiumque viriditati, et gramini tectorum, quod ante justum arescit incrementum.
+   - 1738: earumque incolas, quasi mancos, tam pudendo pauore percellendos esse, vt essent agrestibus herbis similes, stirpiumque viriditati, et gramini tectorum, quod ante iustum arescit incrementum.
+   - WLC: וְיֹֽשְׁבֵיהֶן֙ קִצְרֵי־יָ֔ד חַ֖תּוּ וָבֹ֑שׁוּ הָי֞וּ עֵ֤שֶׂב שָׂדֶה֙ וִ֣ירַק דֶּ֔שֶׁא חֲצִ֣יר גַּגּ֔וֹת וּשְׁדֵמָ֖ה לִפְנֵ֥י קָמָֽה׃
+   - Vulgate: Habitatores earum breviata manu contremuerunt, et confusi sunt. Facti sunt sicut fœnum agri, et gramen pascuæ, et herba tectorum, quæ exaruit antequam maturesceret.
+   - LXX: Ἀνῆκα τὰς χεῖρας, καὶ ἐξηράνθησαν, καὶ ἐγένοντο ὡς χόρτος ξηρὸς ἐπὶ δωμάτων, καὶ ὡς ἄγρωστις.
+   - BSB: Therefore their inhabitants, devoid of power, are dismayed and ashamed. They are like plants in the field, tender green shoots, grass on the rooftops, scorched before it is grown.
+   - KJV: Therefore their inhabitants were of small power, they were dismayed and confounded: they were as the grass of the field, and as the green herb, as the grass on the housetops, and as corn blasted before it be grown up.
+- **38:6** BSB: MT and LXX; DSS includes for My sake and for the sake of My servant David; see 2 Kings 20:6.
+   - Latin: teque et urbem istam a manu regis Assyriae tuebor: eamque protegam.
+   - 1738: teque et vrbem istam a manu regis Assyriæ tuebor: eamque protegam.
+   - WLC: וּמִכַּ֤ף מֶֽלֶךְ־אַשּׁוּר֙ אַצִּ֣ילְךָ֔ וְאֵ֖ת הָעִ֣יר הַזֹּ֑את וְגַנּוֹתִ֖י עַל־הָעִ֥יר הַזֹּֽאת׃
+   - Vulgate: et de manu regis Assyriorum eruam te, et civitatem istam, et protegam eam.
+   - LXX: καὶ ἐκ χειρὸς βασιλέως Ἀσσυρίων ῥύσομαί σε καὶ τὴν πόλιν ταύτην, καὶ ὑπερασπιῶ ὑπὲρ τῆς πόλεως ταύτης.
+   - BSB: And I will deliver you and this city from the hand of the king of Assyria. I will defend this city.
+   - KJV: And I will deliver thee and this city out of the hand of the king of Assyria: and I will defend this city.
+- **45:2** BSB: DSS and LXX; MT level the terrain
+   - Latin: Ego te praecedens prava corrigam, aerea perfringam hostia, ferreaque claustra convellam,
+   - 1738: Ego te præcedens praua corrigam, ærea perfringam hostia, ferreaque claustra conuellam,
+   - WLC: אֲנִי֙ לְפָנֶ֣יךָ אֵלֵ֔ךְ וַהֲדוּרִ֖ים אושר דַּלְת֤וֹת נְחוּשָׁה֙ אֲשַׁבֵּ֔ר וּבְרִיחֵ֥י בַרְזֶ֖ל אֲגַדֵּֽעַ׃
+   - Vulgate: Ego ante te ibo, et gloriosos terræ humiliabo; portas æreas conteram, et vectes ferreos confringam:
+   - LXX: Ἐγὼ ἔμπροσθέν σου πορεύσομαι, καὶ ὄρη ὁμαλιῶ, θύρας χαλκᾶς συντρίψω, καὶ μοχλοὺς σιδηροῦς συνκλάσω.
+   - BSB: “I will go before you and level the mountains; I will break down the gates of bronze and cut through the bars of iron.
+   - KJV: I will go before thee, and make the crooked places straight: I will break in pieces the gates of brass, and cut in sunder the bars of iron:
+- **49:12** BSB: That is, a region in southern Egypt (from DSS); MT the land of Sinim
+   - Latin: Alii longe venturi sunt, alii a septemtrionibus aut mari, alii ab australi terra.
+   - 1738: Alii longe venturi sunt, alii a septemtrionibus aut mari, alii ab australi terra.
+   - WLC: הִנֵּה־אֵ֕לֶּה מֵרָח֖וֹק יָבֹ֑אוּ וְהִֽנֵּה־אֵ֙לֶּה֙ מִצָּפ֣וֹן וּמִיָּ֔ם וְאֵ֖לֶּה מֵאֶ֥רֶץ סִינִֽים׃
+   - Vulgate: Ecce isti de longe venient, et ecce illi ab aquilone et mari, et isti de terra australi.
+   - LXX: Ἰδοὺ οὗτοι πόῤῥωθεν ἥξουσιν, οὗτοι ἀπὸ Βοῤῥᾶ καὶ θαλάσσης, ἄλλοι δὲ ἐκ γῆς Περσῶν.
+   - BSB: Behold, they will come from far away, from the north and from the west, and from the land of Aswan.”
+   - KJV: Behold, these shall come from far: and, lo, these from the north and from the west; and these from the land of Sinim.
+- **49:17** BSB: DSS; MT Your sons
+   - Latin: Adproperant structores tui, eversoribus populatoribusque tuis ex te emigrantibus.
+   - 1738: Adproperant structores tui, euersoribus populatoribusque tuis ex te emigrantibus.
+   - WLC: מִֽהֲר֖וּ בָּנָ֑יִךְ מְהָֽרְסַ֥יִךְ וּמַחֲרִבַ֖יִךְ מִמֵּ֥ךְ יֵצֵֽאוּ׃
+   - Vulgate: Venerunt structores tui; destruentes te et dissipantes a te exibunt.
+   - LXX: καὶ ταχὺ οἰκοδομηθήσῃ ὑφʼ ὧν καθῃρέθης, καὶ οἱ ἐρημώσαντές σε ἐξελεύσονται ἐκ σοῦ.
+   - BSB: Your builders hasten back; your destroyers and wreckers depart from you.
+   - KJV: Thy children shall make haste; thy destroyers and they that made thee waste shall go forth of thee.
+- **49:24** BSB: DSS, Syriac, and Vulgate (see also verse 25); MT of the righteous
+   - Latin: Aufereturne forti praeda? aut captus feroci elabetur?
+   - 1738: Aufereturne forti præda? aut captus feroci elabetur?
+   - WLC: הֲיֻקַּ֥ח מִגִּבּ֖וֹר מַלְק֑וֹחַ וְאִם־שְׁבִ֥י צַדִּ֖יק יִמָּלֵֽט׃
+   - Vulgate: Numquid tolletur a forti præda? aut quod captum fuerit a robusto, salvum esse poterit?
+   - LXX: Μὴ λήμψεταί τις παρὰ γίγαντος σκῦλα; καὶ ἐὰν αἰχμαλωτεύσῃ τις ἀδίκως, σωθήσεται;
+   - BSB: Can the plunder be snatched from the mighty, or the captives of a tyrant be delivered?
+   - KJV: ¶ Shall the prey be taken from the mighty, or the lawful captive delivered?
+- **51:19** BSB: DSS, LXX, Syriac, and Vulgate; MT How can I comfort you?
+   - Latin: Duo haec tibi evenerunt: quis tuam vicem dolet? depopulatio et clades, fames et arma: ecquis te solatur?
+   - 1738: Duo hæc tibi euenerunt: quis tuam vicem dolet? depopulatio et clades, fames et arma: ecquis te solatur?
+   - WLC: שְׁתַּ֤יִם הֵ֙נָּה֙ קֹֽרְאֹתַ֔יִךְ מִ֖י יָנ֣וּד לָ֑ךְ הַשֹּׁ֧ד וְהַשֶּׁ֛בֶר וְהָרָעָ֥ב וְהַחֶ֖רֶב מִ֥י אֲנַחֲמֵֽךְ׃
+   - Vulgate: Duo sunt quæ occurrerunt tibi; quis contristabitur super te? Vastitas, et contritio, et fames, et gladius; quis consolabitur te?
+   - LXX: Διὸ ταῦτα ἀντικείμενά σοι, τίς συλλυπηθήσεταί σοι; πτῶμα καὶ σύντριμμα, λιμὸς καὶ μάχαιρα, τίς παρακαλέσει σε;
+   - BSB: These pairs have befallen you: devastation and destruction, famine and sword. Who will grieve for you? Who can comfort you?
+   - KJV: These two things are come unto thee; who shall be sorry for thee? desolation, and destruction, and the famine, and the sword: by whom shall I comfort thee?
+- **52:5** BSB: DSS and Vulgate; MT wail | BSB: LXX—on account of you My name is blasphemed continually among the Gentiles; cited in Romans 2:24
+   - Latin: Jam vero quid ago? inquit Jova, quum captus gratis meus populus, sub heris suis ejulet, inquit Jova, semperque meum nomen adsidue male audiat?
+   - 1738: Iam vero quid ago? inquit Ioua, quum captus gratis meus populus, sub heris suis eiulet, inquit Ioua, semperque meum nomen adsidue male audiat?
+   - WLC: וְעַתָּ֤ה מי־לי ־ פֹה֙ נְאֻם־יְהוָ֔ה כִּֽי־לֻקַּ֥ח עַמִּ֖י חִנָּ֑ם משלו יְהֵילִ֙ילוּ֙ נְאֻם־יְהוָ֔ה וְתָמִ֥יד כָּל־הַיּ֖וֹם שְׁמִ֥י מִנֹּאָֽץ׃
+   - Vulgate: Et nunc quid mihi est hic, dicit Dominus, quoniam ablatus est populus meus gratis? Dominatores ejus inique agunt, dicit Dominus, et jugiter tota die nomen meum blasphematur.
+   - LXX: Καὶ νῦν τί ἐστὲ ὧδε; τάδε λέγει Κύριος, ὅτι ἐλήφθη ὁ λαός μου δωρεὰν, θαυμάζετε καὶ ὀλολύζετε· τάδε λέγει Κύριος, διʼ ὑμᾶς διαπαντὸς τὸ ὄνομά μου βλασφημεῖται ἐν τοῖς ἔθνεσι.
+   - BSB: And now what have I here? declares the LORD. For My people have been taken without cause; those who rule them taunt, declares the LORD, and My name is blasphemed continually all day long.
+   - KJV: Now therefore, what have I here, saith the LORD, that my people is taken away for nought? they that rule over them make them to howl, saith the LORD; and my name continually every day is blasphemed.
+- **52:14** BSB: Syriac; Hebrew at You
+   - Latin: Quam fuerint eum mirati multi, tam ejus species et forma corrumpetur, ut non jam sit homo, non sit unus de humano genere:
+   - 1738: Quam fuerint eum mirati multi, tam eius species et forma corrumpetur, vt non iam sit homo, non sit vnus de humano genere:
+   - WLC: כַּאֲשֶׁ֨ר שָׁמְמ֤וּ עָלֶ֙יךָ֙ רַבִּ֔ים כֵּן־מִשְׁחַ֥ת מֵאִ֖ישׁ מַרְאֵ֑הוּ וְתֹאֲר֖וֹ מִבְּנֵ֥י אָדָֽם׃
+   - Vulgate: Sicut obstupuerunt super te multi, sic inglorius erit inter viros aspectus ejus, et forma ejus inter filios hominum.
+   - LXX: Ὃν τρόπον ἐκστήσονται ἐπὶ σὲ πολλοὶ, οὕτως ἀδοξήσει ἀπὸ τῶς ἀνθρώπων τὸ εἶδός σου, καὶ ἡ δόξα σου ἀπὸ υἱῶν ἀνθρώπων.
+   - BSB: Just as many were appalled at Him — His appearance was disfigured beyond that of any man, and His form was marred beyond human likeness—
+   - KJV: As many were astonied at thee; his visage was so marred more than any man, and his form more than the sons of men:
+- **53:11** BSB: DSS (see also LXX); MT does not include the light of life.
+   - Latin: Per animae suae laborem adipiscetur satietatem, cognitione sui justos reddet, justus ipse servus meus, multos: eorumque crimina feret.
+   - 1738: Per animæ suæ laborem adipiscetur satietatem, cognitione sui iustos reddet, iustus ipse seruus meus, multos: eorumque crimina feret.
+   - WLC: מֵעֲמַ֤ל נַפְשׁוֹ֙ יִרְאֶ֣ה יִשְׂבָּ֔ע בְּדַעְתּ֗וֹ יַצְדִּ֥יק צַדִּ֛יק עַבְדִּ֖י לָֽרַבִּ֑ים וַעֲוֺנֹתָ֖ם ה֥וּא יִסְבֹּֽל׃
+   - Vulgate: Pro eo quod laboravit anima ejus, videbit et saturabitur. In scientia sua justificabit ipse justus servus meus multos, et iniquitates eorum ipse portabit.
+   - LXX: καὶ βούλεται Κύριος ἀφελεῖν ἀπὸ τοῦ πόνου τῆς ψυχῆς αὐτοῦ, δεῖξαι αὐτῷ φῶς, καὶ πλάσαι τῇ συνέσει, δικαιῶσαι δίκαιον εὖ δουλεύοντα πολλοῖς, καὶ τὰς ἁμαρτίας αὐτῶν αὐτὸς ἀνοίσει.
+   - BSB: After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities.
+   - KJV: He shall see of the travail of his soul, and shall be satisfied: by his knowledge shall my righteous servant justify many; for he shall bear their iniquities.
+- **60:19** BSB: DSS, LXX, and Targum Yonaton; MT shine on you
+   - Latin: Non amplius tibi sol interdiu lumen praebebit, neque lunae splendor illucebit, sed erit tibi Jova lux aeterna, Deusque tuus decori.
+   - 1738: Non amplius tibi sol interdiu lumen præbebit, neque lunæ splendor illucebit, sed erit tibi Ioua lux æterna, Deusque tuus decori.
+   - WLC: לֹא־יִֽהְיֶה־לָּ֨ךְ ע֤וֹד הַשֶּׁ֙מֶשׁ֙ לְא֣וֹר יוֹמָ֔ם וּלְנֹ֕גַהּ הַיָּרֵ֖חַ לֹא־יָאִ֣יר לָ֑ךְ וְהָיָה־לָ֤ךְ יְהוָה֙ לְא֣וֹר עוֹלָ֔ם וֵאלֹהַ֖יִךְ לְתִפְאַרְתֵּֽךְ׃
+   - Vulgate: Non erit tibi amplius sol ad lucendum per diem, nec splendor lunæ illuminabit te: sed erit tibi Dominus in lucem sempiternam, et Deus tuus in gloriam tuam.
+   - LXX: Καὶ οὐκ ἔσται σοι ἔτι ὁ ἥλιος εἰς φῶς ἡμέρας, οὐδὲ ἀνατολὴ σελήνης φωτιεῖ σοι τὴν νύκτα, ἀλλʼ ἔσται σοι Κύριος φῶς αἰώνιον, καὶ ὁ Θεὸς δόξα σου.
+   - BSB: No longer will the sun be your light by day, nor the brightness of the moon shine on your night; for the LORD will be your everlasting light, and your God will be your splendor.
+   - KJV: The sun shall be no more thy light by day; neither for brightness shall the moon give light unto thee: but the LORD shall be unto thee an everlasting light, and thy God thy glory.
+- **64:7** BSB: LXX, Syriac, and Targum Yonaton; MT have made us melt in the hand
+   - Latin: Nec est, tuum qui nomen invocet, sese ad te comprehendendum excitans: quippe qui subtracto nobis tuo vultu, nos in vitiositatis nostrae potestate profliges.
+   - 1738: Nec est, tuum qui nomen inuocet, sese ad te comprehendendum excitans: quippe qui subtracto nobis tuo vultu, nos in vitiositatis nostræ potestate profliges.
+   - WLC: וְאֵין־קוֹרֵ֣א בְשִׁמְךָ֔ מִתְעוֹרֵ֖ר לְהַחֲזִ֣יק בָּ֑ךְ כִּֽי־הִסְתַּ֤רְתָּ פָנֶ֙יךָ֙ מִמֶּ֔נּוּ וַתְּמוּגֵ֖נוּ בְּיַד־עֲוֺנֵֽנוּ ׃
+   - Vulgate: Non est qui invocet nomen tuum; qui consurgat, et teneat te. Abscondisti faciem tuam a nobis, et allisisti nos in manu iniquitatis nostræ.
+   - LXX: Καὶ οὐκ ἔστιν ὁ ἐπικαλούμενος τὸ ὄνομά σου, καὶ ὁ μνησθεὶς ἀντιλαβέσθαι σου· ὅτι ἀπέστρεψας τὸ πρόσωπόν σου ἀφʼ ἡμῶν, καὶ παρέδωκας ἡμᾶς διὰ τὰς ἁμαρτίας ἡμῶν.
+   - BSB: No one calls on Your name or strives to take hold of You. For You have hidden Your face from us and delivered us into the hand of our iniquity.
+   - KJV: And there is none that calleth upon thy name, that stirreth up himself to take hold of thee: for thou hast hid thy face from us, and hast consumed us, because of our iniquities.
+
+## Versions: the BSB with MT (7 verses)
+
+- **6:9** BSB: Hebrew; LXX ‘You shall be ever hearing, but never understanding; you shall be ever seeing, but never perceiving.’ Cited in Matthew 13:14, Mark 4:12, Luke 8:10, and Acts 28:26
+   - Latin: Atque ille: i nuntiatum isti populo in hunc modum: audite, et ne intelligite: videte, et ne cognoscite.
+   - 1738: Atque ille: i nuntiatum isti populo in hunc modum: audite, et ne intelligite: videte, et ne cognoscite.
+   - WLC: וַיֹּ֕אמֶר לֵ֥ךְ וְאָמַרְתָּ֖ לָעָ֣ם הַזֶּ֑ה שִׁמְע֤וּ שָׁמ֙וֹעַ֙ וְאַל־תָּבִ֔ינוּ וּרְא֥וּ רָא֖וֹ וְאַל־תֵּדָֽעוּ׃
+   - Vulgate: Et dixit: [Vade, et dices populo huic: Audite audientes, et nolite intelligere; et videte visionem, et nolite cognoscere.
+   - LXX: Καὶ εἶπε, πορεύθητι, καὶ εἰπὸν τῷ λαῷ τούτῳ, ἀκοῇ ἀκούσετε, καὶ οὐ μὴ συνῆτε, καὶ βλέποντες βλέψετε, καὶ οὐ μὴ ἴδητε.
+   - BSB: And He replied: “Go and tell this people, ‘Be ever hearing, but never understanding; be ever seeing, but never perceiving.’
+   - KJV: ¶ And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.
+- **6:10** BSB: Hebrew; LXX For this people’s heart has grown callous; they hardly hear with their ears, and they have closed their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn, and I would heal them. Cited in Matthew 13:15, Mark 4:12, John 12:40, and Acts 28:27
+   - Latin: Oblima istius populi cor, ejusque et aures adgrava, et oculos hebeta, ne oculis videat, et auribus audiat, et corde intelligat, et ita mutatus sanetur.
+   - 1738: Oblima istius populi cor, eiusque et aures adgraua, et oculos hebeta, ne oculis videat, et auribus audiat, et corde intelligat, et ita mutatus sanetur.
+   - WLC: הַשְׁמֵן֙ לֵב־הָעָ֣ם הַזֶּ֔ה וְאָזְנָ֥יו הַכְבֵּ֖ד וְעֵינָ֣יו הָשַׁ֑ע פֶּן־יִרְאֶ֨ה בְעֵינָ֜יו וּבְאָזְנָ֣יו יִשְׁמָ֗ע וּלְבָב֥וֹ יָבִ֛ין וָשָׁ֖ב וְרָ֥פָא לֽוֹ׃
+   - Vulgate: Excæca cor populi hujus, et aures ejus aggrava, et oculos ejus claude: ne forte videat oculis suis, et auribus suis audiat, et corde suo intelligat, et convertatur, et sanem eum.]
+   - LXX: Ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου, καὶ τοῖς ὠσὶν αὐτῶν βαρέως ἤκουσαν, καὶ τοὺς ὀφθαλμοὺς ἐκάμμυσαν· μήποτε ἴδωσι τοῖς ὀφθαλμοῖς, καὶ τοῖς ὠσὶν ἀκούσωσι, καὶ τῇ καρδίᾳ συνῶσι καὶ ἐπιστρέψωσι, καὶ ἰάσομαι αὐτούς.
+   - BSB: Make the hearts of this people calloused; deafen their ears and close their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn and be healed.”
+   - KJV: Make the heart of this people fat, and make their ears heavy, and shut their eyes; lest they see with their eyes, and hear with their ears, and understand with their heart, and convert, and be healed.
+- **11:6** BSB: Hebrew; LXX the young calf and bull and lion will feed together
+   - Latin: Itaque versabitur cum agno lupus, accubabitque pardus haedo, copulatosque vitulum et leonem et taurum ducet puer parvulus:
+   - 1738: Itaque versabitur cum agno lupus, accubabitque pardus hædo, copulatosque vitulum et leonem et taurum ducet puer paruulus:
+   - WLC: וְגָ֤ר זְאֵב֙ עִם־כֶּ֔בֶשׂ וְנָמֵ֖ר עִם־גְּדִ֣י יִרְבָּ֑ץ וְעֵ֨גֶל וּכְפִ֤יר וּמְרִיא֙ יַחְדָּ֔ו וְנַ֥עַר קָטֹ֖ן נֹהֵ֥ג בָּֽם׃
+   - Vulgate: Habitabit lupus cum agno, et pardus cum hædo accubabit; vitulus, et leo, et ovis, simul morabuntur, et puer parvulus minabit eos.
+   - LXX: Καὶ συμβοσκηθήσεται λύκος μετὰ ἀρνός, καὶ πάρδαλις συναναπαύσεται ἐρίφῳ, καὶ μοσχάριον καὶ ταῦρος καὶ λέων ἅμα βοσκηθήσονται, καὶ παιδίον μικρὸν ἄξει αὐτούς.
+   - BSB: The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them.
+   - KJV: The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them.
+- **15:9** BSB: MT, twice in this verse; DSS and Vulgate Dibon; Dimon, a wordplay on Dibon (see verse 2), sounds like the Hebrew for blood.
+   - Latin: Nempe Dimonis aqua sanguine repletur: nempe ad Dimonem adjiciam incrementa, elapsis Moabitis: terraeque reliquis, leones.
+   - 1738: Nempe Dimonis aqua sanguine repletur: nempe ad Dimonem adiiciam incrementa, elapsis Moabitis: terræque reliquis, leones.
+   - WLC: כִּ֣י מֵ֤י דִימוֹן֙ מָ֣לְאוּ דָ֔ם כִּֽי־אָשִׁ֥ית עַל־דִּימ֖וֹן נוֹסָפ֑וֹת לִפְלֵיטַ֤ת מוֹאָב֙ אַרְיֵ֔ה וְלִשְׁאֵרִ֖ית אֲדָמָֽה׃
+   - Vulgate: Quia aquæ Dibon repletæ sunt sanguine; ponam enim super Dibon additamenta; his qui fugerint de Moab leonem, et reliquiis terræ.]
+   - LXX: Τὸ δὲ ὕδωρ τὸ Δειμὼν πλησθήσεται αἵματος, ἐπάξω γὰρ ἐπὶ Δειμὼν Ἄραβας, καὶ ἀρῶ τὸ σπέρμα Μωὰβ, καὶ Ἀριὴλ, καὶ τὸ κατάλοιπον Ἄδαμὰ.
+   - BSB: The waters of Dimon are full of blood, but I will bring more upon Dimon— a lion upon the fugitives of Moab and upon the remnant of the land.
+   - KJV: For the waters of Dimon shall be full of blood: for I will bring more upon Dimon, lions upon him that escapeth of Moab, and upon the remnant of the land.
+- **29:13** BSB: Hebrew; LXX They worship Me in vain; they teach as doctrine the precepts of men. Cited in Matthew 15:8–9 and Mark 7:6–7
+   - Latin: Ergo sic pronuntiat Dominus: quoniam populus iste ore me accedens, labiisque me honorans, cor habet a me procul, estque ejus erga me religio humanae doctrinae disciplina:
+   - 1738: Ergo sic pronuntiat Dominus: quoniam populus iste ore me accedens, labiisque me honorans, cor habet a me procul, estque eius erga me religio humanæ doctrinæ disciplina:
+   - WLC: וַיֹּ֣אמֶר אֲדֹנָ֗י יַ֚עַן כִּ֤י נִגַּשׁ֙ הָעָ֣ם הַזֶּ֔ה בְּפִ֤יו וּבִשְׂפָתָיו֙ כִּבְּד֔וּנִי וְלִבּ֖וֹ רִחַ֣ק מִמֶּ֑נִּי וַתְּהִ֤י יִרְאָתָם֙ אֹתִ֔י מִצְוַ֥ת אֲנָשִׁ֖ים מְלֻמָּדָֽה׃
+   - Vulgate: Et dixit Dominus: Eo quod appropinquat populus iste ore suo, et labiis suis glorificat me, cor autem ejus longe est a me, et timuerunt me mandato hominum et doctrinis,
+   - LXX: Καὶ εἶπε Κύριος, ἐγγίζει μοι ὁ λαὸς οὗτος ἐν τῷ στόματι αὐτοῦ, καὶ ἐν τοῖς χείλεσιν αὐτῶν τιμῶσί με, ἡ δὲ καρδία αὐτῶν πόῤῥω ἀπέχει ἀπʼ ἐμοῦ· μάτην δὲ σέβονταί με, διδάσκοντες ἐντάλματα ἀνθρώπων καὶ διδασκαλίας.
+   - BSB: Therefore the Lord said: “These people draw near to Me with their mouths and honor Me with their lips, but their hearts are far from Me. Their worship of Me is but rules taught by men.
+   - KJV: ¶ Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
+- **29:14** BSB: Hebrew; LXX I will destroy the wisdom of the wise, and will hide the intelligence of the intelligent. Cited in 1 Corinthians 1:19
+   - Latin: propterea ego sum insuper adeo mirifice, adeo mirabiliter erga populum istum acturus, ut ejus sapientum sapientia pereat, prudentumque lateat prudentia.
+   - 1738: propterea ego sum insuper adeo mirifice, adeo mirabiliter erga populum istum acturus, vt eius sapientum sapientia pereat, prudentumque lateat prudentia.
+   - WLC: לָכֵ֗ן הִנְנִ֥י יוֹסִ֛ף לְהַפְלִ֥יא אֶת־הָֽעָם־הַזֶּ֖ה הַפְלֵ֣א וָפֶ֑לֶא וְאָֽבְדָה֙ חָכְמַ֣ת חֲכָמָ֔יו וּבִינַ֥ת נְבֹנָ֖יו תִּסְתַּתָּֽר׃ ס
+   - Vulgate: ideo ecce ego addam ut admirationem faciam populo huic miraculo grandi et stupendo; peribit enim sapientia a sapientibus ejus, et intellectus prudentium ejus abscondetur.
+   - LXX: Διατοῦτο ἰδοὺ προσθήσω τοῦ μεταθεῖναι τὸν λαὸν τοῦτον, καὶ μεταθήσω αὐτούς, καὶ ἀπολῶ τὴν σοφίαν τῶν σοφῶν, καὶ τὴν σύνεσιν τῶν συνετῶν κρύψω.
+   - BSB: Therefore I will again confound these people with wonder upon wonder. The wisdom of the wise will vanish, and the intelligence of the intelligent will be hidden.”
+   - KJV: Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
+- **61:1** BSB: Hebrew; LXX to proclaim liberty to the captives and recovery of sight to the blind; cited in Luke 4:18
+   - Latin: Spiritu Domini Jovae praeditus sum, quandoquidem unxit me Jova, me ad laeta inopibus nuntianda misit, ad medicandum mente fractis, ad edicendam captivis libertatem, vinctisque solutionem carceris,
+   - 1738: Spiritu Domini Iouæ præditus sum, quandoquidem vnxit me Ioua, me ad læta inopibus nuntianda misit, ad medicandum mente fractis, ad edicendam captiuis libertatem, vinctisque solutionem carceris,
+   - WLC: ר֛וּחַ אֲדֹנָ֥י יְהוִ֖ה עָלָ֑י יַ֡עַן מָשַׁח֩ יְהוָ֨ה אֹתִ֜י לְבַשֵּׂ֣ר עֲנָוִ֗ים שְׁלָחַ֙נִי֙ לַחֲבֹ֣שׁ לְנִשְׁבְּרֵי־לֵ֔ב לִקְרֹ֤א לִשְׁבוּיִם֙ דְּר֔וֹר וְלַאֲסוּרִ֖ים פְּקַח־קֽוֹחַ׃
+   - Vulgate: [Spiritus Domini super me, eo quod unxerit Dominus me; ad annuntiandum mansuetis misit me, ut mederer contritis corde, et prædicarem captivis indulgentiam, et clausis apertionem;
+   - LXX: Πνεῦμα Κυρίου ἐπʼ ἐμὲ, οὗ εἵνεκε ἔχρισέν με, εὐαγγελίσασθαι πτωχοῖς ἀπέσταλκέ με, ἰάσασθαι τοὺς συντετριμμένους τὴν καρδίαν, κηρῦξαι αἰχμαλώτοις ἄφεσιν, καὶ τυφλοῖς ἀνάβλεψιν,
+   - BSB: The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners,
+   - KJV: The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
+
+## Versions: the BSB other (25 verses)
+
+- **1:9** BSB: LXX had left us descendants
+   - Latin: Quod nisi Jova armipotens reliquias nobis reliquas fecisset, essemus paene ut Sodoma, essemus Gomorrae similes.
+   - 1738: Quod nisi Ioua armipotens reliquias nobis reliquas fecisset, essemus pæne vt Sodoma, essemus Gomorræ similes.
+   - WLC: לוּלֵי֙ יְהוָ֣ה צְבָא֔וֹת הוֹתִ֥יר לָ֛נוּ שָׂרִ֖יד כִּמְעָ֑ט כִּסְדֹ֣ם הָיִ֔ינוּ לַעֲמֹרָ֖ה דָּמִֽינוּ׃ ס
+   - Vulgate: Nisi Dominus exercituum reliquisset nobis semen, quasi Sodoma fuissemus, et quasi Gomorrha similes essemus.
+   - LXX: Καὶ εἰ μὴ Κύριος σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα, ὡς Σόδομα ἂν ἐγενήθημεν, καὶ ὡς Γόμοῤῥα ἂν ὁμοίωθημεν.
+   - BSB: Unless the LORD of Hosts had left us a few survivors, we would have become like Sodom, we would have resembled Gomorrah.
+   - KJV: Except the LORD of hosts had left unto us a very small remnant, we should have been as Sodom, and we should have been like unto Gomorrah.
+- **5:17** BSB: LXX lambs
+   - Latin: Tum agni pascentur arbitratu suo, et vasta loca carpent arietes peregrini.
+   - 1738: Tum agni pascentur arbitratu suo, et vasta loca carpent arietes peregrini.
+   - WLC: וְרָע֥וּ כְבָשִׂ֖ים כְּדָבְרָ֑ם וְחָרְב֥וֹת מֵחִ֖ים גָּרִ֥ים יֹאכֵֽלוּ׃
+   - Vulgate: Et pascentur agni juxta ordinem suum, et deserta in ubertatem versa advenæ comedent.]
+   - LXX: Καὶ βοσκηθήσονται οἱ διηρπασμένοι ὡς ταῦροι, καὶ τὰς ἐρήμους τῶν ἀπειλημμένων ἄρνες φάγονται.
+   - BSB: Lambs will graze as in their own pastures, and strangers will feed in the ruins of the wealthy.
+   - KJV: Then shall the lambs feed after their manner, and the waste places of the fat ones shall strangers eat.
+- **7:14** BSB: Immanuel means God with us; literally and she will call His name Immanuel; DSS and His name will be called Immanuel or and he will call His name Immanuel; LXX you will call His name Immanuel; cited in Matthew 1:23.
+   - Latin: Ergo dabit vobis Dominus ipse signum. Ecce puella praegnans filium pariet, quem nomine vocabit Emmanuelem,
+   - 1738: Ergo dabit vobis Dominus ipse signum. Ecce puella prægnans filium pariet, quem nomine vocabit Emmanuelem,
+   - WLC: לָ֠כֵן יִתֵּ֨ן אֲדֹנָ֥י ה֛וּא לָכֶ֖ם א֑וֹת הִנֵּ֣ה הָעַלְמָ֗ה הָרָה֙ וְיֹלֶ֣דֶת בֵּ֔ן וְקָרָ֥את שְׁמ֖וֹ עִמָּ֥נוּ אֵֽל׃
+   - Vulgate: Propter hoc dabit Dominus ipse vobis signum: ecce virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel.
+   - LXX: Διατοῦτο δώσει Κύριος αὐτὸς ὑμῖν σημεῖον· ἰδοὺ ἡ παρθένος ἐν γαστρὶ λήψεται, καὶ τέξεται υἱὸν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἐμμανουήλ.
+   - BSB: Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and will give birth to a son, and will call Him Immanuel.
+   - KJV: Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.
+- **8:12** BSB: LXX do not be shaken; cited in 1 Peter 3:14
+   - Latin: ne conjurationem dicite, quidquid populus iste conjurationem dicit: neve ejus metu metuite, aut pavete:
+   - 1738: ne coniurationem dicite, quidquid populus iste coniurationem dicit: neue eius metu metuite, aut pauete:
+   - WLC: לֹא־תֹאמְר֣וּן קֶ֔שֶׁר לְכֹ֧ל אֲשֶׁר־יֹאמַ֛ר הָעָ֥ם הַזֶּ֖ה קָ֑שֶׁר וְאֶת־מוֹרָא֥וֹ לֹֽא־תִֽירְא֖וּ וְלֹ֥א תַעֲרִֽיצוּ׃
+   - Vulgate: Non dicatis: Conjuratio; omnia enim quæ loquitur populus iste, conjuratio est: et timorem ejus ne timeatis, neque paveatis.
+   - LXX: μήποτε εἴπωσι, σκληρόν· πᾶν γὰρ ὃ ἐὰν εἴπῃ ὁ λαὸς οὕτος, σκληρόν ἐστι· τὸν δὲ φόβον αὐτοῦ οὐ μὴ φοβηθῆτε οὐδὲ μὴ ταραχθῆτε.
+   - BSB: “Do not call conspiracy everything these people regard as conspiracy. Do not fear what they fear; do not live in dread.
+   - KJV: Say ye not, A confederacy, to all them to whom this people shall say, A confederacy; neither fear ye their fear, nor be afraid.
+- **10:22** BSB: LXX Though the people of Israel be like the sand of the sea, only a remnant will be saved. Cited in Romans 9:27
+   - Latin: Nam sit licet tuus populus, o Israel, marina numerosior arena: revertentur ejus dumtaxat reliquiae, atroci strage abundante justitia.
+   - 1738: Nam sit licet tuus populus, o Israel, marina numerosior arena: reuertentur eius dumtaxat reliquiæ, atroci strage abundante iustitia.
+   - WLC: כִּ֣י אִם־יִהְיֶ֞ה עַמְּךָ֤ יִשְׂרָאֵל֙ כְּח֣וֹל הַיָּ֔ם שְׁאָ֖ר יָשׁ֣וּב בּ֑וֹ כִּלָּי֥וֹן חָר֖וּץ שׁוֹטֵ֥ף צְדָקָֽה׃
+   - Vulgate: Si enim fuerit populus tuus, Israël, quasi arena maris, reliquiæ convertentur ex eo; consummatio abbreviata inundabit justitiam.
+   - LXX: Καὶ ἐὰν γένηται ὁ λαὸς Ἰσραὴλ ὡς ἡ ἄμμος τῆς θαλάσσης, τὸ κατάλειμμα αὐτῶν σωθήσεται.
+   - BSB: Though your people, O Israel, be like the sand of the sea, only a remnant will return. Destruction has been decreed, overflowing with righteousness.
+   - KJV: For though thy people Israel be as the sand of the sea, yet a remnant of them shall return: the consumption decreed shall overflow with righteousness.
+- **10:23** BSB: LXX He will finish the work and cut it short in righteousness, because the Lord will make a short work in all the world. Cited in Romans 9:28
+   - Latin: Nam stragem, et quidrm atrocem, edet Dominus armipotens Jova per omnem terram.
+   - 1738: Nam stragem, et quidrm atrocem, edet Dominus armipotens Ioua per omnem terram.
+   - WLC: כִּ֥י כָלָ֖ה וְנֶחֱרָצָ֑ה אֲדֹנָ֤י יְהוִה֙ צְבָא֔וֹת עֹשֶׂ֖ה בְּקֶ֥רֶב כָּל־הָאָֽרֶץ׃ ס
+   - Vulgate: Consummationem enim et abbreviationem Dominus Deus exercituum faciet in medio omnis terræ.
+   - LXX: Λόγον συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον Κύριος ποιήσει ἐν τῇ οἰκουμένῃ ὅλῃ.
+   - BSB: For the Lord GOD of Hosts will carry out the destruction decreed upon the whole land.
+   - KJV: For the Lord GOD of hosts shall make a consumption, even determined, in the midst of all the land.
+- **10:27** BSB: Literally broken because of fatness; LXX broken from your shoulders
+   - Latin: atque ita illius et onus ex humero tuo, et jugum ex cervice auferetur, jugo prae pinguitudine corrupto.
+   - 1738: atque ita illius et onus ex humero tuo, et iugum ex ceruice auferetur, iugo præ pinguitudine corrupto.
+   - WLC: וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יָס֤וּר סֻבֳּלוֹ֙ מֵעַ֣ל שִׁכְמֶ֔ךָ וְעֻלּ֖וֹ מֵעַ֣ל צַוָּארֶ֑ךָ וְחֻבַּ֥ל עֹ֖ל מִפְּנֵי־שָֽׁמֶן׃
+   - Vulgate: Et erit in die illa: auferetur onus ejus de humero tuo et jugum ejus de collo tuo, et computrescet jugum a facie olei.]
+   - LXX: Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ, ἀφαιρεθήσεται ὁ ζυγὸς αὐτοῦ ἀπὸ τοῦ ὤμου σου, καὶ ὁ φόβος αὐτοῦ ἀπό σου, καὶ καταφθαρήσεται ὁ ζυγὸς ἀπὸ τῶν ὤμων ὑμῶν.
+   - BSB: On that day the burden will be lifted from your shoulders, and the yoke from your neck. The yoke will be broken because your neck will be too large.
+   - KJV: And it shall come to pass in that day, that his burden shall be taken away from off thy shoulder, and his yoke from off thy neck, and the yoke shall be destroyed because of the anointing.
+- **11:10** BSB: LXX On that day the Root of Jesse will appear, One who will arise to rule over the Gentiles; in Him the Gentiles will put their hope; cited in Romans 15:12.
+   - Latin: Atque illo tempore isaeam stirpem, expositum populis vexillum, conquirent gentes, eritque ejus gloriosa requies.
+   - 1738: Atque illo tempore isæam stirpem, expositum populis vexillum, conquirent gentes, eritque eius gloriosa requies.
+   - WLC: וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא שֹׁ֣רֶשׁ יִשַׁ֗י אֲשֶׁ֤ר עֹמֵד֙ לְנֵ֣ס עַמִּ֔ים אֵלָ֖יו גּוֹיִ֣ם יִדְרֹ֑שׁוּ וְהָיְתָ֥ה מְנֻחָת֖וֹ כָּבֽוֹד׃ פ
+   - Vulgate: [In die illa radix Jesse, qui stat in signum populorum, ipsum gentes deprecabuntur, et erit sepulchrum ejus gloriosum.
+   - LXX: Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ἡ ῥίζα τοῦ Ἰεσσαὶ, καὶ ὁ ἀνιστάμενος ἄρχειν ἐθνῶν· ἐπʼ αὐτῷ ἔθνη ἐλπιοῦσι, καὶ ἔσται ἡ ἀνάπαυσις αὐτοῦ τιμή.
+   - BSB: On that day the Root of Jesse will stand as a banner for the peoples. The nations will seek Him, and His place of rest will be glorious.
+   - KJV: ¶ And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
+- **27:9** BSB: LXX Therefore the guilt of Jacob will be taken away, and this is his blessing when I take away his sin; cited in Romans 11:27
+   - Latin: Quapropter ita demum expiabitur culpa Jacobi, et hic est omnis fructus auferendi ejus peccati, si omnes altarium lapides eo redegerit, ut sint quales sunt in calcem dissoluti lapides, ita ut luci simulacraque non resurgant.
+   - 1738: Quapropter ita demum expiabitur culpa Iacobi, et hic est omnis fructus auferendi eius peccati, si omnes altarium lapides eo redegerit, vt sint quales sunt in calcem dissoluti lapides, ita vt luci simulacraque non resurgant.
+   - WLC: לָכֵ֗ן בְּזֹאת֙ יְכֻפַּ֣ר עֲוֺֽן־יַעֲקֹ֔ב וְזֶ֕ה כָּל־פְּרִ֖י הָסִ֣ר חַטָּאת֑וֹ בְּשׂוּמ֣וֹ ׀ כָּל־אַבְנֵ֣י מִזְבֵּ֗חַ כְּאַבְנֵי־גִר֙ מְנֻפָּצ֔וֹת לֹֽא־יָקֻ֥מוּ אֲשֵׁרִ֖ים וְחַמָּנִֽים׃
+   - Vulgate: Idcirco super hoc dimittetur iniquitas domui Jacob; et iste omnis fructus: ut auferatur peccatum ejus, cum posuerit omnes lapides altaris sicut lapides cineris allisos: non stabunt luci et delubra.
+   - LXX: Διατοῦτο ἀφαιρεθήσεται ἀνομία Ἰακὼβ, καὶ τοῦτό ἐστιν ἡ εὐλογία αὐτοῦ, ὅταν ἀφέλωμαι τὴν ἁμαρτίαν αὐτοῦ, ὅταν θῶσι πάντας τοὺς λίθους τῶν βωμῶν κατακεκομμένους, ὡς κονίαν λεπτήν· καὶ οὐ μὴ μείνῃ τὰ δένδρα αὐτῶν, καὶ τὰ εἴδωλα αὐτῶν ἐκκεκομμένα, ὥσπερ δρυμὸς μακράν.
+   - BSB: Therefore Jacob’s guilt will be atoned for, and the full fruit of the removal of his sin will be this: When he makes all the altar stones like crushed bits of chalk, no Asherah poles or incense altars will remain standing.
+   - KJV: By this therefore shall the iniquity of Jacob be purged; and this is all the fruit to take away his sin; when he maketh all the stones of the altar as chalkstones that are beaten in sunder, the groves and images shall not stand up.
+- **28:16** BSB: LXX will never be put to shame; cited in Romans 9:33, Romans 10:11, and 1 Peter 2:6
+   - Latin: Quocirca sic dicit Dominus Jova: ego sum fundaturus in Sione lapidem propugnaculi, lapidem angularem, pretiosum, probe fundatum, (qui credet, non properabit,)
+   - 1738: Quocirca sic dicit Dominus Ioua: ego sum fundaturus in Sione lapidem propugnaculi, lapidem angularem, pretiosum, probe fundatum, (qui credet, non properabit,)
+   - WLC: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הִנְנִ֛י יִסַּ֥ד בְּצִיּ֖וֹן אָ֑בֶן אֶ֣בֶן בֹּ֜חַן פִּנַּ֤ת יִקְרַת֙ מוּסָ֣ד מוּסָּ֔ד הַֽמַּאֲמִ֖ין לֹ֥א יָחִֽישׁ׃
+   - Vulgate: Idcirco hæc dicit Dominus Deus: Ecce ego mittam in fundamentis Sion lapidem, lapidem probatum, angularem, pretiosum, in fundamento fundatum; qui crediderit, non festinet.
+   - LXX: Διατοῦτο οὕτω λέγει κύριος Κύριος, Ἰδοὺ ἐγὼ ἐμβάλλω εἰς τὰ θεμέλια Σιὼν λίθον πολυτελῆ, ἐκλεκτὸν, ἀκρογωνιαῖον, ἔντιμον, εἰς τὰ θεμέλια αὐτῆς, καὶ ὁ πιστεύων οὐ μὴ καταισχυνθῇ.
+   - BSB: So this is what the Lord GOD says: “See, I lay a stone in Zion, a tested stone, a precious cornerstone, a sure foundation; the one who believes will never be shaken.
+   - KJV: ¶ Therefore thus saith the Lord GOD, Behold, I lay in Zion for a foundation a stone, a tried stone, a precious corner stone, a sure foundation: he that believeth shall not make haste.
+- **38:13** BSB: Or I cried out; see Targum Yonaton.
+   - Latin: Exspecto ad matutinum: omnes artus mihi quasi a leone perfringuntur: tu a die ad noctem usque me conficis.
+   - 1738: Exspecto ad matutinum: omnes artus mihi quasi a leone perfringuntur: tu a die ad noctem vsque me conficis.
+   - WLC: שִׁוִּ֤יתִי עַד־בֹּ֙קֶר֙ כָּֽאֲרִ֔י כֵּ֥ן יְשַׁבֵּ֖ר כָּל־עַצְמוֹתָ֑י מִיּ֥וֹם עַד־לַ֖יְלָה תַּשְׁלִימֵֽנִי׃
+   - Vulgate: Sperabam usque ad mane; quasi leo, sic contrivit omnia ossa mea: de mane usque ad vesperam finies me.
+   - LXX: Ἐν τῇ ἡμέρᾳ ἐκείνῃ παρεδόθην ἕως πρωῒ ὡς λέοντι, οὕτως συνέτριψε πάντα τὰ ὀστᾶ μου· ἀπὸ γὰρ τῆς ἡμέρας ἕως νυκτὸς παρεδόθην.
+   - BSB: I composed myself until the morning. Like a lion He breaks all my bones; from day until night You make an end of me.
+   - KJV: I reckoned till morning, that, as a lion, so will he break all my bones: from day even to night wilt thou make an end of me.
+- **40:3** BSB: LXX make straight the paths of our God; cited in Matthew 3:3, Mark 1:3, Luke 3:4, and John 1:23
+   - Latin: Vox clamat in solitudine: parate viam Jovae: corrigite in incultis locis Deo nostro semitam:
+   - 1738: Vox clamat in solitudine: parate viam Iouæ: corrigite in incultis locis Deo nostro semitam:
+   - WLC: ק֣וֹל קוֹרֵ֔א בַּמִּדְבָּ֕ר פַּנּ֖וּ דֶּ֣רֶךְ יְהוָ֑ה יַשְּׁרוּ֙ בָּעֲרָבָ֔ה מְסִלָּ֖ה לֵאלֹהֵֽינוּ׃
+   - Vulgate: Vox clamantis in deserto: Parate viam Domini, rectas facite in solitudine semitas Dei nostri.
+   - LXX: Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ, ἑτοιμάσατε τὴν ὁδὸν Κυρίου, εὐθείας ποιεῖτε τὰς τρίβους τοῦ Θεοῦ ἡμῶν.
+   - BSB: A voice of one calling: “Prepare the way for the LORD in the wilderness; make a straight highway for our God in the desert.
+   - KJV: ¶ The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.
+- **40:4** BSB: LXX Every valley shall be filled in, and every mountain and hill shall be brought low. All the crooked ways shall become straight, and the rough places plains. Cited in Luke 3:5
+   - Latin: omnis et vallis attolletur, et mons collisque deprimetur, et prava in recta, et iniqua in plana redigentur,
+   - 1738: omnis et vallis attolletur, et mons collisque deprimetur, et praua in recta, et iniqua in plana redigentur,
+   - WLC: כָּל־גֶּיא֙ יִנָּשֵׂ֔א וְכָל־הַ֥ר וְגִבְעָ֖ה יִשְׁפָּ֑לוּ וְהָיָ֤ה הֶֽעָקֹב֙ לְמִישׁ֔וֹר וְהָרְכָסִ֖ים לְבִקְעָֽה׃
+   - Vulgate: Omnis vallis exaltabitur, et omnis mons et collis humiliabitur, et erunt prava in directa, et aspera in vias planas:
+   - LXX: Πᾶσα φάραγξ πληρωθήσεται, καὶ πᾶν ὄρος καὶ βουνὸς ταπεινωθήσεται· καὶ ἔσται πάντα τὰ σκολιὰ εἰς εὐθεῖαν, καὶ ἡ τραχεῖα εἰς πεδία.
+   - BSB: Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain.
+   - KJV: Every valley shall be exalted, and every mountain and hill shall be made low: and the crooked shall be made straight, and the rough places plain:
+- **40:13** BSB: Or mind of the LORD; see also LXX.
+   - Latin: Quis Jovae mentem aptavit? aut quis homo suum ei consilium ostendit?
+   - 1738: Quis Iouæ mentem aptauit? aut quis homo suum ei consilium ostendit?
+   - WLC: מִֽי־תִכֵּ֥ן אֶת־ר֖וּחַ יְהוָ֑ה וְאִ֥ישׁ עֲצָת֖וֹ יוֹדִיעֶֽנּוּ׃
+   - Vulgate: Quis adjuvit spiritum Domini? aut quis consiliarius ejus fuit, et ostendit illi?
+   - LXX: Τίς ἔγνω νοῦν Κυρίου; καὶ τίς αὐτοῦ σύμβουλος ἐγένετο, ὃς συμβιβᾷ αὐτόν;
+   - BSB: Who has directed the Spirit of the LORD, or informed Him as His counselor?
+   - KJV: Who hath directed the Spirit of the LORD, or being his counsellor hath taught him?
+- **42:4** BSB: Or In His teaching the coastlands will put their hope; LXX In His name the nations will put their hope; cited in Matthew 12:18–21
+   - Latin: non languescet, neque fatiscet, quin jus in terris statuat, ab ejusque lege pendeant insulae.
+   - 1738: non languescet, neque fatiscet, quin ius in terris statuat, ab eiusque lege pendeant insulæ.
+   - WLC: לֹ֤א יִכְהֶה֙ וְלֹ֣א יָר֔וּץ עַד־יָשִׂ֥ים בָּאָ֖רֶץ מִשְׁפָּ֑ט וּלְתוֹרָת֖וֹ אִיִּ֥ים יְיַחֵֽילוּ׃ פ
+   - Vulgate: Non erit tristis, neque turbulentus, donec ponat in terra judicium; et legem ejus insulæ exspectabunt.
+   - LXX: Ἀναλάμψει, καὶ οὐ θραυσθήσεται, ἕως ἂν θῇ ἐπὶ τῆς γῆς κρίσιν, καὶ ἐπὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν.
+   - BSB: He will not grow weak or discouraged before He has established justice on the earth. In His law the islands will put their hope.”
+   - KJV: He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his law.
+- **45:23** BSB: Literally every tongue will swear; LXX every tongue will swear by God; cited in Romans 14:11
+   - Latin: Per me juro, hoc ore justum verbum proferens, non revocandum: mihi et omne genu flectetur, et omnis lingua jurabit,
+   - 1738: Per me iuro, hoc ore iustum verbum proferens, non reuocandum: mihi et omne genu flectetur, et omnis lingua iurabit,
+   - WLC: בִּ֣י נִשְׁבַּ֔עְתִּי יָצָ֨א מִפִּ֧י צְדָקָ֛ה דָּבָ֖ר וְלֹ֣א יָשׁ֑וּב כִּי־לִי֙ תִּכְרַ֣ע כָּל־בֶּ֔רֶךְ תִּשָּׁבַ֖ע כָּל־לָשֽׁוֹן׃
+   - Vulgate: In memetipso juravi; egredietur de ore meo justitiæ verbum, et non revertetur: quia mihi curvabitur omne genu, et jurabit omnis lingua.
+   - LXX: Κατʼ ἐμαυτοῦ ὀμνύω, εἰ μὴ ἐξελεύσεται ἐκ τοῦ στόματός μου δικαιοσύνη, οἱ λόγοι μου οὐκ ἀποστραφήσονται· Ὅτι ἐμοὶ κάμψει πᾶν γόνυ, καὶ ὀμεῖται πᾶσα γλῶσσα τὸν Θεὸν,
+   - BSB: By Myself I have sworn; truth has gone out from My mouth, a word that will not be revoked: Every knee will bow before Me, every tongue will swear allegiance.
+   - KJV: I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That unto me every knee shall bow, every tongue shall swear.
+- **49:8** BSB: LXX In the time of favor I heard You, and in the day of salvation I helped You; cited in 2 Corinthians 6:2
+   - Latin: Sic dicit Jova: te accepto tempore exaudiam, tibique salutari die subveniam, et te tutabor, et ad faciendum cum hominibus foedus adhibebo, ut terrarum orbem suscites, ut vastatas possessiones occupes,
+   - 1738: Sic dicit Ioua: te accepto tempore exaudiam, tibique salutari die subueniam, et te tutabor, et ad faciendum cum hominibus fœdus adhibebo, vt terrarum orbem suscites, vt vastatas possessiones occupes,
+   - WLC: כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה בְּעֵ֤ת רָצוֹן֙ עֲנִיתִ֔יךָ וּבְי֥וֹם יְשׁוּעָ֖ה עֲזַרְתִּ֑יךָ וְאֶצָּרְךָ֗ וְאֶתֶּנְךָ֙ לִבְרִ֣ית עָ֔ם לְהָקִ֣ים אֶ֔רֶץ לְהַנְחִ֖יל נְחָל֥וֹת שֹׁמֵמֽוֹת׃
+   - Vulgate: [Hæc dicit Dominus: In tempore placito exaudivi te, et in die salutis auxiliatus sum tui: et servavi te, et dedi te in fœdus populi, ut suscitares terram, et possideres hæreditates dissipatas;
+   - LXX: Οὕτως λέγει Κύριος, καιρῷ δεκτῷ ἐπήκουσά σου, καὶ ἐν ἡμέρᾳ σωτηρίας ἐβοήθησά σοι, καὶ ἔπλασά σε, καὶ ἔδωκά σε εἰς διαθήκην ἐθνῶν τοῦ καταστῆσαι τὴν γῆν, καὶ κληρονομῆσαι κληρονομίας ἐρήμους,
+   - BSB: This is what the LORD says: “In the time of favor I will answer You, and in the day of salvation I will help You; I will keep You and appoint You to be a covenant for the people, to restore the land, to apportion its desolate inheritances,
+   - KJV: Thus saith the LORD, In an acceptable time have I heard thee, and in a day of salvation have I helped thee: and I will preserve thee, and give thee for a covenant of the people, to establish the earth, to cause to inherit the desolate heritages;
+- **52:15** BSB: LXX For those who were not told will see, and those who have not heard will understand. Cited in Romans 15:21
+   - Latin: tam gentes multas adsperget, obmutescentibus super eo regibus, quippe qui sibi indicta cernent, et inaudita contemplabuntur.
+   - 1738: tam gentes multas adsperget, obmutescentibus super eo regibus, quippe qui sibi indicta cernent, et inaudita contemplabuntur.
+   - WLC: כֵּ֤ן יַזֶּה֙ גּוֹיִ֣ם רַבִּ֔ים עָלָ֛יו יִקְפְּצ֥וּ מְלָכִ֖ים פִּיהֶ֑ם כִּ֠י אֲשֶׁ֨ר לֹֽא־סֻפַּ֤ר לָהֶם֙ רָא֔וּ וַאֲשֶׁ֥ר לֹֽא־שָׁמְע֖וּ הִתְבּוֹנָֽנוּ׃
+   - Vulgate: Iste asperget gentes multas; super ipsum continebunt reges os suum: quia quibus non est narratum de eo viderunt, et qui non audierunt contemplati sunt.]
+   - LXX: Οὕτω θαυμάσονται ἔθνη πολλὰ ἐπʼ αὐτῷ, καὶ συνέξουσι βασιλεῖς τὸ στόμα αὐτῶν· ὅτι οἷς οὐκ ἀνηγγέλη περὶ αὐτοῦ, ὄψονται, καὶ οἳ οὐκ ἀκηκόασι, συνήσουσι.
+   - BSB: so He will sprinkle many nations. Kings will shut their mouths because of Him. For they will see what they have not been told, and they will understand what they have not heard.
+   - KJV: So shall he sprinkle many nations; the kings shall shut their mouths at him: for that which had not been told them shall they see; and that which they had not heard shall they consider.
+- **53:4** BSB: LXX This One bears our sins and is pained for us; cited in Matthew 8:17 and 1 Peter 2:24
+   - Latin: Sane morbos nostros ac dolores ipse tulit ac toleravit, et nos eum existimavimus vulneratum, caesum divinitus, et oppressum.
+   - 1738: Sane morbos nostros ac dolores ipse tulit ac tolerauit, et nos eum existimauimus vulneratum, cæsum diuinitus, et oppressum.
+   - WLC: אָכֵ֤ן חֳלָיֵ֙נוּ֙ ה֣וּא נָשָׂ֔א וּמַכְאֹבֵ֖ינוּ סְבָלָ֑ם וַאֲנַ֣חְנוּ חֲשַׁבְנֻ֔הוּ נָג֛וּעַ מֻכֵּ֥ה אֱלֹהִ֖ים וּמְעֻנֶּֽה׃
+   - Vulgate: Vere languores nostros ipse tulit, et dolores nostros ipse portavit; et nos putavimus eum quasi leprosum, et percussum a Deo, et humiliatum.
+   - LXX: Οὗτος τὰς ἁμαρτίας ἡμῶν φέρει, καὶ περὶ ἡμῶν ὀδυνᾶται, καὶ ἡμεῖς ἐλογισάμεθα αὐτὸν εἶναι ἐν πόνῳ, καὶ ἐν πληγῇ, καὶ ἐν κακώσει.
+   - BSB: Surely He took on our infirmities and carried our sorrows; yet we considered Him stricken by God, struck down and afflicted.
+   - KJV: ¶ Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted.
+- **53:8** BSB: LXX In humiliation He was deprived of justice. Who can recount His descendants? For His life was removed from the earth; cited in Acts 8:32–33.
+   - Latin: Ex vinculis et judicio ductus est, atque ejus genus quis eloquatur? quum sit ex vivorum terra excisus, accepto ob mei populi peccatum vulnere,
+   - 1738: Ex vinculis et iudicio ductus est, atque eius genus quis eloquatur? quum sit ex viuorum terra excisus, accepto ob mei populi peccatum vulnere,
+   - WLC: מֵעֹ֤צֶר וּמִמִּשְׁפָּט֙ לֻקָּ֔ח וְאֶת־דּוֹר֖וֹ מִ֣י יְשׂוֹחֵ֑חַ כִּ֤י נִגְזַר֙ מֵאֶ֣רֶץ חַיִּ֔ים מִפֶּ֥שַׁע עַמִּ֖י נֶ֥גַע לָֽמוֹ׃
+   - Vulgate: De angustia, et de judicio sublatus est. Generationem ejus quis enarrabit? quia abscissus est de terra viventium: propter scelus populi mei percussi eum.
+   - LXX: Ἐν τῇ ταπεινώσει ἡ κρίσις αὐτοῦ ᾔρθη, τὴν γενεὰν αὐτοῦ τίς διηγήσεται; ὅτι αἴρεται ἀπὸ τῆς γῆς ἡ ζωὴ αὐτοῦ, ἀπὸ τῶν ἀνομιῶν τοῦ λαοῦ μου ἤχθη εἰς θάνατον.
+   - BSB: By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people.
+   - KJV: He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken.
+- **59:7** BSB: LXX misery
+   - Latin: Eorum pedes ad malum currunt, festinantque ad insontem effundendum sanguinem. Cogitationes eorum, cogitationes sunt nequitiae: exitium et calamitas est in eorum semitis.
+   - 1738: Eorum pedes ad malum currunt, festinantque ad insontem effundendum sanguinem. Cogitationes eorum, cogitationes sunt nequitiæ: exitium et calamitas est in eorum semitis.
+   - WLC: רַגְלֵיהֶם֙ לָרַ֣ע יָרֻ֔צוּ וִֽימַהֲר֔וּ לִשְׁפֹּ֖ךְ דָּ֣ם נָקִ֑י מַחְשְׁבֽוֹתֵיהֶם֙ מַחְשְׁב֣וֹת אָ֔וֶן שֹׁ֥ד וָשֶׁ֖בֶר בִּמְסִלּוֹתָֽם׃
+   - Vulgate: Pedes eorum ad malum currunt, et festinant ut effundant sanguinem innocentem; cogitationes eorum cogitationes inutiles: vastitas et contritio in viis eorum.
+   - LXX: Οἱ δὲ πόδες αὐτῶν ἐπὶ πονηρίαν τρέχουσι, ταχινοὶ ἐκχέαι αἷμα, καὶ οἱ διαλογισμοὶ αὐτὼν, διαλογισμοὶ ἀπὸ φόνων· σύντριμμα καὶ ταλαιπωρία ἐν ταῖς ὁδοῖς αὐτῶν,
+   - BSB: Their feet run to evil; they are swift to shed innocent blood. Their thoughts are sinful thoughts; ruin and destruction lie in their wake.
+   - KJV: Their feet run to evil, and they make haste to shed innocent blood: their thoughts are thoughts of iniquity; wasting and destruction are in their paths.
+- **59:20** BSB: LXX to remove godlessness from Jacob; cited in Romans 11:26
+   - Latin: Veniet autem Sioni vindex, et eis Jacobeorum, qui se a peccato retraxerint, inquit Jova.
+   - 1738: Veniet autem Sioni vindex, et eis Iacobeorum, qui se a peccato retraxerint, inquit Ioua.
+   - WLC: וּבָ֤א לְצִיּוֹן֙ גּוֹאֵ֔ל וּלְשָׁבֵ֥י פֶ֖שַׁע בְּיַֽעֲקֹ֑ב נְאֻ֖ם יְהוָֽה׃
+   - Vulgate: et venerit Sion redemptor, et eis qui redeunt ab iniquitate in Jacob, dicit Dominus.
+   - LXX: Καὶ ἥξει ἕνεκεν Σιὼν ὁ ῥυόμενος, καὶ ἀποστρέψει ἀσεβείας ἀπὸ Ἰακώβ.
+   - BSB: “The Redeemer will come to Zion, to those in Jacob who turn from transgression,” declares the LORD.
+   - KJV: ¶ And the Redeemer shall come to Zion, and unto them that turn from transgression in Jacob, saith the LORD.
+- **65:2** BSB: LXX to a disobedient and obstinate people; cited in Romans 10:21
+   - Latin: pando meas manus totos dies, ad degenerem populum, qui, via gradientes non bona, suas sequuntur cogitationes;
+   - 1738: pando meas manus totos dies, ad degenerem populum, qui, via gradientes non bona, suas sequuntur cogitationes;
+   - WLC: פֵּרַ֧שְׂתִּי יָדַ֛י כָּל־הַיּ֖וֹם אֶל־עַ֣ם סוֹרֵ֑ר הַהֹלְכִים֙ הַדֶּ֣רֶךְ לֹא־ט֔וֹב אַחַ֖ר מַחְשְׁבֹתֵיהֶֽם׃
+   - Vulgate: Expandi manus meas tota die ad populum incredulum, qui graditur in via non bona post cogitationes suas.
+   - LXX: Ἐξεπέτασα τὰς χεῖράς μου ὅλην τὴν ἡμέραν πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα, τοῖς πορευομένοις ὁδῷ οὐ καλῇ, ἀλλʼ ὀπίσω τῶν ἁμαρτιῶν αὐτῶν.
+   - BSB: All day long I have held out My hands to an obstinate people who walk in the wrong path, who follow their own imaginations,
+   - KJV: I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts;
+- **65:17** BSB: LXX a new heaven and a new earth; see also Isaiah 66:22 and Revelation 21:1.
+   - Latin: Nam ego caelum novum, terramque novam creaturus sum, ita ut superiora non recolantur, neque veniant in mentem.
+   - 1738: Nam ego cælum nouum, terramque nouam creaturus sum, ita vt superiora non recolantur, neque veniant in mentem.
+   - WLC: כִּֽי־הִנְנִ֥י בוֹרֵ֛א שָׁמַ֥יִם חֲדָשִׁ֖ים וָאָ֣רֶץ חֲדָשָׁ֑ה וְלֹ֤א תִזָּכַ֙רְנָה֙ הָרִ֣אשֹׁנ֔וֹת וְלֹ֥א תַעֲלֶ֖ינָה עַל־לֵֽב׃
+   - Vulgate: Ecce enim ego creo cælos novos, et terram novam; et non erunt in memoria priora, et non ascendent super cor.
+   - LXX: Ἔσται γὰρ ὁ οὐρανὸς καινὸς, καὶ ἡ γῆ καινὴ, καὶ οὐ μὴ μνησθῶσι τῶν προτέρων, οὐδʼ οὐ μὴ ἐπέλθῃ αὐτῶν ἐπὶ τὴν καρδίαν,
+   - BSB: For behold, I will create new heavens and a new earth. The former things will not be remembered, nor will they come to mind.
+   - KJV: ¶ For, behold, I create new heavens and a new earth: and the former shall not be remembered, nor come into mind.
+- **66:22** BSB: LXX the new heaven and the new earth; see also Isaiah 65:17 and Revelation 21:1.
+   - Latin: Ut enim caelum novum, terraque nova, quae ego facturus sum, durabunt coram me, inquit Jova, sic durabit vestrum semen atque nomen.
+   - 1738: Vt enim cælum nouum, terraque noua, quæ ego facturus sum, durabunt coram me, inquit Ioua, sic durabit vestrum semen atque nomen.
+   - WLC: כִּ֣י כַאֲשֶׁ֣ר הַשָּׁמַ֣יִם הַ֠חֳדָשִׁים וְהָאָ֨רֶץ הַחֲדָשָׁ֜ה אֲשֶׁ֨ר אֲנִ֥י עֹשֶׂ֛ה עֹמְדִ֥ים לְפָנַ֖י נְאֻם־יְהוָ֑ה כֵּ֛ן יַעֲמֹ֥ד זַרְעֲכֶ֖ם וְשִׁמְכֶֽם׃
+   - Vulgate: Quia sicut cæli novi et terra nova, quæ ego facio stare coram me, dicit Dominus, sic stabit semen vestrum et nomen vestrum.
+   - LXX: Ὃν τρόπον γὰρ ὁ οὐρανὸς καινὸς καὶ ἡ γῆ καινὴ, ἃ ἐγὼ ποιῶ, μένει ἐνώπιον ἐμοῦ, λέγει Κύριος, οὕτω στήσεται τὸ σπέρμα ὑμῶν, καὶ τὸ ὄνομα ὑμῶν.
+   - BSB: “For just as the new heavens and the new earth, which I will make, will endure before Me,” declares the LORD, “so your descendants and your name will endure.
+   - KJV: For as the new heavens and the new earth, which I will make, shall remain before me, saith the LORD, so shall your seed and your name remain.
+
+## Numbers (13 verses)
+
+Values of the numerals (one and first left out); a word may stand for a number on one side only (*bīnī*, a week, a tithe), so most are nothing.
+
+- **3:3** Hebrew 50; Latin none
+   - Latin: semicenturiones, et auctoritate praeditos, et consiliarios, et artibus eruditos, et dicendi peritos,
+   - 1738: semicenturiones, et auctoritate præditos, et consiliarios, et artibus eruditos, et dicendi peritos,
+   - WLC: שַׂר־חֲמִשִּׁ֖ים וּנְשׂ֣וּא פָנִ֑ים וְיוֹעֵ֛ץ וַחֲכַ֥ם חֲרָשִׁ֖ים וּנְב֥וֹן לָֽחַשׁ׃
+   - Vulgate: principem super quinquaginta, et honorabilem vultu et consiliarium, et sapientem de architectis, et prudentem eloquii mystici.
+   - LXX: καὶ πεντηκόνταρχον, καὶ θαυμαστὸν σύμβουλον, καὶ σοφὸν ἀρχιτέκτονα, καὶ συνετὸν ἀκροατήν.
+   - BSB: the commander of fifty and the dignitary, the counselor, the cunning magician, and the clever enchanter.
+   - KJV: The captain of fifty, and the honourable man, and the counsellor, and the cunning artificer, and the eloquent orator.
+- **6:2** Hebrew 2, 6; Latin 2, 3, 6
+   - Latin: adstantibus superne seraphis, senas alas habentibus, quarum binis facies suas, alteris pedes tegebant, tertiis volabant,
+   - 1738: adstantibus superne seraphis, senas alas habentibus, quarum binis facies suas, alteris pedes tegebant, tertiis volabant,
+   - WLC: שְׂרָפִ֨ים עֹמְדִ֤ים ׀ מִמַּ֙עַל֙ ל֔וֹ שֵׁ֧שׁ כְּנָפַ֛יִם שֵׁ֥שׁ כְּנָפַ֖יִם לְאֶחָ֑ד בִּשְׁתַּ֣יִם ׀ יְכַסֶּ֣ה פָנָ֗יו וּבִשְׁתַּ֛יִם יְכַסֶּ֥ה רַגְלָ֖יו וּבִשְׁתַּ֥יִם יְעוֹפֵֽף׃
+   - Vulgate: Seraphim stabant super illud: sex alæ uni, et sex alæ alteri; duabus velabant faciem ejus, et duabus velabant pedes ejus, et duabus volabant.
+   - LXX: Καὶ σεραφὶμ εἱστήκεισαν κύκλῳ αὐτοῦ, ἓξ πτέρυγες τῷ ἑνὶ, καὶ ἓξ πτέρυγες τῷ ἑνί· καὶ ταῖς μὲν δυσὶ, κατεκάλυπτον τὸ πρόσωπον· ταῖς δὲ δυσὶ κατεκάλυπτον τοὺς πόδας· καὶ ταῖς δυσὶν ἐπέταντο.
+   - BSB: Above Him stood seraphim, each having six wings: With two wings they covered their faces, with two they covered their feet, and with two they were flying.
+   - KJV: Above it stood the seraphims: each one had six wings; with twain he covered his face, and with twain he covered his feet, and with twain he did fly.
+- **6:13** Hebrew 10; Latin none
+   - Latin: Quumque fuerit adhuc in ea denarius numerus, iterum depopulabitur, ut quercus aut robur, quae, depositis foliis habent statum: sic istius terrae status erit semen sanctum.
+   - 1738: Quumque fuerit adhuc in ea denarius numerus, iterum depopulabitur, vt quercus aut robur, quæ, depositis foliis habent statum: sic istius terræ status erit semen sanctum.
+   - WLC: וְע֥וֹד בָּהּ֙ עֲשִׂ֣רִיָּ֔ה וְשָׁ֖בָה וְהָיְתָ֣ה לְבָעֵ֑ר כָּאֵלָ֣ה וְכָאַלּ֗וֹן אֲשֶׁ֤ר בְּשַׁלֶּ֙כֶת֙ מַצֶּ֣בֶת בָּ֔ם זֶ֥רַע קֹ֖דֶשׁ מַצַּבְתָּֽהּ׃ פ
+   - Vulgate: Et adhuc in ea decimatio, et convertetur, et erit in ostensionem sicut terebinthus, et sicut quercus quæ expandit ramos suos; semen sanctum erit id quod steterit in ea.]
+   - LXX: καὶ ἔτι ἐπʼ αὐτῆς ἐστι τὸ ἐπιδέκατον, καὶ πάλιν ἔσται εἰς προνομὴν ὡς τερέβινθος, καὶ ὡς βάλανος ὅταν ἐκπέσῃ ἐκ τῆς θήκης αὐτῆς.
+   - BSB: And though a tenth remains in the land, it will be burned again. As the terebinth and oak leave stumps when felled, so the holy seed will be a stump in the land.”
+   - KJV: ¶ But yet in it shall be a tenth, and it shall return, and shall be eaten: as a teil tree, and as an oak, whose substance is in them, when they cast their leaves: so the holy seed shall be the substance thereof.
+- **7:8** Hebrew 5, 60; Latin none
+   - Latin: nam et Syriae caput est Damascus, et Damasci caput est Rasin, et, exactis annis sexagintaquinque, desinet Ephraimitarum esse populus,
+   - 1738: nam et Syriæ caput est Damascus, et Damasci caput est Rasin, et, exactis annis sexagintaquinque, desinet Ephraimitarum esse populus,
+   - WLC: כִּ֣י רֹ֤אשׁ אֲרָם֙ דַּמֶּ֔שֶׂק וְרֹ֥אשׁ דַּמֶּ֖שֶׂק רְצִ֑ין וּבְע֗וֹד שִׁשִּׁ֤ים וְחָמֵשׁ֙ שָׁנָ֔ה יֵחַ֥ת אֶפְרַ֖יִם מֵעָֽם׃
+   - Vulgate: sed caput Syriæ Damascus, et caput Damasci Rasin; et adhuc sexaginta et quinque anni, et desinet Ephraim esse populus;
+   - LXX: ἀλλʼ ἡ κεφαλὴ Ἀρὰμ, Δαμασκὸς, καὶ ἡ κεφαλὴ Δαμασκοῦ, Ῥασίμ· ἀλλʼ ἔτι ἐξήκοντα καὶ πέντε ἐτῶν ἐκλείψει ἡ βασιλεία Ἐφραίμ ἀπὸ λαοῦ,
+   - BSB: For the head of Aram is Damascus, and the head of Damascus is Rezin. Within sixty-five years Ephraim will be shattered as a people.
+   - KJV: For the head of Syria is Damascus, and the head of Damascus is Rezin; and within threescore and five years shall Ephraim be broken, that it be not a people.
+- **11:12** Hebrew 4; Latin none
+   - Latin: Elatoque gentibus vexillo, colliget dissipatos Israelitas, disjectosque congregabit Judaeos ex quatuor terrarum regionibus.
+   - 1738: Elatoque gentibus vexillo, colliget dissipatos Israelitas, disiectosque congregabit Iudæos ex quatuor terrarum regionibus.
+   - WLC: וְנָשָׂ֥א נֵס֙ לַגּוֹיִ֔ם וְאָסַ֖ף נִדְחֵ֣י יִשְׂרָאֵ֑ל וּנְפֻצ֤וֹת יְהוּדָה֙ יְקַבֵּ֔ץ מֵאַרְבַּ֖ע כַּנְפ֥וֹת הָאָֽרֶץ׃
+   - Vulgate: Et levabit signum in nationes, et congregabit profugos Israël, et dispersos Juda colliget a quatuor plagis terræ.
+   - LXX: Καὶ ἀρεῖ σημεῖον εἰς τὰ ἔθνη, καὶ συνάξει τοὺς ἀπολομένους Ἰσραήλ, καὶ τοὺς διεσπαρμένους Ἰούδα συνάξει ἐκ τῶν τεσσάρων πτερύγων τῆς γῆς.
+   - BSB: He will raise a banner for the nations and gather the exiles of Israel; He will collect the scattered of Judah from the four corners of the earth.
+   - KJV: And he shall set up an ensign for the nations, and shall assemble the outcasts of Israel, and gather together the dispersed of Judah from the four corners of the earth.
+- **15:5** Hebrew 3; Latin none
+   - Latin: Mens mihi super Moabitide quiritatur, cujus profugi ad Sigorim, vitulam triennem, perveniunt: nempe per Luhithae clivum plorando adscenditur, nempe per Horonaimae viam calamitosus excitatur clamor:
+   - 1738: Mens mihi super Moabitide quiritatur, cuius profugi ad Sigorim, vitulam triennem, perueniunt: nempe per Luhithæ cliuum plorando adscenditur, nempe per Horonaimæ viam calamitosus excitatur clamor:
+   - WLC: לִבִּי֙ לְמוֹאָ֣ב יִזְעָ֔ק בְּרִיחֶ֕הָ עַד־צֹ֖עַר עֶגְלַ֣ת שְׁלִשִׁיָּ֑ה כִּ֣י ׀ מַעֲלֵ֣ה הַלּוּחִ֗ית בִּבְכִי֙ יַֽעֲלֶה־בּ֔וֹ כִּ֚י דֶּ֣רֶךְ חוֹרֹנַ֔יִם זַעֲקַת־שֶׁ֖בֶר יְעֹעֵֽרוּ׃
+   - Vulgate: Cor meum ad Moab clamabit; vectes ejus usque ad Segor, vitulam conternantem; per ascensum enim Luith flens ascendet, et in via Oronaim clamorem contritionis levabunt.
+   - LXX: Ἡ καρδία τῆς Μωαβείτιδος βοᾷ ἐν αὐτῇ ἕως Σηγώρ· δάμαλις γάρ ἐστι τριετής· ἐπὶ δὲ τῆς ἀναβάσεως Λουεὶθ, πρὸς σὲ κλαίοντες ἀναβήσονται τῇ ὁδῷ Ἀρωνιείμ· βοᾷ, σύντριμμα καὶ σεισμός.
+   - BSB: My heart cries out over Moab; her fugitives flee as far as Zoar, as far as Eglath-shelishiyah. With weeping they ascend the slope of Luhith; they lament their destruction on the road to Horonaim.
+   - KJV: My heart shall cry out for Moab; his fugitives shall flee unto Zoar, an heifer of three years old: for by the mounting up of Luhith with weeping shall they go it up; for in the way of Horonaim they shall raise up a cry of destruction.
+- **17:6** Hebrew 2, 3, 4, 5; Latin 2
+   - Latin: Relinquetur in eis, quod racemetur, ut in olea stringenda duae tresve baccae in summa arbore, quatuor quinqueve in fructuariis restant flagellis, inquit Jova Deus Israelitarum.
+   - 1738: Relinquetur in eis, quod racemetur, vt in olea stringenda duæ tresue baccæ in summa arbore, quatuor quinqueue in fructuariis restant flagellis, inquit Ioua Deus Israelitarum.
+   - WLC: וְנִשְׁאַר־בּ֤וֹ עֽוֹלֵלֹת֙ כְּנֹ֣קֶף זַ֔יִת שְׁנַ֧יִם שְׁלֹשָׁ֛ה גַּרְגְּרִ֖ים בְּרֹ֣אשׁ אָמִ֑יר אַרְבָּעָ֣ה חֲמִשָּׁ֗ה בִּסְעִפֶ֙יהָ֙ פֹּֽרִיָּ֔ה נְאֻם־יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ ס
+   - Vulgate: Et relinquetur in eo sicut racemus et sicut excussio oleæ duarum vel trium olivarum in summitate rami, sive quatuor aut quinque in cacuminibus ejus fructus ejus, dicit Dominus Deus Israël.
+   - LXX: Καὶ καταλειφθῇ ἐν αὐτῇ καλάμη, ἢ ὡς ῥῶγες ἐλαίας δύο ἢ τρεῖς ἐπʼ ἄκρου μετεώρου, ἢ τέσσαρες ἢ πέντε ἀπὶ τῶν κλάδων αὐτῶν καταλειφθῇ· τὰδε λέγει Κύριος ὁ Θεὸς Ἰσραήλ.
+   - BSB: Yet gleanings will remain, like an olive tree that has been beaten— two or three berries atop the tree, four or five on its fruitful branches,” declares the LORD, the God of Israel.
+   - KJV: ¶ Yet gleaning grapes shall be left in it, as the shaking of an olive tree, two or three berries in the top of the uppermost bough, four or five in the outmost fruitful branches thereof, saith the LORD God of Israel.
+- **19:4** Hebrew none; Latin 2
+   - Latin: dedamque Aegyptios potestati duorum dominorum, ferusque rex eis imperabit, ait Dominns Jova armipotens.
+   - 1738: dedamque Aegyptios potestati duorum dominorum, ferusque rex eis imperabit, ait Dominns Ioua armipotens.
+   - WLC: וְסִכַּרְתִּי֙ אֶת־מִצְרַ֔יִם בְּיַ֖ד אֲדֹנִ֣ים קָשֶׁ֑ה וּמֶ֤לֶךְ עַז֙ יִמְשָׁל־בָּ֔ם נְאֻ֥ם הָאָד֖וֹן יְהוָ֥ה צְבָאֽוֹת׃
+   - Vulgate: Et tradam Ægyptum in manu dominorum crudelium, et rex fortis dominabitur eorum, ait Dominus Deus exercituum.
+   - LXX: Καὶ παραδώσω τὴν Αἴγυπτον εἰς χεῖρας ἀνθρώπων, κυρίων σκληρῶν, καὶ βασιλεῖς σκληροὶ κυριεύσουσιν αὐτῶν. τάδε λέγει Κύριος σαβαώθ.
+   - BSB: I will deliver the Egyptians into the hands of harsh masters, and a fierce king will rule over them,” declares the Lord GOD of Hosts.
+   - KJV: And the Egyptians will I give over into the hand of a cruel lord; and a fierce king shall rule over them, saith the Lord, the LORD of hosts.
+- **22:11** Hebrew none; Latin 2
+   - Latin: et conceptaculum facietis inter duos muros, ad aquam piscinae veteris; neque in ejus auctorem spectabitis, neque in eum, qui eam olim condidit, intuebimini.
+   - 1738: et conceptaculum facietis inter duos muros, ad aquam piscinæ veteris; neque in eius auctorem spectabitis, neque in eum, qui eam olim condidit, intuebimini.
+   - WLC: וּמִקְוָ֣ה ׀ עֲשִׂיתֶ֗ם בֵּ֚ין הַחֹ֣מֹתַ֔יִם לְמֵ֖י הַבְּרֵכָ֣ה הַיְשָׁנָ֑ה וְלֹ֤א הִבַּטְתֶּם֙ אֶל־עֹשֶׂ֔יהָ וְיֹצְרָ֥הּ מֵֽרָח֖וֹק לֹ֥א רְאִיתֶֽם׃
+   - Vulgate: Et lacum fecistis inter duos muros ad aquam piscinæ veteris; et non suspexistis ad eum qui fecerat eam, et operatorem ejus de longe non vidistis.
+   - LXX: Καὶ ἐποιήσατε ἑαυτοῖς ὕδωρ ἀναμέσον τῶν δύο τειχῶν ἐσώτερον τῆς κολυμβήθρας τῆς ἀρχαίας, καὶ οὐκ ἐνεβλέψατε εἰς τὸν ἀπʼ ἀρχῆς ποιήσαντα αὐτὴν, καὶ τὸν κτίσαντα αὐτὴν οὐκ εἴδετε.
+   - BSB: You built a reservoir between the walls for the waters of the ancient pool, but you did not look to the One who made it, or consider Him who planned it long ago.
+   - KJV: Ye made also a ditch between the two walls for the water of the old pool: but ye have not looked unto the maker thereof, neither had respect unto him that fashioned it long ago.
+- **30:17** Hebrew 5, 1000; Latin none
+   - Latin: ac milleni ad singulorum increpationem, ad quinorum increpationem fugietis, eousque ut restetis quasi navis malus in montis vertice, aut in colle pertica.
+   - 1738: ac milleni ad singulorum increpationem, ad quinorum increpationem fugietis, eousque vt restetis quasi nauis malus in montis vertice, aut in colle pertica.
+   - WLC: אֶ֣לֶף אֶחָ֗ד מִפְּנֵי֙ גַּעֲרַ֣ת אֶחָ֔ד מִפְּנֵ֛י גַּעֲרַ֥ת חֲמִשָּׁ֖ה תָּנֻ֑סוּ עַ֣ד אִם־נוֹתַרְתֶּ֗ם כַּתֹּ֙רֶן֙ עַל־רֹ֣אשׁ הָהָ֔ר וְכַנֵּ֖ס עַל־הַגִּבְעָֽה׃
+   - Vulgate: Mille homines a facie terroris unius; et a facie terroris quinque fugietis, donec relinquamini quasi malus navis in vertice montis, et quasi signum super collem.
+   - LXX: Χίλιοι διὰ φωνὴν ἑνὸς φεύξονται, καὶ διὰ φωνὴν πέντε φεύξονται πολλοί, ἕως ἂν καταλειφθῆτε ὡς ἱστὸς ἐπʼ ὄρους, καὶ ὡς σημαῖαν φέρων ἐπὶ βουνοῦ.
+   - BSB: A thousand will flee at the threat of one; at the threat of five you will all flee, until you are left alone like a pole on a mountaintop, like a banner on a hill.
+   - KJV: One thousand shall flee at the rebuke of one; at the rebuke of five shall ye flee: till ye be left as a beacon upon the top of a mountain, and as an ensign on an hill.
+- **36:8** Hebrew 1000; Latin 2, 1000
+   - Latin: Age jam, vis tu cum domino meo rege Assyriae sponsionem facere, si tibi duo equorum millia tradidero, ni tu non possis totidem equites ad eos suppeditare?
+   - 1738: Age iam, vis tu cum domino meo rege Assyriæ sponsionem facere, si tibi duo equorum millia tradidero, ni tu non possis totidem equites ad eos suppeditare?
+   - WLC: וְעַתָּה֙ הִתְעָ֣רֶב נָ֔א אֶת־אֲדֹנִ֖י הַמֶּ֣לֶךְ אַשּׁ֑וּר וְאֶתְּנָ֤ה לְךָ֙ אַלְפַּ֣יִם סוּסִ֔ים אִם־תּוּכַ֕ל לָ֥תֶת לְךָ֖ רֹכְבִ֥ים עֲלֵיהֶֽם׃
+   - Vulgate: Et nunc trade te domino meo, regi Assyriorum, et dabo tibi duo millia equorum, nec poteris ex te præbere ascensores eorum:
+   - LXX: νῦν μίχθητε τῷ κυρίῳ μου τῷ βασιλεῖ Ἀσσυρίων, καὶ δώσω ὑμῖν δισχιλίαν ἵππον, εἰ δυνήσεσθε δοῦναι ἀναβάτας ἐπʼ αὐτούς.
+   - BSB: Now, therefore, make a bargain with my master, the king of Assyria. I will give you two thousand horses—if you can put riders on them!
+   - KJV: Now therefore give pledges, I pray thee, to my master the king of Assyria, and I will give thee two thousand horses, if thou be able on thy part to set riders upon them.
+- **40:2** Hebrew none; Latin 2
+   - Latin: Adloquimini blande Hierosolymam, clamantes ei, ejus impletum esse spatium, ejus remissam esse culpam, quippe quae ex Jovae manu duplum acceperit, ob sua tot peccata.
+   - 1738: Adloquimini blande Hierosolymam, clamantes ei, eius impletum esse spatium, eius remissam esse culpam, quippe quæ ex Iouæ manu duplum acceperit, ob sua tot peccata.
+   - WLC: דַּבְּר֞וּ עַל־לֵ֤ב יְרֽוּשָׁלִַ֙ם֙ וְקִרְא֣וּ אֵלֶ֔יהָ כִּ֤י מָֽלְאָה֙ צְבָאָ֔הּ כִּ֥י נִרְצָ֖ה עֲוֺנָ֑הּ כִּ֤י לָקְחָה֙ מִיַּ֣ד יְהוָ֔ה כִּפְלַ֖יִם בְּכָל־חַטֹּאתֶֽיהָ׃ ס
+   - Vulgate: Loquimini ad cor Jerusalem, et advocate eam, quoniam completa est malitia ejus, dimissa est iniquitas illius: suscepit de manu Domini duplicia pro omnibus peccatis suis.
+   - LXX: Ἱερεῖς λαλήσατε εἰς τὴν καρδίαν Ἱερουσαλὴμ, παρακαλέσατε αὐτὴν, ὅτι ἐπλήσθη ἡ ταπείνωσις αὐτῆς, λέλυται αὐτῆς ἡ ἁμαρτία, ὅτι ἐδέξατο ἐκ χειρὸς Κυρίου διπλᾶ τὰ ἁμαρτήματα αὐτῆς.
+   - BSB: “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the LORD double for all her sins.”
+   - KJV: Speak ye comfortably to Jerusalem, and cry unto her, that her warfare is accomplished, that her iniquity is pardoned: for she hath received of the LORD’s hand double for all her sins.
+- **61:7** Hebrew none; Latin 2
+   - Latin: Pro duplici isto pudore atque infamia ovabunt vicissim, itaque in sua terra duplum possidebunt, laetitiam habentes aeternam.
+   - 1738: Pro duplici isto pudore atque infamia ouabunt vicissim, itaque in sua terra duplum possidebunt, lætitiam habentes æternam.
+   - WLC: תַּ֤חַת בָּשְׁתְּכֶם֙ מִשְׁנֶ֔ה וּכְלִמָּ֖ה יָרֹ֣נּוּ חֶלְקָ֑ם לָכֵ֤ן בְּאַרְצָם֙ מִשְׁנֶ֣ה יִירָ֔שׁוּ שִׂמְחַ֥ת עוֹלָ֖ם תִּֽהְיֶ֥ה לָהֶֽם׃
+   - Vulgate: Pro confusione vestra duplici et rubore, laudabunt partem suam; propter hoc in terra sua duplicia possidebunt, lætitia sempiterna erit eis.
+   - LXX: Οὕτως ἐκ δευτέρας κληρονομήσουσι τὴν γῆν, καὶ εὐφροσύνη αἰώνιος ὑπὲρ κεφαλῆς αὐτῶν.
+   - BSB: Instead of shame, My people will have a double portion, and instead of humiliation, they will rejoice in their share; and so they will inherit a double portion in their land, and everlasting joy will be theirs.
+   - KJV: ¶ For your shame ye shall have double; and for confusion they shall rejoice in their portion: therefore in their land they shall possess the double: everlasting joy shall be unto them.

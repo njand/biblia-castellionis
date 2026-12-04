@@ -84,6 +84,8 @@ class Finish(unittest.TestCase):
         self.assertEqual(macronize.finish("aeris", {0}), "āeris")
         self.assertEqual(macronize.finish("Israelitae", {3, 4, 6}), "Isrāēlītæ")
         self.assertEqual(macronize.finish("poena", set()), "pœna")
+        self.assertEqual([macronize.ligatures(w) for w in ("coeuntibus", "Coeunt", "coercuit", "coepit", "coetus")],
+                         ["coeuntibus", "Coeunt", "coercuit", "cœpit", "cœtus"])   # co-eō in hiatus
 
     def test_jv(self):
         self.assertEqual([macronize.jv(w) for w in ("eius", "iam", "Iudas", "iis", "dies", "filius", "novus", "quae")],
