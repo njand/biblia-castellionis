@@ -59,6 +59,7 @@ spaced, but its Æ is one sort (the A and E touch); 1738's AE are two letters.
 
 ## Found on the way
 
+- **Isaiah's leaf 819 prints a part title above the book's**: an ornament, *VATES.* ("The Prophets", large spaced capitals), a rule, then *ESAIAS.* Set as `\mt2 VATES.` and `\mt1 ESAIAS.` in `text/orig/ISA.usfm` (Nathan, 2026-12-04, `isa1-66-transcription.md` point 3), so the book's own name stays the main title.
 - **1738's title of 1 Chronicles is longer than recorded**: *PARALIPOMENON, QVI HEBRAEIS ANNALES DICVNTVR, LIBER PRIMVS.*
   ("which among the Hebrews are called the Annals"; leaf 461; `1chr1-29-transcription.md` gave it as *PARALIPOMENON … LIBER
   PRIMVS*). It is Castellio's: 1554 (canvas 221) and 1573 (canvas 266) have it by their OCR. Added to `docs/editions.md`.
