@@ -2,14 +2,43 @@
 
 ## Now
 
-- **Isaiah, phase 1 begun** (2026-12-03, your "Start transcribing the next book. Pace yourself"): the next of the 66
+- **Isaiah's printed text approved for now** (2026-12-04, your "Yes, as recommended", to
+  `data/review/isa1-66-transcription.md`): `text/orig/ISA.usfm`, titled `\mt2 VATES.` / `\mt1 ESAIAS.` as leaf 819
+  prints them (`orig-titles.md`); 51:17 *Expergi cere* as printed; footnotes 828 *l)* and 858 *d)* left open for
+  another copy of 1738. Paragraphs in `data/decisions/Isa.orig.tsv` (six lines beside drop capitals taken away; 1:2,
+  2:2, 14:28, 14:29, 37:21, 38:9, 38:10 added; 79 `\p`). **Not set**: the six drop capitals after an *In … oraculum.*
+  heading inside verse 1 (15:1, 17:1, 19:1, 21:1, 22:1, 23:1), since `orig` sets a paragraph only at a verse's start
+  and each chapter's paragraph stands just before the heading: phase 2's layout may set them. Ledger `corrected`;
+  tests pass. Next: phase 2 (the Vulgate's and Septuagint's numbering for Isaiah first, then `propose` and the notes)
+  on `text/draft/ISA.usfm`. Not committed.
+- **Isaiah, phase 1** (2026-12-03, your "Start transcribing the next book. Pace yourself"): the next of the 66
   books (the Apocrypha after them, decision 55). 1738 leaves **819–873** (819 opens *VATES.* / *ESAIAS.*; Jeremiah
   begins after 873's catchword *IERE-*). Voted with `pipeline lines Isa 1-66 --leaves 819-873`: 5,079 lines, a rough
-  OCR (2,552 words unknown), 28 doubts; **no `\c 34` or `\c 37` found** (readers to place them); 358 sheets. Readers
-  one at a time, three leaves each (eighteen in all), brief and progress in `data/review/isa1-66-readers/`
-  (`BRIEF.md`, `STATUS.md`). **Done: readers 01–02, leaves 819–824, 1:1–7:24**, about 10% of the 5-hour quota each;
-  stopped at 83% to keep clear of the limit. 1738's verse numbers differ from the KJV's already (its 3:1 = KJV 2:22,
-  its 3:24–25 = KJV 4:1): for `versify`. Next: reader 03 (825–827). Not committed.
+  OCR (2,552 words unknown), 28 doubts; 358 sheets. Readers one at a time, mostly three leaves each (twenty in all),
+  brief and progress in `data/review/isa1-66-readers/` (`BRIEF.md`, `STATUS.md`). **All twenty readers done
+  (2026-12-04): leaves 819–873, 1:1–66:24, every line read on the page** (03 and 04 one leaf each, run at 92–97% on
+  your "use up the quota to 99%", this once; 05–11 stopped at 78% on your "keep going until 85%"; 12–20 on your
+  "Continue now" in the next window, 6% → 67%; 5–14% of the 5-hour quota per reader). Found on the way: **leaves
+  830–831 are archive.org's re-photographed pages** (no images; their OCR repeated 832–833, so their 188 rows were
+  removed; 829's catchword *genti-* runs into 832's *gentibus*); `\c 34` and `\c 37` were in the vote mislabelled
+  `\c 30`; the vote joined one column's lines onto the other's on 820, 823, 848, 864 and 871 (split back); **two
+  footnotes partly unreadable in this scan** (828's l), cut by the bottom edge; 858's d), cut in the gutter), to read in
+  another copy of 1738; margins lost to the gutter or the scan's edge on most leaves (those verse starts placed by sense
+  and 1750, which is set line for line like 1738). 1738's verse numbers differ from the KJV's in most chapters: for
+  `versify`. Each reader's doubts for Claude to check on the page are in `STATUS.md` (among them 9:20 *famentes*,
+  35:7 *sit arundinis*, 40:15 *fitu-*, 51:17 *Expergi cere* with a blank where the ſ did not print, 850's note a)
+  *situm*/*filum*). **Merged** (2026-12-04, your "Yes, merge now"; `data/review/isa1-66-readers/merge.py`):
+  `data/witnesses/read-1738/Isa1-66.tsv`, 5,026 rows, chapters 1–66 in order; drafted to `text/draft/ISA.usfm`
+  (1,283 verses; KJV 1,292; fourteen chapters' counts differ). Checked on the page: 40:15 corrected to *situ-*, 850's
+  note to *fitum* (a misprint for *filum*); *famentes*, *sit*, *nee*, *fuo* kept; **51:17 *Expergi cere*, a blank where
+  the ſ did not print, kept as the page shows it: your call** (as *angui* in Ecclesiastes). **Versified** (your "Start
+  it now", then "Yes, after reset"; `data/review/isa1-66-readers/VERSIFY.md`, four blocks): 256 edits in
+  `data/versification/Isa1-66.draft.edits.tsv`, applied (`versify Isa --draft --apply`: 255 boundaries moved, checks
+  passed, 1,292 verses); 1738's 3:1 = KJV 2:22, its 3:24–25 = KJV 4:1; 1738's boundary kept where a split would cut a
+  clause from its verb (17:9–10, 32:11–12 checked by Claude; 7:9–11, 37:18–19, 47:12–13, 57:12–13, 62:6–7).
+  **`text/orig/draft/ISA.usfm`** built (`orig Isa 1-66 --read-lines`, with `data/orig/Isa.pages.tsv`); tests pass.
+  Three footnotes cite the first edition (*1. ed.*), the first seen: added to `docs/editions.md` (1551 unverified).
+  Approved (above).
 
 - **Song of Songs 1–8 settled for now, with two notes** (2026-12-03, your "Yes, as recommended", to `data/review/song1-8-edition.md`): `text/SNG.usfm`, titled *Canticum canticōrum*. Notes at **7:9** (the old versions' "lips and teeth", which the moderns follow) and **7:5** (*rēgiæ purpuræ* with the Vulgate, no captive king); 8:6 *jōvānō* left out. **Castellio's 1554 speaker labels printed** (*Solomō*, *Amīca*, *Fēminæ*; at 1:2 his key *Sulamītha Solomōnis amīca atque spōnsa*) as `\sp` lines, 30 of them; 7:10 and 8:8 where 1554's page probably puts them. The build now reads `\sp` (site, EPUB, PDF, text), and the front matter's *Ratiō* has one new sentence on them, printed only with the Song (`\zsong`): *In Canticō Canticōrum quis loquātur nōmine suprā verba positō indicāvī, ut Castelliō in ēditiōne annī 1554 in margine fēcit; ēditiō Lipsiēnsis id omittit.* Worth your look. The printed text's 1:13 *sertum* and 8:7 *sit* corrected (`song-orig-fixes.md`). The draft's u/v fixed in `ocrdraft.modern`; one spelling rule added (*adspirat*). Gold rebuilt; ledger settled; the draft and its preview removed; the site and PDF build. Not committed.
 - **Song of Songs' printed text approved for now** (2026-12-03, your "Yes, approve"): `text/orig/SNG.usfm`, titled

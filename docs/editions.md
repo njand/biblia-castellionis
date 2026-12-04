@@ -1327,6 +1327,15 @@ Across the whole New Testament (the same day; 191 words read on the page images,
 
 1738 (Leipzig, archive.org bibliasacraexseb01cast) sets the text in two columns with the verse numbers in the margins. Verses run on, and a paragraph begins with an indent (Gen 44:3 *Mane diluculo*, 44:13 *Tum vero illi*, leaf 107). It prints *quum*, *eis*, *exsisteret* and *exstitit* (with the s, unlike 1573; Gen 1:3), and the marks *G.* … *H.* (Gen 44:6). Its ABBYY OCR writes the æ ligature out as *ae* (*caelum* for *cælum*, Gen 1:1) and reads long s as f.
 
+**Footnotes citing the first edition (Isaiah, read 2026-12-04).** Three of 1738's lettered footnotes in Isaiah end
+*1. ed.*, apparently the wording of the first edition (1551) where the text prints a later one: leaf 819 t) *horto
+cucumerum, 1. ed.* (1:8, at *in cucumerario*), leaf 820 z) *diuosque, 1. ed.* (ch. 2), leaf 844 c) *Nam sionio populo
+Hierosolymis habitante. 1. ed.* (ch. 30) (`data/witnesses/read-1738/Isa1-66.tsv`, read on the page images by readers 01
+and 10). No such note was found in the books read before (Genesis to the Song of Songs: none in the read lines or
+`text/orig/`). They fit Bünemann's title-page claim to have emended *ex primis editionibus*; whether the notes are his
+or carried over from an earlier printing, and whether 1551 reads so, is **unverified** (1551 not yet compared).
+Isaiah's footnotes run to 183; most gloss a word (*scilicet …*) or cite a passage (*2 Regum 8.*).
+
 ### What the 1573 edition says about itself
 
 Read 2026-11-06 in the BSB copy (MDZ bsb10141277: OCR of canvases 1–24, 740–750 and 961–1026; canvas 8 on the page image).
