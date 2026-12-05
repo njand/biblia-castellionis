@@ -182,3 +182,25 @@ class Vote(unittest.TestCase):
         self.assertEqual(ocrdraft.doubts(["cum"], [{0: "eum"}, {0: "tum"}]), [])
         # spelling alone (u/v, æ, long s) is no doubt
         self.assertEqual(ocrdraft.doubts(["Iouæ"], [{0: "Jovae"}, {0: "Iouae"}]), [])
+
+
+class BookRows(unittest.TestCase):
+    def rows(self, *chapters):
+        out = ["leaf\tcolumn\tline\ttext"]
+        for i, c in enumerate(chapters):
+            out += [f"1\t0\t{i}\t\\c {c}", f"1\t0\t{i}\tverse of {c}"]
+        return out
+
+    def test_next_book_after_the_last_chapter(self):
+        # 1738 leaf 357: 2 Samuel's chapter 1 under 1 Samuel 31
+        kept = ocrdraft.book_rows(self.rows(30, 31, 1, 2), range(1, 32))
+        self.assertEqual([r.split("\t")[3] for r in kept[1:]], ["\\c 30", "verse of 30", "\\c 31", "verse of 31"])
+
+    def test_misread_chapter_one_inside_the_book_is_kept(self):
+        # 1738 leaf 931: Jeremiah's CAPVT LII. read as CAPVT I.; Lamentations' chapter 1 follows
+        kept = ocrdraft.book_rows(self.rows(50, 51, 1, 1), range(1, 53))
+        self.assertEqual(len(kept), 1 + 8)
+
+    def test_chapters_outside_the_range_left_out(self):
+        kept = ocrdraft.book_rows(self.rows(30, 31, 41), range(31, 41))
+        self.assertEqual([r.split("\t")[3] for r in kept[1:]], ["\\c 31", "verse of 31"])

@@ -1410,6 +1410,8 @@ or carried over from an earlier printing, and whether 1551 reads so, is **unveri
 858 *d)*): see the Isaiah section above (notes reader, 2026-12-04).
 Isaiah's footnotes run to 183; most gloss a word (*scilicet …*) or cite a passage (*2 Regum 8.*).
 
+**Jeremiah in 1738 (read 2026-12-05).** Leaves 874–932 (`data/witnesses/read-1738/Jer1-52.tsv`, twenty readers; `data/review/jer1-52-transcription.md`). 156 lettered footnotes, none citing the first edition (no *1. ed.* as in Isaiah; searched in the read lines); most gloss a word (874 *k) amygdalus hebraice a maturando nomen habet.*, 905 *h) femininum in Hebr. est …*). No *G.*, *L.* or *H.* marks. Readings of 1738 worth a later comparison with 1551/1554/1573 (**unverified** there): 39:1–2 give the breach of the city before the siege, one sentence; 52:15 lacks *certain of the poor of the people* (1750 the same); 52:31 *die vicesimoquarto* (the 24th, as the Septuagint; the Hebrew and the Vulgate the 25th); 29:3 *Babylonem ad Babyloniæ regem* and 46:23 without *inquit Ioua*, where 1750 differs. 1738 follows the Hebrew order of the chapters (the oracles against the nations at 46–51, not after 25:13 as the Septuagint).
+
 ### What the 1573 edition says about itself
 
 Read 2026-11-06 in the BSB copy (MDZ bsb10141277: OCR of canvases 1–24, 740–750 and 961–1026; canvas 8 on the page image).

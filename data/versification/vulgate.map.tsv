@@ -49,6 +49,7 @@ Eccl	=	checked against the KJV 2026-12-03 (verse counts, then the differing chap
 Song	=	checked against the KJV 2026-12-03 (verse counts, then the differing chapters by reading, then every verse's length); no title verse (its 1:1 is KJV 1:2, so KJV 1:1 stays empty); KJV 6:13b (Quid videbis in Sulamite) opens its 7:1 (left as is); its speaker rubrics (Sponsa, Chorus …) and brackets as the source prints them
 Isa	=	checked against the KJV 2026-12-04 (verse counts, then every verse's length); the question of KJV 10:8 (Numquid non principes mei) opens the Vulgate's 10:9 (left as is)
 Ps	=	checked against the KJV 2026-12-03 (verse counts; each psalm's verses aligned by length, every join or split read beside the KJV, then every verse's length): the Greek numbering (9 = KJV 9-10, 113 = 114-115, 114-115 = 116, 146-147 = 147); a title numbered as verse 1 goes to the KJV's verse 0, one inside verse 1 stays there; where it divides a verse elsewhere, each verse goes to the KJV verse it begins in (2:13 in 2:12, 16:11 in 16:10 …); 14:3's addition from Romans 3 and 145:13's nun verse left in their verses
+Jer	=	checked against the KJV 2026-12-05 (verse counts, then every verse's length, three verses a chapter read): numbered as the KJV except chapter 37, where the Vulgate's 37:4 holds KJV 37:4-5
 Gen.49.32	Gen.49.33	Vulgate 49:31 holds KJV 49:31-32
 Gen.50.23-25	Gen.50.24	Vulgate 50:22 holds KJV 50:22-23
 Exod.39	-	the Vulgate divides Exodus 39 differently (shorter account); not aligned verse by verse
@@ -264,3 +265,4 @@ Num.15.16-17	Num.15.17	the Vulgate condenses 15:13-16: its 15:16 (Locutus est Do
 Num.15.18	Num.15.18	the Vulgate condenses 15:13-16: its 15:16 (Locutus est Dominus ad Moysen) is KJV 15:17, its 15:17-18 KJV 15:18 (found by the sweep of 2026-12-03)
 Luke.17.36	Luke.17.37	Vulgate 17:35 includes KJV 17:36 (duo in agro), so its 17:36-37 are KJV 17:37 (found by the sweep of 2026-12-03)
 Luke.17.37	Luke.17.37	Vulgate 17:35 includes KJV 17:36 (duo in agro), so its 17:36-37 are KJV 17:37 (found by the sweep of 2026-12-03)
+Jer.37.5-20	Jer.37.6	Vulgate 37:4 holds KJV 37:4-5 (Igitur exercitus Pharaonis), so its 37:5-20 are KJV 37:6-21

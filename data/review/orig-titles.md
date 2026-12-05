@@ -65,3 +65,4 @@ spaced, but its Æ is one sort (the A and E touch); 1738's AE are two letters.
   PRIMVS*). It is Castellio's: 1554 (canvas 221) and 1573 (canvas 266) have it by their OCR. Added to `docs/editions.md`.
 - 1573 titles its letters *PRIMA, SECVNDA* where the edition has *Prior, Posterior*, spells *AVTHORE* and *EPISTOLA*
   (the edition *Auctōre, Epistula*), and gives Romans no *APOSTOLI*.
+- **Jeremiah's leaf 874 prints** *IEREMIAS.* under its ornamental head: `\mt1 IEREMIAS.` in `text/orig/JER.usfm` (Claude, 2026-12-05, `jer1-52-transcription.md` point 3, on Nathan's 2026-12-04 instruction to apply the recommendations).
