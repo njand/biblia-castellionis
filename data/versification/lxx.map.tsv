@@ -22,6 +22,7 @@ Eccl	=	checked against the KJV 2026-12-03 (verse counts, then the differing chap
 Song	=	checked against the KJV 2026-12-03 (verse counts, then the differing chapters by reading, then every verse's length); the first clause of KJV 1:3 (the savour of ointments) ends Brenton's 1:2 (left as is)
 Isa	=	checked against the KJV 2026-12-04 (verse counts, then the differing chapters by reading, then every verse's length); Brenton lacks 2:22 and 56:12, as the Septuagint does; the first half of KJV 64:1 ends his 63:19 (left as is)
 Ps	=	checked against the KJV 2026-12-03 (verse counts; each psalm's verses aligned by length, every join or split read beside the KJV, then every verse's length): the Greek numbering (9 = KJV 9-10, 113 = 114-115, 114-115 = 116, 146-147 = 147); a title numbered as verse 1 goes to the KJV's verse 0, one inside verse 1 stays there; 14:3's addition from Romans 3 and 145:13's nun verse left in their verses; KJV 116:14 inside 116:13 (the source numbers it 115:4 again); Psalm 151 not aligned
+Jer	=	checked against the KJV 2026-12-05 (verse counts, then each chapter read beside the KJV and the BSB, then every verse's length): the Septuagint's order, each run moved to the KJV's place (after 25:13 the oracles against the nations: 25:15-20 Elam, 26 Egypt, 27-28 Babylon, 29 the Philistines, 30 Edom, Ammon, Kedar and Damascus, 31 Moab; then 32 = KJV 25:15-38 and 33-51 = KJV 26-45); 10:9a, 23:40a-b and 38:35-37 moved to KJV 10:5, 23:7-8 and 31:35-37; Brenton lacks 68 KJV verses, as the Septuagint does (among them 10:6-8, 10, 17:1-4, 29:16-20, 33:14-26, 39:4-13, 52:28-30)
 Gen.32.1	Gen.31.55	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Gen.32.2-33	Gen.32.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.7.26-29	Exod.8.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
@@ -254,3 +255,44 @@ Isa.9.1-20	Isa.9.2	as the Hebrew: Brenton's 8:23 is KJV 9:1
 Isa.64.1-11	Isa.64.2	as the Hebrew: Brenton's 64:1 is KJV 64:2, the first half of KJV 64:1 ending his 63:19
 Ps.151	-	Psalm 151, outside the Hebrew and the KJV
 Josh.9.2a-f	Josh.8.30	Brenton's 9:2a-f (the altar on Mount Ebal) are KJV 8:30-35, moved to the KJV's place now the parser keeps his letters (2026-12-03)
+Jer.8.23	Jer.9.1	as the Hebrew (OSHB VerseMap, CC BY 4.0): Brenton's 8:23 is KJV 9:1
+Jer.9.1-25	Jer.9.2	as the Hebrew: Brenton's 8:23 is KJV 9:1
+Jer.10.9a	Jer.10.5	Brenton's 10:9a (they must be carried; be not afraid of them) is the second half of KJV 10:5, shown inside 10:5; the Septuagint lacks KJV 10:6-8 and 10:10
+Jer.16.1	Jer.16.2	Brenton's 16:1-2 are KJV 16:2 (the Septuagint lacks KJV 16:1)
+Jer.23.40a-b	Jer.23.7	the Septuagint has KJV 23:7-8 after 23:40 (Brenton's 23:40a-b)
+Jer.25.14	Jer.25.13	Brenton's 25:14 (what Jeremiah prophesied against the nations, Elam's) ends KJV 25:13; the Septuagint lacks KJV 25:14
+Jer.32.15-38	Jer.25.15	the Septuagint has KJV 25:15-38 as its chapter 32 (the source numbers it 15-38), after the oracles against the nations
+Jer.33.1-24	Jer.26.1	the Septuagint's 33-51 are KJV 26-45
+Jer.34.2-22	Jer.27.2	the Septuagint's 33-51 are KJV 26-45 (it lacks KJV 27:1, 7, 13, 17, 21)
+Jer.35.1-17	Jer.28.1	the Septuagint's 33-51 are KJV 26-45
+Jer.36.1-32	Jer.29.1	the Septuagint's 33-51 are KJV 26-45 (it lacks KJV 29:16-20)
+Jer.37.1-24	Jer.30.1	the Septuagint's 33-51 are KJV 26-45 (it lacks KJV 30:10-11, 15, 22)
+Jer.38.1-34	Jer.31.1	the Septuagint's 33-51 are KJV 26-45
+Jer.38.35	Jer.31.37	Brenton's 38:35-37 are KJV 31:37, 31:35-36
+Jer.38.36-37	Jer.31.35	Brenton's 38:35-37 are KJV 31:37, 31:35-36
+Jer.38.38-40	Jer.31.38	the Septuagint's 33-51 are KJV 26-45
+Jer.39.1-44	Jer.32.1	the Septuagint's 33-51 are KJV 26-45
+Jer.40.1-13	Jer.33.1	the Septuagint's 33-51 are KJV 26-45 (it lacks KJV 33:14-26)
+Jer.41.1-22	Jer.34.1	the Septuagint's 33-51 are KJV 26-45
+Jer.42.1-19	Jer.35.1	the Septuagint's 33-51 are KJV 26-45
+Jer.43.1-32	Jer.36.1	the Septuagint's 33-51 are KJV 26-45
+Jer.44.1-21	Jer.37.1	the Septuagint's 33-51 are KJV 26-45
+Jer.45.1-28	Jer.38.1	the Septuagint's 33-51 are KJV 26-45
+Jer.46.1-18	Jer.39.1	the Septuagint's 33-51 are KJV 26-45 (it lacks KJV 39:4-13)
+Jer.47.1-16	Jer.40.1	the Septuagint's 33-51 are KJV 26-45
+Jer.48.1-18	Jer.41.1	the Septuagint's 33-51 are KJV 26-45
+Jer.49.1-22	Jer.42.1	the Septuagint's 33-51 are KJV 26-45
+Jer.50.1-13	Jer.43.1	the Septuagint's 33-51 are KJV 26-45
+Jer.51.1-30	Jer.44.1	the Septuagint's 33-51 are KJV 26-45: its 51:1-30 are KJV 44
+Jer.51.31-35	Jer.45.1	the Septuagint's 33-51 are KJV 26-45: its 51:31-35 are KJV 45
+Jer.26.2-28	Jer.46.2	the Septuagint has the oracles against the nations after 25:13: its 26 is KJV 46 (Egypt; it lacks KJV 46:1 and 46:26)
+Jer.29.1-7	Jer.47.1	the Septuagint has the oracles against the nations after 25:13: its 29 is KJV 47 (the Philistines)
+Jer.31.1-44	Jer.48.1	the Septuagint has the oracles against the nations after 25:13: its 31 is KJV 48 (Moab; it lacks KJV 48:45-47)
+Jer.30.17-21	Jer.49.1	the Septuagint has the oracles against the nations after 25:13: its 30:17-21 are KJV 49:1-5 (Ammon; it lacks KJV 49:6)
+Jer.30.1-16	Jer.49.7	the Septuagint has the oracles against the nations after 25:13: its 30:1-16 are KJV 49:7-22 (Edom)
+Jer.30.29-33	Jer.49.23	the Septuagint has the oracles against the nations after 25:13: its 30:29-33 are KJV 49:23-27 (Damascus)
+Jer.30.23-28	Jer.49.28	the Septuagint has the oracles against the nations after 25:13: its 30:23-28 are KJV 49:28-33 (Kedar)
+Jer.25.20	Jer.49.34	the Septuagint has Elam (KJV 49:34-39) after 25:13: Brenton's 25:15-19 are KJV 49:35-39, his 25:20 (the date) KJV 49:34
+Jer.25.15-19	Jer.49.35	the Septuagint has Elam (KJV 49:34-39) after 25:13: Brenton's 25:15-19 are KJV 49:35-39, his 25:20 (the date) KJV 49:34
+Jer.27.1-46	Jer.50.1	the Septuagint has the oracles against the nations after 25:13: its 27 is KJV 50 (Babylon)
+Jer.28.1-64	Jer.51.1	the Septuagint has the oracles against the nations after 25:13: its 28 is KJV 51 (Babylon; it lacks KJV 51:45-48)

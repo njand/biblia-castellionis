@@ -763,6 +763,23 @@ def wikisource_witness(osis, chapters):
     return w
 
 
+def book_rows(rows, chapters):
+    """The lines file's rows (header first) that belong to these chapters of the book, its `\\c N` rows deciding."""
+    keep, on, ended, last = [rows[0]], False, False, 0
+    for row in rows[1:]:
+        if m := re.search(r"\\c (\d+)$", row):
+            n = int(m.group(1))
+            # a chapter 1 after the book's last chapter: the next book has begun (1738 leaf 357, 2 Samuel under
+            # 1 Samuel 31). Before it, a chapter 1 is a misread heading (leaf 931, Jeremiah's CAPVT LII. read as I.):
+            # its rows are kept for the readers to place.
+            ended = ended or (n == 1 and len(keep) > 1 and last >= max(chapters))
+            on = (n in chapters or (n == 1 and len(keep) > 1)) and not ended
+            last = max(last, n) if not ended else last
+        if on:
+            keep.append(row)
+    return keep
+
+
 def make_lines(osis, leaves, chapters, vote=True):
     """(text, how, doubts): the lines file's text for these chapters of a book, from 1738's leaves, voted with 1750,
     Wikisource and 1726 (where each has the book); `how` counts where each voted word came from, and `doubts` lists
@@ -792,14 +809,7 @@ def make_lines(osis, leaves, chapters, vote=True):
     order, out = build("1738", leaves, voter, others)
     text = lines_tsv(order, out, place_verses(order, numbered_1750(order)))
     rows = text.splitlines()
-    keep, on, ended = [rows[0]], False, False
-    for row in rows[1:]:
-        if m := re.search(r"\\c (\d+)$", row):
-            # a chapter 1 after the book's rows: the next book has begun (1738 leaf 357, 2 Samuel under 1 Samuel 31)
-            ended = ended or (int(m.group(1)) == 1 and len(keep) > 1)
-            on = int(m.group(1)) in chapters and not ended
-        if on:
-            keep.append(row)
+    keep = book_rows(rows, chapters)
     kept = {tuple(r.split("\t")[:3]) for r in keep[1:]}
     found = []
     for li, wi, ocr, voted, other in (voter.doubts if voter else []):

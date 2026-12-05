@@ -41,6 +41,19 @@
   Three footnotes cite the first edition (*1. ed.*), the first seen: added to `docs/editions.md` (1551 unverified).
   Approved (above).
 
+- **Jeremiah, phase 1 done: printed text approved for now** (2026-12-05, on your 2026-12-04 "Set a timer so you continue
+  after the quota resets. Continue all the way through the end of the book, applying your recommendations at each step.
+  Then commit and push your work."; begun on "Another workstation is working on Isaiah. Start the next book.").
+  `data/review/jer1-52-transcription.md`: 1738 leaves 874–932 read line by line by twenty readers (5,662 rows, 156
+  footnotes; the vote's misnumbered chapters 12, 38, 44, 52 and missing 11, 27 corrected; Lamentations' opening on 932
+  removed); Claude's page checks corrected 31:27–28 *conseram*, *con-/serendis* and 50:31 *superbe*; versified to the
+  KJV in four blocks (173 edits; 39:1-2 and 41:13-14 ranges; eight boundaries kept against the KJV); paragraphs checked
+  on the page (15 rows in `data/decisions/Jer.orig.tsv`). **Approved for now by Claude on your instruction** →
+  `text/orig/JER.usfm` (`\mt1 IEREMIAS.`). For your later reading: points 2 (the versification), 3 (the title) and 4
+  (the paragraphs) of the summary, and its "Not checked" list. The Septuagint and Vulgate maps for Jeremiah are written
+  and checked (`data/review/jer1-52-readers/maps.md`). `ocrdraft.book_rows` (new, three tests) ends a book at a chapter
+  1 only after its last chapter. Next: phase 2.
+
 - **Song of Songs 1–8 settled for now, with two notes** (2026-12-03, your "Yes, as recommended", to `data/review/song1-8-edition.md`): `text/SNG.usfm`, titled *Canticum canticōrum*. Notes at **7:9** (the old versions' "lips and teeth", which the moderns follow) and **7:5** (*rēgiæ purpuræ* with the Vulgate, no captive king); 8:6 *jōvānō* left out. **Castellio's 1554 speaker labels printed** (*Solomō*, *Amīca*, *Fēminæ*; at 1:2 his key *Sulamītha Solomōnis amīca atque spōnsa*) as `\sp` lines, 30 of them; 7:10 and 8:8 where 1554's page probably puts them. The build now reads `\sp` (site, EPUB, PDF, text), and the front matter's *Ratiō* has one new sentence on them, printed only with the Song (`\zsong`): *In Canticō Canticōrum quis loquātur nōmine suprā verba positō indicāvī, ut Castelliō in ēditiōne annī 1554 in margine fēcit; ēditiō Lipsiēnsis id omittit.* Worth your look. The printed text's 1:13 *sertum* and 8:7 *sit* corrected (`song-orig-fixes.md`). The draft's u/v fixed in `ocrdraft.modern`; one spelling rule added (*adspirat*). Gold rebuilt; ledger settled; the draft and its preview removed; the site and PDF build. Not committed.
 - **Song of Songs' printed text approved for now** (2026-12-03, your "Yes, approve"): `text/orig/SNG.usfm`, titled
   *CANTICVM CANTICORVM.* as the page prints it (`data/review/song1-8-transcription.md`). Next: phase 2 (`propose` and
