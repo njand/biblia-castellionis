@@ -52,7 +52,15 @@
   `text/orig/JER.usfm` (`\mt1 IEREMIAS.`). For your later reading: points 2 (the versification), 3 (the title) and 4
   (the paragraphs) of the summary, and its "Not checked" list. The Septuagint and Vulgate maps for Jeremiah are written
   and checked (`data/review/jer1-52-readers/maps.md`). `ocrdraft.book_rows` (new, three tests) ends a book at a chapter
-  1 only after its last chapter. Next: phase 2.
+  1 only after its last chapter. Next: phase 2. **Phase 2 under way** (`data/review/jer1-52-phase2/STATUS.md`):
+  the draft fixes applied (`jer1-52-draft-fixes.md`: 1738's slips; three words to 1573 where 1554 and 1750 agree, 46:23,
+  25:13, 18:3; four kept as 1738 where 1554 and the Hebrew are with it; names to the settled forms; §8 the readers'
+  finds); all nine verse readers done and merged (`data/decisions/Jer.layout.tsv`, `Jer.forms.tsv`; the preview
+  rebuilt); the notes reader's part 1 proposes five notes (27:1, 1:12, 25:26, 51:1, **10:11: Castellio printed this
+  verse in Italian in 1554 and 1573, to mirror the Aramaic; 1738 prints a later editor's Latin**, which the edition
+  keeps, the Italian in the note). **Paused for the weekly quota** (86% on 2026-12-06, shared with the other
+  workstation; resets 2026-12-10 07:00 UTC): the notes reader's part 2, the proofreading, the edition summary,
+  settling and the build wait for the reset, unless you say to go on.
 
 - **Song of Songs 1–8 settled for now, with two notes** (2026-12-03, your "Yes, as recommended", to `data/review/song1-8-edition.md`): `text/SNG.usfm`, titled *Canticum canticōrum*. Notes at **7:9** (the old versions' "lips and teeth", which the moderns follow) and **7:5** (*rēgiæ purpuræ* with the Vulgate, no captive king); 8:6 *jōvānō* left out. **Castellio's 1554 speaker labels printed** (*Solomō*, *Amīca*, *Fēminæ*; at 1:2 his key *Sulamītha Solomōnis amīca atque spōnsa*) as `\sp` lines, 30 of them; 7:10 and 8:8 where 1554's page probably puts them. The build now reads `\sp` (site, EPUB, PDF, text), and the front matter's *Ratiō* has one new sentence on them, printed only with the Song (`\zsong`): *In Canticō Canticōrum quis loquātur nōmine suprā verba positō indicāvī, ut Castelliō in ēditiōne annī 1554 in margine fēcit; ēditiō Lipsiēnsis id omittit.* Worth your look. The printed text's 1:13 *sertum* and 8:7 *sit* corrected (`song-orig-fixes.md`). The draft's u/v fixed in `ocrdraft.modern`; one spelling rule added (*adspirat*). Gold rebuilt; ledger settled; the draft and its preview removed; the site and PDF build. Not committed.
 - **Song of Songs' printed text approved for now** (2026-12-03, your "Yes, approve"): `text/orig/SNG.usfm`, titled

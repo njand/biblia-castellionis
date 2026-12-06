@@ -1412,6 +1412,39 @@ Isaiah's footnotes run to 183; most gloss a word (*scilicet …*) or cite a pass
 
 **Jeremiah in 1738 (read 2026-12-05).** Leaves 874–932 (`data/witnesses/read-1738/Jer1-52.tsv`, twenty readers; `data/review/jer1-52-transcription.md`). 156 lettered footnotes, none citing the first edition (no *1. ed.* as in Isaiah; searched in the read lines); most gloss a word (874 *k) amygdalus hebraice a maturando nomen habet.*, 905 *h) femininum in Hebr. est …*). No *G.*, *L.* or *H.* marks. Readings of 1738 worth a later comparison with 1551/1554/1573 (**unverified** there): 39:1–2 give the breach of the city before the siege, one sentence; 52:15 lacks *certain of the poor of the people* (1750 the same); 52:31 *die vicesimoquarto* (the 24th, as the Septuagint; the Hebrew and the Vulgate the 25th); 29:3 *Babylonem ad Babyloniæ regem* and 46:23 without *inquit Ioua*, where 1750 differs. 1738 follows the Hebrew order of the chapters (the oracles against the nations at 46–51, not after 25:13 as the Septuagint).
 
+**Jeremiah in 1554 and 1573 (phase 2 notes search, 2026-12-05).** From the notes reader's part 1
+(`data/review/jer1-52-phase2/notes.md` §E–F). 1554 = MDZ bsb10196330 (search API and the hOCR of canvases 847–848; one
+search snippet for canvas 454; **no 1554 page image seen**); 1573 = bsb10141277 (hOCR of canvases 519–553; two page
+images seen, canvases 519 and 525).
+- **Annotations.** 1554 prints *IN IEREMIAM* on canvases 847–848 (after Isaiah's, before *IN LAMENTA[TIONES]* and *IN
+  EZECHIELEM*), on 2:33, 3:8, 9:25, 10:11, 11:15 (two), 15:13–14, 16:7, 17:16, 18:7, 18:14, 18:18, 22:6, 28:8, 31:3,
+  31:15, 31:22, 33:6, 34:5, 37:21, 46:20, 51:1, 52:15. 1738's 22 asterisks without a note stand at exactly these lemmas
+  (all but 34:5's, where none was reported): as in Isaiah, 1738 marks the annotated places and does not print the
+  annotations. 1573 prints the same annotations under the chapters (*ANNOTATIO.*/*ANNOTATIONES.*, with verse numbers;
+  compared in the OCR for 3:8, 9:25, 10:11, 16:7, 18:18, 22:6, 31:3, 31:15, 31:22, 37:21, 46:20, 51:1, 52:15; no
+  word-by-word collation). Several state readings against the Hebrew: 3:8 *videns* in the third person *ut legit uetus
+  interpres*; 15:14 emended from 17:4 (*facili mutatione literæ daleth in res*); 16:7 לחם for להם with the Vulgate and
+  the Greek; 31:3 לו for לי with the Greek; 33:6 עטרת; 46:20 with Jerome and the Greek; 28:8 רעב offered, not printed;
+  34:5 a "better" rendering, the one 1738 prints. 31:15 defends Matthew 2:18's use of the verse (*vatum dicta sæpe
+  spectare longius, quam videantur*); 31:22 reads *Ambibit fæmina marem* of women courting the few men left (*Vide Esa.
+  4*), not of the Virgin; 51:1 explains *Lebcamai* as the cipher for כשדים (the alphabet counted backwards) and, in 1573
+  (canvas 552), adds that 25:26's *Sesac* is the same cipher for בבל.
+- **10:11 in Italian.** 1554 (canvas 454, search snippet) and 1573 (canvas 525, **page image seen**) print the verse in
+  Italian, in italic: *Cosi gli direte: Gli iddij, i quali non hanno fatto il cielo & la terra, saranno tolti de la
+  terra, & di sotto'l cielo.* The annotation: Jeremiah wrote this verse in Chaldee to address the Chaldeans in their
+  own tongue, *Id ego imitari conatus, eundem scripsi Italicè*, and gives its sense in Latin. **1738 prints that Latin as
+  the verse** (*Quì dii cælum et terram non fecerunt, ii ex terra, et locis cælo subiectis tollentur*, italic, with an
+  asterisk and an upright bar; leaf 884), and 1750 the same (OCR). So a later editor replaced Castellio's Italian with
+  his gloss; when (after 1573, by 1738) is **unverified** (1681, 1697, 1715, 1726 not checked).
+- **52:15 and 52:31 are Castellio's.** 52:15 lacks the Hebrew's "some of the poorest of the people" because he removed
+  it: *Hunc locum redundantem emendaui ex 4. Reg. 24. Alioqui plebei iidem & relicti & relegati uiderentur* (1554 canvas
+  848, 1573 canvas 553). 52:31's 24th day (the Septuagint's) is 1573's *vigesimoquarto* (canvas 553, hOCR) as well as
+  1738's (`data/review/jer1-52-draft-fixes.md`); 1554 not checked for it.
+- **Margins.** 1738's lettered footnotes are Castellio's margin glosses where 1573's OCR shows its margins (48 of 156
+  found by a script; the OCR reads margins poorly, so the rest is unverified, not absent); 1:12 *a amygda-…* (canvas 519,
+  image seen), 7:18 *Iunonem* in 1573 (hOCR) and already in 1554's margin (search API, canvas 452). None of Jeremiah's
+  footnotes cites the first edition (no *1. ed.*).
+
 ### What the 1573 edition says about itself
 
 Read 2026-11-06 in the BSB copy (MDZ bsb10141277: OCR of canvases 1–24, 740–750 and 961–1026; canvas 8 on the page image).

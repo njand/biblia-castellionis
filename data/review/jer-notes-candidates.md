@@ -1,0 +1,355 @@
+# Jer: candidates for light notes
+
+Built by `python -m pipeline notes Jer` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `jer-notes.md`.
+
+Latin: 1362 verses (settled and draft); already noted: 0. BSB notes naming a version: 17 verses (against MT 10, with MT 4, other 3); WEB notes besides: 0. Numerals differing from the Hebrew: 21. Latin far shorter than the Hebrew: 2. Castellio's G. … H. marks: 1.
+
+## Castellio's marks (1 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **34:1** 1738: L.  Aiigem ,  G.  ad  finiltram  fuperio- / 13  ris  Ciiiciae  pofitum.    Inde  cum  fuis | 1750: L. Augem, G. ad finiftram fuperio- / ris Ciliciae pofitum. Inde cum fuis
+   - Latin: Sermo ad Jeremiam habitus a Jova, quum Nabuchodonosor Babyloniae rex cum suis omnibus copiis, imperiique sui regnis ac popul s, Hierosolymam et omnia ejus oppida oppugnaret.
+   - 1738: Sermo ad Ieremiam habitus a Ioua, quum Nabuchodonosor Babyloniæ rex cum suis omnibus copiis, imperiique sui regnis ac popul s, Hierosolymam et omnia eius oppida oppugnaret.
+   - WLC: הַדָּבָ֛ר אֲשֶׁר־הָיָ֥ה אֶֽל־יִרְמְיָ֖הוּ מֵאֵ֣ת יְהוָ֑ה וּנְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֣ל ׀ וְכָל־חֵיל֡וֹ וְכָל־מַמְלְכ֣וֹת אֶרֶץ֩ מֶמְשֶׁ֨לֶת יָד֜וֹ וְכָל־הָעַמִּ֗ים נִלְחָמִ֧ים עַל־יְרוּשָׁלִַ֛ם וְעַל־כָּל־עָרֶ֖יהָ לֵאמֹֽר׃
+   - Vulgate: Verbum quod factum est ad Jeremiam a Domino quando Nabuchodonosor rex Babylonis, et omnis exercitus ejus, universaque regna terræ quæ erant sub potestate manus ejus, et omnes populi, bellabant contra Jerusalem, et contra omnes urbes ejus, dicens:
+   - LXX: Ὁ ΛΟΓΟΣ ὁ γενόμενος πρὸς Ἱερεμίαν παρὰ Κυρίου, (καὶ Ναβουχοδονόσορ βασιλεὺς Βαβυλῶνος, καὶ πᾶν τὸ στρατόπεδον αὐτοῦ, καὶ πᾶσα ἡ γῆ ἀρχῆς αὐτοῦ ἐπολέμουν ἐπὶ Ἱερουσαλὴμ, καὶ ἐπὶ πάσας τὰς πόλεις Ἰούδα,) λέγων,
+   - BSB: This is the word that came to Jeremiah from the LORD when Nebuchadnezzar king of Babylon, all his army, all the earthly kingdoms under his control, and all the other nations were fighting against Jerusalem and all its surrounding cities.
+   - KJV: The word which came unto Jeremiah from the LORD, when Nebuchadnezzar king of Babylon, and all his army, and all the kingdoms of the earth of his dominion, and all the people, fought against Jerusalem, and against all the cities thereof, saying,
+
+## Versions: the BSB against MT (10 verses)
+
+- **2:16** BSB: LXX; Hebrew Noph
+   - Latin: Memphitici quoque, Taphnensesque tibi cervicem laedent,
+   - 1738: Memphitici quoque, Taphnensesque tibi ceruicem lædent,
+   - WLC: גַּם־בְּנֵי־נֹ֖ף ותחפנס יִרְע֖וּךְ קָדְקֹֽד׃
+   - Vulgate: Filii quoque Mempheos et Taphnes constupraverunt te usque ad verticem.
+   - LXX: Καὶ υἱοὶ Μέμφεως καὶ Τάφνας ἔγνωσάν σε, καὶ κατέπαιζόν σου.
+   - BSB: The men of Memphis and Tahpanhes have shaved the crown of your head.
+   - KJV: Also the children of Noph and Tahapanes have broken the crown of thy head.
+- **3:8** BSB: DSS, one LXX manuscript, and Syriac; MT I saw
+   - Latin: videns, ut ego defectricem Israelitidem propter tot ejus adulterii caussas repudiassem, eique libellum divortii dedissem: tamen adeo nihil metuit perfida Judaea, soror ejus, ut ipsa quoque meretricatum iverit.
+   - 1738: videns, vt ego defectricem Israelitidem propter tot eius adulterii caussas repudiassem, eique libellum diuortii dedissem: tamen adeo nihil metuit perfida Iudæa, soror eius, vt ipsa quoque meretricatum iuerit.
+   - WLC: וָאֵ֗רֶא כִּ֤י עַל־כָּל־אֹדוֹת֙ אֲשֶׁ֤ר נִֽאֲפָה֙ מְשֻׁבָ֣ה יִשְׂרָאֵ֔ל שִׁלַּחְתִּ֕יהָ וָאֶתֵּ֛ן אֶת־סֵ֥פֶר כְּרִיתֻתֶ֖יהָ אֵלֶ֑יהָ וְלֹ֨א יָֽרְאָ֜ה בֹּֽגֵדָ֤ה יְהוּדָה֙ אֲחוֹתָ֔הּ וַתֵּ֖לֶךְ וַתִּ֥זֶן גַּם־הִֽיא׃
+   - Vulgate: quia pro eo quod mœchata esset aversatrix Israël, dimisissem eam, et dedissem ei libellum repudii: et non timuit prævaricatrix Juda soror ejus, sed abiit, et fornicata est etiam ipsa:
+   - LXX: Καὶ εἶδον, ὅτι περὶ πάντων ὧν κατελήφθη ἐν οἷς ἐμοιχᾶτο ἡ κατοικία Ἰσραὴλ, καὶ ἐξαπέστειλα αὐτὴν, καὶ ἔδωκα αὐτῇ βιβλίον ἀποστασίου εἰς τὰς χεῖρας αὐτῆς· καὶ οὐκ ἐφοβήθη ἡ ἀσύνθετος Ἰούδα, καὶ ἐπορεύθη, καὶ ἐπόρνευσε καὶ αὐτὴ,
+   - BSB: She saw that because faithless Israel had committed adultery, I gave her a certificate of divorce and sent her away. Yet that unfaithful sister Judah had no fear and prostituted herself as well.
+   - KJV: And I saw, when for all the causes whereby backsliding Israel committed adultery I had put her away, and given her a bill of divorce; yet her treacherous sister Judah feared not, but went and played the harlot also.
+- **15:14** BSB: Some Hebrew manuscripts, LXX, and Syriac (see also Jeremiah 17:4); most Hebrew manuscripts Then I will cause your enemies to bring you into a land
+   - Latin: vosque hostibus vestris in ignota vobis terra subjiciam: quandoquidem incensus ira mea ignis incendet vos.
+   - 1738: vosque hostibus vestris in ignota vobis terra subiiciam: quandoquidem incensus ira mea ignis incendet vos.
+   - WLC: וְהַֽעֲבַרְתִּי֙ אֶת־אֹ֣יְבֶ֔יךָ בְּאֶ֖רֶץ לֹ֣א יָדָ֑עְתָּ כִּֽי־אֵ֛שׁ קָדְחָ֥ה בְאַפִּ֖י עֲלֵיכֶ֥ם תּוּקָֽד׃ ס
+   - Vulgate: Et adducam inimicos tuos de terra quam nescis, quia ignis succensus est in furore meo: super vos ardebit.
+   - LXX: Καὶ καταδουλώσω σε κύκλῳ τοῖς ἐχθροῖς σου, ἐν τῇ γῇ ᾗ οὐκ ᾔδεις· ὅτι πῦρ ἐκκέκαυται ἐκ τοῦ θυμοῦ μου, ἐφʼ ὑμᾶς καυθήσεται.
+   - BSB: Then I will enslave you to your enemies in a land you do not know, for My anger will kindle a fire that will burn against you.”
+   - KJV: And I will make thee to pass with thine enemies into a land which thou knowest not: for a fire is kindled in mine anger, which shall burn upon you.
+- **25:38** BSB: Some Hebrew manuscripts and LXX (see also Jeremiah 46:16 and Jeremiah 50:16); most Hebrew manuscripts anger
+   - Latin: qui quasi leo lustrum suum reliquit, eorum terra ob atrocem saevitiam, ob ejus irae saevitiam, in vastitatem redacta.
+   - 1738: qui quasi leo lustrum suum reliquit, eorum terra ob atrocem sæuitiam, ob eius iræ sæuitiam, in vastitatem redacta.
+   - WLC: עָזַ֥ב כַּכְּפִ֖יר סֻכּ֑וֹ כִּֽי־הָיְתָ֤ה אַרְצָם֙ לְשַׁמָּ֔ה מִפְּנֵי֙ חֲר֣וֹן הַיּוֹנָ֔ה וּמִפְּנֵ֖י חֲר֥וֹן אַפּֽוֹ׃ פ
+   - Vulgate: Dereliquit quasi leo umbraculum suum, quia facta est terra eorum in desolationem a facie iræ columbæ, et a facie iræ furoris Domini.]
+   - LXX: Ἐγκατέλιπεν ὥσπερ λέων κατάλυμα αὐτοῦ, ὅτι ἐγενήθη ἡ γῆ αὐτῶν εἰς ἄβατον ἀπὸ προσώπου τῆς μαχαίρας τῆς μεγάλης.
+   - BSB: He has left His den like a lion, for their land has been made a desolation by the sword of the oppressor, and because of the fierce anger of the LORD.
+   - KJV: He hath forsaken his covert, as the lion: for their land is desolate because of the fierceness of the oppressor, and because of his fierce anger.
+- **27:1** BSB: A few Hebrew manuscripts and Syriac (see also verses 3 and 12, and Jeremiah 28:1); most Hebrew manuscripts Jehoiakim | BSB: Most LXX manuscripts do not include this verse.
+   - Latin: Initio regni Joacimi, Josiae filii, Judaeae regis, habitus est ad Jeremiam hic sermo a Jova, in haec verba.
+   - 1738: Initio regni Ioacimi, Iosiæ filii, Iudææ regis, habitus est ad Ieremiam hic sermo a Ioua, in hæc verba.
+   - WLC: בְּרֵאשִׁ֗ית מַמְלֶ֛כֶת יְהוֹיָקִ֥ם בֶּן־יֹאושִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה הָיָ֞ה הַדָּבָ֤ר הַזֶּה֙ אֶֽל־יִרְמְיָ֔ה מֵאֵ֥ת יְהוָ֖ה לֵאמֹֽר׃
+   - Vulgate: In principio regni Joakim filii Josiæ regis Juda, factum est verbum istud ad Jeremiam a Domino, dicens:
+   - BSB: At the beginning of the reign of Zedekiah son of Josiah king of Judah, this word came to Jeremiah from the LORD.
+   - KJV: In the beginning of the reign of Jehoiakim the son of Josiah king of Judah came this word unto Jeremiah from the LORD, saying,
+- **33:2** BSB: LXX; Hebrew who made it
+   - Latin: sic dicit Jova ejus auctor, Jova ejus formator ac compositor, nomine Jova:
+   - 1738: sic dicit Ioua eius auctor, Ioua eius formator ac compositor, nomine Ioua:
+   - WLC: כֹּֽה־אָמַ֥ר יְהוָ֖ה עֹשָׂ֑הּ יְהוָ֗ה יוֹצֵ֥ר אוֹתָ֛הּ לַהֲכִינָ֖הּ יְהוָ֥ה שְׁמֽוֹ׃
+   - Vulgate: [Hæc dicit Dominus, qui facturus est, et formaturus illud, et paraturus: Dominus nomen ejus:
+   - LXX: Οὕτως εἶπε Κύριος, ποιῶν γῆν, καὶ πλάσσων αὐτὴν, τοῦ ἀνορθῶσαι αὐτὴν, Κύριος ὄνομα αὐτῷ·
+   - BSB: “Thus says the LORD who made the earth, the LORD who formed it and established it, the LORD is His name:
+   - KJV: Thus saith the LORD the maker thereof, the LORD that formed it, to establish it; the LORD is his name;
+- **43:13** BSB: LXX He will demolish the pillars of Heliopolis in On or He will demolish the pillars of Heliopolis in Egypt; Hebrew He will demolish the pillars of Beth-shemesh in the land of Egypt
+   - Latin: fractis statuis templi solis, quod est in Aegypto, aegyptiorumque deorum templis igni crematis.
+   - 1738: fractis statuis templi solis, quod est in Aegypto, ægyptiorumque deorum templis igni crematis.
+   - WLC: וְשִׁבַּ֗ר אֶֽת־מַצְּבוֹת֙ בֵּ֣ית שֶׁ֔מֶשׁ אֲשֶׁ֖ר בְּאֶ֣רֶץ מִצְרָ֑יִם וְאֶת־בָּתֵּ֥י אֱלֹהֵֽי־מִצְרַ֖יִם יִשְׂרֹ֥ף בָּאֵֽשׁ׃ ס
+   - Vulgate: et conteret statuas domus solis quæ sunt in terra Ægypti, et delubra deorum Ægypti comburet igni.
+   - LXX: καὶ συντρίψει τοὺς στύλους Ἡλιουπόλεως τοὺς ἐν Ὢν, καὶ τὰς οἰκίας αὐτῶν κατακαύσει ἐν πυρί.
+   - BSB: He will demolish the sacred pillars of the temple of the sun in the land of Egypt, and he will burn down the temples of the gods of Egypt.’”
+   - KJV: He shall break also the images of Beth-shemesh, that is in the land of Egypt; and the houses of the gods of the Egyptians shall he burn with fire.
+- **44:1** BSB: LXX; Hebrew Noph
+   - Latin: Sermo ad Jeremiam habitus ad omnes Judaeos Magdolis, Taphnis, Memphis, et Phari in Aegypto incolas, in hunc modum:
+   - 1738: Sermo ad Ieremiam habitus ad omnes Iudæos Magdolis, Taphnis, Memphis, et Phari in Aegypto incolas, in hunc modum:
+   - WLC: הַדָּבָר֙ אֲשֶׁ֣ר הָיָ֣ה אֶֽל־יִרְמְיָ֔הוּ אֶ֚ל כָּל־הַיְּהוּדִ֔ים הַיֹּשְׁבִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם הַיֹּשְׁבִ֤ים בְּמִגְדֹּל֙ וּבְתַחְפַּנְחֵ֣ס וּבְנֹ֔ף וּבְאֶ֥רֶץ פַּתְר֖וֹס לֵאמֹֽר׃ ס
+   - Vulgate: Verbum quod factum est per Jeremiam ad omnes Judæos qui habitabant in terra Ægypti, habitantes in Magdalo, et in Taphnis, et in Memphis, et in terra Phatures, dicens:
+   - LXX: Ὁ ΛΟΓΟΣ Ὁ ΓΕΝΟΜΕΝΟΣ ΠΡΟΣ ἹΕΡΕΜΙΑΝ ἅπασι τοῖς Ἰουδαίοις τοῖς κατοικοῦσιν ἐν γῇ Αἰγύπτου, καὶ τοῖς καθημένοις ἐν Μαγδωλῷ, καὶ ἐν Τάφνας, καὶ ἐν γῇ Παθούρης, λέγων,
+   - BSB: This is the word that came to Jeremiah concerning all the Jews living in the land of Egypt —in Migdol, Tahpanhes, and Memphis —and in the land of Pathros:
+   - KJV: The word that came to Jeremiah concerning all the Jews which dwell in the land of Egypt, which dwell at Migdol, and at Tahpanhes, and at Noph, and in the country of Pathros, saying,
+- **46:14** BSB: LXX; Hebrew Noph; also in verse 19
+   - Latin: Praedicate per Aegyptum, nuntiate Magdole, nuntiate et Memphi atque Taphnis: dicite: consiste, teque compone, nam vorat ensis circa te.
+   - 1738: Prædicate per Aegyptum, nuntiate Magdole, nuntiate et Memphi atque Taphnis: dicite: consiste, teque compone, nam vorat ensis circa te.
+   - WLC: הַגִּ֤ידוּ בְמִצְרַ֙יִם֙ וְהַשְׁמִ֣יעוּ בְמִגְדּ֔וֹל וְהַשְׁמִ֥יעוּ בְנֹ֖ף וּבְתַחְפַּנְחֵ֑ס אִמְר֗וּ הִתְיַצֵּב֙ וְהָכֵ֣ן לָ֔ךְ כִּֽי־אָכְלָ֥ה חֶ֖רֶב סְבִיבֶֽיךָ׃
+   - Vulgate: [Annuntiate Ægypto, et auditum facite in Magdalo, et resonet in Memphis, et in Taphnis: dicite: Sta, et præpara te, quia devorabit gladius ea quæ per circuitum tuum sunt.
+   - LXX: Ἀναγγείλατε εἰς Μαγδωλὸν, καὶ παραγγείλατε εἰς Μέμφιν· εἴπατε, ἐπίστηθι, καὶ ἑτοίμασον, ὅτι κατέφαγε μάχαιρα τὴν σμίλακά σου.
+   - BSB: “Announce it in Egypt, and proclaim it in Migdol; proclaim it in Memphis and Tahpanhes: ‘Take your positions and prepare yourself, for the sword devours those around you.’
+   - KJV: Declare ye in Egypt, and publish in Migdol, and publish in Noph and in Tahpanhes: say ye, Stand fast, and prepare thee; for the sword shall devour round about thee.
+- **48:32** BSB: Two Hebrew manuscripts and LXX; most Hebrew manuscripts to the Sea of Jazer
+   - Latin: Jazerensi ploratu plorabo te, o sabamensis vinea, cujus palmites, trajecto lacu, ad jazerensem lacum pertingunt. In aestatem vindemiamque tuam irruit vastator,
+   - 1738: Iazerensi ploratu plorabo te, o sabamensis vinea, cuius palmites, traiecto lacu, ad iazerensem lacum pertingunt. In æstatem vindemiamque tuam irruit vastator,
+   - WLC: מִבְּכִ֨י יַעְזֵ֤ר אֶבְכֶּה־לָּךְ֙ הַגֶּ֣פֶן שִׂבְמָ֔ה נְטִֽישֹׁתַ֙יִךְ֙ עָ֣בְרוּ יָ֔ם עַ֛ד יָ֥ם יַעְזֵ֖ר נָגָ֑עוּ עַל־קֵיצֵ֥ךְ וְעַל־בְּצִירֵ֖ךְ שֹׁדֵ֥ד נָפָֽל׃
+   - Vulgate: de planctu Jazer plorabo tibi, vinea Sabama. Propagines tuæ transierunt mare; usque ad mare Jazer pervenerunt: super messem tuam et vindemiam tuam prædo irruit.
+   - LXX: Ὡς κλαυθμὸν Ἰαζὴρ ἀποκλαύσομαί σοι ἄμπελος Ἀσερημὰ, κλήματά σου διῆλθε θάλασσαν, πόλεις Ἰαζὴρ ἥψαντο, ἐπὶ ὀπώραν σου, ἐπὶ τρυγηταῖς σου ὄλεθρος ἐπέπεσε.
+   - BSB: I will weep for you, O vine of Sibmah, more than I weep for Jazer. Your tendrils have extended to the sea; they reach even to Jazer. The destroyer has descended on your summer fruit and grape harvest.
+   - KJV: O vine of Sibmah, I will weep for thee with the weeping of Jazer: thy plants are gone over the sea, they reach even to the sea of Jazer: the spoiler is fallen upon thy summer fruits and upon thy vintage.
+
+## Versions: the BSB with MT (4 verses)
+
+- **25:34** BSB: Hebrew; LXX you will fall like the best of the rams
+   - Latin: Ejulate pastores, et quiritate, vos ipsos volutantes, ovium magistri: siquidem, completo ad caedem vestram spatio, dispergemini, et, tamquam elegans supellex, cadetis,
+   - 1738: Eiulate pastores, et quiritate, vos ipsos volutantes, ouium magistri: siquidem, completo ad cædem vestram spatio, dispergemini, et, tamquam elegans supellex, cadetis,
+   - WLC: הֵילִ֨ילוּ הָרֹעִ֜ים וְזַעֲק֗וּ וְהִֽתְפַּלְּשׁוּ֙ אַדִּירֵ֣י הַצֹּ֔אן כִּֽי־מָלְא֥וּ יְמֵיכֶ֖ם לִטְב֑וֹחַ וּתְפוֹצ֣וֹתִיכֶ֔ם וּנְפַלְתֶּ֖ם כִּכְלִ֥י חֶמְדָּֽה׃
+   - Vulgate: Ululate, pastores, et clamate, et aspergite vos cinere, optimates gregis: quia completi sunt dies vestri ut interficiamini, et dissipationes vestræ: et cadetis quasi vasa pretiosa.
+   - LXX: Ἀλαλάξατε ποιμένες, καὶ κεκράξατε, καὶ κόπτεσθε οἱ κριοὶ τῶν προβάτων, ὅτι ἐπληρώθησαν αἱ ἡμέραι ὑμῶν εἰς σφαγὴν, καὶ πεσεῖσθε ὥσπερ οἱ κριοὶ οἱ ἐκλεκτοὶ,
+   - BSB: Wail, you shepherds, and cry out; roll in the dust, you leaders of the flock. For the days of your slaughter have come; you will fall and be shattered like fine pottery.
+   - KJV: ¶ Howl, ye shepherds, and cry; and wallow yourselves in the ashes, ye principal of the flock: for the days of your slaughter and of your dispersions are accomplished; and ye shall fall like a pleasant vessel.
+- **31:32** BSB: Hebrew; LXX for they did not abide in My covenant, and I disregarded them; see also Syriac.
+   - Latin: non quale foedus percussi cum eorum majoribus, tum quum manu prehensos eduxi ex Aegypto, quod quidem meum, eis imperantis, foedus violarunt, inquit Jova.
+   - 1738: non quale fœdus percussi cum eorum maioribus, tum quum manu prehensos eduxi ex Aegypto, quod quidem meum, eis imperantis, fœdus violarunt, inquit Ioua.
+   - WLC: לֹ֣א כַבְּרִ֗ית אֲשֶׁ֤ר כָּרַ֙תִּי֙ אֶת־אֲבוֹתָ֔ם בְּיוֹם֙ הֶחֱזִיקִ֣י בְיָדָ֔ם לְהוֹצִיאָ֖ם מֵאֶ֖רֶץ מִצְרָ֑יִם אֲשֶׁר־הֵ֜מָּה הֵפֵ֣רוּ אֶת־בְּרִיתִ֗י וְאָנֹכִ֛י בָּעַ֥לְתִּי בָ֖ם נְאֻם־יְהוָֽה׃
+   - Vulgate: non secundum pactum quod pepigi cum patribus eorum in die qua apprehendi manum eorum ut educerem eos de terra Ægypti, pactum quod irritum fecerunt: et ego dominatus sum eorum, dicit Dominus.
+   - LXX: οὐ κατὰ τὴν διαθήκην ἣν διεθέμην τοῖς πατράσιν αὐτῶν, ἐν ἡμέρᾳ ἐπιλαβομένου μου τῆς χειρὸς αὐτῶν, ἐξαγαγεῖν αὐτοὺς ἐκ γῆς Αἰγύπτου, ὅτι αὐτοὶ οὐκ ἐνέμειναν ἐν τῇ διαθήκῃ μου, καὶ ἐγὼ ἠμέλησα αὐτῶν, φησὶ Κύριος.
+   - BSB: It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt— a covenant they broke, though I was a husband to them,” declares the LORD.
+   - KJV: Not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which my covenant they brake, although I was an husband unto them, saith the LORD:
+- **42:1** BSB: Hebrew; LXX Azariah; see Jeremiah 43:2.
+   - Latin: Accesserunt igitur omnes militiae duces, et Johannes Careae, et Jezonias, Osajae filius, universusque populus tum parvi, tum magni, ad Jeremiam vatem,
+   - 1738: Accesserunt igitur omnes militiæ duces, et Iohannes Careæ, et Iezonias, Osaiæ filius, vniuersusque populus tum parui, tum magni, ad Ieremiam vatem,
+   - WLC: וַֽיִּגְּשׁוּ֙ כָּל־שָׂרֵ֣י הַחֲיָלִ֔ים וְיֽוֹחָנָן֙ בֶּן־קָרֵ֔חַ וִֽיזַנְיָ֖ה בֶּן־הוֹשַֽׁעְיָ֑ה וְכָל־הָעָ֖ם מִקָּטֹ֥ן וְעַד־גָּדֽוֹל׃
+   - Vulgate: Et accesserunt omnes principes bellatorum, et Johanan filius Caree, et Jezonias filius Osaiæ, et reliquum vulgus, a parvo usque ad magnum,
+   - LXX: Καὶ προσῆλθον πάντες οἱ ἡγεμόνες τῆς δυνάμεως, καὶ Ἰωάναν, καὶ Ἀζαρίας υἱὸς Μαασαίου, καὶ πᾶς ὁ λαὸς ἀπὸ μικροῦ καὶ ἕως μεγάλου,
+   - BSB: Then all the commanders of the forces, along with Johanan son of Kareah, Jezaniah son of Hoshaiah, and all the people from the least to the greatest, approached
+   - KJV: Then all the captains of the forces, and Johanan the son of Kareah, and Jezaniah the son of Hoshaiah, and all the people from the least even unto the greatest, came near,
+- **48:4** BSB: Hebrew; LXX her cries are heard as far away as Zoar
+   - Latin: fracta Moabitis est: edunt ejus parvuli querelam.
+   - 1738: fracta Moabitis est: edunt eius paruuli querelam.
+   - WLC: נִשְׁבְּרָ֖ה מוֹאָ֑ב הִשְׁמִ֥יעוּ זְּעָקָ֖ה צעוריה׃
+   - Vulgate: Contrita est Moab: annuntiate clamorem parvulis ejus.
+   - LXX: Συνετρίβη Μωὰβ, ἀναγγείλατε εἰς Ζογόρα,
+   - BSB: Moab will be shattered; her little ones will cry out.
+   - KJV: Moab is destroyed; her little ones have caused a cry to be heard.
+
+## Versions: the BSB other (3 verses)
+
+- **9:7** BSB: LXX because of the wickedness of
+   - Latin: Itaque sic dicit armipotens Jova; ego eos examinabo ac explorabo: quid enim aliud agerem circa populi mei puellam?
+   - 1738: Itaque sic dicit armipotens Ioua; ego eos examinabo ac explorabo: quid enim aliud agerem circa populi mei puellam?
+   - WLC: לָכֵ֗ן כֹּ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת הִנְנִ֥י צוֹרְפָ֖ם וּבְחַנְתִּ֑ים כִּֽי־אֵ֣יךְ אֶעֱשֶׂ֔ה מִפְּנֵ֖י בַּת־עַמִּֽי׃
+   - Vulgate: Propterea hæc dicit Dominus exercituum: Ecce ego conflabo, et probabo eos: quid enim aliud faciam a facie filiæ populi mei?
+   - LXX: Διατοῦτο τάδε λέγει Κύριος, ἰδοὺ ἐγὼ πυρώσω αὐτοὺς, καὶ δοκιμῶ αὐτούς· ὅτι ποιήσω ἀπὸ προσώπου πονηρίας θυγατρὸς λαοῦ μου.
+   - BSB: Therefore this is what the LORD of Hosts says: “Behold, I will refine them and test them, for what else can I do because of the daughter of My people?
+   - KJV: Therefore thus saith the LORD of hosts, Behold, I will melt them, and try them; for how shall I do for the daughter of my people?
+- **50:21** BSB: LXX Avenge, O sword,
+   - Latin: Adversum terram contumacem proficiscere, et in puniendos incolas grassare: et eos persequens, funditus exscinde: ac quidquid tibi ego imperavi, facito.
+   - 1738: Aduersum terram contumacem proficiscere, et in puniendos incolas grassare: et eos persequens, funditus exscinde: ac quidquid tibi ego imperaui, facito.
+   - WLC: עַל־הָאָ֤רֶץ מְרָתַ֙יִם֙ עֲלֵ֣ה עָלֶ֔יהָ וְאֶל־יוֹשְׁבֵ֖י פְּק֑וֹד חֲרֹ֨ב וְהַחֲרֵ֤ם אַֽחֲרֵיהֶם֙ נְאֻם־יְהוָ֔ה וַעֲשֵׂ֕ה כְּכֹ֖ל אֲשֶׁ֥ר צִוִּיתִֽיךָ׃ ס
+   - Vulgate: Super terram dominantium ascende, et super habitatores ejus visita: dissipa, et interfice quæ post eos sunt, ait Dominus, et fac juxta omnia quæ præcepi tibi.
+   - LXX: λέγει Κύριος. Πικρῶς ἐπίβηθι ἐπʼ αὐτὴν, καὶ ἐπὶ τοὺς κατοικοῦντας ἐπʼ αὐτήν· ἐκδίκησον μάχαιρα, καὶ ἀφάνισον, λέγει Κύριος, καὶ ποίει κατὰ πάντα ὅσα ἐντέλλομαί σοι.
+   - BSB: Go up against the land of Merathaim, and against the residents of Pekod. Kill them and devote them to destruction. Do all that I have commanded you,” declares the LORD.
+   - KJV: ¶ Go up against the land of Merathaim, even against it, and against the inhabitants of Pekod: waste and utterly destroy after them, saith the LORD, and do according to all that I have commanded thee.
+- **51:11** BSB: LXX and some translations of the Hebrew; literally Fill the hand with the shields! or Take up the shields!
+   - Latin: Acuite sagittas, replete pharetras, excit Jova Me dorum regum spiritum, quippe qui Babylonem perdere habeat in animo: quoniam Jovae vindicta est, videlicet ejus templi.
+   - 1738: Acuite sagittas, replete pharetras, excit Ioua Me dorum regum spiritum, quippe qui Babylonem perdere habeat in animo: quoniam Iouæ vindicta est, videlicet eius templi.
+   - WLC: הָבֵ֣רוּ הַחִצִּים֮ מִלְא֣וּ הַשְּׁלָטִים֒ הֵעִ֣יר יְהוָ֗ה אֶת־ר֙וּחַ֙ מַלְכֵ֣י מָדַ֔י כִּֽי־עַל־בָּבֶ֥ל מְזִמָּת֖וֹ לְהַשְׁחִיתָ֑הּ כִּֽי־נִקְמַ֤ת יְהוָה֙ הִ֔יא נִקְמַ֖ת הֵיכָלֽוֹ׃
+   - Vulgate: Acuite sagittas, implete pharetras: suscitavit Dominus spiritum regum Medorum: et contra Babylonem mens ejus est ut perdat eam, quoniam ultio Domini est, ultio templi sui.
+   - LXX: Παρασκευάζετε τὰ τοξεύματα, πληροῦτε τὰς φαρέτρας· ἤγειρε Κύριος τὸ πνεῦμα βασιλέως Μήδων, ὅτι εἰς Βαβυλῶνα ἡ ὀργὴ αὐτοῦ, τοῦ ἐξολοθρεῦσαι αὐτὴν, ὅτι ἐκδίκησις Κυρίου ἐστὶν, ἐκδίκησις λαοῦ αὐτοῦ ἐστιν.
+   - BSB: Sharpen the arrows! Fill the quivers! The LORD has aroused the spirit of the kings of the Medes, because His plan is aimed at Babylon to destroy her, for it is the vengeance of the LORD— vengeance for His temple.
+   - KJV: Make bright the arrows; gather the shields: the LORD hath raised up the spirit of the kings of the Medes: for his device is against Babylon, to destroy it; because it is the vengeance of the LORD, the vengeance of his temple.
+
+## Numbers (21 verses)
+
+Values of the numerals (one and first left out); a word may stand for a number on one side only (*bīnī*, a week, a tithe), so most are nothing.
+
+- **1:2** Hebrew 3, 10; Latin none
+   - Latin: cum quo verba fecit Jova temporibus Josiae, Amonis filii, Judaeae regis, anno ejus regni decimotertio.
+   - 1738: cum quo verba fecit Ioua temporibus Iosiæ, Amonis filii, Iudææ regis, anno eius regni decimotertio.
+   - WLC: אֲשֶׁ֨ר הָיָ֤ה דְבַר־יְהוָה֙ אֵלָ֔יו בִּימֵ֛י יֹאשִׁיָּ֥הוּ בֶן־אָמ֖וֹן מֶ֣לֶךְ יְהוּדָ֑ה בִּשְׁלֹשׁ־עֶשְׂרֵ֥ה שָׁנָ֖ה לְמָלְכֽוֹ׃
+   - Vulgate: Quod factum est verbum Domini ad eum in diebus Josiæ filii Amon, regis Juda, in tertiodecimo anno regni ejus.
+   - LXX: ὡς ἐγενήθη λόγος τοῦ Θεοῦ πρὸς αὐτὸν, ἐν ταῖς ἡμέραις Ἰωσία υἱοῦ Ἀμὼς βασιλέως Ἰούδα, ἔτους τρισκαιδεκάτου ἐν τῇ βασιλείᾳ αὐτοῦ.
+   - BSB: The word of the LORD came to Jeremiah in the thirteenth year of the reign of Josiah son of Amon king of Judah,
+   - KJV: To whom the word of the LORD came in the days of Josiah the son of Amon king of Judah, in the thirteenth year of his reign.
+- **1:13** Hebrew 2; Latin none
+   - Latin: Et iterum me adloquens Jova: quid vides? inquit. Cui ego? ollam ebullientem video ab aquilone spectantem.
+   - 1738: Et iterum me adloquens Ioua: quid vides? inquit. Cui ego? ollam ebullientem video ab aquilone spectantem.
+   - WLC: וַיְהִ֨י דְבַר־יְהוָ֤ה ׀ אֵלַי֙ שֵׁנִ֣ית לֵאמֹ֔ר מָ֥ה אַתָּ֖ה רֹאֶ֑ה וָאֹמַ֗ר סִ֤יר נָפ֙וּחַ֙ אֲנִ֣י רֹאֶ֔ה וּפָנָ֖יו מִפְּנֵ֥י צָפֽוֹנָה׃
+   - Vulgate: Et factum est verbum Domini secundo ad me, dicens: [Quid tu vides?] Et dixi: [Ollam succensam ego video, et faciem ejus a facie aquilonis.]
+   - LXX: Καὶ ἐγένετο λόγος Κυρίου ἐκ δευτέρου πρὸς μὲ, λέγων, τί σὺ ὁρᾷς; καὶ εἶπα, λέβητα ὑποκαιόμενον, καὶ τὸ πρόσωπον αὐτοῦ ἀπὸ προσώπου Βοῤῥᾶ.
+   - BSB: Again the word of the LORD came to me, asking, “What do you see?” “I see a boiling pot,” I replied, “and it is tilting toward us from the north.”
+   - KJV: And the word of the LORD came unto me the second time, saying, What seest thou? And I said, I see a seething pot; and the face thereof is toward the north.
+- **13:3** Hebrew 2; Latin none
+   - Latin: Et Jova mecum iterato locutus est:
+   - 1738: Et Ioua mecum iterato locutus est:
+   - WLC: וַיְהִ֧י דְבַר־יְהוָ֛ה אֵלַ֖י שֵׁנִ֥ית לֵאמֹֽר׃
+   - Vulgate: Et factus est sermo Domini ad me secundo, dicens:
+   - LXX: Καὶ ἐγενήθη λόγος Κυρίου πρὸς μὲ, λέγων,
+   - BSB: Then the word of the LORD came to me a second time:
+   - KJV: And the word of the LORD came unto me the second time, saying,
+- **15:3** Hebrew 4; Latin none
+   - Latin: in eosque quatuor poenarum generibus animadvertam, inquit Jova, ferro, necando: canibus, laniando: et aeriis avibus, terrestribusque belluis vorando atque corrumpendo:
+   - 1738: in eosque quatuor pœnarum generibus animaduertam, inquit Ioua, ferro, necando: canibus, laniando: et aeriis auibus, terrestribusque belluis vorando atque corrumpendo:
+   - WLC: וּפָקַדְתִּ֨י עֲלֵיהֶ֜ם אַרְבַּ֤ע מִשְׁפָּחוֹת֙ נְאֻם־יְהוָ֔ה אֶת־הַחֶ֣רֶב לַֽהֲרֹ֔ג וְאֶת־הַכְּלָבִ֖ים לִסְחֹ֑ב וְאֶת־ע֧וֹף הַשָּׁמַ֛יִם וְאֶת־בֶּהֱמַ֥ת הָאָ֖רֶץ לֶאֱכֹ֥ל וּלְהַשְׁחִֽית׃
+   - Vulgate: Et visitabo super eos quatuor species, dicit Dominus: gladium ad occisionem, et canes ad lacerandum, et volatilia cæli et bestias terræ ad devorandum et dissipandum.
+   - LXX: Καὶ ἐκδικήσω ἐπʼ αὐτοὺς τέσσαρα εἴδη, λέγει Κύριος· τὴν μάχαιραν εἰς σφαγὴν, καὶ τοὺς κύνας εἰς διασπασμὸν, καὶ τὰ θηρία τῆς γῆς, καὶ τὰ πετεινὰ τοῦ οὐρανοῦ εἰς βρῶσιν καὶ διαφθοράν.
+   - BSB: I will appoint over them four kinds of destroyers, declares the LORD: the sword to kill, the dogs to drag away, and the birds of the air and beasts of the earth to devour and destroy.
+   - KJV: And I will appoint over them four kinds, saith the LORD: the sword to slay, and the dogs to tear, and the fowls of the heaven, and the beasts of the earth, to devour and destroy.
+- **15:9** Hebrew 7; Latin none
+   - Latin: Interit septipara, animam exhalat: occidit sol ejus de die: pudet eam turpiter, et eorum reliquias hostili ferro objiciam, inquit Jova.
+   - 1738: Interit septipara, animam exhalat: occidit sol eius de die: pudet eam turpiter, et eorum reliquias hostili ferro obiiciam, inquit Ioua.
+   - WLC: אֻמְלְלָ֞ה יֹלֶ֣דֶת הַשִּׁבְעָ֗ה נָפְחָ֥ה נַפְשָׁ֛הּ באה שִׁמְשָׁ֛הּ בְּעֹ֥ד יוֹמָ֖ם בּ֣וֹשָׁה וְחָפֵ֑רָה וּשְׁאֵֽרִיתָ֗ם לַחֶ֧רֶב אֶתֵּ֛ן לִפְנֵ֥י אֹיְבֵיהֶ֖ם נְאֻם־יְהוָֽה׃ ס
+   - Vulgate: Infirmata est quæ peperit septem; defecit anima ejus: occidit ei sol cum adhuc esset dies: confusa est, et erubuit: et residuos ejus in gladium dabo in conspectu inimicorum eorum, ait Dominus.]
+   - LXX: Ἐκενώθη ἡ τίκτουσα ἑπτὰ, ἀπεκάκησεν ἡ ψυχὴ αὐτῆς, ἐπέδυ ὁ ἥλιος αὐτῇ ἔτι μεσούσης τῆς ἡμέρας, κατῃσχύνθη καὶ ὠνειδίσθη· τοὺς καταλοίπους αὐτῶν εἰς μάχαιραν δώσω ἐναντίον τῶν ἐχθρῶν αὐτῶν.
+   - BSB: The mother of seven will grow faint; she will breathe her last breath. Her sun will set while it is still day; she will be disgraced and humiliated. And the rest I will put to the sword in the presence of their enemies,” declares the LORD.
+   - KJV: She that hath borne seven languisheth: she hath given up the ghost; her sun is gone down while it was yet day: she hath been ashamed and confounded: and the residue of them will I deliver to the sword before their enemies, saith the LORD.
+- **16:18** Hebrew none; Latin 2
+   - Latin: pensabo prius duplo eorum crimen atque peccatum, qui flagitiorum suorum cadavere terram meam polluerint, suisque sceleribus meam possessionem repleverint.
+   - 1738: pensabo prius duplo eorum crimen atque peccatum, qui flagitiorum suorum cadauere terram meam polluerint, suisque sceleribus meam possessionem repleuerint.
+   - WLC: וְשִׁלַּמְתִּ֣י רִֽאשׁוֹנָ֗ה מִשְׁנֵ֤ה עֲוֺנָם֙ וְחַטָּאתָ֔ם עַ֖ל חַלְּלָ֣ם אֶת־אַרְצִ֑י בְּנִבְלַ֤ת שִׁקּֽוּצֵיהֶם֙ וְתוֹעֲב֣וֹתֵיהֶ֔ם מָלְא֖וּ אֶת־נַחֲלָתִֽי׃ ס
+   - Vulgate: Et reddam primum duplices iniquitates et peccata eorum, quia contaminaverunt terram meam in morticinis idolorum suorum, et abominationibus suis impleverunt hæreditatem meam.
+   - LXX: Καὶ ἀνταποδώσω διπλὰς τὰς κακίας αὐτῶν, καὶ τὰς ἁμαρτίας αὐτῶν, ἐφʼ αἷς ἐβεβήλωσαν τὴν γῆν μου ἐν τοῖς θνησιμαίοις τῶν βδελυγμάτων αὐτῶν, καὶ ἐν ταῖς ἀνομίαις αὐτῶν, ἐν αἷς ἐπλημμέλησαν τὴν κληρονομίαν μου.
+   - BSB: And I will first repay them double their iniquity and their sin, because they have defiled My land with the carcasses of their detestable idols, and they have filled My inheritance with their abominations.”
+   - KJV: And first I will recompense their iniquity and their sin double; because they have defiled my land, they have filled mine inheritance with the carcases of their detestable and abominable things.
+- **17:18** Hebrew none; Latin 2
+   - Latin: Frustrentur insectatores mei, neque frustrer ego: paveant illi, neque paveam ego: invehe illis tempus malum, eosque duplici clade frangito.
+   - 1738: Frustrentur insectatores mei, neque frustrer ego: paueant illi, neque paueam ego: inuehe illis tempus malum, eosque duplici clade frangito.
+   - WLC: יֵבֹ֤שׁוּ רֹדְפַי֙ וְאַל־אֵבֹ֣שָׁה אָ֔נִי יֵחַ֣תּוּ הֵ֔מָּה וְאַל־אֵחַ֖תָּה אָ֑נִי הָבִ֤יא עֲלֵיהֶם֙ י֣וֹם רָעָ֔ה וּמִשְׁנֶ֥ה שִׁבָּר֖וֹן שָׁבְרֵֽם׃ ס
+   - Vulgate: Confundantur qui me persequuntur, et non confundar ego: paveant illi, et non paveam ego: induc super eos diem afflictionis, et duplici contritione contere eos.]
+   - LXX: Καταισχυνθήτωσαν οἱ διώκοντές με, καὶ μὴ καταισχυνθείην ἐγώ· πτοηθείησαν αὐτοὶ, καὶ μὴ πτοηθείην ἐγώ· ἐπάγαγε ἐπʼ αὐτοὺς ἡμέραν πονηρὰν, δισσὸν σύντριμμα σύντριψον αὐτούς.
+   - BSB: Let my persecutors be put to shame, but do not let me be put to shame. Let them be terrified, but do not let me be terrified. Bring upon them the day of disaster and shatter them with double destruction.
+   - KJV: Let them be confounded that persecute me, but let not me be confounded: let them be dismayed, but let not me be dismayed: bring upon them the day of evil, and destroy them with double destruction.
+- **32:1** Hebrew 8, 10; Latin 10
+   - Latin: Sermo ad Jeremiam habitus a Jova, anno Sedeciae Judaeae regis decimo, qui annus est Nabuchodonosoris duodevicesimus,
+   - 1738: Sermo ad Ieremiam habitus a Ioua, anno Sedeciæ Iudææ regis decimo, qui annus est Nabuchodonosoris duodeuicesimus,
+   - WLC: הַדָּבָ֞ר אֲשֶׁר־הָיָ֤ה אֶֽל־יִרְמְיָ֙הוּ֙ מֵאֵ֣ת יְהוָ֔ה בשנת הָעֲשִׂרִ֔ית לְצִדְקִיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה הִ֧יא הַשָּׁנָ֛ה שְׁמֹנֶֽה־עֶשְׂרֵ֥ה שָׁנָ֖ה לִנְבֽוּכַדְרֶאצַּֽר׃
+   - Vulgate: Verbum quod factum est ad Jeremiam a Domino, in anno decimo Sedeciæ regis Juda, ipse est annus decimusoctavus Nabuchodonosor.
+   - LXX: Ὁ ΛΟΓΟΣ ὁ γενόμενος παρὰ Κυρίου πρὸς Ἱερεμίαν ἐν τῷ ἐνιαυτῷ δεκάτῳ βασιλεῖ Σεδεκίᾳ, οὗτος ἐνιαυτὸς ὀκτωκαιδέκατος τῷ βασιλεῖ Ναβουχοδονόσορ βασιλεῖ Βαβυλῶνος.
+   - BSB: This is the word that came to Jeremiah from the LORD in the tenth year of Zedekiah king of Judah, which was the eighteenth year of Nebuchadnezzar.
+   - KJV: The word that came to Jeremiah from the LORD in the tenth year of Zedekiah king of Judah, which was the eighteenth year of Nebuchadrezzar.
+- **33:1** Hebrew 2; Latin none
+   - Latin: Locutus est item Jova iterum cum Jeremia, adhuc concluso in carceris atrio, his verbis:
+   - 1738: Locutus est item Ioua iterum cum Ieremia, adhuc concluso in carceris atrio, his verbis:
+   - WLC: וַיְהִ֧י דְבַר־יְהוָ֛ה אֶֽל־יִרְמְיָ֖הוּ שֵׁנִ֑ית וְהוּא֙ עוֹדֶ֣נּוּ עָצ֔וּר בַּחֲצַ֥ר הַמַּטָּרָ֖ה לֵאמֹֽר׃
+   - Vulgate: Et factum est verbum Domini ad Jeremiam secundo, cum adhuc clausus esset in atrio carceris, dicens:
+   - LXX: Καὶ ἐγένετο λόγος Κυρίου πρὸς Ἱερεμίαν δεύτερον, καὶ αὐτὸς ἦν ἔτι δεδεμένος ἐν τῇ αὐλῇ τῆς φυλακῆς, λέγων,
+   - BSB: While Jeremiah was still confined in the courtyard of the guard, the word of the LORD came to him a second time:
+   - KJV: Moreover the word of the LORD came unto Jeremiah the second time, while he was yet shut up in the court of the prison, saying,
+- **36:23** Hebrew 3, 4; Latin none
+   - Latin: Is lectis a Judi tribus aut quatuor paginis, volumen scalpro librario dissecuit, et in foculi ignem conjecit, ita ut totum volumen eo foculi igne consumeretur;
+   - 1738: Is lectis a Iudi tribus aut quatuor paginis, volumen scalpro librario dissecuit, et in foculi ignem coniecit, ita vt totum volumen eo foculi igne consumeretur;
+   - WLC: וַיְהִ֣י ׀ כִּקְר֣וֹא יְהוּדִ֗י שָׁלֹ֣שׁ דְּלָתוֹת֮ וְאַרְבָּעָה֒ יִֽקְרָעֶ֙הָ֙ בְּתַ֣עַר הַסֹּפֵ֔ר וְהַשְׁלֵ֕ךְ אֶל־הָאֵ֖שׁ אֲשֶׁ֣ר אֶל־הָאָ֑ח עַד־תֹּם֙ כָּל־הַמְּגִלָּ֔ה עַל־הָאֵ֖שׁ אֲשֶׁ֥ר עַל־הָאָֽח׃
+   - Vulgate: Cumque legisset Judi tres pagellas vel quatuor, scidit illud scalpello scribæ, et projecit in ignem qui erat super arulam, donec consumeretur omne volumen igni qui erat in arula.
+   - LXX: Καὶ ἐγενήθη ἀναγινώσκοντος Ἰουδὶν τρεῖς σελίδας καὶ τέσσαρας, ἀπέτεμεν αὐτὰς τῷ ξυρῷ τοῦ γραμματέως, καὶ ἔῤῥιπτεν εἰς τὸ πῦρ τὸ ἐπὶ τῆς ἐσχάρας, ἕως ἐξέλιπε πᾶς ὁ χάρτης εἰς τὸ πῦρ τὸ ἐπὶ τῆς ἐσχάρας.
+   - BSB: And as soon as Jehudi had read three or four columns, Jehoiakim would cut them off with a scribe’s knife and throw them into the firepot, until the entire scroll had been consumed by the fire.
+   - KJV: And it came to pass, that when Jehudi had read three or four leaves, he cut it with the penknife, and cast it into the fire that was on the hearth, until all the roll was consumed in the fire that was on the hearth.
+- **39:4** Hebrew none; Latin 2
+   - Latin: Quibus visis, Sedecias Judaeae rex, et omnes milites aufugerunt: et ex urbe noctu egressi, regiorum hortorum via, per portam, duobus muris interpositam, profecti sunt per campestria.
+   - 1738: Quibus visis, Sedecias Iudææ rex, et omnes milites aufugerunt: et ex vrbe noctu egressi, regiorum hortorum via, per portam, duobus muris interpositam, profecti sunt per campestria.
+   - WLC: וַיְהִ֡י כַּאֲשֶׁ֣ר רָ֠אָם צִדְקִיָּ֨הוּ מֶֽלֶךְ־יְהוּדָ֜ה וְכֹ֣ל ׀ אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַֽ֠יִּבְרְחוּ וַיֵּצְא֨וּ לַ֤יְלָה מִן־הָעִיר֙ דֶּ֚רֶךְ גַּ֣ן הַמֶּ֔לֶךְ בְּשַׁ֖עַר בֵּ֣ין הַחֹמֹתָ֑יִם וַיֵּצֵ֖א דֶּ֥רֶךְ הָעֲרָבָֽה׃
+   - Vulgate: Cumque vidisset eos Sedecias rex Juda, et omnes viri bellatores, fugerunt: et egressi sunt nocte de civitate per viam horti regis, et per portam quæ erat inter duos muros, et egressi sunt ad viam deserti.
+   - BSB: When Zedekiah king of Judah and all the soldiers saw them, they fled. They left the city at night by way of the king’s garden, through the gate between the two walls, and they went out along the route to the Arabah.
+   - KJV: ¶ And it came to pass, that when Zedekiah the king of Judah saw them, and all the men of war, then they fled, and went forth out of the city by night, by the way of the king’s garden, by the gate betwixt the two walls: and he went out the way of the plain.
+- **41:4** Hebrew 2; Latin none
+   - Latin: Secundo die post interfectum, nemine sciente, Godoliam,
+   - 1738: Secundo die post interfectum, nemine sciente, Godoliam,
+   - WLC: וַיְהִ֛י בַּיּ֥וֹם הַשֵּׁנִ֖י לְהָמִ֣ית אֶת־גְּדַלְיָ֑הוּ וְאִ֖ישׁ לֹ֥א יָדָֽע׃
+   - Vulgate: Secundo autem die postquam occiderat Godoliam, nullo adhuc sciente,
+   - LXX: Καὶ ἐγένετο τῇ ἡμέρᾳ τῇ δευτέρᾳ πατάξαντος αὐτοῦ τὸν Γοδολίαν, καὶ ἄνθρωπος οὐκ ἔγνω.
+   - BSB: On the second day after the murder of Gedaliah, when no one yet knew about it,
+   - KJV: And it came to pass the second day after he had slain Gedaliah, and no man knew it,
+- **43:9** Hebrew none; Latin 2
+   - Latin: sume manu duos magnos lapides, et eos in argilla, in figlina, quae Taphnis est, pro foribus domus Pharaonis, spectantibus Judaeis hominibus, abdito,
+   - 1738: sume manu duos magnos lapides, et eos in argilla, in figlina, quæ Taphnis est, pro foribus domus Pharaonis, spectantibus Iudæis hominibus, abdito,
+   - WLC: קַ֣ח בְּיָדְךָ֞ אֲבָנִ֣ים גְּדֹל֗וֹת וּטְמַנְתָּ֤ם בַּמֶּ֙לֶט֙ בַּמַּלְבֵּ֔ן אֲשֶׁ֛ר בְּפֶ֥תַח בֵּית־פַּרְעֹ֖ה בְּתַחְפַּנְחֵ֑ס לְעֵינֵ֖י אֲנָשִׁ֥ים יְהוּדִֽים׃
+   - Vulgate: Sume lapides grandes in manu tua, et abscondes eos in crypta quæ est sub muro latericio in porta domus Pharaonis in Taphnis, cernentibus viris Judæis:
+   - LXX: λάβε σεαυτῷ λίθους μεγάλους, καὶ κατάκρυψον αὐτοὺς ἐν προθύροις, ἐν πύλῃ τῆς οἰκίας Φαραὼ ἐν Τάφνας, κατʼ ὀφθαλμοὺς ἀνδρῶν Ἰούδα,
+   - BSB: “In the sight of the Jews, pick up some large stones and bury them in the clay of the brick pavement at the entrance to Pharaoh’s palace at Tahpanhes.
+   - KJV: Take great stones in thine hand, and hide them in the clay in the brickkiln, which is at the entry of Pharaoh’s house in Tahpanhes, in the sight of the men of Judah;
+- **48:34** Hebrew 3; Latin none
+   - Latin: Ex Hesebonis clamore ad Eleale, ad Jasam edunt vocem, a Sigori ad Horonaimam, vitulam trimam: nempe etiam nemrimana aqua redigetur in vastitatem,
+   - 1738: Ex Hesebonis clamore ad Eleale, ad Iasam edunt vocem, a Sigori ad Horonaimam, vitulam trimam: nempe etiam nemrimana aqua redigetur in vastitatem,
+   - WLC: מִזַּעֲקַ֨ת חֶשְׁבּ֜וֹן עַד־אֶלְעָלֵ֗ה עַד־יַ֙הַץ֙ נָתְנ֣וּ קוֹלָ֔ם מִצֹּ֙עַר֙ עַד־חֹ֣רֹנַ֔יִם עֶגְלַ֖ת שְׁלִֽשִׁיָּ֑ה כִּ֚י גַּם־מֵ֣י נִמְרִ֔ים לִמְשַׁמּ֖וֹת יִהְיֽוּ׃
+   - Vulgate: De clamore Hesebon usque Eleale et Jasa, dederunt vocem suam; a Segor usque ad Oronaim, vitula conternante: aquæ quoque Nemrim pessimæ erunt.
+   - LXX: αἱ δὲ ἀπὸ κραυγῆς Ἐσεβὼν ἕως Αἰτὰμ αἱ πόλεις αὐτῶν ἔδωκαν φωνὴν αὐτῶν, ἀπὸ Ζογὸρ ἕως Ὠρωναὶμ, καὶ ἀγγελίαν σαλασία, ὅτι καὶ τὸ ὕδωρ Νεβρεὶν εἰς κατάκαυμα ἔσται.
+   - BSB: There is a cry from Heshbon to Elealeh; they raise their voices to Jahaz, from Zoar to Horonaim and Eglath-shelishiyah; for even the waters of Nimrim have dried up.
+   - KJV: From the cry of Heshbon even unto Elealeh, and even unto Jahaz, have they uttered their voice, from Zoar even unto Horonaim, as an heifer of three years old: for the waters also of Nimrim shall be desolate.
+- **49:36** Hebrew 4; Latin none
+   - Latin: adductisque in Elamitas quatuor ventis ex quatuor caeli extremis, eos in omnes hos ventos dispergam; nec erit ulla gens, quo non veniant disjecti Elamitae:
+   - 1738: adductisque in Elamitas quatuor ventis ex quatuor cæli extremis, eos in omnes hos ventos dispergam; nec erit vlla gens, quo non veniant disiecti Elamitæ:
+   - WLC: וְהֵבֵאתִ֨י אֶל־עֵילָ֜ם אַרְבַּ֣ע רוּח֗וֹת מֵֽאַרְבַּע֙ קְצ֣וֹת הַשָּׁמַ֔יִם וְזֵ֣רִתִ֔ים לְכֹ֖ל הָרֻח֣וֹת הָאֵ֑לֶּה וְלֹֽא־יִהְיֶ֣ה הַגּ֔וֹי אֲשֶׁ֛ר לֹֽא־יָב֥וֹא שָׁ֖ם נִדְּחֵ֥י עולם׃
+   - Vulgate: et inducam super Ælam quatuor ventos a quatuor plagis cæli, et ventilabo eos in omnes ventos istos, et non erit gens ad quam non perveniant profugi Ælam.
+   - LXX: Καὶ ἐπάξω ἐπὶ Αἰλὰμ τέσσαρας ἀνέμους ἐκ τῶν τεσσάρων ἄκρων τοῦ οὐρανοῦ, καὶ διασπερῶ αὐτοὺς ἐν πᾶσι τοῖς ἀνέμοις τούτοις, καὶ οὐκ ἔσται ἔθνος ὃ οὐχ ἥξει ἐκεῖ, οἱ ἐξωσμένοι Αἰλάμ.
+   - BSB: I will bring the four winds against Elam from the four corners of the heavens, and I will scatter them to all these winds. There will not be a nation to which Elam’s exiles will not go.
+   - KJV: And upon Elam will I bring the four winds from the four quarters of heaven, and will scatter them toward all those winds; and there shall be no nation whither the outcasts of Elam shall not come.
+- **52:7** Hebrew none; Latin 2
+   - Latin: irruptum est in urbem, omnesque milites aufugerunt, et ex urbe per noctem egressi via portae, quae erat inter duos muros, secundum regios hortos, circumsidentibus urbem Chaldaeis, abierunt via campestri.
+   - 1738: irruptum est in vrbem, omnesque milites aufugerunt, et ex vrbe per noctem egressi via portæ, quæ erat inter duos muros, secundum regios hortos, circumsidentibus vrbem Chaldæis, abierunt via campestri.
+   - WLC: וַתִּבָּקַ֣ע הָעִ֗יר וְכָל־אַנְשֵׁ֣י הַמִּלְחָמָ֡ה יִבְרְחוּ֩ וַיֵּצְא֨וּ מֵהָעִ֜יר לַ֗יְלָה דֶּ֜רֶךְ שַׁ֤עַר בֵּין־הַחֹמֹתַ֙יִם֙ אֲשֶׁר֙ עַל־גַּ֣ן הַמֶּ֔לֶךְ וְכַשְׂדִּ֥ים עַל־הָעִ֖יר סָבִ֑יב וַיֵּלְכ֖וּ דֶּ֥רֶךְ הָעֲרָבָֽה׃
+   - Vulgate: Et dirupta est civitas, et omnes viri bellatores ejus fugerunt, exieruntque de civitate nocte, per viam portæ quæ est inter duos muros, et ducit ad hortum regis, Chaldæis obsidentibus urbem in gyro, et abierunt per viam quæ ducit in eremum.
+   - LXX: Καὶ διεκόπη ἡ πόλις, καὶ πάντες οἱ ἄνδρες οἱ πολεμισταὶ ἐξῆλθον νυκτὸς κατὰ τὴν ὁδὸν τῆς πύλης, ἀναμέσον τοῦ τείχους, καὶ τοῦ προτειχίσματος, ὃ ἦν κατὰ τὸν κῆπον τοῦ βασιλέως, καὶ οἱ Χαλδαῖοι ἐπὶ τῆς πόλεως κύκλῳ, καὶ ἐπορεύθησαν ὁδὸν τὴν εἰς ἄραβα,
+   - BSB: Then the city was breached; and though the Chaldeans had surrounded the city, all the men of war fled the city by night by way of the gate between the two walls near the king’s garden. They headed toward the Arabah,
+   - KJV: Then the city was broken up, and all the men of war fled, and went forth out of the city by night by the way of the gate between the two walls, which was by the king’s garden; (now the Chaldeans were by the city round about:) and they went by the way of the plain.
+- **52:12** Hebrew 5, 9, 10; Latin 5, 10
+   - Latin: Mensis autem quinti die decimo, qui annus erat Nabuchodonosoris Babyloniae regis undevicesimus, venit Nabuzardan magister equitum, Babyloniae regis minister, Hierosolymam,
+   - 1738: Mensis autem quinti die decimo, qui annus erat Nabuchodonosoris Babyloniæ regis vndeuicesimus, venit Nabuzardan magister equitum, Babyloniæ regis minister, Hierosolymam,
+   - WLC: וּבַחֹ֤דֶשׁ הַֽחֲמִישִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ הִ֗יא שְׁנַת֙ תְּשַֽׁע־עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֑ל בָּ֗א נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים עָמַ֛ד לִפְנֵ֥י מֶֽלֶךְ־בָּבֶ֖ל בִּירוּשָׁלִָֽם׃
+   - Vulgate: In mense autem quinto, decima mensis, ipse est annus nonusdecimus Nabuchodonosor regis Babylonis, venit Nabuzardan princeps militiæ, qui stabat coram rege Babylonis, in Jerusalem,
+   - LXX: Καὶ ἐν μηνὶ πέμπτῳ, δεκάτῃ τοῦ μηνὸς, ἦλθε Ναβουζαρδὰν ὁ ἀρχιμάγειρος, ἑστηκὼς κατὰ πρόσωπον τοῦ βασιλέως Βαβυλῶνος, εἰς Ἱερουσαλὴμ,
+   - BSB: On the tenth day of the fifth month, in the nineteenth year of Nebuchadnezzar’s reign over Babylon, Nebuzaradan captain of the guard, a servant of the king of Babylon, entered Jerusalem.
+   - KJV: ¶ Now in the fifth month, in the tenth day of the month, which was the nineteenth year of Nebuchadrezzar king of Babylon, came Nebuzar-adan, captain of the guard, which served the king of Babylon, into Jerusalem,
+- **52:21** Hebrew 2, 4, 8, 10; Latin 2, 8, 10
+   - Latin: Patebat autem duodeviginti cubitos in altitudinem columna una, ambitu duodecim cubitorum, quatuor digitos crassa, concava,
+   - 1738: Patebat autem duodeuiginti cubitos in altitudinem columna vna, ambitu duodecim cubitorum, quatuor digitos crassa, concaua,
+   - WLC: וְהָעַמּוּדִ֗ים שְׁמֹנֶ֨ה עֶשְׂרֵ֤ה אַמָּה֙ קומה הָעַמֻּ֣ד הָאֶחָ֔ד וְח֛וּט שְׁתֵּים־עֶשְׂרֵ֥ה אַמָּ֖ה יְסֻבֶּ֑נּוּ וְעָבְי֛וֹ אַרְבַּ֥ע אַצְבָּע֖וֹת נָבֽוּב׃
+   - Vulgate: De columnis autem decem et octo cubiti altitudinis erant in columna una, et funiculus duodecim cubitorum circuibat eam: porro grossitudo ejus quatuor digitorum, et intrinsecus cava erat.
+   - LXX: Καὶ οἱ στύλοι τριακονταπέντε πηχῶν ὕψος τοῦ στύλου τοῦ ἑνὸς, καὶ σπαρτίον δώδεκα πήχεων περιεκύκλου αὐτὸν, καὶ τὸ πάχος αὐτοῦ δακτύλων τεσσάρων κύκλῳ,
+   - BSB: Each pillar was eighteen cubits tall and twelve cubits in circumference; each was hollow, four fingers thick.
+   - KJV: And concerning the pillars, the height of one pillar was eighteen cubits; and a fillet of twelve cubits did compass it; and the thickness thereof was four fingers: it was hollow.
+- **52:29** Hebrew 2, 8, 10, 30, 100; Latin 2, 8, 30, 100
+   - Latin: Anno Nabuchodonosoris duodevicesimo transtulit Hierosolymis capita octingenta triginta duo.
+   - 1738: Anno Nabuchodonosoris duodeuicesimo transtulit Hierosolymis capita octingenta triginta duo.
+   - WLC: בִּשְׁנַ֛ת שְׁמוֹנֶ֥ה עֶשְׂרֵ֖ה לִנְבֽוּכַדְרֶאצַּ֑ר מִיר֣וּשָׁלִַ֔ם נֶ֕פֶשׁ שְׁמֹנֶ֥ה מֵא֖וֹת שְׁלֹשִׁ֥ים וּשְׁנָֽיִם׃
+   - Vulgate: in anno octavodecimo Nabuchodonosor, de Jerusalem animas octingentas triginta duas:
+   - BSB: in Nebuchadnezzar’s eighteenth year, 832 people from Jerusalem;
+   - KJV: In the eighteenth year of Nebuchadrezzar he carried away captive from Jerusalem eight hundred thirty and two persons:
+- **52:30** Hebrew 3, 4, 5, 6, 7, 20, 40, 100, 1000; Latin 6, 7, 100, 1000
+   - Latin: Anno Nabuchodonosoris vicesimotertio transtulit Nabuzardan magister equitum Judaeorum capita septingenta quadragintaquinque, quorum omnium capitum summa efficitur quatuor millia sexcenta.
+   - 1738: Anno Nabuchodonosoris vicesimotertio transtulit Nabuzardan magister equitum Iudæorum capita septingenta quadragintaquinque, quorum omnium capitum summa efficitur quatuor millia sexcenta.
+   - WLC: בִּשְׁנַ֨ת שָׁלֹ֣שׁ וְעֶשְׂרִים֮ לִנְבֽוּכַדְרֶאצַּר֒ הֶגְלָ֗ה נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים יְהוּדִ֕ים נֶ֕פֶשׁ שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֣ים וַחֲמִשָּׁ֑ה כָּל־נֶ֕פֶשׁ אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃ פ
+   - Vulgate: in anno vigesimo tertio Nabuchodonosor, transtulit Nabuzardan magister militiæ animas Judæorum septingentas quadraginta quinque. Omnes ergo animæ, quatuor millia sexcentæ.
+   - BSB: in Nebuchadnezzar’s twenty-third year, Nebuzaradan captain of the guard carried away 745 Jews. So in all, 4,600 people were taken away.
+   - KJV: In the three and twentieth year of Nebuchadrezzar Nebuzar-adan the captain of the guard carried away captive of the Jews seven hundred forty and five persons: all the persons were four thousand and six hundred.
+- **52:31** Hebrew 2, 5, 7, 10, 20, 30; Latin 2, 10
+   - Latin: Anno autem tricesimoseptimo exsilii Joachinis Judaeae regis, duodecimi mensis die vicesimoquarto, curavit Evilmerodachus Babyloniae rex, quo anno regnum iniit, extrahendum ex carcere Joachinem Judaeae regem,
+   - 1738: Anno autem tricesimoseptimo exsilii Ioachinis Iudææ regis, duodecimi mensis die vicesimoquarto, curauit Euilmerodachus Babyloniæ rex, quo anno regnum iniit, extrahendum ex carcere Ioachinem Iudææ regem,
+   - WLC: וַיְהִי֩ בִשְׁלֹשִׁ֨ים וָשֶׁ֜בַע שָׁנָ֗ה לְגָלוּת֙ יְהוֹיָכִ֣ן מֶֽלֶךְ־יְהוּדָ֔ה בִּשְׁנֵ֤ים עָשָׂר֙ חֹ֔דֶשׁ בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה לַחֹ֑דֶשׁ נָשָׂ֡א אֱוִ֣יל מְרֹדַךְ֩ מֶ֨לֶךְ בָּבֶ֜ל בִּשְׁנַ֣ת מַלְכֻת֗וֹ אֶת־רֹאשׁ֙ יְהוֹיָכִ֣ין מֶֽלֶךְ־יְהוּדָ֔ה וַיֹּצֵ֥א אוֹת֖וֹ מִבֵּ֥ית הכליא׃
+   - Vulgate: Et factum est in trigesimo septimo anno transmigrationis Joachin regis Juda, duodecimo mense, vigesima quinta mensis, elevavit Evilmerodach rex Babylonis, ipso anno regni sui, caput Joachin regis Juda, et eduxit eum de domo carceris.
+   - LXX: Καὶ ἐγένετο ἐν τῷ τριακοστῷ καὶ ἑβδόμῳ ἔτει, ἀποικισθέντος τοῦ Ἰωακεὶμ βασιλέως Ἰούδα, ἐν τῷ δωδεκάτῳ μηνὶ, ἐν τῇ τετράδι καὶ εἰκάδι τοῦ μηνὸς, ἔλαβεν Οὐλαιμαδάχὰρ βασιλεὺς Βαβυλῶνος, ἐν τῷ ἐνιαυτῷ ᾧ ἐβασίλευσε, τὴν κεφαλὴν Ἰωακεὶμ βασιλέως Ἰούδα, καὶ ἔκειρεν αὐτὸν, καὶ ἐξήγαγεν αὐτὸν ἐξ οἰκίας ἧς ἐφυλάσσετο,
+   - BSB: On the twenty-fifth day of the twelfth month of the thirty-seventh year of the exile of Jehoiachin king of Judah, in the first year of the reign of Evil-merodach king of Babylon, he pardoned Jehoiachin king of Judah and released him from prison.
+   - KJV: ¶ And it came to pass in the seven and thirtieth year of the captivity of Jehoiachin king of Judah, in the twelfth month, in the five and twentieth day of the month, that Evil-merodach king of Babylon in the first year of his reign lifted up the head of Jehoiachin king of Judah, and brought him forth out of prison,
+
+## Short (2 verses)
+
+Latin words against Hebrew words, below 0.5 of the book's median ratio.
+
+- **48:23** 3 Latin words, 8 Hebrew
+   - Latin: Cariathaima, Bethgamule, Bethmaone,
+   - 1738: Cariathaima, Bethgamule, Bethmaone,
+   - WLC: וְעַ֧ל קִרְיָתַ֛יִם וְעַל־בֵּ֥ית גָּמ֖וּל וְעַל־בֵּ֥ית מְעֽוֹן׃
+   - Vulgate: et super Cariathaim, et super Bethgamul, et super Bethmaon,
+   - LXX: καὶ ἐπὶ Καριαθαὶμ, καὶ ἐπʼ οἶκον Γαιμὼλ, καὶ ἐπʼ οἶκον Μαὼν,
+   - BSB: upon Kiriathaim, Beth-gamul, and Beth-meon,
+   - KJV: And upon Kiriathaim, and upon Beth-gamul, and upon Beth-meon,
+- **52:34** 9 Latin words, 17 Hebrew
+   - Latin: et quotidiano demenso ex regio penu aluit, quamdiu vixit.
+   - 1738: et quotidiano demenso ex regio penu aluit, quamdiu vixit.
+   - WLC: וַאֲרֻחָת֗וֹ אֲרֻחַת֩ תָּמִ֨יד נִתְּנָה־לּ֜וֹ מֵאֵ֧ת מֶֽלֶךְ־בָּבֶ֛ל דְּבַר־י֥וֹם בְּיוֹמ֖וֹ עַד־י֣וֹם מוֹת֑וֹ כֹּ֖ל יְמֵ֥י חַיָּֽיו׃
+   - Vulgate: Et cibaria ejus, cibaria perpetua dabantur ei a rege Babylonis, statuta per singulos dies, usque ad diem mortis suæ, cunctis diebus vitæ ejus.
+   - LXX: Καὶ ἡ σύνταξις αὐτῷ ἐδίδοτο διαπαντὸς παρὰ τοῦ βασιλέως Βαβυλῶνος ἐξ ἡμέρας εἰς ἡμέραν, ἕως ἡμέρας ἧς ἀπέθανε.
+   - BSB: And the king of Babylon provided Jehoiachin a daily portion for the rest of his life, until the day of his death.
+   - KJV: And for his diet, there was a continual diet given him of the king of Babylon, every day a portion until the day of his death, all the days of his life.
