@@ -1033,7 +1033,7 @@ of the verse's text in `data/gold` or the TSV/JSON. The later letters will take 
 *conlūstrātiōnī*, *lūstrō* with long *ū* in both lexicon sources, M *lustro*/W *lūstrō*, W *collūstrō*). The settled
 books have them unmarked. Settled chapters change only by Nathan's decision, so these wait for him.
 
-**Decision:** pending (Nathan)
+**Decision:** accept all (Nathan, 2026-12-07: "Yes, apply them", to `isa1-66-edition.md` point 9); applied to `text/2KI.usfm`, `text/JOB.usfm`, `text/1KI.usfm`
 
 463. **2 Kgs 19:28** *eadem, quā vēnistī, viā retraham*: the ablative with *viā*.
    **Apply:** `2Kgs.19.28` la: `\q1 eadem, quā vēnistī,` → `\q1 eādem, quā vēnistī,`
