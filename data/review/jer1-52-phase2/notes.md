@@ -3,8 +3,8 @@
 **Progress:** part 1 complete (2026-12-05): **§A–C** the candidates file (17 BSB notes, 21 numerals, 2 short verses);
 **§D** the brief's named candidates; **§E** 1554's annotations *IN IEREMIAM* (canvases 847–848) = 1573's *ANNOTATIONES*
 = 1738's 22 asterisks; **§F** 1738's 156 footnotes; **§G** for `docs/editions.md` (written); the check at the end.
-**§H** the verse readers' lists: **r1 (1–4) done**, no new note; **r2–r9 still to come** (their reports did not
-exist when part 1 ended: part 2). **Five notes proposed and recommended**: 1:12 (*mātūrābō*, the
+**§H** the verse readers' lists: r1 (1–4) done; **part 2 complete (2026-12-07): r2–r9 read (§H.2), no new note**;
+four items near the bar left out (20:3, 23:33–38, 26:22, 46:25). **Five notes proposed and recommended**: 1:12 (*mātūrābō*, the
 almond), 10:11 (Castellio's Italian verse), 25:26 (*Sesac*), 27:1 (*Jōācimī*), 51:1 (*Lebcamai*); **one more with an
 Apply line, recommended left out**: 52:15 (Castellio's emendation from 2 Kings).
 
@@ -409,7 +409,90 @@ as Castellio's; the margins of 1554 and 1573 behind 1738's footnotes (7:18 *Iuno
 - **4:12** *Ventus plēnior, quam ad tālia, mihi venit*: the Hebrew יָבוֹא לִי "shall come unto me" (the KJV); the BSB
   "comes from Me". A construal of the preposition. No note.
 
-**r2–r9**: part 2.
+### H.2 r2–r9 (chapters 5–9, 10–16, 17–23, 24–29, 30–35, 36–44, 45–50, 51–52), read 2026-12-07
+
+**Sources (part 2):** the "For the notes reader" list of each of `r2.md`–`r9.md`; the preview `text/draft/JER.preview.usfm`
+as rebuilt after the merge (verses printed by script); the WLC, KJV, BSB (text and the footnotes in
+`sources/parallel/bsb/files/25-JERengbsb.usfm`), Vulgate (`sources/parallel/<key>/Jer.tsv`) and the LXX
+(`parallel.aligned('lxx','Jer')`) at each verse named; `text/orig/JER.usfm`; 1573's hOCR of canvas 535 (fetched again for
+26:22; the local cache held only canvases up to 522). The NRSVue was **not** read again for these items (the
+candidates below turn on names and on readings the BSB's footnotes already state; none reached the bar on the Hebrew
+and the BSB, so a further modern Bible could not have raised it). **Result: no new note.** The readers' lists of 1738's
+footnotes (r2 on 5–9, r4 on 17–23, r5 on 25–29, r7 on 36–44, r9 on 51–52) are §F's, placed the same way (checked
+against §F: 5:8 *c*, 5:14 *d*, 5:24 *e*, 5:31 *f*, 6:3 *g*, 6:4 *h*, 6:9 *i*, 7:18 *k*, 7:21 *l*, 7:22 *m*, 7:30 *n*, 8:13
+*o*, 8:16 *p*, 8:19 *q*, 9:26 *r*; 17:2 *b*, 17:6 *c*, 17:13 *d*, 17:25 *e*, 18:14 *f*, 18:18 *g*, 20:7 *h*, 20:16 *i*,
+21:14 *k*, 22:14–30 *l*–*q*, 23:4–31 *r*–*z*, 23:33 *a*; 25:14 *b*, 25:26 *c*, 25:33 *d*, 29:15 *e*; 41:5 *h*, 42:6 *i*,
+43:12 *k*, 44:14 *l*; 51:5 *y* to 52:3 *l*); no new footnote; none meets the bar (§F). The two lists' notes on 1573's
+annotations (10:11, 11:15, 16:7, 46:20, 51:1, 52:15) are §E.
+
+**Candidates read, each left out.** Hebrew, versions and Latin as printed in the preview.
+
+1. **20:3** *Nōn Phassūrem nōminat tē Jōva, sed Omniterrium* (and 20:10 *terrōre circumsessus*). The Hebrew מָגוֹר מִסָּבִיב,
+   Magor-missabib ("terror on every side"): the KJV and the BSB keep the name (BSB note: "means terror on every side or
+   the man who lives in terror"); the Vulgate translates it (*Pavorem undique*), the LXX too (Μέτοικον); **Castellio
+   translates it with a coinage**. 20:4 gives the sense at once (*ego et tibi et tuīs omnibus amīcīs terrōrem incutiam*),
+   and 20:10 echoes it. A name's meaning (Nathan, 2026-11-19: a name, no note), as Isaiah 8:3, 29:1 *Leodeus* (Isaiah
+   §G.3). **Near the bar** (it renames a person); **left out**.
+2. **23:33–38** *Jōvæ minæ* for the Hebrew מַשָּׂא, "burden" or "oracle" (the KJV and the BSB "burden"; the Vulgate and
+   the LXX give the word play *onus* / *vos estis onus*, λῆμμα). Castellio reads *minæ*, "threats", glossing it in 1738's
+   footnote *a) minax oraculum.* (898). The pun on "burden", which turns at 23:33 (*Quid minæ? cum ego sim sublātūrus
+   vōs*, the Hebrew's "I will cast you off"), is not carried by the Latin, but the prohibition and its reason (23:36
+   *sua cuique verba erunt minæ*) read through, and the footnote is 1738's. The moderns keep "burden", and Castellio's
+   word is his rendering of a double sense, without plot. **Near the bar**; **left out** (a word's sense; §F's 23:33 *a*,
+   H).
+3. **39:3, 39:13** *Neregal, Sareser, Samgarnabo, Sarsachimus, Rabsaris, Neregal, Sareser, Rabamagus*: the Hebrew's names
+   with the titles *Rab-saris* and *Rab-mag* (the KJV the same, as a list; the BSB gives them as titles: "Nebo-sarsekim
+   the Rabsaris", footnotes on the titles), which the Latin, like the Vulgate (*Neregel, Sereser, Semegarnabu,
+   Sarsachim, Rabsares, Neregel, Sereser, Rebmag*), prints as names. The reader counts more officers than the BSB
+   does, and nothing in the story turns on it (they sit in the gate and send for Jeremiah). Names (§2). **Left out.**
+4. **26:22** *Sed mīsit rēx Jōācimus hominēs Ægyptiōs, vidēlicet Elnāthanem Achobōris fīlium … in Ægyptum*. The Hebrew
+   אֲנָשִׁים מִצְרָיִם is "men (to) Egypt" (the KJV "men into Egypt", the BSB "men to Egypt", the Vulgate *viros in
+   Ægyptum*, the LXX *ἄνδρας εἰς Αἴγυπτον*): **the Latin makes the envoys "Egyptian men"**, Elnathan included. **Castellio's:
+   1573 prints *homines Ægyptios* with the capital** (canvas 535, hOCR, fetched for this note), 1738 the lower case. A
+   kind-C wording against the Hebrew and all the moderns, and a mistake about who they are. **Against a note**: the
+   verse ends *in Ægyptum* and 26:23 has Urijah brought back *ex Ægyptō*, and 36:12 and 36:25 (the edition's own
+   text) make Elnathan the king's Judaean official, so the construal the context sets right (`../num-notes.md` §F), and
+   Castellio's word is as printed (decision 58). **Near the bar**; **left out**; the word is a question for Nathan's
+   later pass (r5 raised it; the draft fixes keep it).
+5. **44:1, 44:15** *Pharī* for Pathros (the Latin *Phatures* in the Vulgate; the BSB's footnote "Upper Egypt"), **44:30**
+   *Ophram* (the Hebrew חָפְרַע, Hophra), **41:5** *Sīlūnte* (Shiloh), **40:14** *Baalī* (Baalis), **46:25** *turbam
+   minoanam* (the Hebrew אָמוֹן מִנֹּא, "Amon of No": the KJV "the multitude of No", the BSB "Amon god of Thebes", the
+   Vulgate *tumultum Alexandriæ*), **47:4** *īnsulæ Cappadocum* (Caphtor: the BSB's note "That is, Crete"; the
+   Vulgate *Cappadociæ*; 1738's footnote *insulam vocat maritimum locum.*), **51:27** *Armeniæ, Minææ, et Ascaniæ*
+   (Ararat, Minni, Ashkenaz; the Vulgate *Ararat, Menni, Ascenez*), **10:9** *ex Ciliciā* (Tarshish; the Vulgate *de
+   Tharsis*) and *Ophaz*: places and kings' names in his classical vocabulary or in the Septuagint's and the Vulgate's
+   forms; nothing a reader is misled about beyond the name (Nathan, 2026-11-19: a name, a place, no note; §2; Isaiah
+   §G.3, *Cilicæ*, *Memphis*). **46:25** is the least placeable (the Latin loses Amon the god, and *Minoa* is not
+   a place the reader knows), a name in a list of gods and kings with no plot. **Left out.**
+6. **9:26, 25:23** *extrēmum sōlitūdinis tractum incolentēs*, *ultimās incolentēs ōrās*: the Hebrew קְצוּצֵי פֵאָה, "those
+   with hair clipped at the temples" (the KJV "in the utmost corners", the BSB "who clip the hair"; the Vulgate
+   *qui attonsi sunt in comam*). A custom read as a place, a kind-B departure; 1738 glosses *Cedarianos* (9:26 *r*, §F). The
+   sense of the verse (the nations, all alike uncircumcised in heart) is unchanged, no plot. **Left out.**
+7. **6:27** *Castellum … mūnītum* (the Hebrew מִבְצָר, "fortress", beside בָּחוֹן, "assayer"; the BSB's footnote "Or to
+   examine My people, a fortress"); **12:5** *in Jordānis fastīgiō* (the Hebrew בִּגְאוֹן הַיַּרְדֵּן, the KJV "the swelling of
+   Jordan", the BSB "thickets"; the Vulgate *in superbia Jordanis*): images, the readings are his, without plot. **Left
+   out.**
+8. **32:9** *septem siclōs, et decem argenteōs* (the Hebrew שִׁבְעָה שְׁקָלִים וַעֲשָׂרָה הַכָּסֶף, "seven shekels and ten (of)
+   silver", which the KJV and the BSB take as seventeen shekels, BSB footnote "17 shekels is approximately 6.8 ounces";
+   the Vulgate *septem stateres et decem argenteos*): the Hebrew's words, the sum the same as the moderns'. A number
+   (Nathan, 2026-11-19); **left out.**
+9. **37:12** *ut inde hominum vulgus subterfugeret* (the Hebrew's "to take his portion", the BSB "Literally to divide
+   from there"): a construal of an obscure phrase, no plot. **Left out.**
+10. **51:59** *cubiculārius* (the Hebrew שַׂר מְנוּחָה, the KJV "a quiet prince", the BSB "quartermaster"): a title, the
+    Vulgate's *princeps prophetiæ* differs again. No plot. **Left out.**
+11. **31:26** *ad id expergēfactus et intuitus, meō somnō dēlectātus*: the Hebrew's "Upon this I awoke and beheld; and my
+    sleep was sweet" (the KJV, the BSB, the Vulgate *Ideo quasi de somno suscitatus sum*), the Latin joined to 31:25's
+    *Nam* sentence (r6). The words are the Hebrew's. **32:6** *(inquit Jēremīās,)*, **34:5** *heu domine*, **49:29**
+    *terror* (a reading that 1573 prints *error*: a wording for the proofreader), **50:21** (§C): nothing a note
+    could add. **31:22, 31:31–34, 33:16** (*Jōva jūstitia nostra*), **23:6, 7:11, 17:9, 52:31**: §D. **35:14–18** *Jōnadabī*:
+    a form in the draft fixes. **Left out.**
+
+**Items near the bar, left out, for Nathan's later pass:** 20:3 *Omniterrium* (a coined name), 23:33–38 *minæ* (the
+burden word play), 26:22 *hominēs Ægyptiōs* (the envoys' nationality, as 1573 prints it), 46:25 *turbam minoanam*.
+
+**Nothing in r2–r9 asks for a change to the five notes proposed.** 25:26 and 51:1 are confirmed by r5 and r9 (1738's
+*c)* *Babyloniæ.* at 25:26; 1573's annotation on 51:1), and r9 notes that 51:41 *Sesach* is covered by 25:26's note, as
+proposed.
 
 ## For the edition summary (questions for Nathan)
 
@@ -417,6 +500,10 @@ as Castellio's; the margins of 1554 and 1573 behind 1738's footnotes (7:18 *Iuno
   prints Castellio's Italian as 1554 and 1573 do?
 - 31:31–34 against Hebrews 8 (*fœdus*/*testāmentum*, 31:32's clause), 31:22, and 52:31 (the 24th day; Kings the 27th,
   the Hebrew the 25th): no note recommended; named for his later pass.
+- Near the bar and left out (§H.2), for his later pass: **20:3** *Omniterrium* (Magor-missabib translated by a coinage;
+  20:4 gives the sense), **23:33–38** *Jōvæ minæ* (the Hebrew's "burden" pun, not carried; 1738's footnote glosses it),
+  **26:22** *hominēs Ægyptiōs* (1573 prints it with the capital: the Hebrew's "men to Egypt" made "Egyptian men"; the
+  context sets it right; the word is as printed), **46:25** *turbam minoanam* (Amon of No).
 
 ## Check
 
@@ -425,5 +512,6 @@ part 1, against the preview before the verse readers' merge): 5 items, 5 Apply l
 27:1, 51:1). The 52:15 line ("only if accepted against the recommendation") is not counted by the tool; its old text
 *Reliquiās hominum,* stands in 52:15 (and in 39:9, another verse). Macrons of the proposed Latin checked with
 `python -m pipeline latin macron-check` (nothing flagged but *Hebraicē*, the settled notes' form, and *Ītalicē*, set
-as the lexicon's M; the names and the Hebrew unknown). **To be run again** against the preview rebuilt after the verse
-readers and the proofreaders.
+as the lexicon's M; the names and the Hebrew unknown). **Run again 2026-12-07** (part 2, no new Apply line) against
+the preview as rebuilt after the verse readers' merge: 5 items, 5 Apply lines, **5 ok**; 27:1's old text *Initiō rēgnī
+Jōācimī,* (with the comma) occurs once (26:1 has none). **To be run once more** if the proofreaders rebuild the preview.
