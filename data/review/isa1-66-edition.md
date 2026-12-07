@@ -12,7 +12,7 @@ proofreaders' `p1.md`–`p4.md`; `merge.py`), the draft fixes `isa1-66-draft-fix
 
 **Decision:** every point below as Claude recommends (Nathan, 2026-12-04: "apply your recommendations … and the notes
 you think deserve inclusion"). Settled for now under decision 30; Nathan's in-depth reading comes later, and each call
-below is kept reviewable. Points 9 and 10 are left for him.
+below is kept reviewable. Point 9 accepted by him 2026-12-07; point 10 is left for him.
 
 ## The points (each decided as recommended)
 
@@ -69,7 +69,7 @@ below is kept reviewable. Points 9 and 10 are left for him.
    *bracchiālia*, *litterārum*. *adf-*, *adl-* and *adsc-* stay as the settled books keep them.
 9. **For Nathan (not decided): six settled slips** found on the way, proposed in `edition-fixes.md` items 463–468: 2 Kgs
    19:28 and 19:33 *eādem* (the ablative with *viā*, as Isaiah 37:29, 37:34), Job 29:3, 33:30, 37:3 *conlūstr-*
-   (*lūstrō*, as Isa 42:6), and 1 Kgs 4:22 *vīctus* "food" (as Isa 55:2). **Accept?**
+   (*lūstrō*, as Isa 42:6), and 1 Kgs 4:22 *vīctus* "food" (as Isa 55:2). **Accepted** (Nathan, 2026-12-07: "Yes, apply them"); applied.
 10. **For Nathan (not decided): the printed text's footnotes.** 1738 prints 183 lettered footnotes on Isaiah; nearly all
     stand in 1573's margin with the same letter, and 1554's margins carry them too, so they are Castellio's. Its 36
     asterisks without a note are the calls of Castellio's 1554 annotations (*IN ESAIAM*), which 1573 prints under the
