@@ -117,7 +117,7 @@ def over(rows, path, kind):
     print(path.name, len(new), kind, "rows")
 
 
-for name in ["names-forms.tsv"] + [f"p{k}-{kind}.tsv" for k in range(1, 4) for kind in ("layout", "forms")] + [
+for name in ["names-forms.tsv"] + [f"p{k}-{kind}.tsv" for k in range(1, 5) for kind in ("layout", "forms")] + [
         "final-layout.tsv", "final-forms.tsv"]:
     p = HERE / name
     if p.exists():

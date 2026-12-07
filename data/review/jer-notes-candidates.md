@@ -11,7 +11,7 @@ Latin: 1362 verses (settled and draft); already noted: 0. BSB notes naming a ver
 *G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
 
 - **34:1** 1738: L.  Aiigem ,  G.  ad  finiltram  fuperio- / 13  ris  Ciiiciae  pofitum.    Inde  cum  fuis | 1750: L. Augem, G. ad finiftram fuperio- / ris Ciliciae pofitum. Inde cum fuis
-   - Latin: Sermo ad Jeremiam habitus a Jova, quum Nabuchodonosor Babyloniae rex cum suis omnibus copiis, imperiique sui regnis ac popul s, Hierosolymam et omnia ejus oppida oppugnaret.
+   - Latin: Sermo ad Jeremiam habitus a Jova, quum Nabuchodonosor Babyloniae rex cum suis omnibus copiis, imperiique sui regnis ac populis, Hierosolymam et omnia ejus oppida oppugnaret.
    - 1738: Sermo ad Ieremiam habitus a Ioua, quum Nabuchodonosor Babyloniæ rex cum suis omnibus copiis, imperiique sui regnis ac popul s, Hierosolymam et omnia eius oppida oppugnaret.
    - WLC: הַדָּבָ֛ר אֲשֶׁר־הָיָ֥ה אֶֽל־יִרְמְיָ֖הוּ מֵאֵ֣ת יְהוָ֑ה וּנְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֣ל ׀ וְכָל־חֵיל֡וֹ וְכָל־מַמְלְכ֣וֹת אֶרֶץ֩ מֶמְשֶׁ֨לֶת יָד֜וֹ וְכָל־הָעַמִּ֗ים נִלְחָמִ֧ים עַל־יְרוּשָׁלִַ֛ם וְעַל־כָּל־עָרֶ֖יהָ לֵאמֹֽר׃
    - Vulgate: Verbum quod factum est ad Jeremiam a Domino quando Nabuchodonosor rex Babylonis, et omnis exercitus ejus, universaque regna terræ quæ erant sub potestate manus ejus, et omnes populi, bellabant contra Jerusalem, et contra omnes urbes ejus, dicens:
@@ -120,7 +120,7 @@ Latin: 1362 verses (settled and draft); already noted: 0. BSB notes naming a ver
    - BSB: It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt— a covenant they broke, though I was a husband to them,” declares the LORD.
    - KJV: Not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which my covenant they brake, although I was an husband unto them, saith the LORD:
 - **42:1** BSB: Hebrew; LXX Azariah; see Jeremiah 43:2.
-   - Latin: Accesserunt igitur omnes militiae duces, et Johannes Careae, et Jezonias, Osajae filius, universusque populus tum parvi, tum magni, ad Jeremiam vatem,
+   - Latin: Accesserunt igitur omnes militiae duces, et Johannes Careae, et Jezonias, Osaiae filius, universusque populus tum parvi, tum magni, ad Jeremiam vatem,
    - 1738: Accesserunt igitur omnes militiæ duces, et Iohannes Careæ, et Iezonias, Osaiæ filius, vniuersusque populus tum parui, tum magni, ad Ieremiam vatem,
    - WLC: וַֽיִּגְּשׁוּ֙ כָּל־שָׂרֵ֣י הַחֲיָלִ֔ים וְיֽוֹחָנָן֙ בֶּן־קָרֵ֔חַ וִֽיזַנְיָ֖ה בֶּן־הוֹשַֽׁעְיָ֑ה וְכָל־הָעָ֖ם מִקָּטֹ֥ן וְעַד־גָּדֽוֹל׃
    - Vulgate: Et accesserunt omnes principes bellatorum, et Johanan filius Caree, et Jezonias filius Osaiæ, et reliquum vulgus, a parvo usque ad magnum,
@@ -155,7 +155,7 @@ Latin: 1362 verses (settled and draft); already noted: 0. BSB notes naming a ver
    - BSB: Go up against the land of Merathaim, and against the residents of Pekod. Kill them and devote them to destruction. Do all that I have commanded you,” declares the LORD.
    - KJV: ¶ Go up against the land of Merathaim, even against it, and against the inhabitants of Pekod: waste and utterly destroy after them, saith the LORD, and do according to all that I have commanded thee.
 - **51:11** BSB: LXX and some translations of the Hebrew; literally Fill the hand with the shields! or Take up the shields!
-   - Latin: Acuite sagittas, replete pharetras, excit Jova Me dorum regum spiritum, quippe qui Babylonem perdere habeat in animo: quoniam Jovae vindicta est, videlicet ejus templi.
+   - Latin: Acuite sagittas, replete pharetras, excit Jova Medorum regum spiritum, quippe qui Babylonem perdere habeat in animo: quoniam Jovae vindicta est, videlicet ejus templi.
    - 1738: Acuite sagittas, replete pharetras, excit Ioua Me dorum regum spiritum, quippe qui Babylonem perdere habeat in animo: quoniam Iouæ vindicta est, videlicet eius templi.
    - WLC: הָבֵ֣רוּ הַחִצִּים֮ מִלְא֣וּ הַשְּׁלָטִים֒ הֵעִ֣יר יְהוָ֗ה אֶת־ר֙וּחַ֙ מַלְכֵ֣י מָדַ֔י כִּֽי־עַל־בָּבֶ֥ל מְזִמָּת֖וֹ לְהַשְׁחִיתָ֑הּ כִּֽי־נִקְמַ֤ת יְהוָה֙ הִ֔יא נִקְמַ֖ת הֵיכָלֽוֹ׃
    - Vulgate: Acuite sagittas, implete pharetras: suscitavit Dominus spiritum regum Medorum: et contra Babylonem mens ejus est ut perdat eam, quoniam ultio Domini est, ultio templi sui.
@@ -176,7 +176,7 @@ Values of the numerals (one and first left out); a word may stand for a number o
    - BSB: The word of the LORD came to Jeremiah in the thirteenth year of the reign of Josiah son of Amon king of Judah,
    - KJV: To whom the word of the LORD came in the days of Josiah the son of Amon king of Judah, in the thirteenth year of his reign.
 - **1:13** Hebrew 2; Latin none
-   - Latin: Et iterum me adloquens Jova: quid vides? inquit. Cui ego? ollam ebullientem video ab aquilone spectantem.
+   - Latin: Et iterum me adloquens Jova: quid vides? inquit. Cui ego: ollam ebullientem video ab aquilone spectantem.
    - 1738: Et iterum me adloquens Ioua: quid vides? inquit. Cui ego? ollam ebullientem video ab aquilone spectantem.
    - WLC: וַיְהִ֨י דְבַר־יְהוָ֤ה ׀ אֵלַי֙ שֵׁנִ֣ית לֵאמֹ֔ר מָ֥ה אַתָּ֖ה רֹאֶ֑ה וָאֹמַ֗ר סִ֤יר נָפ֙וּחַ֙ אֲנִ֣י רֹאֶ֔ה וּפָנָ֖יו מִפְּנֵ֥י צָפֽוֹנָה׃
    - Vulgate: Et factum est verbum Domini secundo ad me, dicens: [Quid tu vides?] Et dixi: [Ollam succensam ego video, et faciem ejus a facie aquilonis.]
