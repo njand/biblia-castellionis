@@ -97,6 +97,7 @@ USFM markers used by this edition:
 | Psalm title | `\d …` | — |
 | A letter's subscription (after its last verse; decision 37) | `\cls …` | `\Subscriptio{…}` |
 | Who speaks (the Song: Castellio's labels of 1554; a line of its own, outside the verses) | `\sp …` | `\Loquens{…}` |
+| An acrostic's Hebrew letter (Lamentations 1–4; a line of its own, outside the verses) | `\qa א` | `\Littera{\Hebraice{…}}` |
 | Quoted Scripture (italic) | `\qt …\qt*` | `\emph{…}` |
 | Quotation marks, macrons, æ/œ | plain UTF-8 (“…”, ‘…’, ā, æ) | ``…'', `…' |
 

@@ -78,6 +78,8 @@ def parse_usfm(source, keep=(), ranges=False, letters=False):
                 rows[-1][2] += " " + line.strip()
             continue
         marker, rest = match.groups()
+        if marker == "qa":                    # an acrostic's letter (Lamentations): not part of any verse's text
+            continue
         if marker == "id":
             code = rest.split()[0]
         elif marker == "c":

@@ -316,7 +316,7 @@ def blocks(usfm):
             continue
         match = re.match(r"\\([a-z]+\d*)(?:\s+(.*)|$)", stripped)
         marker = match.group(1) if match else None
-        if marker in HEADER or marker in TITLES or marker in ("c", "cls", "ms", "sp"):
+        if marker in HEADER or marker in TITLES or marker in ("c", "cls", "ms", "sp", "qa"):
             out.append((marker, (match.group(2) or "").strip()))
             continue
         if marker in PARAGRAPHS:
@@ -399,6 +399,11 @@ def to_latex(usfm):
                 out.append(f"\n\n\\Loquens{{{text}}}\n")
                 start = True                     # the poem or paragraph after it opens without a blank line
             continue
+        if marker == "qa":                       # an acrostic's Hebrew letter (Lamentations 1-4): its own line
+            close_poem()
+            out.append(f"\n\n\\Littera{{\\Hebraice{{{content}}}}}\n")
+            start = True                         # the poem or paragraph after it opens without a blank line
+            continue
         if marker == "cls":                      # a letter's subscription, set apart after the last verse
             close_poem()
             text = re.sub(r"\\\+?[a-z]+\d*\*?\s?", "", content)
@@ -417,9 +422,9 @@ def to_latex(usfm):
             closed_at = None                     # a poem opens a new block: a \qt closed before it stays closed
             levels = []
             for later, _ in body[index:]:
-                if later == "b":
+                if later in ("b", "qa"):
                     continue
-                if not later.startswith("q"):
+                if not later.startswith("q") or later == "qa":
                     break
                 levels.append(str(int(later[1:]) - 1))
             opens = caput_at == len(out) - 1     # the chapter opens in verse: the numeral goes in its first line

@@ -70,6 +70,7 @@ ADDITIONS = r"""
 \newcommand{\Titulus}[1]{{\itshape #1\par}}
 \newcommand{\Pars}[1]{\par\bigskip{\centering\scshape #1\par}\nobreak\medskip\global\PostPartemtrue}
 \newcommand{\Loquens}[1]{\ifInCapite\else\par\smallskip\fi{\noindent\small\scshape #1\par}\ifInCapite\else\nobreak\fi}
+\newcommand{\Littera}[1]{\par\smallskip{\noindent\small #1\par}\nobreak}
 \newcommand{\Subscriptio}[1]{\par\medskip{\small\itshape\noindent #1\par}}
 """
 
