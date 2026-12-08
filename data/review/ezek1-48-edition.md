@@ -33,7 +33,7 @@ semantic meaning where there is a judgement call."). His in-depth reading comes 
 6. **Spelling rules added** (`data/rules/orthography.tsv`, 31 word rows): *adpendic-* → *appendic-*, *adpar-/adpon-/adport-/adpos-* → *app-/apport-/apposu-*, *adscend-* → *ascend-* (the settled books have
    *ascendit* 55×), *humer-* → *umer-*, the *-ms-/-mt-* words → *-mps-/-mpt-*, *quatuor-* → *quattuor-*, *septemtrion-* → *septentrion-*, *decimoquarto* → *decimo quarto*, *vigintiquinque* → *viginti quinque*,
    *faeditatibus* → *foeditatibus* (Gaffiot *fœdĭtās*). Left as the settled books have them: *adf-/adg-/ads-* words.
-7. **Edition-wide, not Ezekiel's files** (to the running fixes): Jeremiah *perierit rēgiō* → *regiō*; six settled *ā Jōva* → *ā Jōvā*; unmarked *Jezonias* in 2 Kings and Jeremiah (Ezekiel has *Jezoniās*).
+7. **Edition-wide slips, fixed 2026-12-08 at Nathan's request** (hand edits to settled text): Jeremiah 9:12 *rēgiō* → *regiō*; Jeremiah 40:8 and 42:1 *Jezonias* → *Jezoniās*; Ezekiel 26:1 and 33:30 *ā Jōva* → *ā Jōvā*. The "six settled *ā Jōva*" were not found: a search of `text/` finds only two ablative *ā Jōva*, both in Ezekiel, now fixed; the other *Jōva* before a preposition are nominatives. 2 Kings has no *Jezonias* (25:23 already reads *Jazaniās*).
 8. **Names left unmarked** (no lexicon answer): *Chobar*, *Buzis*, *Deblatha*, *Ramani* and the like (the readers' and proofreaders' lists); Castellio's *Tabernaculana/-imea* (Oholah and Oholibah).
 9. **From phase 1, still open:** the asterisks without footnotes, the uncheckable gutter and edge verse starts, tight commas, and the zoomed second reading of leaves 954–965 and 969–980 (not done).
 
