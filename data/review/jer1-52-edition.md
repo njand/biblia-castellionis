@@ -35,7 +35,7 @@ comes later; each call stays reviewable). Points 8 and 9 are left for him.
 7. **The parallel numbering** checked first (`data/versification/lxx.map.tsv`, 41 shift rows; the Vulgate's 37:4–5).
 8. **For Nathan (not decided): spelling and name gaps left as 1738 prints them** — *Anāthōtēnsibus* (1:1) beside
    *Anāthōth-*, *Tōpheth/Tōphet* (7:31, 19:6–14: 1738 varies; the settled 2 Kgs 23:10 *Tōphet*), *Cittiās* (2:10) beside
-   *Cittimus*, *Ammōnis* (25:3: Josiah's father, settled *Āmōn*), *Choniās* (22:24, 22:28) beside *Jechoniās*,
+   *Cittimus*, *Ammōnis* (25:3: Josiah's father, settled *Āmōn*; now *Āmōnis*, `edition-fixes.md` 469, 2026-12-08), *Choniās* (22:24, 22:28) beside *Jechoniās*,
    *Merōdachus* (50:2, settled *Merōdacus*), 20:17 *necāveris*, 26:16 *adloquī*, 51:44 *bolum*, *adscīscente* (30:21),
    *Tōphet* and the chapter 39 officers' names.
 9. **For Nathan (not decided): quotation calls** — 18:5–11 unquoted but 24:4–10 quoted though the frames are alike;
