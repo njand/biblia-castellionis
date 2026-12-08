@@ -84,7 +84,7 @@ class Model(unittest.TestCase):
         self.assertIn('id="v3-5" href="#v3-5">3–5</a>', html)
         self.assertIn("³–⁵", publish.reading_text(book))
         number = publish.verse_segments(book.chapters[0])
-        self.assertEqual(publish.cite("Matt", 1, next(n for n in number if n == 3)), "Mt 1,3–5")
+        self.assertEqual(publish.cite("Matt", 1, next(n for n in number if n == 3)), "Mt 1:3–5")
         with self.assertRaises(publish.UsfmError):           # the verse after a range follows its last number
             publish.parse(SAMPLE.replace("\\v 3 ", "\\v 3-5 "), MATT)
 

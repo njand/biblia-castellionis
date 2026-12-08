@@ -394,12 +394,12 @@ CITATION = {
 
 
 def cite(osis, chapter, first=None, last=None):
-    """A reference in the Latin form: 'Mt 5', 'Mt 5,3', '2Cor 2,5–7' (number first, a comma before the verse)."""
+    """A reference: 'Mt 5', 'Mt 5:3', '2Cor 2:5–7' (a colon before the verse; the Vulgate's comma was dropped 2026-12-08)."""
     out = f"{CITATION.get(osis, osis)} {chapter}"
     if isinstance(first, tsv.Verse) and first.is_range and last in (None, "", 0):
         first, last = int(first), first.last              # a range verse (Num 7,12–83)
     if first not in (None, "", 0):
-        out += f",{first}" + (f"–{last}" if last not in (None, "", 0, first) else "")
+        out += f":{first}" +(f"–{last}" if last not in (None, "", 0, first) else "")
     return out
 
 
