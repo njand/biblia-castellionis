@@ -48,7 +48,7 @@ class UsfmError(ValueError):
 
 @dataclass
 class Block:
-    kind: str                                   # p, m, nb, b (stanza break), q1–q3, sp (a speaker's label)
+    kind: str                                   # p, m, nb, b (stanza break), q1–q3, sp (a speaker's label), qa (an acrostic letter)
     content: list = field(default_factory=list)  # ("v", n), ("text", s), ("qt", True|False),
                                                  # ("note", (reference, text)): a footnote (decision 53)
 
@@ -134,8 +134,13 @@ def parse(usfm, info):
                 fail("\\sp empty", line_no)
             chapter.blocks.append(Block("sp", [("text", rest)]))
             continue
-        if chapter.blocks and chapter.blocks[-1].kind == "sp" and marker not in PARAGRAPHS:
-            fail("\\sp not followed by a paragraph or poetry line", line_no)
+        if marker == "qa":                              # an acrostic's letter (Lamentations 1-4, 2026-12-07): the Hebrew
+            if not rest:                                # letter that begins the verse or verses after it, outside every verse
+                fail("\\qa empty", line_no)
+            chapter.blocks.append(Block("qa", [("text", rest)]))
+            continue
+        if chapter.blocks and chapter.blocks[-1].kind in ("sp", "qa") and marker not in PARAGRAPHS:
+            fail(f"\\{chapter.blocks[-1].kind} not followed by a paragraph or poetry line", line_no)
         if marker in ("cd", "d"):
             if chapter.blocks:
                 fail(f"\\{marker} after the chapter's text began", line_no)
@@ -225,7 +230,7 @@ def verse_segments(chapter):
     if chapter.title or chapter.summary:
         out[0] = [(chapter.title or chapter.summary, False, False)]
     for block in chapter.blocks:
-        if block.kind == "sp":                          # a speaker's label: not part of any verse
+        if block.kind in ("sp", "qa"):                  # a speaker's label, an acrostic letter: not part of any verse
             continue
         new_line = True
         for kind, value in block.content:
@@ -433,7 +438,7 @@ def reading_text(book):
                 lines.append("")
             else:
                 poetry = block.kind.startswith("q")
-                if lines and lines[-1] and previous != "sp" and not (poetry and previous.startswith("q")):
+                if lines and lines[-1] and previous not in ("sp", "qa") and not (poetry and previous.startswith("q")):
                     lines.append("")                    # a blank line between paragraphs, not between poetry lines
                 pieces = []
                 for kind, value in block.content:

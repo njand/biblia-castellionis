@@ -122,6 +122,10 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
             flush_poem()
             out.append(f'<p class="sp">{esc(filt(block.content[0][1]))}</p>')
             continue
+        if block.kind == "qa":                  # an acrostic's Hebrew letter (Lamentations 1-4): its own line
+            flush_poem()
+            out.append(f'<p class="qa" lang="he" dir="rtl">{esc(block.content[0][1])}</p>')
+            continue
         parts = ['<i class="qt">'] if italic else []
         if first:                               # in a poem, before its first line, clear of the line's -1em indent
             numeral = f'<span class="c" id="{chapter_id}">{chapter.number}</span>'
@@ -262,6 +266,7 @@ aside.fn:first-of-type { border-top: 1px solid currentColor; padding-top: .3rem;
 aside.fn p { text-indent: 0; margin: 0; }
 aside.fn a { font-style: italic; text-decoration: none; color: inherit; }
 .chapter p.d { font-style: italic; text-indent: 0; margin-bottom: .5rem; }
+.chapter p.qa { text-indent: 0; font-family: var(--hebrew); font-size: 1.05em; text-align: left; margin: .8rem 0 .1rem; opacity: .75; }
 .chapter p.sp { text-indent: 0; font-variant: small-caps; letter-spacing: .04em; font-size: .9em; margin: .8rem 0 .1rem; }
 .chapter p.ms { text-align: center; text-indent: 0; font-variant: small-caps; letter-spacing: .06em; margin: .5rem 0 1rem; }
 .chapter .poem { margin: .45em 0; }
