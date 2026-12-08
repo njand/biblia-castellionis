@@ -1048,3 +1048,14 @@ books have them unmarked. Settled chapters change only by Nathan's decision, so 
 468. **1 Kgs 4:22** *Ejus victus erat*: *vīctus*, "food" (from *vīvō*), as Isa 55:2 and 65:25 (proofreader p4); *victus*
    is "conquered".
    **Apply:** `1Kgs.4.22` la: `Ejus victus erat` → `Ejus vīctus erat`
+
+## Found in Jeremiah's edition review: *Ammōnis* at 25:3 (1)
+
+*2026-12-08.* 1738 prints *Amonis* at Jer 1:2 and *Ammonis* at 25:3, the same man (Josiah's father, אָמוֹן). The settled
+text has *Āmōn* everywhere else (1 Chr 3:14, 2 Kgs 21:18–26, 2 Chr 33:20–25, Jer 1:2 *Āmōnis*); 25:3 kept the printed
+double *m* (`jer1-52-edition.md` point 8, "not decided"). The printed text (`text/orig/JER.usfm`) keeps *Ammonis*.
+
+**Decision:** accept (Nathan, 2026-12-08: "Settle the gap (matching the text)")
+
+469. **Jer 25:3** *Ammōnis* → *Āmōnis*: Josiah's father, as the settled *Āmōn* and Jer 1:2.
+   **Apply:** `Jer.25.3` la: `Jōsīæ, Ammōnis fīliī` → `Jōsīæ, Āmōnis fīliī`

@@ -24,6 +24,7 @@ Isa	=	checked against the KJV 2026-12-04 (verse counts, then the differing chapt
 Ps	=	checked against the KJV 2026-12-03 (verse counts; each psalm's verses aligned by length, every join or split read beside the KJV, then every verse's length): the Greek numbering (9 = KJV 9-10, 113 = 114-115, 114-115 = 116, 146-147 = 147); a title numbered as verse 1 goes to the KJV's verse 0, one inside verse 1 stays there; 14:3's addition from Romans 3 and 145:13's nun verse left in their verses; KJV 116:14 inside 116:13 (the source numbers it 115:4 again); Psalm 151 not aligned
 Jer	=	checked against the KJV 2026-12-05 (verse counts, then each chapter read beside the KJV and the BSB, then every verse's length): the Septuagint's order, each run moved to the KJV's place (after 25:13 the oracles against the nations: 25:15-20 Elam, 26 Egypt, 27-28 Babylon, 29 the Philistines, 30 Edom, Ammon, Kedar and Damascus, 31 Moab; then 32 = KJV 25:15-38 and 33-51 = KJV 26-45); 10:9a, 23:40a-b and 38:35-37 moved to KJV 10:5, 23:7-8 and 31:35-37; Brenton lacks 68 KJV verses, as the Septuagint does (among them 10:6-8, 10, 17:1-4, 29:16-20, 33:14-26, 39:4-13, 52:28-30)
 Lam	=	checked against the KJV 2026-12-07 (verse counts, then chapter 3 read beside the KJV, then every verse's length): numbered as the KJV; Brenton's 3:21 holds KJV 3:21-24 on four lines (*Ταύτην τάξω …*, *ΗΘ. Τὰ ἐλέη …*, *Καινὰ εἰς τὰς πρωΐας …*, *Μερίς μου Κύριος …*) and he has no verse for KJV 3:22-24 or 3:29 (KJV 3:28 is his 28); he prints the Hebrew letters as Greek names (ΑΛΕΦ, ΒΗΘ …) and has no preamble (the Vulgate's and Castellio's *Et factum est, postquam …*)
+Ezek	=	checked against the KJV 2026-12-08 (verse counts, then each differing chapter read beside the KJV, then every verse's length): Brenton's 21:1-5 are KJV 20:45-49 and his 21:6-37 KJV 21:1-32 (the Hebrew's numbering); his 7:3-9 are in another order (7:7-8 = KJV 3-4, 7:9 = KJV 5, 7:3-4 = KJV 6-7, 7:5-6 = KJV 8-9) and each run is moved to the KJV's place; he lacks KJV 1:14, 10:14, 11:11-12, 27:31, 32:19, 33:26 and 40:30, as the Septuagint does; the tail of KJV 1:28 (the vision of the glory; the fall on the face; the voice) begins his 2:1 (left as is); his 7:1-2 and the rest of the chapters are numbered as the KJV
 Gen.32.1	Gen.31.55	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Gen.32.2-33	Gen.32.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
 Exod.7.26-29	Exod.8.1	as the Hebrew (OSHB VerseMap, CC BY 4.0)
@@ -297,3 +298,9 @@ Jer.25.20	Jer.49.34	the Septuagint has Elam (KJV 49:34-39) after 25:13: Brenton'
 Jer.25.15-19	Jer.49.35	the Septuagint has Elam (KJV 49:34-39) after 25:13: Brenton's 25:15-19 are KJV 49:35-39, his 25:20 (the date) KJV 49:34
 Jer.27.1-46	Jer.50.1	the Septuagint has the oracles against the nations after 25:13: its 27 is KJV 50 (Babylon)
 Jer.28.1-64	Jer.51.1	the Septuagint has the oracles against the nations after 25:13: its 28 is KJV 51 (Babylon; it lacks KJV 51:45-48)
+Ezek.7.3-4	Ezek.7.6	Brenton's 7:3-9 are in another order than the Hebrew's: his 7:3-4 (the end comes; the time has come) are KJV 7:6-7
+Ezek.7.5-6	Ezek.7.8	Brenton's 7:5-6 (now I will pour out my wrath; my eye shall not spare) are KJV 7:8-9
+Ezek.7.7-8	Ezek.7.3	Brenton's 7:7-8 (now the end is upon thee; my eye shall not spare) are KJV 7:3-4
+Ezek.7.9	Ezek.7.5	Brenton's 7:9 (thus saith the Lord: behold, the end comes) is KJV 7:5
+Ezek.21.1-5	Ezek.20.45	as the Hebrew (OSHB VerseMap, CC BY 4.0): Brenton's 21:1-5 are KJV 20:45-49
+Ezek.21.6-37	Ezek.21.1	as the Hebrew: Brenton's 21:6-37 are KJV 21:1-32

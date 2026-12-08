@@ -1,0 +1,934 @@
+# Ezek: candidates for light notes
+
+Built by `python -m pipeline notes Ezek` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `ezek-notes.md`.
+
+Latin: 1266 verses (settled and draft); already noted: 0. BSB notes naming a version: 36 verses (against MT 21, with MT 7, other 8); WEB notes besides: 0. Numerals differing from the Hebrew: 71. Latin far shorter than the Hebrew: 2. Castellio's G. … H. marks: 4.
+
+## Castellio's marks (4 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **38:6** 1738: L.  Aiigem ,  G.  ad  finiltram  fuperio- / 13  ris  Ciiiciae  pofitum.    Inde  cum  fuis | 1750: L. Augem, G. ad finiftram fuperio- / ris Ciliciae pofitum. Inde cum fuis
+   - Latin: Galatiam cum suis omnibus copiis, genus Thogormae, tractus septemtrionales cum omnibus suis copiis, tot populis te comitantibus.
+   - 1738: Galatiam cum suis omnibus copiis, genus Thogormæ, tractus septemtrionales cum omnibus suis copiis, tot populis te comitantibus.
+   - WLC: גֹּ֚מֶר וְכָל־אֲגַפֶּ֔יהָ בֵּ֚ית תּֽוֹגַרְמָ֔ה יַרְכְּתֵ֥י צָפ֖וֹן וְאֶת־כָּל־אֲגַפָּ֑יו עַמִּ֥ים רַבִּ֖ים אִתָּֽךְ׃
+   - Vulgate: Gomer et universa agmina ejus, domus Thogorma, latera aquilonis, et totum robur ejus, populique multi tecum.
+   - LXX: Γομὲρ, καὶ πάντες οἱ περὶ αὐτὸν, οἶκος τοῦ Θοργαμὰ, ἀπʼ ἐσχάτου Βοῤῥᾶ, καὶ πάντες οἱ περὶ αὐτὸν, καὶ ἔθνη πολλὰ μετὰ σοῦ.
+   - BSB: as well as Gomer with all its troops, and Beth-togarmah from the far north with all its troops—the many nations with you.
+   - KJV: Gomer, and all his bands; the house of Togarmah of the north quarters, and all his bands: and many people with thee.
+- **40:43** 1738: fis  impofita.      G.   Supra  easdem / menfas  erat  teclum,  quod  easaplu- | 1750: fis impofita. G. Supra easdem / menías erat te&tum, quod eas a plu-
+   - Latin: Interius erant undique adfixa labra palmaria, carne libaminum mensis imposita. G. Supra easdem mensas erat tectum, quod eas a pluvia et ardoribus protegeret. Deinde me duxit in interius atrium. H.
+   - 1738: Interius erant vndique adfixa labra palmaria, carne libaminum mensis imposita. G. Supra easdem mensas erat tectum, quod eas a pluuia et ardoribus protegeret. Deinde me duxit in interius atrium. H.
+   - WLC: וְהַֽשְׁפַתַּ֗יִם טֹ֧פַח אֶחָ֛ד מוּכָנִ֥ים בַּבַּ֖יִת סָבִ֣יב ׀ סָבִ֑יב וְאֶל־הַשֻּׁלְחָנ֖וֹת בְּשַׂ֥ר הַקָּרְבָֽן׃
+   - Vulgate: Et labia earum palmi unius, reflexa intrinsecus per circuitum: super mensas autem carnes oblationis.
+   - LXX: Καὶ παλαιστὴν ἕξουσι γεῖσος λελαξευμένον ἔσωθεν κύκλῳ, καὶ ἐπὶ τὰς τραπέζας ἐπάνωθεν στέγας, τοῦ καλύπτεσθαι ἀπὸ τοῦ ὑετοῦ, καὶ ἀπὸ τῆς ξηρασίας.
+   - BSB: The double-pronged hooks, each a handbreadth long, were fastened all around the inside of the room, and the flesh of the offering was to be placed on the tables.
+   - KJV: And within were hooks, an hand broad, fastened round about: and upon the tables was the flesh of the offering.
+- **40:44** 1750: Erant extra portam interiorem G. / duo H. coenacula in ipfo interiore
+   - Latin: Erant extra portam interiorem G. duo H. coenacula in ipso interiore atrio, quorum unum, quod erat ad portae latus septemtrionale, spectabat in meridiem. Alterum, quod erat ad portae latus meridianum, spectabat in septemtriones. Et ille me sic adlocutus est:
+   - 1738: Erant extra portam interiorem G. duo H. cœnacula in ipso interiore atrio, quorum vnum, quod erat ad portæ latus septemtrionale, spectabat in meridiem. Alterum, quod erat ad portæ latus meridianum, spectabat in septemtriones. Et ille me sic adlocutus est:
+   - WLC: וּמִחוּצָה֩ לַשַּׁ֨עַר הַפְּנִימִ֜י לִֽשְׁכ֣וֹת שָׁרִ֗ים בֶּחָצֵ֤ר הַפְּנִימִי֙ אֲשֶׁ֗ר אֶל־כֶּ֙תֶף֙ שַׁ֣עַר הַצָּפ֔וֹן וּפְנֵיהֶ֖ם דֶּ֣רֶךְ הַדָּר֑וֹם אֶחָ֗ד אֶל־כֶּ֙תֶף֙ שַׁ֣עַר הַקָּדִ֔ים פְּנֵ֖י דֶּ֥רֶךְ הַצָּפֹֽן׃
+   - Vulgate: Et extra portam interiorem, gazophylacia cantorum in atrio interiori, quod erat in latere portæ respicientis ad aquilonem: et facies eorum contra viam australem: una ex latere portæ orientalis, quæ respiciebat ad viam aquilonis.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὴν αὐλὴν τὴν ἐσωτέραν· καὶ ἰδοὺ δύο ἐξέδραι ἐν τῇ αὐλῇ τῇ ἐσωτέρᾳ, μία κατὰ νώτου τῆς πύλης τῆς βλεπούσης πρὸς Βοῤῥᾶν, φέρουσα πρὸς Νότον, καὶ μία κατὰ νώτου τῆς πύλης τῆς πρὸς Νότον, βλεπούσης δὲ πρὸς Βοῤῥᾶν.
+   - BSB: Outside the inner gate, within the inner court, were two chambers, one beside the north gate and facing south, and another beside the south gate and facing north.
+   - KJV: ¶ And without the inner gate were the chambers of the singers in the inner court, which was at the side of the north gate; and their prospect was toward the south: one at the side of the east gate having the prospect toward the north.
+- **43:7** 1738: 7  tus :  homo  G.  vides  H.  locum  mci / folii,  locum  veftigiorum  pedum
+   - Latin: homo G. vides H. locum mei solii, locum vestigiorum pedum meorum, ubi habitabo inter Israelitas in perpetuum, neque polluent amplius Israelitae meum sacrum nomen, ipsi, eorumque reges, sua aut regum suorum impudicitia, aut regum suorum cadaveribus ac sacellis,
+   - 1738: homo G. vides H. locum mei solii, locum vestigiorum pedum meorum, vbi habitabo inter Israelitas in perpetuum, neque polluent amplius Israelitæ meum sacrum nomen, ipsi, eorumque reges, sua aut regum suorum impudicitia, aut regum suorum cadaueribus ac sacellis,
+   - WLC: וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ אֶת־מְק֣וֹם כִּסְאִ֗י וְאֶת־מְקוֹם֙ כַּפּ֣וֹת רַגְלַ֔י אֲשֶׁ֧ר אֶשְׁכָּן־שָׁ֛ם בְּת֥וֹךְ בְּנֵֽי־יִשְׂרָאֵ֖ל לְעוֹלָ֑ם וְלֹ֣א יְטַמְּא֣וּ ע֣וֹד בֵּֽית־יִ֠שְׂרָאֵל שֵׁ֣ם קָדְשִׁ֞י הֵ֤מָּה וּמַלְכֵיהֶם֙ בִּזְנוּתָ֔ם וּבְפִגְרֵ֥י מַלְכֵיהֶ֖ם בָּמוֹתָֽם׃
+   - Vulgate: dixit ad me: Fili hominis, locus solii mei, et locus vestigiorum pedum meorum, ubi habito in medio filiorum Israël in æternum: et non polluent ultra domus Israël nomen sanctum meum, ipsi et reges eorum, in fornicationibus suis, et in ruinis regum suorum, et in excelsis.
+   - LXX: καὶ εἶπε πρὸς μὲ, Υἱὲ ἀνθρώπου, ἑώρακας τὸν τόπον τοῦ θρόνου μου, καὶ τὸν τόπον τοῦ ἴχνους τῶν ποδῶν μου, ἐν οἷς κατασκηνώσῃ τὸ ὄνομά μου ἐν μέσῳ οἴκου Ἰσραὴλ τὸν αἰῶνα· καὶ οὐ βεβηλώσουσιν οὐκέτι οἶκος Ἰσραὴλ τὸ ὄνομα τὸ ἅγιόν μου, αὐτοὶ καὶ οἱ ἡγούμενοι αὐτῶν ἐν τῇ πορνείᾳ αὐτῶν, καὶ ἐν τοῖς φόνοις τῶν ἡγουμένων ἐν μέσῳ αὐτῶν,
+   - BSB: and He said to me, “Son of man, this is the place of My throne and the place for the soles of My feet, where I will dwell among the Israelites forever. The house of Israel will never again defile My holy name—neither they nor their kings—by their prostitution and by the funeral offerings for their kings at their deaths.
+   - KJV: ¶ And he said unto me, Son of man, the place of my throne, and the place of the soles of my feet, where I will dwell in the midst of the children of Israel for ever, and my holy name, shall the house of Israel no more defile, neither they, nor their kings, by their whoredom, nor by the carcases of their kings in their high places.
+
+## Versions: the BSB against MT (21 verses)
+
+- **5:15** BSB: DSS, LXX, Syriac, and Vulgate; MT So it will be
+   - Latin: erisque finitimis gentibus infamia, probrum, exemplum, et admiratio, quum ego in te exempla, atroci ira ardens atque flagrans, edidero, inquam ego Jova,
+   - 1738: erisque finitimis gentibus infamia, probrum, exemplum, et admiratio, quum ego in te exempla, atroci ira ardens atque flagrans, edidero, inquam ego Ioua,
+   - WLC: וְֽהָ֨יְתָ֜ה חֶרְפָּ֤ה וּגְדוּפָה֙ מוּסָ֣ר וּמְשַׁמָּ֔ה לַגּוֹיִ֖ם אֲשֶׁ֣ר סְבִיבוֹתָ֑יִךְ בַּעֲשׂוֹתִי֩ בָ֨ךְ שְׁפָטִ֜ים בְּאַ֤ף וּבְחֵמָה֙ וּבְתֹכְח֣וֹת חֵמָ֔ה אֲנִ֥י יְהוָ֖ה דִּבַּֽרְתִּי׃
+   - Vulgate: et eris opprobrium et blasphemia, exemplum et stupor in gentibus quæ in circuitu tuo sunt, cum fecero in te judicia in furore, et in indignatione, et in increpationibus iræ.
+   - LXX: Καὶ ἔσῃ στενακτὴ καὶ δηλαϊστὴ ἐν τοῖς ἔθνεσι τοῖς κύκλῳ σου, ἐν τῷ ποιῆσαί με ἐν σοὶ κρίματα ἐν ἐκδικήσει θυμοῦ μου· ἐγὼ Κύριος λελάληκα.
+   - BSB: So you will be a reproach and a taunt, a warning and a horror to the nations around you, when I execute judgments against you in anger, wrath, and raging fury. I, the LORD, have spoken.
+   - KJV: So it shall be a reproach and a taunt, an instruction and an astonishment unto the nations that are round about thee, when I shall execute judgments in thee in anger and in fury and in furious rebukes. I the LORD have spoken it.
+- **16:50** BSB: A few Hebrew manuscripts and LXX; MT as I have seen
+   - Latin: sed superbientes flagitium adversum me fecerunt:
+   - 1738: sed superbientes flagitium aduersum me fecerunt:
+   - WLC: וַֽתִּגְבְּהֶ֔ינָה וַתַּעֲשֶׂ֥ינָה תוֹעֵבָ֖ה לְפָנָ֑י וָאָסִ֥יר אֶתְהֶ֖ן כַּאֲשֶׁ֥ר רָאִֽיתִי׃ ס
+   - Vulgate: et elevatæ sunt, et fecerunt abominationes coram me: et abstuli eas sicut vidisti.
+   - LXX: Καὶ ἐμεγαλαύχουν, καὶ ἐποίησαν ἀνομήματα ἐνώπιον ἐμοῦ· καὶ ἐξῇρα αὐτὰς καθὼς ἴδον.
+   - BSB: Thus they were haughty and committed abominations before Me. Therefore I removed them, as you have seen.
+   - KJV: And they were haughty, and committed abomination before me: therefore I took them away as I saw good.
+- **16:57** BSB: Many Hebrew manuscripts and Syriac; most Hebrew manuscripts, LXX, and Vulgate Aram
+   - Latin: ante patefactam pravitatem tuam, ut tempore dedecoris puellarum Syriae, et omnium ejus finitimarum puellarum Palaestinarum, quae nunc undique te despicantur:
+   - 1738: ante patefactam prauitatem tuam, vt tempore dedecoris puellarum Syriæ, et omnium eius finitimarum puellarum Palæstinarum, quæ nunc vndique te despicantur:
+   - WLC: בְּטֶרֶם֮ תִּגָּלֶ֣ה רָעָתֵךְ֒ כְּמ֗וֹ עֵ֚ת חֶרְפַּ֣ת בְּנוֹת־אֲרָ֔ם וְכָל־סְבִיבוֹתֶ֖יהָ בְּנ֣וֹת פְּלִשְׁתִּ֑ים הַשָּׁאט֥וֹת אוֹתָ֖ךְ מִסָּבִֽיב׃
+   - Vulgate: antequam revelaretur malitia tua, sicut hoc tempore in opprobrium filiarum Syriæ, et cunctarum in circuitu tuo filiarum Palæstinarum quæ ambiunt te per gyrum.
+   - LXX: πρὸ τοῦ ἀποκαλυφθῆναι τὰς κακίας σου, ὃν τρόπον νῦν ὄνειδος εἶ θυγατέρων Συρίας, καὶ πάντων τῶν κύκλῳ αὐτῆς θυγατέρων ἀλλοφύλων τῶν περιεχουσῶν σε κύκλῳ.
+   - BSB: before your wickedness was uncovered? Even so, you are now scorned by the daughters of Edom and all those around her, and by the daughters of the Philistines—all those around you who despise you.
+   - KJV: Before thy wickedness was discovered, as at the time of thy reproach of the daughters of Syria, and all that are round about her, the daughters of the Philistines, which despise thee round about.
+- **22:25** BSB: LXX; Hebrew prophets
+   - Latin: In ea versatur ejus vatum proditio, qui sicut rugiens leo praedam rapit, sic animas comedunt, opes divitiasque capiunt, multas feminas in ea viduant.
+   - 1738: In ea versatur eius vatum proditio, qui sicut rugiens leo prædam rapit, sic animas comedunt, opes diuitiasque capiunt, multas feminas in ea viduant.
+   - WLC: קֶ֤שֶׁר נְבִיאֶ֙יהָ֙ בְּתוֹכָ֔הּ כַּאֲרִ֥י שׁוֹאֵ֖ג טֹ֣רֵֽף טָ֑רֶף נֶ֣פֶשׁ אָכָ֗לוּ חֹ֤סֶן וִיקָר֙ יִקָּ֔חוּ אַלְמְנוֹתֶ֖יהָ הִרְבּ֥וּ בְתוֹכָֽהּ׃
+   - Vulgate: Conjuratio prophetarum in medio ejus: sicut leo rugiens, rapiensque prædam, animas devoraverunt: opes et pretium acceperunt: viduas ejus multiplicaverunt in medio illius.
+   - LXX: Ἧς οἱ ἀφηγούμενοι ἐν μέσῳ αὐτῆς ὡς λέοντες ὠρυόμενοι ἁρπάζοντες ἁρπάγματα, ψυχὰς κατεσθίοντες ἐν δυναστείᾳ, καὶ τιμὰς λαμβάνοντες· καὶ χῆραί σου ἐπληθύνθησαν ἐν μέσῳ σου.
+   - BSB: The conspiracy of the princes in her midst is like a roaring lion tearing its prey. They devour the people, seize the treasures and precious things, and multiply the widows within her.
+   - KJV: There is a conspiracy of her prophets in the midst thereof, like a roaring lion ravening the prey; they have devoured souls; they have taken the treasure and precious things; they have made her many widows in the midst thereof.
+- **29:7** BSB: Syriac (see also LXX and Vulgate); Hebrew and you caused their loins to shake.
+   - Latin: qui ab illis prehensus manu, quassatus sis, eisque totum humerum laceraveris, et, eis tibi innitentibus, fractus, eorum tota latera perforaveris.
+   - 1738: qui ab illis prehensus manu, quassatus sis, eisque totum humerum laceraueris, et, eis tibi innitentibus, fractus, eorum tota latera perforaueris.
+   - WLC: בְּתָפְשָׂ֨ם בְּךָ֤ בכפך תֵּר֔וֹץ וּבָקַעְתָּ֥ לָהֶ֖ם כָּל־כָּתֵ֑ף וּבְהִֽשָּׁעֲנָ֤ם עָלֶ֙יךָ֙ תִּשָּׁבֵ֔ר וְהַעֲמַדְתָּ֥ לָהֶ֖ם כָּל־מָתְנָֽיִם׃ ס
+   - Vulgate: quando apprehenderunt te manu, et confractus es, et lacerasti omnem humerum eorum: et innitentibus eis super te comminutus es, et dissolvisti omnes renes eorum.
+   - LXX: ὅτε ἐπελάβετό σου τῇ χειρὶ αὐτῶν, ἐθλάσθης· καὶ ὅτε ἐπεκρότησεν ἐπʼ αὐτοὺς πᾶσα χεὶρ, καὶ ὅτε ἐπανεπαύσαντο ἐπὶ σέ, συνετρίβης, καὶ συνέκλασας αὐτῶν πᾶσαν ὀσφύν.
+   - BSB: When Israel took hold of you with their hands, you splintered, tearing all their shoulders; when they leaned on you, you broke, and their backs were wrenched.
+   - KJV: When they took hold of thee by thy hand, thou didst break, and rend all their shoulder: and when they leaned upon thee, thou brakest, and madest all their loins to be at a stand.
+- **30:13** BSB: LXX; Hebrew Noph; also in verse 16
+   - Latin: Sic dicit Dominus Jova: ego stercoreos divos, et deastros ex Memphi perdam atque tollam, nec erit amplius Aegyptius gubernator: et metu aegyptiam terram adficiam,
+   - 1738: Sic dicit Dominus Ioua: ego stercoreos diuos, et deastros ex Memphi perdam atque tollam, nec erit amplius Aegyptius gubernator: et metu ægyptiam terram adficiam,
+   - WLC: כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהוִ֗ה וְהַאֲבַדְתִּ֨י גִלּוּלִ֜ים וְהִשְׁבַּתִּ֤י אֱלִילִים֙ מִנֹּ֔ף וְנָשִׂ֥יא מֵאֶֽרֶץ־מִצְרַ֖יִם לֹ֣א יִֽהְיֶה־ע֑וֹד וְנָתַתִּ֥י יִרְאָ֖ה בְּאֶ֥רֶץ מִצְרָֽיִם׃
+   - Vulgate: Hæc dicit Dominus Deus: Et disperdam simulacra, et cessare faciam idola de Memphis: et dux de terra Ægypti non erit amplius, et dabo terrorem in terra Ægypti.
+   - LXX: Ὅτι τάδε λέγει Κύριος Κύριος, καὶ ἀπολῶ μεγιστᾶνας ἀπὸ Μέμφεως, καὶ ἄρχοντας Μέμφεως ἐκ γῆς Αἰγύπτου, καὶ οὐκ ἔσονται ἔτι.
+   - BSB: This is what the Lord GOD says: I will destroy the idols and put an end to the images in Memphis. There will no longer be a prince in Egypt, and I will instill fear in that land.
+   - KJV: Thus saith the Lord GOD; I will also destroy the idols, and I will cause their images to cease out of Noph; and there shall be no more a prince of the land of Egypt: and I will put a fear in the land of Egypt.
+- **30:17** BSB: That is, Heliopolis and Bubastis, as in LXX; Hebrew Aven and Pi-beseth
+   - Latin: Heliopolis Bubastique juvenes ferro occumbent, et ipsae in captivitatem abibunt.
+   - 1738: Heliopolis Bubastique iuuenes ferro occumbent, et ipsæ in captiuitatem abibunt.
+   - WLC: בַּח֥וּרֵי אָ֛וֶן וּפִי־בֶ֖סֶת בַּחֶ֣רֶב יִפֹּ֑לוּ וְהֵ֖נָּה בַּשְּׁבִ֥י תֵלַֽכְנָה׃
+   - Vulgate: Juvenes Heliopoleos et Bubasti gladio cadent, et ipsæ captivæ ducentur.
+   - LXX: Νεανίσκοι Ἡλιουπόλεως καὶ Βουβάστου ἐν μαχαίρᾳ πεσοῦνται, καὶ αἱ γυναῖκες ἐν αἰχμαλωσίᾳ πορεύσονται,
+   - BSB: The young men of On and Pi-beseth will fall by the sword, and those cities will go into captivity.
+   - KJV: The young men of Aven and of Pi-beseth shall fall by the sword: and these cities shall go into captivity.
+- **32:27** BSB: LXX; Hebrew warriors of the uncircumcised
+   - Latin: neque cum dejectis praeputiatorum militibus jacebunt, qui cum suis armis bellicis ad inferos descendunt, suppositis eorum gladiis ipsorum capitibus, sed eorum culpam ipsorum ossa luent, quod milites in viventium terra fuerint terrori.
+   - 1738: neque cum deiectis præputiatorum militibus iacebunt, qui cum suis armis bellicis ad inferos descendunt, suppositis eorum gladiis ipsorum capitibus, sed eorum culpam ipsorum ossa luent, quod milites in viuentium terra fuerint terrori.
+   - WLC: וְלֹ֤א יִשְׁכְּבוּ֙ אֶת־גִּבּוֹרִ֔ים נֹפְלִ֖ים מֵעֲרֵלִ֑ים אֲשֶׁ֣ר יָרְדֽוּ־שְׁא֣וֹל בִּכְלֵֽי־מִלְחַמְתָּם֩ וַיִּתְּנ֨וּ אֶת־חַרְבוֹתָ֜ם תַּ֣חַת רָאשֵׁיהֶ֗ם וַתְּהִ֤י עֲוֺֽנֹתָם֙ עַל־עַצְמוֹתָ֔ם כִּֽי־חִתִּ֥ית גִּבּוֹרִ֖ים בְּאֶ֥רֶץ חַיִּֽים׃
+   - Vulgate: Et non dormient cum fortibus, cadentibusque, et incircumcisis, qui descenderunt ad infernum cum armis suis, et posuerunt gladios suos sub capitibus suis, et fuerunt iniquitates eorum in ossibus eorum: quia terror fortium facti sunt in terra viventium.
+   - LXX: Καὶ ἐκοιμήθησαν μετὰ τῶν γιγάντων τῶν πεπτωκότων ἀπʼ αἰῶνος, οἳ κατέβησαν εἰς ᾅδου ἐν ὅπλοις πολεμικοῖς, καὶ ἔθηκαν τὰς μαχαίρας αὐτῶν ὑπὸ τὰς κεφαλὰς αὐτῶν, καὶ ἐγενήθησαν αἱ ἀνομῖαι αὐτῶν ἐπὶ τῶν ὀστέων αὐτῶν, ὅτι ἐξεφόβησαν πάντας ἐν τῇ ζωῇ αὐτῶν.
+   - BSB: They do not lie down with the fallen warriors of old, who went down to Sheol with their weapons of war, whose swords were placed under their heads, whose shields rested on their bones, although the terror of the mighty was once in the land of the living.
+   - KJV: And they shall not lie with the mighty that are fallen of the uncircumcised, which are gone down to hell with their weapons of war: and they have laid their swords under their heads, but their iniquities shall be upon their bones, though they were the terror of the mighty in the land of the living.
+- **37:23** BSB: Many Hebrew manuscripts (see also LXX); most Hebrew manuscripts all their dwelling places where they sinned
+   - Latin: nec amplius suis stercoreis diis, obscenitatibus, et tot peccatis polluentur, ac eos, ubicumque locorum, (in quibus peccaverint,) degentes servabo et expiabo, et ipsi se mihi populum, et eis ego me praebebo Deum.
+   - 1738: nec amplius suis stercoreis diis, obscenitatibus, et tot peccatis polluentur, ac eos, vbicumque locorum, (in quibus peccauerint,) degentes seruabo et expiabo, et ipsi se mihi populum, et eis ego me præbebo Deum.
+   - WLC: וְלֹ֧א יִֽטַמְּא֣וּ ע֗וֹד בְּגִלּֽוּלֵיהֶם֙ וּבְשִׁקּ֣וּצֵיהֶ֔ם וּבְכֹ֖ל פִּשְׁעֵיהֶ֑ם וְהוֹשַׁעְתִּ֣י אֹתָ֗ם מִכֹּ֤ל מוֹשְׁבֹֽתֵיהֶם֙ אֲשֶׁ֣ר חָטְא֣וּ בָהֶ֔ם וְטִהַרְתִּ֤י אוֹתָם֙ וְהָיוּ־לִ֣י לְעָ֔ם וַאֲנִ֕י אֶהְיֶ֥ה לָהֶ֖ם לֵאלֹהִֽים׃
+   - Vulgate: neque polluentur ultra in idolis suis, et abominationibus suis, et cunctis iniquitatibus suis: et salvos eos faciam de universis sedibus in quibus peccaverunt, et emundabo eos: et erunt mihi populus, et ego ero eis Deus.
+   - LXX: ἵνα μὴ μιαίνωνται ἔτι ἐν τοῖς εἰδώλοις αὐτῶν· καὶ ῥύσομαι αὐτοὺς ἀπὸ πασῶν τῶν ἀνομιῶν αὐτῶν, ὧν ἡμάρτοσαν ἐν αὐταῖς, καὶ καθαριῶ αὐτοὺς, καὶ ἔσονταί μοι εἰς λαὸν, καὶ ἐγὼ Κύριος ἔσομαι αὐτοῖς εἰς Θεόν.
+   - BSB: They will no longer defile themselves with their idols or detestable images, or with any of their transgressions. I will save them from all their apostasies by which they sinned, and I will cleanse them. Then they will be My people, and I will be their God.
+   - KJV: Neither shall they defile themselves any more with their idols, nor with their detestable things, nor with any of their transgressions: but I will save them out of all their dwellingplaces, wherein they have sinned, and will cleanse them: so shall they be my people, and I will be their God.
+- **40:37** BSB: LXX and Vulgate (see also verses 26, 31, and 34); Hebrew jambs or dividing wall
+   - Latin: accessionibus ad exteriorem atrii partem pertinentibus, adpendicibus autem hinc atque hinc palmatis, octo graduum adscensu.
+   - 1738: accessionibus ad exteriorem atrii partem pertinentibus, adpendicibus autem hinc atque hinc palmatis, octo graduum adscensu.
+   - WLC: ואילו לֶֽחָצֵר֙ הַחִ֣יצוֹנָ֔ה וְתִמֹרִ֥ים אֶל־אילו מִפּ֣וֹ וּמִפּ֑וֹ וּשְׁמֹנֶ֥ה מַעֲל֖וֹת מעלו׃
+   - Vulgate: Et vestibulum ejus respiciebat ad atrium exterius: et cælatura palmarum in fronte ejus, hinc et inde: et in octo gradibus ascensus ejus.
+   - LXX: Καὶ τὰ αἰλαμμὼν εἰς τὴν αὐλὴν τὴν ἐξωτέραν, καὶ φοίνικες τῷ αἰλεῦ ἔνθεν καὶ ἔνθεν, καὶ ὀκτὼ κλημακτῆρες αὐτῇ.
+   - BSB: Its portico faced the outer court, and its side pillars were decorated with palm trees on each side. Eight steps led up to it.
+   - KJV: And the posts thereof were toward the utter court; and palm trees were upon the posts thereof, on this side, and on that side: and the going up to it had eight steps.
+- **40:44** BSB: LXX; Hebrew within the inner court were chambers for the singers | BSB: LXX; Hebrew the east gateway
+   - Latin: Erant extra portam interiorem G. duo H. coenacula in ipso interiore atrio, quorum unum, quod erat ad portae latus septemtrionale, spectabat in meridiem. Alterum, quod erat ad portae latus meridianum, spectabat in septemtriones. Et ille me sic adlocutus est:
+   - 1738: Erant extra portam interiorem G. duo H. cœnacula in ipso interiore atrio, quorum vnum, quod erat ad portæ latus septemtrionale, spectabat in meridiem. Alterum, quod erat ad portæ latus meridianum, spectabat in septemtriones. Et ille me sic adlocutus est:
+   - WLC: וּמִחוּצָה֩ לַשַּׁ֨עַר הַפְּנִימִ֜י לִֽשְׁכ֣וֹת שָׁרִ֗ים בֶּחָצֵ֤ר הַפְּנִימִי֙ אֲשֶׁ֗ר אֶל־כֶּ֙תֶף֙ שַׁ֣עַר הַצָּפ֔וֹן וּפְנֵיהֶ֖ם דֶּ֣רֶךְ הַדָּר֑וֹם אֶחָ֗ד אֶל־כֶּ֙תֶף֙ שַׁ֣עַר הַקָּדִ֔ים פְּנֵ֖י דֶּ֥רֶךְ הַצָּפֹֽן׃
+   - Vulgate: Et extra portam interiorem, gazophylacia cantorum in atrio interiori, quod erat in latere portæ respicientis ad aquilonem: et facies eorum contra viam australem: una ex latere portæ orientalis, quæ respiciebat ad viam aquilonis.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὴν αὐλὴν τὴν ἐσωτέραν· καὶ ἰδοὺ δύο ἐξέδραι ἐν τῇ αὐλῇ τῇ ἐσωτέρᾳ, μία κατὰ νώτου τῆς πύλης τῆς βλεπούσης πρὸς Βοῤῥᾶν, φέρουσα πρὸς Νότον, καὶ μία κατὰ νώτου τῆς πύλης τῆς πρὸς Νότον, βλεπούσης δὲ πρὸς Βοῤῥᾶν.
+   - BSB: Outside the inner gate, within the inner court, were two chambers, one beside the north gate and facing south, and another beside the south gate and facing north.
+   - KJV: ¶ And without the inner gate were the chambers of the singers in the inner court, which was at the side of the north gate; and their prospect was toward the south: one at the side of the east gate having the prospect toward the north.
+- **40:48** BSB: LXX; the gateway was approximately 24.5 feet or 7.5 meters wide, with sidewalls approximately 5.25 feet or 1.6 meters wide on either side. Hebrew The width of the gateway was three cubits on either side.
+   - Latin: Duxit autem me in aedis vestibulum, idque vestibulum quinis utraque parte cubitis dimensus est, janua utraque parte lata trinos cubitos,
+   - 1738: Duxit autem me in ædis vestibulum, idque vestibulum quinis vtraque parte cubitis dimensus est, ianua vtraque parte lata trinos cubitos,
+   - WLC: וַיְבִאֵנִי֮ אֶל־אֻלָ֣ם הַבַּיִת֒ וַיָּ֙מָד֙ אֵ֣ל אֻלָ֔ם חָמֵ֤שׁ אַמּוֹת֙ מִפֹּ֔ה וְחָמֵ֥שׁ אַמּ֖וֹת מִפֹּ֑ה וְרֹ֣חַב הַשַּׁ֔עַר שָׁלֹ֤שׁ אַמּוֹת֙ מִפּ֔וֹ וְשָׁלֹ֥שׁ אַמּ֖וֹת מִפּֽוֹ׃
+   - Vulgate: Et introduxit me in vestibulum templi: et mensus est vestibulum quinque cubitis hinc, et quinque cubitis inde: et latitudinem portæ trium cubitorum hinc, et trium cubitorum inde.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὸ αἰλὰμ τοῦ οἴκου· καὶ διεμέτρησε τὸ αἲλ τοῦ αἰλὰμ πηχῶν πέντε τὸ πλάτος ἔνθεν, καὶ πηχῶν πέντε ἔνθεν, καὶ τὸ εὖρος τοῦ θυρώματος πηχῶν δεκατεσσάρων, καὶ ἐπωμίδες τῆς θύρας τοῦ αἰλὰμ πηχῶν τριῶν ἔνθεν, καὶ πηχῶν τριῶν ἔνθεν.
+   - BSB: Then he brought me to the portico of the temple and measured the side pillars of the portico to be five cubits on each side. The width of the gateway was fourteen cubits and its sidewalls were three cubits on either side.
+   - KJV: ¶ And he brought me to the porch of the house, and measured each post of the porch, five cubits on this side, and five cubits on that side: and the breadth of the gate was three cubits on this side, and three cubits on that side.
+- **40:49** BSB: LXX; 12 (long) cubits is approximately 21 feet or 6.4 meters; Hebrew eleven cubits deep; that is, approximately 19.25 feet or 5.9 meters. | BSB: LXX; Hebrew and steps led up to it
+   - Latin: vestibuli longitudine viginti cubitorum, latitudine decem, ad quod decem gradibus adscendebatur. Ad adpendices hinc una et inde altera erat columna.
+   - 1738: vestibuli longitudine viginti cubitorum, latitudine decem, ad quod decem gradibus adscendebatur. Ad adpendices hinc vna et inde altera erat columna.
+   - WLC: אֹ֣רֶךְ הָאֻלָ֞ם עֶשְׂרִ֣ים אַמָּ֗ה וְרֹ֙חַב֙ עַשְׁתֵּ֣י עֶשְׂרֵ֣ה אַמָּ֔ה וּבַֽמַּעֲל֔וֹת אֲשֶׁ֥ר יַעֲל֖וּ אֵלָ֑יו וְעַמֻּדִים֙ אֶל־הָ֣אֵילִ֔ים אֶחָ֥ד מִפֹּ֖ה וְאֶחָ֥ד מִפֹּֽה׃
+   - Vulgate: Longitudinem autem vestibuli viginti cubitorum, et latitudinem undecim cubitorum, et octo gradibus ascendebatur ad eam. Et columnæ erant in frontibus: una hinc, et altera inde.
+   - LXX: Καὶ τὸ μῆκος τοῦ αἰλὰμ πηχῶν εἴκοσι, καὶ τὸ εὖρος πηχῶν δώδεκα· καὶ ἐπὶ δέκα ἀναβαθμῶν ἀνέβαινον ἐπʼ αὐτὸ, καὶ στύλοι ἦσαν ἐπὶ τὸ αἰλάμ, εἷς ἔνθεν καὶ εἷς ἔνθεν.
+   - BSB: The portico was twenty cubits wide and twelve cubits deep, and ten steps led up to it. There were columns by the side pillars, one on each side.
+   - KJV: The length of the porch was twenty cubits, and the breadth eleven cubits; and he brought me by the steps whereby they went up to it: and there were pillars by the posts, one on this side, and another on that side.
+- **41:1** BSB: One Hebrew manuscript and LXX; most Hebrew manuscripts on each side—the width of the tent
+   - Latin: Deinde me duxit in cellam, et adpendices dimensus est utraque parte in latitudinem senum cubi orum, quae latitudo erat operimenti.
+   - 1738: Deinde me duxit in cellam, et adpendices dimensus est vtraque parte in latitudinem senum cubi orum, quæ latitudo erat operimenti.
+   - WLC: וַיְבִיאֵ֖נִי אֶל־הַהֵיכָ֑ל וַיָּ֣מָד אֶת־הָאֵילִ֗ים שֵׁשׁ־אַמּ֨וֹת רֹ֧חַב־מִפּ֛וֹ וְשֵׁשׁ־אַמּֽוֹת־רֹ֥חַב מִפּ֖וֹ רֹ֥חַב הָאֹֽהֶל׃
+   - Vulgate: Et introduxit me in templum, et mensus est frontes: sex cubitos latitudinis hinc, et sex cubitos latitudinis inde, latitudinem tabernaculi.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὸν ναὸν, ᾧ διεμέτρησε τὸ αἰλὰμ πηχῶν ἓξ τὸ πλάτος ἔνθεν,
+   - BSB: Then the man brought me into the outer sanctuary and measured the side pillars to be six cubits wide on each side.
+   - KJV: Afterward he brought me to the temple, and measured the posts, six cubits broad on the one side, and six cubits broad on the other side, which was the breadth of the tabernacle.
+- **42:10** BSB: LXX; Hebrew east side
+   - Latin: in crassitudine septi atrii, orientem versus, quae coenacula erant ad consepti aedificiique frontem,
+   - 1738: in crassitudine septi atrii, orientem versus, quæ cœnacula erant ad consepti ædificiique frontem,
+   - WLC: בְּרֹ֣חַב ׀ גֶּ֣דֶר הֶחָצֵ֗ר דֶּ֧רֶךְ הַקָּדִ֛ים אֶל־פְּנֵ֧י הַגִּזְרָ֛ה וְאֶל־פְּנֵ֥י הַבִּנְיָ֖ן לְשָׁכֽוֹת׃
+   - Vulgate: In latitudine periboli atrii quod erat contra viam orientalem, in faciem ædificii separati, et erant ante ædificium gazophylacia.
+   - LXX: κατὰ τὸ φῶς τοῦ ἐν ἀρχῇ περιπάτου, καὶ τὰ πρὸς Νότον κατὰ πρόσωπον τοῦ Νότου κατὰ πρόσωπον τοῦ ἀπολοίπου, καὶ κατὰ πρόσωπον τοῦ διορίζοντος, καὶ αἱ ἐξέδραι.
+   - BSB: On the south side along the length of the wall of the outer court were chambers adjoining the courtyard and opposite the building,
+   - KJV: The chambers were in the thickness of the wall of the court toward the east, over against the separate place, and over against the building.
+- **42:16** BSB: See LXX; five hundred cubits from verse 17 LXX and implied in verses 16, 18, 19, and 20 is approximately 875 feet or 266.7 meters in length. Hebrew five hundred reeds, with the measuring reed round about, that is approximately 5,250 feet or 1,600 meters; similarly in verses 17, 18, 19, and 20.
+   - Latin: Mensus est regionem orientalem decempeda, quingentis decempedalibus cubitis in ambitum.
+   - 1738: Mensus est regionem orientalem decempeda, quingentis decempedalibus cubitis in ambitum.
+   - WLC: מָדַ֛ד ר֥וּחַ הַקָּדִ֖ים בִּקְנֵ֣ה הַמִּדָּ֑ה חֲמֵשׁ־אמות קָנִ֛ים בִּקְנֵ֥ה הַמִּדָּ֖ה סָבִֽיב׃
+   - Vulgate: Mensus est autem contra ventum orientalem calamo mensuræ, quingentos calamos in calamo mensuræ per circuitum.
+   - LXX: Καὶ ἔστη κατὰ νώτου τῆς πύλης τῆς βλεπούσης κατὰ ἀνατολὰς, καὶ διεμέτρησε πεντακοσίους ἐν τῷ καλάμῳ τοῦ μέτρου.
+   - BSB: With a measuring rod he measured the east side to be five hundred cubits long.
+   - KJV: He measured the east side with the measuring reed, five hundred reeds, with the measuring reed round about.
+- **43:3** BSB: Some Hebrew manuscripts and Vulgate; most Hebrew manuscripts when I came
+   - Latin: Erat autem figura illius figurae similis, quam figuram ego videram, quum irem ad urbem delendam, similesque figurae illi, quam ad Chobar flumen videram.
+   - 1738: Erat autem figura illius figuræ similis, quam figuram ego videram, quum irem ad vrbem delendam, similesque figuræ illi, quam ad Chobar flumen videram.
+   - WLC: וּכְמַרְאֵ֨ה הַמַּרְאֶ֜ה אֲשֶׁ֣ר רָאִ֗יתִי כַּמַּרְאֶ֤ה אֲשֶׁר־רָאִ֙יתִי֙ בְּבֹאִי֙ לְשַׁחֵ֣ת אֶת־הָעִ֔יר וּמַרְא֕וֹת כַּמַּרְאֶ֕ה אֲשֶׁ֥ר רָאִ֖יתִי אֶל־נְהַר־כְּבָ֑ר וָאֶפֹּ֖ל אֶל־פָּנָֽי׃
+   - Vulgate: Et vidi visionem secundum speciem quam videram quando venit ut disperderet civitatem, et species secundum aspectum quem videram juxta fluvium Chobar: et cecidi super faciem meam.
+   - LXX: Καὶ ἡ ὅρασις ἣν ἴδον, κατὰ τὴν ὅρασιν ἣν ἴδον, ὅτε εἰσεπορευόμην τοῦ χρίσαι τὴν πόλιν· καὶ ἡ ὅρασις τοῦ ἅρματος οὗ ἴδον, κατὰ τὴν ὅρασιν ἣν ἴδον ἐπὶ τοῦ ποταμοῦ τοῦ Χοβάρ· καὶ πίπτω ἐπὶ πρόσωπόν μου.
+   - BSB: The vision I saw was like the vision I had seen when He came to destroy the city and like the visions I had seen by the River Kebar. I fell facedown,
+   - KJV: And it was according to the appearance of the vision which I saw, even according to the vision that I saw when I came to destroy the city: and the visions were like the vision that I saw by the river Chebar; and I fell upon my face.
+- **45:1** BSB: LXX; the holy portion was to be approximately 8.3 miles long and 6.6 miles wide (13.3 kilometers long and 10.7 kilometers wide). Hebrew 25,000 cubits long and 10,000 wide. See also verses 3 and 5 and Ezekiel 48:9.
+   - Latin: Quum autem terrae patrimonium fortiemini, excipietis Jovae honorarium sacrum ex terra, longitudine videlicet viginti quinque millium cubitorum, latitudine decem millium, quod suis undique finibus erit sacrum.
+   - 1738: Quum autem terræ patrimonium fortiemini, excipietis Iouæ honorarium sacrum ex terra, longitudine videlicet viginti quinque millium cubitorum, latitudine decem millium, quod suis vndique finibus erit sacrum.
+   - WLC: וּבְהַפִּֽילְכֶ֨ם אֶת־הָאָ֜רֶץ בְּנַחֲלָ֗ה תָּרִימוּ֩ תְרוּמָ֨ה לַיהוָ֥ה ׀ קֹדֶשׁ֮ מִן־הָאָרֶץ֒ אֹ֗רֶךְ חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וְרֹ֖חַב עֲשָׂ֣רָה אָ֑לֶף קֹדֶשׁ־ה֥וּא בְכָל־גְּבוּלָ֖הּ סָבִֽיב׃
+   - Vulgate: Cumque cœperitis terram dividere sortito, separate primitias Domino, sanctificatum de terra, longitudine viginti quinque millia, et latitudine decem millia: sanctificatum erit in omni termino ejus per circuitum.
+   - LXX: Καὶ ἐν τῷ καταμετρεῖσθαι ὑμᾶς τὴν γῆν ἐν κληρονομίᾳ, ἀφοριεῖτε ἀπαρχὴν τῷ Κυρίῳ, ἅγιον ἀπὸ τῆς γῆς πέντε καὶ εἴκοσι χιλιάδας μῆκος, καὶ εὖρος εἴκοσι χιλιάδας, ἅγιον ἔσται ἐν πᾶσι τοῖς ὁρίοις αὐτοῦ κυκλόθεν.
+   - BSB: “When you divide the land by lot as an inheritance, you are to set aside a portion for the LORD, a holy portion of the land 25,000 cubits long and 20,000 cubits wide. This entire tract of land will be holy.
+   - KJV: Moreover, when ye shall divide by lot the land for inheritance, ye shall offer an oblation unto the LORD, an holy portion of the land: the length shall be the length of five and twenty thousand reeds, and the breadth shall be ten thousand. This shall be holy in all the borders thereof round about.
+- **45:5** BSB: LXX; Hebrew their possession, twenty chambers
+   - Latin: Item vigintiquinque millium cubitorum longitudo, et decem millium latitudo, erit Levitarum aedis administrorum, qui eam habebunt viginti coenaculorum possessionem.
+   - 1738: Item vigintiquinque millium cubitorum longitudo, et decem millium latitudo, erit Leuitarum ædis administrorum, qui eam habebunt viginti cœnaculorum possessionem.
+   - WLC: וַחֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וַעֲשֶׂ֥רֶת אֲלָפִ֖ים רֹ֑חַב יהיה לַלְוִיִּם֩ מְשָׁרְתֵ֨י הַבַּ֧יִת לָהֶ֛ם לַאֲחֻזָּ֖ה עֶשְׂרִ֥ים לְשָׁכֹֽת׃
+   - Vulgate: Viginti quinque autem millia longitudinis, et decem millia latitudinis erunt Levitis qui ministrant domui: ipsi possidebunt viginti gazophylacia.
+   - LXX: εἴκοσι καὶ πέντε χιλιάδας μῆκος, καὶ εὖρος εἴκοσι χιλιάδες· καὶ τοῖς Λευίταις τοῖς λειτουργοῦσι τῷ οἴκῳ, αὐτοῖς εἰς κατάσχεσιν πόλεις τοῦ κατοικεῖν.
+   - BSB: An adjacent area 25,000 cubits long and 10,000 cubits wide shall belong to the Levites who minister in the temple; it will be their possession for towns in which to live.
+   - KJV: And the five and twenty thousand of length, and the ten thousand of breadth, shall also the Levites, the ministers of the house, have for themselves, for a possession for twenty chambers.
+- **47:16** BSB: LXX; MT 15...through Lebo to Zedad, 16 Hamath, Berothah, and Sibraim
+   - Latin: Hazer medium, quod est Aurani confine, eritque terminus a lacu, Hazarenon confine Damasci, et vergendo in septemtriones, confine Hemathae. Atque haec quidem de latere septemtrionali.
+   - 1738: Hazer medium, quod est Aurani confine, eritque terminus a lacu, Hazarenon confine Damasci, et vergendo in septemtriones, confine Hemathæ. Atque hæc quidem de latere septemtrionali.
+   - WLC: חֲמָ֤ת ׀ בֵּר֙וֹתָה֙ סִבְרַ֔יִם אֲשֶׁר֙ בֵּין־גְּב֣וּל דַּמֶּ֔שֶׂק וּבֵ֖ין גְּב֣וּל חֲמָ֑ת חָצֵר֙ הַתִּיכ֔וֹן אֲשֶׁ֖ר אֶל־גְּב֥וּל חַוְרָֽן׃
+   - Vulgate: Emath, Berotha, Sabarim, quæ est inter terminum Damasci et confinium Emath, domus Tichon, quæ est juxta terminum Auran.
+   - LXX: Μααβθηρὰς Ἑβραμηλιὰμ ἀναμέσον ὁρίων Δαμασκοῦ καὶ ἀναμέσον ὁρίων Ἠμαθεὶ, αὐλὴ τοῦ Σαυνὰν, αἵ εἰσιν ἐπάνω τῶν ὁρίων Αὐρανίτιδος.
+   - BSB: Berothah, and Sibraim (which is on the border between Damascus and Hamath), as far as Hazer-hatticon, which is on the border of Hauran.
+   - KJV: Hamath, Berothah, Sibraim, which is between the border of Damascus and the border of Hamath; Hazar-hatticon, which is by the coast of Hauran.
+- **47:18** BSB: See Syriac; that is, of Israel, to the Dead Sea and as far as Tamar; Hebrew of Israel. And along the Eastern Sea you are to measure.
+   - Latin: Meridianum latus erit a Thamare, ad cadensem aquam jurgii fluvius, ad mare. Hoc erit meridianum latus.
+   - 1738: Meridianum latus erit a Thamare, ad cadensem aquam iurgii fluuius, ad mare. Hoc erit meridianum latus.
+   - WLC: וּפְאַ֣ת קָדִ֡ים מִבֵּ֣ין חַוְרָ֣ן וּמִבֵּין־דַּמֶּשֶׂק֩ וּמִבֵּ֨ין הַגִּלְעָ֜ד וּמִבֵּ֨ין אֶ֤רֶץ יִשְׂרָאֵל֙ הַיַּרְדֵּ֔ן מִגְּב֛וּל עַל־הַיָּ֥ם הַקַּדְמוֹנִ֖י תָּמֹ֑דּוּ וְאֵ֖ת פְּאַ֥ת קָדִֽימָה׃
+   - Vulgate: Porro plaga orientalis de medio Auran, et de medio Damasci, et de medio Galaad, et de medio terræ Israël, Jordanis disterminans ad mare orientale. Metiemini etiam plagam orientalem.
+   - LXX: Καὶ τὰ πρὸς ἀνατολὰς ἀναμέσον τῆς Λωρανίτιδος, καὶ ἀναμέσον Δαμασκοῦ, καὶ ἀναμέσον τῆς Γαλααδίτιδος, καὶ ἀναμέσον τῆς γῆς τοῦ Ἰσραὴλ, ὁ Ἰορδάνης διορίζει ἐπὶ τὴν θάλασσαν, τὴν πρὸς ἀνατολὰς φοινικῶνος· ταῦτα τὰ πρὸς ἀνατολάς.
+   - BSB: On the east side the border will run between Hauran and Damascus, along the Jordan between Gilead and the land of Israel, to the Eastern Sea and as far as Tamar. This will be the eastern boundary.
+   - KJV: And the east side ye shall measure from Hauran, and from Damascus, and from Gilead, and from the land of Israel by Jordan, from the border unto the east sea. And this is the east side.
+
+## Versions: the BSB with MT (7 verses)
+
+- **6:14** BSB: Most Hebrew manuscripts; Vulgate and a few Hebrew manuscripts Riblah
+   - Latin: per quae loca suis tot stercoreis divis suaves dederint odores;
+   - 1738: per quæ loca suis tot stercoreis diuis suaues dederint odores;
+   - WLC: וְנָטִ֤יתִי אֶת־יָדִי֙ עֲלֵיהֶ֔ם וְנָתַתִּ֨י אֶת־הָאָ֜רֶץ שְׁמָמָ֤ה וּמְשַׁמָּה֙ מִמִּדְבַּ֣ר דִּבְלָ֔תָה בְּכֹ֖ל מוֹשְׁבֽוֹתֵיהֶ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃ פ
+   - Vulgate: Et extendam manum meam super eos: et faciam terram desolatam et destitutam, a deserto Deblatha, in omnibus habitationibus eorum: et scient quia ego Dominus.]
+   - LXX: Καὶ ἐκτενῶ τὴν χεῖρά μου ἐπʼ αὐτούς, καὶ θήσομαι τὴν γῆν εἰς ἀφανισμὸν καὶ εἰς ὄλεθρον ἀπὸ τῆς ἐρήμου Δεβλαθὰ ἐκ πάσης τῆς κατοικεσίας αὐτῶν· ἐπιγνώσεσθε ὅτι ἐγὼ Κύριος.
+   - BSB: I will stretch out My hand against them, and wherever they live I will make the land a desolate waste, from the wilderness to Diblah. Then they will know that I am the LORD.’”
+   - KJV: So will I stretch out my hand upon them, and make the land desolate, yea, more desolate than the wilderness toward Diblath, in all their habitations: and they shall know that I am the LORD.
+- **7:5** BSB: Or A unique disaster, as in most Hebrew manuscripts; some Hebrew manuscripts and Syriac Disaster after disaster
+   - Latin: Sic dicit Dominus Jova: malum super malum ecce adest,
+   - 1738: Sic dicit Dominus Ioua: malum super malum ecce adest,
+   - WLC: כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה רָעָ֛ה אַחַ֥ת רָעָ֖ה הִנֵּ֥ה בָאָֽה׃
+   - Vulgate: Hæc dicit Dominus Deus: Afflictio una, afflictio ecce venit.
+   - LXX: Διότι τάδε λέγει Κύριος, ἰδοὺ τὸ πέρας ἥκει.
+   - BSB: This is what the Lord GOD says: ‘Disaster! An unprecedented disaster — behold, it is coming!
+   - KJV: Thus saith the Lord GOD; An evil, an only evil, behold, is come.
+- **18:17** BSB: Hebrew; LXX He withholds his hand from iniquity
+   - Latin: ab inope manum abstinet, fenus et usuram non accipit, meas sententias exsequitur, et meis institutis obsequitur: is sui patris culpa non morietur, sed vivet.
+   - 1738: ab inope manum abstinet, fenus et vsuram non accipit, meas sententias exsequitur, et meis institutis obsequitur: is sui patris culpa non morietur, sed viuet.
+   - WLC: מֵעָנִ֞י הֵשִׁ֣יב יָד֗וֹ נֶ֤שֶׁךְ וְתַרְבִּית֙ לֹ֣א לָקָ֔ח מִשְׁפָּטַ֣י עָשָׂ֔ה בְּחֻקּוֹתַ֖י הָלָ֑ךְ ה֗וּא לֹ֥א יָמ֛וּת בַּעֲוֺ֥ן אָבִ֖יו חָיֹ֥ה יִחְיֶֽה׃
+   - Vulgate: a pauperis injuria averterit manum suam, usuram et superabundantiam non acceperit, judicia mea fecerit, in præceptis meis ambulaverit: hic non morietur in iniquitate patris sui, sed vita vivet.
+   - LXX: καὶ ἀπὸ ἀδικίας ἀπέστρεψε τὴν χεῖρα αὐτοῦ, τόκον οὐδὲ πλεονασμὸν οὐκ ἔλαβε, δικαιοσύνην ἐποίησε, καὶ ἐν τοῖς προστάγμασί μου ἐπορεύθη, οὐ τελευτήσει ἐν ἀδικίαις πατρὸς αὐτοῦ, ζωῇ ζήσεται.
+   - BSB: He withholds his hand from harming the poor and takes no interest or usury. He keeps My ordinances and follows My statutes. Such a man will not die for his father’s iniquity. He will surely live.
+   - KJV: That hath taken off his hand from the poor, that hath not received usury nor increase, hath executed my judgments, hath walked in my statutes; he shall not die for the iniquity of his father, he shall surely live.
+- **27:15** BSB: Hebrew; LXX Rhodes
+   - Latin: Rhodii mercatores tui, tot insulae tuae negotiationis sociae, eburneorum cornuum ebenique pretia tibi subministrant.
+   - 1738: Rhodii mercatores tui, tot insulæ tuæ negotiationis sociæ, eburneorum cornuum ebenique pretia tibi subministrant.
+   - WLC: בְּנֵ֤י דְדָן֙ רֹֽכְלַ֔יִךְ אִיִּ֥ים רַבִּ֖ים סְחֹרַ֣ת יָדֵ֑ךְ קַרְנ֥וֹת שֵׁן֙ והובנים הֵשִׁ֖יבוּ אֶשְׁכָּרֵֽךְ׃
+   - Vulgate: Filii Dedan negotiatores tui; insulæ multæ, negotiatio manus tuæ: dentes eburneos et hebeninos commutaverunt in pretio tuo.
+   - LXX: Υἱοὶ Ῥοδίων ἔμποροί σου, ἀπὸ νήσων ἐπλήθυναν τὴν ἐμπορίαν σου ὀδόντας ἐλεφαντίνους, καὶ τοῖς εἰσαγομένοις ἀντεδίδους τοὺς μισθούς σου,
+   - BSB: The men of Dedan were your clients; many coastlands were your market; they paid you with ivory tusks and ebony.
+   - KJV: The men of Dedan were thy merchants; many isles were the merchandise of thine hand: they brought thee for a present horns of ivory and ebony.
+- **27:16** BSB: Most Hebrew manuscripts; some Hebrew manuscripts and Syriac Edom
+   - Latin: Syri tui negotiatores ob operum tuorum multitudinem, carbunculos, purpuram, phrygiana, byssum, coralia, crystallum praebent tuis nundinis.
+   - 1738: Syri tui negotiatores ob operum tuorum multitudinem, carbunculos, purpuram, phrygiana, byssum, coralia, crystallum præbent tuis nundinis.
+   - WLC: אֲרָ֥ם סֹחַרְתֵּ֖ךְ מֵרֹ֣ב מַעֲשָׂ֑יִךְ בְּ֠נֹפֶךְ אַרְגָּמָ֨ן וְרִקְמָ֤ה וּבוּץ֙ וְרָאמֹ֣ת וְכַדְכֹּ֔ד נָתְנ֖וּ בְּעִזְבוֹנָֽיִךְ׃
+   - Vulgate: Syrus negotiator tuus propter multitudinem operum tuorum: gemmam, et purpuram, et scutulata, et byssum, et sericum, et chodchod proposuerunt in mercatu tuo.
+   - LXX: ἀνθρώπους ἐμπορίαν σου ἀπὸ πλήθους τοῦ συμμίκτου σου, στακτὴν καὶ ποικίλματα ἐκ Θαρσὶς, καὶ Ῥαμὸθ, καὶ Χορχὸρ ἔδωκαν τὴν ἀγοράν σου.
+   - BSB: Aram was your customer because of your many products; they exchanged turquoise, purple, embroidered work, fine linen, coral, and rubies for your wares.
+   - KJV: Syria was thy merchant by reason of the multitude of the wares of thy making: they occupied in thy fairs with emeralds, purple, and broidered work, and fine linen, and coral, and agate.
+- **32:9** BSB: Hebrew; LXX when I lead you into captivity among the nations, into countries
+   - Latin: et multorum populorum animos stimulabo, calamitatem tuam per gentes propagans ad ignotas tibi terras,
+   - 1738: et multorum populorum animos stimulabo, calamitatem tuam per gentes propagans ad ignotas tibi terras,
+   - WLC: וְהִ֨כְעַסְתִּ֔י לֵ֖ב עַמִּ֣ים רַבִּ֑ים בַּהֲבִיאִ֤י שִׁבְרְךָ֙ בַּגּוֹיִ֔ם עַל־אֲרָצ֖וֹת אֲשֶׁ֥ר לֹֽא־יְדַעְתָּֽם׃
+   - Vulgate: Et irritabo cor populorum multorum, cum induxero contritionem tuam in gentibus super terras quas nescis.
+   - LXX: Καὶ παροργιῶ καρδίαν λαῶν πολλῶν, ἡνίκα ἂν ἄγω αἰχμαλωσίαν σου εἰς τὰ ἔθνη, εἰς γῆν ἣν οὐκ ἔγνως.
+   - BSB: ‘I will trouble the hearts of many peoples, when I bring about your destruction among the nations, in countries you do not know.
+   - KJV: I will also vex the hearts of many people, when I shall bring thy destruction among the nations, into the countries which thou hast not known.
+- **43:11** BSB: Hebrew; LXX and Vulgate and they will be ashamed
+   - Latin: Quod si suorum omnium factorum pudet eos, formam templi, et compositionem, et exitus aditusque, denique omnes ejus formas, instituta, descriptiones atque leges eis demonstrato, et ante eorum oculos describito, ut ejus omnes formas et instituta servent et exsequantur.
+   - 1738: Quod si suorum omnium factorum pudet eos, formam templi, et compositionem, et exitus aditusque, denique omnes eius formas, instituta, descriptiones atque leges eis demonstrato, et ante eorum oculos describito, vt eius omnes formas et instituta seruent et exsequantur.
+   - WLC: וְאִֽם־נִכְלְמ֞וּ מִכֹּ֣ל אֲשֶׁר־עָשׂ֗וּ צוּרַ֣ת הַבַּ֡יִת וּתְכוּנָת֡וֹ וּמוֹצָאָ֡יו וּמוֹבָאָ֣יו וְֽכָל־צֽוּרֹתָ֡ו וְאֵ֣ת כָּל־חֻקֹּתָיו֩ וְכָל־צורתי וְכָל־תורתו הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב לְעֵֽינֵיהֶ֑ם וְיִשְׁמְר֞וּ אֶת־כָּל־צוּרָת֛וֹ וְאֶת־כָּל־חֻקֹּתָ֖יו וְעָשׂ֥וּ אוֹתָֽם׃
+   - Vulgate: et erubescant ex omnibus quæ fecerunt. Figuram domus, et fabricæ ejus, exitus et introitus, et omnem descriptionem ejus, et universa præcepta ejus, cunctumque ordinem ejus, et omnes leges ejus ostende eis, et scribes in oculis eorum, ut custodiant omnes descriptiones ejus, et præcepta illius, et faciant ea.
+   - LXX: Καὶ αὐτοὶ λήψονται τὴν κόλασιν αὐτῶν περὶ πάντων ὧν ἐποίησαν· καὶ διαγράψεις τὸν οἶκον, καὶ τὰς ἐξόδους αὐτοῦ, καὶ τὴν ὑπόστασιν αὐτοῦ, καὶ πάντα τὰ προστάγματα αὐτοῦ, καὶ πάντα τὰ νόμιμα αὐτοῦ γνωριεῖς αὐτοῖς, καὶ διαγράψεις ἐναντίον αὐτῶν· καὶ φυλάξονται πάντα τὰ δικαιώματά μου, καὶ πάντα τὰ προστάγματά μου, καὶ ποιήσουσιν αὐτά.
+   - BSB: and if they are ashamed of all they have done, then make known to them the design of the temple—its arrangement and its exits and entrances—its whole design along with all its statutes, forms, and laws. Write it down in their sight, so that they may keep its complete design and all its statutes and may carry them out.
+   - KJV: And if they be ashamed of all that they have done, shew them the form of the house, and the fashion thereof, and the goings out thereof, and the comings in thereof, and all the forms thereof, and all the ordinances thereof, and all the forms thereof, and all the laws thereof: and write it in their sight, that they may keep the whole form thereof, and all the ordinances thereof, and do them.
+
+## Versions: the BSB other (8 verses)
+
+- **5:7** BSB: Some Hebrew manuscripts and Syriac My ordinances; you have even conformed
+   - Latin: Quare sic dicit Dominus Jova: quandoquidem vos plus, quam finitimae gentes, tumultuando, meis institutis non paretis, neque meas sententias exsequimini, neque finitimarum gentium consuetudines imitamini,
+   - 1738: Quare sic dicit Dominus Ioua: quandoquidem vos plus, quam finitimæ gentes, tumultuando, meis institutis non paretis, neque meas sententias exsequimini, neque finitimarum gentium consuetudines imitamini,
+   - WLC: לָכֵ֞ן כֹּֽה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהוִ֗ה יַ֤עַן הֲמָנְכֶם֙ מִן־הַגּוֹיִם֙ אֲשֶׁ֣ר סְבִיבֽוֹתֵיכֶ֔ם בְּחֻקּוֹתַי֙ לֹ֣א הֲלַכְתֶּ֔ם וְאֶת־מִשְׁפָּטַ֖י לֹ֣א עֲשִׂיתֶ֑ם וּֽכְמִשְׁפְּטֵ֧י הַגּוֹיִ֛ם אֲשֶׁ֥ר סְבִיבוֹתֵיכֶ֖ם לֹ֥א עֲשִׂיתֶֽם׃ ס
+   - Vulgate: Idcirco hæc dicit Dominus Deus: Quia superastis gentes quæ in circuitu vestro sunt, et in præceptis meis non ambulastis, et judicia mea non fecistis, et juxta judicia gentium quæ in circuitu vestro sunt non estis operati,
+   - LXX: Διατοῦτο τάδε λέγει Κύριος, ἀνθʼ ὧν ἡ ἀφορμὴ ὑμῶν ἐκ τῶν ἐθνῶν τῶν κύκλῳ ὑμῶν, καὶ ἐν τοῖς νομίμοις μου οὐκ ἐπορεύθητε, καὶ τὰ δικαιώματά μου οὐκ ἐποιήσατε, ἀλλʼ οὐδὲ κατὰ τὰ δικαιώματα τῶν ἐθνῶν τῶν κύκλῳ ὑμῶν οὐ πεποιήκατε,
+   - BSB: Therefore this is what the Lord GOD says: ‘You have been more insubordinate than the nations around you; you have not walked in My statutes or kept My ordinances, nor have you even conformed to the ordinances of the nations around you.’
+   - KJV: Therefore thus saith the Lord GOD; Because ye multiplied more than the nations that are round about you, and have not walked in my statutes, neither have kept my judgments, neither have done according to the judgments of the nations that are round about you;
+- **20:34** BSB: LXX receive you; see also 2 Corinthians 6:17.
+   - Latin: vosque ex populis educam, et ex terris, per quas eritis dissipati, colligam rigida manu, porrecto brachio, effusaque bile,
+   - 1738: vosque ex populis educam, et ex terris, per quas eritis dissipati, colligam rigida manu, porrecto brachio, effusaque bile,
+   - WLC: וְהוֹצֵאתִ֤י אֶתְכֶם֙ מִן־הָ֣עַמִּ֔ים וְקִבַּצְתִּ֣י אֶתְכֶ֔ם מִן־הָ֣אֲרָצ֔וֹת אֲשֶׁ֥ר נְפוֹצֹתֶ֖ם בָּ֑ם בְּיָ֤ד חֲזָקָה֙ וּבִזְר֣וֹעַ נְטוּיָ֔ה וּבְחֵמָ֖ה שְׁפוּכָֽה׃
+   - Vulgate: Et educam vos de populis, et congregabo vos de terris in quibus dispersi estis: in manu valida, et in brachio extento, et in furore effuso, regnabo super vos.
+   - LXX: καὶ ἐξάξω ὑμᾶς ἐκ τῶν λαῶν, καὶ εἰσδέξομαι ὑμᾶς ἐκ τῶν χωρῶν οὗ διεσκορπίσθητε ἐν αὐταῖς, ἐν χειρὶ κραταιᾷ καὶ ἐν βραχίονι ὑψηλῷ καὶ ἐν θυμῷ κεχυμένῳ.
+   - BSB: With a strong hand, an outstretched arm, and outpoured wrath I will bring you out from the peoples and gather you from the lands to which you have been scattered.
+   - KJV: And I will bring you out from the people, and will gather you out of the countries wherein ye are scattered, with a mighty hand, and with a stretched out arm, and with fury poured out.
+- **23:24** BSB: LXX They will all come against you from the north
+   - Latin: Hi te rhedis, quadrigis, curribus cum hominum multitudine adorti, scutis, clipeis, galeis circumdabunt, et, concesso eis a me arbitrio, more suo punient,
+   - 1738: Hi te rhedis, quadrigis, curribus cum hominum multitudine adorti, scutis, clipeis, galeis circumdabunt, et, concesso eis a me arbitrio, more suo punient,
+   - WLC: וּבָ֣אוּ עָלַ֡יִךְ הֹ֠צֶן רֶ֤כֶב וְגַלְגַּל֙ וּבִקְהַ֣ל עַמִּ֔ים צִנָּ֤ה וּמָגֵן֙ וְקוֹבַ֔ע יָשִׂ֥ימוּ עָלַ֖יִךְ סָבִ֑יב וְנָתַתִּ֤י לִפְנֵיהֶם֙ מִשְׁפָּ֔ט וּשְׁפָט֖וּךְ בְּמִשְׁפְּטֵיהֶֽם׃
+   - Vulgate: et venient super te instructi curru et rota, multitudo populorum: lorica, et clypeo, et galea armabuntur contra te undique: et dabo coram eis judicium, et judicabunt te judiciis suis.
+   - LXX: Καὶ πάντες ἥξουσιν ἐπὶ σὲ ἀπὸ Βοῤῥᾶ, ἅρματα καὶ τροχοὶ μετʼ ὄχλου λαῶν, θυρεοὶ καὶ πέλται, καὶ βαλεῖ φυλακὴν ἐπὶ σὲ κύκλῳ·
+   - BSB: They will come against you with a host of peoples, with weapons, chariots, and wagons. They will array themselves against you on every side with buckler and shield and helmet. I will delegate judgment to them, and they will punish you according to their own standards.
+   - KJV: And they shall come against thee with chariots, wagons, and wheels, and with an assembly of people, which shall set against thee buckler and shield and helmet round about: and I will set judgment before them, and they shall judge thee according to their judgments.
+- **25:8** BSB: LXX does not include and Seir.
+   - Latin: Sic dicit Dominus Jova: quoniam dictitant Moabitae et Seirii, cujusvis gentium simile esse genus Israelitarum:
+   - 1738: Sic dicit Dominus Ioua: quoniam dictitant Moabitæ et Seirii, cuiusuis gentium simile esse genus Israelitarum:
+   - WLC: כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה יַ֗עַן אֲמֹ֤ר מוֹאָב֙ וְשֵׂעִ֔יר הִנֵּ֥ה כְּכָֽל־הַגּוֹיִ֖ם בֵּ֥ית יְהוּדָֽה׃
+   - Vulgate: [Hæc dicit Dominus Deus: Pro eo quod dixerunt Moab et Seir: Ecce sicut omnes gentes, domus Juda:
+   - LXX: Τάδε λέγει Κύριος, ἀνθʼ ὧν εἶπε Μωάβ, ἰδοὺ, οὐχ ὃν τρόπον πάντα τὰ ἔθνη, οἶκος Ἰσραὴλ καὶ Ἰούδα;
+   - BSB: This is what the Lord GOD says: ‘Because Moab and Seir said, “Look, the house of Judah is like all the other nations,”
+   - KJV: ¶ Thus saith the Lord GOD; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen;
+- **26:20** BSB: LXX or take your place
+   - Latin: demittam te cum iis, qui descendunt in barathrum, ad aeternum populum, et in sempiternis telluris imae desertis collocabo cum iis, qui descendunt in tartara,
+   - 1738: demittam te cum iis, qui descendunt in barathrum, ad æternum populum, et in sempiternis telluris imæ desertis collocabo cum iis, qui descendunt in tartara,
+   - WLC: וְהוֹרַדְתִּיךְ֩ אֶת־י֨וֹרְדֵי ב֜וֹר אֶל־עַ֣ם עוֹלָ֗ם וְ֠הוֹשַׁבְתִּיךְ בְּאֶ֨רֶץ תַּחְתִּיּ֜וֹת כָּחֳרָב֤וֹת מֵֽעוֹלָם֙ אֶת־י֣וֹרְדֵי ב֔וֹר לְמַ֖עַן לֹ֣א תֵשֵׁ֑בִי וְנָתַתִּ֥י צְבִ֖י בְּאֶ֥רֶץ חַיִּֽים׃
+   - Vulgate: et detraxero te cum his qui descendunt in lacum ad populum sempiternum; et collocavero te in terra novissima sicut solitudines veteres, cum his qui deducuntur in lacum, ut non habiteris; porro cum dedero gloriam in terra viventium:
+   - LXX: καὶ καταβιβάσω σε πρὸς τοὺς καταβαίνοντας εἰς βόθρον πρὸς λαὸν αἰῶνος, καὶ κατοικιῶ σε εἰς βάθη τῆς γῆς ὡς ἔρημον αἰώνιον μετὰ καταβαινόντων εἰς βόθρον, ὅπως μὴ κατοικηθῇς, μηδὲ ἀναστῇς ἐπὶ γῆς ζωῆς,
+   - BSB: then I will bring you down with those who descend to the Pit, to the people of antiquity. I will make you dwell in the earth below like the ancient ruins, with those who descend to the Pit, so that you will no longer be inhabited or set in splendor in the land of the living.
+   - KJV: When I shall bring thee down with them that descend into the pit, with the people of old time, and shall set thee in the low parts of the earth, in places desolate of old, with them that go down to the pit, that thou be not inhabited; and I shall set glory in the land of the living;
+- **32:17** BSB: Presumably the fifteenth day of the twelfth month (see verse 1); LXX on the fifteenth day of the first month.
+   - Latin: Die autem mensis decima quinta, anno duodecimo, Jova mecum locutus est his verbis:
+   - 1738: Die autem mensis decima quinta, anno duodecimo, Ioua mecum locutus est his verbis:
+   - WLC: וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בַּחֲמִשָּׁ֥ה עָשָׂ֖ר לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+   - Vulgate: Et factum est in duodecimo anno, in quintadecima mensis: factum est verbum Domini ad me, dicens:
+   - LXX: Καὶ ἐγενήθη ἐν τῷ δωδεκάτῳ ἔτει τοῦ πρώτου μηνὸς, πεντεκαιδεκάτῃ τοῦ μηνὸς, ἐγένετο λόγος Κυρίου πρὸς μὲ, λέγων,
+   - BSB: In the twelfth year, on the fifteenth day of the month, the word of the LORD came to me, saying,
+   - KJV: ¶ It came to pass also in the twelfth year, in the fifteenth day of the month, that the word of the LORD came unto me, saying,
+- **38:14** BSB: LXX will you not rouse yourself?
+   - Latin: Quamobrem vaticinare, homo, et dic Gogo: sic dicit Dominus Jova: nimirum illo tempore, habitantibus in tuto meis Israelitis, tu cognita re,
+   - 1738: Quamobrem vaticinare, homo, et dic Gogo: sic dicit Dominus Ioua: nimirum illo tempore, habitantibus in tuto meis Israelitis, tu cognita re,
+   - WLC: לָכֵן֙ הִנָּבֵ֣א בֶן־אָדָ֔ם וְאָמַרְתָּ֣ לְג֔וֹג כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה הֲל֣וֹא ׀ בַּיּ֣וֹם הַה֗וּא בְּשֶׁ֨בֶת עַמִּ֧י יִשְׂרָאֵ֛ל לָבֶ֖טַח תֵּדָֽע׃
+   - Vulgate: Propterea vaticinare, fili hominis, et dices ad Gog: Hæc dicit Dominus Deus: Numquid non in die illo, cum habitaverit populus meus Israël confidenter, scies?
+   - LXX: Διατοῦτο προφήτευσον υἱὲ ἀνθρώπου, καὶ εἰπὸν τῷ Γὼγ, τάδε λέγει Κύριος, οὐκ ἐν τῇ ἡμέρᾳ ἐκείνῃ, ἐν τῷ κατοικισθῆναι τὸν λαόν μου Ἰσραὴλ ἐπʼ εἰρήνης, ἐγερθήσῃ,
+   - BSB: Therefore prophesy, son of man, and tell Gog that this is what the Lord GOD says: On that day when My people Israel are dwelling securely, will you not take notice of this?
+   - KJV: ¶ Therefore, son of man, prophesy and say unto Gog, Thus saith the Lord GOD; In that day when my people of Israel dwelleth safely, shalt thou not know it?
+- **42:4** BSB: LXX. The walkway was approximately 17.5 feet wide and 175 feet long (5.3 meters wide and 53.3 meters long). Hebrew ten cubits wide and a cubit long.
+   - Latin: Ante coenacula erat ambulatio decem cubitorum latitudine tendens interius, et via unius cubiti, habebantque ostia ad septemtrionem.
+   - 1738: Ante cœnacula erat ambulatio decem cubitorum latitudine tendens interius, et via vnius cubiti, habebantque ostia ad septemtrionem.
+   - WLC: וְלִפְנֵ֨י הַלְּשָׁכ֜וֹת מַהֲלַךְ֩ עֶ֨שֶׂר אַמּ֥וֹת רֹ֙חַב֙ אֶל־הַפְּנִימִ֔ית דֶּ֖רֶךְ אַמָּ֣ה אֶחָ֑ת וּפִתְחֵיהֶ֖ם לַצָּפֽוֹן׃
+   - Vulgate: Et ante gazophylacia deambulatio decem cubitorum latitudinis, ad interiora respiciens viæ cubiti unius. Et ostia eorum ad aquilonem:
+   - LXX: Καὶ κατέναντι τῶν ἐξεδρῶν περίπατος πηχῶν δέκα τὸ πλάτος, ἐπὶ πήχεις ἑκατὸν τὸ μῆκος, καὶ τὰ θυρώματα αὐτῶν πρὸς Βοῤῥᾶν,
+   - BSB: In front of the chambers was an inner walkway ten cubits wide and a hundred cubits long. Their doors were on the north.
+   - KJV: And before the chambers was a walk of ten cubits breadth inward, a way of one cubit; and their doors toward the north.
+
+## Numbers (71 verses)
+
+Values of the numerals (one and first left out); a word may stand for a number on one side only (*bīnī*, a week, a tithe), so most are nothing.
+
+- **1:5** Hebrew 4; Latin none
+   - Latin: ex cujus ignis medio exsistebat quaedam species electri, et indidem forma quatuor animalium, quorum ea erat facies, ut hominis formam haberent.
+   - 1738: ex cuius ignis medio exsistebat quædam species electri, et indidem forma quatuor animalium, quorum ea erat facies, vt hominis formam haberent.
+   - WLC: וּמִ֨תּוֹכָ֔הּ דְּמ֖וּת אַרְבַּ֣ע חַיּ֑וֹת וְזֶה֙ מַרְאֵֽיהֶ֔ן דְּמ֥וּת אָדָ֖ם לָהֵֽנָּה׃
+   - Vulgate: et in medio ejus similitudo quatuor animalium. Et hic aspectus eorum, similitudo hominis in eis.
+   - LXX: Καὶ ἐν τῷ μέσῳ ὡς ὁμοίωμα τεσσάρων ζῴων· καὶ αὕτη ἡ ὅρασις αὐτῶν· ὁμοίωμα ἀνθρώπου ἐπʼ αὐτοῖς.
+   - BSB: and within it was the form of four living creatures. And this was their appearance: They had a human form,
+   - KJV: Also out of the midst thereof came the likeness of four living creatures. And this was their appearance; they had the likeness of a man.
+- **1:8** Hebrew 4; Latin none
+   - Latin: Alis suberant humanae manus secundum quatuor eorum quadrati partes, habebantque quatuor illa ita compositas facies atque alas, ut alae essent inter sese conjunctae, nec ipsa converterentur inter eundum, sed eorum quodque eo tenderet, quo spectantem faciem haberet.
+   - 1738: Alis suberant humanæ manus secundum quatuor eorum quadrati partes, habebantque quatuor illa ita compositas facies atque alas, vt alæ essent inter sese coniunctæ, nec ipsa conuerterentur inter eundum, sed eorum quodque eo tenderet, quo spectantem faciem haberet.
+   - WLC: וידו אָדָ֗ם מִתַּ֙חַת֙ כַּנְפֵיהֶ֔ם עַ֖ל אַרְבַּ֣עַת רִבְעֵיהֶ֑ם וּפְנֵיהֶ֥ם וְכַנְפֵיהֶ֖ם לְאַרְבַּעְתָּֽם׃
+   - Vulgate: Et manus hominis sub pennis eorum, in quatuor partibus: et facies et pennas per quatuor partes habebant.
+   - LXX: Καὶ χεὶρ ἀνθρώπου ὑποκάτωθεν τῶν πτερύγων αὐτῶν ἐπὶ τὰ τέσσαρα μέρη αὐτῶν.
+   - BSB: Under their wings on their four sides they had human hands. All four living creatures had faces and wings,
+   - KJV: And they had the hands of a man under their wings on their four sides; and they four had their faces and their wings.
+- **1:10** Hebrew 4; Latin 2
+   - Latin: Atque eorum facies et alae erant ita superne distinctae, ut binae singulorum essent conjunctae: alterae binae tegerent eorum corpora.
+   - 1738: Atque eorum facies et alæ erant ita superne distinctæ, vt binæ singulorum essent coniunctæ: alteræ binæ tegerent eorum corpora.
+   - WLC: וּדְמ֣וּת פְּנֵיהֶם֮ פְּנֵ֣י אָדָם֒ וּפְנֵ֨י אַרְיֵ֤ה אֶל־הַיָּמִין֙ לְאַרְבַּעְתָּ֔ם וּפְנֵי־שׁ֥וֹר מֵֽהַשְּׂמֹ֖אול לְאַרְבַּעְתָּ֑ן וּפְנֵי־נֶ֖שֶׁר לְאַרְבַּעְתָּֽן׃
+   - Vulgate: Similitudo autem vultus eorum, facies hominis et facies leonis a dextris ipsorum quatuor, facies autem bovis a sinistris ipsorum quatuor, et facies aquilæ desuper ipsorum quatuor.
+   - LXX: Καὶ ὁμοίωσις τῶν προσώπων αὐτῶν, πρόσωπον ἀνθρώπου, καὶ πρόσωπον τοῦ λέοντος ἐκ δεξιῶν τοῖς τέσσαρσι, καὶ πρόσωπον μόσχου ἐξ ἀριστερῶν τοῖς τέσσαρσι, καὶ πρόσωπον ἀετοῦ τοῖς τέσσαρσι.
+   - BSB: The form of their faces was that of a man, and each of the four had the face of a lion on the right side, the face of an ox on the left side, and also the face of an eagle.
+   - KJV: As for the likeness of their faces, they four had the face of a man, and the face of a lion, on the right side: and they four had the face of an ox on the left side; they four also had the face of an eagle.
+- **1:11** Hebrew 2; Latin none
+   - Latin: Ibant autem eorum singula prorsum tendentia: quo spiritus agebat, ibant, nec inter eundum convertebantur.
+   - 1738: Ibant autem eorum singula prorsum tendentia: quo spiritus agebat, ibant, nec inter eundum conuertebantur.
+   - WLC: וּפְנֵיהֶ֕ם וְכַנְפֵיהֶ֥ם פְּרֻד֖וֹת מִלְמָ֑עְלָה לְאִ֗ישׁ שְׁ֚תַּיִם חֹבְר֣וֹת אִ֔ישׁ וּשְׁתַּ֣יִם מְכַסּ֔וֹת אֵ֖ת גְּוִיֹתֵיהֶֽנָה׃
+   - Vulgate: Facies eorum et pennæ eorum extentæ desuper: duæ pennæ singulorum jungebantur, et duæ tegebant corpora eorum.
+   - LXX: Καὶ αἱ πτέρυγες αὐτῶν ἐκτεταμέναι ἄνωθεν τοῖς τέσσαρσιν, ἑκατέρῳ δύο συνεζευγμέναι πρὸς ἀλλήλας, καὶ δύο ἐπεκάλυπτον ἐπάνω τοῦ σώματος αὐτῶν.
+   - BSB: Such were their faces. Their wings were spread upward; each had two wings touching the wings of the creature on either side, and two wings covering its body.
+   - KJV: Thus were their faces: and their wings were stretched upward; two wings of every one were joined one to another, and two covered their bodies.
+- **1:15** Hebrew 4; Latin none
+   - Latin: ea figura atque opere, ut speciem referrent chrysolithi, eadem earum quatuor figura, ea forma atque opere, quasi esset rotae interposita rota.
+   - 1738: ea figura atque opere, vt speciem referrent chrysolithi, eadem earum quatuor figura, ea forma atque opere, quasi esset rotæ interposita rota.
+   - WLC: וָאֵ֖רֶא הַחַיּ֑וֹת וְהִנֵּה֩ אוֹפַ֨ן אֶחָ֥ד בָּאָ֛רֶץ אֵ֥צֶל הַחַיּ֖וֹת לְאַרְבַּ֥עַת פָּנָֽיו׃
+   - Vulgate: Cumque aspicerem animalia, apparuit rota una super terram juxta animalia, habens quatuor facies.
+   - LXX: Καὶ ἴδον, καὶ ἰδοὺ τροχὸς εἷς ἐπὶ τῆς γῆς ἐχόμενος τῶν ζώων τοῖς τέσσαρσι.
+   - BSB: When I looked at the living creatures, I saw a wheel on the ground beside each creature with its four faces.
+   - KJV: ¶ Now as I beheld the living creatures, behold one wheel upon the earth by the living creatures, with his four faces.
+- **1:16** Hebrew 4; Latin none
+   - Latin: Euntes in quatuor sui quadri partes tendebant, neque inter eundum circumagebantur.
+   - 1738: Euntes in quatuor sui quadri partes tendebant, neque inter eundum circumagebantur.
+   - WLC: מַרְאֵ֨ה הָאוֹפַנִּ֤ים וּמַעֲשֵׂיהֶם֙ כְּעֵ֣ין תַּרְשִׁ֔ישׁ וּדְמ֥וּת אֶחָ֖ד לְאַרְבַּעְתָּ֑ן וּמַרְאֵיהֶם֙ וּמַ֣עֲשֵׂיהֶ֔ם כַּאֲשֶׁ֛ר יִהְיֶ֥ה הָאוֹפַ֖ן בְּת֥וֹךְ הָאוֹפָֽן׃
+   - Vulgate: Et aspectus rotarum et opus earum quasi visio maris: et una similitudo ipsarum quatuor: et aspectus earum et opera quasi sit rota in medio rotæ.
+   - LXX: Καὶ τὸ εἶδος τῶν τροχῶν ὡς εἶδος θαρσείς· καὶ ὁμοίωμα ἓν τοῖς τέσσαρσι· καὶ τὸ ἔργον αὐτῶν ἦν καθὼς ἂν εἴη τροχὸς ἐν τροχῷ.
+   - BSB: The workmanship of the wheels looked like the gleam of beryl, and all four had the same likeness. Their workmanship looked like a wheel within a wheel.
+   - KJV: The appearance of the wheels and their work was like unto the colour of a beryl: and they four had one likeness: and their appearance and their work was as it were a wheel in the middle of a wheel.
+- **1:17** Hebrew 4; Latin none
+   - Latin: Habebant et quatuor ipsae canthos, eosque altos et formidabiles, undique oculorum plenos.
+   - 1738: Habebant et quatuor ipsæ canthos, eosque altos et formidabiles, vndique oculorum plenos.
+   - WLC: עַל־אַרְבַּ֥עַת רִבְעֵיהֶ֖ן בְּלֶכְתָּ֣ם יֵלֵ֑כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽן׃
+   - Vulgate: Per quatuor partes earum euntes ibant, et non revertebantur cum ambularent.
+   - LXX: Ἐπὶ τὰ τέσσαρα μέρη αὐτῶν ἐπορεύοντο· οὐκ ἐπέστρεφον ἐν τῷ πορεύεσθαι αὐτὰ,
+   - BSB: As they moved, they went in any of the four directions, without pivoting as they moved.
+   - KJV: When they went, they went upon their four sides: and they turned not when they went.
+- **1:18** Hebrew 4; Latin none
+   - Latin: Euntibus autem animalibus, ibant et rotae apud ea: quumque a terra attollerentur animalia, attollebantur et rotae.
+   - 1738: Euntibus autem animalibus, ibant et rotæ apud ea: quumque a terra attollerentur animalia, attollebantur et rotæ.
+   - WLC: וְגַ֨בֵּיהֶ֔ן וְגֹ֥בַהּ לָהֶ֖ם וְיִרְאָ֣ה לָהֶ֑ם וְגַבֹּתָ֗ם מְלֵאֹ֥ת עֵינַ֛יִם סָבִ֖יב לְאַרְבַּעְתָּֽן׃
+   - Vulgate: Statura quoque erat rotis, et altitudo, et horribilis aspectus: et totum corpus oculis plenum in circuitu ipsarum quatuor.
+   - LXX: οὐδʼ οἱ νῶτοι αὐτῶν· καὶ ὕψος ἦν αὐτοῖς· καὶ ἴδον αὐτὰ, καὶ οἱ νῶτοι αὐτῶν πλήρεις ὀφθαλμῶν κυκλόθεν τοῖς τέσσαρσι.
+   - BSB: Their rims were high and awesome, and all four rims were full of eyes all around.
+   - KJV: As for their rings, they were so high that they were dreadful; and their rings were full of eyes round about them four.
+- **1:22** Hebrew none; Latin 2
+   - Latin: cui aetheri suberant eorum alae, altera ad alteram directae, quae singulorum binae tegebant ea, hoc est, eorum corpora.
+   - 1738: cui ætheri suberant eorum alæ, altera ad alteram directæ, quæ singulorum binæ tegebant ea, hoc est, eorum corpora.
+   - WLC: וּדְמ֞וּת עַל־רָאשֵׁ֤י הַחַיָּה֙ רָקִ֔יעַ כְּעֵ֖ין הַקֶּ֣רַח הַנּוֹרָ֑א נָט֥וּי עַל־רָאשֵׁיהֶ֖ם מִלְמָֽעְלָה׃
+   - Vulgate: Et similitudo super capita animalium firmamenti, quasi aspectus crystalli horribilis, et extenti super capita eorum desuper.
+   - LXX: Καὶ ὁμοίωμα ὑπὲρ κεφαλῆς αὐτῶς τῶν ζώων ὡσεὶ στερέωμα, ὡς ὅρασις κρυστάλλου, ἐκτεταμένον ἐπὶ τῶν πτερύγων αὐτῶν ἐπάνωθεν.
+   - BSB: Spread out above the heads of the living creatures was the likeness of an awesome expanse, gleaming like crystal.
+   - KJV: And the likeness of the firmament upon the heads of the living creature was as the colour of the terrible crystal, stretched forth over their heads above.
+- **1:23** Hebrew 2; Latin none
+   - Latin: Audivi autem eorum alarum sonitum, qualis est abundantis aquae, ut praepotentem sonitum, illis euntibus, sonitum tumultuosum, qualis est agminis.
+   - 1738: Audiui autem eorum alarum sonitum, qualis est abundantis aquæ, vt præpotentem sonitum, illis euntibus, sonitum tumultuosum, qualis est agminis.
+   - WLC: וְתַ֙חַת֙ הָרָקִ֔יעַ כַּנְפֵיהֶ֣ם יְשָׁר֔וֹת אִשָּׁ֖ה אֶל־אֲחוֹתָ֑הּ לְאִ֗ישׁ שְׁתַּ֤יִם מְכַסּוֹת֙ לָהֵ֔נָּה וּלְאִ֗ישׁ שְׁתַּ֤יִם מְכַסּוֹת֙ לָהֵ֔נָּה אֵ֖ת גְּוִיֹּתֵיהֶֽם׃
+   - Vulgate: Sub firmamento autem pennæ eorum rectæ alterius ad alterum: unumquodque duabus alis velabat corpus suum, et alterum similiter velabatur.
+   - LXX: Καὶ ὑποκάτωθεν τοῦ στερεώματος αἱ πτέρυγες αὐτῶν ἐκτεταμέναι, πτερυσσόμεναι ἑτέρα τῇ ἑτέρᾳ, ἑκάστῳ δύο ἐπικαλύπτουσαι τὰ σώματα αὐτῶν.
+   - BSB: And under the expanse, their wings stretched out toward one another. Each one also had two wings covering its body.
+   - KJV: And under the firmament were their wings straight, the one toward the other: every one had two, which covered on this side, and every one had two, which covered on that side, their bodies.
+- **4:9** Hebrew 3, 90, 100; Latin 1000
+   - Latin: Tu vero sume triticum, hordeum, fabam, lentes, milium, et viciam, et iis in unum vas conjectis, conficito ex eis tibi panem, pro numero dierum, quibus in latus tuum jacebis,
+   - 1738: Tu vero sume triticum, hordeum, fabam, lentes, milium, et viciam, et iis in vnum vas coniectis, conficito ex eis tibi panem, pro numero dierum, quibus in latus tuum iacebis,
+   - WLC: וְאַתָּ֣ה קַח־לְךָ֡ חִטִּ֡ין וּ֠שְׂעֹרִים וּפ֨וֹל וַעֲדָשִׁ֜ים וְדֹ֣חַן וְכֻסְּמִ֗ים וְנָתַתָּ֤ה אוֹתָם֙ בִּכְלִ֣י אֶחָ֔ד וְעָשִׂ֧יתָ אוֹתָ֛ם לְךָ֖ לְלָ֑חֶם מִסְפַּ֨ר הַיָּמִ֜ים אֲשֶׁר־אַתָּ֣ה ׀ שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗ שְׁלֹשׁ־מֵא֧וֹת וְתִשְׁעִ֛ים י֖וֹם תֹּאכֲלֶֽנּוּ׃
+   - Vulgate: Et tu, sume tibi frumentum, et hordeum, et fabam, et lentem, et milium, et viciam: et mittes ea in vas unum, et facies tibi panes numero dierum quibus dormies super latus tuum: trecentis et nonaginta diebus comedes illud.
+   - LXX: Καὶ σὺ λάβε σεαυτῷ πυροὺς, καὶ κριθὰς, καὶ κύαμον, καὶ φακὸν, καὶ κέγχρον, καὶ ὀλύραν, καὶ ἐμβαλεῖς αὐτὰ εἰς ἄγγος ἓν ὀστράνικον, καὶ ποιήσεις αὐτὰ σεαυτῷ εἰς ἄρτους· καὶ κατὰ ἀριθμὸν τῶν ἡμερῶν, ἃς σὺ καθεύδεις ἐπὶ τοῦ πλευροῦ σου, ἐννενήκοντα καὶ ἑκατὸν ἡμέρας φάγεσαι αὐτά.
+   - BSB: But take wheat, barley, beans, lentils, millet, and spelt; put them in a single container and make them into bread for yourself. This is what you are to eat during the 390 days you lie on your side.
+   - KJV: ¶ Take thou also unto thee wheat, and barley, and beans, and lentiles, and millet, and fitches, and put them in one vessel, and make thee bread thereof, according to the number of the days that thou shalt lie upon thy side, three hundred and ninety days shalt thou eat thereof.
+- **4:10** Hebrew 20; Latin 3, 20, 90, 100
+   - Latin: quo pane per trecentos nonaginta dies vescare, ita comparata ejus comedendi ratione, ut viginti siclorum pondus unoquoque die statis horis comedas.
+   - 1738: quo pane per trecentos nonaginta dies vescare, ita comparata eius comedendi ratione, vt viginti siclorum pondus vnoquoque die statis horis comedas.
+   - WLC: וּמַאֲכָֽלְךָ֙ אֲשֶׁ֣ר תֹּאכֲלֶ֔נּוּ בְּמִשְׁק֕וֹל עֶשְׂרִ֥ים שֶׁ֖קֶל לַיּ֑וֹם מֵעֵ֥ת עַד־עֵ֖ת תֹּאכֲלֶֽנּוּ׃
+   - Vulgate: Cibus autem tuus, quo vesceris, erit in pondere viginti stateres in die: a tempore usque ad tempus comedes illud.
+   - LXX: Καὶ τὸ βρῶμά σου φάγεσαι ἐν σταθμῷ, εἴκοσι σίκλους τὴν ἡμέραν, ἀπὸ καιροῦ ἕως καιροῦ φάγεσαι αὐτά.
+   - BSB: You are to weigh out twenty shekels of food to eat each day, and you are to eat it at set times.
+   - KJV: And thy meat which thou shalt eat shall be by weight, twenty shekels a day: from time to time shalt thou eat it.
+- **7:2** Hebrew 4; Latin none
+   - Latin: tibi vero, homo, sic dicit Dominus Jova de Israelitarum terra: finis adest, finis quatuor terrae tractibus.
+   - 1738: tibi vero, homo, sic dicit Dominus Ioua de Israelitarum terra: finis adest, finis quatuor terræ tractibus.
+   - WLC: וְאַתָּ֣ה בֶן־אָדָ֗ם כֹּה־אָמַ֞ר אֲדֹנָ֧י יְהוִ֛ה לְאַדְמַ֥ת יִשְׂרָאֵ֖ל קֵ֑ץ בָּ֣א הַקֵּ֔ץ עַל־ארבעת כַּנְפ֥וֹת הָאָֽרֶץ׃
+   - Vulgate: Et tu, fili hominis, hæc dicit Dominus Deus terræ Israël: [Finis venit: venit finis super quatuor plagas terræ.
+   - LXX: καὶ σὺ υἱὲ ἀνθρώπου εἰπόν, τάδε λέγει Κύριος, Τῇ γῇ τοῦ Ἰσραὴλ πέρας ἥκει, τὸ πέρας ἥκει ἐπὶ τὰς τέσσαρας πτέρυγας τῆς γῆς.
+   - BSB: “O son of man, this is what the Lord GOD says to the land of Israel: ‘The end! The end has come upon the four corners of the land.
+   - KJV: Also, thou son of man, thus saith the Lord GOD unto the land of Israel; An end, the end is come upon the four corners of the land.
+- **8:16** Hebrew 5, 20; Latin none
+   - Latin: Deinde me duxit in interius atrium templi Jovae, et ecce ad introitum cellae Jovae inter vestibulum et aram, homines ad vigintiquinque, qui a Jovae cella aversi, et ad orientem conversi, solem, orientem versus, adorabant.
+   - 1738: Deinde me duxit in interius atrium templi Iouæ, et ecce ad introitum cellæ Iouæ inter vestibulum et aram, homines ad vigintiquinque, qui a Iouæ cella auersi, et ad orientem conuersi, solem, orientem versus, adorabant.
+   - WLC: וַיָּבֵ֣א אֹתִ֗י אֶל־חֲצַ֣ר בֵּית־יְהוָה֮ הַפְּנִימִית֒ וְהִנֵּה־פֶ֜תַח הֵיכַ֣ל יְהוָ֗ה בֵּ֤ין הָֽאוּלָם֙ וּבֵ֣ין הַמִּזְבֵּ֔חַ כְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה אִ֑ישׁ אֲחֹ֨רֵיהֶ֜ם אֶל־הֵיכַ֤ל יְהוָה֙ וּפְנֵיהֶ֣ם קֵ֔דְמָה וְהֵ֛מָּה מִשְׁתַּחֲוִיתֶ֥ם קֵ֖דְמָה לַשָּֽׁמֶשׁ׃
+   - Vulgate: Et introduxit me in atrium domus Domini interius, et ecce in ostio templi Domini, inter vestibulum et altare, quasi viginti quinque viri dorsa habentes contra templum Domini, et facies ad orientem: et adorabant ad ortum solis.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὴν αὐλὴν οἴκου Κυρίου τὴν ἐσωτέραν, καὶ ἐπὶ τῶν προθύρων τοῦ ναοῦ Κυρίου ἀναμέσον τῶν αἰλὰμ, καὶ ἀναμέσον τοῦ θυσιαστηρίου, ὡς εἴκοσι ἄνδρες τὰ ὀπίσθια αὐτῶν πρὸς τὸν ναὸν τοῦ Κυρίου, καὶ τὰ πρόσωπα αὐτῶν ἀπέναντι, καὶ οὗτοι προσκυνοῦσι τῷ ἡλίῳ.
+   - BSB: So He brought me to the inner court of the house of the LORD, and there at the entrance to the temple of the LORD, between the portico and the altar, were about twenty-five men with their backs to the temple of the LORD and their faces toward the east; and they were bowing to the east in worship of the sun.
+   - KJV: And he brought me into the inner court of the LORD’s house, and, behold, at the door of the temple of the LORD, between the porch and the altar, were about five and twenty men, with their backs toward the temple of the LORD, and their faces toward the east; and they worshipped the sun toward the east.
+- **10:9** Hebrew 4; Latin none
+   - Latin: Animadverti autem quatuor rotas apud cherubos, singulas apud singulos, quarum rotarum ea erat forma, ut gemmae chrysolithi speciem exhiberent,
+   - 1738: Animaduerti autem quatuor rotas apud cherubos, singulas apud singulos, quarum rotarum ea erat forma, vt gemmæ chrysolithi speciem exhiberent,
+   - WLC: וָאֶרְאֶ֗ה וְהִנֵּ֨ה אַרְבָּעָ֣ה אוֹפַנִּים֮ אֵ֣צֶל הַכְּרוּבִים֒ אוֹפַ֣ן אֶחָ֗ד אֵ֚צֶל הַכְּר֣וּב אֶחָ֔ד וְאוֹפַ֣ן אֶחָ֔ד אֵ֖צֶל הַכְּר֣וּב אֶחָ֑ד וּמַרְאֵה֙ הָא֣וֹפַנִּ֔ים כְּעֵ֖ין אֶ֥בֶן תַּרְשִֽׁישׁ׃
+   - Vulgate: Et vidi: et ecce quatuor rotæ juxta cherubim: rota una juxta cherub unum, et rota alia juxta cherub unum: species autem rotarum erat quasi visio lapidis chrysolithi:
+   - LXX: Καὶ ἴδον, καὶ ἰδοὺ τροχοὶ τέσσαρες εἱστήκεισαν ἐχόμενοι τῶν χερουβὶμ· τροχὸς εἷς ἐχόμενος χεροὺβ ἑνός· καὶ ἡ ὄψις τῶν τροχῶν, ὡς ὄψις λίθου ἄνθρακος.
+   - BSB: Then I looked and saw four wheels beside the cherubim, one wheel beside each cherub. And the wheels gleamed like a beryl stone.
+   - KJV: And when I looked, behold the four wheels by the cherubims, one wheel by one cherub, and another wheel by another cherub: and the appearance of the wheels was as the colour of a beryl stone.
+- **10:10** Hebrew 4; Latin none
+   - Latin: eodem earum quatuor figurae adspectu, perinde ac si rotae foret interjecta rota.
+   - 1738: eodem earum quatuor figuræ adspectu, perinde ac si rotæ foret interiecta rota.
+   - WLC: וּמַ֨רְאֵיהֶ֔ם דְּמ֥וּת אֶחָ֖ד לְאַרְבַּעְתָּ֑ם כַּאֲשֶׁ֛ר יִהְיֶ֥ה הָאוֹפַ֖ן בְּת֥וֹךְ הָאוֹפָֽן׃
+   - Vulgate: et aspectus earum similitudo una quatuor, quasi sit rota in medio rotæ.
+   - LXX: Καὶ ὄψις αὐτῶν ὁμοίωμα ἓν τοῖς τέσσαρσιν, ὃν τρόπον ὅταν ᾖ τροχὸς ἐν μέσῳ τροχοῦ.
+   - BSB: As for their appearance, all four had the same form, like a wheel within a wheel.
+   - KJV: And as for their appearances, they four had one likeness, as if a wheel had been in the midst of a wheel.
+- **10:11** Hebrew 4; Latin none
+   - Latin: Inter eundum tendebant in quatuor sui quadrati partes, neque euntes circumagebantur, sed quo spectabat caput, eo sequebantur, nullo inter vadendum circumactu.
+   - 1738: Inter eundum tendebant in quatuor sui quadrati partes, neque euntes circumagebantur, sed quo spectabat caput, eo sequebantur, nullo inter vadendum circumactu.
+   - WLC: בְּלֶכְתָּ֗ם אֶל־אַרְבַּ֤עַת רִבְעֵיהֶם֙ יֵלֵ֔כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּ֑ם כִּ֣י הַמָּק֞וֹם אֲשֶׁר־יִפְנֶ֤ה הָרֹאשׁ֙ אַחֲרָ֣יו יֵלֵ֔כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽם׃
+   - Vulgate: Cumque ambularent, in quatuor partes gradiebantur, et non revertebantur ambulantes: sed ad locum ad quem ire declinabat quæ prima erat, sequebantur et ceteræ, nec convertebantur.
+   - LXX: Ἐν τῷ πορεύεσθαι αὐτὰ, εἰς τὰ τέσσαρα μέρη αὐτῶν ἐπορεύοντο, οὐκ ἐπέστρεφον ἐν τῷ πορεύεσθαι αὐτά· ὅτι εἰς ὃν ἂν τόπον ἐπέβλεψεν ἡ ἀρχὴ ἡ μία, ἐπορεύοντο, καὶ οὐκ ἐπέστρεφον ἐν τῷ πορεύεσθαι αὐτά.
+   - BSB: When they moved, they would go in any of the four directions, without turning as they moved. For wherever the head faced, the cherubim would go in that direction, without turning as they moved.
+   - KJV: When they went, they went upon their four sides; they turned not as they went, but to the place whither the head looked they followed it; they turned not as they went.
+- **10:12** Hebrew 4; Latin none
+   - Latin: Illorum autem totum corpus, et terga, et manus, et alae, et eorum quatuor rotae, plena erant oculorum undique:
+   - 1738: Illorum autem totum corpus, et terga, et manus, et alæ, et eorum quatuor rotæ, plena erant oculorum vndique:
+   - WLC: וְכָל־בְּשָׂרָם֙ וְגַבֵּהֶ֔ם וִֽידֵיהֶ֖ם וְכַנְפֵיהֶ֑ם וְהָאֽוֹפַנִּ֗ים מְלֵאִ֤ים עֵינַ֙יִם֙ סָבִ֔יב לְאַרְבַּעְתָּ֖ם אוֹפַנֵּיהֶֽם׃
+   - Vulgate: Et omne corpus earum, et colla, et manus, et pennæ, et circuli, plena erant oculis in circuitu quatuor rotarum.
+   - LXX: Καὶ οἱ νῶτοι αὐτῶν, καὶ αἱ χεῖρες αὐτῶν, καὶ αἱ πτέρυγες αὐτῶν, καὶ οἱ τροχοὶ πλήρεις ὀφθαλμῶν κυκλόθεν τοῖς τέσσαρσι τροχοῖς,
+   - BSB: Their entire bodies, including their backs, hands, and wings, were full of eyes all around, as were their four wheels.
+   - KJV: And their whole body, and their backs, and their hands, and their wings, and the wheels, were full of eyes round about, even the wheels that they four had.
+- **10:20** Hebrew none; Latin 4
+   - Latin: Id erat animal, quod ego videram sub Israelitarum Deo, apud flumen Chobar, quos esse cherubos cognovi, habentes singulos quaternas facies,
+   - 1738: Id erat animal, quod ego videram sub Israelitarum Deo, apud flumen Chobar, quos esse cherubos cognoui, habentes singulos quaternas facies,
+   - WLC: הִ֣יא הַחַיָּ֗ה אֲשֶׁ֥ר רָאִ֛יתִי תַּ֥חַת אֱלֹהֵֽי־יִשְׂרָאֵ֖ל בִּֽנְהַר־כְּבָ֑ר וָאֵדַ֕ע כִּ֥י כְרוּבִ֖ים הֵֽמָּה׃
+   - Vulgate: Ipsum est animal quod vidi subter Deum Israël juxta fluvium Chobar, et intellexi quia cherubim essent.
+   - LXX: Τοῦτο τὸ ζῶόν ἐστιν ὃ ἴδον ὑποκάτω Θεοῦ Ἰσραὴλ ἐπὶ τοῦ ποταμοῦ τοῦ Χοβὰρ, καὶ ἔγνων ὅτι χερουβίμ ἐστι.
+   - BSB: These were the living creatures I had seen beneath the God of Israel by the River Kebar, and I knew that they were cherubim.
+   - KJV: This is the living creature that I saw under the God of Israel by the river of Chebar; and I knew that they were the cherubims.
+- **10:21** Hebrew 4; Latin none
+   - Latin: quaternasque alas, et sub alis humanarum manuum effigiem, eadem facierum effigie, quales facies videram ad flumen Chobar,
+   - 1738: quaternasque alas, et sub alis humanarum manuum effigiem, eadem facierum effigie, quales facies videram ad flumen Chobar,
+   - WLC: אַרְבָּעָ֨ה אַרְבָּעָ֤ה פָנִים֙ לְאֶחָ֔ד וְאַרְבַּ֥ע כְּנָפַ֖יִם לְאֶחָ֑ד וּדְמוּת֙ יְדֵ֣י אָדָ֔ם תַּ֖חַת כַּנְפֵיהֶֽם׃
+   - Vulgate: Quatuor vultus uni, et quatuor alæ uni: et similitudo manus hominis sub alis eorum.
+   - LXX: Τέσσαρα πρόσωπα τῷ ἑνὶ, καὶ ὀκτὼ πτέρυγες τῷ ἑνὶ, καὶ ὁμοίωμα χειρῶν ἀνθρώπου ὑποκάτωθεν τῶν πτερύγων αὐτῶν.
+   - BSB: Each had four faces and four wings, with what looked like human hands under their wings.
+   - KJV: Every one had four faces apiece, and every one four wings; and the likeness of the hands of a man was under their wings.
+- **13:19** Hebrew none; Latin 2
+   - Latin: bis conservatis, meque profanatis apud meos, ob hordei pugillos, panisque frusta, animas et necando non morituras, et conservando non victuras, dum meis mentimini, audientibus mendacium.
+   - 1738: bis conseruatis, meque profanatis apud meos, ob hordei pugillos, panisque frusta, animas et necando non morituras, et conseruando non victuras, dum meis mentimini, audientibus mendacium.
+   - WLC: וַתְּחַלֶּלְ֨נָה אֹתִ֜י אֶל־עַמִּ֗י בְּשַׁעֲלֵ֣י שְׂעֹרִים֮ וּבִפְת֣וֹתֵי לֶחֶם֒ לְהָמִ֤ית נְפָשׁוֹת֙ אֲשֶׁ֣ר לֹֽא־תְמוּתֶ֔נָה וּלְחַיּ֥וֹת נְפָשׁ֖וֹת אֲשֶׁ֣ר לֹא־תִֽחְיֶ֑ינָה בְּכַ֨זֶּבְכֶ֔ם לְעַמִּ֖י שֹׁמְעֵ֥י כָזָֽב׃ ס
+   - Vulgate: Et violabant me ad populum meum propter pugillum hordei, et fragmen panis, ut interficerent animas quæ non moriuntur, et vivificarent animas quæ non vivunt, mentientes populo meo credenti mendaciis.
+   - LXX: Καὶ ἐβεβήλουν με πρὸς τὸν λαόν μου, ἕνεκεν δρακὸς κριθῶν, καὶ ἕνεκεν κλασμάτων ἄρτων, τοῦ ἀποκτεῖναι ψυχὰς ἃς οὐκ ἔδει ἀποθανεῖν, καὶ τοῦ περιποιήσασθαι ψυχὰς ἃς οὐκ ἔδει ζῆσαι, ἐν τῷ ἀποφθέγγεσθαι ὑμᾶς λαῷ εἰσακούοντι μάταια ἀποφθέγματα.
+   - BSB: You have profaned Me among My people for handfuls of barley and scraps of bread. By lying to My people who would listen, you have killed those who should not have died and spared those who should not have lived.
+   - KJV: And will ye pollute me among my people for handfuls of barley and for pieces of bread, to slay the souls that should not die, and to save the souls alive that should not live, by your lying to my people that hear your lies?
+- **14:21** Hebrew 4; Latin none
+   - Latin: Enimvero sic dicit Dominus Jova: atqui quum quatuor mea mala supplicia, arma, famem, feras, et pestem in Hierosolymam immiserim, hominum pecorumque ex ea exstirpandorum gratia:
+   - 1738: Enimuero sic dicit Dominus Ioua: atqui quum quatuor mea mala supplicia, arma, famem, feras, et pestem in Hierosolymam immiserim, hominum pecorumque ex ea exstirpandorum gratia:
+   - WLC: כִּי֩ כֹ֨ה אָמַ֜ר אֲדֹנָ֣י יְהֹוִ֗ה אַ֣ף כִּֽי־אַרְבַּ֣עַת שְׁפָטַ֣י ׀ הָרָעִ֡ים חֶ֠רֶב וְרָעָ֞ב וְחַיָּ֤ה רָעָה֙ וָדֶ֔בֶר שִׁלַּ֖חְתִּי אֶל־יְרוּשָׁלִָ֑ם לְהַכְרִ֥ית מִמֶּ֖נָּה אָדָ֥ם וּבְהֵמָֽה׃
+   - Vulgate: Quoniam hæc dicit Dominus Deus: Quod etsi quatuor judicia mea pessima, gladium, et famem, ac bestias malas, et pestilentiam, immisero in Jerusalem, ut interficiam de ea hominem et pecus,
+   - LXX: Τάδε λέγει Κύριος, ἐὰν δὲ καὶ τὰς τέσσαρας ἐκδικήσεις μου τὰς πονηρὰς, ῥομφαίαν, καὶ λιμὸν, καὶ θηρία πονηρὰ, καὶ θάνατον ἐξαποστείλω ἐπὶ Ἱερουσαλὴμ, τοῦ ἐξολοθρεῦσαι ἐξ αὐτῆς ἄνθρωπον καὶ κτῆνος·
+   - BSB: For this is what the Lord GOD says: ‘How much worse will it be when I send against Jerusalem My four dire judgments—sword, famine, wild beasts, and plague—in order to cut off from it both man and beast?
+   - KJV: For thus saith the Lord GOD; How much more when I send my four sore judgments upon Jerusalem, the sword, and the famine, and the noisome beast, and the pestilence, to cut off from it man and beast?
+- **16:7** Hebrew 10000; Latin none
+   - Latin: multiplici incremento tamquam terrestrem stirpem te auxi, crevistique et adolevisti, et eo pervenisti, ut mundo comenda fores, adepta mammas, et capillos adultos: sed eras nuda atque detecta.
+   - 1738: multiplici incremento tamquam terrestrem stirpem te auxi, creuistique et adoleuisti, et eo peruenisti, vt mundo comenda fores, adepta mammas, et capillos adultos: sed eras nuda atque detecta.
+   - WLC: רְבָבָ֗ה כְּצֶ֤מַח הַשָּׂדֶה֙ נְתַתִּ֔יךְ וַתִּרְבִּי֙ וַֽתִּגְדְּלִ֔י וַתָּבֹ֖אִי בַּעֲדִ֣י עֲדָיִ֑ים שָׁדַ֤יִם נָכֹ֙נוּ֙ וּשְׂעָרֵ֣ךְ צִמֵּ֔חַ וְאַ֖תְּ עֵרֹ֥ם וְעֶרְיָֽה׃
+   - Vulgate: Multiplicatam quasi germen agri dedi te: et multiplicata es, et grandis effecta, et ingressa es, et pervenisti ad mundum muliebrem: ubera tua intumuerunt, et pilus tuus germinavit: et eras nuda, et confusione plena.
+   - LXX: πληθύνου, καθὼς ἡ ἀνατολὴ τοῦ ἀγροῦ δέδωκά σε· καὶ ἐπληθύνθης καὶ ἐμεγαλύνθης, καὶ εἰσῆλθες εἰς πόλεις πόλεων· οἱ μαστοί σου ἀνωρθώθησαν, καὶ ἡ θρίξ σου ἀνέτειλε· σὺ δὲ ἦσθα γυμνὴ καὶ ἀσχημονοῦσα.
+   - BSB: I made you thrive like a plant of the field. You grew up and matured and became very beautiful. Your breasts were formed and your hair grew, but you were naked and bare.
+   - KJV: I have caused thee to multiply as the bud of the field, and thou hast increased and waxen great, and thou art come to excellent ornaments: thy breasts are fashioned, and thine hair is grown, whereas thou wast naked and bare.
+- **20:1** Hebrew 5, 7; Latin 5, 7, 10
+   - Latin: Anno septimo, quinti mensis die decimo, venerunt quidam de senatoribus Israelitis ad Jovam interrogandum, quibus apud me manentibus, Jova me his verbis adfatus est:
+   - 1738: Anno septimo, quinti mensis die decimo, venerunt quidam de senatoribus Israelitis ad Iouam interrogandum, quibus apud me manentibus, Ioua me his verbis adfatus est:
+   - WLC: וַיְהִ֣י ׀ בַּשָּׁנָ֣ה הַשְּׁבִיעִ֗ית בַּֽחֲמִשִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ בָּ֧אוּ אֲנָשִׁ֛ים מִזִּקְנֵ֥י יִשְׂרָאֵ֖ל לִדְרֹ֣שׁ אֶת־יְהוָ֑ה וַיֵּשְׁב֖וּ לְפָנָֽי׃ ס
+   - Vulgate: Et factum est in anno septimo, in quinto, in decima mensis, venerunt viri de senioribus Israël ut interrogarent Dominum, et sederunt coram me.
+   - LXX: Καὶ ἐγένετο ἐν τῷ ἔτει τῷ ἑβδόμῳ τῇ πεντεκαιδεκάτῃ τοῦ μηνὸς, ἦλθον ἄνδρες ἐκ τῶν πρεσβυτέρων οἴκου Ἰσραὴλ, ἐπερωτῆσαι τὸν Κύριον, καὶ ἐκάθισαν πρὸ προσώπου μου.
+   - BSB: In the seventh year, on the tenth day of the fifth month, some of the elders of Israel came to inquire of the LORD, and they sat down before me.
+   - KJV: And it came to pass in the seventh year, in the fifth month, the tenth day of the month, that certain of the elders of Israel came to enquire of the LORD, and sat before me.
+- **21:14** Hebrew 3; Latin none
+   - Latin: eum autem mandavit ille poliendum, ut manu capiatur.
+   - 1738: eum autem mandauit ille poliendum, vt manu capiatur.
+   - WLC: וְאַתָּ֣ה בֶן־אָדָ֔ם הִנָּבֵ֕א וְהַ֖ךְ כַּ֣ף אֶל־כָּ֑ף וְתִכָּפֵ֞ל חֶ֤רֶב שְׁלִישִׁ֙תָה֙ חֶ֣רֶב חֲלָלִ֔ים הִ֗יא חֶ֚רֶב חָלָ֣ל הַגָּד֔וֹל הַחֹדֶ֖רֶת לָהֶֽם׃
+   - Vulgate: Tu ergo, fili hominis, propheta, et percute manu ad manum: et duplicetur gladius, ac triplicetur gladius interfectorum: hic est gladius occisionis magnæ, qui obstupescere eos facit
+   - LXX: Καὶ σὺ υἱὲ ἀνθρώπου προφήτευσον, καὶ κρότησον χεῖρα ἐπὶ χεῖρα, καὶ διπλασίασον ῥομφαίαν· ἡ τρίτη ῥομφαία τραυματιῶν ἐστι, ῥομφαία τραυματιῶν ἡ μεγάλη· καὶ ἐκστήσεις αὐτοὺς,
+   - BSB: ‘So then, son of man, prophesy and strike your hands together. Let the sword strike two times, even three. It is a sword that slays, a sword of great slaughter closing in on every side!
+   - KJV: Thou therefore, son of man, prophesy, and smite thine hands together, and let the sword be doubled the third time, the sword of the slain: it is the sword of the great men that are slain, which entereth into their privy chambers.
+- **21:19** Hebrew 2; Latin none
+   - Latin: Ego, ut animi deficiant, multique sint casus per omnes eorum portas, dabo formidinem gladii, heu ad fulgorem facti, ad caedem acuti.
+   - 1738: Ego, vt animi deficiant, multique sint casus per omnes eorum portas, dabo formidinem gladii, heu ad fulgorem facti, ad cædem acuti.
+   - WLC: וְאַתָּ֨ה בֶן־אָדָ֜ם שִׂים־לְךָ֣ ׀ שְׁנַ֣יִם דְּרָכִ֗ים לָבוֹא֙ חֶ֣רֶב מֶֽלֶךְ־בָּבֶ֔ל מֵאֶ֥רֶץ אֶחָ֖ד יֵצְא֣וּ שְׁנֵיהֶ֑ם וְיָ֣ד בָּרֵ֔א בְּרֹ֥אשׁ דֶּֽרֶךְ־עִ֖יר בָּרֵֽא׃
+   - Vulgate: Et tu, fili hominis, pone tibi duas vias, ut veniat gladius regis Babylonis: de terra una egredientur ambæ: et manu capiet conjecturam; in capite viæ civitatis conjiciet.
+   - LXX: καὶ σὺ, υἱὲ ἀνθρώπου, διάταξον σεαυτῷ δύο ὁδοὺς, τοῦ εἰσελθεῖν ῥομφαίαν βασιλέως Βαβυλῶνος, ἐκ χώρας μιᾶς ἐξελεύσονται αἱ δύο, καὶ χεὶρ ἐν ἀρχῇ ὁδοῦ πόλεως, ἐπʼ ἀρχῆς ὁδοῦ διατάξεις,
+   - BSB: “Now you, son of man, mark out two roads for the sword of the king of Babylon to take, both starting from the same land. And make a signpost where the road branches off to each city.
+   - KJV: Also, thou son of man, appoint thee two ways, that the sword of the king of Babylon may come: both twain shall come forth out of one land: and choose thou a place, choose it at the head of the way to the city.
+- **21:21** Hebrew 2; Latin none
+   - Latin: Ego quoque manus meas complodam, meamque bilem sedabo: ego Jova loquor.
+   - 1738: Ego quoque manus meas complodam, meamque bilem sedabo: ego Ioua loquor.
+   - WLC: כִּֽי־עָמַ֨ד מֶלֶךְ־בָּבֶ֜ל אֶל־אֵ֣ם הַדֶּ֗רֶךְ בְּרֹ֛אשׁ שְׁנֵ֥י הַדְּרָכִ֖ים לִקְסָם־קָ֑סֶם קִלְקַ֤ל בַּֽחִצִּים֙ שָׁאַ֣ל בַּתְּרָפִ֔ים רָאָ֖ה בַּכָּבֵֽד׃
+   - Vulgate: Stetit enim rex Babylonis in bivio, in capite duarum viarum, divinationem quærens, commiscens sagittas: interrogavit idola, exta consuluit.
+   - LXX: Διότι στήσεται βασιλεὺς Βαβυλῶνος ἐπὶ τὴν ἀρχαίαν ὁδόν, ἐπʼ ἀρχῆς τῶν δύο ὁδῶν, τοῦ μαντεύσασθαι μαντείαν, τοῦ ἀναβράσαι ῥάβδον, καὶ ἐπερωτῆσαι ἐν τοῖς γλυπτοῖς, καὶ κατασκοπήσασθαι.
+   - BSB: For the king of Babylon stands at the fork in the road, at the junction of the two roads, to seek an omen: He shakes the arrows, he consults the idols, he examines the liver.
+   - KJV: For the king of Babylon stood at the parting of the way, at the head of the two ways, to use divination: he made his arrows bright, he consulted with images, he looked in the liver.
+- **21:22** Hebrew none; Latin 2
+   - Latin: Tu vero, homo, (inquit, adloquens me, Jova,) pone duas vias, quibus veniat regis Babyloniae gladius, ambas ex eadem terra profectas, et locum elige in bivio: urbem elige.
+   - 1738: Tu vero, homo, (inquit, adloquens me, Ioua,) pone duas vias, quibus veniat regis Babyloniæ gladius, ambas ex eadem terra profectas, et locum elige in biuio: vrbem elige.
+   - WLC: בִּֽימִינ֞וֹ הָיָ֣ה ׀ הַקֶּ֣סֶם יְרוּשָׁלִַ֗ם לָשׂ֤וּם כָּרִים֙ לִפְתֹּ֤חַ פֶּה֙ בְּרֶ֔צַח לְהָרִ֥ים ק֖וֹל בִּתְרוּעָ֑ה לָשׂ֤וּם כָּרִים֙ עַל־שְׁעָרִ֔ים לִשְׁפֹּ֥ךְ סֹלְלָ֖ה לִבְנ֥וֹת דָּיֵֽק׃
+   - Vulgate: Ad dexteram ejus facta est divinatio super Jerusalem, ut ponat arietes, ut aperiat os in cæde, ut elevet vocem in ululatu, ut ponat arietes contra portas, ut comportet aggerem, ut ædificet munitiones.
+   - LXX: Ἐκ δεξιῶν αὐτοῦ ἐγένετο τὸ μαντεῖον ἐπὶ Ἱερουσαλὴμ, τοῦ βαλεῖν χάρακα, τοῦ διανοῖξαι στόμα ἐν βοῇ, ὑψῶσαι φωνὴν μετὰ κραυγῆς, τοῦ βαλεῖν χάρακα ἐπὶ τὰς πύλας αὐτῆς, καὶ βαλεῖν χῶμα, καὶ οἰκοδομῆσαι βελοστάσεις.
+   - BSB: In his right hand appears the portent for Jerusalem, where he is to set up battering rams, to call for the slaughter, to lift a battle cry, to direct the battering rams against the gates, to build a ramp, and to erect a siege wall.
+   - KJV: At his right hand was the divination for Jerusalem, to appoint captains, to open the mouth in the slaughter, to lift up the voice with shouting, to appoint battering rams against the gates, to cast a mount, and to build a fort.
+- **23:13** Hebrew 2; Latin none
+   - Latin: Itaque vidi, pollutam esse, et eamdem esse utriusque viam.
+   - 1738: Itaque vidi, pollutam esse, et eamdem esse vtriusque viam.
+   - WLC: וָאֵ֖רֶא כִּ֣י נִטְמָ֑אָה דֶּ֥רֶךְ אֶחָ֖ד לִשְׁתֵּיהֶֽן׃
+   - Vulgate: Et vidi quod polluta esset via una ambarum.
+   - LXX: Καὶ ἴδον ὅτι μεμίανται ὁδὸς μία τῶν δύο.
+   - BSB: And I saw that she too had defiled herself; both of them had taken the same path.
+   - KJV: Then I saw that she was defiled, that they took both one way,
+- **37:9** Hebrew 4; Latin none
+   - Latin: Atque ille mihi: vaticinare ad spiritum, inquit, vaticinare homo, et dic spiritui: sic dicit Dominus Jova: a quatuor regionibus veni, o spiritus, et hos interfectos adfla, ut reviviscant.
+   - 1738: Atque ille mihi: vaticinare ad spiritum, inquit, vaticinare homo, et dic spiritui: sic dicit Dominus Ioua: a quatuor regionibus veni, o spiritus, et hos interfectos adfla, vt reuiuiscant.
+   - WLC: וַיֹּ֣אמֶר אֵלַ֔י הִנָּבֵ֖א אֶל־הָר֑וּחַ הִנָּבֵ֣א בֶן־אָ֠דָם וְאָמַרְתָּ֨ אֶל־הָר֜וּחַ כֹּֽה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהוִ֗ה מֵאַרְבַּ֤ע רוּחוֹת֙ בֹּ֣אִי הָר֔וּחַ וּפְחִ֛י בַּהֲרוּגִ֥ים הָאֵ֖לֶּה וְיִֽחְיֽוּ׃
+   - Vulgate: Et dixit ad me: Vaticinare ad spiritum: vaticinare, fili hominis, et dices ad spiritum: Hæc dicit Dominus Deus: A quatuor ventis veni, spiritus, et insuffla super interfectos istos, et reviviscant.
+   - LXX: Καὶ εἶπε πρὸς μὲ, προφήτευσον ἐπὶ τὸ πνεῦμα, προφήτευσον υἱὲ ἀνθρώπου, καὶ εἰπὸν τῷ πνεύματι, τάδε λέγει Κύριος, ἐκ τῶν τεσσάρων πνευμάτων ἐλθὲ, καὶ ἐμφύσησον εἰς τοὺς νεκροὺς τούτους, καὶ ζησάτωσαν.
+   - BSB: Then He said to me, “Prophesy to the breath; prophesy, son of man, and tell the breath that this is what the Lord GOD says: Come from the four winds, O breath, and breathe into these slain, so that they may live!”
+   - KJV: Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live.
+- **40:1** Hebrew 4, 5, 10, 20; Latin 5, 10, 20
+   - Latin: Anno exsilii nostri vicesimo quinto, initio anni, decimo die mensis, anno ab urbe subacta decimoquarto, eo, inquam, ipso die Jova me instinctu suo duxit illuc,
+   - 1738: Anno exsilii nostri vicesimo quinto, initio anni, decimo die mensis, anno ab vrbe subacta decimoquarto, eo, inquam, ipso die Ioua me instinctu suo duxit illuc,
+   - WLC: בְּעֶשְׂרִ֣ים וְחָמֵ֣שׁ שָׁנָ֣ה לְ֠גָלוּתֵנוּ בְּרֹ֨אשׁ הַשָּׁנָ֜ה בֶּעָשׂ֣וֹר לַחֹ֗דֶשׁ בְּאַרְבַּ֤ע עֶשְׂרֵה֙ שָׁנָ֔ה אַחַ֕ר אֲשֶׁ֥ר הֻכְּתָ֖ה הָעִ֑יר בְּעֶ֣צֶם ׀ הַיּ֣וֹם הַזֶּ֗ה הָיְתָ֤ה עָלַי֙ יַד־יְהוָ֔ה וַיָּבֵ֥א אֹתִ֖י שָֽׁמָּה׃
+   - Vulgate: In vigesimo quinto anno transmigrationis nostræ, in exordio anni, decima mensis, quartodecimo anno postquam percussa est civitas, in ipsa hac die, facta est super me manus Domini, et adduxit me illuc.
+   - LXX: Καὶ ἐγένετο ἐν τῷ πέμπτῳ καὶ εἰκοστῷ ἔτει τῆς αἰχμαλωσίας ἡμῶν, ἐν τῷ πρώτῳ μηνὶ, δεκάτῃ τοῦ μηνὸς, ἐν τῷ τεσσαρεσκαιδεκάτῳ ἔτει μετὰ τὸ ἁλῶναι τὴν πόλιν, ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐγένετο ἐπʼ ἐμὲ χεὶρ Κυρίου,
+   - BSB: In the twenty-fifth year of our exile, at the beginning of the year, on the tenth day of the month—in the fourteenth year after Jerusalem had been struck down—on that very day the hand of the LORD was upon me, and He took me there.
+   - KJV: In the five and twentieth year of our captivity, in the beginning of the year, in the tenth day of the month, in the fourteenth year after that the city was smitten, in the selfsame day the hand of the LORD was upon me, and brought me thither.
+- **40:7** Hebrew 5; Latin none
+   - Latin: Cellas quoque in singularum decempedarum longitudinem, ac latitudinem quinis inter sese cubitis distantes.
+   - 1738: Cellas quoque in singularum decempedarum longitudinem, ac latitudinem quinis inter sese cubitis distantes.
+   - WLC: וְהַתָּ֗א קָנֶ֨ה אֶחָ֥ד אֹ֙רֶךְ֙ וְקָנֶ֤ה אֶחָד֙ רֹ֔חַב וּבֵ֥ין הַתָּאִ֖ים חָמֵ֣שׁ אַמּ֑וֹת וְסַ֣ף הַ֠שַּׁעַר מֵאֵ֨צֶל אוּלָ֥ם הַשַּׁ֛עַר מֵֽהַבַּ֖יִת קָנֶ֥ה אֶחָֽד׃
+   - Vulgate: Et thalamum uno calamo in longum, et uno calamo in latum: et inter thalamos, quinque cubitos.
+   - LXX: Καὶ τὸ θεὲ ἶσον τῷ καλάμῳ τὸ μῆκος, καὶ ἶσον τῷ καλάμῳ τὸ πλάτος, καὶ τὸ αἰλὰμ ἀναμέσον τοῦ θεηλὰθ πηχῶν ἕξ· καὶ τὸ θεὲ τὸ δεύτερον, ἶσον τῷ καλάμῳ πλάτος, καὶ ἶσον τῷ καλάμῳ μῆκος, καὶ τὸ αἰλὰμ πηχέων πέντε·
+   - BSB: Each gate chamber was one rod long and one rod wide, and there were five cubits between the gate chambers. The inner threshold of the gate by the portico facing inward was one rod deep.
+   - KJV: And every little chamber was one reed long, and one reed broad; and between the little chambers were five cubits; and the threshold of the gate by the porch of the gate within was one reed.
+- **40:13** Hebrew 5, 20; Latin none
+   - Latin: Itaque portae latitudinem a cellae tecto ad ipsius portae tectum, mensus est vigintiquinque cubitis, quum ostium ostio responderet.
+   - 1738: Itaque portæ latitudinem a cellæ tecto ad ipsius portæ tectum, mensus est vigintiquinque cubitis, quum ostium ostio responderet.
+   - WLC: וַיָּ֣מָד אֶת־הַשַּׁ֗עַר מִגַּ֤ג הַתָּא֙ לְגַגּ֔וֹ רֹ֕חַב עֶשְׂרִ֥ים וְחָמֵ֖שׁ אַמּ֑וֹת פֶּ֖תַח נֶ֥גֶד פָּֽתַח׃
+   - Vulgate: Et mensus est portam a tecto thalami usque ad tectum ejus, latitudinem viginti quinque cubitorum, ostium contra ostium.
+   - LXX: Καὶ διεμέτρησε τὴν πύλην ἀπὸ τοῦ τοίχου τοῦ θεὲ ἐπὶ τὸν τοῖχον τοῦ θεὲ, πλάτος πήχεις εἴκοσι καὶ πέντε· αὕτη πύλη ἐπὶ πύλην.
+   - BSB: Then he measured the gateway from the roof of one gate chamber to the roof of the opposite one; the distance was twenty-five cubits from doorway to doorway.
+   - KJV: He measured then the gate from the roof of one little chamber to the roof of another: the breadth was five and twenty cubits, door against door.
+- **40:21** Hebrew 3, 5, 20, 50; Latin 3, 50
+   - Latin: ita ut trinas utrimque cellas et adpendices ac projecturas haberet, ejusdem cum prima porta mensurae, longa quinquaginta cubitos, lata vigintiquinque,
+   - 1738: ita vt trinas vtrimque cellas et adpendices ac proiecturas haberet, eiusdem cum prima porta mensuræ, longa quinquaginta cubitos, lata vigintiquinque,
+   - WLC: ותאו שְׁלוֹשָׁ֤ה מִפּוֹ֙ וּשְׁלֹשָׁ֣ה מִפּ֔וֹ ואילו ואלמו הָיָ֔ה כְּמִדַּ֖ת הַשַּׁ֣עַר הָרִאשׁ֑וֹן חֲמִשִּׁ֤ים אַמָּה֙ אָרְכּ֔וֹ וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים בָּאַמָּֽה׃
+   - Vulgate: Et thalamos ejus tres hinc et tres inde, et frontem ejus et vestibulum ejus secundum mensuram portæ prioris, quinquaginta cubitorum longitudinem ejus, et latitudinem viginti quinque cubitorum.
+   - LXX: καὶ τὸ θεὲ τρεῖς ἔνθεν καὶ τρεῖς ἔνθεν, καὶ τὸ αἰλεῦ, καὶ τὰ αἰλαμμὼν, καὶ τοὺς φοίνικας αὐτῆς· καὶ ἐγένετο κατὰ τὰ μέτρα τῆς πύλης τῆς βλεπούσης κατὰ ἀνατολὰς, πηχῶν πεντήκοντα τὸ μῆκος αὐτῆς, καὶ πηχῶν εἰκοσιπέντε τὸ εὖρος αὐτῆς·
+   - BSB: Its three gate chambers on each side, its side pillars, and its portico all had the same measurements as the first gate: fifty cubits long and twenty-five cubits wide.
+   - KJV: And the little chambers thereof were three on this side and three on that side; and the posts thereof and the arches thereof were after the measure of the first gate: the length thereof was fifty cubits, and the breadth five and twenty cubits.
+- **40:25** Hebrew 5, 20, 50; Latin 50
+   - Latin: Ea et fenestras et adpendices per circuitum habebat, illis fenestris similes, patens in longitudinem quinquaginta cubitos, in latitudinem vigintiquinque.
+   - 1738: Ea et fenestras et adpendices per circuitum habebat, illis fenestris similes, patens in longitudinem quinquaginta cubitos, in latitudinem vigintiquinque.
+   - WLC: וְחַלּוֹנִ֨ים ל֤וֹ ולאילמו סָבִ֣יב ׀ סָבִ֔יב כְּהַחֲלֹּנ֖וֹת הָאֵ֑לֶּה חֲמִשִּׁ֤ים אַמָּה֙ אֹ֔רֶךְ וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
+   - Vulgate: Et fenestras ejus, et vestibula in circuitu, sicut fenestras ceteras: quinquaginta cubitorum longitudine, et latitudine viginti quinque cubitorum.
+   - LXX: Καὶ αἱ θυρίδες αὐτῆς, καὶ τὰ αἰλαμμὼν κυκλόθεν, καθὼς αἱ θυρίδες τοῦ αἰλὰμ, πηχῶν πεντήκοντα τὸ μῆκος αὐτῆς, καὶ πηχῶν εἰκοσιπέντε τὸ εὖρος αὐτῆς,
+   - BSB: Both the gateway and its portico had windows all around, like the other windows. It was fifty cubits long and twenty-five cubits wide.
+   - KJV: And there were windows in it and in the arches thereof round about, like those windows: the length was fifty cubits, and the breadth five and twenty cubits.
+- **40:29** Hebrew 5, 20, 50; Latin 50
+   - Latin: iisdemque ejus cellas et adpendices atque accessiones, habentem tum ipsam, tum ejus accessiones, fenestras per ambitum, longam quinquaginta cubitos, latam vigintiquinque,
+   - 1738: iisdemque eius cellas et adpendices atque accessiones, habentem tum ipsam, tum eius accessiones, fenestras per ambitum, longam quinquaginta cubitos, latam vigintiquinque,
+   - WLC: ותאו ואילו ואלמו כַּמִּדּ֣וֹת הָאֵ֔לֶּה וְחַלּוֹנ֥וֹת ל֛וֹ ולאלמו סָבִ֣יב ׀ סָבִ֑יב חֲמִשִּׁ֤ים אַמָּה֙ אֹ֔רֶךְ וְרֹ֕חַב עֶשְׂרִ֥ים וְחָמֵ֖שׁ אַמּֽוֹת׃
+   - Vulgate: Thalamum ejus, et frontem ejus, et vestibulum ejus eisdem mensuris, et fenestras ejus, et vestibulum ejus in circuitu, quinquaginta cubitos longitudinis, et latitudinis viginti quinque cubitos.
+   - LXX: καὶ τὰ θεὲ, καὶ τὰ αἰλεῦ, καὶ τὰ αἰλαμμὼν κατὰ τὰ μέτρα ταῦτα, καὶ θυρίδες αὐτῇ, καὶ τῷ αἰλαμμὼν κύκλῳ, πήχεις πεντήκοντα τὸ μῆκος αὐτῆς,
+   - BSB: Its gate chambers, side pillars, and portico had the same measurements as the others. Both the gateway and its portico had windows all around; it was fifty cubits long and twenty-five cubits wide.
+   - KJV: And the little chambers thereof, and the posts thereof, and the arches thereof, according to these measures: and there were windows in it and in the arches thereof round about: it was fifty cubits long, and five and twenty cubits broad.
+- **40:30** Hebrew 5, 20; Latin 5
+   - Latin: circumjectis accessionibus longitudine vigintiquinque cubitorum, latitudine quinque,
+   - 1738: circumiectis accessionibus longitudine vigintiquinque cubitorum, latitudine quinque,
+   - WLC: וְאֵֽלַמּ֖וֹת סָבִ֣יב ׀ סָבִ֑יב אֹ֗רֶךְ חָמֵ֤שׁ וְעֶשְׂרִים֙ אַמָּ֔ה וְרֹ֖חַב חָמֵ֥שׁ אַמּֽוֹת׃
+   - Vulgate: Et vestibulum per gyrum longitudine viginti quinque cubitorum, et latitudine quinque cubitorum:
+   - BSB: (The porticoes around the inner court were twenty-five cubits long and five cubits deep.)
+   - KJV: And the arches round about were five and twenty cubits long, and five cubits broad.
+- **40:33** Hebrew 5, 20, 50; Latin 50
+   - Latin: itemque ejus cellas, adpendices, accessiones mensus est, undique fenestratam tum ipsam, tum ejus accessiones, in quinquaginta cubitorum longitudinem porrectam, in latitudinem vigintiquinque,
+   - 1738: itemque eius cellas, adpendices, accessiones mensus est, vndique fenestratam tum ipsam, tum eius accessiones, in quinquaginta cubitorum longitudinem porrectam, in latitudinem vigintiquinque,
+   - WLC: ותאו ואלו ואלמו כַּמִּדּ֣וֹת הָאֵ֔לֶּה וְחַלּוֹנ֥וֹת ל֛וֹ ולאלמו סָבִ֣יב ׀ סָבִ֑יב אֹ֚רֶךְ חֲמִשִּׁ֣ים אַמָּ֔ה וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
+   - Vulgate: Thalamum ejus, et frontem ejus, et vestibulum ejus, sicut supra: et fenestras ejus, et vestibula ejus in circuitu, longitudine quinquaginta cubitorum, et latitudine viginti quinque cubitorum.
+   - LXX: καὶ τὰ θεὲ, καὶ τὰ αἰλεῦ, καὶ τὰ αἰλαμμὼν κατὰ τὰ μέτρα ταῦτα, καὶ θυρίδες αὐτῇ καὶ αἰλαμμὼν κύκλῳ πήχεις πεντήκοντα μῆκος αὐτῆς, καὶ εὖρος αὐτῆς πήχεις εἰκοσιπέντε.
+   - BSB: Its gate chambers, side pillars, and portico had the same measurements as the others. Both the gateway and its portico had windows all around. It was fifty cubits long and twenty-five cubits wide.
+   - KJV: And the little chambers thereof, and the posts thereof, and the arches thereof, were according to these measures: and there were windows therein and in the arches thereof round about: it was fifty cubits long, and five and twenty cubits broad.
+- **40:36** Hebrew 5, 20, 50; Latin 50
+   - Latin: cellas, adpendices, et accessiones, undique fenestratam, longam quinquaginta cubitos, latam vigintiquinque,
+   - 1738: cellas, adpendices, et accessiones, vndique fenestratam, longam quinquaginta cubitos, latam vigintiquinque,
+   - WLC: תאו אלו ואלמו וְחַלּוֹנ֥וֹת ל֖וֹ סָבִ֣יב ׀ סָבִ֑יב אֹ֚רֶךְ חֲמִשִּׁ֣ים אַמָּ֔ה וְרֹ֕חַב חָמֵ֥שׁ וְעֶשְׂרִ֖ים אַמָּֽה׃
+   - Vulgate: Thalamum ejus, et frontem ejus, et vestibulum ejus, et fenestras ejus per circuitum, longitudine quinquaginta cubitorum, et latitudine viginti quinque cubitorum.
+   - LXX: καὶ τὰ θεὲ, καὶ τὰ αἰλεῦ, καὶ τὰ αἰλαμμὼν, καὶ θυρίδες αὐτῇ κύκλῳ, καὶ τὸ αἰλαμμὼν αὐτῆς, πήχεις πεντήκοντα μῆκος αὐτῆς, καὶ εὖρος πήχεις εἰκοσιπέντε·
+   - BSB: as did its gate chambers, side pillars, and portico. It also had windows all around. It was fifty cubits long and twenty-five cubits wide.
+   - KJV: The little chambers thereof, the posts thereof, and the arches thereof, and the windows to it round about: the length was fifty cubits, and the breadth five and twenty cubits.
+- **40:42** Hebrew 4; Latin none
+   - Latin: Harum mensarum quatuor ad solidas hostias, erant ex quadratis lapidibus, longae singulos cubitos semis, latae singulos cubitos semis, altae singulos cubitos, in quibus reponerentur instrumenta, quibus quum reliquae, tum solidae mactarentur hostiae.
+   - 1738: Harum mensarum quatuor ad solidas hostias, erant ex quadratis lapidibus, longæ singulos cubitos semis, latæ singulos cubitos semis, altæ singulos cubitos, in quibus reponerentur instrumenta, quibus quum reliquæ, tum solidæ mactarentur hostiæ.
+   - WLC: וְאַרְבָּעָה֩ שֻׁלְחָנ֨וֹת לָעוֹלָ֜ה אַבְנֵ֣י גָזִ֗ית אֹרֶךְ֩ אַמָּ֨ה אַחַ֤ת וָחֵ֙צִי֙ וְרֹ֨חַב אַמָּ֤ה אַחַת֙ וָחֵ֔צִי וְגֹ֖בַהּ אַמָּ֣ה אֶחָ֑ת אֲלֵיהֶ֗ם וְיַנִּ֤יחוּ אֶת־הַכֵּלִים֙ אֲשֶׁ֨ר יִשְׁחֲט֧וּ אֶת־הָעוֹלָ֛ה בָּ֖ם וְהַזָּֽבַח׃
+   - Vulgate: Quatuor autem mensæ ad holocaustum de lapidibus quadris exstructæ, longitudine cubiti unius et dimidii, et latitudine cubiti unius et dimidii, et altitudine cubiti unius: super quas ponant vasa in quibus immolatur holocaustum et victima.
+   - LXX: Καὶ τέσσαρες τράπεζαι τῶν ὁλοκαυτωμάτων λίθιναι λελαξευμέναι, πήχεως καὶ ἡμίσους τὸ πλάτος, καὶ πήχεων δύο ἡμίσους τὸ μῆκος, καὶ ἐπὶ πῆχυν τὸ ὕψος· ἐπʼ αὐτὰ ἐπιθήσουσι τὰ σκεύη, ἑν οἷς σφάζουσιν ἐκεῖ τὰ ὁλοκαυτώματα καὶ τὰ θύματα.
+   - BSB: There were also four tables of dressed stone for the burnt offering, each a cubit and a half long, a cubit and a half wide, and a cubit high. On these were placed the utensils used to slaughter the burnt offerings and the other sacrifices.
+   - KJV: And the four tables were of hewn stone for the burnt offering, of a cubit and an half long, and a cubit and an half broad, and one cubit high: whereupon also they laid the instruments wherewith they slew the burnt offering and the sacrifice.
+- **40:44** Hebrew none; Latin 2
+   - Latin: Erant extra portam interiorem G. duo H. coenacula in ipso interiore atrio, quorum unum, quod erat ad portae latus septemtrionale, spectabat in meridiem. Alterum, quod erat ad portae latus meridianum, spectabat in septemtriones. Et ille me sic adlocutus est:
+   - 1738: Erant extra portam interiorem G. duo H. cœnacula in ipso interiore atrio, quorum vnum, quod erat ad portæ latus septemtrionale, spectabat in meridiem. Alterum, quod erat ad portæ latus meridianum, spectabat in septemtriones. Et ille me sic adlocutus est:
+   - WLC: וּמִחוּצָה֩ לַשַּׁ֨עַר הַפְּנִימִ֜י לִֽשְׁכ֣וֹת שָׁרִ֗ים בֶּחָצֵ֤ר הַפְּנִימִי֙ אֲשֶׁ֗ר אֶל־כֶּ֙תֶף֙ שַׁ֣עַר הַצָּפ֔וֹן וּפְנֵיהֶ֖ם דֶּ֣רֶךְ הַדָּר֑וֹם אֶחָ֗ד אֶל־כֶּ֙תֶף֙ שַׁ֣עַר הַקָּדִ֔ים פְּנֵ֖י דֶּ֥רֶךְ הַצָּפֹֽן׃
+   - Vulgate: Et extra portam interiorem, gazophylacia cantorum in atrio interiori, quod erat in latere portæ respicientis ad aquilonem: et facies eorum contra viam australem: una ex latere portæ orientalis, quæ respiciebat ad viam aquilonis.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὴν αὐλὴν τὴν ἐσωτέραν· καὶ ἰδοὺ δύο ἐξέδραι ἐν τῇ αὐλῇ τῇ ἐσωτέρᾳ, μία κατὰ νώτου τῆς πύλης τῆς βλεπούσης πρὸς Βοῤῥᾶν, φέρουσα πρὸς Νότον, καὶ μία κατὰ νώτου τῆς πύλης τῆς πρὸς Νότον, βλεπούσης δὲ πρὸς Βοῤῥᾶν.
+   - BSB: Outside the inner gate, within the inner court, were two chambers, one beside the north gate and facing south, and another beside the south gate and facing north.
+   - KJV: ¶ And without the inner gate were the chambers of the singers in the inner court, which was at the side of the north gate; and their prospect was toward the south: one at the side of the east gate having the prospect toward the north.
+- **40:48** Hebrew 3, 5; Latin 3
+   - Latin: Duxit autem me in aedis vestibulum, idque vestibulum quinis utraque parte cubitis dimensus est, janua utraque parte lata trinos cubitos,
+   - 1738: Duxit autem me in ædis vestibulum, idque vestibulum quinis vtraque parte cubitis dimensus est, ianua vtraque parte lata trinos cubitos,
+   - WLC: וַיְבִאֵנִי֮ אֶל־אֻלָ֣ם הַבַּיִת֒ וַיָּ֙מָד֙ אֵ֣ל אֻלָ֔ם חָמֵ֤שׁ אַמּוֹת֙ מִפֹּ֔ה וְחָמֵ֥שׁ אַמּ֖וֹת מִפֹּ֑ה וְרֹ֣חַב הַשַּׁ֔עַר שָׁלֹ֤שׁ אַמּוֹת֙ מִפּ֔וֹ וְשָׁלֹ֥שׁ אַמּ֖וֹת מִפּֽוֹ׃
+   - Vulgate: Et introduxit me in vestibulum templi: et mensus est vestibulum quinque cubitis hinc, et quinque cubitis inde: et latitudinem portæ trium cubitorum hinc, et trium cubitorum inde.
+   - LXX: Καὶ εἰσήγαγέ με εἰς τὸ αἰλὰμ τοῦ οἴκου· καὶ διεμέτρησε τὸ αἲλ τοῦ αἰλὰμ πηχῶν πέντε τὸ πλάτος ἔνθεν, καὶ πηχῶν πέντε ἔνθεν, καὶ τὸ εὖρος τοῦ θυρώματος πηχῶν δεκατεσσάρων, καὶ ἐπωμίδες τῆς θύρας τοῦ αἰλὰμ πηχῶν τριῶν ἔνθεν, καὶ πηχῶν τριῶν ἔνθεν.
+   - BSB: Then he brought me to the portico of the temple and measured the side pillars of the portico to be five cubits on each side. The width of the gateway was fourteen cubits and its sidewalls were three cubits on either side.
+   - KJV: ¶ And he brought me to the porch of the house, and measured each post of the porch, five cubits on this side, and five cubits on that side: and the breadth of the gate was three cubits on this side, and three cubits on that side.
+- **41:2** Hebrew 5, 10, 20, 40; Latin 10, 20, 40
+   - Latin: Ostii latitudo decem cubitorum erat, ejusdem humeri quinum utrimque cubitorum. Longitudinem cellae quadraginta, latitudinem viginti cubitis dimensus est.
+   - 1738: Ostii latitudo decem cubitorum erat, eiusdem humeri quinum vtrimque cubitorum. Longitudinem cellæ quadraginta, latitudinem viginti cubitis dimensus est.
+   - WLC: וְרֹ֣חַב הַפֶּתַח֮ עֶ֣שֶׂר אַמּוֹת֒ וְכִתְפ֣וֹת הַפֶּ֔תַח חָמֵ֤שׁ אַמּוֹת֙ מִפּ֔וֹ וְחָמֵ֥שׁ אַמּ֖וֹת מִפּ֑וֹ וַיָּ֤מָד אָרְכּוֹ֙ אַרְבָּעִ֣ים אַמָּ֔ה וְרֹ֖חַב עֶשְׂרִ֥ים אַמָּֽה׃
+   - Vulgate: Et latitudo portæ decem cubitorum erat: et latera portæ, quinque cubitis hinc, et quinque cubitis inde: et mensus est longitudinem ejus quadraginta cubitorum, et latitudinem viginti cubitorum.
+   - LXX: καὶ πηχῶν ἓξ τὸ εὖρος τοῦ αἰλὰμ ἔνθεν, καὶ τὸ εὖρος τοῦ πυλῶνος πηχῶν δέκα, καὶ ἐπωμίδες τοῦ πυλῶνος πηχῶν πέντε ἔνθεν, καὶ πηχῶν πέντε ἔνθεν· καὶ διεμέτρησε τὸ μῆκος αὐτοῦ πηχῶν τεσσαράκοντα, καὶ τὸ εὖρος πηχῶν εἴκοσι.
+   - BSB: The width of the entrance was ten cubits, and the sides of the entrance were five cubits on each side. He also measured the length of the outer sanctuary to be forty cubits, and the width to be twenty cubits.
+   - KJV: And the breadth of the door was ten cubits; and the sides of the door were five cubits on the one side, and five cubits on the other side: and he measured the length thereof, forty cubits: and the breadth, twenty cubits.
+- **41:6** Hebrew 3, 30; Latin 3
+   - Latin: et ea trina alia aliis imposita, idque tricies, quae prodibant ad aedis parietem, ipsis tabulatis undique circumjectum, ita ut essent ipsa inter sese continua, nec aedis parietem attingerent.
+   - 1738: et ea trina alia aliis imposita, idque tricies, quæ prodibant ad ædis parietem, ipsis tabulatis vndique circumiectum, ita vt essent ipsa inter sese continua, nec ædis parietem attingerent.
+   - WLC: וְהַצְּלָעוֹת֩ צֵלָ֨ע אֶל־צֵלָ֜ע שָׁל֧וֹשׁ וּשְׁלֹשִׁ֣ים פְּעָמִ֗ים וּ֠בָאוֹת בַּקִּ֨יר אֲשֶׁר־לַבַּ֧יִת לַצְּלָע֛וֹת סָבִ֥יב ׀ סָבִ֖יב לִהְי֣וֹת אֲחוּזִ֑ים וְלֹֽא־יִהְי֥וּ אֲחוּזִ֖ים בְּקִ֥יר הַבָּֽיִת׃
+   - Vulgate: Latera autem, latus ad latus, bis triginta tria: et erant eminentia, quæ ingrederentur per parietem domus, in lateribus per circuitum, ut continerent, et non attingerent parietem templi.
+   - LXX: καὶ πλευρὰ πλευρὸν ἐπὶ πλευρὸν τριάκοντα τρὶς δίς· καὶ διάστημα ἐν τῷ τοίχῳ τοῦ οἴκου ἐν τοῖς πλευροῖς κύκλῳ, τοῦ εἶναι τοῖς ἐπιλαμβανομένοις ὁρᾷν, ὅπως τὸ παράπαν μὴ ἅπτωνται τῶν τοίχων τοῦ οἴκου.
+   - BSB: The side rooms were arranged one above another in three levels of thirty rooms each. There were ledges all around the wall of the temple to serve as supports for the side rooms, so that the supports would not be fastened into the wall of the temple itself.
+   - KJV: And the side chambers were three, one over another, and thirty in order; and they entered into the wall which was of the house for the side chambers round about, that they might have hold, but they had not hold in the wall of the house.
+- **41:23** Hebrew 2; Latin none
+   - Latin: Habebant autem et cella, et sacrarium,
+   - 1738: Habebant autem et cella, et sacrarium,
+   - WLC: וּשְׁתַּ֧יִם דְּלָת֛וֹת לַֽהֵיכָ֖ל וְלַקֹּֽדֶשׁ׃
+   - Vulgate: Et duo ostia erant in templo et in sanctuario.
+   - LXX: Καὶ δύο θυρώματα τῷ ναῷ, καὶ δύο θυρώματα τῷ ἁγίῳ,
+   - BSB: Both the outer sanctuary and the inner sanctuary had double doors,
+   - KJV: And the temple and the sanctuary had two doors.
+- **42:6** Hebrew none; Latin 3
+   - Latin: Erant enim trinarum contignationum, neque columnas habebant, ut esse solent atriorum columnae: ideo suprema a solo recedebant intra quam infima atque media.
+   - 1738: Erant enim trinarum contignationum, neque columnas habebant, vt esse solent atriorum columnæ: ideo suprema a solo recedebant intra quam infima atque media.
+   - WLC: כִּ֤י מְשֻׁלָּשׁוֹת֙ הֵ֔נָּה וְאֵ֤ין לָהֶן֙ עַמּוּדִ֔ים כְּעַמּוּדֵ֖י הַחֲצֵר֑וֹת עַל־כֵּ֣ן נֶאֱצַ֗ל מֵהַתַּחְתּוֹנ֛וֹת וּמֵהַתִּֽיכֹנ֖וֹת מֵהָאָֽרֶץ׃
+   - Vulgate: Tristega enim erant, et non habebant columnas, sicut erant columnæ atriorum: propterea eminebant de inferioribus, et de mediis a terra cubitis quinquaginta.
+   - LXX: Διότι τριπλαῖ ἦσαν, καὶ στύλους οὐκ εἶχον καθὼς οἱ στύλοι τῶν ἐξωτέρων· διατοῦτο ἐξείχοντο τῶν ὑποκάτωθεν καὶ τῶν μέσων ἀπὸ τῆς γῆς.
+   - BSB: For they were arranged in three stories, and unlike the courts, they had no pillars. So the upper chambers were set back further than the lower and middle floors.
+   - KJV: For they were in three stories, but had not pillars as the pillars of the courts: therefore the building was straitened more than the lowest and the middlemost from the ground.
+- **42:20** Hebrew 4, 5, 100; Latin 5, 100
+   - Latin: Denique id ad quatuor regiones metatus est, muro circumdatum, in longitudinem quingentorum, et in latitudinem quingentorum, ad disjungendum sacrum a profano.
+   - 1738: Denique id ad quatuor regiones metatus est, muro circumdatum, in longitudinem quingentorum, et in latitudinem quingentorum, ad disiungendum sacrum a profano.
+   - WLC: לְאַרְבַּ֨ע רוּח֜וֹת מְדָד֗וֹ ח֤וֹמָה לוֹ֙ סָבִ֣יב ׀ סָבִ֔יב אֹ֚רֶךְ חֲמֵ֣שׁ מֵא֔וֹת וְרֹ֖חַב חֲמֵ֣שׁ מֵא֑וֹת לְהַבְדִּ֕יל בֵּ֥ין הַקֹּ֖דֶשׁ לְחֹֽל׃
+   - Vulgate: Per quatuor ventos mensus est murum ejus undique per circuitum, longitudinem quingentorum cubitorum, et latitudinem quingentorum cubitorum, dividentem inter sanctuarium et vulgi locum.
+   - LXX: τὰ τέσσαρα μέρη τοῦ αὐτοῦ καλάμου· καὶ διέταξεν αὐτὸν, καὶ περίβολον αὐτῶν κύκλῳ, πεντακοσίων πρὸς ἀνατολὰς, καὶ πεντακοσίων πηχῶν εὖρος, τοῦ διαστέλλειν ἀναμέσον τῶν ἁγίων, καὶ ἀναμέσον τοῦ προτειχίσματος, τοῦ ἐν διατάξει τοῦ οἴκου.
+   - BSB: So he measured the area on all four sides. It had a wall all around, five hundred cubits long and five hundred cubits wide, to separate the holy from the common.
+   - KJV: He measured it by the four sides: it had a wall round about, five hundred reeds long, and five hundred broad, to make a separation between the sanctuary and the profane place.
+- **43:13** Hebrew none; Latin 4
+   - Latin: Arae autem dimensiones, quae illis cubitis fient, qui valent singulos cubitos et quaternos digitos, erunt hujusmodi. Sinus erit cubitalis, latitudine cubitali, spatio ad crepidinem circumdatus dodrantali. Atque hic quidem erit dejectus arae.
+   - 1738: Aræ autem dimensiones, quæ illis cubitis fient, qui valent singulos cubitos et quaternos digitos, erunt huiusmodi. Sinus erit cubitalis, latitudine cubitali, spatio ad crepidinem circumdatus dodrantali. Atque hic quidem erit deiectus aræ.
+   - WLC: וְאֵ֨לֶּה מִדּ֤וֹת הַמִּזְבֵּ֙חַ֙ בָּֽאַמּ֔וֹת אַמָּ֥ה אַמָּ֖ה וָטֹ֑פַח וְחֵ֨יק הָאַמָּ֜ה וְאַמָּה־רֹ֗חַב וּגְבוּלָ֨הּ אֶל־שְׂפָתָ֤הּ סָבִיב֙ זֶ֣רֶת הָאֶחָ֔ד וְזֶ֖ה גַּ֥ב הַמִּזְבֵּֽחַ׃
+   - Vulgate: Istæ autem mensuræ altaris in cubito verissimo, qui habebat cubitum et palmum: in sinu ejus erat cubitus, et cubitus in latitudine: et definitio ejus usque ad labium ejus, et in circuitu palmus unus: hæc quoque erat fossa altaris.
+   - LXX: Καὶ ταῦτα τὰ μέτρα τοῦ θυσιαστηρίου ἐν πήχει τοῦ πήχεως, καὶ παλαιστῆς, κόλπωμα βάθους ἐπὶ πῆχυν, καὶ πῆχυς τὸ εὖρος, καὶ γεῖσος ἐπὶ τὸ χεῖλος αὐτοῦ κυκλόθεν, σπιθαμῆς· καὶ τοῦτο τὸ ὕψος τοῦ θυσιαστηρίου
+   - BSB: These are the measurements of the altar in long cubits (a cubit and a handbreadth): Its gutter shall be a cubit deep and a cubit wide, with a rim of one span around its edge. And this is the height of the altar:
+   - KJV: ¶ And these are the measures of the altar after the cubits: The cubit is a cubit and an hand breadth; even the bottom shall be a cubit, and the breadth a cubit, and the border thereof by the edge thereof round about shall be a span: and this shall be the higher place of the altar.
+- **43:14** Hebrew 2, 4; Latin 2
+   - Latin: A sinu autem, qui humi erit, ad inferiorem arcam unum cubitum latam, erunt duo cubiti: et porro ab area minore unum cubitum lata, ad aream majorem, erunt quatuor cubiti:
+   - 1738: A sinu autem, qui humi erit, ad inferiorem arcam vnum cubitum latam, erunt duo cubiti: et porro ab area minore vnum cubitum lata, ad aream maiorem, erunt quatuor cubiti:
+   - WLC: וּמֵחֵ֨יק הָאָ֜רֶץ עַד־הָעֲזָרָ֤ה הַתַּחְתּוֹנָה֙ שְׁתַּ֣יִם אַמּ֔וֹת וְרֹ֖חַב אַמָּ֣ה אֶחָ֑ת וּמֵהֳעֲזָרָ֨ה הַקְּטַנָּ֜ה עַד־הָעֲזָרָ֤ה הַגְּדוֹלָה֙ אַרְבַּ֣ע אַמּ֔וֹת וְרֹ֖חַב הָאַמָּֽה׃
+   - Vulgate: Et de sinu terræ usque ad crepidinem novissimam duo cubiti, et latitudo cubiti unius: et a crepidine minore usque ad crepidinem majorem quatuor cubiti, et latitudo cubiti unius.
+   - LXX: ἐκ βάθους τῆς ἀρχῆς τοῦ κοιλώματος αὐτοῦ, πρὸς τὸ ἱλαστήριον τὸ μέγα τοῦτο, ὑποκάτωθεν πηχῶν δύο, καὶ τὸ εὖρος πήχεος· καὶ ἀπὸ τοῦ ἱλαστηρίου τοῦ μικροῦ ἐπὶ τὸ ἱλαστήριον τὸ μέγα, πήχεις τέσσαρες, καὶ εὖρος πῆχυς.
+   - BSB: The space from the gutter on the ground to the lower ledge shall be two cubits, and the ledge one cubit wide. The space from the smaller ledge to the larger ledge shall be four cubits, and the ledge one cubit wide.
+   - KJV: And from the bottom upon the ground even to the lower settle shall be two cubits, and the breadth one cubit; and from the lesser settle even to the greater settle shall be four cubits, and the breadth one cubit.
+- **43:15** Hebrew 4; Latin none
+   - Latin: Leodeus erit altitudinis quatuor cubitorum. Super Leodeum erunt quatuor cornua.
+   - 1738: Leodeus erit altitudinis quatuor cubitorum. Super Leodeum erunt quatuor cornua.
+   - WLC: וְהַֽהַרְאֵ֖ל אַרְבַּ֣ע אַמּ֑וֹת וּמֵהָאֲרִאֵ֣יל וּלְמַ֔עְלָה הַקְּרָנ֖וֹת אַרְבַּֽע׃
+   - Vulgate: Ipse autem ariel quatuor cubitorum, et ab ariel usque ad sursum cornua quatuor.
+   - LXX: Καὶ τὸ ἀριὴλ πηχῶν τεσσάρων, καὶ ἀπὸ τοῦ ἀριὴλ, καὶ ὑπεράνω τῶν κεράτων πῆχυς.
+   - BSB: The altar hearth shall be four cubits high, and four horns shall project upward from the hearth.
+   - KJV: So the altar shall be four cubits; and from the altar and upward shall be four horns.
+- **43:16** Hebrew 2, 4, 10; Latin 2, 10
+   - Latin: Erit autem Leodeus tum longitudine, tum latitudine duodenum cubitorum, quadratus quatuor quadraturae suae partibus
+   - 1738: Erit autem Leodeus tum longitudine, tum latitudine duodenum cubitorum, quadratus quatuor quadraturæ suæ partibus
+   - WLC: והאראיל שְׁתֵּ֤ים עֶשְׂרֵה֙ אֹ֔רֶךְ בִּשְׁתֵּ֥ים עֶשְׂרֵ֖ה רֹ֑חַב רָב֕וּעַ אֶ֖ל אַרְבַּ֥עַת רְבָעָֽיו׃
+   - Vulgate: Et ariel duodecim cubitorum in longitudine per duodecim cubitos latitudinis, quadrangulatum æquis lateribus.
+   - LXX: Καὶ τὸ ἀριὴλ πηχῶν δώδεκα μήκους, ἐπὶ πήχεις δώδεκα, τετράγωνον ἐπὶ τὰ τέσσαρα μέρη αὐτοῦ.
+   - BSB: The altar hearth shall be square at its four corners, twelve cubits long and twelve cubits wide.
+   - KJV: And the altar shall be twelve cubits long, twelve broad, square in the four squares thereof.
+- **43:17** Hebrew 4, 10; Latin none
+   - Latin: Area erit tum longa, tum lata quatuordenos cubitos, quatuor quadraturae partibus, circumdata spatio dimidii cubiti, sinum habens undique cubitalem. Ejus gradus spectabunt orientem.
+   - 1738: Area erit tum longa, tum lata quatuordenos cubitos, quatuor quadraturæ partibus, circumdata spatio dimidii cubiti, sinum habens vndique cubitalem. Eius gradus spectabunt orientem.
+   - WLC: וְהָעֲזָרָ֞ה אַרְבַּ֧ע עֶשְׂרֵ֣ה אֹ֗רֶךְ בְּאַרְבַּ֤ע עֶשְׂרֵה֙ רֹ֔חַב אֶ֖ל אַרְבַּ֣עַת רְבָעֶ֑יהָ וְהַגְּבוּל סָבִ֨יב אוֹתָ֜הּ חֲצִ֣י הָאַמָּ֗ה וְהַֽחֵיק־לָ֤הּ אַמָּה֙ סָבִ֔יב וּמַעֲלֹתֵ֖הוּ פְּנ֥וֹת קָדִֽים׃
+   - Vulgate: Et crepido quatuordecim cubitorum longitudinis per quatuordecim cubitos latitudinis in quatuor angulis ejus: et corona in circuitu ejus dimidii cubiti, et sinus ejus unius cubiti per circuitum: gradus autem ejus versi ad orientem.
+   - LXX: Καὶ τὸ ἱλαστήριον πηχῶν δεκατεσσάρων τὸ μῆκος, ἐπὶ πήχεις δέκατέσσαρας τὸ εὖρος ἐπὶ τέσσαρα μέρη αὐτοῦ, καὶ τὸ γεῖσος αὐτῷ κυκλόθεν κυκλούμενον αὐτῷ ἥμισυ πήχεως· καὶ τὸ κύκλωμα αὐτοῦ πῆχυς κυκλόθεν, καὶ οἱ κλημακτῆρες αὐτοῦ βλέποντες κατὰ ἀνατολάς.
+   - BSB: The ledge shall also be square, fourteen cubits long and fourteen cubits wide, with a rim of half a cubit and a gutter of a cubit all around it. The steps of the altar shall face east.”
+   - KJV: And the settle shall be fourteen cubits long and fourteen broad in the four squares thereof; and the border about it shall be half a cubit; and the bottom thereof shall be a cubit about; and his stairs shall look toward the east.
+- **43:20** Hebrew 4; Latin none
+   - Latin: sumesque ejus sanguinis, quo quatuor arae cornua intingas, quatuorque areae versuras, et circumjectum spatium, atque ita eam supplicando expies.
+   - 1738: sumesque eius sanguinis, quo quatuor aræ cornua intingas, quatuorque areæ versuras, et circumiectum spatium, atque ita eam supplicando expies.
+   - WLC: וְלָקַחְתָּ֣ מִדָּמ֗וֹ וְנָ֨תַתָּ֜ה עַל־אַרְבַּ֤ע קַרְנֹתָיו֙ וְאֶל־אַרְבַּע֙ פִּנּ֣וֹת הָעֲזָרָ֔ה וְאֶֽל־הַגְּב֖וּל סָבִ֑יב וְחִטֵּאתָ֥ אוֹת֖וֹ וְכִפַּרְתָּֽהוּ׃
+   - Vulgate: Et assumens de sanguine ejus, pones super quatuor cornua ejus, et super quatuor angulos crepidinis, et super coronam in circuitu: et mundabis illud et expiabis.
+   - LXX: Καὶ λήψονται ἐκ τοῦ αἵματος αὐτοῦ, καὶ ἐπιθήσουσιν ἐπὶ τὰ τέσσαρα κέρατα τοῦ θυσιαστηρίου, καὶ ἐπὶ τὰς τέσσαρας γωνίας τοῦ ἱλαστηρίου καὶ ἐπὶ τὴν βάσιν κύκλῳ, καὶ ἐξιλάσονται αὐτό.
+   - BSB: You are to take some of its blood and put it on the four horns of the altar, on the four corners of the ledge, and all around the rim; thus you will cleanse the altar and make atonement for it.
+   - KJV: And thou shalt take of the blood thereof, and put it on the four horns of it, and on the four corners of the settle, and upon the border round about: thus shalt thou cleanse and purge it.
+- **43:22** Hebrew 2; Latin none
+   - Latin: Secundo die obmovebis caprum caprinum integrum ad expiandum, expieturque ara, sicut fuerit expiata tauro.
+   - 1738: Secundo die obmouebis caprum caprinum integrum ad expiandum, expieturque ara, sicut fuerit expiata tauro.
+   - WLC: וּבַיּוֹם֙ הַשֵּׁנִ֔י תַּקְרִ֛יב שְׂעִיר־עִזִּ֥ים תָּמִ֖ים לְחַטָּ֑את וְחִטְּאוּ֙ אֶת־הַמִּזְבֵּ֔חַ כַּאֲשֶׁ֥ר חִטְּא֖וּ בַּפָּֽר׃
+   - Vulgate: Et in die secunda offeres hircum caprarum immaculatum pro peccato: et expiabunt altare sicut expiaverunt in vitulo.
+   - LXX: Καὶ τῇ ἡμέρᾳ τῇ δευτέρᾳ λήψονται ἐρίφους δύο αἰγῶν ἀμώμους ὑπὲρ ἁμαρτίας, καὶ ἐξιλάσονται τὸ θυσιαστήριον, καθότι ἐξιλάσαντο ἐν τῷ μόσχῳ.
+   - BSB: On the second day you are to present an unblemished male goat as a sin offering, and the altar is to be cleansed as it was with the bull.
+   - KJV: And on the second day thou shalt offer a kid of the goats without blemish for a sin offering; and they shall cleanse the altar, as they did cleanse it with the bullock.
+- **45:3** Hebrew 5, 10, 20, 1000; Latin 10, 1000
+   - Latin: Atque ex ista mensura metieris longitudinem vigintiquinque millium, latitudinem decem millium, et in eo sacrarium erit, sanctius sacrarium.
+   - 1738: Atque ex ista mensura metieris longitudinem vigintiquinque millium, latitudinem decem millium, et in eo sacrarium erit, sanctius sacrarium.
+   - WLC: וּמִן־הַמִּדָּ֤ה הַזֹּאת֙ תָּמ֔וֹד אֹ֗רֶךְ חמש וְעֶשְׂרִים֙ אֶ֔לֶף וְרֹ֖חַב עֲשֶׂ֣רֶת אֲלָפִ֑ים וּבֽוֹ־יִהְיֶ֥ה הַמִּקְדָּ֖שׁ קֹ֥דֶשׁ קָדָשִֽׁים׃
+   - Vulgate: Et a mensura ista mensurabis longitudinem viginti quinque millium, et latitudinem decem millium: et in ipso erit templum, Sanctumque sanctorum.
+   - LXX: Καὶ ἐκ ταύτης τῆς διαμετρήσεως διαμετρήσεις μῆκος πέντε καὶ εἴκοσι χιλιάδας, καὶ εὖρος εἴκοσι χιλιάδας· καὶ ἐν αὐτῇ ἔσται ἅγια τῶν ἁγίων·
+   - BSB: From this holy portion, you are to measure off a length of 25,000 cubits and a width of 10,000 cubits, and in it will be the sanctuary, the Most Holy Place.
+   - KJV: And of this measure shalt thou measure the length of five and twenty thousand, and the breadth of ten thousand: and in it shall be the sanctuary and the most holy place.
+- **45:5** Hebrew 5, 10, 20, 1000; Latin 10, 20, 1000
+   - Latin: Item vigintiquinque millium cubitorum longitudo, et decem millium latitudo, erit Levitarum aedis administrorum, qui eam habebunt viginti coenaculorum possessionem.
+   - 1738: Item vigintiquinque millium cubitorum longitudo, et decem millium latitudo, erit Leuitarum ædis administrorum, qui eam habebunt viginti cœnaculorum possessionem.
+   - WLC: וַחֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וַעֲשֶׂ֥רֶת אֲלָפִ֖ים רֹ֑חַב יהיה לַלְוִיִּם֩ מְשָׁרְתֵ֨י הַבַּ֧יִת לָהֶ֛ם לַאֲחֻזָּ֖ה עֶשְׂרִ֥ים לְשָׁכֹֽת׃
+   - Vulgate: Viginti quinque autem millia longitudinis, et decem millia latitudinis erunt Levitis qui ministrant domui: ipsi possidebunt viginti gazophylacia.
+   - LXX: εἴκοσι καὶ πέντε χιλιάδας μῆκος, καὶ εὖρος εἴκοσι χιλιάδες· καὶ τοῖς Λευίταις τοῖς λειτουργοῦσι τῷ οἴκῳ, αὐτοῖς εἰς κατάσχεσιν πόλεις τοῦ κατοικεῖν.
+   - BSB: An adjacent area 25,000 cubits long and 10,000 cubits wide shall belong to the Levites who minister in the temple; it will be their possession for towns in which to live.
+   - KJV: And the five and twenty thousand of length, and the ten thousand of breadth, shall also the Levites, the ministers of the house, have for themselves, for a possession for twenty chambers.
+- **45:6** Hebrew 5, 20, 1000; Latin 5, 1000
+   - Latin: Urbis possessionem ponetis latitudinis quinque millium, longitudinis vigintiquinque millium, secundum sacrum honorarium, quae sit totius israeliticae domus.
+   - 1738: Vrbis possessionem ponetis latitudinis quinque millium, longitudinis vigintiquinque millium, secundum sacrum honorarium, quæ sit totius israeliticæ domus.
+   - WLC: וַאֲחֻזַּ֨ת הָעִ֜יר תִּתְּנ֗וּ חֲמֵ֤שֶׁת אֲלָפִים֙ רֹ֔חַב וְאֹ֗רֶךְ חֲמִשָּׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף לְעֻמַּ֖ת תְּרוּמַ֣ת הַקֹּ֑דֶשׁ לְכָל־בֵּ֥ית יִשְׂרָאֵ֖ל יִהְיֶֽה׃
+   - Vulgate: Et possessionem civitatis dabitis quinque millia latitudinis, et longitudinis viginti quinque millia, secundum separationem sanctuarii, omni domui Israël.
+   - LXX: Καὶ τὴν κατάσχεσιν τῆς πόλεως δώσεις πέντε χιλιάδας εὖρος, καὶ μῆκος πέντε καὶ εἴκοσι χιλιάδας, ὃν τρόπον ἡ ἀπαρχὴ τῶν ἁγίων παντὶ οἴκῳ Ἰσραὴλ ἔσονται.
+   - BSB: As the property of the city, you are to set aside an area 5,000 cubits wide and 25,000 cubits long, adjacent to the holy district. It will belong to the whole house of Israel.
+   - KJV: ¶ And ye shall appoint the possession of the city five thousand broad, and five and twenty thousand long, over against the oblation of the holy portion: it shall be for the whole house of Israel.
+- **45:19** Hebrew 4; Latin none
+   - Latin: sumetque sacerdos de sanguine piaculi, quo intinget templi postem, et quatuor arae altaris cornua, postemque portae interioris atrii:
+   - 1738: sumetque sacerdos de sanguine piaculi, quo intinget templi postem, et quatuor aræ altaris cornua, postemque portæ interioris atrii:
+   - WLC: וְלָקַ֨ח הַכֹּהֵ֜ן מִדַּ֣ם הַחַטָּ֗את וְנָתַן֙ אֶל־מְזוּזַ֣ת הַבַּ֔יִת וְאֶל־אַרְבַּ֛ע פִּנּ֥וֹת הָעֲזָרָ֖ה לַמִּזְבֵּ֑חַ וְעַ֨ל־מְזוּזַ֔ת שַׁ֖עַר הֶחָצֵ֥ר הַפְּנִימִֽית׃
+   - Vulgate: Et tollet sacerdos de sanguine quod erit pro peccato, et ponet in postibus domus, et in quatuor angulis crepidinis altaris, et in postibus portæ atrii interioris.
+   - LXX: Καὶ λήψεται ὁ ἱερεὺς ἀπὸ τοῦ αἵματος τοῦ ἐξιλασμοῦ, καὶ δώσει ἐπὶ τὰς φλιὰς τοῦ οἴκου, καὶ ἐπὶ τὰς τέσσαρας γωνίας τοῦ ἱεροῦ, καὶ ἐπὶ τὸ θυσιαστήριον, καὶ ἐπὶ τὰς φλιὰς τῆς πύλης τῆς αὐλῆς τῆς ἐσωτέρας.
+   - BSB: And the priest is to take some of the blood from the sin offering and put it on the doorposts of the temple, on the four corners of the ledge of the altar, and on the gateposts of the inner court.
+   - KJV: And the priest shall take of the blood of the sin offering, and put it upon the posts of the house, and upon the four corners of the settle of the altar, and upon the posts of the gate of the inner court.
+- **45:21** Hebrew 4, 10; Latin none
+   - Latin: Primi mensis die decimoquarto erit vobis pascha septemdiale festum, quo comedentur sine fermento panes,
+   - 1738: Primi mensis die decimoquarto erit vobis pascha septemdiale festum, quo comedentur sine fermento panes,
+   - WLC: בָּ֠רִאשׁוֹן בְּאַרְבָּעָ֨ה עָשָׂ֥ר יוֹם֙ לַחֹ֔דֶשׁ יִהְיֶ֥ה לָכֶ֖ם הַפָּ֑סַח חָ֕ג שְׁבֻע֣וֹת יָמִ֔ים מַצּ֖וֹת יֵאָכֵֽל׃
+   - Vulgate: In primo mense, quartadecima die mensis, erit vobis Paschæ solemnitas: septem diebus azyma comedentur.
+   - LXX: Καὶ ἐν τῷ πρώτῳ, τεσσαρεσκαιδεκάτῃ τοῦ μηνὸς ἔσται ὑμῖν τὸ πάσχα ἑορτή· ἑπτὰ ἡμέρας ἄζυμα ἔδεσθε.
+   - BSB: On the fourteenth day of the first month you are to observe the Passover, a feast of seven days, during which unleavened bread shall be eaten.
+   - KJV: In the first month, in the fourteenth day of the month, ye shall have the passover, a feast of seven days; unleavened bread shall be eaten.
+- **45:25** Hebrew 5, 7, 10; Latin 7
+   - Latin: Septimi mensis die decimoquinto in festo eadem faciet septem diebus, tum piaculo, tum solido sacrificio, tum ferto, tum oleo.
+   - 1738: Septimi mensis die decimoquinto in festo eadem faciet septem diebus, tum piaculo, tum solido sacrificio, tum ferto, tum oleo.
+   - WLC: בַּשְּׁבִיעִ֡י בַּחֲמִשָּׁה֩ עָשָׂ֨ר י֤וֹם לַחֹ֙דֶשׁ֙ בֶּחָ֔ג יַעֲשֶׂ֥ה כָאֵ֖לֶּה שִׁבְעַ֣ת הַיָּמִ֑ים כַּֽחַטָּאת֙ כָּעֹלָ֔ה וְכַמִּנְחָ֖ה וְכַשָּֽׁמֶן׃ ס
+   - Vulgate: Septimo mense, quintadecima die mensis, in solemnitate, faciet sicut supra dicta sunt per septem dies, tam pro peccato quam pro holocausto, et in sacrificio, et in oleo.
+   - LXX: Καὶ ἐν τῷ ἑβδόμῷ μηνὶ, πεντεκαιδεκάτῃ τοῦ μηνὸς, ἐν τῇ ἑορτῇ ποιήσεις κατὰ τὰ αὐτὰ, ἑπτὰ ἡμέρας, καθὼς τὰ ὑπὲρ τῆς ἁμαρτίας, καὶ καθὼς τὰ ὁλοκαυτώματα, καὶ καθὼς τὸ μαναὰ, καὶ καθὼς τὸ ἔλαιον.
+   - BSB: During the seven days of the feast that begins on the fifteenth day of the seventh month, he is to make the same provision for sin offerings, burnt offerings, grain offerings, and oil.’
+   - KJV: In the seventh month, in the fifteenth day of the month, shall he do the like in the feast of the seven days, according to the sin offering, according to the burnt offering, and according to the meat offering, and according to the oil.
+- **46:21** Hebrew 4; Latin none
+   - Latin: Deinde me in atrium exterius eduxit, et ad quatuor atriorum angulos circumduxit.
+   - 1738: Deinde me in atrium exterius eduxit, et ad quatuor atriorum angulos circumduxit.
+   - WLC: וַיּוֹצִיאֵ֗נִי אֶל־הֶֽחָצֵר֙ הַחִ֣יצֹנָ֔ה וַיַּ֣עֲבִירֵ֔נִי אֶל־אַרְבַּ֖עַת מִקְצוֹעֵ֣י הֶחָצֵ֑ר וְהִנֵּ֤ה חָצֵר֙ בְּמִקְצֹ֣עַ הֶחָצֵ֔ר חָצֵ֖ר בְּמִקְצֹ֥עַ הֶחָצֵֽר׃
+   - Vulgate: Et eduxit me in atrium exterius, et circumduxit me per quatuor angulos atrii: et ecce atriolum erat in angulo atrii, atriola singula per angulos atrii.
+   - LXX: Καὶ ἐξήγαγέ με εἰς τὴν αὐλὴν τὴν ἐξῶτέραν, καὶ περιήγαγέ με ἐπὶ τὰ τέσσαρα μέρη τῆς αὐλῆς· καὶ ἰδοὺ αὐλὴ κατὰ τὰ κλίτη τῆς αὐλῆς,
+   - BSB: Then he brought me into the outer court and led me around to its four corners, and I saw a separate court in each of its corners.
+   - KJV: Then he brought me forth into the utter court, and caused me to pass by the four corners of the court; and, behold, in every corner of the court there was a court.
+- **46:22** Hebrew 4, 30, 40; Latin 30, 40
+   - Latin: Erant autem in singulis atriorum angulis singula atriola, videlicet in quatuor angulis, eaque fumosa, longitudine quadragenaria, latitudine tricenaria, eadem eorum quatuor angularium mensura,
+   - 1738: Erant autem in singulis atriorum angulis singula atriola, videlicet in quatuor angulis, eaque fumosa, longitudine quadragenaria, latitudine tricenaria, eadem eorum quatuor angularium mensura,
+   - WLC: בְּאַרְבַּ֜עַת מִקְצֹע֤וֹת הֶֽחָצֵר֙ חֲצֵר֣וֹת קְטֻר֔וֹת אַרְבָּעִ֣ים אֹ֔רֶךְ וּשְׁלֹשִׁ֖ים רֹ֑חַב מִדָּ֣ה אַחַ֔ת לְאַרְבַּעְתָּ֖ם מְׄהֻׄקְׄצָׄעֽׄוֹׄתׄ׃
+   - Vulgate: In quatuor angulis atrii atriola disposita, quadraginta cubitorum per longum, et triginta per latum: mensuræ unius quatuor erant.
+   - LXX: κατὰ τὸ κλίτος αὐλὴ, αὐλὴ ἐπὶ τὰ τέσσαρα, καὶ τῆς αὐλῆς αὐλὴ μικρὰ μήκους πηχῶν τεσσαράκοντα, καὶ εὖρος πηχῶν τριάκοντα, μέτρον ἓν ταῖς τέσσαρσι.
+   - BSB: In the four corners of the outer court there were enclosed courts, each forty cubits long and thirty cubits wide. Each of the four corner areas had the same dimensions.
+   - KJV: In the four corners of the court there were courts joined of forty cubits long and thirty broad: these four corners were of one measure.
+- **46:23** Hebrew 4; Latin none
+   - Latin: in quibus quatuor atriolis erant circumquaque mansiones, et sub mansionibus factae per ambitum culinae.
+   - 1738: in quibus quatuor atriolis erant circumquaque mansiones, et sub mansionibus factæ per ambitum culinæ.
+   - WLC: וְט֨וּר סָבִ֥יב בָּהֶ֛ם סָבִ֖יב לְאַרְבַּעְתָּ֑ם וּמְבַשְּׁל֣וֹת עָשׂ֔וּי מִתַּ֥חַת הַטִּיר֖וֹת סָבִֽיב׃
+   - Vulgate: Et paries per circuitum ambiens quatuor atriola: et culinæ fabricatæ erant subter porticus per gyrum.
+   - LXX: Καὶ ἐξέδραι κύκλῳ ἐν αὐταῖς, κυκλῳ ταῖς τέσσαρσι· καὶ μαγειρεῖα γεγονότα ὑποκάτω τῶν ἐξεδρῶν κύκλῳ.
+   - BSB: Around the inside of each of the four courts was a row of masonry with ovens built at the base of the walls on all sides.
+   - KJV: And there was a row of building round about in them, round about them four, and it was made with boiling places under the rows round about.
+- **48:16** Hebrew 4, 5, 100, 1000; Latin 4, 1000
+   - Latin: ita metata, ut septemtrionali latere et meridiano, et orientali, et occidentali pateat cubitorum quaterna millia quingentenos,
+   - 1738: ita metata, vt septemtrionali latere et meridiano, et orientali, et occidentali pateat cubitorum quaterna millia quingentenos,
+   - WLC: וְאֵלֶּה֮ מִדּוֹתֶיהָ֒ פְּאַ֣ת צָפ֗וֹן חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּפְאַת־נֶ֕גֶב חֲמֵ֥שׁ חמש מֵא֖וֹת וְאַרְבַּ֣עַת אֲלָפִ֑ים וּמִפְּאַ֣ת קָדִ֗ים חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּפְאַת־יָ֕מָּה חֲמֵ֥שׁ מֵא֖וֹת וְאַרְבַּ֥עַת אֲלָפִֽים׃
+   - Vulgate: Et hæ mensuræ ejus: ad plagam septentrionalem, quingenta et quatuor millia: et ad plagam meridianam, quingenta et quatuor millia: et ad plagam orientalem, quingenta et quatuor millia: et ad plagam occidentalem, quingenta et quatuor millia.
+   - LXX: Καὶ ταῦτα τὰ μέτρα αὐτῆς· ἀπὸ τῶν πρὸς Βοῤῥᾶν, πεντακόσιοι καὶ τετρακισχίλιοι, καὶ ἀπὸ τῶν πρὸς Νότον πεντακόσιοι καὶ τέσσαρες χιλιάδες, καὶ ἀπὸ τῶν πρὸς ἀνατολὰς, πεντακόσιοι καὶ τέσσαρες χιλιάδες, καὶ ἀπὸ τῶν πρὸς θάλασσαν, τετρακισχιλίους πεντακοσίους.
+   - BSB: and will have these measurements: 4,500 cubits on the north side, 4,500 cubits on the south side, 4,500 cubits on the east side, and 4,500 cubits on the west side.
+   - KJV: And these shall be the measures thereof; the north side four thousand and five hundred, and the south side four thousand and five hundred, and on the east side four thousand and five hundred, and the west side four thousand and five hundred.
+- **48:17** Hebrew 2, 50, 100; Latin 50
+   - Latin: habeatque pomoerium a septemtrione, a meridie, ab oriente, et ab occidente, ducentenum quinquagenum.
+   - 1738: habeatque pomœrium a septemtrione, a meridie, ab oriente, et ab occidente, ducentenum quinquagenum.
+   - WLC: וְהָיָ֣ה מִגְרָשׁ֮ לָעִיר֒ צָפ֙וֹנָה֙ חֲמִשִּׁ֣ים וּמָאתַ֔יִם וְנֶ֖גְבָּה חֲמִשִּׁ֣ים וּמָאתָ֑יִם וְקָדִ֙ימָה֙ חֲמִשִּׁ֣ים וּמָאתַ֔יִם וְיָ֖מָּה חֲמִשִּׁ֥ים וּמָאתָֽיִם׃
+   - Vulgate: Erunt autem suburbana civitatis ad aquilonem, ducenta quinquaginta: et ad meridiem, ducenta quinquaginta: et ad orientem, ducenta quinquaginta: et ad mare, ducenta quinquaginta.
+   - LXX: Καὶ ἔσται διάστημα τῇ πόλει πρὸς Βοῤῥᾶν διακόσιοι πεντήκοντα, καὶ πρὸς Νότον διακόσιοι καὶ πεντήκοντα, καὶ πρὸς ἀνατολὰς, διακόσιοι πεντήκοντα, καὶ πρὸς θάλασσαν διακόσιοι πεντήκοντα.
+   - BSB: The pastureland of the city will extend 250 cubits to the north, 250 cubits to the south, 250 cubits to the east, and 250 cubits to the west.
+   - KJV: And the suburbs of the city shall be toward the north two hundred and fifty, and toward the south two hundred and fifty, and toward the east two hundred and fifty, and toward the west two hundred and fifty.
+- **48:20** Hebrew 4, 5, 20, 1000; Latin 1000
+   - Latin: In summa exceptitium, quod vicenaquina tum in longitudine, tum in latitudine millia habeat, quadratum, excipietis, quod partim sacrum sit, partim ad urbis possessionem.
+   - 1738: In summa exceptitium, quod vicenaquina tum in longitudine, tum in latitudine millia habeat, quadratum, excipietis, quod partim sacrum sit, partim ad vrbis possessionem.
+   - WLC: כָּל־הַתְּרוּמָ֗ה חֲמִשָּׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף בַּחֲמִשָּׁ֥ה וְעֶשְׂרִ֖ים אָ֑לֶף רְבִיעִ֗ית תָּרִ֙ימוּ֙ אֶת־תְּרוּמַ֣ת הַקֹּ֔דֶשׁ אֶל־אֲחֻזַּ֖ת הָעִֽיר׃
+   - Vulgate: Omnes primitiæ viginti quinque millium, per viginti quinque millia in quadrum, separabuntur in primitias sanctuarii, et in possessionem civitatis.
+   - LXX: Πᾶσα ἡ ἀπαρχὴ, πέντε καὶ εἴκοσι χιλιάδες ἐπὶ πέντε καὶ εἴκοσι χιλιάδας τετράγωνον· ἀφοριεῖτε αὐτοῦ τὴν ἀπαρχὴν τοῦ ἁγίου, ἀπὸ τῆς κατασχέσεως τῆς πόλεως.
+   - BSB: The entire portion will be a square, 25,000 cubits by 25,000 cubits. You are to set apart the holy portion, along with the city property.
+   - KJV: All the oblation shall be five and twenty thousand by five and twenty thousand: ye shall offer the holy oblation foursquare, with the possession of the city.
+- **48:21** Hebrew 5, 20, 1000; Latin 1000
+   - Latin: Quod autem ab utraque parte exceptitii sacri, et possessionis urbis secundum vigintiquinque millia passuum restabit, exceptum ad orientalem occidentalemque terminum, secundum vigintiquinque millia, ad occidentalem terminum, secundum partes; id erit principis, sacrario templi in medio exceptitii sacri posito.
+   - 1738: Quod autem ab vtraque parte exceptitii sacri, et possessionis vrbis secundum vigintiquinque millia passuum restabit, exceptum ad orientalem occidentalemque terminum, secundum vigintiquinque millia, ad occidentalem terminum, secundum partes; id erit principis, sacrario templi in medio exceptitii sacri posito.
+   - WLC: וְהַנּוֹתָ֣ר לַנָּשִׂ֣יא מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀ לִתְרֽוּמַת־הַקֹּ֣דֶשׁ וְלַאֲחֻזַּ֪ת הָעִ֟יר אֶל־פְּנֵ֣י חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֥לֶף ׀ תְּרוּמָה֮ עַד־גְּב֣וּל קָדִימָה֒ וְיָ֗מָּה עַל־פְּ֠נֵי חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ עַל־גְּב֣וּל יָ֔מָּה לְעֻמַּ֥ת חֲלָקִ֖ים לַנָּשִׂ֑יא וְהָֽיְתָה֙ תְּרוּמַ֣ת הַקֹּ֔דֶשׁ וּמִקְדַּ֥שׁ הַבַּ֖יִת בתוכה׃
+   - Vulgate: Quod autem reliquum fuerit, principis erit ex omni parte primitiarum sanctuarii, et possessionis civitatis e regione viginti quinque millium primitiarum usque ad terminum orientalem: sed et ad mare, e regione viginti quinque millium, usque ad terminum maris, similiter in partibus principis erit: et erunt primitiæ sanctuarii, et sanctuarium templi, in medio ejus.
+   - LXX: Τὸ δὲ περισσὸν τῷ ἀφηγουμένῳ ἐκ τούτου καὶ ἐκ τούτου ἀπὸ τῶν ἀπαρχῶν τοῦ ἁγίου, καὶ εἰς τὴν κατάσχεσιν τῆς πόλεως, ἐπὶ πέντε καὶ εἴκοσι χιλιάδας μῆκος, ἕως τῶν ὁρίων τῶν πρὸς ἀνατολὰς καὶ πρὸς θάλασσαν, ἐπὶ πέντε καὶ εἴκοσι χιλιάδας ἕως τῶν ὁρίων τῶν πρὸς θάλασσαν, ἐχόμενα τῶν μερίδων τοῦ ἀφηγουμένου· καὶ ἔσται ἡ ἀπαρχὴ τῶν ἁγίων καὶ τὸ ἁγίασμα τοῦ οἴκου ἐν μέσῳ αὐτῆς.
+   - BSB: The remaining area on both sides of the holy portion and of the property of the city will belong to the prince. He will own the land adjacent to the tribal portions, extending eastward from the 25,000 cubits of the holy district toward the eastern border, and westward from the 25,000 cubits to the western border. And in the center of them will be the holy portion and the sanctuary of the temple.
+   - KJV: ¶ And the residue shall be for the prince, on the one side and on the other of the holy oblation, and of the possession of the city, over against the five and twenty thousand of the oblation toward the east border, and westward over against the five and twenty thousand toward the west border, over against the portions for the prince: and it shall be the holy oblation; and the sanctuary of the house shall be in the midst thereof.
+- **48:30** Hebrew 4, 5, 100, 1000; Latin 5, 100, 1000
+   - Latin: Urbis autem exitus sic habebunt, ut a latere septemtrionis pateat quatuor millia quingentos cubitos,
+   - 1738: Vrbis autem exitus sic habebunt, vt a latere septemtrionis pateat quatuor millia quingentos cubitos,
+   - WLC: וְאֵ֖לֶּה תּוֹצְאֹ֣ת הָעִ֑יר מִפְּאַ֣ת צָפ֔וֹן חֲמֵ֥שׁ מֵא֛וֹת וְאַרְבַּ֥עַת אֲלָפִ֖ים מִדָּֽה׃
+   - Vulgate: Et hi egressus civitatis: a plaga septentrionali, quingentos et quatuor millia mensurabis.
+   - LXX: Καὶ αὗται αἱ διεκβολαὶ τῆς πόλεως αἱ πρὸς Βοῤῥᾶν, τετρακισχίλιοι καὶ πεντακόσιοι μέτρῳ.
+   - BSB: “These will be the exits of the city: Beginning on the north side, which will be 4,500 cubits long,
+   - KJV: ¶ And these are the goings out of the city on the north side, four thousand and five hundred measures.
+- **48:32** Hebrew 3, 4, 5, 100, 1000; Latin 5, 100, 1000
+   - Latin: Latus orientale erit quatuor millium quingentorum cubitorum, portis tribus, una Josephea, una Benjamitica, et una Dania.
+   - 1738: Latus orientale erit quatuor millium quingentorum cubitorum, portis tribus, vna Iosephea, vna Beniamitica, et vna Dania.
+   - WLC: וְאֶל־פְּאַ֣ת קָדִ֗ימָה חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּשְׁעָרִ֖ים שְׁלֹשָׁ֑ה וְשַׁ֨עַר יוֹסֵ֜ף אֶחָ֗ד שַׁ֤עַר בִּנְיָמִן֙ אֶחָ֔ד שַׁ֥עַר דָּ֖ן אֶחָֽד׃
+   - Vulgate: Et ad plagam orientalem, quingentos et quatuor millia, et portæ tres: porta Joseph una, porta Benjamin una, porta Dan una.
+   - LXX: Καὶ τὰ πρὸς ἀνατολὰς τετρακισχίλιοι καὶ πεντακόσιοι, καὶ πύλαι τρεῖς, πύλη Ἰωσὴφ, μία, καὶ πύλη Βενιαμεὶν, μία, καὶ πύλη Δὰν, μία.
+   - BSB: On the east side, which will be 4,500 cubits long, there will be three gates: the gate of Joseph, the gate of Benjamin, and the gate of Dan.
+   - KJV: And at the east side four thousand and five hundred: and three gates; and one gate of Joseph, one gate of Benjamin, one gate of Dan.
+- **48:33** Hebrew 3, 4, 5, 100, 1000; Latin 5, 100, 1000
+   - Latin: Latus meridianum patebit cubitorum quatuor millia quingentos, portis tribus, una Simeonia, una Issachariana, et una Zabulonia.
+   - 1738: Latus meridianum patebit cubitorum quatuor millia quingentos, portis tribus, vna Simeonia, vna Issachariana, et vna Zabulonia.
+   - WLC: וּפְאַת־נֶ֗גְבָּה חֲמֵ֨שׁ מֵא֜וֹת וְאַרְבַּ֤עַת אֲלָפִים֙ מִדָּ֔ה וּשְׁעָרִ֖ים שְׁלֹשָׁ֑ה שַׁ֣עַר שִׁמְע֞וֹן אֶחָ֗ד שַׁ֤עַר יִשָּׂשכָר֙ אֶחָ֔ד שַׁ֥עַר זְבוּלֻ֖ן אֶחָֽד׃
+   - Vulgate: Et ad plagam meridianam, quingentos et quatuor millia metieris, et portæ tres: porta Simeonis una, porta Issachar una, porta Zabulon una.
+   - LXX: Καὶ τὰ πρὸς Νότον τετρακισχίλιοι καὶ πεντακόσιοι μέτρῳ· καὶ πύλαι τρεῖς, πύλη Συμεὼν, μία, καὶ πύλη Ἰσσάχαρ, μία, καὶ πύλη Ζαβουλὼν, μία.
+   - BSB: On the south side, which will be 4,500 cubits long, there will be three gates: the gate of Simeon, the gate of Issachar, and the gate of Zebulun.
+   - KJV: And at the south side four thousand and five hundred measures: and three gates; one gate of Simeon, one gate of Issachar, one gate of Zebulun.
+- **48:34** Hebrew 3, 4, 5, 100, 1000; Latin 3, 5, 100, 1000
+   - Latin: Latus occidentale habebit quatuor millia quingentos, portas tres, unam Gadinam, unam Aserianam, et unam Nephthalensem.
+   - 1738: Latus occidentale habebit quatuor millia quingentos, portas tres, vnam Gadinam, vnam Aserianam, et vnam Nephthalensem.
+   - WLC: פְּאַת־יָ֗מָּה חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים שַֽׁעֲרֵיהֶ֖ם שְׁלֹשָׁ֑ה שַׁ֣עַר גָּ֞ד אֶחָ֗ד שַׁ֤עַר אָשֵׁר֙ אֶחָ֔ד שַׁ֥עַר נַפְתָּלִ֖י אֶחָֽד׃
+   - Vulgate: Et ad plagam occidentalem, quingentos et quatuor millia, et portæ eorum tres: porta Gad una, porta Aser una, porta Nephthali una.
+   - LXX: Καὶ τὰ πρὸς θάλασσαν τετρακισχίλιοι καὶ πεντακόσιοι μέτρῳ· πύλαι τρεῖς, πύλη Γὰδ, μία, καὶ πύλη Ἀσσὴρ, μία, καὶ πύλη Νεφθαλεὶμ, μία.
+   - BSB: And on the west side, which will be 4,500 cubits long, there will be three gates: the gate of Gad, the gate of Asher, and the gate of Naphtali.
+   - KJV: At the west side four thousand and five hundred, with their three gates; one gate of Gad, one gate of Asher, one gate of Naphtali.
+
+## Short (2 verses)
+
+Latin words against Hebrew words, below 0.5 of the book's median ratio.
+
+- **21:14** 8 Latin words, 19 Hebrew
+   - Latin: eum autem mandavit ille poliendum, ut manu capiatur.
+   - 1738: eum autem mandauit ille poliendum, vt manu capiatur.
+   - WLC: וְאַתָּ֣ה בֶן־אָדָ֔ם הִנָּבֵ֕א וְהַ֖ךְ כַּ֣ף אֶל־כָּ֑ף וְתִכָּפֵ֞ל חֶ֤רֶב שְׁלִישִׁ֙תָה֙ חֶ֣רֶב חֲלָלִ֔ים הִ֗יא חֶ֚רֶב חָלָ֣ל הַגָּד֔וֹל הַחֹדֶ֖רֶת לָהֶֽם׃
+   - Vulgate: Tu ergo, fili hominis, propheta, et percute manu ad manum: et duplicetur gladius, ac triplicetur gladius interfectorum: hic est gladius occisionis magnæ, qui obstupescere eos facit
+   - LXX: Καὶ σὺ υἱὲ ἀνθρώπου προφήτευσον, καὶ κρότησον χεῖρα ἐπὶ χεῖρα, καὶ διπλασίασον ῥομφαίαν· ἡ τρίτη ῥομφαία τραυματιῶν ἐστι, ῥομφαία τραυματιῶν ἡ μεγάλη· καὶ ἐκστήσεις αὐτοὺς,
+   - BSB: ‘So then, son of man, prophesy and strike your hands together. Let the sword strike two times, even three. It is a sword that slays, a sword of great slaughter closing in on every side!
+   - KJV: Thou therefore, son of man, prophesy, and smite thine hands together, and let the sword be doubled the third time, the sword of the slain: it is the sword of the great men that are slain, which entereth into their privy chambers.
+- **48:16** 16 Latin words, 27 Hebrew
+   - Latin: ita metata, ut septemtrionali latere et meridiano, et orientali, et occidentali pateat cubitorum quaterna millia quingentenos,
+   - 1738: ita metata, vt septemtrionali latere et meridiano, et orientali, et occidentali pateat cubitorum quaterna millia quingentenos,
+   - WLC: וְאֵלֶּה֮ מִדּוֹתֶיהָ֒ פְּאַ֣ת צָפ֗וֹן חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּפְאַת־נֶ֕גֶב חֲמֵ֥שׁ חמש מֵא֖וֹת וְאַרְבַּ֣עַת אֲלָפִ֑ים וּמִפְּאַ֣ת קָדִ֗ים חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּפְאַת־יָ֕מָּה חֲמֵ֥שׁ מֵא֖וֹת וְאַרְבַּ֥עַת אֲלָפִֽים׃
+   - Vulgate: Et hæ mensuræ ejus: ad plagam septentrionalem, quingenta et quatuor millia: et ad plagam meridianam, quingenta et quatuor millia: et ad plagam orientalem, quingenta et quatuor millia: et ad plagam occidentalem, quingenta et quatuor millia.
+   - LXX: Καὶ ταῦτα τὰ μέτρα αὐτῆς· ἀπὸ τῶν πρὸς Βοῤῥᾶν, πεντακόσιοι καὶ τετρακισχίλιοι, καὶ ἀπὸ τῶν πρὸς Νότον πεντακόσιοι καὶ τέσσαρες χιλιάδες, καὶ ἀπὸ τῶν πρὸς ἀνατολὰς, πεντακόσιοι καὶ τέσσαρες χιλιάδες, καὶ ἀπὸ τῶν πρὸς θάλασσαν, τετρακισχιλίους πεντακοσίους.
+   - BSB: and will have these measurements: 4,500 cubits on the north side, 4,500 cubits on the south side, 4,500 cubits on the east side, and 4,500 cubits on the west side.
+   - KJV: And these shall be the measures thereof; the north side four thousand and five hundred, and the south side four thousand and five hundred, and on the east side four thousand and five hundred, and the west side four thousand and five hundred.
