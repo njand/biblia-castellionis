@@ -50,6 +50,7 @@ Song	=	checked against the KJV 2026-12-03 (verse counts, then the differing chap
 Isa	=	checked against the KJV 2026-12-04 (verse counts, then every verse's length); the question of KJV 10:8 (Numquid non principes mei) opens the Vulgate's 10:9 (left as is)
 Ps	=	checked against the KJV 2026-12-03 (verse counts; each psalm's verses aligned by length, every join or split read beside the KJV, then every verse's length): the Greek numbering (9 = KJV 9-10, 113 = 114-115, 114-115 = 116, 146-147 = 147); a title numbered as verse 1 goes to the KJV's verse 0, one inside verse 1 stays there; where it divides a verse elsewhere, each verse goes to the KJV verse it begins in (2:13 in 2:12, 16:11 in 16:10 …); 14:3's addition from Romans 3 and 145:13's nun verse left in their verses
 Jer	=	checked against the KJV 2026-12-05 (verse counts, then every verse's length, three verses a chapter read): numbered as the KJV except chapter 37, where the Vulgate's 37:4 holds KJV 37:4-5
+Lam	=	checked against the KJV 2026-12-07 (verse counts, then every verse's length): numbered as the KJV (22, 22, 66, 22, 22); the Vulgate's 1:1 opens with the preamble *Et factum est, postquam in captivitatem redactus est Israël …* (Castellio's verse 0), then the Hebrew letters as names (*Aleph*, *Beth* …)
 Gen.49.32	Gen.49.33	Vulgate 49:31 holds KJV 49:31-32
 Gen.50.23-25	Gen.50.24	Vulgate 50:22 holds KJV 50:22-23
 Exod.39	-	the Vulgate divides Exodus 39 differently (shorter account); not aligned verse by verse
