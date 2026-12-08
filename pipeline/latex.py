@@ -250,6 +250,7 @@ TITLES = {"cd": "Argumentum", "d": "Titulus"}   # chapter summary (verse 0), psa
 def unicode_to_latex(text):
     """Plain text → LaTeX: ’” → '{}'' as in the original, then the quotation marks and soft hyphens."""
     text = re.sub(r"(?<=[“”‘’])(?=[“”‘’])", "{}", text)
+    text = re.sub(r"(?<!\\)&", r"\\&", text)           # a bare & (Jer 10:11's Italian) is not a table cell
     for char, latex in FROM_UNICODE:
         text = text.replace(char, latex)
     # Brackets (decision 52): "[" in braces, or after a line's \\ it would be read as \\[<length>] (Matt 6:13);

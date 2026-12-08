@@ -437,7 +437,7 @@ def reading_text(book):
             if block.kind == "b":                       # a stanza break
                 lines.append("")
             else:
-                poetry = block.kind.startswith("q")
+                poetry = block.kind.startswith("q") and block.kind != "qa"
                 if lines and lines[-1] and previous not in ("sp", "qa") and not (poetry and previous.startswith("q")):
                     lines.append("")                    # a blank line between paragraphs, not between poetry lines
                 pieces = []

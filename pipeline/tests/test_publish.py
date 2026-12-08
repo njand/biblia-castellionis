@@ -144,6 +144,9 @@ class Model(unittest.TestCase):
         self.assertEqual(rows["Song.1.1"], "Ā. Bē. Cē.")
         self.assertEqual([r[1] for r in gold.rows(usfm, "Song")], ["Ā. Bē. Cē.", "Dē."])
         self.assertIn("Solomō\n    Cē.", publish.reading_text(book))
+        acrostic = publish.parse("\\id LAM\n\\c 1\n\\qa א\n\\q1 \\v 1 Ā.\n\\q2 Bē.\n\\qa ב\n\\q1 \\v 2 Cē.\n", books.BY_OSIS["Lam"])
+        self.assertEqual([r[1] for r in gold.rows("\\id LAM\n\\c 1\n\\qa א\n\\q1 \\v 1 Ā.\n\\qa ב\n\\q1 \\v 2 Cē.\n", "Lam")], ["Ā.", "Cē."])
+        self.assertIn("א\n    Ā.\n        Bē.", publish.reading_text(acrostic).replace("\n\n", "\n"))
         self.assertIn('<p class="sp">Solomō</p>', site.chapter_html(book.chapters[0], str, "c"))
         tex = latex.to_latex(usfm)
         # the chapter's head, above the drop cap, which goes in the poem's first line
