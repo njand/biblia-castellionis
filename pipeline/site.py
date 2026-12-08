@@ -784,7 +784,7 @@ def page(title, body, root, bar="", tools="", main_class="", description="", dat
             f'<label class="sr" for="jump-book">Book</label><select id="jump-book"><option value="">Liber</option></select>'
             f'<label class="sr" for="jump-chapter">Chapter</label><select id="jump-chapter"></select>'
             f'<label class="sr" for="search-q">Search</label>'
-            f'<input type="search" id="search-q" name="q" placeholder="Quærere…" title="Words, or a reference: Mt 5,3"/>'
+            f'<input type="search" id="search-q" name="q" placeholder="Quærere…" title="Words, or a reference: Mt 5:3"/>'
             f'</form>')
     return f"""<!DOCTYPE html>
 <html lang="la">
@@ -908,10 +908,9 @@ def search_index(selected):
 SEARCH = """<h1>Quærere<small>Search the Latin</small></h1>
 <div class="search" lang="en">
 <form action="search.html" role="search"><label class="sr" for="q">Search</label>
-<input type="search" id="q" name="q" placeholder="Words, &quot;a phrase&quot;, or a reference (Mt 5,3)" autofocus/>
+<input type="search" id="q" name="q" placeholder="Words, &quot;a phrase&quot;, or a reference (Mt 5:3)" autofocus/>
 <button type="submit">Search</button></form>
-<p class="count">Every word must appear in the verse; macrons, æ/ae, œ/oe, j/i and v/u do not matter. Put a phrase in
-quotation marks. A reference (<i>Gn 1,3</i>, <i>Mt 5,3-12</i>, <i>2Cor 2</i>, <i>Lūcās 2</i>; English names too) opens the passage.</p>
+<p class="count">Macrons, æ/ae and j/i do not matter. References such as <i>Gn 1:3</i> or <i>Mt 5:3-12</i> open the passage.</p>
 <div id="results"></div>
 </div>"""
 
