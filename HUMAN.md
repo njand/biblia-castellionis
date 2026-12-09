@@ -20,7 +20,12 @@
   *“Vāticināre,” inquit mihi, “ad hæc ossa…”*; 48 to commas; 4 asides kept). 135 Apply lines written to 26 books;
   gold rebuilt; tests pass. Left: Micah 4:6 *(inquit Jōva,)* and Nahum 2:13 *(inquit armipotēns
   Jōva,)*, in books settled after the sweep: two more for the same treatment (commas). Still to plan: the
-  punctuation and capitals, Lamentations' acrostic letters. Not committed.
+  punctuation and capitals. Not committed.
+- **Lamentations' acrostic letters** (2026-12-09, your "still looks bad"): no longer a line of their own, which put the
+  chapter's first line below the drop cap. Each Hebrew letter now stands at the right edge beside its stanza's first
+  line: a right float on the site and in the EPUB (`site.py`, `epub.py`), `\vadjust pre` at the column's edge in
+  the PDF (`latex.py`, `pdf.py` \Littera). Checked in the PDF (chapters 1-2) and the site (desktop, phone).
+  Not committed.
 - **Isaiah 1–66 settled for now, with seven notes** (2026-12-04, your "After the quota resets, do all of the remaining work on Isaiah, apply your recommendations … Then commit and push", to `data/review/isa1-66-edition.md`): `text/ISA.usfm`, titled `\mt2 Vātēs` / `\mt1 Ēsāiās`; verse and prose on the BSB's lines. Notes at **7:14** (*puella*, with Castellio's own reason for Matthew's *virgō*), **10:17** *Augustus*, **12:2** and **26:4** *Ja*, **21:8** the lion, **56:8** the beasts gathered, **66:4** *īnfantēs*; 65:11 and 40:3 left out. Applied as recommended: 1573's words at 3:12 *infāmēs*, 19:4, 47:9, 49:23; 58:4 *cædendum*; the prophet *Ēsāiās* (the draft had *Esajas*) and *Ēsaraddōn*, *Charram*, *Nisrōchī*, *Phaca*, *Razīn*, *Azōtum*, *Tartān* as 2 Kings; 25 spelling rules; the printed text's four long-ſ words. The six slips in settled books (`edition-fixes.md` items 463–468: 2 Kgs 19:28, 19:33 *eādem*; Job 29:3, 33:30, 37:3 *conlūstr-*; 1 Kgs 4:22 *vīctus*) applied on your "Yes, apply them" (2026-12-07). **Waiting on you**: the footnote findings for the transcription (point 10). Worth your look: 3:12 *infāmēs* against 1738's *infantes* (the Hebrew's "children"), and 56:8's note, the closest call. Gold rebuilt; ledger settled; the draft and its preview removed; tests and build checked.
 - **Isaiah's printed text approved for now** (2026-12-04, your "Yes, as recommended", to
   `data/review/isa1-66-transcription.md`): `text/orig/ISA.usfm`, titled `\mt2 VATES.` / `\mt1 ESAIAS.` as leaf 819
