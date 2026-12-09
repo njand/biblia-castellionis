@@ -70,7 +70,11 @@ ADDITIONS = r"""
 \newcommand{\Titulus}[1]{{\itshape #1\par}}
 \newcommand{\Pars}[1]{\par\bigskip{\centering\scshape #1\par}\nobreak\medskip\global\PostPartemtrue}
 \newcommand{\Loquens}[1]{\ifInCapite\else\par\smallskip\fi{\noindent\small\scshape #1\par}\ifInCapite\else\nobreak\fi}
-\newcommand{\Littera}[1]{\par\smallskip{\noindent\small #1\par}\nobreak}
+% An acrostic's letter (Lamentations 1-4), at the column's right edge beside the first line of its stanza: set
+% before that line by \vadjust pre, in a box of no height lowered to the line's baseline, so the line keeps its
+% place and length however it breaks (2026-12-09; on a line of its own it pushed the chapter's first line below
+% the numeral, and at the line's end it fell on the line's last part, or on a line by itself, in the columns).
+\newcommand{\Littera}[1]{\leavevmode\vadjust pre{\hbox to\hsize{\hfil\smash{\lower\ht\strutbox\hbox{\small #1}}}}}
 \newcommand{\Subscriptio}[1]{\par\medskip{\small\itshape\noindent #1\par}}
 """
 

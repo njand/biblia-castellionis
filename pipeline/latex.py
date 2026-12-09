@@ -349,6 +349,7 @@ def to_latex(usfm):
     out = [f"\\Liber[{long}]{{{short}}}\n"]
     body = [(m, c) for m, c in parsed if m not in HEADER]
     poem, start, stanza, verse = False, True, False, 0
+    letter = None         # an acrostic's letter (\qa), set beside the first line after it
     closed_at = None      # where the last \emph{…} closed, while only line breaks and verse numbers follow it
     caput_at, head = None, ""   # where the chapter's \Caput stands in out, and its head (a title, a speaker)
 
@@ -400,11 +401,9 @@ def to_latex(usfm):
                 out.append(f"\n\n\\Loquens{{{text}}}\n")
                 start = True                     # the poem or paragraph after it opens without a blank line
             continue
-        if marker == "qa":                       # an acrostic's Hebrew letter (Lamentations 1-4): its own line
-            close_poem()
-            out.append(f"\n\n\\Littera{{\\Hebraice{{{content}}}}}\n")
-            start = True                         # the poem or paragraph after it opens without a blank line
-            continue
+        if marker == "qa":                       # an acrostic's Hebrew letter (Lamentations 1-4): set at the right
+            letter = content                     # edge of the next line (2026-12-09: on a line of its own it pushed
+            continue                             # the chapter's first line below the numeral)
         if marker == "cls":                      # a letter's subscription, set apart after the last verse
             close_poem()
             text = re.sub(r"\\\+?[a-z]+\d*\*?\s?", "", content)
@@ -437,6 +436,9 @@ def to_latex(usfm):
         elif not stanza:
             out.append("\\\\\n")
         start = stanza = False
+        if letter:                               # at the line's start, so that it stands beside its first line
+            out.append(f"\\Littera{{\\Hebraice{{{letter}}}}}")
+            letter = None
         for position, (kind, value) in enumerate(content):
             if kind == "v":
                 verse += 1
