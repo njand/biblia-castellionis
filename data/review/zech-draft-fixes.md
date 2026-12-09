@@ -32,3 +32,8 @@ Also corrected in the read lines, not here: row 71 (1:17) was read *eiigat*; the
 7. **3:1** *O stendit* → *Ostendit*: 1738's drop capital *O* with *Stendit* beside it (row 136 *OStendit*), split into two words when the read line was
    built into verses (verse reader r1); the printed text has the same split, corrected by `zech-orig-fixes.md` item 2.
     **Apply:** `Zech.3.1` la: `\v 1 O stendit autem` → `\v 1 Ostendit autem`
+8. **6:10, 6:14** *Holdajanis*, *Idajanis*, *Idajas* → *Holdaianis*, *Idaianis*, *Idaias*: 1738 (and 1573, canvas 639) print *Holdaianis*, *Idaianis*, *Idaias*;
+   the draft's i/j step made the *i* between vowels a *j*, but in these names it is a vowel, as the settled *Banaiās*, *Jadaiās*, *Ēsāiās* (proofreader p1).
+    **Apply:** `Zech.6.10` la: `Holdajanis` → `Holdaianis`
+    **Apply:** `Zech.6.10` la: `Idajanis` → `Idaianis`
+    **Apply:** `Zech.6.14` la: `Idajas` → `Idaias`
