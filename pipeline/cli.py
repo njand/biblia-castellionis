@@ -226,7 +226,8 @@ def lines_command(args):
     doubts.write_text("leaf\tcolumn\tline\tocr\tvoted\tothers\n"
                       + "".join("\t".join(map(str, row)) + "\n" for row in found), encoding="utf-8", newline="\n")
     rows = text.count("\n") - 1
-    found_chapters = sorted({int(r.split()[-1]) for r in text.splitlines() if r.split("\t")[-1].startswith("\\c ")})
+    found_chapters = sorted({int(r.split()[-1]) for r in text.splitlines()
+                             if r.split("\t")[-1].startswith("\\c ") and r.split()[-1].isdigit()})
     print(f"{rows} lines, chapters {found_chapters}")
     if how:
         print("words from: " + ", ".join(f"{k} {n}" for k, n in how.most_common()))

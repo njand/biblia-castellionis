@@ -273,3 +273,23 @@ Dan.3.24-90	-	the Greek insertion (the Prayer of Azariah and the Song of the Thr
 Dan.3.91-97	Dan.3.24	Vulgate 3:91 (Tunc Nabuchodonosor rex obstupuit) is KJV 3:24
 Dan.3.98-100	Dan.4.1	Vulgate 3:98-100 are KJV 4:1-3
 Dan.4.1-34	Dan.4.4	Vulgate 4:1 (Ego Nabuchodonosor quietus eram) is KJV 4:4, so its 4:1-34 are KJV 4:4-37
+Hos	=	checked against the KJV 2026-12-09 (verse counts, then the differing chapters read beside it, then every verse's length): numbered as the KJV except 2:24, the second half of KJV 2:23 (et dicam Non populo meo: Populus meus es tu), which joins 2:23, and chapters 13-14, where its 14:1 (Pereat Samaria) is KJV 13:16 and its 14:2-10 are KJV 14:1-9, as the Hebrew
+Hos.2.24	Hos.2.23	the Vulgate divides KJV 2:23 in two: its 2:24 (et dicam Non populo meo) joins 2:23
+Hos.14.1	Hos.13.16	the Vulgate's 14:1 (Pereat Samaria) is KJV 13:16, as the Hebrew
+Hos.14.2-10	Hos.14.1	the Vulgate's 14:2-10 are KJV 14:1-9, as the Hebrew
+Joel	=	checked against the KJV 2026-12-09 (verse counts, then chapter 2 and 3's seams read beside it): numbered as the KJV (20, 32, 21 verses), not as the Hebrew
+Amos	=	checked against the KJV 2026-12-09 (verse counts, then chapter 6 read beside it): numbered as the KJV except chapter 6, where the Vulgate divides KJV 6:10 in two (its 6:11 Et respondebit: Finis est) and its 6:12-15 are KJV 6:11-14
+Amos.6.11	Amos.6.10	the Vulgate divides KJV 6:10 in two: its 6:11 (Et respondebit: Finis est) joins 6:10
+Amos.6.12-15	Amos.6.11	the Vulgate's 6:12-15 are KJV 6:11-14
+Obad	=	checked against the KJV 2026-12-09 (verse counts): numbered as the KJV
+Jonah	=	checked against the KJV 2026-12-09 (verse counts, then the seam read beside it): as the Hebrew, its 2:1 (Et praeparavit Dominus piscem grandem) is KJV 1:17 and its 2:2-11 are KJV 2:1-10
+Jonah.2.1	Jonah.1.17	the Vulgate's 2:1 (Et praeparavit Dominus piscem grandem) is KJV 1:17, as the Hebrew
+Jonah.2.2-11	Jonah.2.1	the Vulgate's 2:2-11 are KJV 2:1-10, as the Hebrew
+Mic	=	checked against the KJV 2026-12-09 (verse counts, then chapter 5 read beside it): numbered as the KJV except chapter 5, where the Vulgate's 5:11 holds KJV 5:11-12 (et auferam maleficia de manu tua) and its 5:12-14 are KJV 5:13-15
+Mic.5.12-14	Mic.5.13	the Vulgate's 5:11 holds KJV 5:11-12; its 5:12-14 are KJV 5:13-15
+Nah	=	checked against the KJV 2026-12-09 (verse counts): numbered as the KJV
+Hab	=	checked against the KJV 2026-12-09 (verse counts): numbered as the KJV
+Zeph	=	checked against the KJV 2026-12-09 (verse counts): numbered as the KJV
+Hag	=	checked against the KJV 2026-12-09 (verse counts, then the seam read beside it): as the Hebrew, its 2:1 (In die vigesima et quarta mensis, in sexto mense) is KJV 1:15 and its 2:2-24 are KJV 2:1-23
+Hag.2.1	Hag.1.15	the Vulgate's 2:1 (In die vigesima et quarta mensis) is KJV 1:15, as the Hebrew
+Hag.2.2-24	Hag.2.1	the Vulgate's 2:2-24 are KJV 2:1-23, as the Hebrew
