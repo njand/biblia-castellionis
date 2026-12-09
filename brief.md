@@ -82,6 +82,10 @@ them are dated in `HUMAN.md` § Decided.
   *adusque*, *hūcusque*, *quousque* (joined, no macron); *eō usque* written apart.
 - **Names** (decision 52): Gaffiot's marks first; then the Greek's long letters (η, ω, ει); then another dictionary
   that marks the word (Wiktionary's bare vowel counts as short); then the Hebrew vowel, as *Abrāhām*, *Dāvīd*.
+- **Names in *-ias*** from Hebrew *-yāh*/*-yāhû* with a consonant before the *i*: the *i* is long, *-īās*, *-īæ*,
+  *-īam*, *-īā* (*Ezechīās*, *Jēremīās*, *Abdīās*, *Sophonīās*, *Tōbīās*), above decision 52's order, so the stress
+  falls where the Greek, the church and the Romance languages put it (Nathan, 2026-12-09,
+  `data/review/ias-names.md`). Not the *-aiās*/*-eiās* names (*Ēsāiās*, *Banaiās*, *Semeiās*), which stay short.
 - Homographs (*venit/vēnit*, *-a/-ā*, *hic/hīc*) are decided per verse from the syntax, with the Greek/Hebrew tense
   or case as evidence.
 
