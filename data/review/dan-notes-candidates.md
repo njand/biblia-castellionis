@@ -1,0 +1,371 @@
+# Dan: candidates for light notes
+
+Built by `python -m pipeline notes Dan` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `dan-notes.md`.
+
+Latin: 460 verses (settled and draft); already noted: 0. BSB notes naming a version: 3 verses (against MT 0, with MT 1, other 2); WEB notes besides: 0. Numerals differing from the Hebrew: 42. Latin far shorter than the Hebrew: 1. Castellio's G. … H. marks: 5.
+
+## Castellio's marks (5 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **3:23** 1738: delapG,    G.  L.  ambulabant  in  me- 24 / dia flamma,  Deum laudantes ,  Do- | 1750: delapfi, G.L. ambulabant inme- 24. / diaflamma, Deum laudantes , Do-
+   - Latin: At illi tres homines, Sidracus, Misacus et Abdenago vincti in ardentem ignis fornacem delapsi, G. L. ambulabant in media flamma, Deum laudantes, Dominumque celebrantes. Ac stans Azarias ita precatus est, et in medio igne sic verba fecit: praedicandus es, Domine Deus majorum nostrorum, et laudabile gloriosumque nomen habes in perpetuum. Nam quidquid nobis fecisti, juste fecisti: utque omnia tua facta vera sunt, et recti mores, et verae sententiae, sic in omnibus, quae in nos, inque sanctam majorum nostrorum civitatem Hierosolymam importasti, vero jure usus es, vereque et jure haec omnia propter peccata nostra invexisti. Peccavimus enim, et a te nefarie defecimus, et erravimus in omnibus, neque tua praecepta audivimus, neque conservavimus, neque fecimus, ut nobis praeceperas, quo bene nobis esset. Itaque quaecumque nobis importasti, quaecumque nobis fecisti, vero jure fecisti. Tradidisti autem nos in manus nefariorum hostium, inimicissimorum perfugarum, et regis injusti, omniumque, qui usquam sunt in terris, deterrimi. Nunc nobis hiscere non licet, tuisque servis, et cultoribus probro sumus et ignominiae. Noli sane prorsum prodere nos tui nominis gratia: ne viola pactum tuum, neve misericordiam tuam a nobis aufer, Abrahami gratia dilecti tui, et Isaaci cultoris tui, sanctique tui Israelis: quibus pollicitus es, te stirpem eorum ad caelestium siderum, arenaeque litoris marini numerum amplificaturum. Etenim, o Domine, nos sumus infra omnes gentes, et hodie toto orbe abjectissimi propter peccata nostra: nec est nobis hac tempestate princeps, aut vates, aut gubernator: non res divina, non sacrificium, non libatio, non suffitio, non tibi fruges libandi locus et misericordiam obtinendi. Verum patere, ut animo fracto, abjectaque mente litemus, pro arietum taurorumque victimis: ac pro multis opimorum agnorum millibus habeatur apud te hodiernum nostrum sacrificium, et officium erga te, cui confidentes non frustrantur. Igitur te toto animo sequentes reveremur, tuumque conspectum requirimus. Ne nos frustrare, sed utere erga nos tua clementia et misericordia singulari, et nos, (ut es mirificus,) libera, atque eam tuo nomini gloriam concilia, Domine: ut confutentur omnes, qui tuos malis adficiunt: omnique vi et potentia frustrentur, et eorum frangatur potestas: ut intelligatur, Dominum esse te Deum solum, totoque orbe gloriosum. Non desinebant autem regis ministri, qui eos injecerant, caminum naphtha, pice, stuppa, sarmentisque succendere, ita ut flamma, in novem et quadraginta cubitos supra caminum diffusa ac evagata, cremaverit, quos Chaldaeorum nacta est circum caminum. Angelus autem Domini descenderat una cum Azaria et fociis in caminum, et disjecta ex camino flamma ignis mediam caminum roseo et leniter spirante vento refrigeraverat, ita ut eos ignis nec attingeret, nec laederet, aut offenderet. Tunc illi tres Deum uno ore celebrare, praedicare, collaudare coeperunt in camino his verbis: praedicandus es Domine Deus majorum nostrorum, et laude extollendus immortali. Praedicandum est gloriosum tuum sanctumque nomen, et laude extollendum immortali. Praedicandus es in sacrae tuae gloriae fano, et summa immortalique commendatione dignus, et gloria. Praedicandus es, qui cherubis insidens, profunda cernis, et summa aeternaque commendatione efferendus. Praedicandus es in glorioso regni tui solio, summaque et aeterna commendatione dignus et gloria. Praedicandus es in aethere caelesti, et summa aeternaque commendatione dignus et gloria. Praedicate omnia opera Domini Dominum, et aeterna commendatione extollite. Praedicate caeli Domini Dominum, et aeterna commendatione extollite. Praedicate angeli Domini Domi num, et aeterna commendatione extollite. Praedicate omnes aquae caelestes Dominum, et aeterna commendatione extollite. Praedicate omnes Domini potestates Dominum, et aeterna commendatione extollite. Praedicate sol et luna Dominum, et aeterna commendatione extollite. Praedicate caelestia sidera Dominum, et aeterna commendatione extollite. Praedicate omnis imber et ros Dominum, et aeterna commendatione extollite. Praedicate omnes spiritus Dominum, et aeterna commendatione extollite. Praedicate ignis et ardor Dominum, et aeterna commendatione extollite. Praedicate rores et pruinae Dominum, et aeterna commendatione extollite. Praedicate noctes diesque Dominum, et aeterna commendatione extollite. Praedicate lumen tenebraeque Dominum, et aeterna commendatione extollite. Praedicate gelu frigusque Dominum, et aeterna commendatione extollite. Praedicate glacies nivesque Dominum, et aeterna commendatione extollite. Praedicate fulgura nubesque Dominum, et aeterna commendatione extollite. Praedicet terra Dominum, et aeterna commendatione extollat. Praedicate montes et colles Dominum, et aeterna commendatione extollite. Praedicate omnia ex terra nascentia Dominum, et aeterna commendatione extollite. Praedicate fontes Dominum, et aeterna commendatione extollite Praedicate mare fluviique Dominum, et aeterna commendatione extollite. Praedicate cete omniaque in aquis moventia Dominum, et aeterna commendatione extollite. Praedicate omnes volucres aeriae Dominum, et aeterna commendatione extollite. Praedicate omnes bestiae pecoraque Dominum, et aeterna commendatione extollite. Praedicate hominum genus Dominum, et aeterna commendatione extollite. Praedicent Israelitae Dominum, et aeterna commendatione extollant. Praedicate Domini sacerdotes Dominum, et aeterna commendatione extollite. Praedicate Domini cultores Dominum, et aeterna commendatione extollite. Praedicate justorum mentes animique Dominum, et aeterna commendatione extollite. Praedicate sancti animo humiles Dominum, et aeterna commendatione extollite. Praedicate Anania, Azaria, Misael, Dominum, et aeterna commendatione extollite. Quoniam eripit nos ex orco, et a mortis injuria tuetur, exque media camino, ardente flamma, medioque igne liberat. Gratias agite Domino, qui bonus, qui aeterna est clementia. Praedicate omnes Domini cultores deorum Deum, eumque commendantes, ei gratias agite, cujus clementia duret in omnia saecula.
+   - 1738: At illi tres homines, Sidracus, Misacus et Abdenago vincti in ardentem ignis fornacem delapsi,
+   - WLC: וְגֻבְרַיָּ֤א אִלֵּךְ֙ תְּלָ֣תֵּה֔וֹן שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ נְפַ֛לוּ לְגֽוֹא־אַתּוּן־נוּרָ֥א יָֽקִדְתָּ֖א מְכַפְּתִֽין׃ פ
+   - Vulgate: Viri autem hi tres, id est, Sidrach, Misach, et Abdenago, ceciderunt in medio camino ignis ardentis, colligati.
+   - BSB: And these three men, Shadrach, Meshach, and Abednego, firmly bound, fell into the blazing fiery furnace.
+   - KJV: And these three men, Shadrach, Meshach, and Abed-nego, fell down bound into the midst of the burning fiery furnace.
+- **3:90** 1738: G.  HaUeluia.  H. / 1  ^""^Elebrate  Iouam,  qui  bonus,
+   - 1738: Gratias agite Domino, qui bonus, qui æterna est clementia.
+- **3:98** 1738: G.    et   omnibus   Iudaeis,     quot- / quot  erant  in  eiui  regno,  praefidere | 1750: niae auxit ; G. et omnibus Iudaeis, / quotquot erantineiusregno, prae-
+   - 1738: Deinde rex Sidracum, Misacum, et Abdenagonem in regione Babyloniæ auxit, G. et omnibus Iudæis, quotquot erant in eius regno, præsidere iussit.
+- **7:9** 1750: mani, et os grandiloquum. G. At- 7 / que id cornu bellum contra fanctos
+   - Latin: G. Atque id cornu bellum contra sanctos gerebat. H. Interea, spectante me, positis sellis, sedit LONGAEVUS, veste nivis in morem candida, capillo capitis nitidae lanae simili: cujus solium erant igneae flammae, rotae autem flagrans ignis.
+   - 1738: G. Atque id cornu bellum contra sanctos gerebat. H. Interea, spectante me, positis sellis, sedit LONGAEVVS, veste niuis in morem candida, capillo capitis nitidæ lanæ simili: cuius solium erant igneæ flammæ, rotæ autem flagrans ignis.
+   - WLC: חָזֵ֣ה הֲוֵ֗ית עַ֣ד דִּ֤י כָרְסָוָן֙ רְמִ֔יו וְעַתִּ֥יק יוֹמִ֖ין יְתִ֑ב לְבוּשֵׁ֣הּ ׀ כִּתְלַ֣ג חִוָּ֗ר וּשְׂעַ֤ר רֵאשֵׁהּ֙ כַּעֲמַ֣ר נְקֵ֔א כָּרְסְיֵהּ֙ שְׁבִיבִ֣ין דִּי־נ֔וּר גַּלְגִּלּ֖וֹהִי נ֥וּר דָּלִֽק׃
+   - Vulgate: Aspiciebam donec throni positi sunt, et antiquus dierum sedit. Vestimentum ejus candidum quasi nix, et capilli capitis ejus quasi lana munda: thronus ejus flammæ ignis: rotæ ejus ignis accensus.
+   - BSB: As I continued to watch, thrones were set in place, and the Ancient of Days took His seat. His clothing was white as snow, and the hair of His head was like pure wool. His throne was flaming with fire, and its wheels were all ablaze.
+   - KJV: ¶ I beheld till the thrones were cast down, and the Ancient of days did sit, whose garment was white as snow, and the hair of his head like the pure wool: his throne was like the fiery flame, and his wheels as burning fire.
+- **13:1** 1738: G.L. / rIr  qiudani  Babylonis  incola
+   - Latin: Vir quidam Babylonis incola fuit nomine Joacimus.
+   - 1738: Vir quidam Babylonis incola fuit nomine Ioacimus.
+   - Vulgate: Et erat vir habitans in Babylone, et nomen ejus Joakim:
+
+## Versions: the BSB with MT (1 verses)
+
+- **10:16** BSB: Most MT manuscripts; literally with the likeness of sons of man; DSS, LXX, and one MT manuscript with the likeness of the hand of a man
+   - Latin: et ecce hominum similis imago mea labra tetigit, atque ego, aperto ore, eum, qui contra me stabat, his verbis adlocutus sum: Domine, vel adspectu adeo mihi collabefacti sunt nervi, ut nihil virium retineam,
+   - 1738: et ecce hominum similis imago mea labra tetigit, atque ego, aperto ore, eum, qui contra me stabat, his verbis adlocutus sum: Domine, vel adspectu adeo mihi collabefacti sunt nerui, vt nihil virium retineam,
+   - WLC: וְהִנֵּ֗ה כִּדְמוּת֙ בְּנֵ֣י אָדָ֔ם נֹגֵ֖עַ עַל־שְׂפָתָ֑י וָאֶפְתַּח־פִּ֗י וָאֲדַבְּרָה֙ וָאֹֽמְרָה֙ אֶל־הָעֹמֵ֣ד לְנֶגְדִּ֔י אֲדֹנִ֗י בַּמַּרְאָה֙ נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ׃
+   - Vulgate: Et ecce quasi similitudo filii hominis tetigit labia mea: et aperiens os meum locutus sum, et dixi ad eum, qui stabat contra me: Domine mi, in visione tua dissolutæ sunt compages meæ, et nihil in me remansit virium.
+   - BSB: And suddenly one with the likeness of a man touched my lips, and I opened my mouth and said to the one standing before me, “My lord, because of the vision, I am overcome with anguish, and I have no strength.
+   - KJV: And, behold, one like the similitude of the sons of men touched my lips: then I opened my mouth, and spake, and said unto him that stood before me, O my lord, by the vision my sorrows are turned upon me, and I have retained no strength.
+
+## Versions: the BSB other (2 verses)
+
+- **2:34** BSB: LXX cut out from a mountain
+   - Latin: Interea, te spectante, abscissus nullis manibus lapis, simulacri ferreos cretaceosque pedes percussit, atque contrivit,
+   - 1738: Interea, te spectante, abscissus nullis manibus lapis, simulacri ferreos cretaceosque pedes percussit, atque contriuit,
+   - WLC: חָזֵ֣ה הֲוַ֗יְתָ עַ֠ד דִּ֣י הִתְגְּזֶ֤רֶת אֶ֙בֶן֙ דִּי־לָ֣א בִידַ֔יִן וּמְחָ֤ת לְצַלְמָא֙ עַל־רַגְל֔וֹהִי דִּ֥י פַרְזְלָ֖א וְחַסְפָּ֑א וְהַדֵּ֖קֶת הִמּֽוֹן׃
+   - Vulgate: Videbas ita, donec abscissus est lapis de monte sine manibus: et percussit statuam in pedibus ejus ferreis et fictilibus, et comminuit eos.
+   - BSB: As you watched, a stone was cut out, but not by human hands. It struck the statue on its feet of iron and clay, and crushed them.
+   - KJV: Thou sawest till that a stone was cut out without hands, which smote the image upon his feet that were of iron and clay, and brake them to pieces.
+- **11:6** BSB: Or child; see Vulgate and Syriac.
+   - Latin: Deinde, praeteritis aliquot annis, societatem coibunt, venietque australis regis filia ad septemtrionalem regem ad aequum faciendum, sed robur illud vires non retinebit, nec stabit ipse, aut ejus proles, sed dedetur ipsa, ejusque ductores, et parens, et adjutor, certis temporibus.
+   - 1738: sed robur illud vires non retinebit, nec stabit ipse, aut eius proles, sed dedetur ipsa, eiusque ductores, et parens, et adiutor, certis temporibus.
+   - WLC: וּלְקֵ֤ץ שָׁנִים֙ יִתְחַבָּ֔רוּ וּבַ֣ת מֶֽלֶךְ־הַנֶּ֗גֶב תָּבוֹא֙ אֶל־מֶ֣לֶךְ הַצָּפ֔וֹן לַעֲשׂ֖וֹת מֵישָׁרִ֑ים וְלֹֽא־תַעְצֹ֞ר כּ֣וֹחַ הַזְּר֗וֹעַ וְלֹ֤א יַעֲמֹד֙ וּזְרֹע֔וֹ וְתִנָּתֵ֨ן הִ֤יא וּמְבִיאֶ֙יהָ֙ וְהַיֹּ֣לְדָ֔הּ וּמַחֲזִקָ֖הּ בָּעִתִּֽים׃
+   - Vulgate: Et post finem annorum fœderabuntur: filiaque regis austri veniet ad regem aquilonis facere amicitiam, et non obtinebit fortitudinem brachii, nec stabit semen ejus: et tradetur ipsa, et qui adduxerunt eam adolescentes ejus, et qui confortabant eam in temporibus.
+   - BSB: After some years they will form an alliance, and the daughter of the king of the South will go to the king of the North to seal the agreement. But his daughter will not retain her position of power, nor will his strength endure. At that time she will be given up, along with her royal escort and her father and the one who supported her.
+   - KJV: And in the end of years they shall join themselves together; for the king’s daughter of the south shall come to the king of the north to make an agreement: but she shall not retain the power of the arm; neither shall he stand, nor his arm: but she shall be given up, and they that brought her, and he that begat her, and he that strengthened her in these times.
+
+## Numbers (42 verses)
+
+Values of the numerals (one and first left out); a word may stand for a number on one side only (*bīnī*, a week, a tithe), so most are nothing.
+
+- **1:17** Hebrew 4; Latin none
+   - Latin: Hos quatuor juvenes Deus cognitione et prudentia omnium litterarum ac doctrinarum donavit, et Danielem omnium visorum et somniorum peritum reddidit.
+   - 1738: Hos quatuor iuuenes Deus cognitione et prudentia omnium litterarum ac doctrinarum donauit, et Danielem omnium visorum et somniorum peritum reddidit.
+   - WLC: וְהַיְלָדִ֤ים הָאֵ֙לֶּה֙ אַרְבַּעְתָּ֔ם נָתַ֨ן לָהֶ֧ם הָֽאֱלֹהִ֛ים מַדָּ֥ע וְהַשְׂכֵּ֖ל בְּכָל־סֵ֣פֶר וְחָכְמָ֑ה וְדָנִיֵּ֣אל הֵבִ֔ין בְּכָל־חָז֖וֹן וַחֲלֹמֽוֹת׃
+   - Vulgate: Pueris autem his dedit Deus scientiam et disciplinam, in omni libro et sapientia: Danieli autem intelligentiam omnium visionum et somniorum.
+   - BSB: To these four young men God gave knowledge and understanding in every kind of literature and wisdom. And Daniel had insight into all kinds of visions and dreams.
+   - KJV: ¶ As for these four children, God gave them knowledge and skill in all learning and wisdom: and Daniel had understanding in all visions and dreams.
+- **1:20** Hebrew 10; Latin none
+   - Latin: Ac quacumque eos de re, quae doctrinae esset et ingenii, rex interrogavit, comperit omnibus et conjectoribus et divinis, qui in universo ejus regno erant, decuplo praestantiores.
+   - 1738: Ac quacumque eos de re, quæ doctrinæ esset et ingenii, rex interrogauit, comperit omnibus et coniectoribus et diuinis, qui in vniuerso eius regno erant, decuplo præstantiores.
+   - WLC: וְכֹ֗ל דְּבַר֙ חָכְמַ֣ת בִּינָ֔ה אֲשֶׁר־בִּקֵּ֥שׁ מֵהֶ֖ם הַמֶּ֑לֶךְ וַֽיִּמְצָאֵ֞ם עֶ֣שֶׂר יָד֗וֹת עַ֤ל כָּל־הַֽחַרְטֻמִּים֙ הָֽאַשָּׁפִ֔ים אֲשֶׁ֖ר בְּכָל־מַלְכוּתֽוֹ׃
+   - Vulgate: Et omne verbum sapientiæ et intellectus, quod sciscitatus est ab eis rex, invenit in eis decuplum super cunctos ariolos et magos qui erant in universo regno ejus.
+   - BSB: In every matter of wisdom and understanding about which the king consulted them, he found them ten times better than all the magicians and enchanters in his entire kingdom.
+   - KJV: And in all matters of wisdom and understanding, that the king enquired of them, he found them ten times better than all the magicians and astrologers that were in all his realm.
+- **2:1** Hebrew 2; Latin none
+   - Latin: Anno autem regni sui secundo somniavit rex Nabuchodonosor somnia, quibus quum anxium animum haberet, ei somnus excussus est.
+   - 1738: Anno autem regni sui secundo somniauit rex Nabuchodonosor somnia, quibus quum anxium animum haberet, ei somnus excussus est.
+   - WLC: וּבִשְׁנַ֣ת שְׁתַּ֗יִם לְמַלְכוּת֙ נְבֻֽכַדְנֶצַּ֔ר חָלַ֥ם נְבֻֽכַדְנֶצַּ֖ר חֲלֹמ֑וֹת וַתִּתְפָּ֣עֶם רוּח֔וֹ וּשְׁנָת֖וֹ נִהְיְתָ֥ה עָלָֽיו׃
+   - Vulgate: In anno secundo regni Nabuchodonosor, vidit Nabuchodonosor somnium, et conterritus est spiritus ejus, et somnium ejus fugit ab eo.
+   - BSB: In the second year of his reign, Nebuchadnezzar had dreams that troubled his spirit, and sleep escaped him.
+   - KJV: And in the second year of the reign of Nebuchadnezzar Nebuchadnezzar dreamed dreams, wherewith his spirit was troubled, and his sleep brake from him.
+- **2:39** Hebrew none; Latin 3
+   - Latin: Post te surget aliud regnum tuo deterius, et porro tertium regnum aereum, quod toto orbe dominabitur.
+   - 1738: Post te surget aliud regnum tuo deterius, et porro tertium regnum æreum, quod toto orbe dominabitur.
+   - WLC: וּבָתְרָ֗ךְ תְּק֛וּם מַלְכ֥וּ אָחֳרִ֖י אֲרַ֣עא מִנָּ֑ךְ וּמַלְכ֨וּ תליתיא אָחֳרִי֙ דִּ֣י נְחָשָׁ֔א דִּ֥י תִשְׁלַ֖ט בְּכָל־אַרְעָֽא׃
+   - Vulgate: Et post te consurget regnum aliud minus te argenteum: et regnum tertium aliud æreum, quod imperabit universæ terræ.
+   - BSB: But after you, there will arise another kingdom, inferior to yours. Next, a third kingdom, one of bronze, will rule the whole earth.
+   - KJV: And after thee shall arise another kingdom inferior to thee, and another third kingdom of brass, which shall bear rule over all the earth.
+- **2:40** Hebrew none; Latin 4
+   - Latin: Quartum autem regnum erit durum, ut ferrum. Ut enim ferrum omnia conterit atque domat, sic illud tamquam violentum ferrum omnia illa comminuet ac violabit.
+   - 1738: Quartum autem regnum erit durum, vt ferrum. Vt enim ferrum omnia conterit atque domat, sic illud tamquam violentum ferrum omnia illa comminuet ac violabit.
+   - WLC: וּמַלְכוּ֙ רביעיה תֶּהֱוֵ֥א תַקִּיפָ֖ה כְּפַרְזְלָ֑א כָּל־קֳבֵ֗ל דִּ֤י פַרְזְלָא֙ מְהַדֵּ֤ק וְחָשֵׁל֙ כֹּ֔לָּא וּֽכְפַרְזְלָ֛א דִּֽי־מְרָעַ֥ע כָּל־אִלֵּ֖ין תַּדִּ֥ק וְתֵרֹֽעַ׃
+   - Vulgate: Et regnum quartum erit velut ferrum: quomodo ferrum comminuit, et domat omnia, sic comminuet, et conteret omnia hæc.
+   - BSB: Finally, there will be a fourth kingdom as strong as iron; for iron shatters and crushes all things, and like iron that crushes all things, it will shatter and crush all the others.
+   - KJV: And the fourth kingdom shall be strong as iron: forasmuch as iron breaketh in pieces and subdueth all things: and as iron that breaketh all these, shall it break in pieces and bruise.
+- **3:1** Hebrew none; Latin 6, 60
+   - Latin: Anno undevicesimo CHAL. fecit Nabuchodonosor rex aureum colossum altitudine cubitorum sexaginta, latitudine sex, eumque in campo Dura, in Babyloniae finibus erexit,
+   - 1738: Anno vndeuicesimo CHAL. fecit Nabuchodonosor rex aureum colossum altitudine cubitorum sexaginta, latitudine sex, eumque in campo Dura, in Babyloniæ finibus erexit,
+   - WLC: נְבוּכַדְנֶצַּ֣ר מַלְכָּ֗א עֲבַד֙ צְלֵ֣ם דִּֽי־דְהַ֔ב רוּמֵהּ֙ אַמִּ֣ין שִׁתִּ֔ין פְּתָיֵ֖הּ אַמִּ֣ין שִׁ֑ת אֲקִימֵהּ֙ בְּבִקְעַ֣ת דּוּרָ֔א בִּמְדִינַ֖ת בָּבֶֽל׃
+   - Vulgate: Nabuchodonosor rex fecit statuam auream, altitudine cubitorum sexaginta, latitudine cubitorum sex, et statuit eam in campo Dura, provinciæ Babylonis.
+   - BSB: King Nebuchadnezzar made a golden statue sixty cubits high and six cubits wide, and he set it up on the plain of Dura in the province of Babylon.
+   - KJV: Nebuchadnezzar the king made an image of gold, whose height was threescore cubits, and the breadth thereof six cubits: he set it up in the plain of Dura, in the province of Babylon.
+- **3:19** Hebrew none; Latin 7
+   - Latin: Tum Nabuchodonosor furore plenus, immutato in Sidracum, Misacum et Abdenagonem vultus colore, jubet fornacem septuplo magis incendi, quam prius erat accensa:
+   - 1738: Tum Nabuchodonosor furore plenus, immutato in Sidracum, Misacum et Abdenagonem vultus colore, iubet fornacem septuplo magis incendi, quam prius erat accensa:
+   - WLC: בֵּאדַ֨יִן נְבוּכַדְנֶצַּ֜ר הִתְמְלִ֣י חֱמָ֗א וּצְלֵ֤ם אַנְפּ֙וֹהִי֙ אשתנו עַל־שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ עָנֵ֤ה וְאָמַר֙ לְמֵזֵ֣א לְאַתּוּנָ֔א חַ֨ד־שִׁבְעָ֔ה עַ֛ל דִּ֥י חֲזֵ֖ה לְמֵזְיֵֽהּ׃
+   - Vulgate: Tunc Nabuchodonosor repletus est furore, et aspectus faciei illius immutatus est super Sidrach, Misach, et Abdenago: et præcepit ut succenderetur fornax septuplum quam succendi consueverat.
+   - BSB: At this, Nebuchadnezzar was filled with rage, and the expression on his face changed toward Shadrach, Meshach, and Abednego. He gave orders to heat the furnace seven times hotter than usual,
+   - KJV: ¶ Then was Nebuchadnezzar full of fury, and the form of his visage was changed against Shadrach, Meshach, and Abed-nego: therefore he spake, and commanded that they should heat the furnace one seven times more than it was wont to be heated.
+- **3:23** Hebrew none; Latin 3, 9, 40, 1000
+   - Latin: At illi tres homines, Sidracus, Misacus et Abdenago vincti in ardentem ignis fornacem delapsi, G. L. ambulabant in media flamma, Deum laudantes, Dominumque celebrantes. Ac stans Azarias ita precatus est, et in medio igne sic verba fecit: praedicandus es, Domine Deus majorum nostrorum, et laudabile gloriosumque nomen habes in perpetuum. Nam quidquid nobis fecisti, juste fecisti: utque omnia tua facta vera sunt, et recti mores, et verae sententiae, sic in omnibus, quae in nos, inque sanctam majorum nostrorum civitatem Hierosolymam importasti, vero jure usus es, vereque et jure haec omnia propter peccata nostra invexisti. Peccavimus enim, et a te nefarie defecimus, et erravimus in omnibus, neque tua praecepta audivimus, neque conservavimus, neque fecimus, ut nobis praeceperas, quo bene nobis esset. Itaque quaecumque nobis importasti, quaecumque nobis fecisti, vero jure fecisti. Tradidisti autem nos in manus nefariorum hostium, inimicissimorum perfugarum, et regis injusti, omniumque, qui usquam sunt in terris, deterrimi. Nunc nobis hiscere non licet, tuisque servis, et cultoribus probro sumus et ignominiae. Noli sane prorsum prodere nos tui nominis gratia: ne viola pactum tuum, neve misericordiam tuam a nobis aufer, Abrahami gratia dilecti tui, et Isaaci cultoris tui, sanctique tui Israelis: quibus pollicitus es, te stirpem eorum ad caelestium siderum, arenaeque litoris marini numerum amplificaturum. Etenim, o Domine, nos sumus infra omnes gentes, et hodie toto orbe abjectissimi propter peccata nostra: nec est nobis hac tempestate princeps, aut vates, aut gubernator: non res divina, non sacrificium, non libatio, non suffitio, non tibi fruges libandi locus et misericordiam obtinendi. Verum patere, ut animo fracto, abjectaque mente litemus, pro arietum taurorumque victimis: ac pro multis opimorum agnorum millibus habeatur apud te hodiernum nostrum sacrificium, et officium erga te, cui confidentes non frustrantur. Igitur te toto animo sequentes reveremur, tuumque conspectum requirimus. Ne nos frustrare, sed utere erga nos tua clementia et misericordia singulari, et nos, (ut es mirificus,) libera, atque eam tuo nomini gloriam concilia, Domine: ut confutentur omnes, qui tuos malis adficiunt: omnique vi et potentia frustrentur, et eorum frangatur potestas: ut intelligatur, Dominum esse te Deum solum, totoque orbe gloriosum. Non desinebant autem regis ministri, qui eos injecerant, caminum naphtha, pice, stuppa, sarmentisque succendere, ita ut flamma, in novem et quadraginta cubitos supra caminum diffusa ac evagata, cremaverit, quos Chaldaeorum nacta est circum caminum. Angelus autem Domini descenderat una cum Azaria et fociis in caminum, et disjecta ex camino flamma ignis mediam caminum roseo et leniter spirante vento refrigeraverat, ita ut eos ignis nec attingeret, nec laederet, aut offenderet. Tunc illi tres Deum uno ore celebrare, praedicare, collaudare coeperunt in camino his verbis: praedicandus es Domine Deus majorum nostrorum, et laude extollendus immortali. Praedicandum est gloriosum tuum sanctumque nomen, et laude extollendum immortali. Praedicandus es in sacrae tuae gloriae fano, et summa immortalique commendatione dignus, et gloria. Praedicandus es, qui cherubis insidens, profunda cernis, et summa aeternaque commendatione efferendus. Praedicandus es in glorioso regni tui solio, summaque et aeterna commendatione dignus et gloria. Praedicandus es in aethere caelesti, et summa aeternaque commendatione dignus et gloria. Praedicate omnia opera Domini Dominum, et aeterna commendatione extollite. Praedicate caeli Domini Dominum, et aeterna commendatione extollite. Praedicate angeli Domini Domi num, et aeterna commendatione extollite. Praedicate omnes aquae caelestes Dominum, et aeterna commendatione extollite. Praedicate omnes Domini potestates Dominum, et aeterna commendatione extollite. Praedicate sol et luna Dominum, et aeterna commendatione extollite. Praedicate caelestia sidera Dominum, et aeterna commendatione extollite. Praedicate omnis imber et ros Dominum, et aeterna commendatione extollite. Praedicate omnes spiritus Dominum, et aeterna commendatione extollite. Praedicate ignis et ardor Dominum, et aeterna commendatione extollite. Praedicate rores et pruinae Dominum, et aeterna commendatione extollite. Praedicate noctes diesque Dominum, et aeterna commendatione extollite. Praedicate lumen tenebraeque Dominum, et aeterna commendatione extollite. Praedicate gelu frigusque Dominum, et aeterna commendatione extollite. Praedicate glacies nivesque Dominum, et aeterna commendatione extollite. Praedicate fulgura nubesque Dominum, et aeterna commendatione extollite. Praedicet terra Dominum, et aeterna commendatione extollat. Praedicate montes et colles Dominum, et aeterna commendatione extollite. Praedicate omnia ex terra nascentia Dominum, et aeterna commendatione extollite. Praedicate fontes Dominum, et aeterna commendatione extollite Praedicate mare fluviique Dominum, et aeterna commendatione extollite. Praedicate cete omniaque in aquis moventia Dominum, et aeterna commendatione extollite. Praedicate omnes volucres aeriae Dominum, et aeterna commendatione extollite. Praedicate omnes bestiae pecoraque Dominum, et aeterna commendatione extollite. Praedicate hominum genus Dominum, et aeterna commendatione extollite. Praedicent Israelitae Dominum, et aeterna commendatione extollant. Praedicate Domini sacerdotes Dominum, et aeterna commendatione extollite. Praedicate Domini cultores Dominum, et aeterna commendatione extollite. Praedicate justorum mentes animique Dominum, et aeterna commendatione extollite. Praedicate sancti animo humiles Dominum, et aeterna commendatione extollite. Praedicate Anania, Azaria, Misael, Dominum, et aeterna commendatione extollite. Quoniam eripit nos ex orco, et a mortis injuria tuetur, exque media camino, ardente flamma, medioque igne liberat. Gratias agite Domino, qui bonus, qui aeterna est clementia. Praedicate omnes Domini cultores deorum Deum, eumque commendantes, ei gratias agite, cujus clementia duret in omnia saecula.
+   - 1738: At illi tres homines, Sidracus, Misacus et Abdenago vincti in ardentem ignis fornacem delapsi,
+   - WLC: וְגֻבְרַיָּ֤א אִלֵּךְ֙ תְּלָ֣תֵּה֔וֹן שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ נְפַ֛לוּ לְגֽוֹא־אַתּוּן־נוּרָ֥א יָֽקִדְתָּ֖א מְכַפְּתִֽין׃ פ
+   - Vulgate: Viri autem hi tres, id est, Sidrach, Misach, et Abdenago, ceciderunt in medio camino ignis ardentis, colligati.
+   - BSB: And these three men, Shadrach, Meshach, and Abednego, firmly bound, fell into the blazing fiery furnace.
+   - KJV: And these three men, Shadrach, Meshach, and Abed-nego, fell down bound into the midst of the burning fiery furnace.
+- **3:24** Hebrew none; Latin 3
+   - Latin: CHAL. Tunc rex Nabuchodonosor attonitus repente surgit, et proceribus suis dicit: nonne tres viros constrictos in ignem conjecimus? Verum, inquiunt illi, regi respondentes.
+   - 1738: G. L. ambulabant in media flamma, Deum laudantes, Dominumque celebrantes.
+   - WLC: אֱדַ֙יִן֙ נְבוּכַדְנֶצַּ֣ר מַלְכָּ֔א תְּוַ֖הּ וְקָ֣ם בְּהִתְבְּהָלָ֑ה עָנֵ֨ה וְאָמַ֜ר לְהַדָּֽבְר֗וֹהִי הֲלָא֩ גֻבְרִ֨ין תְּלָתָ֜א רְמֵ֤ינָא לְגוֹא־נוּרָא֙ מְכַפְּתִ֔ין עָנַ֤יִן וְאָמְרִין֙ לְמַלְכָּ֔א יַצִּיבָ֖א מַלְכָּֽא׃
+   - Vulgate: Tunc Nabuchodonosor rex obstupuit, et surrexit propere, et ait optimatibus suis: Nonne tres viros misimus in medium ignis compeditos? Qui respondentes regi, dixerunt: Vere, rex.
+   - BSB: Suddenly King Nebuchadnezzar jumped up in amazement and asked his advisers, “Did we not throw three men, firmly bound, into the fire?” “Certainly, O king,” they replied.
+   - KJV: Then Nebuchadnezzar the king was astonied, and rose up in haste, and spake, and said unto his counsellors, Did not we cast three men bound into the midst of the fire? They answered and said unto the king, True, O king.
+- **3:25** Hebrew none; Latin 4
+   - Latin: Atqui ego video quatuor, inquit, viros solutos per mediam ambulantes fornacem illaesos, quorum quartus formam habet Deo nati similem.
+   - 1738: Ac stans Azarias ita precatus est, et in medio igne sic verba fecit:
+   - WLC: עָנֵ֣ה וְאָמַ֗ר הָֽא־אֲנָ֨ה חָזֵ֜ה גֻּבְרִ֣ין אַרְבְּעָ֗ה שְׁרַ֙יִן֙ מַהְלְכִ֣ין בְּגֽוֹא־נוּרָ֔א וַחֲבָ֖ל לָא־אִיתַ֣י בְּה֑וֹן וְרֵוֵהּ֙ דִּ֣י רביעיא דָּמֵ֖ה לְבַר־אֱלָהִֽין׃ ס
+   - Vulgate: Respondit, et ait: Ecce ego video quatuor viros solutos, et ambulantes in medio ignis, et nihil corruptionis in eis est, et species quarti similis filio Dei.
+   - BSB: “Look!” he exclaimed. “I see four men, unbound and unharmed, walking around in the fire—and the fourth looks like a son of the gods!”
+   - KJV: He answered and said, Lo, I see four men loose, walking in the midst of the fire, and they have no hurt; and the form of the fourth is like the Son of God.
+- **4:16** Hebrew none; Latin 7
+   - Latin: humano privatus, et bruto praeditus animo, atque ita septem tempora transigat.
+   - 1738: humano priuatus, et bruto præditus animo, atque ita septem tempora transigat.
+   - WLC: לִבְבֵהּ֙ מִן־אנושא יְשַׁנּ֔וֹן וּלְבַ֥ב חֵיוָ֖ה יִתְיְהִ֣ב לֵ֑הּ וְשִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֥וּן עֲלֽוֹהִי׃
+   - Vulgate: Cor ejus ab humano commutetur, et cor feræ detur ei: et septem tempora mutentur super eum.
+   - BSB: Let his mind be changed from that of a man, and let him be given the mind of a beast till seven times pass him by.
+   - KJV: Let his heart be changed from man’s, and let a beast’s heart be given unto him; and let seven times pass over him.
+- **4:23** Hebrew none; Latin 7
+   - Latin: Quod autem vidisti, rex, vigilem et sanctum de caelo descendere, qui jussit arborem excidi atque everti, (relicta tamen ejus radicum stirpe in terra,) ac ferro atque aere, vinctum, in herboso solo caelesti rore tingi, et ejusdem cum bestiis terrestribusesse fortis, donec septem peregisset tempora:
+   - 1738: Quod autem vidisti, rex, vigilem et sanctum de cælo descendere, qui iussit arborem excidi atque euerti, (relicta tamen eius radicum stirpe in terra,) ac ferro atque ære, vinctum, in herboso solo cælesti rore tingi, et eiusdem cum bestiis terrestribusesse fortis, donec septem peregisset tempora:
+   - WLC: וְדִ֣י חֲזָ֣ה מַלְכָּ֡א עִ֣יר וְקַדִּ֣ישׁ נָחִ֣ת ׀ מִן־שְׁמַיָּ֡א וְאָמַר֩ גֹּ֨דּוּ אִֽילָנָ֜א וְחַבְּל֗וּהִי בְּרַ֨ם עִקַּ֤ר שָׁרְשׁ֙וֹהִי֙ בְּאַרְעָ֣א שְׁבֻ֔קוּ וּבֶאֱסוּר֙ דִּֽי־פַרְזֶ֣ל וּנְחָ֔שׁ בְּדִתְאָ֖א דִּ֣י בָרָ֑א וּבְטַ֧ל שְׁמַיָּ֣א יִצְטַבַּ֗ע וְעִם־חֵיוַ֤ת בָּרָא֙ חֲלָקֵ֔הּ עַ֛ד דִּֽי־שִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֥וּן עֲלֽוֹהִי׃
+   - Vulgate: Quod autem vidit rex vigilem, et sanctum descendere de cælo, et dicere: Succidite arborem, et dissipate illam, attamen germen radicum ejus in terra dimittite, et vinciatur ferro et ære in herbis foris, et rore cæli conspergatur, et cum feris sit pabulum ejus, donec septem tempora mutentur super eum:
+   - BSB: And you, O king, saw a watcher, a holy one, coming down from heaven and saying: ‘Cut down the tree and destroy it, but leave the stump with its roots in the ground, and a band of iron and bronze around it, in the tender grass of the field. Let him be drenched with the dew of heaven, and graze with the beasts of the field till seven times pass him by.’
+   - KJV: And whereas the king saw a watcher and an holy one coming down from heaven, and saying, Hew the tree down, and destroy it; yet leave the stump of the roots thereof in the earth, even with a band of iron and brass, in the tender grass of the field; and let it be wet with the dew of heaven, and let his portion be with the beasts of the field, till seven times pass over him;
+- **4:25** Hebrew none; Latin 7
+   - Latin: Tu ex hominibus depulsus, versaberis inter bestias terrestres, herbisque boum ritu pasceris, et caelesti rore tingeris, atque ita septem perages tempora, donec intelligas, supremum in hominum regno dominari, et id, cui velit, tradere.
+   - 1738: Tu ex hominibus depulsus, versaberis inter bestias terrestres, herbisque boum ritu pasceris, et cælesti rore tingeris, atque ita septem perages tempora, donec intelligas, supremum in hominum regno dominari, et id, cui velit, tradere.
+   - WLC: וְלָ֣ךְ טָֽרְדִ֣ין מִן־אֲנָשָׁ֡א וְעִם־חֵיוַ֣ת בָּרָא֩ לֶהֱוֵ֨ה מְדֹרָ֜ךְ וְעִשְׂבָּ֥א כְתוֹרִ֣ין ׀ לָ֣ךְ יְטַֽעֲמ֗וּן וּמִטַּ֤ל שְׁמַיָּא֙ לָ֣ךְ מְצַבְּעִ֔ין וְשִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֣וּן עֲלָ֑יךְ עַ֣ד דִּֽי־תִנְדַּ֗ע דִּֽי־שַׁלִּ֤יט עִלָּיָא֙ בְּמַלְכ֣וּת אֲנָשָׁ֔א וּלְמַן־דִּ֥י יִצְבֵּ֖א יִתְּנִנַּֽהּ׃
+   - Vulgate: Ejicient te ab hominibus, et cum bestiis ferisque erit habitatio tua, et fœnum ut bos comedes, et rore cæli infunderis: septem quoque tempora mutabuntur super te, donec scias quod dominetur Excelsus super regnum hominum, et cuicumque voluerit, det illud.
+   - BSB: You will be driven away from mankind, and your dwelling will be with the beasts of the field. You will feed on grass like an ox and be drenched with the dew of heaven, and seven times shall pass you by, until you acknowledge that the Most High rules over the kingdom of mankind and gives it to whom He wishes.
+   - KJV: That they shall drive thee from men, and thy dwelling shall be with the beasts of the field, and they shall make thee to eat grass as oxen, and they shall wet thee with the dew of heaven, and seven times shall pass over thee, till thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.
+- **4:29** Hebrew none; Latin 2, 10
+   - Latin: Praeteritis enim duodecim mensibus, in regio Babylonis palatio deambulans, rex ita locutus est:
+   - 1738: Præteritis enim duodecim mensibus, in regio Babylonis palatio deambulans, rex ita locutus est:
+   - WLC: לִקְצָ֥ת יַרְחִ֖ין תְּרֵֽי־עֲשַׂ֑ר עַל־הֵיכַ֧ל מַלְכוּתָ֛א דִּ֥י בָבֶ֖ל מְהַלֵּ֥ךְ הֲוָֽה׃
+   - Vulgate: Post finem mensium duodecim, in aula Babylonis deambulabat.
+   - BSB: Twelve months later, as he was walking on the roof of the royal palace of Babylon,
+   - KJV: At the end of twelve months he walked in the palace of the kingdom of Babylon.
+- **4:32** Hebrew none; Latin 7
+   - Latin: tu regno exactus, et ex hominibus depulsus, cum bestiis agrestibus deges, herbisque ritu boum pasceris, donec, transactis temporibus septem, recognoscas, supremum in hominum regno dominari, et id, cui libeat, tradere.
+   - 1738: tu regno exactus, et ex hominibus depulsus, cum bestiis agrestibus deges, herbisque ritu boum pasceris, donec, transactis temporibus septem, recognoscas, supremum in hominum regno dominari, et id, cui libeat, tradere.
+   - WLC: וּמִן־אֲנָשָׁא֩ לָ֨ךְ טָֽרְדִ֜ין וְֽעִם־חֵיוַ֧ת בָּרָ֣א מְדֹרָ֗ךְ עִשְׂבָּ֤א כְתוֹרִין֙ לָ֣ךְ יְטַעֲמ֔וּן וְשִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֣וּן עליך עַ֣ד דִּֽי־תִנְדַּ֗ע דִּֽי־שַׁלִּ֤יט עִלָּיָא֙ בְּמַלְכ֣וּת אֲנָשָׁ֔א וּלְמַן־דִּ֥י יִצְבֵּ֖א יִתְּנִנַּֽהּ׃
+   - Vulgate: et ab hominibus ejicient te, et cum bestiis et feris erit habitatio tua: fœnum quasi bos comedes, et septem tempora mutabuntur super te, donec scias quod dominetur Excelsus in regno hominum, et cuicumque voluerit, det illud.
+   - BSB: You will be driven away from mankind to live with the beasts of the field, and you will feed on grass like an ox. And seven times will pass you by, until you acknowledge that the Most High rules over the kingdom of mankind and gives it to whom He wishes.”
+   - KJV: And they shall drive thee from men, and thy dwelling shall be with the beasts of the field: they shall make thee to eat grass as oxen, and seven times shall pass over thee, until thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.
+- **5:1** Hebrew none; Latin 1000
+   - Latin: Balsasar rex mille suis proceribus lautum convivium habuit, et apud eos vino potus,
+   - 1738: Balsasar rex mille suis proceribus lautum conuiuium habuit, et apud eos vino potus,
+   - WLC: בֵּלְשַׁאצַּ֣ר מַלְכָּ֗א עֲבַד֙ לְחֶ֣ם רַ֔ב לְרַבְרְבָנ֖וֹהִי אֲלַ֑ף וְלָקֳבֵ֥ל אַלְפָּ֖א חַמְרָ֥א שָׁתֵֽה׃
+   - Vulgate: Baltassar rex fecit grande convivium optimatibus suis mille: et unusquisque secundum suam bibebat ætatem.
+   - BSB: Later, King Belshazzar held a great feast for a thousand of his nobles, and he drank wine with them.
+   - KJV: Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand.
+- **5:7** Hebrew none; Latin 3
+   - Latin: Ergo magna voce jussit arcessi divinos, et Chaldaeos, et haruspices, eisque Babyloniae sapientibus hoc pronuntiavit, quisquis scriptum illud legisset, ejusque fecisset explanationem, eum purpura vestitum iri, aureamque torquem incollo gestaturum, et tertium in regno dominaturum.
+   - 1738: Ergo magna voce iussit arcessi diuinos, et Chaldæos, et haruspices, eisque Babyloniæ sapientibus hoc pronuntiauit, quisquis scriptum illud legisset, eiusque fecisset explanationem, eum purpura vestitum iri, aureamque torquem incollo gestaturum, et tertium in regno dominaturum.
+   - WLC: קָרֵ֤א מַלְכָּא֙ בְּחַ֔יִל לְהֶֽעָלָה֙ לְאָ֣שְׁפַיָּ֔א כשדיא וְגָזְרַיָּ֑א עָנֵ֨ה מַלְכָּ֜א וְאָמַ֣ר ׀ לְחַכִּימֵ֣י בָבֶ֗ל דִּ֣י כָל־אֱ֠נָשׁ דִּֽי־יִקְרֵ֞ה כְּתָבָ֣ה דְנָ֗ה וּפִשְׁרֵהּ֙ יְחַוִּנַּ֔נִי אַרְגְּוָנָ֣א יִלְבַּ֗שׁ והמונכא דִֽי־דַהֲבָא֙ עַֽל־צַוְּארֵ֔הּ וְתַלְתִּ֥י בְמַלְכוּתָ֖א יִשְׁלַֽט׃ ס
+   - Vulgate: Exclamavit itaque rex fortiter ut introducerent magos, Chaldæos, et aruspices. Et proloquens rex ait sapientibus Babylonis: Quicumque legerit scripturam hanc, et interpretationem ejus manifestam mihi fecerit, purpura vestietur, et torquem auream habebit in collo, et tertius in regno meo erit.
+   - BSB: The king called out for the enchanters, astrologers, and diviners to be brought in, and he said to these wise men of Babylon, “Whoever reads this inscription and tells me its interpretation will be clothed in purple and have a gold chain placed around his neck, and he will be made the third highest ruler in the kingdom.”
+   - KJV: The king cried aloud to bring in the astrologers, the Chaldeans, and the soothsayers. And the king spake, and said to the wise men of Babylon, Whosoever shall read this writing, and shew me the interpretation thereof, shall be clothed with scarlet, and have a chain of gold about his neck, and shall be the third ruler in the kingdom.
+- **5:16** Hebrew none; Latin 3
+   - Latin: Te autem audio sententias declarare, et ambigua enodare posse. Quamobrem si mihi scriptum legere, et interpretando evoluere potueris, purpura vestieris, et in collo torquem habebis auream, ac tertius in regno dominaberis.
+   - 1738: Te autem audio sententias declarare, et ambigua enodare posse. Quamobrem si mihi scriptum legere, et interpretando euoluere potueris, purpura vestieris, et in collo torquem habebis auream, ac tertius in regno dominaberis.
+   - WLC: וַאֲנָה֙ שִׁמְעֵ֣ת עליך דִּֽי־תוכל פִּשְׁרִ֛ין לְמִפְשַׁ֖ר וְקִטְרִ֣ין לְמִשְׁרֵ֑א כְּעַ֡ן הֵן֩ תוכל כְּתָבָ֜א לְמִקְרֵ֗א וּפִשְׁרֵהּ֙ לְהוֹדָ֣עֻתַ֔נִי אַרְגְּוָנָ֣א תִלְבַּ֗שׁ והמונכא דִֽי־דַהֲבָא֙ עַֽל־צַוְּארָ֔ךְ וְתַלְתָּ֥א בְמַלְכוּתָ֖א תִּשְׁלַֽט׃ פ
+   - Vulgate: Porro ego audivi de te, quod possis obscura interpretari, et ligata dissolvere: si ergo vales scripturam legere, et interpretationem ejus indicare mihi, purpura vestieris, et torquem auream circa collum tuum habebis, et tertius in regno meo princeps eris.
+   - BSB: But I have heard about you, that you are able to give interpretations and solve difficult problems. Therefore, if you can read this inscription and give me its interpretation, you will be clothed in purple and have a gold chain placed around your neck, and you will be made the third highest ruler in the kingdom.”
+   - KJV: And I have heard of thee, that thou canst make interpretations, and dissolve doubts: now if thou canst read the writing, and make known to me the interpretation thereof, thou shalt be clothed with scarlet, and have a chain of gold about thy neck, and shalt be the third ruler in the kingdom.
+- **5:29** Hebrew none; Latin 3
+   - Latin: Tum jussit Balsasar Danielem purpura vestiri, ejusque collum aureo torque indui, ac eum tertium in regno principem proclamari.
+   - 1738: Tum iussit Balsasar Danielem purpura vestiri, eiusque collum aureo torque indui, ac eum tertium in regno principem proclamari.
+   - WLC: בֵּאדַ֣יִן ׀ אֲמַ֣ר בֵּלְשַׁאצַּ֗ר וְהַלְבִּ֤ישׁוּ לְדָֽנִיֵּאל֙ אַרְגְּוָנָ֔א והמונכא דִֽי־דַהֲבָ֖א עַֽל־צַוְּארֵ֑הּ וְהַכְרִ֣זֽוּ עֲל֔וֹהִי דִּֽי־לֶהֱוֵ֥א שַׁלִּ֛יט תַּלְתָּ֖א בְּמַלְכוּתָֽא׃
+   - Vulgate: Tunc, jubente rege, indutus est Daniel purpura, et circumdata est torques aurea collo ejus: et prædicatum est de eo quod haberet potestatem tertius in regno suo.
+   - BSB: Then Belshazzar gave the command, and they clothed Daniel in purple, placed a gold chain around his neck, and proclaimed him the third highest ruler in the kingdom.
+   - KJV: Then commanded Belshazzar, and they clothed Daniel with scarlet, and put a chain of gold about his neck, and made a proclamation concerning him, that he should be the third ruler in the kingdom.
+- **5:31** Hebrew none; Latin 2, 60
+   - Latin: ejusque regnum occupavit Darius Medus, annos duos et sexaginta natus.
+   - WLC: וְדָרְיָ֙וֶשׁ֙ מָֽדָיָ֔א קַבֵּ֖ל מַלְכוּתָ֑א כְּבַ֥ר שְׁנִ֖ין שִׁתִּ֥ין וְתַרְתֵּֽין׃
+   - Vulgate: Et Darius Medus successit in regnum, annos natus sexaginta duos.
+   - BSB: and Darius the Mede received the kingdom at the age of sixty-two.
+   - KJV: And Darius the Median took the kingdom, being about threescore and two years old.
+- **6:1** Hebrew none; Latin 3, 20, 100
+   - Latin: Visum est Dario, centum viginti satrapas regno praeficere, qui toti regno praeessent, eisque tres praeponere praesides,
+   - 1738: Visum est Dario, centum viginti satrapas regno præficere, qui toti regno præessent, eisque tres præponere præsides,
+   - WLC: שְׁפַר֙ קֳדָ֣ם דָּרְיָ֔וֶשׁ וַהֲקִים֙ עַל־מַלְכוּתָ֔א לַאֲחַשְׁדַּרְפְּנַיָּ֖א מְאָ֣ה וְעֶשְׂרִ֑ין דִּ֥י לֶהֱוֺ֖ן בְּכָל־מַלְכוּתָֽא׃
+   - Vulgate: Placuit Dario, et constituit super regnum satrapas centum viginti ut essent in toto regno suo.
+   - BSB: Now it pleased Darius to appoint 120 satraps to rule throughout the kingdom,
+   - KJV: It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom;
+- **6:7** Hebrew none; Latin 30
+   - Latin: Statuerunt omnes regni praesides, praefecti, satrapae, consiliarii et praetores, decreto regio et lege sanciendum esse, ut quisquis rem ullam ab ullo vel deorum, vel hominum, (praeterquam a te, rex,) per triginta dies petiverit, is conjiciatur in specum leonum.
+   - 1738: Statuerunt omnes regni præsides, præfecti, satrapæ, consiliarii et prætores, decreto regio et lege sanciendum esse, vt quisquis rem vllam ab vllo vel deorum, vel hominum, (præterquam a te, rex,) per triginta dies petiuerit, is coniiciatur in specum leonum.
+   - WLC: אִתְיָעַ֜טוּ כֹּ֣ל ׀ סָרְכֵ֣י מַלְכוּתָ֗א סִגְנַיָּ֤א וַֽאֲחַשְׁדַּרְפְּנַיָּא֙ הַדָּֽבְרַיָּ֣א וּפַחֲוָתָ֔א לְקַיָּמָ֤ה קְיָם֙ מַלְכָּ֔א וּלְתַקָּפָ֖ה אֱסָ֑ר דִּ֣י כָל־דִּֽי־יִבְעֵ֣ה בָ֠עוּ מִן־כָּל־אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד־יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְגֹ֖ב אַרְיָוָתָֽא׃
+   - Vulgate: consilium inierunt omnes principes regni tui, magistratus, et satrapæ, senatores, et judices, ut decretum imperatorium exeat, et edictum: ut omnis, qui petierit aliquam petitionem a quocumque deo et homine usque ad triginta dies, nisi a te, rex, mittatur in lacum leonum.
+   - BSB: All the royal administrators, prefects, satraps, advisers, and governors have agreed that the king should establish an ordinance and enforce a decree that for thirty days anyone who petitions any god or man except you, O king, will be thrown into the den of lions.
+   - KJV: All the presidents of the kingdom, the governors, and the princes, the counsellors, and the captains, have consulted together to establish a royal statute, and to make a firm decree, that whosoever shall ask a petition of any God or man for thirty days, save of thee, O king, he shall be cast into the den of lions.
+- **6:10** Hebrew none; Latin 3
+   - Latin: Quod scriptum Daniel ubi sancitum cognovit, in domum suam se confert, et, aperta conclavis sui fenestra, Hierosolymam versus, ter quotidie flexis genibus Deum collaudat, ac orans celebrat, ut antea solitus erat facere.
+   - 1738: Quod scriptum Daniel vbi sancitum cognouit, in domum suam se confert, et, aperta conclauis sui fenestra, Hierosolymam versus, ter quotidie flexis genibus Deum collaudat, ac orans celebrat, vt antea solitus erat facere.
+   - WLC: וְ֠דָנִיֵּאל כְּדִ֨י יְדַ֜ע דִּֽי־רְשִׁ֤ים כְּתָבָא֙ עַ֣ל לְבַיְתֵ֔הּ וְכַוִּ֨ין פְּתִיחָ֥ן לֵהּ֙ בְּעִלִּיתֵ֔הּ נֶ֖גֶד יְרוּשְׁלֶ֑ם וְזִמְנִין֩ תְּלָתָ֨ה בְיוֹמָ֜א ה֣וּא ׀ בָּרֵ֣ךְ עַל־בִּרְכ֗וֹהִי וּמְצַלֵּ֤א וּמוֹדֵא֙ קֳדָ֣ם אֱלָהֵ֔הּ כָּל־קֳבֵל֙ דִּֽי־הֲוָ֣א עָבֵ֔ד מִן־קַדְמַ֖ת דְּנָֽה׃ ס
+   - Vulgate: Quod cum Daniel comperisset, id est, constitutam legem, ingressus est domum suam: et fenestris apertis in cœnaculo suo contra Jerusalem tribus temporibus in die flectebat genua sua, et adorabat, confitebaturque coram Deo suo sicut et ante facere consueverat.
+   - BSB: Now when Daniel learned that the document had been signed, he went into his house, where the windows of his upper room opened toward Jerusalem, and three times a day he got down on his knees, prayed, and gave thanks to his God, just as he had done before.
+   - KJV: ¶ Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did aforetime.
+- **6:12** Hebrew none; Latin 30
+   - Latin: Et cum eo de regio decreto sic agunt: nonne decreto sanxisti, ut quisquis homo rem ullam ab ullo vel deo vel homine, (praeterquam a te, rex,) per triginta dies petiisset, is conjiceretur in leonum specum? Et rex, vera res est, inquit, idque Medorum et Persarum lege irrevocabili.
+   - 1738: Et cum eo de regio decreto sic agunt: nonne decreto sanxisti, vt quisquis homo rem vllam ab vllo vel deo vel homine, (præterquam a te, rex,) per triginta dies petiisset, is coniiceretur in leonum specum? Et rex, vera res est, inquit, idque Medorum et Persarum lege irreuocabili.
+   - WLC: בֵּ֠אדַיִן קְרִ֨יבוּ וְאָמְרִ֥ין קֳדָם־מַלְכָּא֮ עַל־אֱסָ֣ר מַלְכָּא֒ הֲלָ֧א אֱסָ֣ר רְשַׁ֗מְתָּ דִּ֣י כָל־אֱנָ֡שׁ דִּֽי־יִבְעֵה֩ מִן־כָּל־אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד־יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְג֖וֹב אַרְיָותָ֑א עָנֵ֨ה מַלְכָּ֜א וְאָמַ֗ר יַצִּיבָ֧א מִלְּתָ֛א כְּדָת־מָדַ֥י וּפָרַ֖ס דִּי־לָ֥א תֶעְדֵּֽא׃
+   - Vulgate: Et accedentes locuti sunt regi super edicto: Rex, numquid non constituisti ut omnis homo qui rogaret quemquam de diis et hominibus usque ad dies triginta, nisi te, rex, mitteretur in lacum leonum? Ad quos respondens rex, ait: Verus est sermo juxta decretum Medorum atque Persarum, quod prævaricari non licet.
+   - BSB: So they approached the king and asked about his royal decree: “Did you not sign a decree that for thirty days any man who petitions any god or man except you, O king, will be thrown into the den of lions?” The king replied, “According to the law of the Medes and Persians the order stands, and it cannot be repealed.”
+   - KJV: Then they came near, and spake before the king concerning the king’s decree; Hast thou not signed a decree, that every man that shall ask a petition of any God or man within thirty days, save of thee, O king, shall be cast into the den of lions? The king answered and said, The thing is true, according to the law of the Medes and Persians, which altereth not.
+- **6:13** Hebrew none; Latin 3
+   - Latin: Tum illi: Daniel, inquiunt regi, qui est ex exsulibus Judaeis, nullam neque tui, neque sanciti a te decreti rationem habens, ter in die precibus orat.
+   - 1738: Tum illi: Daniel, inquiunt regi, qui est ex exsulibus Iudæis, nullam neque tui, neque sanciti a te decreti rationem habens, ter in die precibus orat.
+   - WLC: בֵּ֠אדַיִן עֲנ֣וֹ וְאָמְרִין֮ קֳדָ֣ם מַלְכָּא֒ דִּ֣י דָנִיֵּ֡אל דִּי֩ מִן־בְּנֵ֨י גָלוּתָ֜א דִּ֣י יְה֗וּד לָא־שָׂ֨ם עליך מַלְכָּא֙ טְעֵ֔ם וְעַל־אֱסָרָ֖א דִּ֣י רְשַׁ֑מְתָּ וְזִמְנִ֤ין תְּלָתָה֙ בְּיוֹמָ֔א בָּעֵ֖א בָּעוּתֵֽהּ׃
+   - Vulgate: Tunc respondentes dixerunt coram rege: Daniel de filiis captivitatis Juda, non curavit de lege tua, et de edicto quod constituisti: sed tribus temporibus per diem orat obsecratione sua.
+   - BSB: Then they told the king, “Daniel, one of the exiles from Judah, shows no regard for you, O king, or for the decree that you have signed. He still makes his petition three times a day.”
+   - KJV: Then answered they and said before the king, That Daniel, which is of the children of the captivity of Judah, regardeth not thee, O king, nor the decree that thou hast signed, but maketh his petition three times a day.
+- **7:5** Hebrew none; Latin 3
+   - Latin: Ecce autem aliud animal secundum, urso simile constitit una ex parte habens in ore tres costas inter dentes, quae sic ei dicebant: agedum, comede carnem adfatim.
+   - 1738: Ecce autem aliud animal secundum, vrso simile constitit vna ex parte habens in ore tres costas inter dentes, quæ sic ei dicebant: agedum, comede carnem adfatim.
+   - WLC: וַאֲר֣וּ חֵיוָה֩ אָחֳרִ֨י תִנְיָנָ֜ה דָּמְיָ֣ה לְדֹ֗ב וְלִשְׂטַר־חַד֙ הֳקִמַ֔ת וּתְלָ֥ת עִלְעִ֛ין בְּפֻמַּ֖הּ בֵּ֣ין שניה וְכֵן֙ אָמְרִ֣ין לַ֔הּ ק֥וּמִֽי אֲכֻ֖לִי בְּשַׂ֥ר שַׂגִּֽיא׃
+   - Vulgate: Et ecce bestia alia similis urso in parte stetit: et tres ordines erant in ore ejus, et in dentibus ejus, et sic dicebant ei: Surge, comede carnes plurimas.
+   - BSB: Suddenly another beast appeared, which looked like a bear. It was raised up on one of its sides, and it had three ribs in its mouth between its teeth. So it was told, ‘Get up and gorge yourself on flesh!’
+   - KJV: And behold another beast, a second, like to a bear, and it raised up itself on one side, and it had three ribs in the mouth of it between the teeth of it: and they said thus unto it, Arise, devour much flesh.
+- **7:7** Hebrew none; Latin 4, 10
+   - Latin: Postea animadverti per nocturna visa quartum animal, terrificum, horribile, ac praevalidum, dentibus ferreis, magnis, comedens ac comminuens, et reliquum pedibus conculcans, idque omnia excellens animalia superiora, habens decem cornua.
+   - 1738: Postea animaduerti per nocturna visa quartum animal, terrificum, horribile, ac præualidum, dentibus ferreis, magnis, comedens ac comminuens, et reliquum pedibus conculcans, idque omnia excellens animalia superiora, habens decem cornua.
+   - WLC: בָּאתַ֣ר דְּנָה֩ חָזֵ֨ה הֲוֵ֜ית בְּחֶזְוֵ֣י לֵֽילְיָ֗א וַאֲר֣וּ חֵיוָ֣ה רביעיה דְּחִילָה֩ וְאֵֽימְתָנִ֨י וְתַקִּיפָ֜א יַתִּ֗ירָא וְשִׁנַּ֨יִן דִּֽי־פַרְזֶ֥ל לַהּ֙ רַבְרְבָ֔ן אָֽכְלָ֣ה וּמַדֱּקָ֔ה וּשְׁאָרָ֖א ברגליה רָפְסָ֑ה וְהִ֣יא מְשַׁנְּיָ֗ה מִן־כָּל־חֵֽיוָתָא֙ דִּ֣י קָֽדָמַ֔יהּ וְקַרְנַ֥יִן עֲשַׂ֖ר לַֽהּ׃
+   - Vulgate: Post hæc aspiciebam in visione noctis, et ecce bestia quarta terribilis atque mirabilis, et fortis nimis: dentes ferreos habebat magnos, comedens atque comminuens, et reliqua pedibus suis conculcans: dissimilis autem erat ceteris bestiis quas videram ante eam, et habebat cornua decem.
+   - BSB: After this, as I watched in my vision in the night, suddenly a fourth beast appeared, and it was terrifying—dreadful and extremely strong—with large iron teeth. It devoured and crushed; then it trampled underfoot whatever was left. It was different from all the beasts before it, and it had ten horns.
+   - KJV: After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
+- **7:8** Hebrew none; Latin 3
+   - Latin: Ea cornua dum ego contemplor, ecce aliud parvulum cornu exstitit inter ea, a quo tria ex superioribus cornibus dejecta sunt. Erant autem in eo cornu oculi quales humani, et os grandiloquum.
+   - 1738: Ea cornua dum ego contemplor, ecce aliud paruulum cornu exstitit inter ea, a quo tria ex superioribus cornibus deiecta sunt. Erant autem in eo cornu oculi quales humani, et os grandiloquum.
+   - WLC: מִשְׂתַּכַּ֨ל הֲוֵ֜ית בְּקַרְנַיָּ֗א וַ֠אֲלוּ קֶ֣רֶן אָחֳרִ֤י זְעֵירָה֙ סִלְקָ֣ת ביניהון וּתְלָ֗ת מִן־קַרְנַיָּא֙ קַדְמָ֣יָתָ֔א אתעקרו מִן־קדמיה וַאֲל֨וּ עַיְנִ֜ין כְּעַיְנֵ֤י אֲנָשָׁא֙ בְּקַרְנָא־דָ֔א וּפֻ֖ם מְמַלִּ֥ל רַבְרְבָֽן׃
+   - Vulgate: Considerabam cornua, et ecce cornu aliud parvulum ortum est de medio eorum: et tria de cornibus primis evulsa sunt a facie ejus: et ecce oculi, quasi oculi hominis erant in cornu isto, et os loquens ingentia.
+   - BSB: While I was contemplating the horns, suddenly another horn, a little one, came up among them, and three of the first horns were uprooted before it. This horn had eyes like those of a man and a mouth that spoke words of arrogance.
+   - KJV: I considered the horns, and, behold, there came up among them another little horn, before whom there were three of the first horns plucked up by the roots: and, behold, in this horn were eyes like the eyes of man, and a mouth speaking great things.
+- **7:10** Hebrew 10000; Latin 10, 100, 1000
+   - Latin: Ab eo manans proficiscebatur igneus fluvius, eique ministrabant decies centena millia, et in ejus conspectu stabant millies centena millia, datoque judicio aperti sunt libri.
+   - 1738: Ab eo manans proficiscebatur igneus fluuius, eique ministrabant decies centena millia, et in eius conspectu stabant millies centena millia, datoque iudicio aperti sunt libri.
+   - WLC: נְהַ֣ר דִּי־נ֗וּר נָגֵ֤ד וְנָפֵק֙ מִן־קֳדָמ֔וֹהִי אֶ֤לֶף אלפים יְשַׁמְּשׁוּנֵּ֔הּ וְרִבּ֥וֹ רבון קָֽדָמ֣וֹהִי יְקוּמ֑וּן דִּינָ֥א יְתִ֖ב וְסִפְרִ֥ין פְּתִֽיחוּ׃
+   - Vulgate: Fluvius igneus rapidusque egrediebatur a facie ejus. Millia millium ministrabant ei, et decies millies centena millia assistebant ei: judicium sedit, et libri aperti sunt.
+   - BSB: A river of fire was flowing, coming out from His presence. Thousands upon thousands attended Him, and myriads upon myriads stood before Him. The court was convened, and the books were opened.
+   - KJV: A fiery stream issued and came forth from before him: thousand thousands ministered unto him, and ten thousand times ten thousand stood before him: the judgment was set, and the books were opened.
+- **7:19** Hebrew none; Latin 4
+   - Latin: Tum mihi libuit veritatem exqui, rere animalis quarti, omnium illorum praestantissimi, tam terribilisferreis dentibus, unguibus aeneis,
+   - 1738: Tum mihi libuit veritatem exqui, rere animalis quarti, omnium illorum præstantissimi, tam terribilisferreis dentibus, vnguibus æneis,
+   - WLC: אֱדַ֗יִן צְבִית֙ לְיַצָּבָ֔א עַל־חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א דִּֽי־הֲוָ֥ת שָֽׁנְיָ֖ה מִן־כלהון דְּחִילָ֣ה יַתִּ֗ירָה שניה דִּֽי־פַרְזֶל֙ וְטִפְרַ֣יהּ דִּֽי־נְחָ֔שׁ אָֽכְלָ֣ה מַדֲּקָ֔ה וּשְׁאָרָ֖א בְּרַגְלַ֥יהּ רָֽפְסָֽה׃
+   - Vulgate: Post hoc volui diligenter discere de bestia quarta, quæ erat dissimilis valde ab omnibus, et terribilis nimis: dentes et ungues ejus ferrei: comedebat, et comminuebat, et reliqua pedibus suis conculcabat:
+   - BSB: Then I wanted to know the true meaning of the fourth beast, which was different from all the others—extremely terrifying—devouring and crushing with iron teeth and bronze claws, then trampling underfoot whatever was left.
+   - KJV: Then I would know the truth of the fourth beast, which was diverse from all the others, exceeding dreadful, whose teeth were of iron, and his nails of brass; which devoured, brake in pieces, and stamped the residue with his feet;
+- **7:20** Hebrew none; Latin 3, 10
+   - Latin: quod minutatim comedebat, et reliquum pedibus obterebat. Item de decem in capite cornibus, ac de alio cornu, quod succreverat, a quo dejecta fuerant tria, quod quidem cornu oculos habebat, et os grandiloquum, eratque majoris, quam cetera, staturae,
+   - 1738: quod minutatim comedebat, et reliquum pedibus obterebat. Item de decem in capite cornibus, ac de alio cornu, quod succreuerat, a quo deiecta fuerant tria, quod quidem cornu oculos habebat, et os grandiloquum, eratque maioris, quam cetera, staturæ,
+   - WLC: וְעַל־קַרְנַיָּ֤א עֲשַׂר֙ דִּ֣י בְרֵאשַׁ֔הּ וְאָחֳרִי֙ דִּ֣י סִלְקַ֔ת ונפלו מִן־קדמיה תְּלָ֑ת וְקַרְנָ֨א דִכֵּ֜ן וְעַיְנִ֣ין לַ֗הּ וְפֻם֙ מְמַלִּ֣ל רַבְרְבָ֔ן וְחֶזְוַ֖הּ רַ֥ב מִן־חַבְרָתַֽהּ׃
+   - Vulgate: et de cornibus decem, quæ habebat in capite, et de alio, quod ortum fuerat, ante quod ceciderant tria cornua: et de cornu illo, quod habebat oculos, et os loquens grandia, et majus erat ceteris.
+   - BSB: I also wanted to know about the ten horns on its head and the other horn that came up, before which three of them fell—the horn whose appearance was more imposing than the others, with eyes and with a mouth that spoke words of arrogance.
+   - KJV: And of the ten horns that were in his head, and of the other which came up, and before whom three fell; even of that horn that had eyes, and a mouth that spake very great things, whose look was more stout than his fellows.
+- **7:23** Hebrew none; Latin 4
+   - Latin: Atque ille: quartum animal, inquit, quartum regnum est, futurum in terra, quod omnium regnorum potentissimum, totum orbem conficiet, contundet, atque conteret.
+   - 1738: Atque ille: quartum animal, inquit, quartum regnum est, futurum in terra, quod omnium regnorum potentissimum, totum orbem conficiet, contundet, atque conteret.
+   - WLC: כֵּן֮ אֲמַר֒ חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א מַלְכ֤וּ רביעיא תֶּהֱוֵ֣א בְאַרְעָ֔א דִּ֥י תִשְׁנֵ֖א מִן־כָּל־מַלְכְוָתָ֑א וְתֵאכֻל֙ כָּל־אַרְעָ֔א וּתְדוּשִׁנַּ֖הּ וְתַדְּקִנַּֽהּ׃
+   - Vulgate: Et sic ait: Bestia quarta, regnum quartum erit in terra, quod majus erit omnibus regnis, et devorabit universam terram, et conculcabit, et comminuet eam.
+   - BSB: This is what he said: ‘The fourth beast is a fourth kingdom that will appear on the earth, different from all the other kingdoms, and it will devour the whole earth, trample it down, and crush it.
+   - KJV: Thus he said, The fourth beast shall be the fourth kingdom upon earth, which shall be diverse from all kingdoms, and shall devour the whole earth, and shall tread it down, and break it in pieces.
+- **7:24** Hebrew none; Latin 3, 10
+   - Latin: Decem autem cornua, decem reges sunt, qui ex eo regno exsistent, post quos surget alius, qui, superiores antecellens, tres reges deprimet,
+   - 1738: Decem autem cornua, decem reges sunt, qui ex eo regno exsistent, post quos surget alius, qui, superiores antecellens, tres reges deprimet,
+   - WLC: וְקַרְנַיָּ֣א עֲשַׂ֔ר מִנַּהּ֙ מַלְכוּתָ֔ה עַשְׂרָ֥ה מַלְכִ֖ין יְקֻמ֑וּן וְאָחֳרָ֞ן יְק֣וּם אַחֲרֵיה֗וֹן וְה֤וּא יִשְׁנֵא֙ מִן־קַדְמָיֵ֔א וּתְלָתָ֥ה מַלְכִ֖ין יְהַשְׁפִּֽל׃
+   - Vulgate: Porro cornua decem ipsius regni, decem reges erunt: et alius consurget post eos, et ipse potentior erit prioribus, et tres reges humiliabit.
+   - BSB: And the ten horns are ten kings who will rise from this kingdom. After them another king, different from the earlier ones, will rise and subdue three kings.
+   - KJV: And the ten horns out of this kingdom are ten kings that shall arise: and another shall rise after them; and he shall be diverse from the first, and he shall subdue three kings.
+- **8:8** Hebrew 4; Latin none
+   - Latin: Ita crevit caprinus hircus mirum in modum: atque, ubi invaluit, fractum est illud ingens cornu, cujus loco succreverunt quatuor eminentia cornua, quatuor caeli plagas spectantia,
+   - 1738: Ita creuit caprinus hircus mirum in modum: atque, vbi inualuit, fractum est illud ingens cornu, cuius loco succreuerunt quatuor eminentia cornua, quatuor cæli plagas spectantia,
+   - WLC: וּצְפִ֥יר הָעִזִּ֖ים הִגְדִּ֣יל עַד־מְאֹ֑ד וּכְעָצְמ֗וֹ נִשְׁבְּרָה֙ הַקֶּ֣רֶן הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה חָז֤וּת אַרְבַּע֙ תַּחְתֶּ֔יהָ לְאַרְבַּ֖ע רוּח֥וֹת הַשָּׁמָֽיִם׃
+   - Vulgate: Hircus autem caprarum magnus factus est nimis: cumque crevisset, fractum est cornu magnum, et orta sunt quatuor cornua subter illud per quatuor ventos cæli.
+   - BSB: Thus the goat became very great, but at the height of his power, his large horn was broken off, and four prominent horns came up in its place, pointing toward the four winds of heaven.
+   - KJV: Therefore the he goat waxed very great: and when he was strong, the great horn was broken; and for it came up four notable ones toward the four winds of heaven.
+- **8:14** Hebrew 3, 100, 1000; Latin 2, 3, 100, 1000
+   - Latin: sacrumque et copias proculcari. Atque ille mihi ita dixit: ad vesperomatutina bis mille et trecenta: deinde expiabitur sacrum.
+   - 1738: sacrumque et copias proculcari. Atque ille mihi ita dixit: ad vesperomatutina bis mille et trecenta: deinde expiabitur sacrum.
+   - WLC: וַיֹּ֣אמֶר אֵלַ֔י עַ֚ד עֶ֣רֶב בֹּ֔קֶר אַלְפַּ֖יִם וּשְׁלֹ֣שׁ מֵא֑וֹת וְנִצְדַּ֖ק קֹֽדֶשׁ׃
+   - Vulgate: Et dixit ei: Usque ad vesperam et mane, dies duo millia trecenti: et mundabitur sanctuarium.
+   - BSB: He said to me, “It will take 2,300 evenings and mornings; then the sanctuary will be properly restored.”
+   - KJV: And he said unto me, Unto two thousand and three hundred days; then shall the sanctuary be cleansed.
+- **8:22** Hebrew 4; Latin none
+   - Latin: Quod autem, eo fracto, quatuor ejus loco constiterunt, regna quatuor ex ea gente exsistent, sed illi viribus imparia.
+   - 1738: Quod autem, eo fracto, quatuor eius loco constiterunt, regna quatuor ex ea gente exsistent, sed illi viribus imparia.
+   - WLC: וְהַ֨נִּשְׁבֶּ֔רֶת וַתַּֽעֲמֹ֥דְנָה אַרְבַּ֖ע תַּחְתֶּ֑יהָ אַרְבַּ֧ע מַלְכֻי֛וֹת מִגּ֥וֹי יַעֲמֹ֖דְנָה וְלֹ֥א בְכֹחֽוֹ׃
+   - Vulgate: Quod autem fracto illo surrexerunt quatuor pro eo: quatuor reges de gente ejus consurgent, sed non in fortitudine ejus.
+   - BSB: The four horns that replaced the broken one represent four kingdoms that will rise from that nation, but will not have the same power.
+   - KJV: Now that being broken, whereas four stood up for it, four kingdoms shall stand up out of the nation, but not in his power.
+- **10:2** Hebrew 3; Latin 3, 7
+   - Latin: Per id tempus ego Daniel in luctu fueram ter septem dies,
+   - 1738: Per id tempus ego Daniel in luctu fueram ter septem dies,
+   - WLC: בַּיָּמִ֖ים הָהֵ֑ם אֲנִ֤י דָֽנִיֵּאל֙ הָיִ֣יתִי מִתְאַבֵּ֔ל שְׁלֹשָׁ֥ה שָׁבֻעִ֖ים יָמִֽים׃
+   - Vulgate: In diebus illis ego Daniel lugebam trium hebdomadarum diebus:
+   - BSB: In those days I, Daniel, was mourning for three full weeks.
+   - KJV: In those days I Daniel was mourning three full weeks.
+- **10:3** Hebrew 3; Latin 3, 7
+   - Latin: nec primario pane vescens, nec victu carnis aut vini, nec unguentis utens toto illorum ter septem dierum spatio.
+   - 1738: nec primario pane vescens, nec victu carnis aut vini, nec vnguentis vtens toto illorum ter septem dierum spatio.
+   - WLC: לֶ֣חֶם חֲמֻד֞וֹת לֹ֣א אָכַ֗לְתִּי וּבָשָׂ֥ר וָיַ֛יִן לֹא־בָ֥א אֶל־פִּ֖י וְס֣וֹךְ לֹא־סָ֑כְתִּי עַד־מְלֹ֕את שְׁלֹ֥שֶׁת שָׁבֻעִ֖ים יָמִֽים׃ פ
+   - Vulgate: panem desiderabilem non comedi, et caro et vinum non introierunt in os meum, sed neque unguento unctus sum, donec complerentur trium hebdomadarum dies.
+   - BSB: I ate no rich food, no meat or wine entered my mouth, and I did not anoint myself with oil until the three weeks were completed.
+   - KJV: I ate no pleasant bread, neither came flesh nor wine in my mouth, neither did I anoint myself at all, till three whole weeks were fulfilled.
+- **10:4** Hebrew 4, 20; Latin none
+   - Latin: Die autem vicesimoquarto mensis primi, quum essem apud magnum flumen, videlicet Tigrim,
+   - 1738: Die autem vicesimoquarto mensis primi, quum essem apud magnum flumen, videlicet Tigrim,
+   - WLC: וּבְי֛וֹם עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַאֲנִ֗י הָיִ֛יתִי עַ֣ל יַ֧ד הַנָּהָ֛ר הַגָּד֖וֹל ה֥וּא חִדָּֽקֶל׃
+   - Vulgate: Die autem vigesima et quarta mensis primi, eram juxta fluvium magnum, qui est Tigris.
+   - BSB: On the twenty-fourth day of the first month, as I was standing on the bank of the great river, the Tigris,
+   - KJV: And in the four and twentieth day of the first month, as I was by the side of the great river, which is Hiddekel;
+- **11:4** Hebrew 4; Latin none
+   - Latin: Qui postquam constiterit, frangetur ejus regnum, et in quatuor caeli regiones dividetur, nec id habebunt ejus posteri, nec erit tanti imperii, quantum habuerit ipse, quippe distrahetur ejus regnum etiam in alios, quam in illos.
+   - 1738: Inualescet autem rex australis, et de illius principibus vnum superabit, ac, principatum adeptus, late imperabit.
+   - WLC: וּכְעָמְדוֹ֙ תִּשָּׁבֵ֣ר מַלְכוּת֔וֹ וְתֵחָ֕ץ לְאַרְבַּ֖ע רוּח֣וֹת הַשָּׁמָ֑יִם וְלֹ֣א לְאַחֲרִית֗וֹ וְלֹ֤א כְמָשְׁלוֹ֙ אֲשֶׁ֣ר מָשָׁ֔ל כִּ֤י תִנָּתֵשׁ֙ מַלְכוּת֔וֹ וְלַאֲחֵרִ֖ים מִלְּבַד־אֵֽלֶּה׃
+   - Vulgate: Et cum steterit, conteretur regnum ejus, et dividetur in quatuor ventos cæli: sed non in posteros ejus, neque secundum potentiam illius, qua dominatus est: lacerabitur enim regnum ejus etiam in externos, exceptis his.
+   - BSB: But as soon as he is established, his kingdom will be broken up and parceled out toward the four winds of heaven. It will not go to his descendants, nor will it have the authority with which he ruled, because his kingdom will be uprooted and given to others.
+   - KJV: And when he shall stand up, his kingdom shall be broken, and shall be divided toward the four winds of heaven; and not to his posterity, nor according to his dominion which he ruled: for his kingdom shall be plucked up, even for others beside those.
+- **11:12** Hebrew 10000; Latin none
+   - Latin: victor animo superbiet exercitus: ac legiones prosternet, neque pollebit.
+   - 1738: Nam septemtrionalis rex iterum maiores, quam ante, copias conficiet, ac, peracto aliquot annorum spatio, veniet cum magno exercitu, multaque opulentia.
+   - WLC: וְנִשָּׂ֥א הֶהָמ֖וֹן ירום לְבָב֑וֹ וְהִפִּ֛יל רִבֹּא֖וֹת וְלֹ֥א יָעֽוֹז׃
+   - Vulgate: Et capiet multitudinem, et exaltabitur cor ejus, et dejiciet multa millia, sed non prævalebit.
+   - BSB: When the army is carried off, the king of the South will be proud in heart and will cast down tens of thousands, but he will not triumph.
+   - KJV: And when he hath taken away the multitude, his heart shall be lifted up; and he shall cast down many ten thousands: but he shall not be strengthened by it.
+- **12:12** Hebrew 3, 5, 30, 100, 1000; Latin 3, 100, 1000
+   - Latin: Beatus, qui exspectabit et pertinget ad dies mille trecentos trigintaquinque.
+   - 1738: Beatus, qui exspectabit et pertinget ad dies mille trecentos trigintaquinque.
+   - WLC: אַשְׁרֵ֥י הַֽמְחַכֶּ֖ה וְיַגִּ֑יעַ לְיָמִ֕ים אֶ֕לֶף שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֥ים וַחֲמִשָּֽׁה׃
+   - Vulgate: Beatus qui exspectat, et pervenit usque ad dies mille trecentos triginta quinque.
+   - BSB: Blessed is he who waits and reaches the end of the 1,335 days.
+   - KJV: Blessed is he that waiteth, and cometh to the thousand three hundred and five and thirty days.
+
+## Short (1 verses)
+
+Latin words against Hebrew words, below 0.5 of the book's median ratio.
+
+- **2:33** 7 Latin words, 12 Hebrew
+   - Latin: tibiae ferreae: pedes partim ferrei, partim cretacei.
+   - 1738: tibiæ ferreæ: pedes partim ferrei, partim cretacei.
+   - WLC: שָׁק֖וֹהִי דִּ֣י פַרְזֶ֑ל רַגְל֕וֹהִי מנהון דִּ֣י פַרְזֶ֔ל ומנהון דִּ֥י חֲסַֽף׃
+   - Vulgate: tibiæ autem ferreæ: pedum quædam pars erat ferrea, quædam autem fictilis.
+   - BSB: its legs were iron, and its feet were part iron and part clay.
+   - KJV: His legs of iron, his feet part of iron and part of clay.

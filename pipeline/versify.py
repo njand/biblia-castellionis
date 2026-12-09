@@ -269,6 +269,8 @@ def check(before, after, osis, edits=()):
         if edit["op"] == "absent":
             kjv[(osis, int(edit["at"].split(".")[1]))] -= 1
     for chapter, count in verse_counts(after, osis).items():
-        if count != kjv.get((osis, chapter)):
+        if (osis, chapter) not in kjv:
+            continue  # a chapter the KJV lacks (Daniel 13-14, Susanna and Bel) stays as 1738 numbers it
+        if count != kjv[(osis, chapter)]:
             problems.append(f"{osis} {chapter}: {count} verses, KJV {kjv.get((osis, chapter))}")
     return problems
