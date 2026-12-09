@@ -19,8 +19,8 @@
   `data/review/speech-tags.md` (79 tags: 31 quotations closed and reopened around a narrator's tag, e.g. Ezek 37:4
   *“Vāticināre,” inquit mihi, “ad hæc ossa…”*; 48 to commas; 4 asides kept). 135 Apply lines written to 26 books;
   gold rebuilt; tests pass. Left: Micah 4:6 *(inquit Jōva,)* and Nahum 2:13 *(inquit armipotēns
-  Jōva,)*, in books settled after the sweep: two more for the same treatment (commas). Still to plan: the
-  punctuation and capitals. Not committed.
+  Jōva,)*, in books settled after the sweep: two more for the same treatment (commas). The plan for the
+  punctuation and capitals is in `docs/punctuation-plan.md`, waiting on you to choose the model (its step 1).
 - **Lamentations' acrostic letters** (2026-12-09, your "still looks bad"): no longer a line of their own, which put the
   chapter's first line below the drop cap. Each Hebrew letter now stands at the right edge beside its stanza's first
   line: a right float on the site and in the EPUB (`site.py`, `epub.py`), `\vadjust pre` at the column's edge in
