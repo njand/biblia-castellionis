@@ -71,10 +71,14 @@ ADDITIONS = r"""
 \newcommand{\Pars}[1]{\par\bigskip{\centering\scshape #1\par}\nobreak\medskip\global\PostPartemtrue}
 \newcommand{\Loquens}[1]{\ifInCapite\else\par\smallskip\fi{\noindent\small\scshape #1\par}\ifInCapite\else\nobreak\fi}
 % An acrostic's letter (Lamentations 1-4), at the column's right edge beside the first line of its stanza: set
-% before that line by \vadjust pre, in a box of no height lowered to the line's baseline, so the line keeps its
-% place and length however it breaks (2026-12-09; on a line of its own it pushed the chapter's first line below
-% the numeral, and at the line's end it fell on the line's last part, or on a line by itself, in the columns).
-\newcommand{\Littera}[1]{\leavevmode\vadjust pre{\hbox to\hsize{\hfil\smash{\lower\ht\strutbox\hbox{\small #1}}}}}
+% after that line by \vadjust, in a box of no height raised to the line's baseline (the line given a strut's depth
+% by an invisible rule, so the raise is exact), so the line keeps its place and length however it breaks
+% (2026-12-09; on a line of its own it pushed the chapter's first line below the numeral, and at the line's end it
+% fell on the line's last part, or on a line by itself, in the columns). Not before the line (\vadjust pre): a
+% column could break between the letter and its line (Lamentations 2:11's letter alone at a column's foot), and a
+% column opening with the letter's box set its first line a line's space too low, \topskip measured from the box.
+\newcommand{\Littera}[1]{\leavevmode\vrule width0pt height0pt depth\dp\strutbox
+  \vadjust{\hbox to\hsize{\hfil\smash{\raise\dp\strutbox\hbox{\small #1}}}}}
 \newcommand{\Subscriptio}[1]{\par\medskip{\small\itshape\noindent #1\par}}
 """
 
