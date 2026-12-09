@@ -26,3 +26,9 @@ Also corrected in the read lines, not here: row 71 (1:17) was read *eiigat*; the
 `Zech1-14.tsv`, the printed-text draft and the edited draft were corrected to *eligat* in the same pass.
 5. **14:16** *quicum que* → *quicumque*: rows 815–816 print *quicum* / *que* across the line end with no hyphen (reader 05, at 4x); one word.
     **Apply:** `Zech.14.16` la: `Ac quicum que ex` → `Ac quicumque ex`
+6. **1:15** *adivvere* → *adjuvere*: 1738 prints *adiuuere* (row 62, the readers; `text/orig/ZEC.usfm` the same); the draft's u/v and i/j step turned both *u*'s
+   into *v* (verse reader r1).
+    **Apply:** `Zech.1.15` la: `irascerer, adivvere malum` → `irascerer, adjuvere malum`
+7. **3:1** *O stendit* → *Ostendit*: 1738's drop capital *O* with *Stendit* beside it (row 136 *OStendit*), split into two words when the read line was
+   built into verses (verse reader r1); the printed text has the same split, corrected by `zech-orig-fixes.md` item 2.
+    **Apply:** `Zech.3.1` la: `\v 1 O stendit autem` → `\v 1 Ostendit autem`
