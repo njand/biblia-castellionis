@@ -2,7 +2,7 @@
 
 16 verses, 262 words. Each item is the whole verse as proposed: spelling by the approved rules, macrons, quotation marks and layout. **Bold** words are flagged (⚑), with their evidence; the rest are the lexicon's only marking (WordPress 2019 agreeing or silent), homographs that WordPress 2019 chose and your settled forms mark alike (decision 6, 2026-11-08), or the approved spelling rules. `layout` marks a verse whose quotation marks, `\qt` (shown in _italics_) or poetry were placed by reading it. Summary, rates and how to apply: `data/review/mark6-16-stages3-5.md`.
 
-Flagged: 29 homograph+settled, 13 homograph, 11 settled, 9 decided, 4 unknown, 3 capital.
+Flagged: 31 homograph+settled, 11 settled, 11 homograph, 9 decided, 4 unknown, 3 capital.
 
 ## Mic 1
 
@@ -13,12 +13,12 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 1. **Mic 1:1** · ⚑ 8
    \p **Jōvæ** sermō **habitus** ad Michæam **Morastitam** temporibus **Jōthamī**, **Achazī**, et **Ezechiæ** Jūdææ rēgum, quō Samarīæ Hierosolymæque **fāta** **dīxit**.
    - ⚑ **layout**: **the book's opening sentence, prose** (the BSB's *m*; its heading *Judgment to Come* is not Castellio's, left out); 1738 sets the title *MICHAEAS.*, *CAPVT I.* and its summary above, and 1:1 begins at the drop capital *IOVAE*, 1:2 following on the same line (*dixit. Audite*, read lines 1042 col. 0 rows 68–73), so `p` and unquoted, as Hos 1:1, Amos 1:1, Jonah 1:1 (not an `m` heading as Joel 1:1, which 1738 sets apart); the draft's \p kept (reader r1, 2026-12-09)
-   - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1848
-   - ⚑ *habitus* homograph+settled: lexicon Habitus [MW] · habitūs [MW]; Gaffiot hăbĭtus · hăbĭtŭs · hăbĕō; settled habitus 33
+   - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1868
+   - ⚑ *habitus* homograph+settled: lexicon Habitus [MW] · habitūs [MW]; Gaffiot hăbĭtus · hăbĭtŭs · hăbĕō; settled habitus 35
    - ⚑ *Morastitam* unknown: no source
    - ⚑ *Jōthamī* settled: settled jōthamī 7
    - ⚑ *Achazī* settled: settled achazī 10
-   - ⚑ *Ezechiæ* settled: lexicon Ezechīæ [W] · ezechiæ [M]; Gaffiot Ezĕchĭās; settled ezechiæ 32
+   - ⚑ *Ezechiæ* settled: lexicon Ezechīæ [W] · ezechiæ [M]; Gaffiot Ezĕchĭās; settled ezechiæ 33
    - ⚑ *fāta* homograph+settled: lexicon Fāta [MW] · Fātā [MW]; Gaffiot Fāta · fātum · fātŭs; settled fāta 4
    - ⚑ *dīxit* homograph+settled: lexicon dīxit [MW] · dīxīt [W]; Gaffiot dĭcō · dīcō; settled dīxit 401
    **Apply:** `Mic.1.1` la: `\p \v 1 Jovae sermo habitus ad Michaeam Morastitam temporibus Jothami, Achazi, et Ezechiae Judaeae regum, quo Samariae Hierosolymaeque fata dixit.` → `\p \v 1 Jōvæ sermō habitus ad Michæam Morastitam temporibus Jōthamī, Achazī, et Ezechiæ Jūdææ rēgum, quō Samarīæ Hierosolymæque fāta dīxit.`
@@ -26,21 +26,21 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    \b \q1 **Audīte** ūniversī **populī**, \q2 attende **terra**, et quod **eā** continētur, \q1 et erit vōbīs Dominus **Jōva** monitor, \q2 Dominus ex suō sacrō dēlūbrō.
    - ⚑ **layout**: **Micah 1 as verse on the BSB's lines** after its *\b* (as Amos 1:2 after its opening sentence), each line one of Castellio's clauses, four as the BSB; **the oracle unquoted** (the brief; Hosea's convention); the vocatives without commas as printed (reader r1, 2026-12-09)
    - ⚑ *Audīte* homograph+settled: lexicon audīte [MW] · audītē [M]; Gaffiot audĭō; settled audīte 115
-   - ⚑ *populī* homograph+settled: lexicon populī [MW] · pōpulī [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populī 188
-   - ⚑ *terra* homograph: lexicon Terra [MW] · Terrā [MW]; Gaffiot terra · Terra; settled terrā 389, terra 182
-   - ⚑ *eā* decided: *et quod eā continētur*, ablative (what is held *in* the earth, *contineor* with the ablative); the preview's *ea* (nominative or neuter plural) has no place in the clause (reader r1, 2026-12-09) (pipeline: ea, homograph; lexicon ea [MW] · eā [MW]; Gaffiot ĕă · ĕā · ĭs; settled ea 441, eā 425)
-   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
+   - ⚑ *populī* homograph+settled: lexicon populī [MW] · pōpulī [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populī 191
+   - ⚑ *terra* homograph: lexicon Terra [MW] · Terrā [MW]; Gaffiot terra · Terra; settled terrā 389, terra 184
+   - ⚑ *eā* decided: *et quod eā continētur*, ablative (what is held *in* the earth, *contineor* with the ablative); the preview's *ea* (nominative or neuter plural) has no place in the clause (reader r1, 2026-12-09) (pipeline: ea, homograph; lexicon ea [MW] · eā [MW]; Gaffiot ĕă · ĕā · ĭs; settled ea 444, eā 428)
+   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2948, jōvā 451
    **Apply:** `Mic.1.2` la: `\v 2 Audite universi populi, attende terra, et quod ea continetur, et erit vobis Dominus Jova monitor, Dominus ex suo sacro delubro.` → `\b \q1 \v 2 Audīte ūniversī populī, \q2 attende terra, et quod eā continētur, \q1 et erit vōbīs Dominus Jōva monitor, \q2 Dominus ex suō sacrō dēlūbrō.`
 3. **Mic 1:3** · ⚑ 2 · layout
    \q1 Etenim **Jōva** prōdībit ex suō locō, \q1 et dēgressus terræ fastīgia **supergradiētur**,
    - ⚑ **layout**: two lines for the BSB's four: each of his clauses has no stop inside (*Jōva prōdībit ex suō locō*; *dēgressus … supergradiētur*, the participle and its verb), so a lone *q1* for each BSB pair (Hos r1's convention); his comma runs on into 1:4 (reader r1, 2026-12-09)
-   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
+   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2948, jōvā 451
    - ⚑ *supergradiētur* decided: future of *supergradior* (*gradior*'s compound, as the settled *gradiētur*, the lexicon's *ingrediētur*): *-iētur* long; unknown to the lexicon, the preview unmarked (reader r1, 2026-12-09) (pipeline: supergradietur, unknown; no source)
    **Apply:** `Mic.1.3` la: `\v 3 Etenim Jova prodibit ex suo loco, et degressus terrae fastigia supergradietur,` → `\q1 \v 3 Etenim Jōva prōdībit ex suō locō, \q1 et dēgressus terræ fastīgia supergradiētur,`
 4. **Mic 1:4** · ⚑ 4 · layout
    \q1 subterque **eum** et montēs liquēscent, \q2 et **vallēs** findentur: \q1 illī ut igne **cēra**, \q2 hæ ut aquīs per **dēclīve** præcipitantibus:
    - ⚑ **layout**: lower case at the verse start (his sentence from 1:3); four lines as the BSB, at his commas and colon; his colon runs on into 1:5 (reader r1, 2026-12-09)
-   - ⚑ *eum* homograph+settled: lexicon eum [MW] · Ēum [M]; Gaffiot ĕum · ĕōs · Ēōs; settled eum 1964
+   - ⚑ *eum* homograph+settled: lexicon eum [MW] · Ēum [M]; Gaffiot ĕum · ĕōs · Ēōs; settled eum 1965
    - ⚑ *vallēs* homograph+settled: lexicon vallēs [MW] · vāllēs [M]; Gaffiot vallēs · vallis · vallō; settled vallēs 8
    - ⚑ *cēra* homograph+settled: lexicon cēra [MW] · cērā [MW]; Gaffiot cēra · cērō; settled cēra 3
    - ⚑ *dēclīve* homograph: lexicon declive [M] · dēclīve [MW]; Gaffiot dēclīvis
@@ -50,12 +50,12 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ **layout**: **the BSB's stanza break not taken**: his sentence runs on from 1:4's colon (*præcipitantibus: idque omne*); lower case at the verse start; six lines as the BSB, at his commas, stop and question marks; **adjective of a name capital** (*Isrāēlīticæ*; 1738 lower case; Ezek r1 convention 10, Hos 1:4); *aut* lower case after his question mark, one of a series (Hos r3, Ezek r3) (reader r1, 2026-12-09)
    - ⚑ *Isrāēlīticæ* capital: draft *israeliticae*
    - ⚑ *Jācōbēōrum* ×2 settled: settled jācōbēōrum 27
-   - ⚑ *domūs* decided: *propter isrāēlīticæ domūs scelera*, genitive (the crimes *of* the house of Israel); the preview's *domus* (nominative) (reader r1, 2026-12-09) (pipeline: domus, homograph; lexicon domus [MW] · domūs [MW]; Gaffiot dŏmŭs; settled domus 124, domūs 111)
+   - ⚑ *domūs* decided: *propter isrāēlīticæ domūs scelera*, genitive (the crimes *of* the house of Israel); the preview's *domus* (nominative) (reader r1, 2026-12-09) (pipeline: domus, homograph; lexicon domus [MW] · domūs [MW]; Gaffiot dŏmŭs; settled domus 124, domūs 112)
    - ⚑ *scelera* homograph+settled: lexicon scelera [MW] · scelerā [MW]; Gaffiot scĕlĕrō · scĕlĕrus · scĕlus; settled scelera 55
-   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5127
+   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5148
    - ⚑ *nisi* ×2 homograph+settled: lexicon Nīsī [MW] · nisi [M] · nisī̆ [W]; Gaffiot nĭsī · nīsus · nīsŭs; settled nisi 244
    - ⚑ *Samarīa* homograph: lexicon Samarīa [MW] · Samarīā [MW] · samaria [W]; Gaffiot Sămărīa; settled samarīā 10, samarīa 8
-   - ⚑ *Hierosolyma* homograph: lexicon Hierosolyma [MW] · Hierosolymā [W]; Gaffiot Hĭĕrŏsŏlўma; settled hierosolyma 55, hierosolymā 33
+   - ⚑ *Hierosolyma* homograph: lexicon Hierosolyma [MW] · Hierosolymā [W]; Gaffiot Hĭĕrŏsŏlўma; settled hierosolyma 56, hierosolymā 33
    **Apply:** `Mic.1.5` la: `\v 5 idque omne propter Jacobeorum peccatum, et propter israeliticae domus scelera. Quod est autem Jacobeorum peccatum, nisi Samaria? aut quae sunt Judaeorum sacella, nisi Hierosolyma?` → `\q1 \v 5 idque omne propter Jācōbēōrum peccātum, \q2 et propter Isrāēlīticæ domūs scelera. \q1 Quod est autem Jācōbēōrum peccātum, \q2 nisi Samarīa? \q1 aut quæ sunt Jūdæōrum sacella, \q2 nisi Hierosolyma?`
 6. **Mic 1:6** · ⚑ 1 · layout
    \b \q1 Itaque ego Samarīam in agreste rūdus, \q2 in vīneārum plantāria redigam: \q1 congestīsque ejus lapidibus, \q2 in **vallem** ejus fundāmenta patefaciam,
@@ -97,19 +97,19 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Saananis* unknown: no source
    - ⚑ *Bēthæselēnsis* decided: **doubt**: the adjective of Beth-ezel, unknown to the lexicon; *Bēth-* as 1:10, *-ēnsis* long as the settled *Gethēnsis*, *Axībēnsēs*; the stem *-æsel-* left unmarked. Take or leave (reader r1, 2026-12-09) (pipeline: Bethæselensis, unknown; no source)
    - ⚑ *lūctus* homograph: lexicon lūctus [MW] · lūctūs [MW]; Gaffiot lūctŭs · lūgĕō; settled lūctūs 2, lūctus 2
-   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2709
+   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2715
    **Apply:** `Mic.1.11` la: `\v 11 Commigrate Saphiris incolae, turpiter detecti: ne exeunto Saananis incolae: Bethaeselensis luctus ducet a vobis initium.` → `\q1 \v 11 Commigrāte Saphiris incolæ, \q2 turpiter dētēctī: \q1 nē exeuntō Saananis incolæ: \q1 Bēthæselēnsis lūctus dūcet ā vōbīs initium.`
 12. **Mic 1:12** · ⚑ 3 · layout
    \q1 Dolent enim ob bonum (āmissum) **Marothēnsēs**, \q2 quoniam dēscendit **ā** **Jōvā** malum ad portam Hierosolymæ.
    - ⚑ **layout**: two lines for the BSB's three (*dēscendit ā Jōvā malum ad portam Hierosolymæ* one clause, no stop); Castellio's bracket *(āmissum)* kept (reader r1, 2026-12-09)
    - ⚑ *Marothēnsēs* decided: **doubt**: the people of Maroth, unknown to the lexicon; only the suffix *-ēnsēs* marked (as the settled *Axībēnsēs*, *Bēthēlēnsēs*), the stem left unmarked (no source). Take or leave (reader r1, 2026-12-09) (pipeline: Marothenses, unknown; no source)
-   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2709
-   - ⚑ *Jōvā* decided: *dēscendit ā Jōvā malum*, ablative with *ā*; the preview's *Jōva* (nominative) (reader r1, 2026-12-09) (pipeline: Jōva, settled; lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448)
+   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2715
+   - ⚑ *Jōvā* decided: *dēscendit ā Jōvā malum*, ablative with *ā*; the preview's *Jōva* (nominative) (reader r1, 2026-12-09) (pipeline: Jōva, settled; lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2948, jōvā 451)
    **Apply:** `Mic.1.12` la: `\v 12 Dolent enim ob bonum (amissum) Marothenses, quoniam descendit a Jova malum ad portam Hierosolymae.` → `\q1 \v 12 Dolent enim ob bonum (āmissum) Marothēnsēs, \q2 quoniam dēscendit ā Jōvā malum ad portam Hierosolymæ.`
 13. **Mic 1:13** · ⚑ 5 · layout
    \b \q1 Junge verēdīs currum, \q2 **incola** **Lāchīs**, \q1 quæ puellæ Sīōnī peccātī **prīncipium** fuistī, \q2 quoniam in tē **reperta** sunt Isrāēlītārum **peccāta**.
    - ⚑ **layout**: the BSB's stanza break at his sentence start; four lines as the BSB, the vocative *incola Lāchīs* its own line at his commas; *puellæ Sīōnī* lower case as printed (reader r1, 2026-12-09)
-   - ⚑ *incola* homograph: lexicon incola [MW] · incolā [MW]; Gaffiot incŏla; settled incola 11, incolā 3
+   - ⚑ *incola* homograph+settled: lexicon incola [MW] · incolā [MW]; Gaffiot incŏla; settled incola 12, incolā 3
    - ⚑ *Lāchīs* settled: settled lāchīs 5
    - ⚑ *prīncipium* homograph+settled: lexicon prīncipium [M] · prī̆ncipium [W]; Gaffiot prīncĭpĭum · prīnceps · Prīnceps; settled prīncipium 11
    - ⚑ *reperta* homograph: lexicon reperta [MW] · repertā [MW]; Gaffiot rĕperta · rĕpĕrĭō; settled reperta 2, repertā 1
@@ -127,17 +127,17 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 15. **Mic 1:15** · ⚑ 5 · layout
    \q1 Aliquandō dēpopulātōrem **tibi** indūcam, \q2 **incola** **Mārēsæ**, \q2 ad **Odollam** veniet Isrāēlītārum **glōria**.
    - ⚑ **layout**: three lines as the BSB, at his commas; his comma before *ad Odollam* (a new clause) kept as printed (reader r1, 2026-12-09)
-   - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1109
-   - ⚑ *incola* homograph: lexicon incola [MW] · incolā [MW]; Gaffiot incŏla; settled incola 11, incolā 3
+   - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1110
+   - ⚑ *incola* homograph+settled: lexicon incola [MW] · incolā [MW]; Gaffiot incŏla; settled incola 12, incolā 3
    - ⚑ *Mārēsæ* settled: settled mārēsæ 2
    - ⚑ *Odollam* unknown: no source
-   - ⚑ *glōria* homograph: lexicon glōria [MW] · glōriā [MW]; Gaffiot glōrĭa · glōrĭor; settled glōria 59, glōriā 43
+   - ⚑ *glōria* homograph: lexicon glōria [MW] · glōriā [MW]; Gaffiot glōrĭa · glōrĭor; settled glōria 60, glōriā 45
    **Apply:** `Mic.1.15` la: `\v 15 Aliquando depopulatorem tibi inducam, incola Maresae, ad Odollam veniet Israelitarum gloria.` → `\q1 \v 15 Aliquandō dēpopulātōrem tibi indūcam, \q2 incola Mārēsæ, \q2 ad Odollam veniet Isrāēlītārum glōria.`
 16. **Mic 1:16** · ⚑ 4 · layout
    \q1 Glabrēsce et tondēre ob tuārum dēliciārum **fīliōs**: \q1 habē **glabrētum**, quantum **aquila**, \q2 quippe illīs **ā** tē exsulantibus.
    - ⚑ **layout**: three lines for the BSB's four: *Glabrēsce et tondēre ob tuārum dēliciārum fīliōs* one clause (no stop), a lone *q1*; then his two clauses (reader r1, 2026-12-09)
-   - ⚑ *fīliōs* homograph+settled: lexicon fīlios [W] · fīliōs [MW]; Gaffiot fīlĭus; settled fīliōs 185
+   - ⚑ *fīliōs* homograph+settled: lexicon fīlios [W] · fīliōs [MW]; Gaffiot fīlĭus; settled fīliōs 186
    - ⚑ *glabrētum* settled: settled glabrētum 2
    - ⚑ *aquila* homograph+settled: lexicon Aquila [MW] · Aquilā [MW]; Gaffiot ăquĭla · Ăquĭla · ăquĭlus; settled aquila 12, aquilā 2
-   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2709
+   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2715
    **Apply:** `Mic.1.16` la: `\v 16 Glabresce et tondere ob tuarum deliciarum filios: habe glabretum, quantum aquila, quippe illis a te exsulantibus.` → `\q1 \v 16 Glabrēsce et tondēre ob tuārum dēliciārum fīliōs: \q1 habē glabrētum, quantum aquila, \q2 quippe illīs ā tē exsulantibus.`

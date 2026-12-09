@@ -892,19 +892,19 @@ Jonah.1	17	settled	-	17	-
 Jonah.2	10	settled	-	8	-		
 Jonah.3	10	settled	-	11	-		
 Jonah.4	11	settled	-	11	-		
-Mic.1	16	pending	-	-	-		
-Mic.2	13	pending	-	-	-		
-Mic.3	12	pending	-	-	-		
-Mic.4	13	pending	-	-	-		
-Mic.5	15	pending	-	-	-		
-Mic.6	16	pending	-	-	-		
-Mic.7	20	pending	-	-	-		
-Nah.1	15	fetched	-	15	-		
-Nah.2	13	fetched	-	13	-		
-Nah.3	19	fetched	-	19	-		
-Hab.1	17	fetched	-	17	-		
-Hab.2	20	fetched	-	20	-		
-Hab.3	19	fetched	-	19	-		
+Mic.1	16	settled	-	-	-		
+Mic.2	13	settled	-	-	-		
+Mic.3	12	settled	-	-	-		
+Mic.4	13	settled	-	-	-		
+Mic.5	15	settled	-	-	-		
+Mic.6	16	settled	-	-	-		
+Mic.7	20	settled	-	-	-		
+Nah.1	15	settled	-	15	-		
+Nah.2	13	settled	-	13	-		
+Nah.3	19	settled	-	19	-		
+Hab.1	17	settled	-	17	-		
+Hab.2	20	settled	-	20	-		
+Hab.3	19	settled	-	19	-		
 Zeph.1	18	settled	-	18	-		
 Zeph.2	15	settled	-	15	-		
 Zeph.3	20	settled	-	20	-		
@@ -924,10 +924,10 @@ Zech.11	17	pending	-	-	-
 Zech.12	14	pending	-	-	-		
 Zech.13	9	pending	-	-	-		
 Zech.14	21	pending	-	-	-		
-Mal.1	14	fetched	-	14	-		
-Mal.2	17	fetched	-	17	-		
-Mal.3	18	fetched	-	18	-		
-Mal.4	6	fetched	-	6	-		
+Mal.1	14	settled	-	14	-		
+Mal.2	17	settled	-	17	-		
+Mal.3	18	settled	-	18	-		
+Mal.4	6	settled	-	6	-		
 Tob.1		fetched	-	33	-		
 Tob.2		fetched	-	22	-		
 Tob.3		fetched	-	22	-		

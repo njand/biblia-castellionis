@@ -19,7 +19,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    \b \q1 **Quousque** **Jōva**, clāmante mē, nōn exaudiēs? \q2 mē apud tē injūstitiam conquerente, nōn succurrēs?
    - ⚑ **layout**: **the prophet's complaint (1:2–4) as verse on the BSB's lines**, *b q1* after the heading as Joel 1:2 and Isa 1:2; *Quousque* for the drop capital's *QVOVSQVE* (Joel's *Audite*); two lines for the BSB's four, one per question (each ablative absolute kept with its verb); his lower case after the question mark kept (a series of questions); **unquoted**, the prophet's own voice (the brief) (reader r1, 2026-12-09)
    - ⚑ *Quousque* capital: draft *QUOUSQUE*
-   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
+   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2972, jōvā 455
    **Apply:** `Hab.1.2` la: `\v 2 QUOUSQUE Jova, clamante me, non exaudies? me apud te injustitiam conquerente, non succurres?` → `\b \q1 \v 2 Quousque Jōva, clāmante mē, nōn exaudiēs? \q2 mē apud tē injūstitiam conquerente, nōn succurrēs?`
 3. **Hab 1:3** · ⚑ 2 · layout
    \q1 Cūr **facis**, ut inīquitātem videam, \q2 aspicis facinora, \q1 perniciem et injūstitiam habeō in cōnspectū, \q2 vigentque **lītēs** ac certāmina?
@@ -32,37 +32,37 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    \q1 Itaque **cessat** lēx, \q2 nec fīnem adipīscitur **jūs**, \q1 quoniam īnsontem circumvenit nocēns, \q2 ideōque **est** **perversa** jūrisdictiō.
    - ⚑ **layout**: four lines as the BSB, at his commas (reader r1, 2026-12-09)
    - ⚑ *cessat* homograph+settled: lexicon cessat [MW] · cessāt [W]; Gaffiot cessō; settled cessat 4
-   - ⚑ *jūs* homograph+settled: lexicon iūs [MW] · Īūs [W]; Gaffiot jūs · ĭō; settled jūs 126
-   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5127
+   - ⚑ *jūs* homograph+settled: lexicon iūs [MW] · Īūs [W]; Gaffiot jūs · ĭō; settled jūs 128
+   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5172
    - ⚑ *perversa* homograph+settled: lexicon perversa [MW] · perversā [MW]; Gaffiot pervertō; settled perversa 3
    **Apply:** `Hab.1.4` la: `\v 4 Itaque cessat lex, nec finem adipiscitur jus, quoniam insontem circumvenit nocens, ideoque est perversa jurisdictio.` → `\q1 \v 4 Itaque cessat lēx, \q2 nec fīnem adipīscitur jūs, \q1 quoniam īnsontem circumvenit nocēns, \q2 ideōque est perversa jūrisdictiō.`
 5. **Hab 1:5** · ⚑ 2 · layout
    \b \q1 Aspicite per gentēs, \q2 et cernite **admīrābundī**, \q1 quoniam fīet **opus** vestrō tempore, \q2 quod vōbīs dictū videātur incrēdibile.
    - ⚑ **layout**: **the Lord's answer (1:5–11), unquoted** as the oracle (the brief; Hosea's convention), where the BSB opens “ here and closes at 1:11: no frame introduces it; the BSB's stanza break at his sentence start (the KJV's ¶); four lines at his commas (the BSB's five) (reader r1, 2026-12-09)
    - ⚑ *admīrābundī* settled: settled admīrābundī 1
-   - ⚑ *opus* homograph+settled: lexicon Opūs [W] · opus [MW]; Gaffiot ŏpus; settled opus 229
+   - ⚑ *opus* homograph+settled: lexicon Opūs [W] · opus [MW]; Gaffiot ŏpus; settled opus 230
    - spelling (approved rules): Adspicite → Aspicite
    **Apply:** `Hab.1.5` la: `\v 5 Adspicite per gentes, et cernite admirabundi, quoniam fiet opus vestro tempore, quod vobis dictu videatur incredibile.` → `\b \q1 \v 5 Aspicite per gentēs, \q2 et cernite admīrābundī, \q1 quoniam fīet opus vestrō tempore, \q2 quod vōbīs dictū videātur incrēdibile.`
 6. **Hab 1:6** · ⚑ 2 · layout
    \q1 Nam ego Chaldæōs suscitātūrus sum, \q2 acerbam festīnamque gentem, \q1 vādentem, quam **lātē** **terra** patet, \q2 ad occupandās habitātiōnēs nōn suās.
    - ⚑ **layout**: four lines as the BSB, at his commas (reader r1, 2026-12-09)
    - ⚑ *lātē* homograph+settled: lexicon latē [MW] · lāte [MW] · lātē [MW]; Gaffiot lātē · Latē · fĕrō; settled lātē 8, latē 1
-   - ⚑ *terra* homograph: lexicon Terra [MW] · Terrā [MW]; Gaffiot terra · Terra; settled terrā 389, terra 182
+   - ⚑ *terra* homograph: lexicon Terra [MW] · Terrā [MW]; Gaffiot terra · Terra; settled terrā 390, terra 186
    **Apply:** `Hab.1.6` la: `\v 6 Nam ego Chaldaeos suscitaturus sum, acerbam festinamque gentem, vadentem, quam late terra patet, ad occupandas habitationes non suas.` → `\q1 \v 6 Nam ego Chaldæōs suscitātūrus sum, \q2 acerbam festīnamque gentem, \q1 vādentem, quam lātē terra patet, \q2 ad occupandās habitātiōnēs nōn suās.`
 7. **Hab 1:7** · ⚑ 5 · layout
    \q1 **Ea** **horribilis** **est**, ac **terribilis**, \q2 ortō ex **ipsā** ejus jūre ac dignitāte:
    - ⚑ **layout**: two lines as the BSB; his colon runs the sentence into 1:8 (*suntque*) (reader r1, 2026-12-09)
-   - ⚑ *Ea* homograph: lexicon ea [MW] · eā [MW]; Gaffiot ĕă · ĕā · ĭs; settled ea 441, eā 425
+   - ⚑ *Ea* homograph: lexicon ea [MW] · eā [MW]; Gaffiot ĕă · ĕā · ĭs; settled ea 446, eā 430
    - ⚑ *horribilis* homograph: lexicon horribilis [MW] · horribilīs [MW]; Gaffiot horrĭbĭlis
-   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5127
-   - ⚑ *terribilis* homograph+settled: lexicon terribilis [MW] · terribilīs [MW]; Gaffiot terrĭbĭlis; settled terribilis 15
-   - ⚑ *ipsā* decided: *ortō ex ipsā ejus jūre ac dignitāte*, ablative with *ex*, agreeing with *dignitāte* (and *jūre*); the preview's *ipsa* (nominative) has no place in the phrase (reader r1, 2026-12-09) (pipeline: ipsa, settled; lexicon ipsa [MW] · ipsā [MW]; Gaffiot ipsĕ; settled ipsa 99, ipsā 23)
+   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5172
+   - ⚑ *terribilis* homograph+settled: lexicon terribilis [MW] · terribilīs [MW]; Gaffiot terrĭbĭlis; settled terribilis 16
+   - ⚑ *ipsā* decided: *ortō ex ipsā ejus jūre ac dignitāte*, ablative with *ex*, agreeing with *dignitāte* (and *jūre*); the preview's *ipsa* (nominative) has no place in the phrase (reader r1, 2026-12-09) (pipeline: ipsa, settled; lexicon ipsa [MW] · ipsā [MW]; Gaffiot ipsĕ; settled ipsa 100, ipsā 24)
    **Apply:** `Hab.1.7` la: `\v 7 Ea horribilis est, ac terribilis, orto ex ipsa ejus jure ac dignitate:` → `\q1 \v 7 Ea horribilis est, ac terribilis, \q2 ortō ex ipsā ejus jūre ac dignitāte:`
 8. **Hab 1:8** · ⚑ 2 · layout
    \q1 suntque et tigribus vēlōciōrēs ejus equī, \q2 et vespertīnīs lupīs **ācriōrēs**, \q1 et diffūsī equitēs procul adveniunt, \q2 advolantēs, ut ad vorandum properāns **aquila**.
    - ⚑ **layout**: lower case at the verse start (his sentence from 1:7's colon); four lines for the BSB's six: *advolantēs, ut … aquila* kept together (the participle and its simile) (reader r1, 2026-12-09)
    - ⚑ *ācriōrēs* decided: comparative of *ācer* (Gaffiot *ācer*, sharp, fierce; *ăcer* is the maple), with *lupīs* (*fiercer than wolves*); the lexicon's M *ācriōrēs*; the preview took W's *acriōrēs* (reader r1, 2026-12-09) (pipeline: acriōrēs, homograph; lexicon acriōrēs [W] · ācriōrēs [M]; Gaffiot ăcĕr · ācer)
-   - ⚑ *aquila* homograph+settled: lexicon Aquila [MW] · Aquilā [MW]; Gaffiot ăquĭla · Ăquĭla · ăquĭlus; settled aquila 12, aquilā 2
+   - ⚑ *aquila* homograph+settled: lexicon Aquila [MW] · Aquilā [MW]; Gaffiot ăquĭla · Ăquĭla · ăquĭlus; settled aquila 13, aquilā 2
    **Apply:** `Hab.1.8` la: `\v 8 suntque et tigribus velociores ejus equi, et vespertinis lupis acriores, et diffusi equites procul adveniunt, advolantes, ut ad vorandum properans aquila.` → `\q1 \v 8 suntque et tigribus vēlōciōrēs ejus equī, \q2 et vespertīnīs lupīs ācriōrēs, \q1 et diffūsī equitēs procul adveniunt, \q2 advolantēs, ut ad vorandum properāns aquila.`
 9. **Hab 1:9** · ⚑ 1 · layout
    \q1 Ūniversī ad sæviendum veniunt, \q2 faciem habentēs occursū similem eurō, \q2 captīvōs **arēnātim** collēctūrī.
@@ -78,25 +78,25 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 11. **Hab 1:11** · ⚑ 3 · layout
    \q1 **Sed** aliquandō spīritū glīscēns trānsībit modum, \q1 committetque crīmen, \q2 suās illās **vīrēs** **Deō** suō tribuēns.
    - ⚑ **layout**: three lines for the BSB's four (*spīritū glīscēns trānsībit modum* one clause for its first pair); the Lord's answer ends here (the BSB's ” not taken: unquoted) (reader r1, 2026-12-09)
-   - ⚑ *Sed* homograph+settled: lexicon sed [MW] · sēd [W]; Gaffiot sēd · sĕd · sē; settled sed 1647
-   - ⚑ *vīrēs* homograph+settled: lexicon virēs [MW] · vīrēs [MW]; Gaffiot vīrēs · vĭrĕō; settled vīrēs 63
-   - ⚑ *Deō* homograph+settled: lexicon Deō [MW] · Dēō [W]; Gaffiot dĕus; settled deō 656
+   - ⚑ *Sed* homograph+settled: lexicon sed [MW] · sēd [W]; Gaffiot sēd · sĕd · sē; settled sed 1650
+   - ⚑ *vīrēs* homograph+settled: lexicon virēs [MW] · vīrēs [MW]; Gaffiot vīrēs · vĭrĕō; settled vīrēs 64
+   - ⚑ *Deō* homograph+settled: lexicon Deō [MW] · Dēō [W]; Gaffiot dĕus; settled deō 658
    **Apply:** `Hab.1.11` la: `\v 11 Sed aliquando spiritu gliscens transibit modum, committetque crimen, suas illas vires Deo suo tribuens.` → `\q1 \v 11 Sed aliquandō spīritū glīscēns trānsībit modum, \q1 committetque crīmen, \q2 suās illās vīrēs Deō suō tribuēns.`
 12. **Hab 1:12** · ⚑ 7 · layout
    \b \q1 Nīmīrum tū antīquus **es**, \q2 **Jōva** mī **sānctē** Deus, \q2 nōn moriēmur: \q1 tū **Jōva**, **eum** pœnæ dēstināstī: \q1 tū, **ō** nūmen, **eum** ad pūniendum fundāstī.
    - ⚑ **layout**: **the prophet's second complaint (1:12–17), unquoted**; the BSB's stanza break at his sentence start (the KJV's ¶); five lines for the BSB's seven: *tū Jōva, eum pœnæ dēstināstī* and *tū, ō nūmen, eum … fundāstī* each one clause (the vocatives inside), so *q1 q1*; his statement *Nīmīrum tū antīquus es* kept as printed where the KJV and BSB ask (reader r1, 2026-12-09)
-   - ⚑ *es* homograph+settled: lexicon es [MW] · ēs [MW]; Gaffiot ĕs · ēs · æs; settled es 383
-   - ⚑ *Jōva* ×2 homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
+   - ⚑ *es* homograph+settled: lexicon es [MW] · ēs [MW]; Gaffiot ĕs · ēs · æs; settled es 385
+   - ⚑ *Jōva* ×2 homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2972, jōvā 455
    - ⚑ *sānctē* homograph+settled: lexicon sāncte [MW] · sānctē [M]; Gaffiot sānctē · sancĭō · sānctus; settled sānctē 20, sāncte 2
-   - ⚑ *eum* ×2 homograph+settled: lexicon eum [MW] · Ēum [M]; Gaffiot ĕum · ĕōs · Ēōs; settled eum 1964
-   - ⚑ *ō* homograph+settled: lexicon O [W] · ō [MW] · ō̆ [W]; Gaffiot o · ō; settled ō 302
+   - ⚑ *eum* ×2 homograph+settled: lexicon eum [MW] · Ēum [M]; Gaffiot ĕum · ĕōs · Ēōs; settled eum 1972
+   - ⚑ *ō* homograph+settled: lexicon O [W] · ō [MW] · ō̆ [W]; Gaffiot o · ō; settled ō 312
    **Apply:** `Hab.1.12` la: `\v 12 Nimirum tu antiquus es, Jova mi sancte Deus, non moriemur: tu Jova, eum poenae destinasti: tu, o numen, eum ad puniendum fundasti.` → `\b \q1 \v 12 Nīmīrum tū antīquus es, \q2 Jōva mī sānctē Deus, \q2 nōn moriēmur: \q1 tū Jōva, eum pœnæ dēstināstī: \q1 tū, ō nūmen, eum ad pūniendum fundāstī.`
 13. **Hab 1:13** · ⚑ 3 · layout
    \q1 Quī pūriōribus **es** oculīs, quam ut scelus videās, \q2 nec aspicere facinus **potes**: \q1 cūr, aspiciēns perfidiōsōs, dissimulās, \q2 dum absorbet improbus meliōrem **sē**:
    - ⚑ **layout**: four lines for the BSB's six: *cūr, aspiciēns perfidiōsōs, dissimulās* one clause (the participle inside it); his colon at the end runs the question on into 1:14 (*facisque … quadrupedēs?*), kept (reader r1, 2026-12-09)
-   - ⚑ *es* homograph+settled: lexicon es [MW] · ēs [MW]; Gaffiot ĕs · ēs · æs; settled es 383
+   - ⚑ *es* homograph+settled: lexicon es [MW] · ēs [MW]; Gaffiot ĕs · ēs · æs; settled es 385
    - ⚑ *potes* homograph+settled: lexicon potes [MW] · potēs [W] · pōtēs [MW]; Gaffiot potes · possum · pōtō; settled potes 17
-   - ⚑ *sē* homograph+settled: lexicon se [W] · sē [MW]; Gaffiot sē; settled sē 1167
+   - ⚑ *sē* homograph+settled: lexicon se [W] · sē [MW]; Gaffiot sē; settled sē 1172
    - spelling (approved rules): adspicere → aspicere, adspiciens → aspiciens
    **Apply:** `Hab.1.13` la: `\v 13 Qui purioribus es oculis, quam ut scelus videas, nec adspicere facinus potes: cur, adspiciens perfidiosos, dissimulas, dum absorbet improbus meliorem se:` → `\q1 \v 13 Quī pūriōribus es oculīs, quam ut scelus videās, \q2 nec aspicere facinus potes: \q1 cūr, aspiciēns perfidiōsōs, dissimulās, \q2 dum absorbet improbus meliōrem sē:`
 14. **Hab 1:14** · ⚑ 2 · layout
@@ -114,7 +114,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    \q1 Itaque ēverriculō cassīque suō sacrificat atque **adolet**, \q1 quod per **ea** opīmam condiciōnem, pinguemque **vīctum** habeat.
    - ⚑ **layout**: two lines for the BSB's four: *sacrificat atque adolet* one clause, and *quod … condiciōnem, pinguemque vīctum habeat* one clause (two objects of *habeat*) (reader r1, 2026-12-09)
    - ⚑ *adolet* homograph: lexicon adolet [MW] · adolēt [W]; Gaffiot ădŏlĕō · ădŏlēscō
-   - ⚑ *ea* homograph: lexicon ea [MW] · eā [MW]; Gaffiot ĕă · ĕā · ĭs; settled ea 441, eā 425
+   - ⚑ *ea* homograph: lexicon ea [MW] · eā [MW]; Gaffiot ĕă · ĕā · ĭs; settled ea 446, eā 430
    - ⚑ *vīctum* homograph+settled: lexicon victum [MW] · vīctum [MW]; Gaffiot victum · vīctum · victus; settled vīctum 60, victum 2
    - spelling (approved rules): conditionem → condicionem
    **Apply:** `Hab.1.16` la: `\v 16 Itaque everriculo cassique suo sacrificat atque adolet, quod per ea opimam conditionem, pinguemque victum habeat.` → `\q1 \v 16 Itaque ēverriculō cassīque suō sacrificat atque adolet, \q1 quod per ea opīmam condiciōnem, pinguemque vīctum habeat.`

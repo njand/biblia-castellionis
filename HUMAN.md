@@ -2,6 +2,25 @@
 
 ## Now
 
+- **The -ias names made long, applied** (2026-12-09, your "Apply both sections"): `data/review/ias-names.md`. Every
+  name from Hebrew *-yāh* with a consonant before the *i* now has *-īās*, *-īæ*, *-īam*, *-īā*: 74 names, 617 words
+  in 21 books (*Ezechīās*, *Āzarīās*, *Tōbīās*, *Abdīās*, *Sophonīās*, *Ochozīās*, *Godolīās*…), with Obadiah's and
+  Zephaniah's `\h`/`\toc`/`\mt1` lines by hand. The evidence: the stress (the Greek accent, Wiktionary's
+  ecclesiastical IPA, Spanish *Ezequías*, *Abdías*, *Sofonías*, Italian *Ezechìa*), and Wiktionary's long *ī*
+  under the I-/H- spellings the first version's lookups missed. *Ezechīās* reverses your 11-23 call. One generated
+  line was wrong and left out: Judg 6:25 *āram Baaliam* is the adjective (Baal's altar), not Bealiah. The rule is
+  in `brief.md`'s Macrons; 253 rows in ten `data/decisions/*.forms.tsv` lengthened to match, so later proposals
+  follow it. The *-aiās*/*-eiās* names (*Ēsāiās*, *Banaiās*…) stay short; the adjective *Ezechiānī* (2 Kgs 19:5)
+  left as it is. For Zechariah, still in draft: its *Tobias* (6:10, 6:14) should come out *Tōbīās* when proposed.
+  Gold rebuilt; tests pass. Not committed.
+- **Ablative -ā fixes and speech tags applied** (2026-12-09, your "Apply both"): `data/review/ablative-a-fixes.md`
+  (53 one-word fixes of the final *-a*: 44 ablatives written short, 31 of them in Ezekiel, from 9:1 *magnā vōce*; 8
+  the other way, e.g. Isa 26:3 *Nātūra*, Josh 22:16–17 *rēs pūblica*; Ezek 14:10 *eādem… culpā* as recommended) and
+  `data/review/speech-tags.md` (79 tags: 31 quotations closed and reopened around a narrator's tag, e.g. Ezek 37:4
+  *“Vāticināre,” inquit mihi, “ad hæc ossa…”*; 48 to commas; 4 asides kept). 135 Apply lines written to 26 books;
+  gold rebuilt; tests pass. Left: Micah 4:6 *(inquit Jōva,)* and Nahum 2:13 *(inquit armipotēns
+  Jōva,)*, in books settled after the sweep: two more for the same treatment (commas). Still to plan: the
+  punctuation and capitals, Lamentations' acrostic letters. Not committed.
 - **Isaiah 1–66 settled for now, with seven notes** (2026-12-04, your "After the quota resets, do all of the remaining work on Isaiah, apply your recommendations … Then commit and push", to `data/review/isa1-66-edition.md`): `text/ISA.usfm`, titled `\mt2 Vātēs` / `\mt1 Ēsāiās`; verse and prose on the BSB's lines. Notes at **7:14** (*puella*, with Castellio's own reason for Matthew's *virgō*), **10:17** *Augustus*, **12:2** and **26:4** *Ja*, **21:8** the lion, **56:8** the beasts gathered, **66:4** *īnfantēs*; 65:11 and 40:3 left out. Applied as recommended: 1573's words at 3:12 *infāmēs*, 19:4, 47:9, 49:23; 58:4 *cædendum*; the prophet *Ēsāiās* (the draft had *Esajas*) and *Ēsaraddōn*, *Charram*, *Nisrōchī*, *Phaca*, *Razīn*, *Azōtum*, *Tartān* as 2 Kings; 25 spelling rules; the printed text's four long-ſ words. The six slips in settled books (`edition-fixes.md` items 463–468: 2 Kgs 19:28, 19:33 *eādem*; Job 29:3, 33:30, 37:3 *conlūstr-*; 1 Kgs 4:22 *vīctus*) applied on your "Yes, apply them" (2026-12-07). **Waiting on you**: the footnote findings for the transcription (point 10). Worth your look: 3:12 *infāmēs* against 1738's *infantes* (the Hebrew's "children"), and 56:8's note, the closest call. Gold rebuilt; ledger settled; the draft and its preview removed; tests and build checked.
 - **Isaiah's printed text approved for now** (2026-12-04, your "Yes, as recommended", to
   `data/review/isa1-66-transcription.md`): `text/orig/ISA.usfm`, titled `\mt2 VATES.` / `\mt1 ESAIAS.` as leaf 819

@@ -14,7 +14,7 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    \p **Audīte**, quæsō, quid **Jōva** **dīcat**. \b \q1 Age, contende cum montibus, \q2 audiantque collēs tuam **vōcem**:
    - ⚑ **layout**: the chapter's start at 1738's drop capital (the draft's \p kept); **the call to hear as prose** (the BSB's *m*: *Hear now what the LORD says:*), then `\b \q1` and verse on the BSB's two lines, as the settled Amos 1:3, 2:1 (formula prose, verse after the `\b`); **unquoted**: *Audīte … quid Jōva dīcat* and the Lord's charge *Age, contende* are the oracle's own voice, as Amos 3:1 *Audīte dictum hoc, quod vōbīs prōnūntiat Jōva* and Hosea (the BSB's “ … ’” 6:1–5 not taken); his colon at the end kept, the sentence running into 6:2 (reader r2, 2026-12-09)
    - ⚑ *Audīte* homograph+settled: lexicon audīte [MW] · audītē [M]; Gaffiot audĭō; settled audīte 115
-   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
+   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2948, jōvā 451
    - ⚑ *dīcat* homograph+settled: lexicon dicat [MW] · dīcat [MW]; Gaffiot dĭcō · dīcō; settled dīcat 43
    - ⚑ *vōcem* homograph+settled: lexicon vocem [MW] · vōcem [MW]; Gaffiot vŏcō · vōx; settled vōcem 133, vocem 1
    **Apply:** `Mic.6.1` la: `\p \v 1 Audite, quaeso, quid Jova dicat. Age, contende cum montibus, audiantque colles tuam vocem:` → `\p \v 1 Audīte, quæsō, quid Jōva dīcat. \b \q1 Age, contende cum montibus, \q2 audiantque collēs tuam vōcem:`
@@ -22,10 +22,10 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    \q1 **audīte**, **ō** montēs, contentiōnem **Jōvæ**, \q2 et **ēdūra** terræ fundāmenta: \q1 nam **Jōvæ** **est** cum suō **populō**, et cum **Isrāēlītīs**, contentiō ac **contrōversia**.
    - ⚑ **layout**: the sentence going on from 6:1's colon (*audīte* lower case); three lines for the BSB's four: *nam Jōvæ est cum suō populō, et cum Isrāēlītīs, contentiō ac contrōversia* one line (the comma pair round *et cum Isrāēlītīs* is inside the clause) (reader r2, 2026-12-09)
    - ⚑ *audīte* homograph+settled: lexicon audīte [MW] · audītē [M]; Gaffiot audĭō; settled audīte 115
-   - ⚑ *ō* homograph+settled: lexicon O [W] · ō [MW] · ō̆ [W]; Gaffiot o · ō; settled ō 302
-   - ⚑ *Jōvæ* ×2 homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1848
+   - ⚑ *ō* homograph+settled: lexicon O [W] · ō [MW] · ō̆ [W]; Gaffiot o · ō; settled ō 306
+   - ⚑ *Jōvæ* ×2 homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1868
    - ⚑ *ēdūra* decided: the adjective *ēdūrus* (very hard; the BSB's *enduring foundations*), neuter plural with *fundāmenta*, vocative with *ō montēs*; the preview's *ēdūrā* is the imperative of *ēdūrō*, the only form the lexicon knows (reader r2, 2026-12-09) (pipeline: ēdūrā, lexicon; lexicon ēdūrā [W]; Gaffiot ēdūrō)
-   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5127
+   - ⚑ *est* homograph+settled: lexicon est [MW] · ēst [MW]; Gaffiot est · ēst · ĕdō; settled est 5148
    - ⚑ *populō* homograph+settled: lexicon populō [MW] · pōpulō [MW]; Gaffiot pŏpŭlō · pŏpŭlus · pōpŭlus; settled populō 201, pōpulō 1
    - ⚑ *Isrāēlītīs* homograph+settled: lexicon Isrāēlītis [M] · Isrāēlītīs [MW]; Gaffiot Isrāēlītis · Isrāēlītæ; settled isrāēlītīs 416, isrāēlītis 3
    - ⚑ *contrōversia* homograph: lexicon contrōversia [MW] · contrōversiā [MW]; Gaffiot contrōversĭa; settled contrōversia 5, contrōversiā 2
@@ -33,15 +33,15 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 3. **Mic 6:3** · ⚑ 3 · layout
    \b \q1 Mī **populus**, quid **tibi** fēcī? \q2 aut quid tē læsī? respondē **mihi**:
    - ⚑ **layout**: the BSB's stanza break at his sentence start; two lines as the BSB; *aut* lower case after his question mark kept (a series of questions, Hos r3's 11:8); the Lord's plea to his people **unquoted** (the oracle; the BSB nests it in ‘…’) (reader r2, 2026-12-09)
-   - ⚑ *populus* homograph+settled: lexicon populus [MW] · pōpulus [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populus 236
-   - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1109
-   - ⚑ *mihi* homograph+settled: lexicon mihī [M] · mihī̆ [W]; Gaffiot mĭhĭ · ĕgŏ; settled mihi 1363
+   - ⚑ *populus* homograph+settled: lexicon populus [MW] · pōpulus [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populus 239
+   - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1110
+   - ⚑ *mihi* homograph+settled: lexicon mihī [M] · mihī̆ [W]; Gaffiot mĭhĭ · ĕgŏ; settled mihi 1365
    **Apply:** `Mic.6.3` la: `\v 3 Mi populus, quid tibi feci? aut quid te laesi? responde mihi:` → `\b \q1 \v 3 Mī populus, quid tibi fēcī? \q2 aut quid tē læsī? respondē mihi:`
 4. **Mic 6:4** · ⚑ 5 · layout
    \q1 quī tē ex Ægyptō ēdūxī, \q2 et ex **servitūtis** domō redēmī, \q1 præmissō **tibi** **Mōse**, **Aharōne** et **Marīā**.
    - ⚑ **layout**: three lines for the BSB's four, at his commas (*præmissō tibi Mōse, Aharōne et Marīā* one ablative absolute) (reader r2, 2026-12-09)
    - ⚑ *servitūtis* homograph+settled: lexicon servitūtis [MW] · servitūtīs [M]; Gaffiot servĭtūs; settled servitūtis 17
-   - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1109
+   - ⚑ *tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1110
    - ⚑ *Mōse* homograph+settled: lexicon Mōse [W] · Mōsē [W]; Gaffiot Mōsēs; settled mōse 75
    - ⚑ *Aharōne* settled: settled aharōne 38
    - ⚑ *Marīā* decided: ablative in the absolute *præmissō tibi Mōse, Aharōne et Marīā*, as *Mōse*, *Aharōne* beside it; the settled Miriam *Marīa*, *Marīam* (Exodus, Numbers); the preview's *Marīa* a nominative (reader r2, 2026-12-09) (pipeline: Marīa, settled; lexicon Maria [MW] · Mariā [MW] · Marīa [MW] · Marīā [MW]; Gaffiot Măria · măre · mărĭum; settled marīa 41, marīā 6, maria 3)
@@ -49,45 +49,45 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 5. **Mic 6:5** · ⚑ 8 · layout
    \q1 Mī **populus**, recordāre quæsō, quid statuerit Mōabītārum rēx **Balacus**, \q2 et quid **eī** responderit **Balaamus** **Beōris** fīlius, \q1 **ā** **Sittīmō** ad Galgala, \q2 ut **Jōvæ** innocentiam intellegās.
    - ⚑ **layout**: four lines as the BSB, at his commas; the oracle's plea ends here unquoted (the BSB's closing ’” not taken) (reader r2, 2026-12-09)
-   - ⚑ *populus* homograph+settled: lexicon populus [MW] · pōpulus [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populus 236
+   - ⚑ *populus* homograph+settled: lexicon populus [MW] · pōpulus [MW]; Gaffiot pŏpŭlus · pōpŭlus; settled populus 239
    - ⚑ *Balacus* settled: settled balacus 21
-   - ⚑ *eī* homograph+settled: lexicon ei [MW] · eī [MW] · eī̆ [W] · Ēī [MW]; Gaffiot ĕī · ei · ĕōs; settled eī 1345
+   - ⚑ *eī* homograph+settled: lexicon ei [MW] · eī [MW] · eī̆ [W] · Ēī [MW]; Gaffiot ĕī · ei · ĕōs; settled eī 1346
    - ⚑ *Balaamus* settled: settled balaamus 23
    - ⚑ *Beōris* settled: settled beōris 10
-   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2709
+   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2715
    - ⚑ *Sittīmō* settled: settled sittīmō 3
-   - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1848
+   - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1868
    - spelling (approved rules): intelligas → intellegas
    **Apply:** `Mic.6.5` la: `\v 5 Mi populus, recordare quaeso, quid statuerit Moabitarum rex Balacus, et quid ei responderit Balaamus Beoris filius, a Sittimo ad Galgala, ut Jovae innocentiam intelligas.` → `\q1 \v 5 Mī populus, recordāre quæsō, quid statuerit Mōabītārum rēx Balacus, \q2 et quid eī responderit Balaamus Beōris fīlius, \q1 ā Sittīmō ad Galgala, \q2 ut Jōvæ innocentiam intellegās.`
 6. **Mic 6:6** · ⚑ 6 · layout
    \b \q1 Quānam rē **Jōvam** interpellem, \q2 **genua** flectēns sublīmī **Deō**? \q1 interpellem **eum** victimīs, \q2 **vitulīs** **hōrnīs**?
    - ⚑ **layout**: the BSB's stanza break (the KJV's ¶) at his sentence start; four lines as the BSB; *interpellem* lower case after his question mark kept (a series); **the questions 6:6–7 unquoted**: no verb of saying frames them, the BSB does not quote them, and they are the book's voice (the prophet speaking in the people's person), as Hosea's unframed first persons (reader r2, 2026-12-09)
-   - ⚑ *Jōvam* homograph+settled: lexicon Iōvam [W] · Īovam [W]; Gaffiot Jŏva; settled jōvam 916
+   - ⚑ *Jōvam* homograph+settled: lexicon Iōvam [W] · Īovam [W]; Gaffiot Jŏva; settled jōvam 921
    - ⚑ *genua* homograph+settled: lexicon Genua [MW] · Genuā [MW]; Gaffiot Gĕnŭa · Gĕnāva · gĕnu; settled genua 16
    - ⚑ *Deō* homograph+settled: lexicon Deō [MW] · Dēō [W]; Gaffiot dĕus; settled deō 656
-   - ⚑ *eum* homograph+settled: lexicon eum [MW] · Ēum [M]; Gaffiot ĕum · ĕōs · Ēōs; settled eum 1964
+   - ⚑ *eum* homograph+settled: lexicon eum [MW] · Ēum [M]; Gaffiot ĕum · ĕōs · Ēōs; settled eum 1965
    - ⚑ *vitulīs* homograph+settled: lexicon Vītulīs [M] · vitulīs [MW]; Gaffiot vĭtŭla · Vītŭla · vĭtŭlus; settled vitulīs 3
    - ⚑ *hōrnīs* homograph: lexicon hornīs [M] · hōrnīs [W]
    **Apply:** `Mic.6.6` la: `\v 6 Quanam re Jovam interpellem, genua flectens sublimi Deo? interpellem eum victimis, vitulis hornis?` → `\b \q1 \v 6 Quānam rē Jōvam interpellem, \q2 genua flectēns sublīmī Deō? \q1 interpellem eum victimīs, \q2 vitulīs hōrnīs?`
 7. **Mic 6:7** · ⚑ 7 · layout
    \q1 Dēlectābitur **ne** **Jōva** arietum mīllibus? \q2 aut dēnīs fluviōrum oleī mīllibus? \q1 dem **ne** **meum** prīmōgenitum, peccātī **meī** victimam? \q2 **meī** **ventris** frūctum, animæ meæ piāculum?
    - ⚑ **layout**: four lines as the BSB, at his question marks; lower case after them kept (a series); *Dēlectābitur ne*, *dem ne*: the enclitic printed apart, the draft's words (forms rows) (reader r2, 2026-12-09)
-   - ⚑ *ne* decided: the enclitic *-ne* printed apart (*Dēlectābitur ne Jōva …?*), short, as the settled *Pretiōsus ne mihi fīlius est …?*, *is ne vīvet?*; the preview's *nē* is the negative (reader r2, 2026-12-09) (pipeline: nē, lexicon; lexicon nē [MW]; Gaffiot nē · nĕ; settled nē 1478, ne 5)
-   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
-   - ⚑ *ne* decided: the enclitic printed apart (*dem ne meum prīmōgenitum …?*), short, as #1 (reader r2, 2026-12-09) (pipeline: nē, lexicon; lexicon nē [MW]; Gaffiot nē · nĕ; settled nē 1478, ne 5)
-   - ⚑ *meum* homograph+settled: lexicon meum [MW] · mēum [MW]; Gaffiot mēum · Meum · mĕus; settled meum 473
-   - ⚑ *meī* ×2 homograph+settled: lexicon meī [MW] · mēī [MW]; Gaffiot ĕgŏ · mēum · Meum; settled meī 403
+   - ⚑ *ne* decided: the enclitic *-ne* printed apart (*Dēlectābitur ne Jōva …?*), short, as the settled *Pretiōsus ne mihi fīlius est …?*, *is ne vīvet?*; the preview's *nē* is the negative (reader r2, 2026-12-09) (pipeline: nē, lexicon; lexicon nē [MW]; Gaffiot nē · nĕ; settled nē 1483, ne 5)
+   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2948, jōvā 451
+   - ⚑ *ne* decided: the enclitic printed apart (*dem ne meum prīmōgenitum …?*), short, as #1 (reader r2, 2026-12-09) (pipeline: nē, lexicon; lexicon nē [MW]; Gaffiot nē · nĕ; settled nē 1483, ne 5)
+   - ⚑ *meum* homograph+settled: lexicon meum [MW] · mēum [MW]; Gaffiot mēum · Meum · mĕus; settled meum 475
+   - ⚑ *meī* ×2 homograph+settled: lexicon meī [MW] · mēī [MW]; Gaffiot ĕgŏ · mēum · Meum; settled meī 405
    - ⚑ *ventris* homograph+settled: lexicon ventris [MW] · ventrīs [W]; Gaffiot ventĕr; settled ventris 11
    **Apply:** `Mic.6.7` la: `\v 7 Delectabitur ne Jova arietum millibus? aut denis fluviorum olei millibus? dem ne meum primogenitum, peccati mei victimam? mei ventris fructum, animae meae piaculum?` → `\q1 \v 7 Dēlectābitur ne Jōva arietum mīllibus? \q2 aut dēnīs fluviōrum oleī mīllibus? \q1 dem ne meum prīmōgenitum, peccātī meī victimam? \q2 meī ventris frūctum, animæ meæ piāculum?`
 8. **Mic 6:8** · ⚑ 8 · layout
    \b \q1 **Tibi** ipse dēclārāvit, **ō** **homō**, quid bonum **sit**, \q2 et quid **ā** tē exigat **Jōva**: \q1 vidēlicet ut æquum faciās, et pietātem **amēs**, \q2 tēque **summissē** gerās ergā Deum tuum.
    - ⚑ **layout**: the BSB's stanza break at his sentence start; four lines as the BSB, at his commas and colon (*ut æquum faciās, et pietātem amēs* one line, as the BSB's *to act justly, to love mercy*); the prophet's answer unquoted (reader r2, 2026-12-09)
-   - ⚑ *Tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1109
-   - ⚑ *ō* homograph+settled: lexicon O [W] · ō [MW] · ō̆ [W]; Gaffiot o · ō; settled ō 302
+   - ⚑ *Tibi* homograph+settled: lexicon tibī [M] · tibī̆ [W]; Gaffiot tĭbĭ · tū; settled tibi 1110
+   - ⚑ *ō* homograph+settled: lexicon O [W] · ō [MW] · ō̆ [W]; Gaffiot o · ō; settled ō 306
    - ⚑ *homō* homograph+settled: lexicon homō [M] · homō̆ [W]; Gaffiot hŏmō; settled homō 401
-   - ⚑ *sit* homograph+settled: lexicon sit [MW] · sīt [W]; Gaffiot sĭnō · sum; settled sit 748
-   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2709
-   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2909, jōvā 448
+   - ⚑ *sit* homograph+settled: lexicon sit [MW] · sīt [W]; Gaffiot sĭnō · sum; settled sit 749
+   - ⚑ *ā* homograph+settled: lexicon A [W] · aͣ [W] · ā [MW]; Gaffiot a · ā; settled ā 2715
+   - ⚑ *Jōva* homograph+settled: lexicon Iōva [W] · Iōvā [W] · Īova [W] · Īovā [W]; Gaffiot Jŏva; settled jōva 2948, jōvā 451
    - ⚑ *amēs* decided: present subjunctive of *amō* after *ut* (*ut æquum faciās, et pietātem amēs*), as *faciās*, *gerās*; the preview's *ames* is the noun (a pole) (reader r2, 2026-12-09) (pipeline: ames, homograph; lexicon ames [MW] · amēs [MW]; Gaffiot ămĕs · ămō)
    - ⚑ *summissē* homograph+settled: lexicon summisse [MW] · summissē [M]; Gaffiot summittō; settled summissē 22
    - spelling (approved rules): submisse → summisse
@@ -95,8 +95,8 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 9. **Mic 6:9** · ⚑ 3 · layout
    \b \q1 **Jōvæ** vōx ad urbem clāmābit, \q2 et ratiō **nōmen** tuum vidēbit. \q1 **Audīte** virgam, \q2 et quī vibrat eam.
    - ⚑ **layout**: the BSB's stanza break at his sentence start; four lines as the BSB; **_Audīte virgam_ unquoted** (the BSB opens “ here for the Lord's speech to 6:16): the voice's cry is the oracle itself, as 6:1's *Age, contende*; a doubt, listed (reader r2, 2026-12-09)
-   - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1848
-   - ⚑ *nōmen* homograph+settled: lexicon nomēn [M] · nōmen [MW]; Gaffiot nōmĕn · nŏmē; settled nōmen 419
+   - ⚑ *Jōvæ* homograph+settled: lexicon Iōvæ [W] · Īovæ [W]; Gaffiot Jŏva; settled jōvæ 1868
+   - ⚑ *nōmen* homograph+settled: lexicon nomēn [M] · nōmen [MW]; Gaffiot nōmĕn · nŏmē; settled nōmen 423
    - ⚑ *Audīte* homograph+settled: lexicon audīte [MW] · audītē [M]; Gaffiot audĭō; settled audīte 115
    **Apply:** `Mic.6.9` la: `\v 9 Jovae vox ad urbem clamabit, et ratio nomen tuum videbit. Audite virgam, et qui vibrat eam.` → `\b \q1 \v 9 Jōvæ vōx ad urbem clāmābit, \q2 et ratiō nōmen tuum vidēbit. \q1 Audīte virgam, \q2 et quī vibrat eam.`
 10. **Mic 6:10** · ⚑ 3 · layout
@@ -116,12 +116,12 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
 12. **Mic 6:12** · ⚑ 1 · layout
    \q1 Ejus et dīvitēs injūstitiæ plēnī sunt, \q1 et incolæ **falsa** loquuntur, \q2 habentēs fallācem in ōre linguam.
    - ⚑ **layout**: three lines for the BSB's four, each on the BSB line it matches (q1 q1 q2) (reader r2, 2026-12-09)
-   - ⚑ *falsa* homograph+settled: lexicon falsa [MW] · falsā [MW]; Gaffiot fallō · falsō; settled falsa 26, falsā 3
+   - ⚑ *falsa* homograph+settled: lexicon falsa [MW] · falsā [MW]; Gaffiot fallō · falsō; settled falsa 27, falsā 3
    **Apply:** `Mic.6.12` la: `\v 12 Ejus et divites injustitiae pleni sunt, et incolae falsa loquuntur, habentes fallacem in ore linguam.` → `\q1 \v 12 Ejus et dīvitēs injūstitiæ plēnī sunt, \q1 et incolæ falsa loquuntur, \q2 habentēs fallācem in ōre linguam.`
 13. **Mic 6:13** · ⚑ 4 · layout
    \b \q1 Ego **quoque** īnfirmābō tē cædendō, \q2 **vāstandō**, ob **tua** **peccāta**.
    - ⚑ **layout**: the BSB's stanza break at his sentence start; two lines as the BSB, broken at his comma after *cædendō* (the BSB's *striking you severely / to ruin you because of your sins*) (reader r2, 2026-12-09)
-   - ⚑ *quoque* homograph+settled: lexicon quoque [MW] · quōque [MW]; Gaffiot quŏquĕ · quōquĕ; settled quoque 417, quōque 3
+   - ⚑ *quoque* homograph+settled: lexicon quoque [MW] · quōque [MW]; Gaffiot quŏquĕ · quōquĕ; settled quoque 419, quōque 3
    - ⚑ *vāstandō* homograph+settled: lexicon vastandō [M] · vāstandō [W]; Gaffiot vāstō; settled vāstandō 1
    - ⚑ *tua* homograph: lexicon tua [MW] · tuā [MW]; Gaffiot tŭus; settled tua 353, tuā 202
    - ⚑ *peccāta* homograph+settled: lexicon peccāta [MW] · peccātā [M]; Gaffiot peccātum · peccō; settled peccāta 88
@@ -147,11 +147,11 @@ To accept the chapter but some verses, write e.g. `accept all except 14, 22` (it
    - ⚑ *Achābicæ* capital: draft *achabicae*
    - ⚑ *Amriana* unknown: no source
    - ⚑ *īnstitūta* homograph+settled: lexicon īnstitūta [MW] · īnstitūtā [MW]; Gaffiot īnstĭtŭō · īnstĭtūtum; settled īnstitūta 72, īnstitūtā 1
-   - ⚑ *domūs* decided: genitive, *omniaque domūs Achābicæ facta* (all the deeds of Ahab's house; the KJV's *the works of the house of Ahab*); the preview's *domus* a nominative (reader r2, 2026-12-09) (pipeline: domus, homograph; lexicon domus [MW] · domūs [MW]; Gaffiot dŏmŭs; settled domus 124, domūs 111)
+   - ⚑ *domūs* decided: genitive, *omniaque domūs Achābicæ facta* (all the deeds of Ahab's house; the KJV's *the works of the house of Ahab*); the preview's *domus* a nominative (reader r2, 2026-12-09) (pipeline: domus, homograph; lexicon domus [MW] · domūs [MW]; Gaffiot dŏmŭs; settled domus 124, domūs 112)
    - ⚑ *Achābicæ* settled: settled achābicæ 2
    - ⚑ *facta* homograph+settled: lexicon facta [MW] · factā [MW]; Gaffiot făcĭō · factō · factum; settled facta 125, factā 25
-   - ⚑ *eōrum* homograph+settled: lexicon eōrum [MW] · Ēōrum [M]; Gaffiot ĕōs · Ēōs · Eōs; settled eōrum 1211
+   - ⚑ *eōrum* homograph+settled: lexicon eōrum [MW] · Ēōrum [M]; Gaffiot ĕōs · Ēōs · Eōs; settled eōrum 1216
    - ⚑ *vāstandōs* homograph: lexicon vastandōs [M] · vāstandōs [W]; Gaffiot vāstō
    - ⚑ *populīque* homograph+settled: settled populīque 1
-   - ⚑ *meī* homograph+settled: lexicon meī [MW] · mēī [MW]; Gaffiot ĕgŏ · mēum · Meum; settled meī 403
+   - ⚑ *meī* homograph+settled: lexicon meī [MW] · mēī [MW]; Gaffiot ĕgŏ · mēum · Meum; settled meī 405
    **Apply:** `Mic.6.16` la: `\v 16 observantur amriana instituta, omniaque domus achabicae facta, vosque geritis ex eorum consiliis, ut ego vos vastandos, et ejus incolas sibilandos curem, populique mei probrum luatis.` → `\q1 \v 16 observantur Amriana īnstitūta, \q2 omniaque domūs Achābicæ facta, \q2 vōsque geritis ex eōrum cōnsiliīs, \q1 ut ego vōs vāstandōs, \q2 et ejus incolās sībilandōs cūrem, \q2 populīque meī probrum luātis.`

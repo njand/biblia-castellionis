@@ -240,8 +240,8 @@ Prov.8.36	At quī in mē peccat, is vītæ suæ facit injūriam: quīcumque mē 
 Prov.9.1	Sapientia domum suam exstrūxit, excīsīs septem ejus columnīs:	q1	Sapientia domum suam exstrūxit, \\q2 excīsīs septem ejus columnīs:
 Prov.9.2	victimam suam immolāvit, vīnum lībāvit, īnstrūxitque mēnsam,	q1	victimam suam immolāvit, vīnum lībāvit, \\q2 īnstrūxitque mēnsam,
 Prov.9.3	et dīmissīs pedisequīs suīs clāmat ex urbis arce summā:	q1	et dīmissīs pedisequīs suīs clāmat ex urbis arce summā:
-Prov.9.4	“Quī imperītus est, hūc dīvertat: āmentēs adeste (inquit iīs.)	q1	“Quī imperītus est, hūc dīvertat: \\q2 āmentēs adeste (inquit iīs.)
-Prov.9.5	Vēsciminī meō pāne, meæque lībātiōnis vīnum bibite.	q1	Vēsciminī meō pāne, \\q2 meæque lībātiōnis vīnum bibite.
+Prov.9.4	“Quī imperītus est, hūc dīvertat: āmentēs adeste,” inquit iīs.	q1	“Quī imperītus est, hūc dīvertat: \\q2 āmentēs adeste,” inquit iīs.
+Prov.9.5	“Vēsciminī meō pāne, meæque lībātiōnis vīnum bibite.	q1	“Vēsciminī meō pāne, \\q2 meæque lībātiōnis vīnum bibite.
 Prov.9.6	Dēsinite incautī esse, et vīvētis, æternumque rēgnābitis, et quærite prūdentiam, ut vīvātis, et per prūdentiæ viam ambulāte.”	q1	Dēsinite incautī esse, et vīvētis, \\q2 æternumque rēgnābitis, \\q1 et quærite prūdentiam, ut vīvātis, \\q2 et per prūdentiæ viam ambulāte.”
 Prov.9.7	Quī scurram arguit, dēspectiōnem; quī castīgat impium, maculam sibi cōnflat.	b q1	Quī scurram arguit, dēspectiōnem; \\q2 quī castīgat impium, maculam sibi cōnflat.
 Prov.9.8	Nē castīgā scurram, nē tē ōderit: castīgā sapientem, et amābit tē.	q1	Nē castīgā scurram, nē tē ōderit: \\q2 castīgā sapientem, et amābit tē.
@@ -712,7 +712,7 @@ Prov.24.31	animadvertī ēnātās ubīque urtīcās, ejusque sōlum ruscīs obdu
 Prov.24.32	id quod ego contemplātus, in animum dēmīsī: eō vīsō documentum cēpī.	q1	id quod ego contemplātus, in animum dēmīsī: \\q2 eō vīsō documentum cēpī.
 Prov.24.33	Paulīsper dormiendō, paulīsper dormītandō, paulīsper manūs ad quiētem complicandō,	q1	Paulīsper dormiendō, paulīsper dormītandō, \\q2 paulīsper manūs ad quiētem complicandō,
 Prov.24.34	veniet tibi ambulāns paupertās, et egestās mōre hominis scūtātī.	q1	veniet tibi ambulāns paupertās, \\q2 et egestās mōre hominis scūtātī.
-Prov.25.1	Hæ quoque sunt Solomōnis sententiæ, quās Ezechiæ Jūdææ rēgis hominēs composuērunt.	m	Hæ quoque sunt Solomōnis sententiæ, quās Ezechiæ Jūdææ rēgis hominēs composuērunt.
+Prov.25.1	Hæ quoque sunt Solomōnis sententiæ, quās Ezechīæ Jūdææ rēgis hominēs composuērunt.	m	Hæ quoque sunt Solomōnis sententiæ, quās Ezechīæ Jūdææ rēgis hominēs composuērunt.
 Prov.25.2	Deō rem cēlāre glōriōsum est: rēgibus rem scrūtārī glōriōsum est.	b q1	Deō rem cēlāre glōriōsum est: \\q2 rēgibus rem scrūtārī glōriōsum est.
 Prov.25.3	Quam sublīme cælum, quam profunda terra, tam est rēgum mēns inexplicābilis.	q1	Quam sublīme cælum, quam profunda terra, \\q2 tam est rēgum mēns inexplicābilis.
 Prov.25.4	Tolle ex argentō scōriam, et exībit fictōrī vās.	b q1	Tolle ex argentō scōriam, \\q2 et exībit fictōrī vās.
