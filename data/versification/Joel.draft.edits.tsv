@@ -1,0 +1,11 @@
+op	at	anchor	status	note
+split	Joel.2.6	quem tremant	applied	1738's 2:6 opens with *tamquam potens populus ad pugnam instructus,*, the end of KJV 2:5 'as a strong people set in battle array' (reader 02); KJV 2:6 'Before their face the people shall be much pained' begins at *quem tremant populi* (Claude, 2026-12-09, decision 30's standing rule)
+merge	Joel.2.6		applied	(with the split above) *tamquam … instructus,* joins 5 (Claude, 2026-12-09, decision 30's standing rule)
+split	Joel.2.8	nec alii alios	applied	1738's 2:8 opens with *neque de suis semitis deflectunt,*, KJV 2:7b 'and they shall not break their ranks' (reader 02); KJV 2:8 'Neither shall one thrust another' begins at *nec alii alios urgent* (Claude, 2026-12-09, decision 30's standing rule)
+merge	Joel.2.8		applied	(with the split above) *neque de suis semitis deflectunt,* joins 7 (Claude, 2026-12-09, decision 30's standing rule)
+split	Joel.2.15	convocate populum|conuocate populum	applied	1738's 2:15 ends with *convocate populum,*, KJV 2:16a 'Gather the people' (reader 02: 1738's 16 at *indicite conventum*); it opens the KJV's 16 (Claude, 2026-12-09, decision 30's standing rule)
+merge	Joel.2.16		applied	(with the split above) 1738's 16 *indicite conventum* goes on the KJV's 16 (Claude, 2026-12-09, decision 30's standing rule)
+split	Joel.2.18	eisque exoratus	applied	1738's 2:18 ends with *eisque exoratus ita dicet:*, KJV 2:19a 'Yea, the LORD will answer and say unto his people'; it opens the KJV's 19 (Claude, 2026-12-09, decision 30's standing rule)
+merge	Joel.2.19		applied	(with the split above) 1738's 19 *En ego* goes on the KJV's 19 (Claude, 2026-12-09, decision 30's standing rule)
+split	Joel.2.31	ac, quicumque	applied	1738's 2:31 ends with *ac, quicumque Iouae nomen inuocauerit, euadet.*, KJV 2:32a 'whosoever shall call on the name of the LORD shall be delivered' (reader 03; 1738's 32 at *Siquidem*, page seen); it opens the KJV's 32 (Claude, 2026-12-09, decision 30's standing rule)
+merge	Joel.2.32		applied	(with the split above) 1738's 32 *Siquidem* goes on the KJV's 32 (Claude, 2026-12-09, decision 30's standing rule)
