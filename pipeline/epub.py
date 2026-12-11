@@ -8,7 +8,7 @@ import html
 import uuid
 import zipfile
 
-from pipeline import frontmatter, publish, site
+from pipeline import books, frontmatter, publish, site
 
 FIXED_ZIP_TIME = (2000, 1, 1, 0, 0, 0)
 
@@ -125,11 +125,29 @@ def praefatio_xhtml(blocks, filt=lambda text: text):
                        f'<div class="praefatio">\n{frontmatter.to_html(blocks, level=2)}\n</div>')
 
 
+def sections(selected):
+    """The books grouped by section, as the site's index and the PDF's contents (decision 55): [(name, [(index,
+    book)])], index the book's file number (book<index>.xhtml); one group with no name when all are of one section."""
+    indexed = list(enumerate(selected, 1))
+    keys = list(dict.fromkeys(book.info.section for book in selected))
+    if len(keys) < 2:
+        return [(None, indexed)]
+    return [(books.SECTIONS[key], [(index, book) for index, book in indexed if book.info.section == key])
+            for key in keys]
+
+
 def nav_xhtml(selected, filt, front=()):
     items = []
-    for index, book in enumerate(selected, 1):
-        chapters = "".join(f'<li><a href="book{index}.xhtml#c{c.number}">{c.number}</a></li>' for c in book.chapters)
-        items.append(f'<li><a href="book{index}.xhtml">{site.esc(filt(book.short))}</a><ol>{chapters}</ol></li>')
+    for name, group in sections(selected):
+        entries = []
+        for index, book in group:
+            chapters = "".join(f'<li><a href="book{index}.xhtml#c{c.number}">{c.number}</a></li>'
+                               for c in book.chapters)
+            entries.append(f'<li><a href="book{index}.xhtml">{site.esc(filt(book.short))}</a><ol>{chapters}</ol></li>')
+        if name:                                        # the section links to its first book
+            items.append(f'<li><a href="book{group[0][0]}.xhtml">{site.esc(filt(name))}</a><ol>{"".join(entries)}</ol></li>')
+        else:
+            items.extend(entries)
     return xhtml("Index", f"""<nav epub:type="toc" id="toc">
 <h1>Index</h1>
 <ol>
@@ -161,15 +179,22 @@ def ncx(selected, uid, title, filt, front=()):
         head = point(filt(frontmatter.GROUP), "praefatio.xhtml")
         children = "".join(point(label, f"praefatio.xhtml#{key}") for label, key in front)
         points.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
-    for index, book in enumerate(selected, 1):
-        label = filt(book.short)
-        head = point(label, f"book{index}.xhtml")       # numbered before its chapters, as playOrder requires
-        children = "".join(point(f"{label} {c.number}", f"book{index}.xhtml#c{c.number}") for c in book.chapters)
-        points.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
+    grouped = sections(selected)
+    for name, group in grouped:
+        if name:                                        # the section first, then its books inside it
+            section_head = point(filt(name), f"book{group[0][0]}.xhtml")
+        entries = []
+        for index, book in group:
+            label = filt(book.short)
+            head = point(label, f"book{index}.xhtml")   # numbered before its chapters, as playOrder requires
+            children = "".join(point(f"{label} {c.number}", f"book{index}.xhtml#c{c.number}") for c in book.chapters)
+            entries.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
+        points.append(section_head.removesuffix("</navPoint>") + "".join(entries) + "</navPoint>" if name
+                      else "\n".join(entries))
     points.append(point(filt(publish.credits(selected)["title"]), "colophon.xhtml"))
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
-<head><meta name="dtb:uid" content="{uid}"/><meta name="dtb:depth" content="2"/></head>
+<head><meta name="dtb:uid" content="{uid}"/><meta name="dtb:depth" content="{3 if len(grouped) > 1 else 2}"/></head>
 <docTitle><text>{site.esc(title)}</text></docTitle>
 <navMap>
 {chr(10).join(points)}
