@@ -28,7 +28,7 @@ import json
 import shutil
 from dataclasses import dataclass
 
-from pipeline import archive, frontmatter, orig, parallel, paths, publish
+from pipeline import archive, books, frontmatter, orig, parallel, paths, publish
 
 
 @dataclass(frozen=True)
@@ -329,7 +329,9 @@ body[data-ref] main { max-width: 64rem; }
 .search li a.ref { font-variant: small-caps; text-decoration: none; margin-right: .5em; }
 .search mark { background: var(--mark); color: inherit; border-radius: 2px; }
 footer { max-width: 38rem; margin: 0 auto; padding: 1rem 1rem 3rem; font-size: .8rem; color: var(--muted);
-  border-top: 1px solid var(--rule); }
+  border-top: 1px solid var(--rule); text-align: center; }
+footer span { white-space: nowrap; }
+footer span + span::before { content: " · "; }
 .colophon p { margin: .6em 0; }
 .colophon ul { padding-left: 1.2em; }
 .chapters.partes a { min-width: 0; padding: .25em .7em; }
@@ -779,8 +781,19 @@ def printed_reference(book, chapter):
     return (PRINTED_REF, "printed", verses, {})
 
 
-def page(title, body, root, bar="", tools="", main_class="", description="", data=None):
-    """A page; `data` are the body's data-* attributes (data-book, data-slug, data-chapter on a chapter)."""
+def footer(root, downloads_link=True):
+    """The links under every page, each kept whole on its line (the separators drawn by the CSS, so a line never
+    starts with one); no link to the downloads on the home page, which lists them (Nathan, 2026-12-11)."""
+    links = ([f'<a href="{root}index.html#downloads">Downloads</a>'] if HAS_DOWNLOADS and downloads_link else []) + [
+        f'<a href="{root}colophon.html">Colophon and credits</a>',
+        '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>',
+        f'<a href="{publish.REPOSITORY}">GitHub</a>']
+    return "".join(f"<span>{link}</span>" for link in links)
+
+
+def page(title, body, root, bar="", tools="", main_class="", description="", data=None, downloads_link=True):
+    """A page; `data` are the body's data-* attributes (data-book, data-slug, data-chapter on a chapter);
+    `downloads_link` False on the page that lists the downloads."""
     attrs = "".join(f' data-{key}="{html.escape(str(value))}"' for key, value in (data or {}).items())
     jump = (f'<form class="jump" action="{root}search.html" role="search">'
             f'<label class="sr" for="jump-book">Book</label><select id="jump-book"><option value="">Liber</option></select>'
@@ -804,7 +817,7 @@ def page(title, body, root, bar="", tools="", main_class="", description="", dat
 <main class="{main_class}">
 {body}
 </main>
-<footer>{f'<a href="{root}index.html#downloads">Downloads (EPUB, PDF, text)</a> · ' if HAS_DOWNLOADS else ''}<a href="{root}colophon.html">Colophon, licence and credits</a> · CC BY-SA 4.0 · <a href="{publish.REPOSITORY}">{publish.REPOSITORY.removeprefix('https://')}</a></footer>
+<footer>{footer(root, downloads_link)}</footer>
 <script src="{root}books.js?v={VERSIONS.get('books.js', '')}"></script>
 <script src="{root}app.js?v={VERSIONS.get('app.js', '')}"></script>
 </body>
@@ -978,8 +991,8 @@ def write(selected, folder, title, version, references=tuple(BY_REF), sources=No
             files.append((path.name, path.stat().st_size))
     HAS_DOWNLOADS = bool(files)
     search = search_index(selected)
-    books = books_js(selected) + f'window.CASTELLIO_SEARCH_V = "{version_of(search)}";\n'
-    assets = {"style.css": CSS, "app.js": JS, "books.js": books, "search.json": search}
+    books_script = books_js(selected) + f'window.CASTELLIO_SEARCH_V = "{version_of(search)}";\n'
+    assets = {"style.css": CSS, "app.js": JS, "books.js": books_script, "search.json": search}
     VERSIONS = {name: version_of(text) for name, text in assets.items()}     # ?v=… in every page's links
     for name, text in assets.items():
         (folder / name).write_text(text, encoding="utf-8", newline="\n")
@@ -1049,15 +1062,15 @@ def write(selected, folder, title, version, references=tuple(BY_REF), sources=No
             page(f"{book.short} · Biblia Sacra (Castellio)", body, "../", f" › {esc(book.short)}",
                  data={"slug": book.slug}),
             encoding="utf-8", newline="\n")
-    # The home page lists the books only, by testament (2026-12-03: the chapter grids of every book made it ~1,000
-    # links long); a book's own page has its chapters, and a book of one chapter links straight to it
+    # The home page lists the books only, by section, the Apocrypha between the Testaments (decision 55; 2026-12-03:
+    # the chapter grids of every book made it ~1,000 links long); a book's own page has its chapters, and a book of one chapter links straight to it
     def book_link(book):
         href = f"{book.slug}/1.html" if len(book.chapters) == 1 else f"{book.slug}/index.html"
         return f'<li><a href="{href}" title="{esc(book.long)}">{esc(book.short)}</a></li>'
     sections = "\n".join(
         f'<section class="libri"><h2>{name}</h2>\n<ul>{"".join(book_link(b) for b in group_books)}</ul></section>'
-        for name, testament in (("Vetus Fœdus", "vetus"), ("Novum Fœdus", "novum"))
-        if (group_books := [b for b in selected if b.info.testament == testament]))
+        for section, name in books.SECTIONS.items()
+        if (group_books := [b for b in selected if b.info.section == section]))
     edition = f"<br/><small>{esc(version)}</small>" if version else ""
     blocks = frontmatter.load(selected)
     group = esc(frontmatter.GROUP)
@@ -1065,7 +1078,8 @@ def write(selected, folder, title, version, references=tuple(BY_REF), sources=No
     home = (f"<h1>Biblia Sacra<small>ex Sēbastiānī Castelliōnis interpretātiōne</small></h1>\n"
             f'<p style="text-align:center">{esc(title)}{edition}</p>\n'
             f'{front}{sections}\n{downloads_html(files, parts)}')
-    (folder / "index.html").write_text(page("Biblia Sacra ex Sebastiani Castellionis interpretatione", home, ""),
+    (folder / "index.html").write_text(page("Biblia Sacra ex Sebastiani Castellionis interpretatione", home, "",
+                                            downloads_link=False),
                                        encoding="utf-8", newline="\n")
     (folder / "search.html").write_text(page("Quærere · Biblia Sacra (Castellio)", SEARCH, "", " › Quærere"),
                                         encoding="utf-8", newline="\n")

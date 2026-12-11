@@ -21,6 +21,12 @@ class Book:
     apocrypha: bool = False
     web: str | None = None   # the website's folder, where it differs from the slug's (which names the TXT/ files)
 
+    @property
+    def section(self):
+        """The part of the Bible the book stands in: "vetus", "apocrypha" or "novum" (decision 55: the Apocrypha in a
+        section of their own between the Testaments, though their base edition and numbering stay the Old Testament's)."""
+        return "apocrypha" if self.apocrypha else self.testament
+
 
 def _ot(osis, usfm, slug, ws, wp=None, web=None):
     return Book(osis, usfm, slug, ws, "vetus", wp, web=web)
@@ -110,6 +116,9 @@ BOOKS = [
     _nt("Jude", "JUD", "juda", "Judae epistola"),
     _nt("Rev", "REV", "apocalypsis", "Apocalypsis"),
 ]
+
+# The sections in order, with their Latin names (the site's index, the PDF's contents, the downloads' titles)
+SECTIONS = {"vetus": "Vetus Fœdus", "apocrypha": "Librī Apocryphī", "novum": "Novum Fœdus"}
 
 BY_OSIS = {book.osis: book for book in BOOKS}
 BY_USFM = {book.usfm: book for book in BOOKS}

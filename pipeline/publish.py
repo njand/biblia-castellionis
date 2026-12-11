@@ -524,19 +524,20 @@ def build(names=(), out=None, references=None, sources=None, version="", formats
     return made
 
 
-TESTAMENTS = {"vetus": ("Old Testament", "Vetus Fœdus", "castellio-vetus-foedus"),
-              "novum": ("New Testament", "Novum Fœdus", "castellio-novum-foedus")}
+SECTIONS = {"vetus": ("Old Testament", "Vetus Fœdus", "castellio-vetus-foedus"),
+            "apocrypha": ("Apocrypha", "Librī Apocryphī", "castellio-libri-apocryphi"),
+            "novum": ("New Testament", "Novum Fœdus", "castellio-novum-foedus")}
 
 
 def parts(selected, title, stem):
     """The downloads built: [(label, title, stem, books)]: the selection itself, and when it holds books of both
-    testaments, each testament on its own as well (Nathan, 2026-11-12)."""
-    testaments = [key for key in TESTAMENTS if any(book.info.testament == key for book in selected)]
-    if len(testaments) < 2:
+    sections, each on its own as well (Nathan, 2026-11-12; the Apocrypha a section of their own, decision 55)."""
+    sections = [key for key in SECTIONS if any(book.info.section == key for book in selected)]
+    if len(sections) < 2:
         return [(None, title, stem, selected)]
     return [("Whole Bible", title, stem, selected)] + [
-        (label, part_title, part_stem, [book for book in selected if book.info.testament == key])
-        for key in testaments for label, part_title, part_stem in [TESTAMENTS[key]]]
+        (label, part_title, part_stem, [book for book in selected if book.info.section == key])
+        for key in sections for label, part_title, part_stem in [SECTIONS[key]]]
 
 
 def build_downloads(part, out, formats, version, stamp, compile_pdf, gutter=None):
