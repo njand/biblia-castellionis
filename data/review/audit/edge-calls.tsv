@@ -1,0 +1,722 @@
+file	item	verse	call	keep	reason
+1cor-audit	194	1:2	open	1	open: verse-final colon before greeting; list semicolon high
+1cor-audit	195	3:5	open		open: one question vs ? and lower case
+1cor-audit	196	3:7	open		open: comma closing subject relative quī auget
+1cor-audit	197	3:15	open		open: colon before corrective quamquam
+1cor-audit	198	3:22	done		already applied today
+1cor-audit	199	5:4	accept		R2C: Chrīstī a name, Latin reads
+1cor-audit	200	5:5	accept		R2C: Jēsū a name
+1cor-audit	201	5:12	open		open: ? moved to end of cum clause
+1cor-audit	202	6:10	done		already applied today
+1cor-audit	203	6:19	open	1	open: ? moved to 6:20; no comma before acc.+inf. high
+1cor-audit	204	6:20	open		open: goes with 6:19's moved question
+1cor-audit	205	8:1	open		open: fragment joined; the one line mixes it with the high comma removal
+1cor-audit	206	8:5	open		open: parentheses → commas; R4B keeps comma in et quī diī, et quī… (clauses), so line 2 not kept
+1cor-audit	207	8:7	open	2,3	open: paragraph at topic turn (not speakers); comma and colon high
+1cor-audit	208	9:13	open	1	open: ? → ; ; no comma before acc.+inf. high
+1cor-audit	209	10:5	accept		R3: colon → ; before enim
+1cor-audit	210	10:17	accept		R3: colon → ; before enim
+1cor-audit	211	10:31	open		open: paragraph at section turn, not speakers
+1cor-audit	212	11:4	open	2	open: marking off restrictive participle; no comma before aut high
+1cor-audit	213	11:5	open	2,3	open: as 11:4; colon → ; before nam settled by R3
+1cor-audit	214	11:23	open		open: parentheses → commas; R4B keeps et…et comma (clauses), line 2 not kept
+1cor-audit	215	12:4	open	2	open: paragraph at topic turn; verse-final colon high
+1cor-audit	216	12:12	open	1	open: colon → comma before sīc; cum-clause comma high
+1cor-audit	217	12:25	open		open: verse-final colon → comma
+1cor-audit	218	12:26	open		open: capital, with 12:25
+1cor-audit	219	13:11	open	2	open: paragraph removal at topic (not speakers); colon → ; before sed high
+1cor-audit	220	14:25	open	1,3	open: sit → fit needs the 1573 page; colon and acc.+inf. comma high
+1cor-audit	221	15:36	open	2	open: colon after vocative; line 1 mixes it with relative comma; verse-final colon high
+1cor-audit	222	15:58	open		open: paragraph for closing exhortation, not speakers
+1cor-audit	223	16:15	open		open: parenthesis instead of colon
+1cor-audit	224	16:16	open	2,3	open: Ut → ut; commas before et/-que joining datives high
+1cor-audit	225	16:17	open	1	R4B removes comma in et Fortūnātī et Achaicī; verse-final colon → comma open
+1cor-audit	226	16:18	open		open: capital continuing 16:17
+1john-audit	53	1:5	open		open: comma vs colon before acc.+inf.
+1john-audit	54	2:13	done		already applied today (verse move)
+1john-audit	55	2:14	done		already applied today (verse move)
+1john-audit	56	5:7	open	1	open: colon inside bracketed passage; no comma before closing et high
+1john-audit	57	5:8	open	1,2	R4B: Spīritus et aqua et sanguis, no commas; colon at bracket edge open
+1john-audit	58	5:18	split	1	note part done; colon → ; before nam by R3
+1pet-audit	54	1:10	open		open: paragraph at topic turn, not speakers
+1pet-audit	55	1:15	open		open: verse-final colon → comma before quandoquidem
+1pet-audit	56	1:16	open	2	open: capital after 1:15; colon → ; before nam by R3
+1pet-audit	57	1:22	accept		R2C: pūrā an adjective, a content word (Claude, after Nathan's scrībō question); colon → ;
+1pet-audit	58	2:4	open		open: paragraph at topic turn, in one line with the capital
+1pet-audit	59	3:13	open		open: paragraph moved, topic not speakers
+1pet-audit	60	3:14	open		open: paragraph moved, with 3:13
+1pet-audit	61	3:17	open	1	open: verse-final colon → comma; no comma before quam high
+1pet-audit	62	3:18	open	2	open: lowercase sīquidem with 3:17; verse-final colon → . high
+1pet-audit	63	4:11	open	1	open: colon → . before Āmēn; parallel sī clauses ; high
+1pet-audit	64	4:16	open		open: verse-final colon → comma
+1pet-audit	65	4:17	open		open: capital with 4:16
+1pet-audit	66	5:11	open		open: colon → . before Āmēn
+1pet-audit	67	5:14	open		open: colon → . before Āmēn in bracket
+1thess-audit	33	1:4	open		open: capital off and colon → comma before quandoquidem
+1thess-audit	34	1:5	open	2,3	open: capital with 1:4; no commas before -que/et joining words high
+1thess-audit	35	2:5	open	1,3	open: comma before testis Deus; other two colons high
+1thess-audit	36	2:10	open		open: verse-final colon → .
+1thess-audit	37	2:19	accept		R2C: Chrīstō a name; rest high
+1thess-audit	38	3:11	accept		R2C: Chrīstus a name; rest high
+1thess-audit	39	3:13	accept		R2C: Chrīstī a name; lowercase ut high
+1thess-audit	40	4:5	open		open: verse-final colon → . or ;
+1thess-audit	41	5:9	open		open: capital vs 5:8's colon
+1thess-audit	42	5:25	open		open: paragraph for closing requests, not speakers
+1thess-audit	43	5:27	accept		R2C: sānctīs an adjective, a content word
+1tim-audit	54	1:1	accept		R2C: Dominī a title; comma removal high
+1tim-audit	55	1:2	reject		R2C: nostrō a pronoun, never bracketed (line also removes comma)
+1tim-audit	56	1:6	open		open: participle phrase placement
+1tim-audit	57	1:12	reject		R2C: Et a conjunction, never bracketed
+1tim-audit	58	1:15	open	1	open: comma → colon before the saying; comma before et high
+1tim-audit	59	2:3	split	2	R2C: enim a particle, not bracketed; comma before -que removal high
+1tim-audit	60	2:6	open	1,2	open: verse-final . → comma; colon → . and et comma high
+1tim-audit	61	2:7	open		open: lowercase parenthesis with 2:6
+1tim-audit	62	2:15	split	2,3	R8: 1 Tim 2:15 note not to add; R4B removes et…et commas (short members)
+1tim-audit	63	6:6	open	2	open: paragraph removal at topic; comma before et high
+1tim-audit	64	6:7	reject		R2C: profectō a particle, never bracketed
+2cor-audit	109	1:13	open	2	open: comma before comparative quam with a clause; colon → ; and ut spērō high
+2cor-audit	110	1:15	open	2	open: paragraph at travel plan; colon → comma high
+2cor-audit	111	1:23	open	2,3	open: paragraph at topic turn; comma and colon high
+2cor-audit	112	2:10	open		open: . → comma, nē clause depends on fēcī
+2cor-audit	113	2:11	open	2	open: Nē → nē; colon → ; before nec enim by R3
+2cor-audit	114	3:1	open	2	open: parentheses → commas; vel comma high
+2cor-audit	115	3:12	open	2	open: paragraph at veil section; colon → comma high
+2cor-audit	116	4:1	open	1,4	open: parentheses → commas; participle comma and verse-final colon high
+2cor-audit	117	4:6	accept		R2C: Jēsū a name
+2cor-audit	118	4:9	open	1,2	open: verse-final colon → comma; capital and colon high
+2cor-audit	119	4:14	split	1	R5A: no comma after ut, so line 2 (bracket + ut,) not kept though [Dominum] is R2C-good; line 1 high
+2cor-audit	120	5:6	open	2	open: colon → ; ; acc.+inf. comma high
+2cor-audit	121	5:7	open		open: lowercase nam inside parenthesis
+2cor-audit	122	5:8	open	2	open: colon → comma; comma before et high
+2cor-audit	123	5:14	open		R2C rejects [sī] (conjunction); verse-final colon open
+2cor-audit	124	5:15	open		open: lowercase Ideōque; R4B keeps et mortuus est, et revīxit (clauses)
+2cor-audit	125	6:5	done		already applied today (verse move)
+2cor-audit	126	6:6	done		already applied today (verse move)
+2cor-audit	127	6:8	done		already applied today (verse move)
+2cor-audit	128	6:9	done		already applied today (verse move)
+2cor-audit	129	7:11	open		open: exclamation vs questions (2.1 not covering)
+2cor-audit	130	8:6	open	1	open: verse-final colon → ; with utque; quemadmodum comma high
+2cor-audit	131	8:7	open	2,3,4,5	R4B removes commas in fidē et ōrātiōne et scientiā… (short); Utque lowercase open
+2cor-audit	132	8:14	open	2	open: verse-final colon → comma; Sed lowercase tied to 8:13; colon before ut high
+2cor-audit	133	8:15	open	2	open: quemadmodum lowercase; colon → ; between lines high
+2cor-audit	134	8:19	open	1	open: verse-final colon → comma; -que comma high
+2cor-audit	135	8:20	open		open: lowercase and verse-final colon
+2cor-audit	136	8:21	open		open: lowercase participle continuing 8:18–20
+2cor-audit	137	9:4	accept		R2C: glōriātiōnis a noun, Latin reads; Nē → nē high
+2cor-audit	138	9:5	open	1	open: colon → comma before sīc tamen; infinitive comma high
+2cor-audit	139	10:8	reject		R2C: nōbīs a pronoun, never bracketed
+2cor-audit	140	10:12	open	2	open: paragraph at topic turn; -que comma high
+2cor-audit	141	11:4	open		open: quam followed by a relative clause with its own verb (2.4 keeps the comma there)
+2cor-audit	142	11:10	open		open: comma → colon after hoc
+2cor-audit	143	11:24	done		already applied today (verse move)
+2cor-audit	144	11:25	done		already applied today (verse move)
+2cor-audit	145	11:32	split	1	R2C (verbs allowed): but capere mē would not read without volēns; subject-verb comma high
+2cor-audit	146	12:5	open		open: paragraph removal (topic); R2C rejects [meīs] (pronoun)
+2cor-audit	147	12:11	accept		R2C: three-word phrase bracketed as before; colon → ; high
+2cor-audit	148	12:20	open		open: ; vs comma before dependent clause
+2cor-audit	149	13:4	split	2	R2C: sī a conjunction, not bracketed; colon → ; before sed high
+2cor-audit	150	13:5	open	1,2	open: ? placement past nisi; the two colons high
+2cor-audit	151	13:9	open	1	R4B removes comma in et nōs dēbilēs et vōs fortēs; colon after hoc open
+2cor-audit	152	13:14	open	2,3	R4B removes commas (short phrases); paragraph for benediction open
+2john-audit	3	1:1	open	1,2	open: verse-final . → comma; -que comma and colon high
+2john-audit	4	1:2	open		open: lowercase propter; R4B keeps et … manet, et … aderit (clauses), line 2 not kept
+2john-audit	5	1:6	open		open: verse-final colon → .
+2pet-audit	23	1:19	open	1	open: verse-final colon → comma; quod-clause comma high
+2pet-audit	24	1:20	open		open: Dum lowercase; comma vs colon before acc.+inf.
+2pet-audit	25	2:4	open		open: protasis continuing, colon → ;
+2pet-audit	26	2:5	open	2,3	open: Et → et and colon tied to protasis reading; apposition commas high
+2pet-audit	27	2:6	open		open: Et → et (line 1 mixes it with -que comma); colon tied to it
+2pet-audit	28	2:7	open		open: Et → et
+2pet-audit	29	2:14	open		open: semicolons → commas between participle phrases
+2pet-audit	30	3:3	open	1,2	open: verse-final colon → comma; hoc and acc.+inf. comma high
+2pet-audit	31	3:4	open		open: Quī → quī
+2pet-audit	32	3:5	open		open: comma vs colon before acc.+inf.
+2pet-audit	33	3:18	open		open: colon before doxology and Āmēn
+2thess-audit	20	2:2	done		already applied today
+2thess-audit	21	2:3	accept		R3: colon → ; before nam
+2thess-audit	22	3:2	accept		R3: colon → ; before nec enim
+2thess-audit	23	3:14	open		open: paragraph at topic turn, not speakers
+2tim-audit	37	1:5	open	1	open: parentheses → commas; R5A forbids line 2's et, (comma after conjunction); Loide comma high
+2tim-audit	38	1:15	open		open: parentheses → commas
+2tim-audit	39	2:23	open	2	open: parentheses → commas; verse-final colon high
+2tim-audit	40	3:1	open	2	open: comma → colon after illud; verse-final colon high
+2tim-audit	41	3:4	open		open: unbracketing cæcī (no TR word) not covered by R2C
+2tim-audit	42	3:8	open		open: colon → comma before apposition
+2tim-audit	43	3:11	open	1,2	open: . or ; before Ex quibus; relative-clause commas high
+2tim-audit	44	4:1	open	1	open: verse-final comma → colon; et comma high
+2tim-audit	45	4:18	open		open: colon → . before Āmēn
+2tim-audit	46	4:22	open		open: paragraph for closing benediction, not speakers
+3john-audit	8	1:2	open		open: paragraph after salutation, not speakers
+acts-audit	452	1:19	open		open: comma before predicate noun
+acts-audit	453	1:21	open		open: parentheses → commas
+acts-audit	454	1:22	open		open: parenthesis → comma, with 1:21
+acts-audit	455	2:5	open		open: paragraph at scene turn, not speakers
+acts-audit	456	2:22	open	2	open: paragraph at new section of one speech; ; → comma high
+acts-audit	457	2:29	open		open: paragraph within one speech; R4B keeps et obiit, et sepultus est (verbs/clauses)
+acts-audit	458	2:36	open		open: paragraph within one speech; comma vs colon after posteritās
+acts-audit	459	4:16	open		open: both commas edge
+acts-audit	460	4:34	accept		R3: colon → ; before nam
+acts-audit	461	5:13	open		open: colon inside parenthesis
+acts-audit	462	5:14	open		open: lowercase and comma outside parenthesis
+acts-audit	463	5:26	accept		R3: colon → ; before enim; subject-verb comma high
+acts-audit	464	5:27	open		open: paragraph at the hearing, not speakers
+acts-audit	465	6:7	open		open: paragraph at summary
+acts-audit	466	7:15	open		open: paragraph moved within one speech
+acts-audit	467	7:17	open	2	open: paragraph at time turn within one speech; colon before dōnec high
+acts-audit	468	7:26	open		open: ; or . between statement and question
+acts-audit	469	7:35	open		open: paragraph within one speech
+acts-audit	470	7:51	open	2	open: paragraph within one speech; vocative comma high
+acts-audit	471	7:52	open	2,3	open: capital after ?; comma and verse-final colon high
+acts-audit	472	8:1	open		open: parentheses → commas
+acts-audit	473	8:14	open	2	open: paragraph at scene turn; acc.+inf. comma high
+acts-audit	474	8:33	open		open: ? moved to end of cum clause
+acts-audit	475	9:32	open	2	open: paragraph at episode turn; participle comma high
+acts-audit	476	9:38	done		decided today: rejected, replaced by a note
+acts-audit	477	10:11	accept		R2C as corrected: ligātum a verb form (participle), Latin reads without it
+acts-audit	478	10:30	open	2	open: Nūdius form; colon before cum clause high
+acts-audit	479	10:38	open		open: colon → comma before quī
+acts-audit	480	11:29	open		open: verse-final colon → comma
+acts-audit	481	11:30	open		open: colon → ;
+acts-audit	482	12:24	open		open: paragraph at summary, not speakers
+acts-audit	483	13:11	open		open: colon after Scītō dropped
+acts-audit	484	13:20	reject		R8: the Acts 13:20 note is kept
+acts-audit	485	13:27	open	1,2,5	open: parentheses → commas; subject comma, participle and verse-final colon high
+acts-audit	486	13:41	open	2	open: ! after vocative ō; colon → ; before nam by R3
+acts-audit	487	14:9	open		open: participle phrases and acc.+inf. comma all edge
+acts-audit	488	14:15	open	1,2,3,4	R4B removes commas in et cælum et terram et mare (single words); verse-final colon → comma open
+acts-audit	489	14:16	open		open: Quī → quī
+acts-audit	490	15:12	speaker		R1: break where Peter's speech ends and Barnabas and Paul speak; speaker pass places it
+acts-audit	491	15:16	accept		rule card: set-off Scripture in a speech opens “‘; colon before ut high
+acts-audit	492	16:19	open	2	open: paragraph at scene turn; verse-final colon high
+acts-audit	493	17:25	open	1	open: verse-final colon → . (chain of cum clauses); colon before cum high
+acts-audit	494	17:26	open	1	open: verse-final colon → comma; et comma high
+acts-audit	495	17:27	open	2	open: Ut → ut; ; → comma before quamquam high
+acts-audit	496	17:28	open	2,3	R4B removes commas in et vīvāmus et moveāmur et sumus; Cum → cum open
+acts-audit	497	18:5	open	2	open: paragraph at scene turn; participle comma high
+acts-audit	498	19:10	accept		R2C: Jēsū a name
+acts-audit	499	19:11	open		open: paragraph at topic turn
+acts-audit	500	19:13	open	2	open: paragraph moved (topic); infinitive comma high
+acts-audit	501	19:24	open		open: parentheses → commas
+acts-audit	502	20:25	open	2	open: comma → colon after hoc; R2C [dīvīnum] an adjective, a content word: line 2 kept
+acts-audit	503	20:32	accept		R2C: frātrēs a noun, Latin reads; infinitive comma high
+acts-audit	504	20:37	open		open: . → comma, participle continues
+acts-audit	505	20:38	open		open: lowercase with 20:37
+acts-audit	506	21:3	open		open: parenthesis → semicolon
+acts-audit	507	21:21	open		open: acc.+inf. commas
+acts-audit	508	22:6	open		open: verse-final colon → comma
+acts-audit	509	22:7	open		open: capital with 22:6
+acts-audit	510	22:12	open		open: paragraph within Paul's speech (scene), not speakers
+acts-audit	511	22:19	open		open: verse-final colon → comma
+acts-audit	512	22:25	speaker		R1: Paul speaks after the tribune and crowd; speaker pass places it
+acts-audit	513	23:6	open	2,3	open: paragraph at Paul's new move (same speaker as 23:5); comma and colon high
+acts-audit	514	23:7	open		open: verse-final colon → .
+acts-audit	515	23:26	open		open: paragraph for the letter, not dialogue
+acts-audit	516	24:8	open		open: colon → comma before ex quō
+acts-audit	517	24:17	open		open: verse-final colon → comma
+acts-audit	518	24:18	open		open: capital with 24:17
+acts-audit	519	25:7	open		open: verse-final colon → comma
+acts-audit	520	25:8	open		open: lowercase with 25:7
+acts-audit	521	25:10	reject		R1: removes the break before Paul's reply to Festus
+acts-audit	522	26:9	open		open: paragraph within one speech; its one line also holds the high comma removal
+acts-audit	523	26:22	open		open: verse-final . → colon
+acts-audit	524	26:23	open		open: lowercase with 26:22
+acts-audit	525	27:43	open	1	open: verse-final colon → .; participle comma high
+col-audit	30	1:6	open		open: verse-final colon → comma
+col-audit	31	1:7	open		open: capital with 1:6
+col-audit	32	1:18	open		open: verse-final colon → comma
+col-audit	33	1:19	open	2	open: capital off; infinitive comma high
+col-audit	34	1:21	done		already applied today (verse move)
+col-audit	35	1:22	done		already applied today (verse move)
+col-audit	36	1:23	open		open: capital with 1:22
+col-audit	37	2:1	open		open: . → comma
+col-audit	38	2:2	open	2	open: Tum lowercase; colon → ; between tum clauses high
+col-audit	39	2:20	open		open: ? moved to 2:21
+col-audit	40	2:21	open		open: ? closing after quotation, with 2:20
+col-audit	41	2:23	open	2	open: colon → . before quæ quidem; et comma high
+col-audit	42	3:10	open	1	open: verse-final colon → .; capital off high
+col-audit	43	3:16	open	2,3,4	open: comma before alius alium (apposition); -que/et commas and verse-final colon high
+col-audit	44	3:22	done		already applied today (verse move)
+col-audit	45	3:23	done		already applied today (verse move)
+col-audit	46	4:18	open		open: unbracketing [Deī] (not a TR word) not covered by R2C
+eph-audit	45	1:3	open		open: verse-final colon → comma
+eph-audit	46	1:4	open		open: lowercase with 1:3
+eph-audit	47	1:17	open		open: . → comma
+eph-audit	48	1:18	open		open: lowercase with 1:17
+eph-audit	49	1:23	open		open: parentheses → commas
+eph-audit	50	2:11	open	1	open: parentheses → commas; acc.+inf. comma high
+eph-audit	51	3:7	open		open: paragraph at topic turn
+eph-audit	52	3:9	open		open: parentheses → commas
+eph-audit	53	3:10	open		open: verse-final colon → comma
+eph-audit	54	3:11	open		open: lowercase with 3:10
+eph-audit	55	3:21	open		open: colon → . before Āmēn
+eph-audit	56	4:9	accept		R2C: prius an adverb, a content word
+eph-audit	57	4:13	open	1	open: verse-final colon → . (hortatory); -que comma high
+eph-audit	58	4:14	open		open: colon → comma before sed in nē…sed
+eph-audit	59	4:15	open		open: Sed → sed
+eph-audit	60	4:17	accept		R2C: cēterī an adjective, a content word
+eph-audit	61	5:3	open	2,3,4	open: paragraph at topic turn; aut commas and colon high
+eph-audit	62	5:4	open	2	open: Aut → aut (line 1 mixes it with a comma); colon → comma tied to it; aut comma high
+eph-audit	63	5:5	open	2,3	open: comma → colon after hoc; aut commas high
+eph-audit	64	5:17	open		open: colon → ; with nēve
+eph-audit	65	5:18	open	2	open: Nēve → nēve; colon before sed high
+eph-audit	66	6:12	accept		R2C: two-word phrase hujus sæculī bracketed as before
+eph-audit	67	6:20	open		open: comma before quam with its own verb
+gal-audit	40	1:11	open		open: paragraph at section turn
+gal-audit	41	1:15	open		open: parentheses → commas
+gal-audit	42	2:18	reject		R5A: no comma right after sī before the nested relative quæ abolēvī
+gal-audit	43	3:1	open		open: capital after ?
+gal-audit	44	3:2	open	1	open: ? → . (indirect question); comma before an high
+gal-audit	45	3:12	accept		R2C: homō a noun, Latin reads
+gal-audit	46	3:13	open		open: Scripture citation in parentheses
+gal-audit	47	3:23	open		open: paragraph at topic turn
+gal-audit	48	3:26	open		open: paragraph moved (topic)
+gal-audit	49	3:28	done		already applied today
+gal-audit	50	4:7	open	1	open: comma after elliptic sī clause; colon → ; high
+gal-audit	51	4:12	open		open: paragraph at topic turn
+gal-audit	52	4:19	open		open: colon → comma after vocative + relative
+gal-audit	53	4:20	open	2	open: lowercase with 4:19; -que comma high
+gal-audit	54	5:16	open		open: comma → colon after dīcō
+gal-audit	55	5:21	open	1	open: colon → . and parentheses → commas; comma before closing et high
+gal-audit	56	5:22	open		open: paragraph at topic turn
+gal-audit	57	6:6	open		open: paragraph at new precept
+gal-audit	58	6:17	open		open: paragraph at closing plea
+gal-audit	59	6:18	open		open: paragraph for closing blessing
+heb-audit	118	1:3	split	1	R2C: nostrōrum a pronoun, not bracketed; comma before et high
+heb-audit	119	2:4	accept		R4B: short polysyndetic list (et mīrāculīs -que prōdigiīs et dōnātiōnibus), commas off
+heb-audit	120	2:6	open		open: capital after ?
+heb-audit	121	3:13	open		open: quotation marks round hodiē
+heb-audit	122	3:16	done		already applied today (note)
+heb-audit	123	6:17	open		open: commas round dative and object
+heb-audit	124	6:18	open		open: commas inside kept parentheses
+heb-audit	125	7:2	open		open: colon → comma before relative
+heb-audit	126	7:28	open		open: comma with understood verb
+heb-audit	127	8:11	accept		R3: inner colon → ; before nam; verse-final comma before quoniam high
+heb-audit	128	8:13	open		open: paragraph after quotation, not speakers
+heb-audit	129	9:8	open	1	open: verse-final . → comma; colon → ; high
+heb-audit	130	9:9	open		open: lowercase with 9:8
+heb-audit	131	9:17	open		open: colon → comma before sīquidem
+heb-audit	132	10:7	open		open: colon → parenthesis
+heb-audit	133	10:8	done		already applied today (verse move)
+heb-audit	134	10:9	done		already applied today (verse move)
+heb-audit	135	10:18	open		open: paragraph after quotation
+heb-audit	136	10:22	done		already applied today (-que comma; rest rejected)
+heb-audit	137	10:24	open		open: colon → comma with nēve
+heb-audit	138	10:25	open	2	open: nēve lowercase; colon before sed high
+heb-audit	139	10:39	open	2	open: paragraph at application; colon before sed high
+heb-audit	140	11:4	open	3	open: quam's commas (line 2 mixes it with the relative comma); colon → ; high
+heb-audit	141	12:18	done		already applied today
+heb-audit	142	12:21	open		open: verse-final colon → . leaving a fragment
+heb-audit	143	13:9	split	1	R8: Heb 13:9 note not to add; infinitive comma high
+heb-audit	144	13:18	open		open: paragraph at new section
+jas-audit	38	1:15	open	1	open: comma off subject with bare participle; colon → ; high
+jas-audit	39	2:8	open		open: paragraph at argument turn
+jas-audit	40	3:12	open		open: falsam → salsam needs the 1573 page
+john-audit	438	1:28	open		open: paragraph removal, narrative, not speakers
+john-audit	439	1:32	open	2	open: paragraph removal within John's own testimony (no speaker change); colon before speech high
+john-audit	440	1:34	done		already applied today (note)
+john-audit	441	1:51	open	1,2	open: comma before et joining objects; infinitive and ut commas high
+john-audit	442	2:6	open	2	open: paragraph removal in one scene, no speaker; soft hyphen high
+john-audit	443	2:9	open	2	open: paragraph removal, narrative; indirect question comma high
+john-audit	444	2:15	open	1	open: comma moved fānō → bovēs; ablative absolute comma high
+john-audit	445	3:11	open	2	open: paragraph inside Jesus' own speech, not a speaker change; colon high
+john-audit	446	3:33	open		open: . → comma before quippe cum
+john-audit	447	3:34	open	2	open: capital off with 3:33; relative comma high
+john-audit	448	4:19	reject		R1: merges the woman's reply into Jesus' paragraph
+john-audit	449	4:54	open		open: paragraph removal at narrator's closing, not speakers
+john-audit	450	5:4	open	1	open: postquam with no verb; colon → ; high
+john-audit	451	5:19	open	1	open: the two colons; paragraph at discourse high
+john-audit	452	6:9	open	1,2	open: tamen → tam (1573 prints tamen); comma and colon high
+john-audit	453	7:39	accept		R2C: Sānctus part of the title Spīritus Sānctus
+john-audit	454	7:41	open	1	open: verse-final colon → comma; colon between parties high
+john-audit	455	7:42	open	2,3	open: capital with 7:41 and parentheses → commas; acc.+inf. commas high
+john-audit	456	7:45	open	2	open: capital Pontificēs; indirect question comma high
+john-audit	457	7:49	open		open: attribute commas; line 2 drops a closing quotation mark
+john-audit	458	7:53	open		open: paragraph leaving a one-verse paragraph
+john-audit	459	8:28	open	1	open: inner and verse-final colons → comma; acc.+inf. comma high
+john-audit	460	8:29	open	2,3,4	open: lowercase eumque with 8:28; R2C allows [Pater] (noun); relative commas high
+john-audit	461	10:29	done		already applied today (note)
+john-audit	462	10:39	open		open: paragraph moved to new place, not a speaker change
+john-audit	463	10:40	open		open: paragraph at new place, with 10:39
+john-audit	464	11:40	open		open: form Dīxīne
+john-audit	465	11:54	open		open: paragraph at new place
+john-audit	466	11:57	split	1	R5A: no comma after ut, none after scīret (ruling's own example); lowercase pontificēs high
+john-audit	467	13:20	open	2,3,4,5	open: dīcō, → dīcō:; relative commas and colon → ; high
+john-audit	468	14:5	split	2,3,4	R1: Thomas's reply keeps its paragraph; vocative, indirect question, ; commas high
+john-audit	469	14:8	speaker		R1: Philip speaks after Jesus; speaker pass places the break
+john-audit	470	14:16	open	1	open: verse-final . → comma; vērē as 1573 prints high
+john-audit	471	15:26	open	2	open: paragraph within Jesus' speech; verse-final colon high
+john-audit	472	16:12	open		open: paragraph within one speech
+john-audit	473	16:14	open		open: colon → comma before sīquidem
+john-audit	474	16:17	open	1	open: one question, internal ? → comma; acc.+inf. comma high
+john-audit	475	16:25	open	2	open: paragraph within one speech; colon → ; high
+john-audit	476	16:32	open		open: colon before corrective quamquam
+john-audit	477	17:12	split	1,2,4	R2C: phrase in mundō bracketed; R5A forbids line 3's ut, ; colon and closing comma high
+john-audit	478	17:21	accept		R2C: ūnum a numeral, Latin reads; lowercase, vocative and comma high
+john-audit	479	17:22	open		open: relative comma in interlaced order
+john-audit	480	17:25	open	2	open: paragraph within the prayer; colon → ; high
+john-audit	481	18:12	open	2,3,4	open: paragraph at scene turn; subject commas high
+john-audit	482	18:33	open	2	open: paragraph at scene turn; participle comma high
+john-audit	483	18:38	open		open: ! → ?
+john-audit	484	19:6	split	2,3	R1: the cry answers Pilate, break kept; ablative absolute commas high
+john-audit	485	19:11	reject		R1: removes the break before Jesus' answer
+john-audit	486	19:23	open		open: colon → ; before itemque
+john-audit	487	19:24	open	1,3	open: colon → comma before ut; acc.+inf. and relative commas high
+john-audit	488	19:35	open	1,2	open: colon → ; ; relative commas high
+john-audit	489	20:8	open		open: colon → ; before vīditque
+john-audit	490	20:31	open	2,3	open: apposition comma after Chrīstum; colon before utque and participle comma high
+john-audit	491	21:9	open	2,3	R4B removes commas in prūnās et piscem… et pānem (short); paragraph at scene turn open
+john-audit	492	21:23	open	2	open: comma/colon order before the quotation; dōnec comma high
+jude-audit	12	1:14	done		already applied today (verse move)
+jude-audit	13	1:15	done		already applied today (verse move)
+luke-audit	442	1:20	open	2,3	open: comma → colon after hoc; et and dōnec commas high
+luke-audit	443	1:23	open		open: paragraph moved at time turn
+luke-audit	444	1:24	open		open: paragraph at time turn
+luke-audit	445	1:70	open		open: parentheses → commas
+luke-audit	446	2:6	split	2	R5A: no comma after ut before dum clause (line 1 rejected); ablative absolute comma kept
+luke-audit	447	2:20	open		open: participle and relative commas; R4B/R5A reject line 4 (et, before nested clause in a clause list)
+luke-audit	448	2:29	open		open: . → comma before quandoquidem
+luke-audit	449	2:30	open		open: lowercase with 2:29
+luke-audit	450	2:40	accept		R2C: spīritū a noun, Latin reads
+luke-audit	451	2:49	open		R1 rejects line 1 (Jesus' reply keeps its break); , “an vs . “An open
+luke-audit	452	3:3	open		open: . → comma before quemadmodum
+luke-audit	453	3:4	open		open: lowercase with 3:3
+luke-audit	454	3:9	open		open: restrictive participle comma
+luke-audit	455	4:12	reject		R1: Jesus' answer to the devil keeps its paragraph
+luke-audit	456	4:16	open		open: parentheses → commas
+luke-audit	457	4:23	split	2	R1: Jesus answers the crowd, break kept; vocative comma high
+luke-audit	458	4:28	open		open: commas round īrā plēnī
+luke-audit	459	4:29	open		open: parentheses → commas
+luke-audit	460	4:35	reject		R1: Jesus' rebuke answers the spirit, break kept
+luke-audit	461	5:2	open		open: parentheses → commas
+luke-audit	462	5:10	reject		R1: Jesus answers Peter, inner break kept
+luke-audit	463	5:22	reject		R1: Jesus answers the scribes' spoken thoughts, break kept
+luke-audit	464	6:1	reject		R5A: no comma right after ut before the nested cum clause
+luke-audit	465	6:3	open		R1 rejects line 1 (Jesus' answer keeps its break); ? moved to 6:4 open
+luke-audit	466	6:4	open		open: ? moved, with 6:3
+luke-audit	467	6:21	open		open: comma in Beātī, quī (formula)
+luke-audit	468	6:25	open		open: comma in Væ vōbīs, quī (formula)
+luke-audit	469	6:45	accept		R2C: two-word phrase suī cordis bracketed as before
+luke-audit	470	7:19	open	2	open: participle-phrase comma; relative comma high
+luke-audit	471	7:38	open	1,2,3	R4B: short polysyndetic infinitives lose commas; verse-final comma → . open
+luke-audit	472	7:39	open		open: capital tied to 7:38's full stop (line 2 rides with it)
+luke-audit	473	7:40	reject		R1: Simon's reply keeps its paragraph
+luke-audit	474	7:41	reject		R1: Jesus speaks after Simon, break kept
+luke-audit	475	7:43	split	2	R1: answers keep their breaks (lines 1, 3); opīnor commas high
+luke-audit	476	7:47	open	2	open: acc.+inf. comma after habētō; quoniam comma high
+luke-audit	477	8:8	open		open: break removal with same speaker continuing (not a speaker change)
+luke-audit	478	8:10	reject		R1: Jesus answers the disciples, break kept
+luke-audit	479	8:30	reject		R1: the reply keeps its paragraph
+luke-audit	480	8:39	split	2,3,4	R5A: no comma after et (line 1 rejected); Deus, closes per the ruling's example; indirect question commas
+luke-audit	481	8:45	split	2	R1: Peter's answer keeps its break; indirect question comma high
+luke-audit	482	8:46	reject		R1: Jesus' reply to Peter keeps its break
+luke-audit	483	8:47	reject		R5A: no comma right after et before the indirect question
+luke-audit	484	8:49	open	1	open: verse-final comma → .; relative comma high
+luke-audit	485	8:50	open		open: capital with 8:49
+luke-audit	486	9:13	split	3,4	R1: breaks before replies kept (lines 1, 2); et comma and populus short o kept
+luke-audit	487	9:14	open	2	open: break before reported command (not dialogue); jussit, ut high
+luke-audit	488	9:19	reject		R1: the answer keeps its paragraph
+luke-audit	489	9:20	reject		R1: question and answer each keep their breaks
+luke-audit	490	9:27	open	2	open: comma → colon after Hoc; relative comma high
+luke-audit	491	9:41	reject		R1: Jesus answers the father, break kept
+luke-audit	492	9:50	reject		R1: Jesus answers John, break kept
+luke-audit	493	9:58	split	2	R1: the answer keeps its break; relative comma high
+luke-audit	494	9:59	split	2	R1: the answer keeps its break; ut comma high
+luke-audit	495	9:60	reject		R1: the reply keeps its paragraph
+luke-audit	496	10:37	reject		R1: Tum Jēsūs is a change of speaker, inner break kept
+luke-audit	497	11:35	reject		R5A: no comma right after nē
+luke-audit	498	12:24	open		open: comma → ; for contrast
+luke-audit	499	12:39	open	2	open: paragraph at new illustration; indirect question comma high
+luke-audit	500	12:45	open	1,2,4,5	open: pulsāre epulārīque unbroken; other commas and verse-final comma high (R4B for et pōtāre et inēbriārī)
+luke-audit	501	13:11	open		open: attributive participle comma
+luke-audit	502	13:15	reject		R1: Jesus answers the synagogue ruler, break kept
+luke-audit	503	13:24	open		R1 rejects line 1 (Et ille: new speaker after 13:23); parentheses → commas open
+luke-audit	504	13:26	speaker		R1: nested dialogue inside Jesus' parable; speaker pass decides
+luke-audit	505	13:27	speaker	2	R1: nested dialogue inside the parable; ! → . after command high
+luke-audit	506	13:32	split	2	R1: answer to the Pharisees keeps its break; acc.+inf. comma high
+luke-audit	507	13:34	open		open: ! moved to quotiēns
+luke-audit	508	13:35	accept		R2C as corrected: dēserta a verb form (participle), domus vestra reads without it
+luke-audit	509	14:10	open		R5A rejects line 1 (ut,); commas round subject relative open
+luke-audit	510	15:17	open		open: ? → ! and capital
+luke-audit	511	15:18	open	1	R4B removes comma in et in cælum et adversum tē; verse-final colon → comma open
+luke-audit	512	15:19	open	2	open: ita lowercase and colon → .; dignus, quī high
+luke-audit	513	16:4	accept		R5A settles the no-comma-after-ut edge; the two commas high
+luke-audit	514	17:7	open		open: paragraph at new parable within one speech
+luke-audit	515	17:8	open	1,2	open: ? after the quotation; comma and colon high
+luke-audit	516	18:11	open	1	open: colon → comma before aut etiam; vocative comma high
+luke-audit	517	19:4	accept		R3: colon → ; before nam
+luke-audit	518	19:5	accept		R3: colon → ; before enim
+luke-audit	519	19:17	open		open: colon after vocative → ;
+luke-audit	520	19:26	open		open: colon after inquit → ;
+luke-audit	521	19:29	open	2	open: paragraph at new place; relative comma high
+luke-audit	522	19:38	open		open: colon → ; between acclamations
+luke-audit	523	19:42	open		open: colon → ! after ō
+luke-audit	524	19:47	open	2	open: paragraph at summary; verse-final colon high
+luke-audit	525	20:6	accept		R3: colon → ; before enim; acc.+inf. comma high
+luke-audit	526	20:14	open	1	open: colon → ; (consequence); bare ablative absolute comma high
+luke-audit	527	20:20	open		open: paragraph at new episode
+luke-audit	528	20:23	open	1	open: colon before bracket removed; participle comma high
+luke-audit	529	20:46	open		open: verse-final colon → .; R4B keeps commas between 3–4-word phrases (lines 1, 2)
+luke-audit	530	21:3	open		open: comma → colon after Hoc
+luke-audit	531	21:8	split	1	R8: Luke 21:8 note not to add; colon → ; kept
+luke-audit	532	21:9	accept		R3: colon → ; before enim; rule card: speech running into a paragraph with its own inquit leaves ” off
+luke-audit	533	21:12	open	2	open: paragraph within one speech; verse-final colon high
+luke-audit	534	21:26	accept		R3: colon → ; before nam
+luke-audit	535	21:32	open		open: comma → colon after cōnfirmō
+luke-audit	536	21:37	open	2	open: paragraph at narrative summary; colon → ; high
+luke-audit	537	22:8	open		open: capital Pascha
+luke-audit	538	22:16	open		open: comma → colon after hoc
+luke-audit	539	22:27	open		open: capitals after ?
+luke-audit	540	22:31	accept		R2C: speech introduction is a phrase, bracketed as before
+luke-audit	541	22:35	open		open: paragraph at topic turn; Jesus speaks before and after (no speaker change)
+luke-audit	542	22:64	open		open: indirect question commas
+luke-audit	543	23:8	open	1	open: parentheses → commas; ablative absolute comma high
+luke-audit	544	23:30	open		open: colons before short quotations
+luke-audit	545	23:35	accept		R2C: two-word phrase cum iīs bracketed as before
+luke-audit	546	23:39	open		open: maledīcēbat vs 1573's maledicebant; break at the thieves' speech falls to R1's speaker pass
+luke-audit	547	23:42	accept		R2C: Domine a title, Latin reads
+luke-audit	548	23:48	open		open: relative and participle commas
+luke-audit	549	24:3	accept		R2C: two-word phrase Dominī Jēsū bracketed as before; verse-final colon high
+luke-audit	550	24:5	open	1	open: capital after ?; et comma high
+luke-audit	551	24:22	open		open: colon → ; before connecting relative
+luke-audit	552	24:44	open	2,3,4	open: paragraph at Jesus' new speech (same speaker, no exchange); commas high
+luke-audit	553	24:48	done		already applied today (verse move)
+luke-audit	554	24:49	done		already applied today (verse move)
+mark-audit	303	1:1	accept		R2C: two-word phrase Deī Fīliī bracketed as before
+mark-audit	304	1:24	open	2	open: Heu! and capital; indirect question comma high
+mark-audit	305	5:11	open	2	open: break removal at narrative between the demon's speeches (no speaker change); relative comma high
+mark-audit	306	5:32	open		open: break removal at narrative; the woman's speech is reported
+mark-audit	307	5:36	reject		R1: Jesus answers the report, break kept
+mark-audit	308	5:40	open	2	open: inner break removal at narrative, not a speaker change; ubi comma high
+mark-audit	309	5:42	open		open: ; after parenthesis
+mark-audit	310	6:6	open	2	open: paragraph moved to 6b (topic); verse-final colon high
+mark-audit	311	6:7	open	2	open: paragraph moved (topic); verse-final colon high
+mark-audit	312	6:17	open	2	open: paragraph at story turn; apposition comma high
+mark-audit	313	6:19	open	1	open: verse-final . → comma; colon → ; high
+mark-audit	314	6:20	open	2	open: lowercase with 6:19; 6:20 note not among those ruled; adjectives comma high
+mark-audit	315	6:47	open		open: paragraph at time turn
+mark-audit	316	6:54	open		open: bare participle and ablative absolute commas
+mark-audit	317	7:4	open	2,3,4	R4B removes commas in et urceōrum et ærāmentōrum et lectōrum; colon before list open
+mark-audit	318	7:9	open		open: paragraph within Jesus' own speech, no speaker change
+mark-audit	319	7:18	open	1	open: ? → comma, question running on; acc.+inf. and relative comma high
+mark-audit	320	7:19	open		open: lowercase and ?; 7:19 note not among those ruled
+mark-audit	321	8:11	open		open: comma moved round participle
+mark-audit	322	8:17	open	1,3	open: joining the two questions; ablative absolute comma and capital high
+mark-audit	323	8:31	done		already applied today
+mark-audit	324	9:9	open		open: paragraph at new place
+mark-audit	325	9:21	speaker	2	R1: the father answers inside 9:21; speaker pass places the breaks; cum comma high
+mark-audit	326	9:24	accept		R2C: Domine a title, cum lacrimīs a phrase
+mark-audit	327	9:38	speaker	2,3	R1: John speaks after Jesus; speaker pass places the break; phrase bracket and colon kept
+mark-audit	328	9:45	accept		R2C: phrase bracketed as before; colon and quam comma high
+mark-audit	329	10:14	open		open: Castellio's comma after Jēsūs
+mark-audit	330	10:21	open	1,3	open: relative quidquid habēs comma; participle comma and colon high
+mark-audit	331	10:27	open		open: comma moved round participle
+mark-audit	332	10:29	accept		R2C: phrase aut uxōrem bracketed as before; aut commas high
+mark-audit	333	10:38	open	1	open: two infinitives as one question; indirect question comma high
+mark-audit	334	10:41	open		open: paragraph at the ten's anger (no speech)
+mark-audit	335	11:4	open		open: participle phrases as one
+mark-audit	336	11:10	accept		R2C: phrase in nōmine Dominī bracketed as before; colon → . high
+mark-audit	337	11:23	open	2	open: comma → colon after cōnfirmō; verse-final colon high
+mark-audit	338	12:15	open	1	open: new sentence after the tag; an comma high
+mark-audit	339	12:23	open		open: ? → comma before cum clause
+mark-audit	340	12:26	open	2,3	R4B removes commas in Abrāhāmī et Isaacī et Jācōbī; ? after quotation open
+mark-audit	341	12:30	accept		R2C: phrase bracketed as before
+mark-audit	342	12:33	open	2	open: comma before nec nōn; subject comma high
+mark-audit	343	13:3	open	2,3	R4B removes commas in Petrus et Jācōbus et Jōhannēs et Andrēās; paragraph at new scene open
+mark-audit	344	13:8	accept		R2C: phrase et turbæ bracketed as before; et commas high
+mark-audit	345	13:11	accept		R2C: phrase aut præmeditārī bracketed as before; relative comma high
+mark-audit	346	13:14	open		open: commas inside the parentheses
+mark-audit	347	13:17	open	1	open: hei exclaims, . → !; et comma high
+mark-audit	348	13:30	open		open: comma → colon after Hoc
+mark-audit	349	13:33	accept		R2C: phrase et ōrētis bracketed as before; commas and colons high
+mark-audit	350	13:35	open	1,2,3,4,5	open: verse-final colon → comma before nē; colon, comma and an commas high
+mark-audit	351	13:36	reject		R5A: no comma right after nē before the nested sī clause
+mark-audit	352	14:8	open		open: colon → ;
+mark-audit	353	14:16	open	1,3	open: colon → comma (two verbs one subject); subject and relative commas high
+mark-audit	354	14:22	open	2	open: paragraph at new scene; comma splice → ; high
+mark-audit	355	14:41	open		open: comma splices → ;
+mark-audit	356	14:65	open		open: colon and ; round the speech
+mark-audit	357	15:12	reject		R1: Pilate speaks after the crowd, break kept
+mark-audit	358	15:40	open		open: paragraph at topic turn; R4B keeps commas between names with appositions
+mark-audit	359	15:44	open		open: participle and sī commas
+mark-audit	360	16:17	open	1	open: list semicolons; relative comma high
+mark-audit	361	16:18	open		open: lowercase in list, with 16:17
+matt-audit	343	1:24	accept		high under 2.4: subject-verb comma off, comparative clause marked off; no ruling needed
+matt-audit	344	2:2	accept		high under 2.4: indirect question marked off
+matt-audit	345	3:10	open		open: restrictive participle phrase comma
+matt-audit	346	4:4	reject		R1: Jesus' answer to the tempter keeps its paragraph
+matt-audit	347	4:7	reject		R1: Jesus' answer keeps its paragraph
+matt-audit	348	4:10	reject		R1: Jesus' answer keeps its paragraph
+matt-audit	349	4:17	open	1	open: comma → ; between main clauses; et comma high
+matt-audit	350	4:18	accept		high under 2.4: detached apposition marked off, no comma joining two names
+matt-audit	351	4:21	accept		high under 2.4: the brief's own apposition example
+matt-audit	352	5:12	open		open: comma → ; between main clauses
+matt-audit	353	5:21	open		open: closing the quotation at occīditō
+matt-audit	354	6:1	open		open: comma → ; before aliōquī
+matt-audit	355	6:15	accept		R2C: two-word phrase sua dēlicta bracketed as before
+matt-audit	356	6:23	open		open: ? → ! after quantæ
+matt-audit	357	6:24	accept		R3: never a comma before an enim reason; → ;
+matt-audit	358	6:25	accept		R2C as corrected: bibitūrīve a verb, Latin reads; quam commas high
+matt-audit	359	7:9	open		open: paragraph removal within Jesus' own speech
+matt-audit	360	7:12	open	2	open: paragraph at summing-up within one speech; ut comma high
+matt-audit	361	8:9	accept		high under 2.4/2.3: relative marked off, ; between items with commas
+matt-audit	362	8:10	open	1	open: comma → colon after hoc; subject comma high
+matt-audit	363	8:11	open		open: comma → colon after sīc
+matt-audit	364	9:16	open		open: paragraph removal, same speaker continuing
+matt-audit	365	10:2	accept		high under 2.5/2.4: no capital after colon, no comma joining a pair
+matt-audit	366	10:3	open	2	open: comma joining the pair; soft hyphen high
+matt-audit	367	10:4	accept		high under 2.4: no comma joining the pair
+matt-audit	368	10:15	open	2,3	open: comma → colon after hoc; quam commas high
+matt-audit	369	10:23	open		open: comma → colon after Hoc
+matt-audit	370	11:2	open		open: removal of the 11:2 note not among those ruled
+matt-audit	371	11:3	open		open: relative comma before an
+matt-audit	372	11:22	open	2	open: comma → colon after sīc; quam comma high
+matt-audit	373	12:6	split	1	R8: Matt 12:6 note not to add; acc.+inf. comma high
+matt-audit	374	12:10	open	1	open: direct question in narrative with “…”; cum comma high
+matt-audit	375	12:25	open		open: participle phrase commas
+matt-audit	376	12:44	open		open: . → comma, Postquam running on
+matt-audit	377	12:45	open		open: lowercase with 12:44
+matt-audit	378	13:27	speaker		R1: servants and master speak in turn inside the parable; speaker pass decides
+matt-audit	379	13:28	speaker	3	R1: nested exchange; speaker pass decides breaks; ut comma high
+matt-audit	380	13:29	speaker		R1: master answers servants inside the parable; speaker pass decides
+matt-audit	381	13:38	open		open: Castellio's resumptive comma
+matt-audit	382	13:47	open		open: dative phrase commas
+matt-audit	383	14:13	open	1	open: , → . after seorsum; ablative absolute comma high
+matt-audit	384	16:1	open		open: subject-verb comma vs participle
+matt-audit	385	16:20	accept		R2C: Jēsum a name
+matt-audit	386	17:6	open		open: subject inside participle phrase
+matt-audit	387	17:17	open		open: ! after ō nātiō
+matt-audit	388	17:19	open		open: subject-verb comma, as 16:1
+matt-audit	389	18:27	open		open: subject-verb comma, as 16:1
+matt-audit	390	18:31	open		open: subject-verb comma, as 16:1
+matt-audit	391	18:34	open	2	open: subject-verb comma; dōnec comma high
+matt-audit	392	19:3	accept		high under 2.4: indirect question (an = whether) marked off
+matt-audit	393	19:5	open		open: ? after the quotation
+matt-audit	394	19:18	open		open: quoted commandments in ‘…’
+matt-audit	395	19:19	open		open: closing ’, with 19:18
+matt-audit	396	20:1	open		open: comparative ac by analogy with quam
+matt-audit	397	20:27	open		open: dash → comma
+matt-audit	398	21:12	accept		R2C: Deī a noun/title, Latin reads; participle comma high
+matt-audit	399	21:32	open		open: comma → ; before connecting relative
+matt-audit	400	21:45	open		open: paragraph after the parable
+matt-audit	401	22:4	open		open: comma → ;
+matt-audit	402	22:11	open		open: paragraph within one speech
+matt-audit	403	22:17	accept		high under 2.1: indirect question (subjunctive) takes no ?; comma high
+matt-audit	404	22:32	accept		high under 2.4: no comma between subject and predicate
+matt-audit	405	23:37	open		open: ! after quotiēns
+matt-audit	406	23:39	accept		high under 2.4/2.2: acc.+inf. comma off, colon before quotation
+matt-audit	407	24:2	open		open: comma → colon after hoc
+matt-audit	408	24:19	open	1	open: hei → !; et comma high
+matt-audit	409	24:24	open	1	open: parentheses → commas; -que comma high
+matt-audit	410	24:34	open		open: comma → colon after hoc
+matt-audit	411	24:48	accept		high under 2.4: participle marked off, acc.+inf. comma off
+matt-audit	412	25:10	reject		R5A: no comma right after cum quō before the nested relative
+matt-audit	413	25:26	open	2,3	open: ! → comma after vocative (line 1 mixes it with the acc.+inf. comma); ubi commas high
+matt-audit	414	26:3	open	2,3,4	open: paragraph at scene turn; subject commas high
+matt-audit	415	26:73	open		open: headless subject relative commas
+matt-audit	416	27:22	accept		high under 2.2: colon before speech
+matt-audit	417	27:55	open		open: paragraph at new subject
+matt-audit	418	27:66	accept		high under 2.4: no comma between object and verb
+matt-audit	419	28:4	accept		high under 2.4: no comma between subject and verb
+phil-audit	44	1:7	open	1,2,3	R4B removes commas in et in vinculīs… et in causæ dictiōne… (short); colon → comma and inquam open
+phil-audit	45	1:21	open		open: paragraph removal (topic)
+phil-audit	46	2:5	open		open: paragraph removal (topic)
+phil-audit	47	2:6	reject		R5A: no comma right after the relative quī before the nested cum clause
+phil-audit	48	2:15	done		already applied today (verse move)
+phil-audit	49	2:16	done		already applied today (verse move)
+phil-audit	50	2:25	open	1,2,3	open: verse-final . → comma; acc.+inf., -que and et commas high
+phil-audit	51	2:26	open		open: lowercase with 2:25
+phil-audit	52	2:27	open		open: colon → comma
+phil-audit	53	3:13	done		already applied today (verse move)
+phil-audit	54	3:14	done		already applied today (verse move)
+phil-audit	55	4:2	open		open: paragraph at new section
+phil-audit	56	4:10	open		open: colon → comma before tametsī
+phil-audit	57	4:18	open		open: colon → ;
+phlm-audit	11	1:2	done		decided today: rejected (R4B, names with appositions)
+phlm-audit	12	1:15	open		open: colon → comma
+phlm-audit	13	1:16	open		open: lowercase with 1:15
+rev-audit	193	1:3	open	2	open: paragraph at beatitude; colon → ; before nam by R3
+rev-audit	194	1:6	open		open: colon → . before Āmēn
+rev-audit	195	1:7	open		open: paragraph at oracle
+rev-audit	196	2:9	open		open: parentheses → commas
+rev-audit	197	4:1	open		open: parentheses → commas; R5A forbids line 1's comma after quam before the nested clause
+rev-audit	198	5:6	open	2,3,4	open: paragraph at new sighting; subject and et/-que commas high
+rev-audit	199	6:15	done		already applied today
+rev-audit	200	6:17	reject		R8: Rev 6:17 note not to add
+rev-audit	201	7:13	speaker		R1: the elder speaks after the multitude's hymn; speaker pass places the break
+rev-audit	202	7:16	open		open: verse-final colon → comma
+rev-audit	203	7:17	open		open: lowercase with 7:16
+rev-audit	204	8:3	open	2	open: paragraph at new figure; verse-final colon high
+rev-audit	205	8:10	open	2	open: paragraph; line 3 mixes dēlāpsā with dropping the colon (edge); et comma high
+rev-audit	206	8:11	open		open: lowercase inside parenthesis
+rev-audit	207	8:13	done		already applied today
+rev-audit	208	9:7	open	2	open: paragraph at locusts' description; colon → ; high
+rev-audit	209	9:19	open		open: colon → comma before sīquidem
+rev-audit	210	9:20	open	2,3,4,5	open: paragraph at topic turn; R4B removes nec vidēre… nec audīre nec ingredī commas; et comma and colon high
+rev-audit	211	10:8	speaker		R1: the voice speaks after the angel; speaker pass places the break
+rev-audit	212	11:8	split	2	R8: Rev 11:8 note not to add; verse-final colon → . high
+rev-audit	213	11:11	open		open: paragraph at time turn
+rev-audit	214	11:19	open	2,3,4,5	R4B removes commas in et fulgura et sonitūs… (short); \m → \p open
+rev-audit	215	13:16	open		open: paragraph removal (scene) and verse-final colon → comma
+rev-audit	216	14:12	open	2,3	open: paragraph at narrator's comment; colon and -que comma high
+rev-audit	217	14:13	open	1	open: parenthesis as commas and comma before et; colon before quotation high
+rev-audit	218	15:2	open		open: paragraph at new sight
+rev-audit	219	15:5	open		open: . → comma, second acc.+inf.
+rev-audit	220	15:6	open		open: lowercase with 15:5
+rev-audit	221	17:9	open	2	open: paragraph within the angel's speech; verse-final colon high
+rev-audit	222	18:12	done		already applied today
+rev-audit	223	18:17	accept		high under 2.4 and R5A: no commas joining subjects, quīcumque clause closed only
+rev-audit	224	20:14	done		already applied today (note)
+rev-audit	225	21:25	open		open: parentheses kept, comma after them
+rev-audit	226	22:1	open		open: . → comma
+rev-audit	227	22:2	open	2	open: lowercase with 22:1; verse-final colon high
+rev-audit	228	22:18	open		open: comma → colon before testimony
+rev-audit	229	22:21	accept		R2C: Āmēn bracketed; colon → . high
+rom-audit	171	1:6	open		open: verse-final colon → comma
+rom-audit	172	1:7	open	2	open: Omnibus lowercase; et comma high
+rom-audit	173	1:13	open		open: parentheses → commas
+rom-audit	174	1:21	open	3	open: Quoniam lowercase and colon before sed; verse-final colon high
+rom-audit	175	1:25	open	1	open: colon before Etiam; Quod → quod high
+rom-audit	176	1:28	open		open: . → comma
+rom-audit	177	1:29	open	2,3	open: Plēnī lowercase; colons → ; between groups high
+rom-audit	178	2:4	open	1	open: ? Ignōrāns → comma; ac comma high
+rom-audit	179	2:15	open	3	R4B removes comma in vel accūsābunt vel dēfendent; the two colons open
+rom-audit	180	2:26	open		open: verse-final colon → ;
+rom-audit	181	2:27	open		open: lowercase; R5A forbids line 2's comma after quī before the participle phrase
+rom-audit	182	3:3	open		open: form diffīdērunt
+rom-audit	183	4:5	open		open: verse-final colon → comma
+rom-audit	184	4:9	open	2,3	open: paragraph at new question; an and acc.+inf. commas high
+rom-audit	185	4:11	open	1	open: verse-final colon → .; relative comma high
+rom-audit	186	4:13	open	2,3	open: comma after per lēgem; aut and acc.+inf. commas high
+rom-audit	187	5:7	open		open: colon → ;
+rom-audit	188	5:12	open	1	open: colon → comma in the anacoluthon; et comma high
+rom-audit	189	5:15	open	2	open: paragraph at contrast; subject comma high
+rom-audit	190	6:16	open		open: one question, ? → comma
+rom-audit	191	6:22	open	1	open: -que comma; participle comma high
+rom-audit	192	9:4	accept		R4B: polysyndetic single nouns lose commas; verse-final colon high
+rom-audit	193	9:25	open		open: colons inside quotation
+rom-audit	194	10:2	open		open: comma → colon after hoc
+rom-audit	195	10:18	open		open: capital after ?
+rom-audit	196	11:8	open		open: colon → comma before id quod
+rom-audit	197	11:11	open		open: ? → . for indirect question in dialogue
+rom-audit	198	11:20	open		open: division of three colons
+rom-audit	199	11:21	reject		R8: Rom 11:21 note not to add
+rom-audit	200	11:25	open		open: verse-final colon → comma
+rom-audit	201	11:26	open		open: lowercase with 11:25
+rom-audit	202	11:36	open	1,2	R4B removes et…et commas; colon → . before doxology open
+rom-audit	203	12:16	open		open: colon → comma in participle list
+rom-audit	204	14:6	open	1,2,4	open: . before second Item; colons → ; and verse-final high
+rom-audit	205	14:9	split	2	R2C: phrase resurrēxit ac bracketed as before; 2.4/R4B keep the comma between two finite verbs
+rom-audit	206	14:14	accept		high: acc.+inf. comma off; the edge was only keeping Castellio's other comma
+rom-audit	207	15:6	open	1	open: comma in Deum et Patrem; lowercase ut high
+rom-audit	208	15:15	open		open: . → comma
+rom-audit	209	15:16	open		open: lowercase with 15:15
+rom-audit	210	15:18	open		open: . → comma
+rom-audit	211	15:19	open	2	open: lowercase with 15:18; verse-final colon high
+rom-audit	212	15:31	open	1	open: . → comma before Quō; colon before utque high
+rom-audit	213	15:32	open		open: lowercase with 15:31
+rom-audit	214	16:15	open		open: name grouping commas (not a pure et…et list)
+rom-audit	215	16:26	open		open: . → comma
+rom-audit	216	16:27	open		open: lowercase with 16:26
+titus-audit	22	1:4	accept		R2C: Dominō a title; et comma high
+titus-audit	23	2:1	open		open: comma before object relative
+titus-audit	24	3:15	open		open: paragraph for closing greetings

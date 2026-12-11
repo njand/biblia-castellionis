@@ -1535,7 +1535,7 @@ Built by `python -m pipeline audit John --proposals` from the readers' verses (`
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 440, 461 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 438. **1:28** (para) edge para: closing note of the same scene, no turn; NRSVue none (24–28)
     **Apply:** `John.1.28` la: `\p \v 28` → `\v 28`

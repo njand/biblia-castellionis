@@ -8,6 +8,7 @@ Built by `python -m pipeline audit Gal --proposals` from the readers' verses (`d
 
 1. **4:26** (note) TR-only πάντων bracketed (decision 52); SBLGNT and NRSVue lack it
     **Apply:** `Gal.4.26` la: `omnium` → `[omnium]`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 ## Punctuation and capitals (`docs/style-rules.md`)
 
@@ -140,7 +141,7 @@ Built by `python -m pipeline audit Gal --proposals` from the readers' verses (`d
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 49 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 40. **1:11** (para) new section of the letter (the gospel not from man; NRSVue heading here)
     **Apply:** `Gal.1.11` la: `\v 11` → `\p \v 11`

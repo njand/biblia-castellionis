@@ -1074,7 +1074,7 @@ Built by `python -m pipeline audit Mark --proposals` from the readers' verses (`
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 323 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 303. **1:1** (note) R (edge): SBLGNT lacks υἱοῦ θεοῦ (TR has it); the NRSVue now leaves "Son of God" out of its text and gives it in a footnote as an addition; bracketed as decision 52 brackets phrases the critical text omits (NA28 keeps it in brackets, so the four-edition test of mark-notes.md is not met)
     **Apply:** `Mark.1.1` la: `Deī Fīliī,` → `[Deī Fīliī],`

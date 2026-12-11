@@ -1,0 +1,105 @@
+id	verdict	old	new	note
+Luke.1.18	yes	\v 18	\p \v 18	angel → Zechariah
+Luke.1.19	yes	\v 19	\p \v 19	Zechariah → Gabriel
+Luke.1.30	no			angel greets Mary; Mary's thought is narrative
+Luke.1.34	yes	\v 34	\p \v 34	angel → Mary
+Luke.1.35	yes	\v 35	\p \v 35	Mary → angel
+Luke.1.38	yes	\v 38	\p \v 38	angel → Mary
+Luke.1.61	yes	\v 61	\p \v 61	Elizabeth → neighbours
+Luke.2.49	no			Jesus continues
+Luke.3.11	yes	\v 11	\p \v 11	crowd → John the Baptist
+Luke.3.13	yes	\v 13	\p \v 13	tax collectors → John
+Luke.3.14	yes	hīs verbīs: “Et nōs quid agēmus?” Quibus ille: “Nēminem,”	hīs verbīs: “Et nōs quid agēmus?” \p Quibus ille: “Nēminem,”	soldiers → John
+Luke.4.4	yes	\v 4	\p \v 4	devil → Jesus
+Luke.4.8	yes	\v 8	\p \v 8	devil → Jesus
+Luke.5.13	yes	\v 13	\p \v 13	leper → Jesus
+Luke.5.31	yes	\v 31	\p \v 31	Pharisees → Jesus
+Luke.5.34	yes	\v 34	\p \v 34	Pharisees → Jesus
+Luke.6.8	no			Jesus continues
+Luke.6.10	no			Jesus continues
+Luke.7.44	no			Jesus continues
+Luke.10.26	no			Jesus continues
+Luke.10.28	no			Jesus continues
+Luke.12.15	no			Jesus continues
+Luke.14.16	yes	\v 16	\p \v 16	guest → Jesus
+Luke.17.6	yes	\v 6	\p \v 6	apostles → Lord
+Luke.17.14	yes	\v 14	\p \v 14	lepers → Jesus
+Luke.17.17	no			Jesus continues; v15-16 narrative only
+Luke.17.19	no			Jesus continues
+Luke.17.37	yes	adloquentēs: “Ubi, Domine?” inquiunt. Quibus ille: “Ubi corpus,”	adloquentēs: “Ubi, Domine?” inquiunt. \p Quibus ille: “Ubi corpus,”	disciples → Jesus
+Luke.18.6	no			Jesus continues; judge's words inside parable
+Luke.18.19	yes	\v 19	\p \v 19	ruler → Jesus
+Luke.18.19	no			Jesus continues
+Luke.18.22	yes	\v 22	\p \v 22	ruler → Jesus
+Luke.18.24	no			Jesus continues; v23 narrative
+Luke.18.26	yes	\v 26	\p \v 26	Jesus → hearers
+Luke.18.27	yes	\v 27	\p \v 27	hearers → Jesus
+Luke.18.28	yes	\v 28	\p \v 28	Jesus → Peter
+Luke.18.29	yes	\v 29	\p \v 29	Peter → Jesus
+Luke.18.39	no			blind man cries again
+Luke.18.40	move	\v 40	\p \v 40	blind man → Jesus; break at Jesus' entry
+Luke.18.41	yes	\v 41 “Quid tibi vīs faciam?” Et ille: “Domine,” inquit,	\v 41 “Quid tibi vīs faciam?” \p Et ille: “Domine,” inquit,	Jesus → blind man
+Luke.18.42	yes	\v 42	\p \v 42	blind man → Jesus
+Luke.19.8	yes	\v 8	\p \v 8	Jesus → Zacchaeus
+Luke.19.37	no			disciples' words, same group as v34
+Luke.19.39	yes	\v 39	\p \v 39	disciples → Pharisees
+Luke.19.40	yes	\v 40	\p \v 40	Pharisees → Jesus
+Luke.20.3	yes	\v 3	\p \v 3	chief priests → Jesus
+Luke.20.5	yes	\v 5	\p \v 5	Jesus → chief priests reasoning
+Luke.20.8	yes	\v 8	\p \v 8	priests → Jesus
+Luke.20.16	yes	perdet, aliīsque vīneam ēlocābit.” Hōc audītō illī dīxērunt:	perdet, aliīsque vīneam ēlocābit.” \p Hōc audītō illī dīxērunt:	Jesus → hearers
+Luke.20.17	yes	\v 17	\p \v 17	hearers → Jesus
+Luke.20.23	yes	\v 23	\p \v 23	spies → Jesus
+Luke.20.24	yes	Cujus habet imāginem et titulum?” “Cæsaris,” inquiunt illī	Cujus habet imāginem et titulum?” \p “Cæsaris,” inquiunt illī	Jesus → spies
+Luke.20.25	yes	\v 25	\p \v 25	spies → Jesus
+Luke.20.34	yes	\v 34	\p \v 34	Sadducees → Jesus
+Luke.20.39	yes	\v 39	\p \v 39	Jesus → scribes
+Luke.21.7	yes	\v 7	\p \v 7	Jesus → disciples
+Luke.21.8	yes	\v 8	\p \v 8	disciples → Jesus
+Luke.22.9	yes	\v 9	\p \v 9	Jesus → disciples
+Luke.22.10	yes	\v 10	\p \v 10	disciples → Jesus
+Luke.22.17	no			Jesus continues
+Luke.22.19	no			Jesus continues
+Luke.22.20	no			Jesus continues
+Luke.22.33	yes	\v 33	\p \v 33	Jesus → Peter
+Luke.22.34	yes	\v 34	\p \v 34	Peter → Jesus
+Luke.22.35	no			Jesus continues
+Luke.22.35	yes	dīmīsī, num quā rē caruistis?” “Nūllā,” inquiunt. \v 36 “At	dīmīsī, num quā rē caruistis?” \p “Nūllā,” inquiunt. \v 36 “At	Jesus → disciples
+Luke.22.36	yes	\v 36	\p \v 36	disciples → Jesus
+Luke.22.38	yes	\v 38	\p \v 38	Jesus → disciples
+Luke.22.38	yes	illī: “Domine, ecce hīc duo gladiī.” “Satis est,” inquit iīs.	illī: “Domine, ecce hīc duo gladiī.” \p “Satis est,” inquit iīs.	disciples → Jesus
+Luke.22.41	no			Jesus continues
+Luke.22.45	no			Jesus continues
+Luke.22.49	yes	\v 49	\p \v 49	Jesus → disciples
+Luke.22.51	yes	\v 51	\p \v 51	disciples → Jesus
+Luke.22.52	no			Jesus continues
+Luke.22.57	yes	\v 57	\p \v 57	maid → Peter
+Luke.22.58	yes	\v 58	\p \v 58	Peter → another
+Luke.22.58	yes	eō vīsō dīxit: “Et tū ex iīs es.” At Petrus: “Homō,” inquit,	eō vīsō dīxit: “Et tū ex iīs es.” \p At Petrus: “Homō,” inquit,	another → Peter
+Luke.22.59	yes	\v 59	\p \v 59	Peter → another man
+Luke.22.60	yes	\v 60	\p \v 60	another man → Peter
+Luke.22.67	yes	67 “Dīc nōbīs, an tū Chrīstus sīs.” Quibus ille: “Sī vōbīs	67 “Dīc nōbīs, an tū Chrīstus sīs.” \p Quibus ille: “Sī vōbīs	council → Jesus
+Luke.22.70	yes	\v 70	\p \v 70	Jesus → council
+Luke.22.70	yes	Deī Fīlius es?” inquiunt omnēs. Et ille: “Sum, quem vōs esse	Deī Fīlius es?” inquiunt omnēs. \p Et ille: “Sum, quem vōs esse	council → Jesus
+Luke.22.71	yes	\v 71	\p \v 71	Jesus → council
+Luke.23.3	yes	interrogāvit: “Tūne Jūdæōrum rēx es?” Cui ille respondēns: “Ut tū	interrogāvit: “Tūne Jūdæōrum rēx es?” \p Cui ille respondēns: “Ut tū	Pilate → Jesus
+Luke.23.5	yes	\v 5	\p \v 5	Jesus → accusers
+Luke.23.18	move	\v 18	\p \v 18	Pilate → crowd; break at crowd's entry
+Luke.23.22	yes	\v 22	\p \v 22	crowd → Pilate
+Luke.23.22	no			Pilate continues
+Luke.23.35	move	\v 35	\p \v 35	Jesus → rulers; break at rulers' entry
+Luke.23.36	move	\v 36	\p \v 36	rulers → soldiers; break at soldiers' entry
+Luke.23.39	yes	\v 39	\p \v 39	soldiers → first criminal
+Luke.23.40	yes	\v 40	\p \v 40	first criminal → second
+Luke.23.42	no			same criminal continues
+Luke.23.43	yes	\v 43	\p \v 43	criminal → Jesus
+Luke.23.47	yes	\v 47	\p \v 47	Jesus → centurion
+Luke.24.18	yes	\v 18	\p \v 18	Jesus → Cleopas
+Luke.24.19	yes	\v 19	\p \v 19	Cleopas → Jesus
+Luke.24.19	yes	\v 19 “Quænam?” inquit iīs. “Dē Jēsū Nāzarēnō,” inquiunt,	\v 19 “Quænam?” inquit iīs. \p “Dē Jēsū Nāzarēnō,” inquiunt,	Jesus → the two
+Luke.24.25	yes	\v 25	\p \v 25	Cleopas → Jesus
+Luke.24.32	yes	\v 32	\p \v 32	Jesus → the two
+Luke.24.37	no			Jesus continues
+Luke.24.41	no			Jesus continues
+Luke.24.44	no			Jesus continues
+Luke.24.45	no			Jesus continues

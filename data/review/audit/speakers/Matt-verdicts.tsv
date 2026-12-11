@@ -1,0 +1,153 @@
+id	verdict	old	new	note
+Matt.1.22	no			narrator comment, then Isaiah quote
+Matt.2.14	no			angel speech then narrative
+Matt.3.3	no			Isaiah quotation
+Matt.3.15	yes	\v 15	\p \v 15	John → Jesus
+Matt.4.10	no			Jesus continues, quotes Scripture
+Matt.8.3	yes	\v 3	\p \v 3	leper → Jesus
+Matt.8.4	no			Jesus continues
+Matt.8.7	yes	\v 7	\p \v 7	Jesus → centurion
+Matt.8.8	yes	\v 8	\p \v 8	Jesus → centurion
+Matt.8.20	yes	\v 20	\p \v 20	scribe → Jesus
+Matt.8.22	yes	\v 22	\p \v 22	disciple → Jesus
+Matt.8.26	yes	\v 26	\p \v 26	disciples → Jesus
+Matt.8.26	no			Jesus continues
+Matt.8.32	yes	\v 32	\p \v 32	demons → Jesus
+Matt.9.4	no			Jesus speaks again, scribes only thought
+Matt.9.15	yes	\v 15	\p \v 15	John's disciples → Jesus
+Matt.9.22	yes	\v 22	\p \v 22	woman's thought → Jesus
+Matt.9.28	yes	inquit iīs, “posse mē istud facere?” “Etiam, Domine,” inquiunt. \v	inquit iīs, “posse mē istud facere?” \p “Etiam, Domine,” inquiunt. \v	Jesus → the blind men
+Matt.9.29	yes	\v 29	\p \v 29	blind men → Jesus
+Matt.9.30	no			Jesus continues
+Matt.12.49	no			Jesus continues
+Matt.13.11	yes	\v 11	\p \v 11	disciples → Jesus
+Matt.13.37	yes	\v 37	\p \v 37	disciples → Jesus
+Matt.13.51	yes	hæc omnia?” inquit iīs Jēsūs. “Etiam, Domine,” inquiunt	hæc omnia?” inquit iīs Jēsūs. \p “Etiam, Domine,” inquiunt	Jesus → disciples
+Matt.13.52	yes	\v 52	\p \v 52	disciples → Jesus
+Matt.13.57	yes	\v 57 Itaque in eō offendēbantur. At Jēsūs: “Nōn est,” inquit	\v 57 Itaque in eō offendēbantur. \p At Jēsūs: “Nōn est,” inquit	neighbours → Jesus
+Matt.14.16	yes	\v 16	\p \v 16	disciples → Jesus
+Matt.14.16	no			Jesus continues
+Matt.14.17	yes	\v 17	\p \v 17	Jesus → disciples
+Matt.14.18	yes	\v 18	\p \v 18	disciples → Jesus
+Matt.14.27	no			Jesus continues
+Matt.14.28	yes	\v 28	\p \v 28	Jesus → Peter
+Matt.14.29	yes	\v 29	\p \v 29	Peter → Jesus
+Matt.14.30	yes	\v 30	\p \v 30	Jesus → Peter
+Matt.14.31	yes	\v 31	\p \v 31	Peter → Jesus
+Matt.14.33	yes	\v 33	\p \v 33	Jesus → those in the boat
+Matt.15.3	yes	\v 3	\p \v 3	Pharisees → Jesus
+Matt.15.12	yes	\v 12	\p \v 12	Jesus → disciples
+Matt.15.13	yes	\v 13	\p \v 13	disciples → Jesus
+Matt.15.16	yes	\v 16	\p \v 16	disciples → Jesus
+Matt.15.17	no			Jesus continues
+Matt.15.23	yes	\v 23	\p \v 23	woman → disciples
+Matt.15.24	yes	\v 24	\p \v 24	disciples → Jesus
+Matt.15.25	yes	\v 25	\p \v 25	Jesus → woman
+Matt.15.27	yes	\v 27	\p \v 27	Jesus → woman
+Matt.15.28	yes	\v 28	\p \v 28	woman → Jesus
+Matt.15.33	yes	\v 33	\p \v 33	Jesus → disciples
+Matt.15.34	yes	\v 34	\p \v 34	disciples → Jesus
+Matt.15.34	yes	“Quot pānēs habētis?” inquit iīs. “Septem,” inquiunt, “et	“Quot pānēs habētis?” inquit iīs. \p “Septem,” inquiunt, “et	Jesus → disciples
+Matt.16.8	no			Jesus speaks again, disciples only thought
+Matt.16.14	yes	\v 14	\p \v 14	Jesus → disciples
+Matt.16.15	yes	\v 15	\p \v 15	disciples → Jesus
+Matt.16.16	yes	\v 16	\p \v 16	Jesus → Peter
+Matt.16.17	yes	\v 17	\p \v 17	Peter → Jesus
+Matt.16.23	yes	\v 23	\p \v 23	Peter → Jesus
+Matt.16.23	no			Jesus continues
+Matt.17.5	yes	\v 5	\p \v 5	Peter → voice from the cloud
+Matt.17.7	move	\v 7	\p \v 7	voice → Jesus; Jesus's approach opens his paragraph (Claude)
+Matt.17.11	yes	\v 11	\p \v 11	disciples → Jesus
+Matt.17.17	yes	\v 17	\p \v 17	father → Jesus
+Matt.17.20	no			Jesus continues
+Matt.17.25	yes	\v 25	\p \v 25	collectors → Peter
+Matt.17.25	yes	\v 25 “Etiam,” inquit ille. Deinde ubi domum ingressus	\v 25 “Etiam,” inquit ille. \p Deinde ubi domum ingressus	Peter → Jesus
+Matt.17.26	yes	\v 26	\p \v 26	Jesus → Peter
+Matt.17.26	yes	\v 26 “Ab aliēnīs,” inquit eī Petrus. Et Jēsūs: “Ergō suī sunt	\v 26 “Ab aliēnīs,” inquit eī Petrus. \p Et Jēsūs: “Ergō suī sunt	Peter → Jesus
+Matt.17.27	no			Jesus continues
+Matt.18.22	yes	\v 22	\p \v 22	Peter → Jesus
+Matt.19.7	yes	\v 7	\p \v 7	Jesus → Pharisees
+Matt.19.8	yes	\v 8	\p \v 8	Pharisees → Jesus
+Matt.19.11	yes	\v 11	\p \v 11	disciples → Jesus
+Matt.19.17	yes	\v 17	\p \v 17	young man → Jesus
+Matt.19.18	yes	\v 18	\p \v 18	Jesus → young man
+Matt.19.18	yes	\v 18 “Quænam?” inquit ille. Et Jēsūs: “Illa,” inquit.	\v 18 “Quænam?” inquit ille. \p Et Jēsūs: “Illa,” inquit.	young man → Jesus
+Matt.19.18	no			Jesus continues, quoting commandments
+Matt.19.21	yes	\v 21	\p \v 21	young man → Jesus
+Matt.19.25	yes	\v 25	\p \v 25	Jesus → disciples
+Matt.19.26	yes	\v 26	\p \v 26	disciples → Jesus
+Matt.19.27	yes	\v 27	\p \v 27	Jesus → Peter
+Matt.19.28	yes	\v 28	\p \v 28	Peter → Jesus
+Matt.20.21	yes	\v 21 Cui ille: “Quid vīs?” inquit. Et illa: “Jubē,” inquit eī,	\v 21 Cui ille: “Quid vīs?” inquit. \p Et illa: “Jubē,” inquit eī,	Jesus → mother of Zebedee's sons
+Matt.20.22	yes	\v 22	\p \v 22	woman → Jesus
+Matt.20.22	yes	quō ego baptīzandus sum, baptīzārī]?” “Possumus,” inquiunt illī. \v	quō ego baptīzandus sum, baptīzārī]?” \p “Possumus,” inquiunt illī. \v	Jesus → the two sons
+Matt.20.23	yes	\v 23	\p \v 23	sons → Jesus
+Matt.20.31	no			blind men continue
+Matt.20.32	yes	\v 32	\p \v 32	blind men → Jesus
+Matt.20.33	yes	\v 33	\p \v 33	Jesus → blind men
+Matt.21.4	no			narrator then prophecy quotation
+Matt.21.10	yes	\v 10	\p \v 10	crowds' acclamation → city asking
+Matt.21.11	yes	\v 11	\p \v 11	city → crowd answering
+Matt.21.15	yes	\v 15	\p \v 15	Jesus → priests and scribes
+Matt.21.16	yes	eī: \v 16 “Audīs, quid hī dīcant?” “Etiam,” inquit iīs Jēsūs.	eī: \v 16 “Audīs, quid hī dīcant?” \p “Etiam,” inquit iīs Jēsūs.	priests → Jesus
+Matt.21.16	no			Jesus continues, quotes Psalm
+Matt.21.20	yes	\v 20	\p \v 20	Jesus → disciples
+Matt.21.21	yes	\v 21	\p \v 21	disciples → Jesus
+Matt.21.24	yes	\v 24	\p \v 24	priests → Jesus
+Matt.21.25	yes	unde erat? Ā cælōne an ab hominibus?” At illī sīc apud sēsē	unde erat? Ā cælōne an ab hominibus?” \p At illī sīc apud sēsē	Jesus → priests reasoning
+Matt.21.27	no			same elders, deliberation then answer
+Matt.21.27	yes	Jēsū sīc respondērunt: “Nescīmus.” Et ille: “Nec ego vōbīs	Jēsū sīc respondērunt: “Nescīmus.” \p Et ille: “Nec ego vōbīs	elders → Jesus
+Matt.21.31	yes	\v 31 Uter pāruit voluntātī patris?” “Prior,” inquiunt eī. Et	\v 31 Uter pāruit voluntātī patris?” \p “Prior,” inquiunt eī. Et	Jesus → priests
+Matt.21.31	yes	patris?” “Prior,” inquiunt eī. Et Jēsūs: “Crēdite mihi,	patris?” “Prior,” inquiunt eī. \p Et Jēsūs: “Crēdite mihi,	priests → Jesus
+Matt.21.41	yes	\v 41	\p \v 41	Jesus → priests
+Matt.22.18	yes	\v 18	\p \v 18	Pharisees' men → Jesus
+Matt.22.20	no			Jesus continues
+Matt.22.21	yes	\v 21	\p \v 21	Jesus → questioners
+Matt.22.21	yes	\v 21 Cui illī, “Cæsaris,” inquiunt. Tunc ille: “Solvite igitur,”	\v 21 Cui illī, “Cæsaris,” inquiunt. \p Tunc ille: “Solvite igitur,”	questioners → Jesus
+Matt.22.29	yes	\v 29	\p \v 29	Sadducees → Jesus
+Matt.22.37	yes	\v 37	\p \v 37	lawyer → Jesus
+Matt.22.42	yes	dē Chrīstō? Cujus prōgnātum fore?” “Dāvīdis,” inquiunt eī. \v 43	dē Chrīstō? Cujus prōgnātum fore?” \p “Dāvīdis,” inquiunt eī. \v 43	Jesus → Pharisees
+Matt.22.43	yes	\v 43	\p \v 43	Pharisees → Jesus
+Matt.24.2	no			Jesus continues
+Matt.24.4	yes	\v 4	\p \v 4	disciples → Jesus
+Matt.26.10	yes	\v 10	\p \v 10	disciples → Jesus
+Matt.26.22	yes	\v 22	\p \v 22	Jesus → disciples
+Matt.26.23	yes	\v 23	\p \v 23	disciples → Jesus
+Matt.26.25	yes	\v 25	\p \v 25	Jesus → Judas
+Matt.26.25	yes	est locūtus: “Isne ego sum, Rabbi?” Cui ille: “Tū dīxistī.”	est locūtus: “Isne ego sum, Rabbi?” \p Cui ille: “Tū dīxistī.”	Judas → Jesus
+Matt.26.27	no			Jesus continues
+Matt.26.33	yes	\v 33	\p \v 33	Jesus → Peter
+Matt.26.34	yes	\v 34	\p \v 34	Peter → Jesus
+Matt.26.35	yes	\v 35	\p \v 35	Jesus → Peter
+Matt.26.38	no			Jesus continues
+Matt.26.39	no			Jesus continues, now praying
+Matt.26.40	no			Jesus continues
+Matt.26.42	no			Jesus continues
+Matt.26.45	no			Jesus continues
+Matt.26.49	no			Judas continues
+Matt.26.50	yes	\v 50	\p \v 50	Judas → Jesus
+Matt.26.52	no			Jesus continues
+Matt.26.55	no			Jesus continues
+Matt.26.63	no			pontifex continues
+Matt.26.64	yes	\v 64	\p \v 64	pontifex → Jesus
+Matt.26.65	yes	\v 65	\p \v 65	Jesus → pontifex
+Matt.26.67	move	\v 67	\p \v 67	pontifex → those who mock Jesus
+Matt.26.71	yes	\v 71	\p \v 71	first maid → second maid
+Matt.26.73	yes	\v 73	\p \v 73	second maid → bystanders
+Matt.27.4	yes	At illī: “Quid ad nōs?” inquiunt. “Tū vidēris.” \v 5 Ille vērō,	At illī: “Quid ad nōs?” inquiunt. \p “Tū vidēris.” \v 5 Ille vērō,	Judas → priests
+Matt.27.9	no			narrator then Jeremiah quotation
+Matt.27.11	yes	interrogāvit: “Esne tū rēx Jūdæōrum?” Cui Jēsūs: “Est ut dīcis,”	interrogāvit: “Esne tū rēx Jūdæōrum?” \p Cui Jēsūs: “Est ut dīcis,”	Pilate → Jesus
+Matt.27.13	yes	\v 13	\p \v 13	Jesus → Pilate
+Matt.27.19	yes	\v 19	\p \v 19	Pilate → Pilate's wife
+Matt.27.22	no			Pilate again; crowd only indirect
+Matt.27.22	yes	iīs, “faciam dē Jēsū nōmine Chrīstō?” Cui omnēs, “Crucī fīgātur,”	iīs, “faciam dē Jēsū nōmine Chrīstō?” \p Cui omnēs, “Crucī fīgātur,”	Pilate → crowd
+Matt.27.23	yes	\v 23	\p \v 23	crowd → Pilate
+Matt.27.23	yes	23 Et prætor: “Quid enim malī fēcit?” At illī vehementius clāmāre:	23 Et prætor: “Quid enim malī fēcit?” \p At illī vehementius clāmāre:	Pilate → crowd
+Matt.27.25	yes	\v 25	\p \v 25	Pilate → people
+Matt.27.41	yes	\v 41	\p \v 41	passers-by → chief priests mocking
+Matt.27.49	yes	\v 49	\p \v 49	Jesus' cry → bystanders
+Matt.27.65	yes	\v 65	\p \v 65	priests → Pilate
+Matt.27.65	no			Pilate continues
+Matt.28.9	move	\v 9	\p \v 9	angel → Jesus; Jesus's meeting opens his paragraph (Claude)
+Matt.28.10	no			Jesus continues
+Matt.28.10	no			Jesus continues

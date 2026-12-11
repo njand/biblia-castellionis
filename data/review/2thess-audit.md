@@ -70,7 +70,7 @@ Built by `python -m pipeline audit 2Thess --proposals` from the readers' verses 
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 20 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 20. **2:2** (punct) edge: nec … nec … nec series taken as an et … et list, its inner commas off
     **Apply:** `2Thess.2.2` la: `spīritū,` → `spīritū`

@@ -48,7 +48,10 @@ Kept where it announces what follows:
 - **before direct speech** or a quotation: Mark 1:7 *pūblicē docēbat: “Venit quīdam…”*; also at a verse's end when the
   speech opens the next verse (Mark 1:23 *sīc exclāmāvit:*);
 - **before an explanation, a reason or a result** that the clause before leads up to: Mark 2:9 *Utrum facilius est:
-  dīcere sīderātō…*; Mark 6:16 *eum esse: ex mortuīs surrēxisse* (the second clause says what the first meant);
+  dīcere sīderātō…*; Mark 6:16 *eum esse: ex mortuīs surrēxisse* (the second clause says what the first meant).
+  Not before a reason given by *nam* or *enim*, where the conjunction carries the logic: a semicolon, or a full stop
+  when the reason is long or starts a new line of thought; never a comma (1 John 5:18 *eum nōn peccāre; nam ex Deō
+  nātus sē ipsum servat*; Nathan's ruling 3, 2026-12-11);
 - **before a list**, and **before a title or inscription**: Mark 15:26 *titulō: RĒX JŪDÆŌRUM.*
 
 Changed everywhere else:
@@ -104,9 +107,15 @@ agree with the rules below; Castellio's comma is kept wherever a rule allows it.
 - before *et*, *-que*, *aut*, *vel* joining two words or phrases that share one verb (*Petrus et Jōhannēs*,
   *panem et piscēs*);
 - before *quam* of a comparison (*maior quam tū*), unless a clause with its own verb follows it;
-- after a conjunction that an ablative absolute or a participle phrase follows: the phrase is closed by a comma, not
-  opened by one (*Accidit autem, ut Jēsū in illīus ædibus convīvante, cum…*; Mark 2:15, the pilot);
-- in a list joined by *et … et …* (Castellio's polysyndeton: *et Andrēam et Philippum et Bartholomæum*, Mark 3:18);
+- after a conjunction that an ablative absolute, a participle phrase or a clause nested inside it follows: the phrase
+  or clause is closed by a comma, not opened by one (*Accidit autem, ut Jēsū in illīus ædibus convīvante, cum…*; Mark
+  2:15, the pilot; *mandātum, ut sī quis scīret ubinam is esset, indicāret*, John 11:57; *et quæ tibi fēcerit Deus,
+  narrātō*, Luke 8:39; Nathan's ruling 5A, 2026-12-11);
+- in a list joined by *et … et …*, *nec … nec …*, *neque … neque …*, *vel … vel …* or *tum … tum …* whose members are
+  single words or short phrases (Castellio's polysyndeton: *et Andrēam et Philippum et Bartholomæum*, Mark 3:18;
+  *nec impudīcī nec deastricolæ nec adulterī*, 1 Cor 6:10). Where the members are long phrases or clauses, or names
+  with appositions, Castellio's commas stay (*et animīs ā malā cōnscientiā ablūtīs, et corporibus aquā pūrā lōtīs*,
+  Heb 10:22; *et Appiæ cārissimæ, et Archippō commīlitōnī nostrō*, Phlm 2). Nathan's ruling 4B, 2026-12-11;
 - before *an* of a double question (*utrum … an*, *-ne … an*).
 
 Two finite verbs with one subject (*surrēxit et abiit*) keep Castellio's comma or its lack: the rules do not decide
@@ -149,9 +158,13 @@ printing practices"), the evidence in this order:
 So: a BSB break that neither the Latin nor the NRSVue supports is merged; a break is added where both do; where it
 is close, the existing break stays.
 
-- **Never inside one of Castellio's sentences.** Where a modern Bible breaks inside his sentence, the break moves to
+- **Never inside one of Castellio's sentences** (a change of speaker always begins a sentence). Where a modern Bible breaks inside his sentence, the break moves to
   the sentence's end, or the punctuation (2.2) ends the sentence there if the Latin allows it.
-- **Dialogue** stays in one paragraph while one exchange runs (as the NRSVue sets it), not a paragraph per speaker.
+- **Dialogue**: a new paragraph at each change of speaker (Nathan's ruling 1, 2026-12-11), inside a verse too. The
+  paragraph begins with the words that introduce the new speaker (*Et Jēsūs: “…”*, *Cui ille respondit: “…”*), or
+  with the speech when *inquit* follows it. Speech by one speaker stays in one paragraph; narrative after a speech
+  stays with it unless the text turns. Reported speech (no quotation marks) is not dialogue. A break inside a verse
+  is a `\p` on its own line in the verse's text (`\v 50 Et Jēsūs: “…”` ⏎ `\p Tum illī…`).
 - **Length**: no paragraph over about 250 words; none of one short sentence unless the text sets it apart (a
   heading, a summary verse, a refrain).
 

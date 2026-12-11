@@ -43,7 +43,7 @@ Built by `python -m pipeline audit Jude --proposals` from the readers' verses (`
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 12, 13 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 12. **1:14** (slip) edge: Ventūrus est … legiōnibus belongs to 1:14 (Greek and KJV: Ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ ends 1:14); moved from 1:15
     **Apply:** `Jude.1.14` la: `dīcēns:` → `dīcēns: “Ventūrus est Dominus cum suīs sānctīs legiōnibus,`

@@ -1523,7 +1523,7 @@ Built by `python -m pipeline audit Luke --proposals` from the readers' verses (`
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 553, 554 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 442. **1:20** (punct) edge: hoc anticipates the acc.+inf. → colon (explanation); no comma before et joining mūtum/impotem (one fore); comma before dōnec
     **Apply:** `Luke.1.20` la: `habētō,` → `habētō:`

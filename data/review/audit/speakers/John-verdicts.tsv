@@ -1,0 +1,239 @@
+id	verdict	old	new	note
+John.1.21	no			delegation's questions continue
+John.1.21	yes	illī interrogantēs. “Ēlīās es tū?” “Nōn sum,” inquit. “Vātēs es	illī interrogantēs. “Ēlīās es tū?” \p “Nōn sum,” inquit. “Vātēs es	priests → John
+John.1.21	yes	“Ēlīās es tū?” “Nōn sum,” inquit. “Vātēs es tū?” “Nōn,” inquit	“Ēlīās es tū?” “Nōn sum,” inquit. \p “Vātēs es tū?” “Nōn,” inquit	John → priests
+John.1.21	yes	“Nōn sum,” inquit. “Vātēs es tū?” “Nōn,” inquit ille	“Nōn sum,” inquit. “Vātēs es tū?” \p “Nōn,” inquit ille	priests → John
+John.1.22	yes	\v 22	\p \v 22	John → priests
+John.1.23	yes	\v 23	\p \v 23	priests → John
+John.1.26	yes	\v 26	\p \v 26	Pharisees → John
+John.1.38	yes	\v 38	\p \v 38	John → Jesus
+John.1.38	yes	intuitus, dīxit iīs: “Quid quæritis?” Cui illī: “Rabbi,” (quod	intuitus, dīxit iīs: “Quid quæritis?” \p Cui illī: “Rabbi,” (quod	Jesus → disciples
+John.1.39	yes	\v 39	\p \v 39	disciples → Jesus
+John.1.45	yes	\v 45	\p \v 45	Jesus → Philip
+John.1.46	yes	\v 46	\p \v 46	Philip → Nathanael
+John.1.46	yes	inquit, “potest aliquid bonum esse?” Et Philippus: “Venī vīsum,”	inquit, “potest aliquid bonum esse?” \p Et Philippus: “Venī vīsum,”	Nathanael → Philip
+John.1.48	yes	\v 48	\p \v 48	Jesus → Nathanael
+John.1.48	yes	“Unde mē nōstī?” inquit eī. Cui Jēsūs respondēns:	“Unde mē nōstī?” inquit eī. \p Cui Jēsūs respondēns:	Nathanael → Jesus
+John.1.49	yes	\v 49	\p \v 49	Jesus → Nathanael
+John.1.50	yes	\v 50	\p \v 50	Nathanael → Jesus
+John.2.4	yes	\v 4	\p \v 4	mother → Jesus
+John.2.17	no			Scripture quotation
+John.2.19	yes	\v 19	\p \v 19	Jews → Jesus
+John.2.20	yes	\v 20	\p \v 20	Jesus → Jews
+John.3.3	yes	\v 3	\p \v 3	Nicodemus → Jesus
+John.3.4	yes	\v 4	\p \v 4	Jesus → Nicodemus
+John.3.5	yes	\v 5	\p \v 5	Nicodemus → Jesus
+John.3.9	yes	\v 9	\p \v 9	Jesus → Nicodemus
+John.3.10	yes	\v 10	\p \v 10	Nicodemus → Jesus
+John.3.27	yes	\v 27	\p \v 27	John's disciples → John
+John.4.9	yes	\v 9	\p \v 9	Jesus → Samaritan woman
+John.4.10	yes	\v 10	\p \v 10	woman → Jesus
+John.4.11	yes	\v 11	\p \v 11	Jesus → woman
+John.4.13	yes	\v 13	\p \v 13	woman → Jesus
+John.4.15	yes	\v 15	\p \v 15	Jesus → woman
+John.4.17	yes	\v 17	\p \v 17	Jesus → woman
+John.4.17	yes	virum,” inquit eī respondēns mulier. Et Jēsūs: “Rēctē dīcis nōn	virum,” inquit eī respondēns mulier. \p Et Jēsūs: “Rēctē dīcis nōn	woman → Jesus
+John.4.21	yes	\v 21	\p \v 21	woman → Jesus
+John.4.25	yes	\v 25	\p \v 25	Jesus → woman
+John.4.26	yes	\v 26	\p \v 26	woman → Jesus
+John.4.32	yes	\v 32	\p \v 32	disciples → Jesus
+John.4.33	no			Jesus continues; disciples' talk indirect
+John.4.49	yes	\v 49	\p \v 49	Jesus → official
+John.4.50	yes	\v 50	\p \v 50	official → Jesus
+John.5.7	yes	\v 7	\p \v 7	Jesus → sick man
+John.5.8	yes	\v 8	\p \v 8	sick man → Jesus
+John.5.10	yes	\v 10	\p \v 10	Jesus → Jews
+John.5.11	yes	\v 11	\p \v 11	Jews → healed man
+John.5.14	yes	\v 14	\p \v 14	man → Jesus
+John.5.19	no			Jesus continues
+John.6.7	yes	\v 7	\p \v 7	Jesus → Philip
+John.6.8	yes	\v 8	\p \v 8	Philip → Andrew
+John.6.10	yes	\v 10	\p \v 10	Andrew → Jesus
+John.6.26	yes	\v 26	\p \v 26	crowd → Jesus
+John.6.28	yes	\v 28	\p \v 28	Jesus → crowd
+John.6.29	yes	\v 29	\p \v 29	crowd → Jesus
+John.6.30	yes	\v 30	\p \v 30	Jesus → crowd
+John.6.34	yes	\v 34	\p \v 34	Jesus → crowd
+John.6.43	yes	\v 43	\p \v 43	Jews → Jesus
+John.6.53	yes	\v 53	\p \v 53	Jews → Jesus
+John.6.61	yes	\v 61	\p \v 61	disciples → Jesus
+John.6.65	no			Jesus continues
+John.6.68	yes	\v 68	\p \v 68	Jesus → Peter
+John.6.70	yes	\v 70	\p \v 70	Peter → Jesus
+John.7.6	yes	\v 6	\p \v 6	brothers → Jesus
+John.7.20	yes	\v 20	\p \v 20	Jesus → crowd
+John.7.20	no			crowd continues
+John.7.21	yes	\v 21	\p \v 21	crowd → Jesus
+John.7.28	yes	\v 28	\p \v 28	Jerusalemites → Jesus
+John.7.31	yes	\v 31	\p \v 31	Jesus → people
+John.7.33	yes	\v 33	\p \v 33	people → Jesus
+John.7.35	yes	\v 35	\p \v 35	Jesus → Jews
+John.7.48	no			Pharisees continue
+John.7.50	yes	\v 50	\p \v 50	Pharisees → Nicodemus
+John.7.52	yes	\v 52	\p \v 52	Nicodemus → Pharisees
+John.8.6	move	possent. At Jēsūs	possent. \p At Jēsūs	Pharisees → Jesus; break at Jesus' stooping
+John.8.10	no			Jesus continues
+John.8.11	yes	\v 11	\p \v 11	Jesus → woman
+John.8.11	yes	\v 11 “Nūllus, Domine,” inquit illa. Et Jēsūs: “Nec ego tē	\v 11 “Nūllus, Domine,” inquit illa. \p Et Jēsūs: “Nec ego tē	woman → Jesus
+John.8.13	yes	\v 13	\p \v 13	Jesus → Pharisees
+John.8.14	yes	\v 14	\p \v 14	Pharisees → Jesus
+John.8.19	yes	\v 19	\p \v 19	Jesus → Pharisees
+John.8.19	yes	“Ubi est tuus Pater?” inquiunt eī. “Vōs neque mē nōstis,”	“Ubi est tuus Pater?” inquiunt eī. \p “Vōs neque mē nōstis,”	Pharisees → Jesus
+John.8.22	yes	\v 22	\p \v 22	Jesus → Jews
+John.8.23	yes	\v 23	\p \v 23	Jews → Jesus
+John.8.25	yes	\v 25	\p \v 25	Jesus → Jews
+John.8.25	yes	Et illī: “Tū quis es?” inquiunt eī. Quibus Jēsūs: “Id, quod jam	Et illī: “Tū quis es?” inquiunt eī. \p Quibus Jēsūs: “Id, quod jam	Jews → Jesus
+John.8.26	no			Jesus continues
+John.8.27	no			Jesus continues
+John.8.33	yes	\v 33	\p \v 33	Jesus → Jews
+John.8.34	yes	\v 34	\p \v 34	Jews → Jesus
+John.8.39	yes	contrā: “Pater noster Abrāhāmus est.” Et Jēsūs: “Sī Abrāhāmī nātī	contrā: “Pater noster Abrāhāmus est.” \p Et Jēsūs: “Sī Abrāhāmī nātī	Jews → Jesus
+John.8.41	yes	41 Vōs patre vestrō digna facitis.” Cui illī: “Nōs ex stuprō nātī	41 Vōs patre vestrō digna facitis.” \p Cui illī: “Nōs ex stuprō nātī	Jesus → Jews
+John.8.42	yes	\v 42	\p \v 42	Jews → Jesus
+John.8.49	yes	\v 49	\p \v 49	Jews → Jesus
+John.8.52	yes	\v 52	\p \v 52	Jesus → Jews
+John.8.54	yes	\v 54	\p \v 54	Jews → Jesus
+John.8.57	yes	\v 57	\p \v 57	Jesus → Jews
+John.8.58	yes	\v 58	\p \v 58	Jews → Jesus
+John.9.3	yes	\v 3	\p \v 3	disciples → Jesus
+John.9.10	yes	\v 10	\p \v 10	Jesus → healed man
+John.9.12	yes	\v 12	\p \v 12	man → neighbours
+John.9.12	yes	\v 12 Et illī: “Ubi est ille?” “Nesciō,” inquit.	\v 12 Et illī: “Ubi est ille?” \p “Nesciō,” inquit.	neighbours → man
+John.9.16	move	\v 16	\p \v 16	man → Pharisees; break at Pharisees' entry
+John.9.16	no			Pharisees continue
+John.9.17	yes	eō dīcis, quī tibi oculōs aperuerit?” “Vātem esse,” inquit ille.	eō dīcis, quī tibi oculōs aperuerit?” \p “Vātem esse,” inquit ille.	Pharisees → man
+John.9.20	yes	\v 20	\p \v 20	Pharisees → parents
+John.9.25	yes	\v 25	\p \v 25	Pharisees → man
+John.9.26	yes	\v 26	\p \v 26	man → Pharisees
+John.9.26	no			Pharisees continue
+John.9.27	yes	\v 27	\p \v 27	Pharisees → man
+John.9.28	yes	\v 28	\p \v 28	man → Pharisees
+John.9.30	yes	\v 30	\p \v 30	Pharisees → man
+John.9.34	yes	\v 34	\p \v 34	man → Pharisees
+John.9.36	yes	\v 36	\p \v 36	Jesus → man
+John.9.37	yes	\v 37	\p \v 37	man → Jesus
+John.9.38	yes	\v 38	\p \v 38	Jesus → man
+John.9.39	yes	\v 39	\p \v 39	man → Jesus
+John.9.40	yes	\v 40	\p \v 40	Jesus → Pharisees
+John.9.41	yes	\v 41	\p \v 41	Pharisees → Jesus
+John.10.6	no			Jesus continues
+John.10.21	yes	\v 21	\p \v 21	some Jews → other Jews
+John.10.25	yes	\v 25	\p \v 25	Jews → Jesus
+John.10.33	yes	\v 33	\p \v 33	Jesus → Jews
+John.10.34	yes	\v 34	\p \v 34	Jews → Jesus
+John.11.4	yes	\v 4	\p \v 4	sisters' message → Jesus
+John.11.7	no			Jesus continues
+John.11.8	yes	\v 8	\p \v 8	Jesus → disciples
+John.11.9	yes	\v 9	\p \v 9	disciples → Jesus
+John.11.11	no			Jesus continues
+John.11.12	yes	\v 12	\p \v 12	Jesus → disciples
+John.11.14	yes	\v 14	\p \v 14	disciples → Jesus
+John.11.16	yes	\v 16	\p \v 16	Jesus → Thomas
+John.11.23	yes	\v 23	\p \v 23	Martha → Jesus
+John.11.24	yes	\v 24	\p \v 24	Jesus → Martha
+John.11.25	yes	\v 25	\p \v 25	Martha → Jesus
+John.11.27	yes	\v 27	\p \v 27	Jesus → Martha
+John.11.33	yes	\v 33	\p \v 33	Mary → Jesus
+John.11.34	yes	dīxit: \v 34 “Ubi eum posuistis?” “Domine,” inquiunt eī, “venī	dīxit: \v 34 “Ubi eum posuistis?” \p “Domine,” inquiunt eī, “venī	Jesus → people
+John.11.36	yes	\v 36	\p \v 36	Jesus weeps → Jews
+John.11.37	yes	\v 37	\p \v 37	Jews → other Jews
+John.11.39	yes	39 Et Jēsūs dīxit: “Auferte saxum.” Cui mortuī soror Martha:	39 Et Jēsūs dīxit: “Auferte saxum.” \p Cui mortuī soror Martha:	Jesus → Martha
+John.11.40	yes	\v 40	\p \v 40	Martha → Jesus
+John.11.41	no			Jesus continues
+John.11.43	no			Jesus continues
+John.11.44	no			Jesus continues
+John.11.49	yes	\v 49	\p \v 49	council → Caiaphas
+John.12.7	yes	\v 7	\p \v 7	Judas → Jesus
+John.12.14	no			Scripture quotation
+John.12.23	yes	\v 23	\p \v 23	Greeks → Jesus
+John.12.28	yes	\v 28 Pater, inlūstrā tuum nōmen.” Tum hæc vōx dē cælō venit:	\v 28 Pater, inlūstrā tuum nōmen.” \p Tum hæc vōx dē cælō venit:	Jesus → voice from heaven
+John.12.30	yes	\v 30	\p \v 30	voice → Jesus
+John.12.34	yes	\v 34	\p \v 34	Jesus → crowd
+John.12.35	yes	\v 35	\p \v 35	crowd → Jesus
+John.13.7	yes	\v 7	\p \v 7	Peter → Jesus
+John.13.8	yes	\v 8	\p \v 8	Jesus → Peter
+John.13.8	yes	meōs pedēs lavābis,” inquit eī. At Jēsūs contrā: “Nisi tē	meōs pedēs lavābis,” inquit eī. \p At Jēsūs contrā: “Nisi tē	Peter → Jesus
+John.13.9	yes	\v 9	\p \v 9	Jesus → Peter
+John.13.10	yes	\v 10	\p \v 10	Peter → Jesus
+John.13.25	yes	\v 25	\p \v 25	Jesus → beloved disciple
+John.13.26	yes	\v 26	\p \v 26	disciple → Jesus
+John.13.27	no			Jesus continues
+John.13.36	yes	Et Simōn Petrus: “Domine, quō abīs?” Cui Jēsūs respondit: “Quō ego	Et Simōn Petrus: “Domine, quō abīs?” \p Cui Jēsūs respondit: “Quō ego	Peter → Jesus
+John.13.37	yes	\v 37	\p \v 37	Jesus → Peter
+John.13.38	yes	\v 38	\p \v 38	Peter → Jesus
+John.14.1	no			Jesus continues
+John.14.6	yes	\v 6	\p \v 6	Thomas → Jesus
+John.14.8	yes	\v 8	\p \v 8	Jesus → Philip
+John.14.9	yes	\v 9	\p \v 9	Philip → Jesus
+John.14.22	yes	\v 22	\p \v 22	Jesus → Judas
+John.14.23	yes	\v 23	\p \v 23	Judas → Jesus
+John.16.19	yes	\v 19	\p \v 19	disciples → Jesus
+John.16.29	yes	\v 29	\p \v 29	Jesus → disciples
+John.16.31	yes	\v 31	\p \v 31	disciples → Jesus
+John.18.5	yes	dīxit iīs: \v 5 “Quem quæritis?” Cui illī respondērunt: “Jēsum	dīxit iīs: \v 5 “Quem quæritis?” \p Cui illī respondērunt: “Jēsum	Jesus → soldiers
+John.18.5	yes	illī respondērunt: “Jēsum Nāzarēnum.” Et Jēsūs: “Ego is sum,”	illī respondērunt: “Jēsum Nāzarēnum.” \p Et Jēsūs: “Ego is sum,”	soldiers → Jesus
+John.18.6	no			Jesus repeats himself
+John.18.7	no			Jesus continues
+John.18.7	yes	sīc interrogāvit: “Quem quæritis?” “Jēsum Nāzarēnum,” inquiunt.	sīc interrogāvit: “Quem quæritis?” \p “Jēsum Nāzarēnum,” inquiunt.	Jesus → soldiers
+John.18.8	yes	\v 8	\p \v 8	soldiers → Jesus
+John.18.9	no			narrator quoting Jesus' earlier word
+John.18.11	no			Jesus continues
+John.18.17	yes	ex hujus hominis discipulīs es?” “Nōn sum,” inquit ille. \v 18	ex hujus hominis discipulīs es?” \p “Nōn sum,” inquit ille. \v 18	maid → Peter
+John.18.22	yes	\v 22	\p \v 22	Jesus → officer
+John.18.23	yes	\v 23	\p \v 23	officer → Jesus
+John.18.26	yes	\v 26	\p \v 26	Peter → servant
+John.18.30	yes	\v 30	\p \v 30	Pilate → Jews
+John.18.31	yes	\v 31	\p \v 31	Jews → Pilate
+John.18.31	yes	iīs, “et ex lēge vestrā jūdicāte.” At Jūdæī: “Nōbīs nōn licet	iīs, “et ex lēge vestrā jūdicāte.” \p At Jūdæī: “Nōbīs nōn licet	Pilate → Jews
+John.18.33	yes	\v 33	\p \v 33	Jews → Pilate
+John.18.34	yes	\v 34	\p \v 34	Pilate → Jesus
+John.18.35	yes	\v 35	\p \v 35	Jesus → Pilate
+John.18.35	no			Pilate continues
+John.18.36	yes	\v 36	\p \v 36	Pilate → Jesus
+John.18.37	yes	\v 37	\p \v 37	Jesus → Pilate
+John.18.37	yes	“Ergō tū rēx es?” inquit eī Pīlātus. Cui Jēsūs: “Est, ut tū	“Ergō tū rēx es?” inquit eī Pīlātus. \p Cui Jēsūs: “Est, ut tū	Pilate → Jesus
+John.18.38	yes	\v 38	\p \v 38	Jesus → Pilate
+John.18.38	no			Pilate continues
+John.18.40	yes	\v 40	\p \v 40	Pilate → crowd
+John.19.4	yes	\v 4	\p \v 4	soldiers → Pilate
+John.19.5	no			Pilate continues
+John.19.6	yes	exclāmāre: “Crucī fīge, crucī fīge.” Quibus Pīlātus: “Capite eum	exclāmāre: “Crucī fīge, crucī fīge.” \p Quibus Pīlātus: “Capite eum	priests → Pilate
+John.19.7	yes	\v 7	\p \v 7	Pilate → Jews
+John.19.10	no			Pilate continues
+John.19.12	yes	Ex eō studēbat Pīlātus eum absolvere. At Jūdæī reclāmāre: “Sī istum	Ex eō studēbat Pīlātus eum absolvere. \p At Jūdæī reclāmāre: “Sī istum	Jesus → Jews
+John.19.15	yes	\v 15	\p \v 15	Pilate → Jews
+John.19.15	yes	“Tolle, tolle, crucī fīge eum.” “Rēgem ego vestrum crucī	“Tolle, tolle, crucī fīge eum.” \p “Rēgem ego vestrum crucī	Jews → Pilate
+John.19.15	yes	crucī fīgam?” inquit iīs Pīlātus. Cui pontificēs respondērunt:	crucī fīgam?” inquit iīs Pīlātus. \p Cui pontificēs respondērunt:	Pilate → chief priests
+John.19.23	move	\v 23	\p \v 23	Pilate → soldiers; break at soldiers' entry
+John.19.27	no			Jesus continues
+John.19.30	no			Jesus continues
+John.19.37	no			Scripture quotation
+John.20.13	yes	sunt: \v 13 “Mulier, cūr plōrās?” Quibus illa: “Quoniam,”	sunt: \v 13 “Mulier, cūr plōrās?” \p Quibus illa: “Quoniam,”	angels → Mary
+John.20.15	yes	\v 15	\p \v 15	Mary → Jesus
+John.20.15	yes	plōrās?” inquit eī, “quem quæris?” Illa, holitōrem esse putāns,	plōrās?” inquit eī, “quem quæris?” \p Illa, holitōrem esse putāns,	Jesus → Mary
+John.20.16	yes	\v 16	\p \v 16	Mary → Jesus
+John.20.16	yes	\v 16 Et Jēsūs dīxit eī: “Marīa.” Et illā conversā, “Rabbonī,”	\v 16 Et Jēsūs dīxit eī: “Marīa.” \p Et illā conversā, “Rabbonī,”	Jesus → Mary
+John.20.17	yes	\v 17	\p \v 17	Mary → Jesus
+John.20.20	no			Jesus continues
+John.20.22	no			Jesus continues
+John.20.27	no			Jesus continues
+John.20.28	yes	\v 28	\p \v 28	Jesus → Thomas
+John.20.29	yes	\v 29	\p \v 29	Thomas → Jesus
+John.21.5	yes	“Juvenēs, numquid edūliī habētis?” “Nihil,” respondent illī. \v	“Juvenēs, numquid edūliī habētis?” \p “Nihil,” respondent illī. \v	Jesus → disciples
+John.21.6	yes	\v 6	\p \v 6	disciples → Jesus
+John.21.7	yes	\v 7	\p \v 7	Jesus → beloved disciple
+John.21.10	yes	\v 10	\p \v 10	disciple → Jesus
+John.21.12	no			Jesus continues
+John.21.15	yes	“Simōn Jōhannide, amās mē plūs hīs?” Cui ille: “Etiam, Domine, tū	“Simōn Jōhannide, amās mē plūs hīs?” \p Cui ille: “Etiam, Domine, tū	Jesus → Peter
+John.21.15	yes	Domine, tū scīs, tē ut dīligam.” Et ille: “Pāsce agnōs meōs.”	Domine, tū scīs, tē ut dīligam.” \p Et ille: “Pāsce agnōs meōs.”	Peter → Jesus
+John.21.16	no			Jesus continues
+John.21.16	yes	Jōhannide, amās mē?” inquit eī. Cui ille: “Etiam, Domine, tū	Jōhannide, amās mē?” inquit eī. \p Cui ille: “Etiam, Domine, tū	Jesus → Peter
+John.21.16	yes	Domine, tū scīs, ut tē dīligam.” Et ille: “Pāsce meās ovēs,”	Domine, tū scīs, ut tē dīligam.” \p Et ille: “Pāsce meās ovēs,”	Peter → Jesus
+John.21.17	no			Jesus continues
+John.21.17	yes	Jōhannide, dīligis mē?” inquit eī. Hīc Petrus, ægrē ferēns illum	Jōhannide, dīligis mē?” inquit eī. \p Hīc Petrus, ægrē ferēns illum	Jesus → Peter
+John.21.17	yes	nōstī omnia, tū scīs, ut tē dīligam.” Et Jēsūs: “Pāsce meās ovēs,”	nōstī omnia, tū scīs, ut tē dīligam.” \p Et Jēsūs: “Pāsce meās ovēs,”	Peter → Jesus
+John.21.18	no			Jesus continues
+John.21.19	no			Jesus continues
+John.21.21	yes	\v 21	\p \v 21	Jesus → Peter
+John.21.22	yes	\v 22	\p \v 22	Peter → Jesus
+John.21.23	no			Jesus' word reported in narrative

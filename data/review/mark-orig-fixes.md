@@ -13,7 +13,7 @@ edition's spelling, used in every book), 8:34 *sibimetipsi* (edited *sibimet ips
 corrects; the printed text keeps it, decision 58). Drop-capital openings are written as the approved text already
 writes 4:1 *Rursus* and 5:1 *Venerunt*: an initial capital, the rest in lower case.
 
-**Decision:**
+**Decision:** accept (Nathan, 2026-12-11, ruling 10 on the NT audit: "Apply the recommendations")
 
 1. **Mark 1:12** *Statiinque* → *Statimque*: canvas 775, box 344,2981–492,3036, printed *Statimq;* (the *q;*
    spelled *que*, as elsewhere in the printed text, e.g. 1:5 *eumque*). OCR read *m* as *in*.

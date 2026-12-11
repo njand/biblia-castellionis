@@ -8,7 +8,7 @@ printed-text item with
 `python -m pipeline review apply data/review/jas-orig-fixes.md --items 1 --to text/orig/JAS.usfm --write`; the
 edited text's item is accepted under the standing order (a misreading, checked on the page).
 
-**Decision:**
+**Decision:** accept (Nathan, 2026-12-11, ruling 10 on the NT audit: "Apply the recommendations")
 
 1. **James 3:12** (printed text) *falsam* → *salsam*: 1573 prints *ſalſam* (s for ſ, decision 58).
     **Apply:** `Jas.3.12` la: `et falsam et` → `et salsam et`

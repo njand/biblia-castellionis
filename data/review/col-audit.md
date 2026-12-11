@@ -109,7 +109,7 @@ Built by `python -m pipeline audit Col --proposals` from the readers' verses (`d
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 34, 35, 44, 45 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 30. **1:6** (punct) verse-final colon → , : 1:7's quemadmodum clause cannot stand as a sentence
     **Apply:** `Col.1.6` la: `cognōvistis:` → `cognōvistis,`

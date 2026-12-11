@@ -31,6 +31,7 @@ Built by `python -m pipeline audit Rev --proposals` from the readers' verses (`d
 
 3. **9:13** (note) TR-only τεσσάρων (SBLGNT omits; NRSVue footnote) bracketed, decision 52
     **Apply:** `Rev.9.13` la: `quattuor` → `[quattuor]`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 ## Punctuation and capitals (`docs/style-rules.md`)
 
@@ -774,7 +775,7 @@ Built by `python -m pipeline audit Rev --proposals` from the readers' verses (`d
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 199, 207, 222, 224 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 193. **1:3** (para,punct) edge (para): the beatitude turns from the title, NRSVue breaks; colon before nam → ;
     **Apply:** `Rev.1.3` la: `\v 3` → `\p \v 3`
