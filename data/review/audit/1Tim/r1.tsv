@@ -1,0 +1,65 @@
+id	kinds	confidence	usfm	reason
+1Tim.1.1	note,punct	edge	\p \v 1 Paulus, apostolus Jēsū Chrīstī, ex mandātō Deī Servātōris nostrī et [Dominī] Jēsū Chrīstī, speī nostræ,	TR-only Κυρίου bracketed (decision 52); no comma before et joining genitives under one ex mandātō
+1Tim.1.2	note,punct	edge	\v 2 Tīmotheō, germānō in fidē fīliō, grātiam, misericordiam, pācem ā Deō Patre [nostrō] et Dominō Jēsū Chrīstō, Dominō nostrō.	TR-only ἡμῶν bracketed; no comma before et joining objects of one ā
+1Tim.1.3	punct	high	\p \v 3 Quemadmodum ego tē, in Macedoniam proficīscēns, cohortātus sum, manētō Ephesī, ut quibusdam dēnūntiēs, nē aliam sequantur doctrīnam,	participle with words of its own marked off
+1Tim.1.4	punct	high	\v 4 nēve fābulās attendant et antīquitātēs īnfīnītās, quæ potius quæstiōnēs pariunt quam dīvīnam in fidē īnstrūctiōnem.	no comma before et joining two objects of one verb; none before comparative quam
+1Tim.1.5	punct	high	\v 5 Enimvērō præceptiōnum fīnis est cāritās, ex animō pūrō, bonāque cōnscientiā, et fidē nōn fictā proficīscēns.	verse-final colon → . (v6 begins a sentence with relative connective)
+1Tim.1.6	punct	edge	\v 6 Ā quibus aberrantēs, quīdam in eam ōrātiōnis vānitātem dēflexērunt,	comma moved: participle phrase marked off, none between subject quīdam and verb (edge: participle phrase placement)
+1Tim.1.8	punct	high	\p \v 8 Scīmus sānē bonam esse lēgem, sī quis eā lēgitimē ūtātur,	no comma before acc.+inf.; colon → , since v9 continues with the participle (εἰδώς)
+1Tim.1.9	punct	high	\v 9 hoc intellegēns, jūstīs nōn esse lātam lēgem, sed scelerātīs et contumācibus, impiīs et improbīs, irreligiōsīs et profānīs, patricīdīs et mātricīdīs,	lower case: participle continues v8's sentence (comma after hoc kept as explanation of hoc)
+1Tim.1.12	note	edge	\p \v 12 [Et] grātiam habeō eī, quī mihi vīrēs dedit, Chrīstō Jēsū Dominō nostrō, quī mihi tantum fideī habuerit, ut mē huic ministeriō præficeret,	TR-only Καὶ bracketed (decision 52)
+1Tim.1.13	punct	high	\v 13 quī prius eram in Deum maledicus et īnfestus et contumēliōsus. Sed meī misertum est, quoniam ignārus fēcī, expers fideī.	no commas before et joining predicates of one verb; verse-final colon → . (v14 Vērum begins a sentence)
+1Tim.1.15	punct	edge	\p \v 15 Certa rēs est et omnī approbātiōne digna: Chrīstum Jēsum in mundum vēnisse servātum sontēs, quōrum vel prīmus ego sum.	no comma before et (one verb); comma → colon before the saying it leads up to (edge: colon vs no stop before acc.+inf.)
+1Tim.1.17	punct	high	\v 17 Rēgī autem sæculōrum immortālī, inaspectābilī, sōlī [sapientī] Deō, honōs et glōria in perpetua sæcula. Āmēn.	colon before Āmēn → . (no speech, list or explanation)
+1Tim.1.18	punct	high	\p \v 18 Hoc tibi præceptum commendō, fīlī Tīmothee, secundum prægressa dē tē ōrācula, ut, quemadmodum ea postulant, præclārā fungāre mīlitiā,	quemadmodum clause marked off both sides
+1Tim.1.19	punct	high	\v 19 fidem habēns bonamque cōnscientiam; quā repulsā, quīdam fideī naufragium fēcērunt,	no comma before -que joining two objects; colon → ;
+1Tim.2.1	punct	high	\p \v 1 Exhortor igitur prīmum omnium, ut fīant supplicātiōnēs, precēs, interpellātiōnēs, grātiārum āctiōnēs, prō cūnctīs hominibus,	ut clause marked off (completes Exhortor)
+1Tim.2.3	note,punct	edge	\v 3 Hoc [enim] honestum est nostrōque Servātōrī Deō acceptum,	TR-only γὰρ bracketed (decision 52); no comma before -que joining two predicates of one est
+1Tim.2.4	punct	high	\v 4 quī omnēs hominēs servārī vult et ad vēritātis cognitiōnem venīre.	no comma before et joining two infinitives of one vult
+1Tim.2.6	punct	edge	\v 6 quī sē ipsum līberātiōnis pretium prō cūnctīs dedit. Quam ad rem suīs temporibus testandam, ego præcō sum et apostolus cōnstitūtus,	colon → . before the relative connective (new subject); no comma before et (one verb); verse-final . → , since v7 is a parenthesis followed by the apposition magister (edge)
+1Tim.2.7	punct	edge	\v 7 vērum dīcō [per Chrīstum], nōn mentior, magister aliēnigenārum fidēlis atque vērāx.	lower case: parenthesis inside v6's sentence, magister in apposition to ego (edge: goes with 2:6)
+1Tim.2.9	punct	high	\p \v 9 Item, ut sē mulierēs modestō habitū cum verēcundiā et frūgālitāte cōmant, nōn cincinnīs aut aurō aut margarītīs aut sūmptuōsō vestītū,	no commas before aut joining words of one verb; verse-final colon → , since v10 sed continues the sentence
+1Tim.2.10	punct	high	\v 10 sed ut fēminās decet, pietātem rēctē factīs profitentēs.	lower case: continues v9 (nōn … sed)
+1Tim.2.13	punct	high	\v 13 Nam prior Ādamus fōrmātus est, deinde Ēva.	verse-final colon → . (v14 Et begins a sentence)
+1Tim.2.14	punct	high	\v 14 Et Ādamus nōn dēceptus est; at mulier dēcepta dēlictum admīsit.	colon → ; (contrast); verse-final colon → . (v15 begins a sentence)
+1Tim.2.15	note,punct	edge	\v 15 Servābitur tamen per līberōrum prōcreātiōnem, sī mānserit\f + \fr 2:15 \ft Græcē μείνωσιν, ‘mānserint’.\f* in fidē et cāritāte et sānctimōniā cum frūgālitāte.	R: Castellio's singular vs Greek plural (who must remain in faith; teaching); no commas in the et … et list (edge: is a note warranted)
+1Tim.3.2	punct	high	\v 2 Dēbet autem episcopus inreprehēnsibilis esse, ūnīus uxōris vir, sōbrius, frūgī, modestus, hospitālis, aptus ad docendum,	verse-final colon → , : the list of qualities runs on into v3
+1Tim.3.3	punct	high	\v 3 nōn vīnolentus, nōn percussor, [nōn sordidus,] sed æquanimis, ā jūrgiīs et avāritiā aliēnus,	lower case: continues v2's list
+1Tim.3.6	punct	high	\v 6 Nē sit novītius, nē īnflātus in diabolī crīminātiōnem incurrat.	colon → , before the nē purpose clause
+1Tim.3.13	punct	high	\v 13 Nam quī rēctē ministrant, iī præclārum sibi gradum faciunt magnamque in fidē in Chrīstō Jēsū conlocandā lībertātem.	no comma before -que joining two objects of faciunt
+1Tim.3.14	punct	high	\p \v 14 Hæc tibi scrībō, spērāns mē ad tē ventūrum esse brevī,	no comma before acc.+inf.
+1Tim.4.1	punct	high	\p \v 1 Spīritus autem disertē dīcit fore, ut ultimīs temporibus dēficiant quīdam ā fidē, spīritibus addictī fallācibus dæmoniōrumque doctrīnīs,	no comma before the infinitive fore; none before -que joining two datives of addictī
+1Tim.4.2	punct	high	\v 2 per simulātiōnem hominum falsiloquōrum, inustam habentium cōnscientiam,	verse-final ; → , : v3 vetantium continues the genitives
+1Tim.4.4	punct	high	\v 4 vidēlicet omnia ā Deō condita esse bona, nihilque rejiciendum, quod cum grātiārum āctiōne sūmātur,	lower case after v3's colon (explanation, as 3:1 sī); no comma between subject and infinitive
+1Tim.4.6	punct	high	\p \v 6 Hæc tū frātribus prōpōnēns, bonus eris Jēsū Chrīstī minister, ēducātus in fideī verbīs bonæque doctrīnæ, quam adsecūtus es.	no comma before -que joining two genitives of verbīs
+1Tim.4.9	punct	high	\v 9 Certa rēs est et summā approbātiōne digna.	verse-final colon → . (v10 Nam begins a sentence)
+1Tim.4.10	punct	high	\v 10 Nam ideō et labōrāmus et probra patimur, quod spem habēmus in vīvente Deō, quī cum omnium, tum maximē fīdentium hominum Servātor est.	no comma in et … et
+1Tim.4.12	punct	high	\p \v 12 Effice, ut nēmō tuam juventūtem dēspiciat; quīn fīdentibus exemplō estō, verbīs, mōribus, cāritāte, [spīritū,] fidē, castitāte.	colon → ; (contrast, quīn)
+1Tim.4.16	punct	high	\v 16 Cūram gere et tuī ipsīus et doctrīnæ, in iīsque persevērā; hoc enim faciēns, et tē ipsum servābis et audītōrēs tuōs.	no commas in et … et (twice); colon → ;
+1Tim.5.1	punct	high	\p \v 1 Seniōrem nē objūrgātō, sed ut patrem exhortāre, jūniōrēs ut frātrēs,	colons → , : a list of objects of exhortāre running into v2
+1Tim.5.2	punct	high	\v 2 seniōrēs fēminās ut mātrēs, jūniōrēs ut sorōrēs, summā cum castitāte.	lower case: continues v1's list; colon → ,
+1Tim.5.4	punct	high	\v 4 Quod sī quæ vidua līberōs habet aut nepōtēs, doceat\f + \fr 5:4 \ft Græcē μανθανέτωσαν, ‘discant’.\f* in prīmīs suam familiam pietātem colere parentibusque vicem reddere. Hoc enim honestum est et Dominō acceptum.	no comma before aut / -que / et joining words of one verb (×3)
+1Tim.5.5	punct	high	\v 5 Vēra quidem vidua et dēserta, habet in Deō spem, vacatque supplicātiōnibus et precibus noctēs et diēs.	verse-final colon → . (v6 At begins a sentence)
+1Tim.5.8	punct	high	\v 8 Quod sī qua suōrum, præsertim domesticōrum, cūram nōn habet, ea fidem abnegāvit, estque īnfīdente dēterior.	parenthesis præsertim domesticōrum closed
+1Tim.5.11	punct	high	\v 11 Jūniōrēs autem viduās repudiātō. Nam postquam Chrīstum repudiantēs lascīvīre cœpērunt, nūbere volunt,	verse-final colon → , : v12 continues with the predicate damnandæ (Greek ἔχουσαι)
+1Tim.5.12	punct	high	\v 12 eō damnandæ, quod prīmam fidem frēgērunt.	lower case: continues v11
+1Tim.5.13	punct	high	\v 13 Adde, quod ōtiōsæ discunt pervagārī domōs; nec sōlum ōtiōsæ, vērum etiam nūgācēs et cūriōsæ, loquentēs illicita.	colon → ; ; no comma before et joining two adjectives
+1Tim.5.16	punct	high	\v 16 Sī [quis, aut, sī] quæ fīdēns viduās habet, subveniat iīs; nēve gravētur ecclēsia, ut vērīs viduīs sufficiat.	colon → ; (two joined commands)
+1Tim.5.21	punct	high	\p \v 21 Obtestor in Deī Dominīque Jēsū Chrīstī et lēctōrum angelōrum cōnspectū, ut hæc sine ūllō discrīmine exsequāre, nihil per favōrem faciēns.	no commas before -que / et joining genitives of one cōnspectū
+1Tim.5.23	punct	high	\v 23 Nē amplius aquam bibe, sed exiguō vīnō ūtere propter tuum stomachum et crēbrās īnfirmitātēs.	no comma before et joining two objects of propter
+1Tim.5.24	punct	high	\p \v 24 Nōnnūllōrum hominum peccāta perspicua sunt, et jūdicium anteveniunt; in nōnnūllīs vērō subsequuntur.	colon → ; (contrast)
+1Tim.5.25	punct	high	\v 25 Itidem rēctē facta perspicua sunt, et quæ aliter sē habent, latēre nequeunt.	relative clause closed by a comma
+1Tim.6.2	punct	high	\v 2 Quī vērō fīdentēs habent herōs, nē ideō contemnant, quia frātrēs sunt; sed potius serviant, quia fīdentēs Deōque cārī sunt, idem beneficium adeptī. Hæc docē, et exhortāre.	no comma before -que joining two predicates of one sunt
+1Tim.6.3	punct	high	\p \v 3 Sī quis dīversam sequitur doctrīnam, neque sānīs Dominī nostrī Jēsū Chrīstī dictīs pietātisque doctrīnæ accēdit,	no comma before -que joining two datives of accēdit
+1Tim.6.4	punct	high	\v 4 is īnflātus nihil intellegit, sed morbō circā quæstiōnēs et verbōrum certāmina labōrat, ex quibus oritur invidia, jūrgium, maledicta, prāvæ suspīciōnēs,	colon → , before the relative clause ex quibus (list runs into v5)
+1Tim.6.5	punct	high	\v 5 ineptæ disputātiōnēs hominum mente corruptōrum et vērī expertium, pietātem prō quæstū habentium. [Ā tālibus abstinētō.]	no comma before et joining two genitive participles
+1Tim.6.6	para,punct	edge	\v 6 Est vērō quæstus magnus pietās et suā sorte contentum esse.	no comma before et joining two subjects of Est; \p removed: Est vērō takes up v5's quæstū, no turn, NRSVue none (edge)
+1Tim.6.7	note	edge	\v 7 Cum enim nihil in mundum attulerīmus, [profectō] nihil auferre possumus.	TR-only δῆλον bracketed (decision 52; NRSVue notes the variant)
+1Tim.6.9	punct	high	\v 9 Quī vērō dītēscere volunt, incidunt in temptātiōnem et in laqueum inque multās et īnsānās ac perniciōsās cupiditātēs, quæ hominēs in perniciem interitumque dēmergunt.	no commas before et / -que joining objects of one in … incidunt
+1Tim.6.10	punct	high	\v 10 Rādīx enim omnium malōrum est avāritia; cujus avidī quīdam ā fidē aberrārunt, et sēsē in multōs dolōrēs indūxērunt.	colon → ;
+1Tim.6.12	punct	high	\v 12 Certā præclārum fideī certāmen; vītam prehende sempiternam, ad quam vocātus es, et præclārā professiōne cōram multīs testibus professus es.	colon → ; between two commands
+1Tim.6.15	punct	high	\v 15 Quem adventum suīs temporibus exhibēbit beātus ille sōlusque potēns, rēgnantium rēx et dominantium Dominus,	no comma before -que / et joining words of one subject
+1Tim.6.16	punct	high	\v 16 sōlus habēns immortālitātem, lūmen habitāns inaccessum, quem hominum nūllus neque vīdit neque vidēre potest, cui honor et imperium æternum. Āmēn.	no comma in neque … neque; colon before Āmēn → . (as 1:17)
+1Tim.6.17	punct	high	\p \v 17 Iīs, quī in hāc vītā dīvitēs sunt, dēnūntiā, nē superbiant, nēve spem habeant in incertīs dīvitiīs, sed in [vīvente] Deō, quī nōbīs omnia largē suppeditat ad fruitiōnem,	colon before sed → , ; verse-final colon → , : v18's ut clauses continue dēnūntiā
+1Tim.6.18	punct	high	\v 18 ut benefaciant, ut rēctē factīs dīvitēs, ut līberālēs sint atque largī,	lower case: continues v17
+1Tim.6.20	punct	high	\p \v 20 Ō Tīmothee, dēpositum servā, abhorrēns ā profānārum vōcum vānitāte et dissidiīs ejus, quæ falsō nōminātur scientia.	no comma before et joining two ablatives of ā; verse-final colon → . (v21 Quam begins a sentence)

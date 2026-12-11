@@ -1,0 +1,9 @@
+id	kinds	confidence	usfm	reason
+3John.1.2	para	edge	\p \v 2 Cārissime, cupiō tē ante omnia fēlīciter agere ac valēre, quemadmodum animō fēlīciter agis.	the letter's body begins after the one-line salutation (vocative turn); NRSVue breaks at 2
+3John.1.4	punct	high	\v 4 Majōrem lætitiam nūllam habeō quam ut audiam meōs nātōs ex vēritāte vīvere.	2.5 no comma before comparative quam, none before the acc.+inf.
+3John.1.6	punct	high	\v 6 quī tuam cāritātem in ecclēsiæ cōnspectū testātī sunt; quōs, rēctē faciēs, sī, ut Deō dignum est, dēdūxeris.	2.2 colon → ; before the connecting relative
+3John.1.7	punct	high	\v 7 Nam prō ejus nōmine profectī sunt, nihilque ab extrāneīs accēpērunt.	2.2 colon → , (two verbs, one subject, joined by -que)
+3John.1.9	punct	high	\p \v 9 Scrīpsī ecclēsiæ; sed quī vult eōrum esse prīmārius, Diotrephēs, nōn admittit nōs.	2.2 colon → ; (contrast)
+3John.1.10	punct	high	\v 10 Itaque sī vēnerō, commemorābō, quālia patret facinora, quī in nōs verbīs improbīs garriat, nec hīs contentus, nec ipse frātrēs admittat, et volentēs prohibeat, exque ecclēsiā ējiciat.	2.2 colon → , (the subjunctives run on in the quī clause; no ; before a dependent clause)
+3John.1.11	punct	high	\p \v 11 Cārissime, nē imitāre malum, sed bonum. Quī bene facit, ā Deō est; quī vērō male facit, Deum nōn nōvit.	2.2 colon → ; (contrast)
+3John.1.12	punct	high	\v 12 Dēmētrius et omnium et ipsīus vēritātis testimōniō commendātus est; et nōs idem testāmur, et vōs vērum esse testimōnium nostrum scītis.	2.2 colon → ;; 2.5 no commas around the acc.+inf.

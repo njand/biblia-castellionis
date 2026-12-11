@@ -1,0 +1,55 @@
+id	kinds	confidence	usfm	reason
+John.1.15	punct	high	\p \v 15 Dē eō testificātus est Jōhannēs, clāmāns hīs verbīs: “Hic est, quem dīxī, quī, post mē veniēns, ante mē fuit, quippe quī prior mē sit.”	2.4 relative clause completing est marked off; participle phrase marked off both sides
+John.1.19	punct	high	\p \v 19 Atque hoc est Jōhannis testimōnium, tum cum mīsērunt Jūdæī Hierosolymā sacerdōtēs et Lēvītās, quī ex eō quærerent, quis esset.	2.4 indirect question marked off
+John.1.21	para	high	\v 21 “Quid ergō?” inquiunt illī interrogantēs. “Ēlīās es tū?” “Nōn sum,” inquit. “Vātēs es tū?” “Nōn,” inquit ille respondēns.	2.7 one exchange (19–23): mid-verse \p off ×3; NRSVue none
+John.1.22	para punct	high	\v 22 Et illī: “Quis es?” inquiunt eī, “ut respōnsum dēmus iīs, quī nōs mīsērunt. Quid dē tē ipsō dīcis?”	2.7 same exchange: \p off; 2.4 relative clause marked off
+John.1.23	para	high	\v 23 \qt “Ego sum,”\qt* inquit, \qt “vōx in sōlitūdine clāmantis: ‘Corrigite Dominī viam,’\qt* quemadmodum dīxit Ēsāiās vātēs.”	2.7 John's answer in the same exchange: \p off; NRSVue runs 19–23
+John.1.26	para	high	\v 26 “Ego aquā baptīzō,” inquit iīs respondēns Jōhannēs, “sed inter vōs adest, quem vōs nōn nōstis.	2.7 answer to 25 in one exchange: \p off; NRSVue runs 24–28
+John.1.27	punct	high	\v 27 Is est, quī et post mē venit, [et ante mē fuit,] cujus ego nōn sum dignus, quī calceī corrigiam solvam.”	2.4 relative clauses marked off (Is est, quī; dignus, quī)
+John.1.28	para	edge	\v 28 Hæc Bēthabaræ facta sunt, trāns Jordānem, ubi baptīzābat Jōhannēs.	edge para: closing note of the same scene, no turn; NRSVue none (24–28)
+John.1.30	punct	high	\v 30 Hic est, dē quō dīxī: ‘Post mē venit vir, quī ante mē fuit, quippe prior mē.’	2.4 relative clause completing est marked off
+John.1.32	para punct	edge	\v 32 Atque hīs verbīs testificātus est Jōhannēs: “Vīdī Spīritum dēscendentem, velutī columbam dē cælō et super eō manentem.	colon before speech (hīs verbīs) high; edge para: \p off, the same day's testimony (NRSVue 29–34 one)
+John.1.33	punct	high	\v 33 Atque equidem nōn nōveram eum, sed quī mē ad aquā baptīzandum mīsit, is mihi sīc dīxit: ‘Super quem dēscendere et manēre Spīritum vīderis, is est, quī Sānctō Spīritū baptīzat.’	2.4 relative clause completing est marked off
+John.1.34	note	edge	\v 34 Ego vērō et vīdī, et hunc esse Deī Fīlium\f + \fr 1:34 \ft Cōdicēs antīquiōrēs nōnnūllī habent ὁ ἐκλεκτὸς τοῦ θεοῦ, ‘Deī ēlēctus’.\f* testātus sum.”	edge R: TR/Castellio υἱός, SBLGNT ἐκλεκτός (NRSVue Chosen One, footnotes Son); what is said of Christ; old witnesses divided, hence nōnnūllī
+John.1.37	para	high	\v 37 Ejus verbīs audītīs, duo illī ejus discipulī Jēsum secūtī sunt.	2.7 no turn, the disciples' response in the same scene: \p off; NRSVue runs 35–42
+John.1.38	para	high	\v 38 Et Jēsūs conversus, et eōs sequentēs intuitus, dīxit iīs: “Quid quæritis?” Cui illī: “Rabbi,” (quod perinde est ac sī dīcās “Magister”), “ubi manēs?”	2.7 answer in a running exchange: mid-verse \p off
+John.1.39	para	high	\v 39 “Venīte vīsum,” inquit iīs. Et illī iērunt, et apud eum mānsērunt eum diem. Erat autem hōra circiter decima.	2.7 Jesus' answer, same exchange: \p off, mid-verse \p off; NRSVue runs 35–42
+John.1.40	punct	high	\p \v 40 Erat Andrēās Simōnis Petrī frāter ūnus ex duōbus, quī eum, audītō Jōhanne, secūtī fuerant.	2.4 ablative absolute marked off
+John.1.42	punct	high	\v 42 Eumque dūxit ad Jēsum. \p Eum intuitus Jēsūs ait: “Tū es Simōn Jōnæ fīlius. Tū vocābere Cēphās” (id verbum “Petrum” sonat).	2.1 the stop after the parenthesis, as 1:41
+John.1.44	para	high	\v 44 Erat autem Philippus ā Bēthsaidā, Andrēæ et Petrī urbe.	2.7 background aside, no turn: \p off; NRSVue runs 43–51
+John.1.46	para	high	\v 46 Cui Nathanaēl: “Ā Nāzarethā,” inquit, “potest aliquid bonum esse?” Et Philippus: “Venī vīsum,” inquit eī.	2.7 answer to 45, one exchange: \p off, mid-verse \p off
+John.1.48	para	high	\v 48 Et Nathanaēl: “Unde mē nōstī?” inquit eī. Cui Jēsūs respondēns: “Antequam tē Philippus vocāret,” inquit, “cum essēs sub fīcū, ego tē vidēbam.”	2.7 answer to 47 in one exchange (47–51): \p off, mid-verse \p off
+John.1.49	para slip	high	\v 49 Tum Nathanaēl: “Rabbi,” inquit eum adloquēns, “tū es Deī Fīlius; tū rēx es Isrāēlītārum.”	2.7 same exchange: \p off; S: stray soft hyphen (U+00AD) inside Isrāēlītārum removed
+John.1.50	para	high	\v 50 Et Jēsūs: “Quoniam tibi dīxī,” inquit eī, “tē ā mē sub fīcū esse vīsum, crēdis. Majōra hīs vidēbis.	2.7 answer to 49, same exchange: \p off
+John.1.51	punct	edge	\v 51 Hoc vōbīs,” inquit eī, “etiam atque etiam cōnfirmō futūrum esse, ut apertum cælum videātis et Deī angelōs ascendentēs et dēscendentēs ad Fīlium Hominis.”	2.5 no comma before the infinitive futūrum esse; ut-clause opened; edge: comma off before et joining two objects of videātis
+John.2.4	para	high	\v 4 Cui Jēsūs: “Quid tum posteā, mulier? Nōndum vēnit hōra mea.”	2.7 answer to 2:3 in one exchange: \p off; NRSVue runs 1–11
+John.2.5	para punct	high	\v 5 Māter ministrōs monuit, ut, quod ille iīs jussisset, facerent.	2.7 the mother's reply to Jesus, same exchange: \p off; 2.4 relative clause marked off
+John.2.6	para slip	edge	\v 6 Erant illīc posita sex lapidea solia, ut ferēbat Jūdæōrum pūrificātiō, bīnārum ternārumve metrētārum capācia.	S: stray soft hyphen (U+00AD) inside ternārumve removed (high); edge para: \p off, the jars are part of the same scene (NRSVue none)
+John.2.8	punct	high	\v 8 jussit, ut nunc haurīrent, et convīviī magistrō ferrent. Atque illī tulērunt.	2.4 ut-clause completing jussit opened
+John.2.9	para punct	edge	\v 9 Ut vērō gustāvit convīviī magister factum ex aquā vīnum, ignārus, unde esset (nam ministrī quidem sciēbant, quī aquam hauserant), spōnsum arcessit,	2.4 indirect question marked off (high); edge para: \p off, the tasting continues the scene (NRSVue none)
+John.2.12	punct	high	\p \v 12 Posteā dēscendit Capharnaum ūnā cum suā mātre et frātribus et discipulīs, atque illīc mānsēre nōn multōs diēs.	2.5 no commas in an et … et … list
+John.2.14	punct	high	\v 14 et nactus in templō vēndentēs bovēs et ovēs et columbās, et nummulāriōs sedentēs,	2.5 no commas in the et … et … list of animals
+John.2.15	punct	edge	\v 15 factā ex lōrīs scuticā, omnēs ējēcit ex fānō ovēsque et bovēs, et mēnsāriōrum æs effūdit, ēvertitque mēnsās,	2.4 ablative absolute marked off; edge: comma moved from after fānō to after bovēs, so the beasts are driven out (Greek τά τε πρόβατα καὶ τοὺς βόας with ἐξέβαλεν), not poured out with the coins
+John.2.17	punct	high	\v 17 Recordātī sunt autem ejus discipulī ita scrīptum esse: \qt “Tuæ domūs studiō cōnficior.”\qt*	2.5 no comma before the accusative and infinitive
+John.2.19	para	high	\v 19 Quibus respondēns Jēsūs: “Dissolvite hoc templum,” inquit, “et ego tribus diēbus id excitābō.”	2.7 answer to 2:18 in one exchange: \p off
+John.2.20	para	high	\v 20 Et Jūdæī: “Quadrāgintā sex annīs cōnstrūctum est hoc templum,” inquiunt, “et tū id tribus diēbus excitābis?”	2.7 same exchange: \p off; NRSVue runs 13–22
+John.2.23	punct	high	\p \v 23 Cum autem Hierosolymīs esset in fēstō Paschæ, frequentēs in ejus nōmen crēdidērunt, videntēs, quam mīra faceret.	2.4 indirect (exclamatory) question marked off
+John.2.25	punct	high	\v 25 Nec eī opus erat, ut dē homine ā quōquam monērētur, quippe quī nōsset, quid inesset in homine.	2.4 ut-clause completing opus erat opened; indirect question marked off
+John.3.3	para	high	\v 3 Cui Jēsūs respondēns: “Hoc tibi etiam atque etiam cōnfirmō,” inquit, “quī dēnuō nātus nōn fuerit, eum nōn posse dīvīnum rēgnum vidēre.”	2.7 answer to 3:2 in one exchange (1–10): \p off; NRSVue runs 1–10
+John.3.4	para punct	high	\v 4 Et Nīcodēmus: “Quō pactō possit homō nāscī, quī sit senex? Numquid potest iterum in ventrem suæ mātris ingredī atque nāscī?”	2.7 same exchange: \p off; 2.5 no comma before atque joining two infinitives of one verb
+John.3.5	para	high	\v 5 At Jēsūs eī respondēns: “Hoc tibi magnopere cōnfirmō, quī ex aquā et Spīritū nātus nōn fuerit, nōn posse in dīvīnum rēgnum intrāre.	2.7 same exchange: \p off
+John.3.7	punct	high	\v 7 Nōlī mīrārī, quod tibi dīxerim vōbīs esse renāscendum.	2.4 quod-clause opened; 2.5 no comma before the accusative and infinitive
+John.3.9	para	high	\v 9 At Nīcodēmus contrā: “Quō pactō possunt ista fierī?” inquit.	2.7 same exchange: \p off
+John.3.10	para	high	\v 10 Cui respondēns Jēsūs: “Tū Isrāēlītārum doctor es, et hæc nescīs?	2.7 answer to 3:9, same exchange: \p off
+John.3.11	para punct	edge	\p \v 11 “Hoc iterum atque iterum tibi cōnfirmō: nōs, quod dīcimus, et testificāmur, id scīmus ac vīdimus, et tamen testimōnium nostrum nōn accipitis.	edge para: break where the exchange turns into discourse (NRSVue 11), speech reopened with “; colon before the explanation cōnfirmō leads up to; relative clause opened (Castellio's comma before et kept)
+John.3.12	punct	high	\v 12 Sī, cum terrestria vōbīs dīxerim, tamen nōn crēditis, quōmodo, sī dīxerō cælestia, crēdētis?	2.4 cum- and sī-clauses marked off both sides
+John.3.15	punct	high	\v 15 ut, quisquis eī fidem habeat, [nōn pereat, sed] vītam obtineat sempiternam.”	2.4 quisquis-clause marked off both sides
+John.3.16	punct	high	\p \v 16 Sīc enim amāvit Deus mundum, ut Fīlium suum ūnicum dederit, ut, quisquis in eum crēdat, nōn pereat, sed vītam obtineat sempiternam.	2.4 quisquis-clause marked off both sides
+John.3.18	punct	high	\v 18 Quī in eum crēdit, nōn damnābitur; quī vērō nōn crēdit, jam damnātus est, quod in ūnigenæ Deī Fīliī nōmen nōn crēdiderit.	2.3 two contrasted main clauses: comma → ;
+John.3.19	punct	high	\v 19 Hæc est autem damnātiō: quod, cum vēnerit in mundum lūx, tenebrās magis quam lūcem amāverint hominēs, quippe quōrum prāva forent opera.	2.4 cum-clause marked off
+John.3.25	para punct	high	\p \v 25 Ortā igitur quæstiōne inter Jōhannis discipulōs et Jūdæōs dē pūrificātiōne,	2.7 new episode (the dispute), NRSVue 25; 2.5 no commas inside the ablative absolute's et-pair
+John.3.27	para	high	\v 27 Et Jōhannēs ita respondit: “Nihil ūsūrpāre potest homō, nisi sit eī dē cælō datum.	2.7 answer to 3:26 in one exchange: \p off; NRSVue runs 25–30
+John.3.28	punct	high	\v 28 Ipsī vōs testēs estis mē dīxisse nōn esse mē Chrīstum, sed eī præmissum.	2.5 no comma before the accusatives and infinitives
+John.3.31	punct	high	\p \v 31 Quī supernē venit, suprā omnēs est; quī ā terrā est, is et terrestris est et terrestria loquitur. Quī ā cælō venit, suprā omnēs est.	2.5 no comma in an et … et … pair
+John.3.33	punct	edge	\v 33 Quī ejus testimōnium admittit, is vērācem esse Deum cōnsignat,	edge: Quippe cum (3:34) cannot stand alone as a sentence; . → , so it hangs on cōnsignat
+John.3.34	punct	edge	\v 34 quippe cum is, quem Deus mīsit, Deī verba ēloquātur, utpote quem Deus sine modō Spīritū dōnet.	edge: joined to 3:33 (capital off); 2.4 relative clause marked off

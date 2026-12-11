@@ -1,0 +1,53 @@
+id	kinds	confidence	usfm	reason
+Rom.13.1	punct	high	\p \v 1 Omnēs mortālēs superiōribus potestātibus pāreant. Nūlla est enim potestās, nisi ā Deō; ac quæ sunt potestātēs, eæ ā Deō sunt īnstitūtæ.	colon → ; (two clauses joined, no explanation led up to)
+Rom.13.2	punct	high	\v 2 Itaque quī potestātī repugnat, Deī īnstitūtiōnī resistit; quīque restiterint, pœnās dabunt.	colon → ;
+Rom.13.3	punct	high	\v 3 Nōn enim rēctē factīs metuendī sunt magistrātūs, sed prāvē factīs. Vīs potestātem nōn timēre? Benefacitō, et ab eā laudem cōnsequēris.	capital after ? (new sentence)
+Rom.13.4	punct	high	\v 4 Nam Deī minister est, tibi quod sit bonō; vērum sī malefēceris, formīdā. Nec enim sine causā gladium gestat, quippe cum sit Deī minister, ad inrogandās pœnās iīs, quī male faciunt.	colon → ; before vērum; colon → , before the dependent quippe cum clause
+Rom.13.6	punct	high	\v 6 Sīquidem hanc ob causam tribūta penditis; sunt enim pūblicī Deī ministrī, in hōc ipsō adsiduī.	colon → ; (enim clause, nothing led up to)
+Rom.13.7	punct	high	\v 7 Quōcircā solvite, quod cuique dēbētis: cui tribūtum, tribūtum; cui vectīgal, vectīgal; cui metum, metum; cui honōrem, honōrem.	colon before the list kept; list items with their own commas → ;
+Rom.13.10	punct	high	\v 10 Cāritās alterī nōn malefacit. Itaque lēgis perfūnctiō cāritās est.	verse-final colon → . (13:11 begins a sentence and a paragraph)
+Rom.13.11	punct	high	\p \v 11 Præsertim cum sciāmus vēnisse tempus et hōram, quā jam sit nōbīs ā somnō expergīscendum. Nunc enim propius nōs est salūs quam tum, cum crēdidimus.	no comma before acc.+inf.; none before comparative quam
+Rom.13.14	punct	high	\v 14 Sed induite Dominum Jēsum Chrīstum; nēve carnis cūram gerite, cupiditātibus indulgendō.	colon → ;
+Rom.14.2	punct	high	\v 2 Alius omnibus vēscī fās esse crēdit; alius īnfirmus vēscitur oleribus.	colon → ; (contrast)
+Rom.14.3	punct	high	\v 3 Quī vēscitur, nōn vēscentem nē contemnitō; item quī nōn vēscitur, vēscentem nē damnātō, cum eī Deus subvēnerit.	colon → ;
+Rom.14.4	punct	high	\v 4 Tū quis es, quī aliēnum famulum damnēs? Suō dominō stat, aut cadit. Cōnsistet autem; potest enim Deus eum stabilīre.	capital after ?; colon → ; before the enim clause
+Rom.14.5	punct	high	\p \v 5 Alius diem diemque discernit; alius diēs omnēs eōdem locō habet. Suam quisque sententiam explōrātam habeat.	colon → ; (contrast)
+Rom.14.6	punct	edge	\v 6 Quī diērum ratiōnem habet, Dominō habet[; item quī diērum ratiōnem nōn habet, Dominō nōn habet]. Quī vēscitur, Dominō vēscitur; agit enim Deō grātiās. Item quī nōn vēscitur, Dominō nōn vēscitur, et agit Deō grātiās.	colons → ; ; edge: . before the second Item (parallel to the bracketed item); verse-final colon → . (14:7 begins a sentence)
+Rom.14.7	punct	high	\v 7 Nūllus enim vestrum\f + \fr 14:7 \ft Græcē οὐδεὶς γὰρ ἡμῶν, ‘nūllus enim nostrum’.\f* sibi ipsī vīvit; nūllus item sibi ipsī moritur.	colon → ; (note kept)
+Rom.14.8	punct	high	\v 8 Sīve enim vīvimus, Dominō vīvimus; sīve morimur, Dominō morimur. Sīve igitur vīvimus, sīve morimur, Dominī sumus.	colon → ;
+Rom.14.9	punct,form	edge	\v 9 Nam ideō Chrīstus et mortuus est et [resurrēxit ac] revīxit, ut et mortuīs dominētur et vīvīs.	no comma in et … et; edge: resurrēxit ac is TR's ἀνέστη καὶ, which SBLGNT omits: bracket per decision 52?
+Rom.14.10	punct	high	\p \v 10 Tū vērō cūr tuum frātrem damnās? aut tū cūr tuum frātrem dēspicis, cum sīmus omnēs ad Chrīstī tribūnal\f + \fr 14:10 \ft Cōdicēs antīquiōrēs habent τῷ βήματι τοῦ θεοῦ, ‘ad Deī tribūnal’.\f* adfutūrī?	the cum clause cannot stand alone after ?: joined to the question (aut after ? stays lower case, alternative)
+Rom.14.13	punct	high	\p \v 13 Quamobrem nē jam damnēmus alius alium; sed hoc potius statuite: nōn esse frātrī offēnsiōnī aut incommodō.	colon → ; before sed; hoc led up to the infinitive: colon, not comma; no comma before aut joining words
+Rom.14.14	punct	edge	\v 14 Sciō, et per Dominum Jēsum persuāsum habeō nihil per sē profānum esse, nisi quod putantī aliquid profānum esse, eī profānum est.	no comma before acc.+inf.; edge: Castellio's comma after Sciō kept (two verbs, one subject)
+Rom.14.17	punct	high	\v 17 Nōn est enim Deī rēgnum cibus et pōtiō, sed jūstitia et pāx et gaudium in Spīritū Sānctō.	colon → , before sed; no commas in the et … et list
+Rom.14.18	punct	high	\v 18 In hīs enim quī Chrīstō servit, is et Deō acceptus et hominibus probātus est.	no comma in et … et
+Rom.14.20	punct	high	\v 20 Nōlī ēsūs causā Deī opus abolēre. Omnia quidem pūra sunt, sed in eō malum est, sī quis cum alterīus offēnsiōne vēscitur.	colon → , before sed
+Rom.14.22	punct	high	\v 22 Tū fidem habēs; apud tē habē, in Deī cōnspectū. Fēlīx, quī sē ipsum nōn damnat in eō, quod probat.	colon → ;
+Rom.14.23	punct	high	\v 23 Quī vērō dubitat, sī comēdit, damnandus est, quoniam nōn facit id cum fīdūciā; et quidquid cum fīdūciā nōn fit, peccātum est.	colon → ;
+Rom.15.3	punct	high	\v 3 Etenim Chrīstus nōn ipse sibi indulsit, sed quemadmodum memoriæ prōditum est: \qt “Tuōrum convīciātōrum convīciīs impetor.”\qt*	colon → , before sed (a colon before the quotation follows)
+Rom.15.4	punct	high	\v 4 Quæcumque enim ante scrīpta sunt, ad nostram doctrīnam scrīpta sunt, ut per patientiam et litterārum cōnsōlātiōnem spem habeāmus.	no comma before et joining words
+Rom.15.6	punct	edge	\v 6 ut ūnō animō ūnōque ōre concelebrētis Deum et Patrem Dominī nostrī Jēsū Chrīstī.	lower case: the ut clause continues 15:5's sentence (it ends with a comma); edge: no comma in Deum et Patrem (one God and Father, Greek τὸν θεὸν καὶ πατέρα)
+Rom.15.8	punct	high	\v 8 Dīcō autem Jēsum Chrīstum ministrum fuisse circumcīsiōnis propter Deī vēritātem, ad ea cōnfirmanda, quæ majōribus fuerant prōmissa,	no comma before acc.+inf.; verse-final colon → , (15:9 utque continues the sentence)
+Rom.15.9	punct	high	\v 9 utque cēteræ gentēs Deum ob ejus misericordiam celebrārent, quemadmodum scrīptum exstat: \q1 \qt “Quārē tē celebrābō apud gentēs,\qt* \q2 \qt tuumque nōmen cantābō.”\qt*	lower case: utque continues 15:8
+Rom.15.10	punct	high	\m \v 10 Item: \q1 \qt “Lætāminī, gentēs,” inquit, “cum ejus populō.”\qt*	vocative marked off
+Rom.15.11	punct	high	\m \v 11 Item: \q1 \qt “Laudāte Dominum, gentēs omnēs,\qt* \q2 \qt eumque conlaudāte, omnēs populī.”\qt*	vocatives marked off
+Rom.15.15	punct	edge	\v 15 Sed ideō vōbīs aliquantō audācius scrīpsī, frātrēs, ut vōs in memoriam revocārem, prō eō, quod in mē dīvīnitus conlātum est, beneficiō,	edge: . → , since 15:16 Ut sim (purpose) continues the sentence
+Rom.15.16	punct	edge	\v 16 ut sim Jēsū Chrīstī pūblicus minister ad extrāneōs, sacrum Deī administrāns euangelium, ut extrāneōrum lībātiō accepta sit per Sānctum cōnsecrāta Spīritum.	edge: lower case, continuing 15:15
+Rom.15.18	punct	edge	\v 18 Nam nē quidem ēloquī ausim, quam nihil nōn (ad efficiendum, ut gentēs obœdīrent) effēcerit per mē Chrīstus, tum verbīs, tum rē,	edge: . → , since 15:19's ablatives and ut clause have no verb of their own and continue effēcerit
+Rom.15.19	punct	edge	\v 19 tantā prōdigiōrum ac mīrāculōrum, tantā dīvīnī Spīritūs vī, ut ā Hierosolymā per circuitum, usque ad Illyricum, omnia Chrīstī euangeliō replēverim.	edge: lower case, continuing 15:18; verse-final colon → . (15:20 Idque begins a sentence)
+Rom.15.21	punct	high	\v 21 Sed quemadmodum scrīptum exstat: \q1 \qt “Quibus dē eō nōn erat nūntiātum, aspicient;\qt* \q2 \qt et quī nōn audierant, intellegent.”\qt*	colon → ; inside the quotation
+Rom.15.26	punct	high	\v 26 Vīsum est enim Macedonibus et Achæīs collēctam quandam cōnficere ad sānctōrum pauperēs, quī sunt Hierosolymīs.	no comma before the infinitive
+Rom.15.27	punct	high	\v 27 Vīsum est, inquam, et sānē iīs dēbent. Nam sī extrāneī illōrum spīrituālia participārunt, dēbent vicissim carnālibus rēbus subvenīre illīs.	stray comma inside the sī clause removed
+Rom.15.30	punct	high	\p \v 30 Exhortor autem vōs, frātrēs, per Dominum nostrum Jēsum Chrīstum perque Spīritūs cāritātem, ut mē faciendīs ad Deum prō mē supplicātiōnibus adjuvētis,	no comma before -que joining phrases
+Rom.15.31	punct	edge	\v 31 ut eōs ēvādam, quī sunt in Jūdæā contumācēs, utque id, cujus administrandī grātiā Hierosolymam petō, grātum sit sānctīs,	colon → , before the dependent utque clause; edge: . → , since 15:32 Quō (purpose) continues
+Rom.15.32	punct	edge	\v 32 quō vōs cum lætitiā, Deī voluntāte, vīsam, vōbīscumque recreer.	edge: lower case, continuing 15:31
+Rom.15.33	punct	high	\v 33 Deus pācis vōbīs omnibus adsit. Āmēn.	colon → . before Āmēn (as 16:27)
+Rom.16.4	punct	high	\v 4 (quī prō meā vītā suās objēcēre cervīcēs, quibus nōn ego sōlus grātiās agō, vērum etiam omnēs extrāneōrum ecclēsiæ)	lower case inside the parenthesis (the relative continues 16:3); colon → , before the relative quibus
+Rom.16.5	punct	high	\v 5 et eōrum domesticam ecclēsiam. Salūtāte Epænetum, mihi cārissimum, quī est Achāiæ prīmitiæ in Chrīstō.	detached apposition marked off (as 16:8, 16:9)
+Rom.16.7	punct	high	\v 7 Salūtāte Andronīcum et Jūniam, meōs cognātōs et aliquandō mēcum ūnā captōs, quī sunt in apostolīs īnsignēs, quī etiam ante mē Chrīstō accessērunt.	no comma before et joining the two appositions
+Rom.16.9	punct	high	\v 9 Salūtāte Urbānum, nostrum in Chrīstō adjūtōrem, et Stachym, mihi cārissimum.	colon → , (closes the apposition; one verb)
+Rom.16.14	punct	high	\v 14 Salūtāte Asyncritum, Phlegontem, Hermam, Patrobam, Hermem et eōrum sociōs frātrēs.	no comma before et joining objects of one verb
+Rom.16.15	punct	edge	\v 15 Salūtāte Philologum et Jūliam, Nēreum et ejus sorōrem, et Olympam et eōrum sociōs omnēs sānctōs.	edge: commas only between the Greek's groups (pairs, then Olympas and those with them)
+Rom.16.25	punct	high	\p \v 25 Eī autem, quī potest cōnfirmāre vōs secundum meum euangelium et Jēsū Chrīstī prædicātiōnem, secundum patefactiōnem mystēriī æternīs temporibus tacitī,	no comma before et joining words
+Rom.16.26	punct	edge	\v 26 nunc autem dēclārātī, et per vāticinās litterās ex Deī immortālis īnstitūtō, ad obœdiendum fideī, ad gentēs omnēs explicātī,	edge: . → , so the dative Eī … (16:25) reaches its predicate in 16:27
+Rom.16.27	punct	edge	\v 27 sōlī sapientī Deō per Jēsum Chrīstum glōria in perpetuum. Āmēn. \cls Scrīpta est Corinthī, missa per Phœbam, Cenchreēnsis ecclēsiæ ministram.	edge: lower case, continuing 16:25–26 (subscription untouched; see report)

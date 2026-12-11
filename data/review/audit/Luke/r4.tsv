@@ -1,0 +1,57 @@
+id	kinds	confidence	usfm	reason
+Luke.10.1	punct	high	\p \v 1 Posteā cōnstituit Dominus etiam aliōs septuāgintā duōs, eōsque bīnōs ante sē præmīsit in omnēs urbēs et loca, quō ipse ventūrus erat.	2.4 comma before the relative quō
+Luke.10.3	punct	high	\v 3 Vādite. Ēn ego mittō vōs tamquam agnōs inter lupōs.	! never after a command
+Luke.10.8	punct	high	\p \v 8 “Et in quamcumque urbem intrāveritis, admissīque fueritis, vēsciminī iīs, quæ vōbīs appōnentur.	2.4 comma before the relative quæ
+Luke.10.11	punct	high	\v 11 ‘Etiam pulverem, quī nōbīs ex urbe vestrā adhæsit, vōbīs abstergimus. Cēterum scītōte ad vōs dīvīnum vēnisse rēgnum.’	no comma before an accusative and infinitive
+Luke.10.12	punct	high	\v 12 Sīc habētōte cum Sodomīs in illā diē lēnius āctum īrī quam cum illā urbe.	no comma before an accusative and infinitive, nor before comparative quam
+Luke.10.13	punct	high	\p \v 13 “Hei tibi, Chōrazin! Hei tibi, Bēthsaida! Nam sī Tyrī et Sīdōne facta forent mīrācula, quæ facta sunt in vōbīs, jam prīdem, in centōne et pulvere dēgentēs, redīssent ad frūgem.	vocatives marked off; participle phrase marked off
+Luke.10.14	punct	high	\v 14 Itaque cum Tyrō et Sīdōne mītius agētur in jūdiciō quam vōbīscum.	no comma before comparative quam
+Luke.10.15	punct	high	\v 15 Et tū, Capharnaum, quæ ad cælum usque ēvecta es\f + \fr 10:15 \ft Cōdicēs antīquiōrēs habent μὴ ἕως οὐρανοῦ ὑψωθήσῃ; ‘num ad cælum usque efferēris?’\f*, ad īnferōs usque dēprimēris.	vocative marked off
+Luke.10.16	punct	high	\p \v 16 “Quī vōs audit, mē audit, et quī vōs repudiat, mē repudiat; quī vērō mē repudiat, eum repudiat, quī mē mīsit.”	2.4 comma before the relative quī
+Luke.10.22	punct	high	\p \v 22 “Omnia mihi trādita sunt ā Patre meō, neque quisquam nōvit, quis sit Fīlius, nisi Pater, aut quis sit Pater, nisi Fīlius, et cui voluerit Fīlius patefacere.”	indirect question marked off
+Luke.10.23	punct	high	\p \v 23 Tum seorsum ad discipulōs conversus: “Fēlīcēs,” inquit, “oculī, quī aspiciunt quæ vōs aspicitis.	2.4 comma before the relative quī
+Luke.10.29	punct	high	\p \v 29 At ille, sē ipsum commendāre volēns, dīxit Jēsū: “Ecquis est meus proximus?”	participle phrase marked off
+Luke.10.30	punct	high	\p \v 30 Tum Jēsūs ita subjēcit: “Homō quīdam, Hierosolymā ad Hierichūntem dēscendēns, in latrōnēs incidit, quī eum dēspoliārunt, īnflīctīsque vulneribus discessērunt, eō sēminece relictō.	participle phrase marked off
+Luke.10.32	punct	high	\v 32 Similiter et Lēvīta, ad eum locum dēlātus, ubi vēnit, vīditque, præteriit.	participle phrase marked off
+Luke.10.33	punct	high	\v 33 Samarītānus vērō quīdam, iter faciēns, vēnit ad eum, eōque vīsō, miseritus, accessit,	participle phrase marked off
+Luke.10.35	punct	high	\v 35 et postrīdiē dīgressūrus, dēprōmpsit duōs dēnāriōs, et caupōnī dedit, eīque mandāvit, ut ejus cūram habēret, sēsē, quidquid ille īnsuper īnsūmpsisset, eī in suō reditū esse solūtūrum.	ut clause and quidquid clause marked off
+Luke.10.37	para	edge	\p \v 37 Et ille: “Quī eī misericordiam tribuit,” inquit. Tum Jēsūs: “Ī,” inquit, “et tū facitō similiter.”	\p inside the verse removed: one exchange, and \p stands before \v
+Luke.10.38	punct	high	\p \v 38 Accidit autem, ut iīs iter facientibus, ingrederētur in quendam vīcum. Et mulier quædam nōmine Martha eum domī suæ accēpit.	ablative absolute closed; colon → . (new subject, no explanation)
+Luke.10.39	punct	high	\v 39 Huic soror erat nōmine Marīa, quæ, ad Jēsū pedēs adsidēns, audiēbat ejus ōrātiōnem.	participle phrase marked off
+Luke.10.40	punct	high	\v 40 Martha vērō, quæ tantō ministeriō distraherētur, sīc dīcere īnstitit: “Domine, hocine nōn cūrās, quod mea soror sōlam mē ministrāre sinit? Dīc igitur eī, ut mē adjuvet.”	ut clause marked off
+Luke.11.4	punct	high	\q1 \v 4 et remitte nōbīs peccāta nostra, \q2 quandoquidem ipsī remittimus omnibus, quī nōbīs dēbent; \q1 nēve nōs in temptātiōnem addūcitō, \q2 [sed ā malō tuēre.]’”	2.4 comma before the relative quī
+Luke.11.11	quote	high	\p \v 11 “Quis autem vestrum est, quī pater poscentī fīliō [pānem, det lapidem? Aut poscentī] piscem, det prō pisce anguem?	stray space after the opening “
+Luke.11.15	quote, punct	high	\v 15 At eōrum quīdam dīcēbant eum per Beelzebūlem dæmoniōrum prīncipem ējicere dæmonia.	reported speech (accusative and infinitive) unmarked; no comma before it
+Luke.11.22	punct	high	\v 22 Sed sī quis eō fortior eum adortus vīcerit, ejus et arma, quibus cōnfīdēbat, aufert, et spolia distribuit.	2.4 relative quibus marked off
+Luke.11.26	punct	high	\v 26 arcessit septem aliōs spīritūs dēteriōrēs sē, quī, illūc ingressī, ibi manent, atque ita fit hominis illīus condiciō posterior, priōre dēterior.”	participle phrase marked off
+Luke.11.27	punct	high	\p \v 27 Eō hæc dīcente, mulier quædam ex turbā, sublātā vōce, dīxit eī: “Beātus venter, quī tē portāvit, et ūbera, quæ sūxistī.”	ablative absolute closed; relatives marked off
+Luke.11.28	punct	high	\p \v 28 At ille: “Immō,” inquit, “beātī, quī dīvīnum sermōnem et audiunt et cōnservant.”	2.4 comma before the relative quī
+Luke.11.35	punct	edge	\v 35 Vidē ergō, nē, quod in tē lūmen est, tenebræ sint.	relative quod marked off inside the nē clause (edge: comma straight after nē)
+Luke.11.40	punct	high	\v 40 Dēmentēs, quasi vērō nōn īdem, quī exteriōra fēcit, etiam interiōra fēcerit.	2.4 relative quī marked off
+Luke.11.41	punct	high	\v 41 Facite modo benignē ex iīs, quæ suppetunt; ita fīet, ut vōbīs omnia munda sint.	relative and ut clause marked off; consequence , → ;
+Luke.11.42	punct	high	\p \v 42 “Sed væ vōbīs Pharisæīs, quī mentam, rūtam, dēnique omne holus decumātis, et æquitātem Deīque amōrem prætermittitis. Dēbēbant et hæc fierī et illa nōn omittī.	no comma before -que joining objects; none in et … et
+Luke.11.43	punct	high	\p \v 43 “Væ vōbīs Pharisæīs, quī prīmum sedendī locum in collēgiīs et salūtātiōnēs in forīs amātis.	no comma before et joining objects of one verb
+Luke.12.1	punct	high	\p \v 1 Intereā cum tot vulgī mīlia convēnissent, ut inter sē opprimerent, cœpit ille sīc ad suōs discipulōs verba facere: “In prīmīs cavēte vōbīs ā Pharisæōrum fermentō, hoc est simulātiōne.	; → , before an apposition (no clause follows)
+Luke.12.5	punct	high	\v 5 Sed vōbīs dēmōnstrābō, quem timeātis. Timēte eum, quī, postquam interfēcit, potestātem habet in gehennam conjiciendī. Hunc, inquam, timēte.	indirect question and postquam clause marked off
+Luke.12.10	punct	high	\v 10 Et quisquis aliquid adversus Fīlium Hominis dīxerit, ignōscētur eī, sed eī, quī Sānctō Spīrituī male dīxerit, nōn ignōscētur.	2.4 relative quī marked off
+Luke.12.11	punct	high	\p \v 11 “Cum autem in collēgia et ad magistrātūs potestātēsque sistēminī, nē sollicitī estōte, quōmodo aut quid respondeātis aut dīcātis.	no comma before et/aut joining words of one verb
+Luke.12.12	punct	high	\v 12 Sānctus enim Spīritus docēbit vōs eādem hōrā, quæ dīcenda sint.”	indirect question marked off
+Luke.12.14	punct	high	\p \v 14 Cui ille: “Homō,” inquit, “quis mē vōbīs jūdicem aut dīvīsōrem cōnstituit?”	no comma before aut joining words
+Luke.12.15	slip	high	\v 15 Deinde illōs adloquēns: “Vidēte, ut avāritiam caveātis. Nōn enim in eō cujusque vīta sita est, sī facultātibus abundet.”	S: soft hyphen (U+00AD) inside Deinde removed
+Luke.12.17	punct	high	\v 17 sīc sēcum ipse cōgitābat: ‘Quid agam, cum nōn habeam quō meās frūgēs congeram?	cum clause marked off
+Luke.12.18	punct	high	\p \v 18 “‘Hoc agam,’ inquit: ‘horrea mea dīruam, et majōra cōnstruam, eōque omnēs meōs prōventūs et bona congeram,	no comma before et joining objects
+Luke.12.19	form	high	\v 19 atque ita animæ meæ dīcam: “Anima, habēs multa bona in multōs annōs condita. Requiēsce, comede, bibe, indulgē voluptātī.”’	dicam → dīcam (dīcō)
+Luke.12.24	punct	edge	\v 24 Contemplāminī corvōs, quī neque serunt, neque metunt, neque cellam aut horreum habent; tamen eōs nūtrit Deus. Quantō vōs volucribus præstātis?	contrast after the relative clause: , → ; (edge)
+Luke.12.27	punct	high	\p \v 27 “Contemplāminī līlia, ut crēscant, cum neque labōrent, neque neant. Atquī scītōte nē Solomōnem quidem in suō tantō splendōre vestīrī solitum, ut eōrum quodlibet.	indirect question marked off; no comma inside the accusative and infinitive
+Luke.12.29	punct	high	\v 29 Vōs igitur nē requīrite, quid ēsūrī bibitūrīve sītis, nēve pendēte.	indirect question marked off; no comma before -ve
+Luke.12.35	punct	high	\p \v 35 “Sint vōbīs latera succīncta et ārdentēs lucernæ,	no comma before et joining subjects of one verb
+Luke.12.37	punct	high	\v 37 Fēlīcēs illī servī, quōs, cum vēnerit dominus, invēnerit vigilantēs. Mihi crēdite, accinget sē, eōsque accumbere jubēbit, et iīs ministrātum veniet.	cum clause marked off
+Luke.12.38	punct	high	\v 38 Quod sī seu secunda seu tertia vēnerit vigilia, idem invēnerit, fēlīcēs sunt illī servī.	no commas in seu … seu
+Luke.12.39	punct, para	edge	\p \v 39 Illud autem scītōte: Sī scīret paterfamiliās, quā hōrā fūr ventūrus esset, vigilātūrum esse, neque domum suam perfodī passūrum.	indirect question marked off (high); \p at a new illustration, NRSVue 39 (edge)
+Luke.12.42	punct	high	\p \v 42 Et Dominus: “Sī quis est fidēlis dispēnsātor et prūdēns,” inquit, “quem præfēcerit erus suæ familiæ, ut eī suō tempore dēmēnsum præbeat,	no comma before et joining adjectives
+Luke.12.43	punct	high	\v 43 beātus est ille servus, quem, cum vēnerit ejus erus, invēnerit officium suum facientem.	cum clause marked off
+Luke.12.45	punct	edge	\v 45 Sīn cōgitāverit servus ille cum animō suō erum suum diū nōn venīre, cœperitque famulōs et famulās pulsāre epulārīque et pōtāre et inēbriārī,	no comma before the accusative and infinitive or et/-que joining words; verse-final . → , (the apodosis is 46) (edge: pulsāre epulārīque now unbroken)
+Luke.12.46	punct	high	\v 46 veniet erus illīus servī inexspectātō eī diē ignōtāque hōrā, eumque dissecābit, et in īnfidēlium numerō habēbit.	continues 45's sentence: lower case; no comma before -que
+Luke.12.47	punct	high	\p \v 47 “Is vērō servus, quī, cum erī suī voluntātem scīret, nōn mandāta fēcerit, nec ejus voluntātī pāruerit, gravius vāpulābit.	relative and cum clause marked off
+Luke.12.56	punct	high	\v 56 Fictī hominēs, terræ cælīque faciem discernere scītis. Tempus hoc quī fit, ut nōn discernātis?	no ! after a vocative; ut clause marked off
+Luke.12.58	punct	high	\v 58 Cum enim ūnā cum adversāriō tuō magistrātum adīs, dā operam in viā, ut ab eō līberēris, nē tē et ille ad jūdicem pertrahat, et jūdex līctōrī trādat, et līctor det in custōdiam.	ut clause marked off

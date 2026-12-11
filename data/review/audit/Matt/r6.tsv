@@ -1,0 +1,36 @@
+id	kinds	confidence	usfm	reason
+Matt.16.1	punct	edge	\p \v 1 Tum eum adgressī Pharisæī et Saddūcæī temptandī grātiā rogant, ut sibi signum dē cælō ostendat.	no comma between subject and verb (edge: or mark off the participle, Tum, eum adgressī, …)
+Matt.16.6	punct	high	\v 6 Et Jēsūs dīxit iīs: “Vidēte, ut Pharisæōrum Saddūcæōrumque fermentum caveātis.”	2.4 comma before ut completing Vidēte
+Matt.16.7	punct	high	\v 7 Illī vērō sēcum ipsī cōgitābant illud eō pertinēre, quod nōn sūmpsissent pānēs.	no comma before acc. + inf.
+Matt.16.9	punct	high	\v 9 An nōndum intellegitis, neque meministis quīnque pānēs illōrum quīnque mīlium, et quot canistra recēperītis?	indirect question (subj.) depends on meministis: no ? and capital before it, as in 16:10
+Matt.16.11	punct	high	\v 11 Quī fit, ut nōn intellegātis nōn mē vōbīs dē pāne dīxisse, cavendum esse fermentum Pharisæōrum ac Saddūcæōrum?”	comma before ut completing fit; none before acc. + inf.
+Matt.16.12	punct	high	\v 12 Tunc illī intellēxērunt nōn eum hoc dīxisse, cavendum esse pānis fermentum, sed Pharisæōrum Saddūcæōrumque doctrīnam.	no comma before acc. + inf.
+Matt.16.17	punct	high	\v 17 Et Jēsūs eī respondēns: “Beātus es,” inquit, “Simōn Jōnāide, quoniam nōn patefēcit istud tibi carō et sanguis, sed Pater meus, quī in cælīs est.	relative clause marked off
+Matt.16.20	punct	edge	\v 20 Tunc præcēpit suīs discipulīs, ut nēminī dīcerent sē esse [Jēsum] Chrīstum.	decision 52: SBLGNT lacks Ἰησοῦς (TR has it); bracket (edge: one word)
+Matt.16.21	punct	high	\p \v 21 Deinceps cœpit Jēsūs dēmōnstrāre suīs discipulīs sibi eundum esse Hierosolymam, et multa ā senātōribus et pontificibus scrībīsque patienda, sēque occīdendum, et tertiō diē revictūrum.	no comma before acc. + inf.
+Matt.16.22	punct	high	\v 22 Hīc Petrus eum prehēnsum cœpit objūrgāre, dīcēns: “Parce tibi, Domine; nōn accidet istud tibi.”	two main clauses: comma → ;
+Matt.16.28	punct	high	\v 28 Hoc vōbīs certō dīcō, esse quōsdam eōrum, quī hīc adsunt, quī nōn prius mortem gustābunt, quam videant Fīlium Hominis venientem in rēgnō suō.”	relative clause quī hīc adsunt marked off (comma after proleptic hoc kept)
+Matt.17.1	punct	high	\p \v 1 Post sex autem diēs adhibet Jēsūs Petrum et Jācōbum ejusque frātrem Jōhannem, et in arduum montem sēdūcit,	no comma before et/-que joining objects of one verb
+Matt.17.3	punct	high	\v 3 Et ecce cōnspectī sunt iīs Mōsēs et Ēlīās cum eō conloquentēs.	no comma before et joining subjects
+Matt.17.6	punct	edge	\v 6 Hōc audītō, magnopere territī discipulī cecidēre prōnī.	no comma between subject and verb (edge: participle phrase contains the subject)
+Matt.17.8	punct	high	\v 8 Tum illī, sublātīs oculīs, nēminem vīdērunt, nisi sōlum Jēsum.	ablative absolute marked off
+Matt.17.10	punct	high	\v 10 Tunc discipulī sīc eum interrogant: “Quid ergō dīcunt scrībæ Ēlīam oportēre venīre prius?”	no comma before acc. + inf.
+Matt.17.12	punct	high	\v 12 Sed scītōte Ēlīam jam vēnisse, quem illī nōn agnōvērunt, sed eī, quæ voluēre, fēcērunt. Sīc et Fīlius Hominis ab iīs passūrus est.”	relative clause quæ voluēre marked off
+Matt.17.13	punct	high	\v 13 Tunc intellēxērunt discipulī eum id sibi dē Jōhanne Baptistā dīxisse.	no comma before acc. + inf.
+Matt.17.15	punct	high	\v 15 sīc dīxit: “Domine, miserēre meī fīliī, quī lūnāticus est, et male habet. Nam sæpe in ignem, sæpe cadit in aquam.	vocative marked off
+Matt.17.17	punct	edge	\v 17 Et Jēsūs respondēns: “Ō incrēdula,” inquit, “prāvaque nātiō! Quousque vōbīscum erō? Quousque vōs feram? Addūcite hūc eum mihi.”	exclamation with ō: . → ! (edge: also a vocative)
+Matt.17.19	punct	edge	\p \v 19 Tum adgressī Jēsum discipulī seorsum quæsīvērunt, cūr ipsī nōn potuissent illud expellere.	no comma between subject and verb (edge, as 16.1)
+Matt.17.24	punct	high	\p \v 24 Cum vēnissent autem Capharnaum, hujusmodī verbīs adortī sunt Petrum, quī didrachma exigēbant: “Nōn pendit magister vester didrachma?”	colon before speech (introduced by hujusmodī verbīs): . → :
+Matt.17.25	punct	high	\v 25 “Etiam,” inquit ille. Deinde ubi domum ingressus est, prævēnit eum Jēsūs hīs verbīs: “Quid tibi vidētur, Simōn? Rēgēs orbis ā quibus tribūta aut cēnsum exigunt? Ā suīsne an ab aliēnīs?”	no comma before an
+Matt.18.1	punct	high	\p \v 1 Illā hōrā discipulī Jēsum convēnērunt, quærentēs, quis futūrus esset in rēgnō cælestī maximus.	indirect question marked off
+Matt.18.6	punct	high	\p \v 6 “Quisquis vērō vel minimum hōrum mihi fidem habentium offenderit, præstāret eī, suspēnsā dē ejus collō asināriā molā, in maris æquor dēmergī.	no comma before the dat. + inf.; ablative absolute marked off
+Matt.18.7	punct	high	\v 7 Sunt quidem calamitōsæ mundō offēnsiōnēs, tametsī offēnsiōnēs accidere necesse est, sed væ hominī, per quem accidit offēnsiō.	relative clause marked off
+Matt.18.9	punct	high	\v 9 Et sī tē tuus oculus offendit, ērue eum, et abjice. Satius est tibi ūnoculum in vītam ingredī, quam duōs oculōs habentem in ignis gehennam conjicī.	no comma inside the infinitive phrase (as 18:8)
+Matt.18.10	punct	high	\p \v 10 “Vidēte, nē vel minimum hōrum contemnātis. Scītōte enim eōrum angelōs in cælīs semper aspicere faciem Patris meī, quī in cælīs est.	comma before nē completing Vidēte
+Matt.18.12	punct	high	\v 12 Quid vōbīs vidētur? Sī cui hominī centum sint ovēs, et eārum ūna dēerrāverit, nōnne, relictīs nōnāgintā novem in montibus, it quæsītum errantem?	ablative absolute marked off
+Matt.18.13	punct	high	\v 13 Et sī eam invenīre contigerit, hoc vōbīs prō certō dīcō, eum illā magis gaudēre quam nōnāgintā novem nōn pālātīs.	no comma before comparative quam
+Matt.18.25	punct	high	\v 25 quī cum solvendō nōn esset, jussit eum dominus ejus uxōremque et līberōs et omnēs ejus facultātēs vēndī, atque ita solvī.	no commas in a list of objects joined by -que/et
+Matt.18.27	punct	edge	\v 27 Ita illīus servī miseritus dominus eum dīmīsit, eīque dēbitum condōnāvit.	no comma between subject and verb (edge, as 16.1)
+Matt.18.31	punct	edge	\v 31 Quam rem videntēs ejus cōnservī ægerrimē tulērunt, dominōque suō rem omnem dēclārātum iērunt.	no comma between subject and verb (edge, as 16.1)
+Matt.18.32	punct	high	\v 32 Tunc eum dominus ejus arcessītum sīc adloquitur: ‘Serve nēquam, ego tibi tōtum nōmen illud, rogātus ā tē, condōnāvī.	participle phrase marked off both sides
+Matt.18.34	punct	edge	\v 34 Ita īrātus ejus dominus trādidit eum tortōribus, dōnec solvisset quidquid sibi dēbēbātur.	dōnec clause marked off (high); subject–verb comma dropped (edge, as 16.1)

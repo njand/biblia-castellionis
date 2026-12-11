@@ -1,0 +1,39 @@
+id	kinds	confidence	usfm	reason
+Matt.19.1	punct	high	\p \v 1 Postquam hanc ōrātiōnem fīnīvit Jēsūs, ex Galilæā profectus, vēnit in Jūdææ fīnēs trāns Jordānem,	2.4 participle phrase marked off
+Matt.19.3	punct	edge	\v 3 Pharisæī vērō eum, temptandī grātiā, convēnērunt, quærentēs, an licēret virō uxōrem suam quālibet dē causā repudiāre.	comma before the indirect question (an = whether, not an alternative)
+Matt.19.5	punct	edge	\v 5 atque ita prōnūntiātum esse: \qt ‘Proptereā relinquet vir patrem atque mātrem, et adhærēbit uxōrī suæ, fīetque ex duōbus ūna carō’\qt*?	the direct question begun 19:4 (Nōn lēgistis …) ends with ?, Greek ;
+Matt.19.18	quote	edge	\v 18 “Quænam?” inquit ille. Et Jēsūs: “Illa,” inquit, “\qt ‘Nē occīditō. Nē adulterātō. Nē fūrātor. Falsum testimōnium nē dīcitō.\qt*	quoted commandments in ‘…’ as at 19:5; Illa leads into them: inquit, not inquit.
+Matt.19.19	quote	edge	\v 19 \qt Honōrā patrem atque mātrem, et alterum ut tē ipsum dīligitō.’\qt*”	closes the ‘…’ opened at 19:18
+Matt.19.22	punct	high	\v 22 Hīs verbīs audītīs, adulēscēns abiit, dolēns, quippe quī multās facultātēs habēret.	2.4 comma off the ablative absolute
+Matt.19.24	punct	high	\v 24 Iterumque hoc vōbīs dīcō, facilius esse rudentem\f + \fr 19:24 \ft Græcē κάμηλος, ‘camēlus’; Castelliō fūnem nauticum intellegit.\f* per forāmen acūs trājicī quam dīvitem in Deī rēgnum intrāre.”	no comma before comparative quam
+Matt.19.29	punct	high	\v 29 Et quisquis domōs aut frātrēs aut sorōrēs aut patrem aut mātrem aut uxōrem aut līberōs aut agrōs meī nōminis causā relīquerit, is centuplum adipīscētur, et vītam obtinēbit sempiternam.	no comma before aut joining objects of one verb
+Matt.20.1	punct	edge	\p \v 1 “Perinde enim accidit in cælestī rēgnō ac in homine patrefamiliās, quī exiit prīmō māne ad condūcendōs operāriōs in vīneam suam,	no comma before comparative ac after perinde (as before comparative quam)
+Matt.20.8	punct	high	\v 8 Sub vesperam autem jubet vīneæ dominus prōcūrātōrī suō, ut vocet operāriōs, iīsque, ab ultimīs exōrsus ad prīmōs, mercēdem solvat.	2.4 participle phrase marked off both sides
+Matt.20.9	punct	high	\v 9 Ita cum vēnissent, quī circā ūndecimam hōram vēnerant, accēpērunt singulōs dēnāriōs.	relative clause marked off both sides
+Matt.20.13	punct	high	\v 13 At ille respondēns dīxit eōrum ūnī: ‘Amīce, nōn faciō tibi injūriam. Nōnne mēcum dēnāriō convēnistī?	comma after the vocative
+Matt.20.19	punct	high	\v 19 trādent externīs illūdendum et verberandum et crucī fīgendum, isque diē tertiō resurget.”	no comma in an et … et list
+Matt.20.20	punct	high	\p \v 20 Tunc eum adgressa māter fīliōrum Zebedæī cum suīs fīliīs, honōre præbitō, petēbat aliquid ab eō.	2.4 ablative absolute marked off both sides
+Matt.20.22	punct	high	\v 22 At Jēsūs respondēns: “Nescītis, quid petātis. Potestis idem bibere pōculum, quod ego bibitūrus sum[, et eōdem baptismate, quō ego baptīzandus sum, baptīzārī]?” “Possumus,” inquiunt illī.	comma before the indirect question
+Matt.20.25	punct	high	\v 25 At Jēsūs, advocātīs iīs, dīxit: “Scītis gentium prīncipēs in eās dominārī, et magnōs virōs in eās potestātem obtinēre.	ablative absolute marked off; no comma before the accusative and infinitive
+Matt.20.27	punct	edge	\v 27 et quī volet in vōbīs esse prīmus, estō servus vester,	dash → comma before sīcut (20:28)
+Matt.20.28	punct	high	\v 28 sīcut Fīlius Hominis nōn venit, ut sibi ministrētur, sed ut ministret ipse, animamque suam in multōrum līberātiōnem impendat.”	ut clause marked off
+Matt.20.34	punct	high	\v 34 Jēsūs vērō, misericordiā mōtus, eōrum tetigit oculōs, statimque illī oculīs vīdērunt, et eum secūtī sunt.	2.4 participle phrase marked off both sides
+Matt.21.2	punct	high	\v 2 dīcēns iīs: “Īte in vīcum, quī contrā vōs est, et prōtinus inveniētis asinam ligātam et pullum cum eā. Solvitōte, et mihi addūcitōte.	relative clause marked off; no comma before et joining two objects
+Matt.21.3	punct	high	\v 3 Quod sī quis vōbīs aliquid dīxerit, dīcētis Dominum iīs egēre, et statim dīmittet eōs.”	reported speech (accusative and infinitive): no colon
+Matt.21.4	punct	high	\v 4 Hoc autem tōtum factum est, ut id accideret, quod ā vāte dictum fuerat hīs verbīs:	relative clause marked off
+Matt.21.6	punct	high	\m \v 6 Igitur profectī discipulī fēcērunt, sīcut mandāverat iīs Jēsūs,	no comma between subject and verb (bare participle); sīcut clause marked off
+Matt.21.9	punct	high	\v 9 Vulgus autem partim præcēdēns, partim subsequēns, sīc acclāmāre: “Hōsanna Dāvīdidæ, \qt bene sit eī, quī venit in nōmine Dominī,\qt* Hōsanna in suprēmīs.”	relative clause marked off
+Matt.21.12	punct	edge	\p \v 12 Et Jēsūs, in [Deī] templum ingressus, ējēcit omnēs in templō vēndentēs et ementēs, et nummulāriōrum mēnsās sellāsque vēndentium columbās ēvertit.	2.4 participle phrase marked off (high); edge: Deī is the TR's τοῦ Θεοῦ, which SBLGNT omits, bracketed under decision 52?
+Matt.21.15	punct	high	\v 15 Pontificēs et scrībæ, videntēs, quam mīra fēcisset, et puerōs in fānō “Hōsanna Dāvīdidæ” acclāmantēs, indignātī dīxērunt eī:	participle phrase marked off from the subject; indirect question marked off
+Matt.21.16	punct	high	\v 16 “Audīs, quid hī dīcant?” “Etiam,” inquit iīs Jēsūs. “Numquamne lēgistis? \q1 \qt “‘Per os īnfantium ac lactentium\qt* \q2 \qt laudem condis.’”\qt*	comma before the indirect question
+Matt.21.18	punct	high	\p \v 18 Māne autem, urbem repetēns, ēsurīvit,	2.4 participle phrase marked off
+Matt.21.21	punct	high	\v 21 Quibus respondit Jēsūs: “Hoc vōbīs cōnfirmō, sī fīdūciam habēbitis, neque dubitābitis, nōn sōlum hoc dē fīcū faciētis, vērum etiam sī huic montī jusseritis, ut āmoveātur, et in mare prōjiciātur, fīet,	ut clause marked off
+Matt.21.23	punct	high	\p \v 23 Cum vēnisset autem in fānum, pontificēs et populī senātōrēs eum docentem convēnērunt hīs verbīs: “Quā potestāte ista facis? Et quis tibi potestātem istam dedit?”	? after each direct question (Greek ; twice)
+Matt.21.24	punct	high	\v 24 Quibus respondēns Jēsūs: “Rogābō vōs ego vicissim quiddam, quod sī mihi dīxeritis, ego quoque vōbīs dīcam, quā potestāte hæc faciam.	comma before the indirect question
+Matt.21.25	punct	high	\v 25 Baptisma Jōhannis unde erat? Ā cælōne an ab hominibus?” At illī sīc apud sēsē ratiōcinārī: “Sī dīxerimus ‘ā cælō,’ dīcet nōbīs: ‘Cūr ergō eī nōn crēdidistis?’	no comma before an
+Matt.21.29	punct	high	\v 29 Cui ille respondēns: ‘Nōlō,’ inquit, post tamen, mūtātā sententiā, iit.	ablative absolute marked off
+Matt.21.30	punct	high	\v 30 Alterum item iīsdem verbīs adgressus est. Atque ille: ‘Faciam, domine,’ inquit respondēns, neque tamen iit.	comma before the vocative
+Matt.21.32	punct	edge	\v 32 Vēnit enim ad vōs Jōhannēs jūstitiæ viā, cui vōs tamen nōn crēdidistis, cum pūblicānī et meretrīcēs crēdiderint; quod vōs cum vidērētis, nōn mūtāstis tandem sententiam, ut eī crēderētis.	quod … nōn mūtāstis is a new main clause (connecting relative): comma → ;
+Matt.21.38	form	high	\v 38 Agricolæ vērō, vīsō fīliō, sīc inter sēsē dīcere: ‘Hic est hērēs. Agite, interficiāmus eum, et ejus hērēditātem occupēmus.’	S: Hīc (here) → Hic (this one), Greek Οὗτός, 1573 Hic; as 21:11
+Matt.21.43	punct	high	\m \v 43 Quamobrem scītōte auferendum ā vōbīs Deī rēgnum, et gentī dandum frūctūs ēditūræ.	no comma before the accusative and infinitive
+Matt.21.45	para	edge	\p \v 45 Igitur pontificēs et Pharisæī, audītīs ejus exemplīs, intellēxērunt eum dē ipsīs dīcere,	the narrative turns after the parable's close at 21:44; NRSVue breaks

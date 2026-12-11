@@ -1,0 +1,202 @@
+# Tob: candidates for light notes
+
+Built by `python -m pipeline notes Tob` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `tob-notes.md`.
+
+Latin: 330 verses (settled and draft); already noted: 0. BSB notes naming a version: 0 verses (against MT 0, with MT 0, other 0); WEB notes besides: 0. Numerals differing from the Hebrew: 0. Latin far shorter than the Hebrew: 0. Castellio's G. … H. marks: 41. **The OSHB's Hebrew is not at hand or its numbering is unchecked: no numbers or lengths.**
+
+## Castellio's marks (41 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **1:9** 1750: bam, G. qui in Mediae prouincia / 
+   - Latin: Itaque, ad omnes captivos ititans, eos salutariter monebam. Deposui autem apud Gabelem fratrem meum, quem inter multos consanguineos meos egentem videbam, qui in Mediae provincia ragensi erat, argenti talenta decem, quibus me rex donaverat.
+   - 1738: Itaque, ad omnes captiuos ititans, eos salutariter monebam. H. Deposui autem apud Gabelem fratrem meum, L. quem inter multos consanguineos meos egentem videbam, G. qui in Mediæ prouincia ragensi erat, H. argenti talenta decem, L. quibus me rex donauerat. H.
+   - Vulgate: Pergebat ergo ad omnes qui erant in captivitate, et monita salutis dabat eis. Cum autem venisset in Rages civitatem Medorum, et ex his quibus honoratus fuerat a rege, habuisset decem talenta argenti: et cum in multa turba generis sui Gabelum egentem videret, qui erat ex tribu ejus, sub chirographo dedit illi memoratum pondus argenti.
+   - LXX: Καὶ ἐπορευόμην εἰς τὴν Μηδίαν, καὶ παρεθέμην Γαβαήλῳ τῷ ἀδελφῷ Γαβρία ἐν Ῥάγοις τῆς Μηδίας, ἀργυρίου τάλαντα δέκα.
+- **2:2** 1750: fanguineorum pauperes G. religio- / fos, H. ad epulendum, dixique
+   - Latin: dixique me et omnes convivas ante ejus reditum non esse cibum capturos.
+   - 1738: dixique me et omnes conuiuas ante eius reditum non esse cibum capturos.
+- **2:11** 1750: auicularum ftercus. G. calidum H. / quas mihi in paricteimminere ne-
+   - Latin: Deinde ubi discessi cubitum, apud parietem, avicularum stercus calidum, quas mihi in pariete imminere nesciebam, mihi in oculos, (nam aperto vultu eram,) decidit, ex quo innata oculis meis argema, medicos mane medicinae gratia adivi;
+   - 1738: Deinde vbi discessi cubitum, apud parietem, auicularum stercus G. calidum, H. quas mihi in pariete imminere nesciebam, mihi in oculos, (nam aperto vultu eram,) decidit, ex quo innata oculis meis argema, medicos mane medicinæ gratia adiui;
+   - Vulgate: Contigit autem ut quadam die fatigatus a sepultura, veniens in domum suam, jactasset se juxta parietem, et obdormisset, et ex nido hirundinum dormienti illi calida stercora inciderent super oculos ejus, fieretque cæcus.
+   - LXX: Καὶ οὐκ ᾔδειν ὅτι στρουθία ἐν τῷ τοίχῳ ἐστί· καὶ τῶν ὀφθαλμῶν μου ἀνεῳγότων, ἀφώδευσαν τὰ στρουθία θερμὸν εἰς τοὺς ὀφθαλμούς μου, καὶ ἐγενήθη λευκώματα ἐν τοῖς ὀφθαλμοῖς μου, καὶ ἐπορεύθην πρὸς ἰατροὺς, καὶ οὐκ ὠφέλησάν με· Ἀχιάχαρος δὲ ἔτρεφέ με ἕως οὗ ἐπορεύθην εἰς τὴν Ἐλυμαΐδα.
+- **4:8** 1750: | M eius praecepta faciendo pecces: G. / | ac per omnem vitam tuam virtu-
+   - Latin: Ac per omnem vitam tuam tui creatoris ita memor esto, ne in eum, contra ejus praecepta faciendo, pecces: ac per omnem vitam tuam virtutem colito, neve injustitiae viis gradere.
+   - 1738: Ac per omnem vitam tuam tui creatoris ita memor esto, ne in eum, contra eius præcepta faciendo, pecces: G. ac per omnem vitam tuam virtutem colito, neue iniustitiæ viis gradere.
+   - Vulgate: Omnibus autem diebus vitæ tuæ in mente habeto Deum: et cave ne aliquando peccato consentias, et prætermittas præcepta Domini Dei nostri.
+   - LXX: Πάσας τὰς ἡμέρας, παιδίον, Κυρίου τοῦ Θεοῦ ἡμῶν μνημόνευε, καὶ μὴ θελήσῃς ἁμαρτάνειν καὶ παραβῆναι τὰς ἐντολὰς αὐτοῦ· δικαιοσύνην ποίει πάσας τὰς ἡμέρας τῆς ζωῆς σου, καὶ μὴ πορευθῇς ταῖς ὁδοῖς τῆς ἀδικίας.
+- **4:11** 1738: tia a  morte  vindicat,  G.  necfinit / immergi  tenebris.      Nam  boni  H-  sa
+   - Latin: Nihil enim male parta proderunt: at beneficentia a morte vindicat, nec sinit immergi tenebris.
+   - 1738: Nihil enim male parta proderunt: at beneficentia a morte vindicat, G. nec sinit immergi tenebris.
+   - Vulgate: quoniam eleemosyna ab omni peccato et a morte liberat, et non patietur animam ire in tenebras.
+   - LXX: Διότι ἐλεημοσύνη ἐκ θανάτου ῥύεται, καὶ οὐκ ἐᾴ εἰσελθεῖν εἰς τὸ σκότος.
+- **4:14** 1750: 'eoque liberis fortunati fuerunt: G. / 
+   - Latin: Memoria repete, fili, Abrahamum, Isaacum et Jacobum, qui uxores de sua sibi gente adsciverunt, extraneorum adfinitate repudiata, eoque liberis fortunati fuerunt: eorumque posteri terram obtinuerunt.
+   - 1738: Memoria repete, fili, Abrahamum, Isaacum et Iacobum, qui vxores de sua sibi gente adsciuerunt, extraneorum adfinitate repudiata, eoque liberis fortunati fuerunt: G. eorumque posteri terram obtinuerunt.
+- **4:16** 1738: dominari  finito:  G.  nam  pernicio- / fisfima  eft  et  turbulentisfima  fuper- | 1750: dominari finito. G. nam pernicio- / filima eft et turbulentifima fuper-
+   - Latin: Superbiam numquam in tuo animo aut verbis dominari sinito: nam perniciosissima est et turbulentissima superbia, et feritas detrimentosa, magnaeque egestatis auctor: est enim famis mater immanitas.
+   - 1738: L. Superbiam numquam in tuo animo aut verbis dominari sinito: G. nam perniciosissima est et turbulentissima superbia, et feritas detrimentosa, magnæque egestatis auctor: est enim famis mater immanitas. H.
+   - Vulgate: Superbiam numquam in tuo sensu aut in tuo verbo dominari permittas: in ipsa enim initium sumpsit omnis perditio.
+- **4:19** 1738: tuo  perfundito,  *  G.  neue  improbis /  | 1750: tuo perfundito. G. neue improbis / dato. H. Audietaufculta cuilibet,
+   - Latin: De tuo victu largire famentibus, de tuo vestitu indue nudos: et quod tibi superabit, id omne in liberalitatem conferto, neque id gravate, atque ita justorum sepulcra pane vinoque tuo perfundito, neve improbis dato.
+   - 1738: De tuo victu largire famentibus, de tuo vestitu indue nudos: et quod tibi superabit, id omne in liberalitatem conferto, neque id grauate, atque ita iustorum sepulcra pane vinoque tuo perfundito, G. neue improbis dato. H.
+   - Vulgate: Panem tuum cum esurientibus et egenis comede, et de vestimentis tuis nudos tege. Panem tuum et vinum tuum super sepulturam justi constitue, et noli ex eo manducare et bibere cum peccatoribus.
+   - LXX: Ἐκ τοῦ ἄρτου σου δίδου πεινῶντι, καὶ ἐκ τῶν ἱματίων σου τοῖς γυμνοῖς· πᾶν ὃ ἐὰν περισσεύσῃ σοι, ποίει ἐλεημοσύνην, καὶ μὴ φθονεσάτω σου ὁ ὀφθαλμὸς ἐν τῷ ποιεῖν σε ἐλεημοσύνην. Εκχεον τοὺς ἄρτους σου ἐπὶ τὸν τάφον τῶν δικαίων, καὶ μὴ δῷς τοῖς ἁμαρτωλοῖς.
+- **4:24** 1738: eft,  quando  fim  moriturus:  G. / neue  hoc  te  terreat ,  quod  paupe- | 1750: eft, quando fim moriturus: G. / neue hoc te terreat, quod. paupe-
+   - Latin: Quaere, qua ratione possis ad eum pervenire, et ab eo argentum illud auferre, reddito chirographo, quod ego habeo: nam incertum est, quando sim moriturus: neve hoc te terreat, quod pauperes sumus.
+   - 1738: L. Quære, qua ratione possis ad eum peruenire, et ab eo argentum illud auferre, reddito chirographo, quod ego habeo: H. nam incertum est, quando sim moriturus: G. neue hoc te terreat, quod pauperes sumus. H.
+   - Vulgate: et ideo perquire quomodo ad eum pervenias, et recipias ab eo supra memoratum pondus argenti, et restituas ei chirographum suum.
+- **4:25** 1738: feruaueris ,  G.  illiusque  voluntati / obfecutus  fueris :  H-  magnasabeo | 1750: feruaueris, G. illiusque voluntati / obfecutus fueris; H. magnas ab eo
+   - Latin: Tu fili, si Jovam metuens, ab omni te scelere conservaveris, illiusque voluntati obsecutus fueris: magnas ab eo opes consequeris.
+   - 1738: Tu fili, si Iouam metuens, ab omni te scelere conseruaueris, G. illiusque voluntati obsecutus fueris: H. magnas ab eo opes consequeris.
+   - Vulgate: Noli timere, fili mi: pauperem quidem vitam gerimus, sed multa bona habebimus si timuerimus Deum, et recesserimus ab omni peccato, et fecerimus bene.
+   - LXX: Καὶ μὴ φοβοῦ, παιδίον, ὅτι ἐπτωχεύσαμεν· ὑπάρχει σοι πολλὰ, ἐὰν φοβηθῇς τὸν Θεὸν, καὶ ἀποστῇς ἀπὸ πάσης ἁμαρτίας, καὶ ποιήσῃς τὸ ἀρεστὸν ἐνώπιον αὐτοῦ.
+- **5:7** 1738: diam proficifci  ?    G.  aut  loca  ilia /  | 1750: diam proficifci? G. aut loca illa / tenes? Posfum, H. inquit ange-
+   - Latin: Et angelus: unde es, inquit, adolescens? Cui Tobias: domine, possisne mecum in Mediam proficisci? aut loca illa tenes?
+   - 1738: Et angelus: vnde es, inquit, adolescens? Cui Tobias: domine, possisne mecum in Mediam proficisci? G. aut loca illa tenes?
+   - Vulgate: Et ignorans quod angelus Dei esset, salutavit eum, et dixit: Unde te habemus, bone juvenis? At ille respondit: Ex filiis Israël. Et Tobias dixit ei: Nosti viam quæ ducit in regionem Medorum?
+   - LXX: καὶ εἶπεν αὐτῷ, εἰ δύναμαι πορευθῆναι μετὰ σοῦ ἐν Ῥάγοις τῆς Μηδίας, καὶ εἰ ἔμπειρος εἶ τῶν τόπων.
+- **5:30** 1750: Illis digreffis, G. comitante. cane 59 / adolefcentis, H. coepit illius plora-
+   - Latin: Illis digressis, comitante cane adolescentis, coepit illius plorare mater.
+   - 1738: Illis digressis, G. comitante cane adolescentis, H. cœpit illius plorare mater.
+   - Vulgate: Cumque profecti essent, cœpit mater ejus flere, et dicere: Baculum senectutis nostræ tulisti, et transmisisti a nobis.
+   - LXX: Ἔκλαυσε δὲ Ἄννα ἡ μήτηρ αὐτοῦ, καὶ εἶπε πρὸς Τωβὶτ, τί ἐξαπέστειλας τὸ παιδίον ἡμῶν; ἢ οὐχὶ ἡ ῥάβδος τῆς χειρὸς ἡμῶν ἐστιν ἐν τῷ εἰσπορεύεσθαι αὐτὸν καὶ ἐκπορεύεσθαι ἐνώπιον ἡμῶν;
+- **5:32** 1750: eflet. Deus nofter? G. Nam 22 / quantum nobis vitac a Domino
+   - Latin: Nam quantum nobis vitae a Domino concessum est, id nobis satis est, et filii nostri adspectum in divitiis deputassemus.
+   - 1738: G. Nam quantum nobis vitæ a Domino concessum est, id nobis satis est, et filii nostri adspectum in diuitiis deputassemus. H.
+   - Vulgate: sufficiebat enim nobis paupertas nostra, ut divitias computaremus hoc, quod videbamus filium nostrum.
+   - LXX: Ὡς γὰρ δέδοται ἡμῖν ζῇν παρὰ τοῦ Κυρίου, τοῦτο ἱκανὸν ἡμῖν ὑπάρχει.
+- **6:4** 1738: Qiuunque ille  cepufet ,  G.  ct  in  ter. / ram  extraxisfet ,  L.  ante  pedes  pal- | 1750: Quumque ille cepiffet, G. ct in ter- / 
+   - Latin: Et angelus: cape, inquit, piscem branchiis, et ad te extrahe, et noli eum dimittere. Quumque ille cepisset, et in terram extraxisset, ante pedes palpitantem,
+   - 1738: Et angelus: cape, inquit, piscem L. branchiis, et ad te extrahe, H. et noli eum dimittere. Quumque ille cepisset, G. et in terram extraxisset, L. ante pedes palpitantem, H.
+   - Vulgate: Et dixit ei angelus: Apprehende branchiam ejus, et trahe eum ad te. Quod cum fecisset, attraxit eum in siccum, et palpitare cœpit ante pedes ejus.
+   - LXX: Ὁ δὲ ἄγγελος εἶπεν αὐτῷ, ἐπιλαβοῦ τοῦ ἰχθύος· καὶ ἐκράτησε τὸν ἰχθῦν τὸ παιδάριον, καὶ ἀνέβαλεν αὐτὸν ἐπὶ τὴν γῆν.
+- **6:10** 1738: Raguelem,      is  fenexeft,  G.tuusH / cogna'us,  //. quifiliam  habet  vni-
+   - Latin: Deinde ubi Ecbatana ventum est: dicit Tobiae angelus, frater, divertemus ad Raguelem,
+   - 1738: Deinde vbi Ecbatana ventum est: dicit Tobiæ angelus, frater, diuertemus ad Raguelem,
+   - Vulgate: Et dixit ei Tobias: Ubi vis ut maneamus?
+   - LXX: Ὡς δὲ προσήγγισαν τῇ Ῥάγῃ, εἶπεν ὁ ἄγγελος τῷ παιδαρίῳ, ἀδελφὲ, σήμερον αὐλισθησόμεθα παρὰ Ῥαγουὴλ, καὶ αὐτὸς συγγενής σου ἐστὶ, καὶ ἔστιν αὐτῷ θυγατηρ ὀνόματι Σάῤῥα· λαλήσω περὶ αὐτῆς, τοῦ δοθῆναί σοι αὐτὴν εἰς γυναῖκα,
+- **6:11** 1750: 1 Raguelem , is fenex eft, G. tuus / cognatus, H. qui filiam habet vni-
+   - Latin: is senex est, tuus cognatus, qui filiam habet unicam forma praestantem, nomine Saram.
+   - 1738: is senex est, G. tuus cognatus, H. qui filiam habet vnicam forma præstantem, nomine Saram.
+   - Vulgate: Respondensque angelus, ait: Est hic Raguel nomine, vir propinquus de tribu tua, et hic habet filiam nomine Saram, sed neque masculum neque feminam ullam habet aliam præter eam.
+- **6:12** 1738: tibi  det  in  matrimonium  :  G.  nam / tibi  debetur  eius  omnis  hereditas, | 1750: tibi det in matrimontum: G. nam / tibi debetur eius omnis hereditas,
+   - Latin: Ego cum eo agam, ut eam tibi det in matrimonium: nam tibi debetur ejus omnis hereditas, qui solus sis ejus consanguinitatis. Est bonae indolis, et patri dilectissima.
+   - 1738: Ego cum eo agam, vt eam tibi det in matrimonium: G. nam tibi debetur eius omnis hereditas, qui solus sis eius consanguinitatis. H. Est bonæ indolis, et patri dilectissima.
+   - Vulgate: Tibi debetur omnis substantia ejus, et oportet eam te accipere conjugem.
+   - LXX: καὶ ὅτι σοι ἐπιβάλλει ἡ κληρονομία αὐτῆς, καὶ σὺ μόνος εἶ ἐκ τοῦ γένους αὐτῆς·
+- **6:13** 1738: G.  nifi  velit  capitale  crimen  com- / mittere.    Nam  hereditas  ad  te  prx- | 1750: G. nifi velit capitale crimen com- / mittere. Nam hereditas ad te prae-
+   - Latin: Quamobrem ausculta mihi, et de ea agito: ubi ex Rage redierimus, agemus nuptias. Scio illum non esse tuis postulatis contradicturum, neque eam contra legem Mosis alienigenae traditurum, nisi velit capitale crimen committere. Nam hereditas ad te praeter omnes spectat. Nos eam ducemus ad patrem tuum.
+   - 1738: Quamobrem ausculta mihi, et de ea agito: vbi ex Rage redierimus, agemus nuptias. Scio illum non esse tuis postulatis contradicturum, neque eam contra legem Mosis alienigenæ traditurum, G. nisi velit capitale crimen committere. Nam hereditas ad te præter omnes spectat. H. Nos eam ducemus ad patrem tuum.
+   - Vulgate: Pete ergo eam a patre ejus, et dabit tibi eam in uxorem.
+   - LXX: Καὶ τὸ κοράσιον καλὸν καὶ φρόνιμόν ἐστι· καὶ νῦν ἄκουσόν μου, καὶ λαλήσω τῷ πατρὶ αὐτῆς, καὶ ὅταν ὑποστρέψομεν ἐκ Ῥαγῶν, ποιήσομεν τὸν γάμον· διότι ἐπίσταμαι Ῥαγουὴλ ὅτι οὐ μὴ δῷ αὐτὴν ἀνδρὶ ἑτέρῳ κατὰ τὸν νόμον Μωυσῇ, ἢ ὀφειλήσει θάνατον, ὅτι τὴν κληρονομίαν σοι καθήκει λαβεῖν, ἢ πάντα ἄνθρωπον.
+- **6:14** 1738: dxmonum  rcge  interfecli ,  G.  qui / earn  amans,  non  Ixdat,  nifi  eos  qui | 1750: daemonum rege interfecti , G. qui / tam amens, non laedat nifi eos qui
+   - Latin: At Tobias: audio, frater, inquit, eam jam septem nupsisse viris, qui prius mortui sint, quam venirent in ejus complexum, ab Asmodaeo, ut audio, daemonum rege interfecti, qui eam amans, non laedat, nisi eos qui cum ea congrediuntur.
+   - 1738: At Tobias: audio, frater, inquit, eam iam septem nupsisse viris, qui prius mortui sint, quam venirent in eius complexum, ab Asmodæo, vt audio, dæmonum rege interfecti, G. qui eam amans, non lædat, nisi eos qui cum ea congrediuntur. H.
+   - Vulgate: Tunc respondit Tobias, et dixit: Audio quia tradita est septem viris, et mortui sunt: sed et hoc audivi, quia dæmonium occidit illos.
+   - LXX: Τότε εἶπε τὸ παιδάριον τῷ ἀγγέλῳ, Ἀζαρία ἀδελφὲ, ἀκήκοα ἐγὼ τὸ κοράσιον δεδόσθαι ἑπτὰ ἀνδράσι, καὶ πάντας ἐν τῷ νυμφῶνι ἀπολωλότας·
+- **7:7** 1738: bono  et  probo  natus  es.    G.  Sed / poftquam  audiuit,  Tobaeum  oculos | 1750: bono et probo natus es. G. Sed / poltquam audiuit, P'obaeum oculos
+   - Latin: nam ex viro bono et probo natus es. Sed postquam audivit, Tobaeum oculos amisisse, flevit prae dolore.
+   - 1738: nam ex viro bono et probo natus es. G. Sed postquam audiuit, Tobæum oculos amisisse, fleuit præ dolore. H.
+   - Vulgate: dixit: Benedictio sit tibi, fili mi, quia boni et optimi viri filius es.
+   - LXX: καὶ εὐλόγησεν αὐτὸν, καὶ εἶπεν αὐτῷ, ὁ τοῦ καλοῦ καὶ ἀγαθοῦ ἀνθρώπου υἱός· καὶ ἀκούσας ὅτι Τωβὶτ ἀπώλεσε τοὺς ὀφθαλμοὺς ἑαυτοῦ, ἐλυπήθη καὶ ἔκλαυσε.
+- **7:20** 1750: guèl Ednae vxori màndat, vt G. al- / terum H. cubiculum paret, in quo
+   - Latin: Deinde Raguel Ednae uxori mandat, ut alterum cubiculum paret, in quo illos collocet.
+   - 1738: Deinde Raguel Ednæ vxori mandat, vt G. alterum H. cubiculum paret, in quo illos collocet.
+   - Vulgate: Vocavitque Raguel ad se Annam uxorem suam, et præcepit ei ut præpararet alterum cubiculum.
+   - LXX: Καὶ ἐκάλεσε Ῥαγουὴλ Ἔδναν τὴν γυναῖκα αὐτοῦ, καὶ εἶπεν αὐτῇ, ἀδελφὴ ἑτοίμασον τὸ ἕτερον ταμεῖον, καὶ εἰσάγαγε αὐτήν.
+- **8:8** 1738: att ribuilh ,  G.  ex  quibus  hominum / genus  ortum  eft:  tu  dixifti,  non
+   - Latin: qui Adamum creasti, eique Evam uxorem, quae adjutrix esset idonea, attribuisti, ex quibus hominum genus ortum est: tu dixisti, non convenit hominem esse solum, faciamus ei adjutorem ei consimilem.
+   - 1738: qui Adamum creasti, eique Euam vxorem, quæ adiutrix esset idonea, attribuisti, G. ex quibus hominum genus ortum est: tu dixisti, non conuenit hominem esse solum, faciamus ei adiutorem ei consimilem.
+   - Vulgate: Tu fecisti Adam de limo terræ, dedistique ei adjutorium Hevam.
+   - LXX: Σὺ ἐποίησας Ἀδάμ, καὶ ἔδωκας αὐτῷ βοηθὸν Εὖαν στήριγμα τὴν γυναῖκα αὐτοῦ· ἐκ τούτων ἐγενήθη τὸ ἀνθρώπων σπέρμα· σὺ εἶπας, οὐ καλὸν εἶναι τὸν ἄνθρωπον μόνον, ποιήσωμεν αὐτῷ βοηθὸν ὅμοιον αὐτῷ.
+- **8:10** 1738: fertus ,  nos  faluoscopulato,  G.  vt / confenefcamus ,  H.  et  filiis  fortu- | 1750: fertus, nos faluos copulato,. G. vt / confenefcamus, H. et filiis fortu-
+   - Latin: Quamobrem, Jova, sine, te exorari, nostrique misertus, nos salvos copulato, ut consenescamus, et filiis fortunato, qui tuae legi incumbant. Et Sara respondit, amen.
+   - 1738: Quamobrem, Ioua, sine, te exorari, nostrique misertus, nos saluos copulato, G. vt consenescamus, H. et filiis fortunato, qui tuæ legi incumbant. Et Sara respondit, amen.
+   - Vulgate: Dixit quoque Sara: Miserere nobis Domine, miserere nobis, et consenescamus ambo pariter sani.
+   - LXX: Καὶ εἶπε μετʼ αὐτοῦ, ἀμήν.
+- **8:17** 1738: ficio.    G.  Celebrandus  es  Deus  o- / mnibus  puris  fanclisque  laudibus: | 1750: ficio, G. Celebrandus es Deus / omnibus puris fanctisque laudibus:
+   - Latin: Et Raguel: gratias, inquit, agimus tibi, Jova, Deus majorum nostrorum, qui hoc tanto nos adfeceris beneficio. Celebrandus es Deus omnibus puris sanctisque laudibus: te sancti tui, et omnia a te creata, te omnes angeli electique tui in omnem collaudent aeternitatem.
+   - 1738: Et Raguel: gratias, inquit, agimus tibi, Ioua, Deus maiorum nostrorum, qui hoc tanto nos adfeceris beneficio. G. Celebrandus es Deus omnibus puris sanctisque laudibus: te sancti tui, et omnia a te creata, te omnes angeli electique tui in omnem collaudent æternitatem.
+   - Vulgate: et dixerunt: Benedicimus te, Domine Deus Israël, quia non contigit quemadmodum putabamus.
+   - LXX: Καὶ εὐλόγησε Ῥαγουὴλ τὸν Θεὸν, λέγων, εὐλογητὸς εἶ σὺ ὁ Θεὸς ἐν πάσῃ εὐλογίᾳ καθαρᾷ καὶ ἁγίᾳ· καὶ εὐλογείτωσάν σε οἱ ἅγιοί σου, καὶ πᾶσαι αἱ κτίσεις σου, καὶ πάντες οἱ ἄγγελοί σου, καὶ οἱ ἐκλεκτοί σου· εὐλογείτωσάν σε εἰς τοὺς αἰῶνας.
+- **8:20** 1738: *°  G.  Vrere,  Ioua,  ea  in  eos  benignita- / te,  vt  fani  vitam  cum  Ixtitia  miferi- | 1750: G. Vtere, loua, ea in cos benignita- 20 / te, vt fani vitam cum laetitia mife-
+   - Latin: Utere, Jova, ea in eos benignitate, ut sani vitam cum laetitia misericordiaque transigant, ut te plenius celebrent, et tibi ad laudem tuam salutare sibi sacrificium faciant, ut cognoscant universae gentes, te solum in toto orbe esse Deum.
+   - 1738: G. Vtere, Ioua, ea in eos benignitate, vt sani vitam cum lætitia misericordiaque transigant, vt te plenius celebrent, et tibi ad laudem tuam salutare sibi sacrificium faciant, vt cognoscant vniuersæ gentes, te solum in toto orbe esse Deum. H.
+- **9:12** 1738: uium  celebrarunt,  G.  fuxque,  vxo- / ri  faufta  precatus  eft  Tobias. | 1750: vium celebrarunt, G. fuaeque, vxo- / 
+   - Latin: Hic quum omnes amen succinuissent: inierunt epulas, et cum Domini reverentia nuptiarum convivium celebrarunt, suaeque, uxori fausta precatus est Tobias.
+   - 1738: Hic quum omnes amen succinuissent: inierunt epulas, et cum Domini reuerentia nuptiarum conuiuium celebrarunt, G. suæque, vxori fausta precatus est Tobias.
+   - Vulgate: Cumque omnes dixissent: Amen: accesserunt ad convivium: sed et cum timore Domini nuptiarum convivium exercebant.
+- **10:2** 1750: 2 fcadíliCtabant. G.Et'Tobacusex- / 
+   - Latin: Et Tobaeus, exacta peregrinationis die, quum illi non venirent, Tobia moram nuptiarum caussa faciente, sollicitus ita dicebat:
+   - 1738: G. Et Tobæus, exacta peregrinationis die, quum illi non venirent, L. Tobia moram nuptiarum caussa faciente, sollicitus ita dicebat:
+   - Vulgate: Cum vero moras faceret Tobias, causa nuptiarum, sollicitus erat pater ejus Tobias, dicens: Putas quare moratur filius meus, aut quare detentus est ibi?
+- **10:15** 1738: G.  qui  nunc  tui  parentes  funt ,  h. / magno  in  honore  nabeto ,  /..  mari- | 1750: G. qui nunc tui parentes funt; H. / magno in honore habeto, L. mari-
+   - Latin: tuum socerum et socrum, qui nunc tui parentes sunt, magno in honore habeto, maritum diligito, familiam regito, domum gubernato, et teipsam inculpatam praestato,
+   - 1738: tuum socerum et socrum, G. qui nunc tui parentes sunt, H. magno in honore habeto, L. maritum diligito, familiam regito, domum gubernato, et teipsam inculpatam præstato, H.
+   - Vulgate: monentes eam honorare soceros, diligere maritum, regere familiam, gubernare domum, et seipsam irreprehensibilem exhibere.
+   - LXX: Καὶ εἶπε τῇ θυγατρὶ αὐτοῦ, τίμα τοὺς πενθερούς σου, αὐτοὶ νῦν γονεῖς σου εἰσὶν, ἀκούσαιμί σου ἀκοὴν καλήν· καὶ ἐφίλησεν αὐτήν· καὶ Ἔδνα εἶπε πρὸς Τωβίαν, ἀδελφὲ ἀγαπητὲ, ἀποκαταστήσαι σε ὁ Κύριος τοῦ οὐρανοῦ, καὶ δῴη μοι ἰδεῖν σου παιδία ἐκ Σάῤῥας τῆς θυγατρός μου, ἵνα εὐφρανθῶ ἐνώπιον τοῦ Κυρίου· καὶ ἰδοὺ παρατίθεμαί σοι τὴν θυγατέρα μου ἐν παρακαταθήκῃ, καὶ μὴ λυπήσῃς αὐτήν.
+- **10:17** 1750: culatus et complexus dimifit, G. / 
+   - Latin: Ita eos deosculatus et complexus dimisit, Tobiam sic adloquens:
+   - 1738: Ita eos deosculatus et complexus dimisit, G. Tobiam sic adloquens:
+- **10:18** 1738: culatus  et  complexus  dimifit,  G. / Tobiam  fie  adloquens:      Ioua  te  ig
+   - Latin: Jova te Deus caelestis, fili, salvum perducat, mihique ex te et Sara filia mea liberos Jovae probatos, antequam moriar, ostendat.
+   - 1738: Ioua te Deus cælestis, fili, saluum perducat, mihique ex te et Sara filia mea liberos Iouæ probatos, antequam moriar, ostendat.
+- **11:5** 1750: ambo G. fubfequente cane H. irent : / monuit Raphaël. Tobiam vt fecum
+   - Latin: Quumque ambo subsequente cane irent: monuit Raphael Tobiam, ut secum de felle piscis sumeret: id quod ille fecit.
+   - 1738: Quumque ambo G. subsequente cane H. irent: monuit Raphael Tobiam, vt secum de felle piscis sumeret: id quod ille fecit.
+   - Vulgate: Cumque hoc placuisset ut irent, dixit Raphaël ad Tobiam: Tolle tecum ex felle piscis: erit enim necessarium. Tulit itaque Tobias ex felle illo, et abierunt.
+   - LXX: λάβε δὲ παρὰ χεῖρα τὴν χολὴν τοῦ ἰχθύος· καὶ ἐπορεύθησαν, καὶ συνῆλθεν ὁ κύων ὄπισθεν αὐτῶν.
+- **11:19** 1738: culos  patris  illinens,  G.  bono  es  ani- / mo  pater,  inqnit.  /..  Deinde  exfpe-
+   - Latin: Deinde exspectata dimidia circiter hora, ille compunctos oculos suos fricuit, atque ita ex eorum angulis deciderunt quaedam squamae, membranis ovi similes, quas Tobias prehensas revulsit.)
+   - 1738: L. Deinde exspectata dimidia circiter hora, ille compunctos oculos suos fricuit, atque ita ex eorum angulis deciderunt quædam squamæ, membranis oui similes, quas Tobias prehensas reuulsit.) H.
+   - Vulgate: Et sustinuit quasi dimidiam fere horam: et cœpit albugo ex oculis ejus, quasi membrana ovi, egredi. Quam apprehendens Tobias, traxit ab oculis ejus: statimque visum recepit.
+   - LXX: Ὡς δὲ συνεδήχθησαν, διέτριψε τοὺς ὀφθαλμοὺς αὐτοῦ,
+- **11:27** 1738: ficio.  G.  L.  Turn  Achior  et  Naba- / thus  Tobiae  confobrini ,  ad  Tob- | 1750: ficio, G. L. ''um Achior et Naba- / thus Tobiae confobrini, ad Tob-
+   - Latin: Ita magnopere laetati sunt tum ipsi, tum omnes Judaei Ninivitae, de tanto Jovae erga Tobaeum et ejus filium beneficio. Tum Achior et Nabathus Tobiae consobrini, ad Tobiam gaudentes venerunt, eique de tot Dei erga ipsum beneficiis gratulati sunt.
+   - 1738: Ita magnopere lætati sunt tum ipsi, tum omnes Iudæi Niniuitæ, de tanto Iouæ erga Tobæum et eius filium beneficio. G. L. Tum Achior et Nabathus Tobiæ consobrini, ad Tobiam gaudentes venerunt, eique de tot Dei erga ipsum beneficiis gratulati sunt.
+   - Vulgate: Et narravit parentibus suis omnia beneficia Dei, quæ fecisset circa eum per hominem qui eum duxerat. Veneruntque Achior et Nabath consobrini Tobiæ gaudentes ad Tobiam, et congratulantes ei de omnibus bonis quæ circa illum ostenderat Deus.
+   - LXX: Καὶ παρεγένετο Ἀχιάχαρος, καὶ Νασβὰς ὁ ἐξάδελφος αὐτοῦ,
+- **12:5** 1738: vale.      At  Raphael  G.feuocatisil- 5 / lis  duobus .  //.  Tobaeum  et  eius
+   - Latin: Deinde evocato Raphaele: Azaria frater, inquit, accipe tuam mercedem, videlicet dimidiam pecuniae partem, quam illinc attulisti, et vale.
+   - 1738: Deinde euocato Raphaele: Azaria frater, inquit, accipe tuam mercedem, videlicet dimidiam pecuniæ partem, quam illinc attulisti, et vale.
+   - Vulgate: Et vocantes eum, pater scilicet et filius, tulerunt eum in partem: et rogare cœperunt ut dignaretur dimidiam partem omnium quæ attulerant acceptam habere.
+   - LXX: Καὶ ἐκάλεσε τὸν ἄγγελον, καὶ εἶπεν αὐτῷ, λάβε τὸ ἥμισυ πάντων ὧν ἐνηνόχατε, καὶ ὕπαγε ὑγιαίνων.
+- **12:7** 1738: 7(G.  Regis  arcana  celare  pulchrum / eft ,  fed  Dei  opera  patefacere  glori- | 1750: 7 (G. Regis arcana celare pulchrum / 
+   - Latin: (Regis arcana celare pulchrum est, sed Dei opera patefacere gloriosum est. Recte facite, et vobis malum non accidet.
+   - 1738: (G. Regis arcana celare pulchrum est, sed Dei opera patefacere gloriosum est. Recte facite, et vobis malum non accidet.
+   - Vulgate: Etenim sacramentum regis abscondere bonum est: opera autem Dei revelare et confiteri honorificum est.
+   - LXX: Μυστήριον βασιλέως καλὸν κρύψαι, τὰ δὲ ἔργα τοῦ Θεοῦ ἀνακαλύπτειν ἐνδόξως· ἀγαθὸν ποιήσατε, καὶ κακὸν οὐχ εὑρήσει ὑμᾶς.
+- **12:8** 1738: tia ,  G.  L.  et  omne  peccaturo  expiet, / atque  impetrata  venia,  perducat
+   - Latin: Bona res est precatio, quae cum jejunio, beneficentia et justitia conjuncta est. Melius est parum cum justitia, quam multum cum injustitia.) Nam plus apud Jovam valet adsiduum beneficentiae officium, quam auri argentique copiosa congeries, quum a morte vindicet beneficentia, et omne peccatum expiet, atque impetrata venia, perducat ad vitam aeternam:
+   - 1738: Bona res est precatio, quæ cum ieiunio, beneficentia et iustitia coniuncta est. Melius est parum cum iustitia, quam multum cum iniustitia.) H. Nam plus apud Iouam valet adsiduum beneficentiæ officium, quam auri argentique copiosa congeries, quum a morte vindicet beneficentia, G. L. et omne peccatum expiet, atque impetrata venia, perducat ad vitam æternam:
+   - Vulgate: Bona est oratio cum jejunio, et eleemosyna magis quam thesauros auri recondere: quoniam eleemosyna a morte liberat, et ipsa est quæ purgat peccata, et facit invenire misericordiam et viam æternam.
+   - LXX: Ἀγαθὸν προσευχὴ μετὰ νηστείας καὶ ἐλεημοσύνης καὶ δικαιοσύνης· ἀγαθὸν τὸ ὀλίγον μετὰ δικαιοσύνης, ἢ πολὺ μετὰ ἀδικίας· καλὸν ποιῆσαι ἐλεημοσύνην ἢ θησαυρίσαι χρυσίον. Ἐλεημοσύνη γὰρ ἐκ θανάτου ῥύεται, καὶ αὕτη ἀποκαθαριεῖ πᾶσαν ἁμαρτίαν· οἱ ποιοῦντες ἐλεημοσύνας καὶ δικαιοσύνας πλησθήσονται ζωῆς.
+- **12:11** 1750: veritate cclabo. G. Dixi autem ar- / cana regis celare, pulchrum effe:
+   - Latin: Equidem nihil vos de rei veritate celabo. Dixi autem arcana regis celare, pulchrum esse: Dei autem opera patefacere, gloriosum.
+   - 1738: Equidem nihil vos de rei veritate celabo. G. Dixi autem arcana regis celare, pulchrum esse: Dei autem opera patefacere, gloriosum. H.
+   - Vulgate: Manifesto ergo vobis veritatem, et non abscondam a vobis occultum sermonem.
+   - LXX: Οὐ μὴ κρύψω ἀφʼ ὑμῶν πᾶν ῥῆμα· εἴρηκα δὴ, μυστήριον βασιλέως κρύψαι καλὸν, τὰ δὲ ἔργα τοῦ Θεοῦ ἀνακαλύπτειν ἐνδόξως.
+- **12:14** 1738: maieftatis    folium    famulantur  G. / fancloruraque    preces     deferunt. | 1750: G. feptem H. principibus, qui ad / maicítatis. folium: fainulantur G.,
+   - Latin: Sum autem Raphael angelus, unus de septem principibus, qui ad majestatis solium famulantur sanctorumque preces deferunt.
+   - 1738: Sum autem Raphael angelus, vnus de G. septem H. principibus, qui ad maiestatis solium famulantur G. sanctorumque preces deferunt. H.
+   - Vulgate: Ego enim sum Raphaël angelus, unus ex septem qui adstamus ante Dominum.
+   - LXX: Ἐγώ εἰμι Ῥαφαήλ, εἷς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων οἳ προσαναφέρουσι τὰς προσευχὰς τῶν ἁγίων, καὶ εἰσπορεύονται ἐνώπιον τῆς δόξης τοῦ ἁγίου.
+- **12:17** 1738: E7  vos.       G.  Non  enim  mca  causfa / veni,    fed  Dei  veftri  voluntate. | 1750: vos. G. Non enim mca cauffa 17 / veni, fed Dei veftri- voluritate.
+   - Latin: Non enim mea caussa veni, sed Dei vestri voluntate.
+   - 1738: G. Non enim mea caussa veni, sed Dei vestri voluntate. H.
+   - Vulgate: Etenim cum essem vobiscum, per voluntatem Dei eram: ipsum benedicite, et cantate illi.
+   - LXX: ὅτι οὐ τῇ ἐμαυτοῦ χάριτι, ἀλλὰ τῇ θελήσει τοῦ Θεοῦ ἡμῶν ἦλθον, ὅθεν εὐλογεῖτε αὐτὸν εἰς τὸν αἰῶνα.
+- **12:23** 1738: eius  filio  adparuit.  G.  L.  Turn  illi / per  tres  horas  humi  iacentes,  Deo | 1750: eius filio apparuit. G. L. Tum illi / per tres horas humi iacentes, Deo
+   - Latin: At Jovae angelus in caelum adscendit, neque postea Tobaeo aut Tobiae ejus filio adparuit. Tum illi per tres horas humi jacentes, Deo gratias egerunt.
+   - 1738: At Iouæ angelus in cælum adscendit, neque postea Tobæo aut Tobiæ eius filio adparuit. G. L. Tum illi per tres horas humi iacentes, Deo gratias egerunt.
+   - Vulgate: Et cum hæc dixisset, ab aspectu eorum ablatus est, et ultra eum videre non potuerunt. Tunc prostrati per horas tres in faciem, benedixerunt Deum: et exsurgentes narraverunt omnia mirabilia ejus.
+   - LXX: Καὶ ἀνέστησαν, καὶ οὐκ ἔτι εἶδον αὐτόν.
+- **13:2** 1738: mittit  et  extrahit :  G.  cuius  ma- / num  qui  effugiat  nemo  eft ,      H.  a  3 | 1750: mittit ct extrahit: G. cuius ma- / num qui effugiat nemo eft, H.a
+   - Latin: ago Jovae Deo maximo gratias, qui sua tam mira miracula suo populo et cultoribus exhibet, qui vulnerat et sanat, interficit et vitam reddit, in orcum demittit et extrahit: cujus manum qui effugiat nemo est,
+   - 1738: ago Iouæ Deo maximo gratias, qui sua tam mira miracula suo populo et cultoribus exhibet, qui vulnerat et sanat, interficit et vitam reddit, in orcum demittit et extrahit: G. cuius manum qui effugiat nemo est, H.
+   - Vulgate: quoniam tu flagellas, et salvas; deducis ad inferos, et reducis: et non est qui effugiat manum tuam.
+   - LXX: ὅτι αὐτὸς μαστιγοῖ καὶ ἐλεεῖ, κατάγει εἰς ᾅδην καὶ ἀνάγει, καὶ οὐκ ἔστιν ὃς ἐκφεύξεται τὴν χεῖρα αὐτοῦ.

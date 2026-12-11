@@ -1,0 +1,56 @@
+id	kinds	confidence	usfm	reason
+Luke.13.3	punct	high	\v 3 Nēquāquam, inquam vōbīs. Sed vōs, nisi ad frūgem redieritis, omnēs similiter perībitis.	nisi clause marked off both sides
+Luke.13.4	punct	high	\v 4 Item illōs duodēvīgintī, quōs dēlāpsa turris in Siloā interfēcit, an fuisse putātis omnium Hierosolymītānōrum nocentissimōs?	no comma between subject and verb inside the relative clause
+Luke.13.5	punct	high	\v 5 Nēquāquam, inquam vōbīs. Sed vōs, nisi ad frūgem redieritis, omnēs similiter perībitis.”	nisi clause marked off both sides (as 13:3)
+Luke.13.8	para,quote	high	\v 8 Cui ille: ‘Domine,’ inquit respondēns, ‘sine eam etiam hunc annum, dum ego eam ablaqueem, atque stercorem,	the vinedresser's answer in a running exchange: no break (NRSVue none); reopening “ goes
+Luke.13.11	punct	edge	\v 11 et aderat quædam mulier, spīritum habēns dēbilitātis jam annōs duodēvīgintī, eaque sīc incurva, ut sē ērigere prōrsus nōn posset.	participle phrase with words of its own marked off (edge: attributive)
+Luke.13.13	punct	high	\v 13 Eīque manūs imposuit, atque illa, prōtinus corrēcta, Deō grātiās agēbat.	participle phrase marked off; no lone comma between subject and verb
+Luke.13.15	para	edge	\v 15 At Dominus sīc ad eum contrā locūtus est: “Ō persōnāte, nōnne vestrum quisque Sabbatō bovem asinumve suum solvit ā præsēpī, et pōtum dūcit?	edge para: Jesus' answer to the synagogue ruler, one exchange 14–16 (NRSVue none)
+Luke.13.18	punct	high	\v 18 Dīcēbat item: “Cui simile est dīvīnum rēgnum? aut cui id adsimulem?	alternative question after ?: lower-case aut
+Luke.13.24	para,punct	edge	\v 24 Et ille: “Contendite,” inquit iīs, “intrāre per angustam portam. Nam multī, ut hoc sciātis, quī intrāre cōnābuntur, nōn poterunt.	edge para: answer to 13:23's question, no break (NRSVue none); parenthesis (paren flag) by commas, relative quī marked off
+Luke.13.25	punct	high	\v 25 Postquam intrāverit paterfamiliās, ōstiumque clauserit, et vōs forīs stāre et ōstium pulsāre cœperitis, dīcentēs: ‘Domine, Domine, aperī nōbīs,’ ille vōbīs ita respondēbit: ‘Nesciō vōs, unde sītis.’	no comma before et joining infinitives sharing cœperitis; indirect question marked off
+Luke.13.26	para,quote	edge	\v 26 Tum vōs ita dīcere īnsistētis: ‘Epulātī sumus cōram tē, et bibimus, et tū in nostrīs plateīs docuistī.’	edge para: one exchange 25–27 inside the speech (NRSVue none); reopening “ goes
+Luke.13.27	para,quote,punct	edge	\v 27 Ait ille: ‘Profectō nesciō vōs,’ inquiet, ‘unde sītis. Facessite ā mē, omnēs maleficī.’	edge para: same exchange (NRSVue none), reopening “ goes; ! after a command and vocative → .
+Luke.13.28	punct	high	\p \v 28 “Illīc erit plōrātus strīdorque dentium, dum Abrāhāmum, Isaacum et Jācōbum, omnēsque vātēs in Deī rēgnō cōnspiciētis, vōs vērō forās ējicī,	no comma before et in the list
+Luke.13.29	punct	high	\v 29 venientque ab oriente et occidente et boreā et austrō, quī in dīvīnō rēgnō accumbant.	et … et list: no commas
+Luke.13.32	para,punct	edge	\v 32 Quibus ille: “Īte,” inquit; “dīcite istī vulpī mē dæmonia ējectūrum, sānātiōnēsque perāctūrum esse hodiē et crās, tertiō autem diē perfectum īrī.	edge para: answer to the Pharisees, one exchange 31–33 (NRSVue none); no comma before the accusative and infinitive
+Luke.13.33	punct	high	\v 33 Vērum tamen mihi hodiē et crās et tertiō diē ambulandum esse, quoniam nōn licet ūllum vātem extrā Hierosolymam perīre.	et … et list: no comma
+Luke.13.34	punct	edge	\p \v 34 “Hierosolyma, Hierosolyma, quæ vātēs interficis, et ad tē missōs lapidās, quotiēns voluī tuōs nātōs congregāre, quōmodo gallīna suum nīdum sub ālās, neque voluistis!	edge: ! moved from the vocative to the exclamation quotiēns … voluistis (NRSVue exclaims there)
+Luke.13.35	form	edge	\v 35 Scītōte futūrum esse, ut vōbīs vestra domus [dēserta] relinquātur. Atque illud sīc habētōte, vōs nōn prius esse vīsūrōs mē, quam tempus veniat, quō dīcētis: ‘Bene sit venientī in nōmine Dominī.’”	edge: dēserta = TR ἔρημος, SBLGNT omits (NRSVue footnote); bracketed per decision 52
+Luke.14.3	punct	high	\v 3 Jēsūs, lēgis perītōs et Pharisæōs adloquēns, quæsīvit an Sabbatō cūrāre fās esset.	participle phrase marked off; no comma before et joining two objects
+Luke.14.5	punct	high	\v 5 Illōsque sīc adfātus est: “Quis vestrum est, quī, sī ejus asinus\f + \fr 14:5 \ft Cōdicēs antīquiōrēs habent υἱός, ‘fīlius’.\f* aut bōs in puteum cadat, nōn eum prōtinus extrahat diē Sabbatī?”	sī clause marked off inside the relative; note kept
+Luke.14.7	punct	high	\p \v 7 Dīxit item invītātīs exemplum, animadvertēns, ut prīma accubandī loca dēligerent, eōs sīc adloquēns:	paren flag: parenthesis by commas, indirect question marked off
+Luke.14.8	punct	high	\v 8 “Sī fueris ab aliquō vocātus ad nūptiās, nōlī accubāre prīmō locō, nē, sī quis honōrātior tē sit ab eō invītātus,	sī clause marked off both sides
+Luke.14.9	punct	high	\v 9 veniat is, quī et tē et illum vocāvit, tibique, ut illī locum dēs, jubeat, atque ita sit tibi ultimus locus cum pudōre occupandus.	relative and ut clauses marked off
+Luke.14.10	punct	edge	\v 10 Sed cum fueris invītātus, ī accubitum ultimō locō, ut, cum vēnerit, quī tē invītāverit, dīcat tibi: ‘Amīce, ascende superius,’ id quod tibi erit apud eōs, quī tēcum accumbent, glōriōsum.	edge: cum and relative clauses marked off (the relative is vēnerit's subject)
+Luke.14.12	para	high	\p \v 12 Dīxit item eī, quī sē invītāverat: “Cum prandium cēnamve facis, nē vocātō tuōs amīcōs, nec frātrēs, nec cognātōs, nec vīcīnōs, nec dīvitēs, nē illī tē vicissim invītent, tibique referātur grātia.	new speech to a new hearer (the host), not an answer; NRSVue breaks
+Luke.14.13	punct	high	\v 13 Sed cum convīvium celebrās, vocā pauperēs, mutilōs, claudōs, cæcōs.	verse-final colon → . (14 begins a sentence)
+Luke.14.16	punct	high	\v 16 Et ille: “Homō quīdam,” inquit eī, “fēcit magnam cēnam, multōsque invītāvit.	verse-final colon → . (17 begins a sentence)
+Luke.14.18	punct	high	\v 18 At illī omnēs ad ūnum sē excūsāre. Prīmus sīc eī dīxit: ‘Fundum ēmī, et eum vīsere necesse habeō; rogō tē, habē mē excūsātum.’	comma between main clauses → ; ; rogō tē parenthesis marked off
+Luke.14.19	punct	high	\v 19 Alter item dīxit: ‘Juga boum ēmī quīnque, et ea expertum eō; rogō tē, habē mē excūsātum.’	colon → ; (as 14:18); rogō tē marked off
+Luke.14.21	punct	high	\v 21 Hæc servus dominō suō renūntiātum iit. Tum īrātus paterfamiliās dīxit servō suō: ‘Ēgredere ē vestīgiō in urbis āreās atque vīcōs; et pauperēs mutilōsque et claudōs et cæcōs hūc intrōdūcitō.’	no comma between subject and verb; colon → ; ; et … et list without commas
+Luke.14.22	punct	high	\v 22 Deinde servus: ‘Domine,’ inquit, ‘factum est, ut imperāstī; sed superest locus.’	ut clause marked off; colon before sed → ;
+Luke.14.26	punct	high	\v 26 “Sī quis ad mē venit, nec suum patrem et mātrem et uxōrem et līberōs et frātrēs et sorōrēs, atque adeō suam ipsīus animam ōdit, nōn potest meus esse discipulus.	et … et list without commas
+Luke.14.28	punct	high	\v 28 Quis enim vestrum, volēns turrim cōnstruere, nōn prius sedēns sūmptum computat, an habeat, quæ ad perfectiōnem requīrantur?	participle phrase and relative clause marked off
+Luke.14.29	punct	high	\v 29 Nē, sī jactīs fundāmentīs absolvere nōn valeat, omnēs, quī id spectābunt, eum illūdere incipiant,	sī and relative clauses marked off both sides
+Luke.14.30	punct	high	\v 30 dīcentēs eum hominem, quæ ædificāre cœperit, exædificāre nequīvisse.	no comma before the accusative and infinitive
+Luke.14.31	punct	high	\v 31 Aut quis rēx, ad prœlium cum aliō rēge committendum profectūrus, nōn ante sedēns dēlīberat, an possit cum decem mīllibus obviam īre illī, quī sē cum vīgintī mīllibus adoriātur?	participle phrase and relative clause marked off
+Luke.14.34	punct	high	\p \v 34 “Bonum est sāl; vērum sī sāl īnfatuātum fuerit, quō condiētur?	colon before vērum (contrast) → ;
+Luke.14.35	punct	high	\v 35 Nec terræ est, nec stercorī accommodātum; forās prōjicitur. Quī aurēs habet ad audiendum, audiat.”	colon (consequence, not explanation) → ;
+Luke.15.1	punct	high	\p \v 1 Frequentābant autem eum omnēs pūblicānī et improbī, ejus audiendī grātiā,	no comma before et joining two subjects
+Luke.15.2	punct	high	\v 2 et fremēbant Pharisæī atque Scrībæ, dīcentēs eum improbōs admittere, cumque iīs cibum capere.	no comma before the accusative and infinitive; verse-final colon → . (15:3 begins a sentence)
+Luke.15.4	punct	high	\v 4 “Quis homō vestrum est, quī, sī centum habeat ovēs, et eārum ūnam perdiderit, nōn relinquat in saltū nōnāgintā novem, et ad perditam vādat, dōnec eam inveniat?	sī clause marked off inside the relative
+Luke.15.5	punct	high	\v 5 Quam inventam suīs impōnit umerīs, gaudēns.	verse-final colon → . (15:6 begins a sentence)
+Luke.15.8	punct	high	\p \v 8 “Aut quæ mulier est, quæ, sī drachmās habeat decem, et ūnam drachmam āmittat, nōn lucernam accendat domumque verrat, et dīligenter conquīrat, dōnec inveniat?	sī and dōnec clauses marked off
+Luke.15.9	punct	high	\v 9 Ac eā inventā, convocat amīcās et vīcīnās, eāsque, ut sibi congrātulentur, monet: sēsē enim, quam perdiderat, invēnisse drachmam.	no comma before et joining two objects; ut and relative clauses marked off
+Luke.15.15	punct	high	\v 15 Itaque adiit ejus regiōnis cīvium quendam, et apud eum hæsit, atque ille eum in prædium suum mīsit ad pāscendōs porcōs.	verse-final colon → . (15:16 begins a sentence)
+Luke.15.17	punct	edge	\v 17 Igitur ad sēsē reversus ita cōgitāre: ‘Quam multī meī patris mercēnāriī pānibus circumfluunt! Et ego famē pereō.	after-? flag: quam multī exclaims (how many!), ? → !, capital Et (edge: or one exclamation, circumfluunt, et ego famē pereō!)
+Luke.15.18	punct	edge	\v 18 Recipiam mē ad meum patrem, eīque dīcam: “Pater, et in cælum et adversum tē peccāvī,	et … et without comma; edge: verse-final colon → , since 15:19 ita, ut is its consequence (as 15:21)
+Luke.15.19	punct	edge	\v 19 ita, ut jam nōn sim dignus, quī dīcar tuus fīlius. Ūtere mē perinde ac ūnō tuōrum mercēnāriōrum.”’	edge: ita lower case after 15:18; dignus, quī; colon before a new command → .
+Luke.15.21	punct	high	\v 21 Et fīlius sīc illum adlocūtus est: ‘Pater, et in cælum et adversum tē peccāvī, ita, ut jam nōn sim dignus, quī dīcar tuus fīlius.’	et … et without comma; dignus, quī
+Luke.15.23	punct	high	\v 23 ēductumque vitulum altilem mactāte, lætīque epulēmur.	verse-final colon → . (15:24 begins with Nam)
+Luke.15.24	punct	high	\v 24 Nam hic fīlius meus, quī mortuus erat, revīxit; et quī perditus erat, inventus est.’ Itaque lætārī cœpērunt.	colon between two joined main clauses → ;
+Luke.15.25	punct	high	\p \v 25 “Erat autem ejus fīlius nātū grandior rūrī. Is, cum veniēns domuī propinquāsset, audītō concentū atque chorīs,	cum clause marked off both sides
+Luke.15.27	punct	high	\v 27 Cui ille: ‘Vēnit tuus frāter,’ inquit, ‘itaque mactāvit tuus pater altilem vitulum, quod eum recēperit incolumem.’	colon after inquit → , (parenthesis)
+Luke.15.28	punct	high	\v 28 Ille vērō īrātus nōluit ingredī. Cumque pater ejus ēgressus eum hortārētur, ille patrī respondit in hunc modum:	no comma between subject and object inside the cum clause
+Luke.15.32	punct	high	\v 32 Enimvērō dē tuō hōc frātre lætārī et gaudēre oportuit, quod, cum mortuus esset, revīxit; cum perditus esset, inventus est.’”	cum clause marked off; colon between parallel clauses → ;

@@ -242,9 +242,9 @@ def finish(word, longs, decided=False):
 def ligatures(word):
     """ae → æ, oe → œ where neither vowel is marked (a diphthong), in a word already macronized (a long vowel
     before it does not matter: Marīæ, Nōæ). A co- compound's oe stays two vowels (coeō, coeuntibus, coerceō: every
-    settled form; the proofreaders' Ps 2:2, 59:3, Deut 33:5), except coepī's and coetus' (cœpit, cœtus, as settled)."""
+    settled form; the proofreaders' Ps 2:2, 59:3, Deut 33:5), except coepī's and coetus' (cœpit, cœtus, as settled) and coel- (Cœlēsyria, 1738's ligature)."""
     out = re.sub(r"([Aa])e(?![̄̈])|AE(?![̄̈])", lambda m: "Æ" if m.group()[0] == "A" else "æ", nfc(word))
-    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTt]))", out)
+    hiatus = re.match(r"[Cc][Oo](?=[Ee](?![PpTtLl]))", out)
     head, out = (out[:2], out[2:]) if hiatus else ("", out)
     out = re.sub(r"([Oo])e(?![̄̈])|OE(?![̄̈])", lambda m: "Œ" if m.group()[0] == "O" else "œ", out)
     return head + out
@@ -294,8 +294,9 @@ OBEX = {"obicem", "obice", "obices", "obicibus", "obicum"}
 JV_KEEP = {"abius", "abium", "abii", "abio", "gaius", "gaio", "gaium", "gai",
            "tenuium", "tenuia", "tenuior", "tenuiores", "tenuiorem", "tenuiorum", "tenuioribus", "tenuiora"}
 # Names whose initial U is a vowel before a vowel, kept only with their capital (lower-case uel is vel):
-# Uel, Ezra 10:34 (אוּאֵל; ezra1-10-draft-fixes.md §3.3).
-JV_KEEP_NAMES = {"Uel"}
+# Uel, Ezra 10:34 (אוּאֵל; ezra1-10-draft-fixes.md §3.3); and 3 Esdras' Jeuel (8:37, Γεουήλ) and Juel (9:34–35, Ἰουήλ),
+# whose u is a vowel (1738 Ieuel, Iuel; 1esd1-9-draft-fixes.md §6).
+JV_KEEP_NAMES = {"Uel", "Jeuel", "Juel"}
 UNMARK = str.maketrans("āēīōūȳĀĒĪŌŪȲ", "aeiouyAEIOUY")
 # Hidden quantities Gaffiot marks that the edition does not (decision 80, data/review/usque.md): the u of usque
 # and its compounds is short, with Wiktionary and Macronizer (hūcusque keeps hūc's ū).

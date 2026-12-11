@@ -1,0 +1,28 @@
+id	kinds	confidence	usfm	reason
+Matt.27.3	punct	high	\p \v 3 Tum Jūdās, ejus prōditor, vidēns eum esse damnātum, pænitēns reddidit trīgintā nummōs argenteōs pontificibus et senātōribus,	2.4 detached apposition opened (comma after prōditor already closes it)
+Matt.27.9	punct	high	\v 9 Tunc accidit, quod ā Jēremīā vāte dictum fuerat hīs verbīs: \q1 \qt “Itaque sūmpsērunt trīgintā argenteōs,\qt* \q2 \qt pretium æstimātī, quem licitātī ēmērunt ab Isrāēlītīs,\qt*	2.4 relative clause completing accidit marked off
+Matt.27.13	punct	high	\v 13 Tum Pīlātus dīxit eī: “Nōn audīs, quæ contrā tē testentur?”	2.4 indirect question (subjunctive) marked off
+Matt.27.15	punct	high	\p \v 15 Per fēstum autem solēbat prætor ūnum vīnctum plēbī remittere, quem vellent.	2.4 relative clause marked off
+Matt.27.17	punct	high	\v 17 Igitur cum convēnissent, dīxit iīs Pīlātus: “Utrum vultis vōbīs remittam? Barabbam an Jēsum cognōmentō Chrīstum?”	no comma before an
+Matt.27.21	punct	high	\v 21 Itaque cum prætor ex iīs quæsīsset, utrum duōrum vellent, ut iīs remitteret, dīxērunt Barabbam.	2.4 ut clause marked off both sides
+Matt.27.22	punct	edge	\v 22 Et Pīlātus: “Quid ergō,” inquit iīs, “faciam dē Jēsū nōmine Chrīstō?” Cui omnēs: “Crucī fīgātur,” inquiunt.	colon before speech, as Cui Jēsūs: in 27:11 (comma → colon)
+Matt.27.29	punct	high	\v 29 et contextam ex spīnīs corōnam impōnunt ejus capitī, et arundinem in ejus dextram, atque ita ante eum congenuclantēs, illūdunt eī dīcentēs: “Salvē, rēx Jūdæōrum.”	vocative marked off
+Matt.27.34	punct	high	\v 34 dedērunt eī bibere acētum\f + \fr 27:34 \ft Cōdicēs antīquiōrēs habent οἶνον, ‘vīnum’.\f* cum felle mixtum, quod ille, cum gustāsset, nōluit bibere.	2.4 cum clause marked off both sides
+Matt.27.42	punct	high	\v 42 “Aliōs servāvit; sē ipsum servāre nōn potest. Sī Isrāēlītārum rēx est, dēscendat nunc dē cruce, et eī crēdēmus.	main clauses with their own subjects: comma before et
+Matt.27.54	punct	high	\v 54 Centuriō vērō et ejus comitēs, Jēsum custōdientēs, vīsō terræ mōtū et iīs, quæ acciderant, vehementer territī, cōnfessī sunt eum vērē Deī Fīlium fuisse.	no comma before et joining subjects / ablatives sharing a verb; relative clause marked off
+Matt.27.55	para	edge	\p \v 55 Erant autem illīc multæ mulierēs, procul spectantēs, quæ Jēsum ex Galilæā secūtæ fuerant, eī ministrantēs,	new subject (the women watching); NRSVue breaks here
+Matt.27.58	punct	high	\v 58 Is, Pīlātum adgressus, petīvit Jēsū corpus. Tum Pīlātus jussit trādī corpus.	2.4 participle with its own words marked off
+Matt.27.61	punct	high	\v 61 cum quidem illīc esset Marīa Magdalēna et altera Marīa, ē regiōne sepulcrī sedentēs.	no comma before et joining subjects
+Matt.27.64	punct	high	\v 64 Quārē jubē mūnīrī sepulcrum usque ad diem tertium, nē forte ejus discipulī eum subrēptum eant, dīcantque populō eum ex mortuīs surrēxisse, atque ita novus oriātur error priōre dēterior.”	no comma before accusative and infinitive
+Matt.27.66	punct	edge	\v 66 Ita illī sepulcrum mūnītum iērunt, et lapidem præter adhibitam custōdiam sigillārunt.	comma between object and verb removed
+Matt.28.1	punct	high	\p \v 1 Eā autem nocte septiduī, quæ in prīmam ā Sabbatō diem illūcēscit, vēnit Marīa Magdalēna et altera Marīa spectātum sepulcrum.	no comma before et joining subjects; none before the supine
+Matt.28.2	punct	high	\v 2 Ecce autem magnus terræ mōtus. Angelus enim Dominī, dē cælō dēgressus, vēnerat āvolūtum lapidem ab ōstiō, et super eō sedēbat.	2.4 participle with its own words marked off
+Matt.28.4	punct	edge	\v 4 Atque ejus metū perculsī custōdēs pæne exanimātī sunt.	no comma between subject and verb (participle phrase is attributive before custōdēs)
+Matt.28.6	punct	high	\v 6 Nōn est hīc; surrēxit enim, quemadmodum prædīxerat. Adeste, vidēte locum, ubi jacēbat Dominus.	2.4 ubi clause marked off
+Matt.28.7	punct	high	\v 7 Ac prōtinus īte nūntiātum discipulīs eum ā mortuīs surrēxisse, et vōs in Galilæam antecēdere, illīc eum vīsūrōs esse. Hoc ego vōbīs dīcō.”	no comma before accusative and infinitive
+Matt.28.8	punct	high	\v 8 Igitur illæ, cōnfestim ex monumentō cum metū et ingentī lætitiā ēgressæ, id ejus discipulīs renūntiātum cucurrērunt.	2.4 participle with its own words marked off both sides
+Matt.28.13	punct	high	\v 13 atque ita dīxērunt: “Dīcite ejus discipulōs vēnisse noctū, et eum vōbīs dormientibus subripuisse.	no comma before accusative and infinitive
+Matt.28.15	punct	high	\v 15 Igitur illī, acceptā pecūniā, fēcērunt, ut erant ēdoctī, estque rēs illa dīvulgāta apud Jūdæōs ad hunc diem.	2.4 ut clause marked off
+Matt.28.18	punct	high	\v 18 Et Jēsūs, adgressus eōs, sīc est locūtus: “Mihi data est omnis potestās in cælō et in terrā.	2.4 participle with its own words marked off
+Matt.28.19	punct	high	\v 19 Vādite igitur doctum omnēs gentēs, eōsque baptīzāte in nōmen Patris et Fīliī et Spīritūs Sānctī,	no comma in an et … et list
+Matt.28.20	punct	high	\v 20 docentēs eōs exsequī, quæcumque vōbīs præcēpī. Ego vōbīs adfutūrus sum perpetuō, usque ad fīnem sæculī.”	2.4 relative clause marked off

@@ -24,13 +24,13 @@ TXT_STAGES = [("txt-edited", "3 - Edited"), ("txt-corrected", "2 - Post-Correcte
 
 
 def usfm_chapters(book):
-    """(settled chapter numbers, draft chapter numbers) in the USFM master, or None if the book has none yet."""
-    path = latex.usfm_path(book)
-    if not path.exists():
+    """(settled chapter numbers, draft chapter numbers) in the USFM master and draft, or None if the book has neither yet."""
+    path, draft = latex.usfm_path(book), latex.usfm_path(book, draft=True)
+    if not path.exists() and not draft.exists():
         return None
     chapters = lambda p: {int(n) for n in re.findall(r"^\\c\s+(\d+)", p.read_text(encoding="utf-8"), re.MULTILINE)} \
         if p.exists() else set()
-    return chapters(path), chapters(latex.usfm_path(book, draft=True))
+    return chapters(path), chapters(draft)
 
 
 def txt_chapters(book, stage_dir):
@@ -86,7 +86,9 @@ def refresh():
         ocr = has_ocr(book)
         ws, ws_flags = witness_counts("wikisource", book)
         wp, _ = witness_counts("wordpress", book)
-        chapters = sorted(c for (osis, c) in kjv if osis == book.osis) or sorted(set(ws) | set(wp))
+        # The KJV's chapters; else the witnesses'; else (an Apocrypha book with neither, 3 Esdras) the USFM's, settled or draft
+        chapters = (sorted(c for (osis, c) in kjv if osis == book.osis) or sorted(set(ws) | set(wp))
+                    or sorted(live | draft))
         for chapter in chapters:
             key = f"{book.osis}.{chapter}"
             repo = (kind if chapter in live else f"{kind}-draft" if chapter in draft

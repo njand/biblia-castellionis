@@ -1,0 +1,35 @@
+id	kinds	confidence	usfm	reason
+Gal.1.3	punct	high	\v 3 Grātiam et pācem ā Deō Patre et Dominō nostrō Jēsū Chrīstō,	no comma before et joining words that share a verb
+Gal.1.4	punct	high	\v 4 quī sē ipsum prō nostrīs peccātīs dēdidit, ut nōs ēriperet ex īnstante sæculō malō, dē voluntāte Deī Patrisque nostrī,	no comma before -que joining words (Deī Patrisque, one person)
+Gal.1.5	punct	high	\v 5 cui glōria in omnem perennitātem. Āmēn.	Āmēn its own sentence, as Greek ἀμήν after the doxology
+Gal.1.6	punct	high	\p \v 6 Mīror vōs tam citō ab eō, quī vōs in Chrīstī beneficiō vocāvit, trādūcī ad aliud euangelium.	no comma before acc.+inf.; verse-final colon → . (v7 Quamquam begins a sentence)
+Gal.1.8	punct	high	\v 8 Vērum etiamsī nōs aut cælestis angelus vōs dīversum doceat ab eō, quod vōs docuimus, estō dētestābilis.	no comma before aut joining subjects of one verb, none between subject and verb
+Gal.1.10	punct	high	\p \v 10 Nam utrum tandem hominēs persuādeō an Deum? Num hominibus placēre cōnor? Nam sī jam hominibus placērem, Chrīstī servus nōn essem.	no comma before an; capital after ? (num opens a new question)
+Gal.1.11	para	edge	\p \v 11 Hoc autem vōbīs dēclārō, frātrēs, trāditum ā mē euangelium nōn esse hūmānum.	new section of the letter (the gospel not from man; NRSVue heading here)
+Gal.1.15	punct	edge	\v 15 Sed simul ac Deō, quī mē ā mātris uterō dēstināvit, et prō suō favōre vocāvit,	parentheses → commas round the relative clause
+Gal.1.17	punct	high	\v 17 neque Hierosolymam ascendī ad apostolōs priōrēs mē; sed Arabiam petiī, et rūrsus Damascum revertī.	colon before sed (contrast) → ;
+Gal.1.20	punct	high	\v 20 Ac quæ vōbīs scrībō, testor Deum mē nōn mentīrī.	no comma before acc.+inf.
+Gal.1.23	punct	high	\v 23 Tantum audierant eum, ā quō aliquandō īnfestābantur, nunc fidem, quam aliquandō populātus esset, docēre,	no comma before acc.+inf.
+Gal.2.7	punct	high	\v 7 Contrāque, videntēs mihi crēditum esse præpūtiī euangelium, quemadmodum Petrō circumcīsiōnis,	no comma before acc.+inf.
+Gal.2.9	punct	high	\v 9 cognōscentēs, inquam, conlātum in mē beneficium, Jācōbus et Cēphās et Jōhannēs, quī columnæ esse vidēbantur, dextrās mihi et Barnābæ dedērunt societātis, ut nōs aliēnigenās, ipsī circumcīsōs īnstituerent,	no comma before et joining subjects of one verb
+Gal.2.10	punct	high	\v 10 dummodo pauperum memorēs essēmus, id quod equidem facere studuī.	colon before the relative id quod → comma
+Gal.2.14	punct	high	\v 14 Ego vērō, quī vidērem eōs nōn rēctō pede incēdere ad euangeliī vēritātem, dīxī Petrō cōram omnibus: “Sī tū Jūdæus aliēnigenārum mōre vīvis, nōn Jūdæōrum, cūr aliēnigenās jūdaizāre cōgis?”	no comma before acc.+inf.
+Gal.2.16	punct	high	\v 16 scientēs hominem nōn lēgis operibus jūstum fierī, sed tantum fidē in Jēsū Chrīstō conlocandā, nōs quoque, inquam, fidem adhibuimus Chrīstō Jēsū, ut jūstī fierēmus Chrīstī fidē, nōn lēgis operibus, quoniam lēgis operibus mortālium nēmō jūstus fīet.	no comma before acc.+inf.; colon before quoniam (dependent clause) → comma
+Gal.2.17	punct	high	\v 17 Quod sī studentēs per Chrīstum jūstī fierī, reperīmur tamen ipsī quoque sontēs, ergō Chrīstus peccātī minister est? Id quod absit.	capital after ? (μὴ γένοιτο a new sentence)
+Gal.2.18	punct	edge	\v 18 Atquī sī, quæ abolēvī, eadem redintegrō, sontem mē præbeō.	relative clause quæ abolēvī marked off both sides
+Gal.2.19	punct	high	\v 19 Ego enim per lēgem lēgī mortuus sum, ut Deō vīverem.	verse-final colon → . (v20 Crucī begins a sentence)
+Gal.3.1	punct	edge	\p \v 1 Ō dēmentēs Galatæ, quis vōs fascināvit[, ut vēritātī nōn obtemperētis]? Quibus ob oculōs Jēsūs Chrīstus anteā dēpictus fuit, [apud vōs] crucī fīxus.	capital after ? (relative connective); alternative: one question, ? moved to the end as the Greek
+Gal.3.2	punct	edge	\v 2 Hoc tantum volō ā vōbīs discere, per lēgis opera Spīritum accēperītis an per ōrātiōnem fideī.	no comma before an; indirect question (subjunctive after discere): ? → . (edge part)
+Gal.3.4	punct	high	\v 4 Tanta passī estis frūstrā? Sī tamen frūstrā.	capital after ?
+Gal.3.5	punct	high	\v 5 Utrumne quī vōbīs Spīritum suggessit, et apud vōs portentōsa fēcit, id per lēgis opera fēcit an per ōrātiōnem fideī?	no comma before an
+Gal.3.8	punct	high	\v 8 Prævidentēs autem litteræ Deum per fidem jūstificātūrum esse gentēs, ante dēnūntiāvērunt Abrāhāmō in eō beandās esse gentēs omnēs.	no comma before acc.+inf. (twice)
+Gal.3.9	punct	high	\v 9 Itaque quī ā fidē sunt, iī ūnā cum fīdente Abrāhāmō beantur.	no comma between subject and verb
+Gal.3.10	punct	high	\p \v 10 Quīcumque enim sunt ā lēgis operibus, exsecrātiōnī subjectī sunt. Scrīptum est enim exsecrābilem esse, quīcumque nōn steterit omnibus in lēgis librō scrīptīs, eaque præstiterit.	no comma before acc.+inf.
+Gal.3.12	note	edge	\v 12 Atquī lēx nōn est ex fidē, sed \qt “quī [homō] illa fēcerit, per ea vīvet.”\qt*	homō is TR's ἄνθρωπος, which SBLGNT lacks: bracket (decision 52)?
+Gal.3.13	punct	edge	\v 13 Chrīstus nōs ā lēgis exsecrātiōne adseruit, factus prō nōbīs exsecrātiō (scrīptum est enim exsecrābilem esse, quisquis ex patibulō pendeat),	v14's ut clause depends on adseruit: the Scripture citation set in parentheses so no sentence break divides them; no comma before acc.+inf.
+Gal.3.16	punct	high	\v 16 Abrāhāmō autem prōmissa sunt illa et ejus sēminī. Nōn dīcit: “et sēminibus,” quasi dē multīs, sed ut dē ūnō: \qt “et sēminī tuō,”\qt* quī Chrīstus est.	no comma before et joining words that share a verb
+Gal.3.19	punct	high	\p \v 19 Quōrsum ergō lēx? Dēlictōrum causā adjecta est, dōnec venīret sēmen, cui prōmissum erat, īnstitūta per angelōs, lāta per sequestrum.	capital after ?; colon before participle phrases (no explanation) → comma
+Gal.3.21	punct	high	\p \v 21 Ergōne lēx est contrāria Deī prōmissīs? Nēquāquam. Sī enim data lēx esset, quæ vītam cōnferre posset, plānē in lēge sita foret jūstitia.	capital after ?
+Gal.3.23	para	edge	\p \v 23 Antequam autem vēnisset fidēs, sub lēge custōdiēbāmur, conclūsī ad fidem, quæ patefacienda erat.	the Latin turns (before faith came); NRSVue breaks here
+Gal.3.26	para	edge	\v 26 Omnēs enim Deī fīliī estis, fidē Chrīstō Jēsū habendā.	enim continues 23–25; NRSVue has no break; moved to 23
+Gal.3.28	punct	edge	\v 28 Nōn est neque Jūdæus neque Græcus; nōn est neque servus neque līber; nōn est vel mās vel fēmina. Nam vōs omnēs idem estis in Chrīstō Jēsū.	no comma in vel … vel (and by analogy neque … neque, edge part); colons between parallel clauses → ;

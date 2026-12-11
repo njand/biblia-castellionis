@@ -1,0 +1,41 @@
+id	kinds	confidence	usfm	reason
+1Cor.1.2	punct	edge	\v 2 dīvīnæ ecclēsiæ, quæ Corinthī est, sānctificātīs per Chrīstum Jēsum, vocātīs sānctīs; nec nōn omnibus, quī Dominī nostrī Jēsū Chrīstī nōmen invocant, quōcumque in locō, sīve suō, sīve nostrō.	colon → ; (list items with own commas); verse-final colon → . (v3 greeting can stand as its own sentence; edge: salutation)
+1Cor.1.3	punct	high	\v 3 Grātiam et pācem ā Deō Patre nostrō et Dominō Jēsū Chrīstō.	no comma before et joining words that share the verb
+1Cor.1.10	punct	high	\p \v 10 Exhortor autem vōs, frātrēs, per Dominī nostrī Jēsū Chrīstī nōmen, ut idem omnēs loquāminī, nēve sint in vōbīs dissidia, sed sītis in eādem mente eādemque sententiā compositī.	colon inside the ut-clause → comma (nēve continues it); no comma before -que joining words
+1Cor.1.11	punct	high	\v 11 Dēclārātum est enim mihi dē vōbīs, meī frātrēs, ā Chloæ domesticīs inter vōs esse lītēs.	no comma before accusative and infinitive
+1Cor.1.14	punct	high	\v 14 Agō Deō grātiās, quod vestrum nēminem baptīzāvī, nisi Crīspum et Gāium,	verse-final colon → comma: v15 nē-clause depends on this sentence
+1Cor.1.15	punct	high	\v 15 nē quis dīcat mē in meum baptīzāsse nōmen.	dependent nē-clause continues v14: lower case; no comma before accusative and infinitive
+1Cor.1.17	punct	high	\v 17 Nōn enim lēgāvit mē Chrīstus ad baptīzandum, sed ad docendum euangelium, nūllā cum ōrātiōnis ērudītiōne, nē crux inānis fīat.	colon before dependent nē-clause → comma
+1Cor.1.18	punct	high	\p \v 18 Est enim crucis ōrātiō peritūrīs stultitia; servandīs autem nōbīs dīvīna potestās.	colon → ; (contrast)
+1Cor.1.20	punct	high	\m \v 20 Ubi sapiēns? Ubi litterātus? Ubi hujus sæculī conquīsītor? Nōnne īnfatuāvit Deus sapientiam hujus mundī?	capital after ? (separate questions, not alternatives)
+1Cor.1.21	punct	high	\v 21 Postquam enim ex dīvīnā sapientiā nōn ita sapuit mundus, ut Deum cognōsceret, vīsum est Deō per prædicātiōnis stultitiam servāre fīdentēs.	no comma before the infinitive; verse-final colon → . (v22 begins a sentence)
+1Cor.1.23	punct	high	\v 23 Nōs vērō Chrīstum prædicāmus crucī fīxum, Jūdæīs offēnsiōnem, Græcīs stultitiam.	verse-final colon → . (v24 Sed … begins a sentence)
+1Cor.1.24	punct	high	\v 24 Sed ipsīs vocātīs, tum Jūdæīs, tum Græcīs, Chrīstum Deī potentiam Deīque sapientiam.	no comma before -que joining words
+1Cor.1.25	punct	high	\v 25 Nam quod Deī stultum est, id sapientius est quam hominēs; et quod Deī imbēcillum est, id fortius est quam hominēs.	colon → ; (two parallel main clauses)
+1Cor.1.27	punct	high	\v 27 Sed mundī stultissima Deus ēlēgit, ut sapientēs cōnfūtāret; et mundī īnfirmissima ēlēgit Deus, ut fortia cōnfūtāret.	mid colon → ; ; verse-final colon → . (v28 Et … begins a sentence)
+1Cor.1.28	punct	high	\v 28 Et mundī ignōbilissima contemptissimaque ēlēgit Deus, et quæ nihil sunt, ut, quæ aliquid sunt, abolēret,	verse-final colon → comma: v29 nē-clause depends on it
+1Cor.1.29	punct	high	\v 29 nē quis mortālium glōriētur apud Deum.	dependent nē-clause continues v28: lower case
+1Cor.1.30	punct	high	\v 30 Ab eō autem vōs estis per Chrīstum Jēsum, quī nōbīs est sapientia ā Deō, jūstitia et sānctitās et līberātiō,	no comma before et joining words; verse-final colon → comma: v31 ut-clause depends on it
+1Cor.1.31	punct	high	\v 31 ut, quemadmodum scrīptum est, \qt “quī glōriātur, in Dominō glōriētur.”\qt*	dependent ut-clause continues v30: lower case
+1Cor.2.2	punct	high	\v 2 Statueram enim nihil scīre apud vōs, nisi Jēsum Chrīstum, et eum crucī fīxum.	no comma before the infinitive
+1Cor.2.3	punct	high	\v 3 Itaque multā cum īnfirmitāte et metū ac tremōre versātus sum apud vōs,	verse-final colon → comma: v4 participle ūsus continues the sentence
+1Cor.2.4	punct	high	\v 4 et ejusmodī ōrātiōne ac prædicātiōne ūsus, quæ nōn persuāsōriīs hūmānæ sapientiæ verbīs, sed spīrituālī potentīque dēmōnstrātiōne cōnstāret,	continues v3: lower case et; verse-final colon → comma before the dependent nē-clause of v5
+1Cor.2.5	punct	high	\v 5 nē vestra fidēs in hominum sapientiā, sed in Deī potentiā sita foret.	dependent nē-clause continues v4: lower case
+1Cor.2.6	punct	high	\p \v 6 Sapientiam autem loquimur apud perfectōs, sapientiam, inquam, nōn hujus sæculī, neque prīncipum hujus sæculī, quī abolentur.	verse-final colon → . (v7 Sed … begins a sentence)
+1Cor.2.11	punct	high	\v 11 Nam quis hominum scit hominis negōtia, nisi hominis spīritus, quī in eō est? Sīc Deī negōtia nūllus scit, nisi Deī Spīritus.	capital after ?
+1Cor.2.12	punct	high	\v 12 Nōs vērō nōn mundī spīritum accēpimus, sed profectum ā Deō Spīritum, ut intellegāmus, quæ nōbīs largītus Deus est.	verse-final colon → . (v13 Quæ … begins a sentence)
+1Cor.2.14	punct	high	\v 14 Animālis autem homō nōn capit, quæ sunt dīvīnī Spīritūs, quippe quæ sint eī stultitia; itaque nōn potest ea cognōscere, ut quæ sint spīrituāliter exāminanda.	colon → ; (consequence)
+1Cor.3.4	punct	high	\v 4 Cum enim dīcat aliquis: “Ego sum Paulī”; alius: “Ego Apollō”, nōnne carnālēs estis?	colon after the cum-clause → comma
+1Cor.3.5	punct	edge	\v 5 Quis vērō est Paulus? aut quis Apollōs, nisi ministrī, per quōs vōs crēdidistis, prout cuique dedit Dominus?	edge: nisi ministrī answers inside the question (TR ἀλλ' ἢ): one question, not a stray lower case after ?
+1Cor.3.6	punct	high	\v 6 Ego sēvī, Apollōs inrigāvit; sed Deus auxit.	colon → ; (contrast)
+1Cor.3.7	punct	edge	\v 7 Itaque neque sator quidquam est, neque inrigātor, sed quī auget, Deus.	edge: comma closing the relative clause quī auget
+1Cor.3.8	punct	high	\v 8 Sator autem et inrigātor idem sunt; sed uterque suam mercēdem accipiet prō suō labōre.	colon → ; (contrast)
+1Cor.3.9	punct	high	\v 9 Nōs enim Deī sumus adjūtōrēs; vōs Deī agricultūra, Deī ædificium estis.	colon → ; (two joined main clauses)
+1Cor.3.10	punct	high	\p \v 10 Ego prō Deī beneficiō in mē conlātō, ut sapiēns architectus fundāmentum jēcī; alius superstruit. Sed videat quisque, quōmodo superstruat.	colon → ; (contrast)
+1Cor.3.13	punct	high	\v 13 cujusque opus perspicuum fīet. Diēs enim dēclārābit; nam igne patefīet; ac quāle cujusque sit opus, ignis explōrābit.	two colons → ; (reason, consequence)
+1Cor.3.15	punct	edge	\v 15 Sī cujus opus combūrētur, is jactūram facit; quamquam ēvādet ipse quidem, sed sīc, ut per ignem.	edge: colon → ; (corrective quamquam with indicative, a main clause)
+1Cor.3.16	punct	high	\p \v 16 An nescītis vōs Deī esse templum Deīque Spīritum in vōbīs habitāre?	no comma before accusative and infinitive, nor before -que joining them
+1Cor.3.17	punct	high	\v 17 Sī quis Deī templum corrumpet, corrumpet hunc Deus; templum enim Deī sānctum est, quī estis vōs.	colon → ; (a reason, not an explanation led up to)
+1Cor.3.20	punct	high	\v 20 Itemque intellegit Dominus sapientum cōgitātiōnēs esse vānās.	no comma before accusative and infinitive
+1Cor.3.21	punct	high	\v 21 Itaque nēmō glōriētur apud hominēs; omnia enim vestra sunt,	colon → ; (a reason)
+1Cor.3.22	punct	edge	\v 22 et Paulus et Apollōs et Cēphās et mundus et vīta et mors et præsentia et futūra, omnia vestra sunt;	edge: no commas in an et … et list (long list); verse-final colon → ; (v23 autem contrast)

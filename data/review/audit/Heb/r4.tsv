@@ -1,0 +1,27 @@
+id	kinds	confidence	usfm	reason
+Heb.12.1	punct	high	\p \v 1 Proinde nōs quoque, tantō circumsæptī nimbō testium, dēpositō omnī onere ambitiōsōque peccātō, patienter dēcurrāmus prōpositum nōbīs certāmen,	participle phrase marked off; no comma before -que (one ablative absolute)
+Heb.12.6	punct	high	\q1 \v 6 \qt Quem enim amat Dominus, castīgat;\qt* \q2 \qt et verberat, quemcumque fīlium acceptum habet.”\qt*	colon → ; (no speech or explanation follows)
+Heb.12.9	punct	high	\v 9 Ergōne, cum corporum nostrōrum patrēs habērēmus castīgātōrēs, reverēbāmur? Nōn multō magis pārēbimus spīrituum Patrī, ut vīvāmus?	flag: capital after ? (new question, no an); cum clause marked off both sides
+Heb.12.10	punct	high	\v 10 Nam illī ad tempus exiguum, prout iīs vidēbātur, castīgābant; hic vērō ad ūtilitātem, quō ejus sānctitātem participēmus.	colon → ; (contrast)
+Heb.12.11	punct	high	\v 11 Omnis quidem castīgātiō in præsentiā nōn voluptātis, sed dolōris esse cernitur; vērum tandem salūtārem jūstitiæ frūctum reddit iīs, quī per eam sunt exercitātī.	colon → ; (contrast, vērum)
+Heb.12.12	punct	high	\p \v 12 Quōcircā remissās manūs dissolūtaque genua porrigite,	no comma before -que joining objects of one verb
+Heb.12.14	punct	high	\p \v 14 Pācem cum omnibus persequiminī et sānctimōniam, sine quā nēmō Dominum vidēbit,	no comma before et joining objects; verse-final colon → , (15 is a participle continuing the sentence)
+Heb.12.15	punct	high	\v 15 dispicientēs, nē quis Deī favōre careat, nē qua rādīx acerbitātis, sūrsum pullulāns, noceat, per eamque multī contāminentur;	lower case (continues 14); participle phrase marked off both sides
+Heb.12.16	punct	high	\v 16 nē quis sit impudīcus aut profānus, ut Ēsāus, quī prō ūnō cibātū ætātis suæ prærogātīvam addīxit.	no comma before aut joining words of one verb
+Heb.12.18	punct	edge	\p \v 18 Nōn enim accessistis ad palpandum [montem], ārdentemque ignem et cālīginem et tenebrās et procellam,	no comma in the et … et list; comma before ārdentemque kept so palpandum does not seem to govern the fire (edge)
+Heb.12.19	punct	high	\v 19 tubæque sonitum et illam verbōrum vōcem, quam quī audierant, ōrārunt, nē sibi plūra verba fierent.	no comma before et joining objects
+Heb.12.21	punct	edge	\v 21 Cum adeō horribile foret illud spectāculum, ut sē Mōsēs ipse præ timōre tremere dīxerit.	verse-final colon before no speech (reported) → . since 22 begins a sentence; the cum clause stays a fragment (edge)
+Heb.12.24	punct	high	\v 24 et novī fœderis sequestrum Jēsum, et lūstrālem sanguinem, meliōra loquentem quam sanguis Abēlis.	no comma before comparative quam
+Heb.12.25	punct	high	\p \v 25 Vidēte, nē loquentem repudiētis. Nam sī illī nōn effūgērunt, quī ōrācula dantem in terrīs dētrectārunt, multō magis nōs nōn effugiēmus, sī cælestem āversāmur,	colon → , (sī clause closes before its main clause)
+Heb.13.2	punct	high	\v 2 Hospitālitātem oblīviōnī nē mandāte; per hanc enim nōnnūllī īnscienter angelōs hospitiō accēpērunt.	colon → ; (reason with enim)
+Heb.13.4	punct	high	\v 4 Honestum estō mātrimōnium in omnibus intemerātusque lectus. Impudīcōs vērō et adulterōs pūniet Deus.	no comma before -que (shares estō)
+Heb.13.6	punct	high	\m \v 6 Adeō ut nōbīs cōnfīdenter dīcere liceat: \q1 \qt “Dominus mihi dēfēnsor est;\qt* \q2 \qt nōn metuam, nē quid mihi faciant hominēs.”\qt*	colon → ; (consequence)
+Heb.13.7	punct	high	\p \v 7 Mementōte eōrum, quī vōbīs præsunt, quī vōbīs dīvīnam exposuēre doctrīnam; quōrum intuentēs ēventum mōrum, imitāminī fidem.	colon → ;
+Heb.13.8	punct	high	\v 8 Jēsūs Chrīstus et herī et hodiē et īdem est in sempiternum.	no comma in et … et list; verse-final colon → . (9 begins a sentence)
+Heb.13.9	note,punct	edge	\v 9 Variīs peregrīnīsque doctrīnīs nōlīte ferrī. Præclārum vērō est grātiārum āctiōne\f + \fr 13:9 \ft Græcē χάριτι, ‘grātiā’.\f* firmārī animum, nōn cibīs, quibus nihil adjūtī sunt, quī iīs vīxērunt.	no comma before the infinitive (high); note (edge): Greek grace, Castellio thanksgiving
+Heb.13.16	punct	high	\v 16 Beneficentiam autem et līberālitātem oblīvīscī nōlīte; tālibus enim sacrificiīs propitiātur Deus.	colon → ; (reason with enim)
+Heb.13.17	punct	high	\p \v 17 Pārēte vērō gubernātōribus vestrīs, et obsequiminī (nam iī prō animīs vestrīs vigilant, ut ratiōnem redditūrī), ut id cum lætitiā faciant, nōn gementēs; nam id ē rē vestrā nōn esset.	flag paren kept; comma opens the ut clause; colon → ;
+Heb.13.18	para	edge	\p \v 18 Ōrāte prō nōbīs, quī nōs bene nōbīs esse cōnsciōs cōnfīdimus, præclārē nōs in omnibus gerere volentēs.	new section: the writer's own requests; NRSVue breaks here
+Heb.13.21	punct	high	\v 21 vōs rīte compōnat in omnibus rēctē factīs, ad exsequendam suam voluntātem, vōbīs, ut eī vīsum fuerit, faciēns per Jēsum Chrīstum, cui glōria in omnem perennitātem. Āmēn.	colon → . before Āmēn
+Heb.13.22	punct	high	\p \v 22 Quæsō vōs, frātrēs, bonī cōnsulite hunc exhortātōrium sermōnem; nam paucīs scrīpsī vōbīs.	colon → ; (reason)
+Heb.13.23	punct	high	\v 23 Scītōte frātrem Tīmotheum solūtum esse; cum quō, sī quamprīmum vēnerit, vidēbō vōs.	no comma before acc. and inf.; colon → ;

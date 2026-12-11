@@ -1,0 +1,14 @@
+id	kinds	confidence	usfm	reason
+Phlm.1.1	punct	high	\p \v 1 Paulus, Jēsū Chrīstī vīnctus, et Tīmotheus frāter, Philēmonī, cārō amīcō adjūtōrīque nostrō,	no comma before -que inside the apposition
+Phlm.1.2	punct	edge	\v 2 et Appiæ cārissimæ et Archippō commīlitōnī nostrō et ecclēsiæ domūs tuæ,	edge: no comma in an et … et list, though the items carry appositions
+Phlm.1.3	punct	high	\v 3 Grātiam et pācem ā Deō Patre nostrō et Dominō Jēsū Chrīstō.	no comma before et joining the objects of ā (as Titus 1:4)
+Phlm.1.9	punct	high	\v 9 propter cāritātem potius rogō, tālis ego, hoc est, Paulus senex, et nunc etiam Jēsū Chrīstī vīnctus.	verse-final colon → . (1:10 Tē, inquam, rogō begins a sentence)
+Phlm.1.12	punct	high	\v 12 Tū vērō eum, hoc est, mihi intimum recipe\f + \fr 1:12 \ft Cōdicēs antīquiōrēs habent ὃν ἀνέπεμψά σοι αὐτόν, ‘quem tibi remīsī’, sine προσλαβοῦ.\f*.	verse-final colon → . (1:13 Quem ego … begins a sentence)
+Phlm.1.13	punct	high	\v 13 Quem ego volēbam apud mē retinēre, ut mihi tuā vice ministrāret in euangeliī vinculīs.	verse-final colon → . (1:14 Sed … begins a sentence)
+Phlm.1.15	punct	edge	\v 15 Fortassis enim ideō ad tempus abfuit, ut eum reciperēs æternum,	edge: colon → comma, 1:16 continues the sentence (or keep the colon as explanation, lowercase nōn)
+Phlm.1.16	punct	edge	\v 16 nōn jam ut servum, sed plūs quam servum, frātrem etiam mihi cārissimum, nēdum tibi, et carnis et dominicæ religiōnis nōmine.	edge: lowercase, continues 1:15
+Phlm.1.19	punct	high	\v 19 Ego Paulus scrīpsī meā manū, ego dissolvam, ut interim illud tibi nōn dīcam, quod tū mihi etiam tē ipsum dēbēs.	colon → comma before the dependent ut-clause
+Phlm.1.20	punct	high	\v 20 Age, frāter, grātificāre mihi per Dominum, recreā meum animum per Dominum.	vocative marked off
+Phlm.1.21	punct	high	\v 21 Frētus obœdientiā tuā scrīpsī tibi, sciēns tē plūs etiam quam petō factūrum.	colon → comma before the participle; no comma before the acc. and inf. or comparative quam
+Phlm.1.23	punct	high	\p \v 23 Salūtant tē Epaphrās, meæ in Chrīstō Jēsū captīvitātis comes,	verse-final colon → comma: 1:24 has no verb of its own
+Phlm.1.24	punct	high	\v 24 et Mārcus, Aristarchus, Dēmās, Lūcās, collēgæ meī.	lowercase, continues 1:23

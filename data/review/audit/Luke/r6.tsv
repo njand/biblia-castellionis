@@ -1,0 +1,55 @@
+id	kinds	confidence	usfm	reason
+Luke.16.1	punct	high	\p \v 1 Dīxit item suīs discipulīs: “Homō quīdam dīves dispēnsātōrem habēbat, quī apud eum, tamquam quī ejus bona dīlapidāret, dēlātus est.	2.4 tamquam quī clause marked off; verse-final colon → . (v2 begins a sentence)
+Luke.16.2	punct	high	\v 2 Et ille vocātum eum, sīc adlocūtus est: ‘Quid est, quod audiō dē tē? Redde tuæ dispēnsātiōnis ratiōnem; nec enim tibi licēbit amplius dispēnsātōrem esse.’	capital after ?; colon → ; (reason clause, not explanation led up to)
+Luke.16.3	punct	high	\v 3 Tum dispēnsātor sīc sēcum cōgitāre: ‘Quid agam, cum meus erus ā mē dispēnsātiōnem auferat? Fodere nōn valeō, mendīcāre ērubēscō.	cum clause belongs to the question: ? → , ; verse-final colon → . (v4 Sciō begins a sentence)
+Luke.16.4	punct	edge	\v 4 Sciō, quid agam, ut cum abdicātus dispēnsātiōne fuerō, sint, quī mē in suās domōs accipiant.’	indirect question and completing relative (sint, quī) marked off; edge: no comma after ut before the cum clause, by analogy with the ablative-absolute rule
+Luke.16.8	punct	high	\v 8 Itaque laudāvit erus dispēnsātōrem inīquum, quod prūdenter fēcisset. Nam hujus sæculī hominēs sunt in suō genere prūdentiōrēs quam hominēs lūcis.	no comma before comparative quam
+Luke.16.10	punct	high	\v 10 Quī in minimā rē fīdus est, īdem in magnā fīdus est; et quī est in rē minimā injūstus, īdem in magnā injūstus est.	colon → ; (parallel clauses)
+Luke.16.13	punct	high	\v 13 Nūllus famulus potest servīre duōbus dominīs: aut enim alterum ōderit, alterum amābit; aut alterum tuēbitur, alterum contemnet. Nōn potestis et Deō servīre et opibus.”	second colon → ; between alternatives with inner commas; no comma in et … et
+Luke.16.15	punct	high	\v 15 Itaque ille sīc iīs dīxit: “Vōs iī estis, quī vōs hominibus probētis; sed Deus vestrōs animōs nōvit, nam quod est apud hominēs sublīme, id apud Deum est abōminandum.	colon before sed → ;
+Luke.16.16	punct	high	\v 16 Lēx et vātēs usque ad Jōhannem; posteā dīvīnum rēgnum nūntiātur, atque in id omnēs inrumpunt.	colon → ; (contrast)
+Luke.16.17	punct	high	\v 17 Est autem facilius cælum terramque interīre quam lēgis vel ūnum apicem intercidere.	no comma before comparative quam
+Luke.16.18	punct	high	\v 18 Quisquis uxōrem suam dīmittit, et aliam dūcit, adulterat; et quisquis ā virō dīmissam dūcit, adulterat.	colon → ; (parallel clauses)
+Luke.16.22	punct	high	\v 22 Accidit autem, ut morerētur pauper, et ab Angelīs in Abrāhāmī gremium auferrētur. Mortuus est et dīves, et sepultus.	comma before ut completing Accidit
+Luke.16.25	punct	high	\v 25 At Abrāhāmus: ‘Nāte,’ inquit, ‘meminerīs et tē tuīs bonīs in vītā tuā, et Lāzarum malīs esse dēfūnctum. Nunc et hīc in sōlātiō, et tū in dolōre es.	colon before capital Nunc (new sentence) → .
+Luke.17.1	punct	high	\p \v 1 Dīxit autem discipulīs: “Nōn possunt nōn ēvenīre offēnsiōnēs; sed væ eī, per quem ēveniunt.	colon before sed → ; relative marked off; verse-final colon → . (v2 begins a sentence)
+Luke.17.2	punct	high	\v 2 Satius esset eī, circumjectā ejus collō asināriā molā, in mare dējicī quam vel minimum hōrum offendere.	no comma before comparative quam
+Luke.17.3	punct	high	\v 3 Cavēte vōbīs. Quod sī in tē peccāverit tuus frāter, reprehende eum; et sī eum pæniteat, ignōsce eī.	colon → ; (parallel clauses)
+Luke.17.6	punct	high	\v 6 Et Dominus: “Sī tantum fideī habērētis,” inquit, “quantum est grānum sināpis, et huic caprifīcō jubērētis, ut exstirpārētur, et in marī plantārētur, obœdīret vōbīs.	comma before ut completing jubērētis
+Luke.17.7	para	edge	\p \v 7 “Quis autem vestrum est, quī sī arantem aut pāscentem servum habeat, eum rūre reversum prōtinus accubitum īre jubeat?	edge: new parable (servant) after the mustard-seed saying, NRSVue breaks; v6 already left open, so “ reopens
+Luke.17.8	punct	edge	\v 8 Ac nōn potius sīc eī dīcat: ‘Parā, quod ego cēnem, accīnctusque mihi ministrā, dōnec comēderō, ac biberō; posteā comedēs ac bibēs tū’?	relative marked off; colon → ; edge: Ac nōn potius … dīcat is a direct question (Greek ends ;), so ? after the closing quote
+Luke.17.10	punct	high	\v 10 Sīc et vōs, cum omnia vōbīs mandāta fēceritis, dīcite vōs inūtilēs esse servōs, quī, quod dēbueritis facere, fēceritis.”	inner relative quod … facere marked off both sides
+Luke.17.13	punct	high	\v 13 et sublātā vōce dīxērunt: “Jēsū præceptor, miserēre nostrī.”	comma after the vocative
+Luke.17.15	punct	high	\v 15 Ūnus autem eōrum, sē sānātum esse vidēns, rediit, Deum magnā vōce conlaudāns.	verse-final colon → . (v16 Et ad … begins a sentence)
+Luke.17.17	punct	high	\v 17 At Jēsūs sīc locūtus est: “Nōnne decem pūrgātī sunt? Ubi vērō sunt novem?	capital after ?
+Luke.17.18	punct	high	\v 18 Nūllumne repertum esse, quī sit ad glōriam Deō tribuendam reversus, nisi hunc aliēnigenam?”	relative clause marked off
+Luke.17.21	punct	high	\v 21 aut hīc illīcve esse dēmōnstrētur. Scītōte enim dīvīnum rēgnum intrā vōs esse.”	no comma before an accusative and infinitive
+Luke.17.22	para	high	\p \v 22 Tum discipulōs adloquēns: “Veniet tempus,” inquit, “cum vel ūnum Fīliī Hominis diērum cernere cupiētis, nec vidēbitis.	new speech to a new audience (disciples, after the Pharisees); NRSVue breaks
+Luke.17.23	punct	high	\v 23 Vōbīsque hīc aut illīc adesse dīcētur; nōlīte adīre, nec īnsequī.	colon → ; (consequence, not explanation)
+Luke.17.25	punct	high	\v 25 sed prius oportet eum multa patī, et improbārī ab hāc nātiōne.	verse-final comma → . (v26 Ac quemadmodum begins a sentence)
+Luke.17.28	punct	high	\v 28 Similiter, ut et Lōtī temporibus accidit: comedēbant, bibēbant, emēbant, vēndēbant, plantābant, ædificābant.	verse-final colon → . (v29 Quō vērō begins a sentence)
+Luke.17.33	punct	high	\v 33 Quī animam suam servāre cōnābitur, eam perdet; et quī eam perdiderit, cōnservābit.	colon → ; (parallel clauses)
+Luke.17.36	punct	high	\v 36 [Duōrum, quī rūrī erunt, alter adsūmētur, alter relinquētur.]”	relative clause marked off, as v35
+Luke.17.37	punct	high	\v 37 Et illī eum adloquentēs: “Ubi, Domine?” inquiunt. Quibus ille: “Ubi corpus,” inquit, “erit, eō etiam aquilæ coībunt.”	comma before the vocative
+Luke.18.4	punct	high	\v 4 Ille vērō aliquamdiū nōluit. Sed posteā sīc sēcum dīxit: ‘Etsī nec Deum metuō, nec hominēs revereor,	verse-final colon → , (the Etsī clause runs on to Tamen in v5)
+Luke.18.5	punct	high	\v 5 Tamen quia mihi negōtium facessit hæc vidua, eam vindicābō, nē mē, adsiduē ventitāns, obtundat.’”	participle phrase marked off both sides
+Luke.18.7	punct	high	\v 7 Ergō Deus ēlēctōs suōs, ad sē diēs noctēsque quirītantēs, nōn ulcīscētur? Et tam erit in eōs difficilis?	capital after ?
+Luke.18.8	punct	high	\v 8 Scītōte eum citō ultūrum esse eōs. Cēterum Fīlius Hominis, cum veniet, scīlicet fidem in terrīs inveniet?”	cum clause marked off
+Luke.18.11	punct	edge	\v 11 Ibi Pharisæus hæc apud sē precābātur: ‘Deus, agō tibi grātiās, quod nōn sum quālēs reliquī hominum, rapācēs, injūstī, adulterī, aut etiam quālis hic pūblicānus.	comma after the vocative; edge: colon before aut etiam quālis → , (no finite verb, not an explanation)
+Luke.18.12	punct	high	\v 12 Jejūnō bis intrā singula Sabbata; decumās dō omnium, quæ possideō.’	colon → ; relative marked off
+Luke.18.13	punct	high	\v 13 At pūblicānus, procul absistēns, nē oculōs quidem in cælum attollere audēbat, sed sibi pectus tundēbat, dīcēns: ‘Deus, propitius estō mihi sontī.’	participle phrase marked off; comma after the vocative
+Luke.18.14	punct	high	\v 14 Scītōte hunc approbātum dēscendisse domum suam; illum nōn item. Nam quisquis sē ipsum extulerit, dēprimētur; et quī sē dēpresserit, extollētur.”	no comma before an accusative and infinitive; colons → ; (contrast, parallel clauses)
+Luke.18.16	punct	high	\v 16 At Jēsūs, arcessītīs parvulīs: “Sinite,” inquit, “puerōs ad mē venīre, et eōs nē prohibēte: tālium enim est dīvīnum rēgnum.	ablative absolute marked off
+Luke.18.17	punct	high	\v 17 Hoc vōbīs cōnfirmō: quī dīvīnum rēgnum nōn accēperit ut puer, is in id nōn intrābit.”	comma → colon before the statement Hoc leads up to (as 17:34 Hoc vōbīs dīcō:)
+Luke.18.18	punct	high	\p \v 18 Item interrogāvit eum quīdam, quī magistrātum gerēbat, hīs verbīs: “Magister bone, quid faciendō vītam cōnsequar æternam?”	relative clause marked off
+Luke.18.20	punct	high	\v 20 Præcepta nōstī: \qt ‘Nē adulterātō, nē occīditō, nē fūrātor, nē falsum testimōnium dīcitō, tuum patrem et mātrem honōrātō.’\qt*”	colons inside a list → commas (as Mark 10:19)
+Luke.18.22	punct	high	\v 22 Hīs audītīs, Jēsūs inquit eī: “Adhūc ūnum tibi deest: quidquid habēs, vēnde, et dispertīre pauperibus, habitūrus in cælō thēsaurum; deinde ades, et mē sequere.”	relative clause marked off; second colon → ;
+Luke.18.23	punct	high	\v 23 At ille, hīs audītīs, trīstis est factus, quippe quī prædīves esset.	colon → , before a dependent clause (quippe quī)
+Luke.18.24	form, punct	high	\v 24 Eum [trīstem factum] vidēns Jēsūs, dīxit: “Ō quam difficulter, quī pecūniās habent, in dīvīnum rēgnum intrābunt!	TR-only περίλυπον γενόμενον bracketed (decision 52; SBLGNT lacks, NRSVue footnote); Ō quam = how! → !
+Luke.18.25	punct	high	\v 25 Facilius est enim rudentem\f + \fr 18:25 \ft Græcē κάμηλος, ‘camēlus’; Castelliō fūnem nauticum intellegit.\f* per acūs forāmen trājicī quam dīvitem in dīvīnum intrāre rēgnum.”	no comma before comparative quam
+Luke.18.29	punct	high	\v 29 Et ille: “Hoc certō scītōte,” inquit iīs, “nēminem esse, quī domum, quī parentēs, quī frātrēs, quī uxōrem, quī līberōs dīvīnī rēgnī causā relīquerit,	relative clause marked off
+Luke.18.30	punct	high	\v 30 quīn sit et in hōc tempore sæpe conduplicāta et in futūrō sæculō vītam æternam cōnsecūtūrus.”	no comma in et … et
+Luke.18.31	punct	high	\p \v 31 Adsūmptīs autem duodecim, dīxit iīs: “Ēn ascendimus Hierosolyma, et Fīliō Hominis accident plānē omnia, quæ sunt ā vātibus scrīpta.	relative clause marked off
+Luke.18.36	punct	high	\v 36 Is, prætereuntem hominum turbam audiēns, scīscitātus est, quid illud esset.	participle phrase and indirect question marked off
+Luke.18.37	punct	high	\v 37 Cumque eī indicātum esset Jēsum Nāzarēnum præterīre,	no comma before an accusative and infinitive
+Luke.18.40	punct	high	\v 40 Tum Jēsūs restitit, et eum ad sē dūcī imperāvit. Ac ubi ille accessit, sīc eum interrogāvit:	colon → . (a new action)

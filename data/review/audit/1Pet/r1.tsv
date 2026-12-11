@@ -1,0 +1,68 @@
+id	kinds	confidence	usfm	reason
+1Pet.1.4	punct	high	\v 4 ad immortālem, impollūtam et inviētam hērēditātem, vōbīs in cælīs repositam,	no comma before et joining the last adjective of a list (as 4:3)
+1Pet.1.7	punct	high	\v 7 ut explōrāta vestra fidēs, aurō (quod perit, et igne explōrātur) longē pretiōsior inveniātur, ad laudem et glōriam et honōrem tum futūrum, cum exsistet Jēsūs Chrīstus.	no comma in an et … et list
+1Pet.1.8	punct	high	\v 8 Quem vōs nōn vīsum amātis; dē quō jam, nōn eum videntēs, sed eī cōnfīdentēs, incrēdibilī et glōriōsā lætitiā gestītis,	colon → ; (two clauses joined, no explanation)
+1Pet.1.10	para	edge	\p \v 10 Quam salūtem exquīsīvērunt ac perscrūtātī sunt vātēs, quī dē cōnferendō in vōs beneficiō vāticinātī sunt,	para: turn to the prophets, new sentence; NRSVue breaks here
+1Pet.1.11	punct	high	\v 11 scrūtantēs, quodnam aut quāle tempus indicāret Chrīstī Spīritus, quō erant præditī, præsignificāns et Chrīstī supplicia et deinde secūtūram glōriam.	no comma in an et … et list
+1Pet.1.14	punct	high	\v 14 ut obœdientēs fīliī, nōn vōs superiōribus ignōrantiæ vestræ cupiditātibus accommodantēs,	; → , (participle phrases, not main clauses; sed follows)
+1Pet.1.15	punct	edge	\v 15 sed, quemadmodum quī vōs vocāvit, sānctus est, ita vōs quoque sānctōs vōs in omnī vītā præbentēs,	colon → , before the causal quandoquidem clause (16)
+1Pet.1.16	punct	edge	\v 16 quandoquidem scrīptum est: \qt “Sānctī estōte; nam ego sum sānctus.”\qt*	quandoquidem is subordinate (διότι): lowercase after 15's comma; inside the quotation colon → ; before nam
+1Pet.1.18	punct	high	\v 18 scientēs nōn vōs cadūcīs rēbus, argentō aut aurō, ex vānīs istīs patriīs mōribus esse līberātōs,	no comma before an accusative and infinitive
+1Pet.1.20	punct	high	\v 20 prōvīsī ante orbem conditum, exhibitī autem ultimīs temporibus propter vōs,	colon → , between two participles (μὲν … δέ)
+1Pet.1.22	note,punct	edge	\p \v 22 Lūstrāte obœdiendō vēritātī vestrōs animōs, [per Spīritum] ad frāternum amōrem nōn fictum; et [pūrā] mente inter vōs impēnsē amāte,	pūrā is the TR's καθαρᾶς alone (SBLGNT ἐκ καρδίας): bracket like [per Spīritum] (decision 52); colon → ;
+1Pet.1.23	punct	high	\v 23 renātī nōn ex mortālī, sed immortālī sēmine, per sermōnem vīventem Deī et manentem [in sempiternum].	no comma before et joining two participles of one noun
+1Pet.1.24	punct	high	\v 24 Nam \q1 \qt “Mortālēs quidem omnēs sunt herbæ similēs,\qt* \q2 \qt omnisque hominis glōria est velut herbæ flōs.\qt* \q1 \qt Āret herba, caditque flōs;\qt*	colon → ; before the contrast at (25)
+1Pet.2.1	punct	high	\p \v 1 Ergō dēpositō omnī vitiō omnīque fallāciā et simulātiōnibus et invidiīs et omnibus maledīcentiīs,	no comma before -que or in an et … et list
+1Pet.2.2	punct	high	\v 2 ut recēns nātī īnfantēs, ratiōnāle et aliēnum ā fraude lac appetite, ut eō grandēscātis ad salūtem,	colon → , before the sī clause (3)
+1Pet.2.3	punct	high	\v 3 sī modo sēnsistis Dominum esse benignum.	sī clause continues 2: lowercase; no comma before the accusative and infinitive; sentence ends (Greek .), 4 begins one
+1Pet.2.4	para,punct	edge	\p \v 4 Ad quem (lapidem vīvum, ab hominibus improbātum, Deō lēctum et eximium) accēdentēs,	new sentence after 3: capital; para (edge): NRSVue breaks here, the Latin turns to the living stone
+1Pet.2.7	punct	high	\m \v 7 Vōbīs quidem fīdentibus, eximius est; at diffīdentibus, \q1 \qt “quem lapidem strūctōrēs improbārunt,\qt* \q2 \qt is ad angulī caput adhibitus est,”\qt* \q1 et \qt “lapis, in quem impingant,\qt* \q2 \qt et petra, in quam inlīdant,”\qt*	colon → ; before at (contrast)
+1Pet.2.9	punct	high	\p \v 9 At vōs lēctum genus estis, rēgāle sacerdōtium, sāncta gēns, populus adquīsītus, ut virtūtēs prædicētis ejus, quī vōs ex tenebrīs in suam lūcem admīrābilem vocāvit.	verse-final colon → . (10 begins a sentence with Quī)
+1Pet.2.10	punct	high	\v 10 Quī aliquandō nōn populus, nunc Deī populus estis; quī misericordiam nōn cōnsecūtī, nunc misericordiam estis cōnsecūtī.	colon → ; between parallel clauses
+1Pet.2.11	punct	high	\p \v 11 Cārissimī, cohortor, ut inquilīnōs ac peregrīnōs: abstinēte vōs ā corporeīs cupiditātibus, quæ contrā animum mīlitant,	12 has no main verb (participle, Greek ἔχοντες): . → ,
+1Pet.2.12	punct	high	\v 12 honestē vōs gerentēs apud exterōs, ut prō eō, quod vōbīs tamquam maleficīs dētrahunt, rēctē facta cōnsīderantēs, honōrent Deum in diē cūrātiōnis.	continues 11: lowercase; participle phrase with words of its own marked off
+1Pet.2.13	punct	high	\p \v 13 Itaque omnibus pārēte persōnīs hūmānīs propter Dominum: et rēgī, ut potestāte pollentī,	et … et list (εἴτε … εἴτε) runs on into 14: colon → ,
+1Pet.2.14	punct	high	\v 14 et prætōribus, ut ab eō tum ad maleficōrum ultiōnem, tum ad beneficōrum laudātiōnem missīs.	second member of 13's et … et list: lowercase
+1Pet.2.17	punct	high	\v 17 Omnēs honōrāte, frāternitātem amāte, verēminī Deum, rēgem honōrāte.	colons → , in a list without conjunctions (Greek commas)
+1Pet.2.20	punct	high	\v 20 Nam quæ glōria est, sī peccantēs cædī vōs sustinētis? At sī rēctē facientēs tolerātis injūriam, hoc vērō grātiam merētur apud Deum.	comma before the sī clause
+1Pet.2.22	punct	high	\v 22 Quī peccātum nūllum commīsit, nec exstitit in ejus ōre dolus.	verse-final colon → . (23 begins with Quī)
+1Pet.2.23	punct	high	\v 23 Quī convīciantibus convīcia nōn regerēbat, injūriam patiēns nōn minābātur, sed rem jūstē jūdicātūrō committēbat.	verse-final colon → . (24 begins with Quī)
+1Pet.2.24	punct	high	\v 24 Quī peccāta nostra ipse suō corpore sustulit in patibulum, ut peccātīs dēfūnctī, jūstitiæ vīvāmus; cujus vībīce vōs estis sānātī.	colon → ; (Greek ·)
+1Pet.2.25	punct	high	\v 25 Erātis enim quasi pālantēs ovēs; sed nunc ad pāstōrem vōs et animōrum vestrōrum cūrātōrem convertistis.	colon → ; before sed; no comma before et joining two objects
+1Pet.3.1	punct	high	\p \v 1 Similiter uxōrēs, vestrīs pārēte virīs, ut, quibus ōrātiōne nōn persuādētur, iī per uxōrum mōrēs absque ōrātiōne lucrifīant,	relative clause marked off on both sides
+1Pet.3.3	punct	high	\v 3 Estō autem vester ōrnātus nōn exterior ille in capillōrum cincinnīs et aurī circumpositū aut palliōrum amictū positus,	no comma before et/aut joining words that share a verb; colon → , before the contrasting sed (4)
+1Pet.3.4	punct	high	\v 4 sed mentis occultus homō, cum mītis et quiētī animī sincēritāte, quæ rēs magnī est in Deī cōnspectū pretiī.	sed continues 3's nōn … (Greek ἀλλʼ): lowercase
+1Pet.3.6	punct	high	\v 6 ut Sara obœdīvit Abrāhāmō, dominum eum appellāns; cujus factæ estis fīliæ, dum bene facitis, et nūllō pavōre terrēminī.	colon → ; (Greek ·)
+1Pet.3.7	punct	high	\p \v 7 Virī, itidem habitāte scienter cum uxōribus, muliebrī vāsī, ut īnfirmiōrī, tribuentēs honōrem, ut multiplicis beneficiī et vītæ cohērēdēs, nē vestræ precēs impediantur.	vocative marked off (as uxōrēs, 3:1)
+1Pet.3.9	punct	high	\v 9 nōn malum malō aut convīcium convīciō rependentēs, sed ē contrāriō fausta precantēs, scientēs ad hoc vocātōs esse vōs, ut fēlīcitātem obtineātis.	no comma before aut joining objects of one verb; colon → , between participles; no comma before the accusative and infinitive
+1Pet.3.10	punct	high	\v 10 Nam \q1 \qt “Quī vītæ cupidus est,\qt* \q2 \qt et fēlīcia vidēre vult tempora,\qt* \q1 \qt coerceat linguam suam ā malitiā,\qt* \q2 \qt et labra sua ā loquendō fraudulenter;\qt*	colon → ; (no explanation follows; Greek ,)
+1Pet.3.11	punct	high	\q1 \v 11 \qt Dēclīnet malum, et faciat bene;\qt* \q2 \qt studeat pācī, eamque persequātur.\qt*	colon → ; between joined commands
+1Pet.3.12	punct	high	\q1 \v 12 \qt Habet enim Dominus oculōs intentōs in jūstōs,\qt* \q2 \qt et aurēs ad eōrum implōrātiōnem;\qt* \q1 \qt faciem autem habet Dominus intentam\qt* \q2 \qt in maleficōs.”\qt*	colon → ; before the contrast (autem)
+1Pet.3.13	para	edge	\p \v 13 Ecquis vērō est, quī vōs lædat, sī bonitātis imitātōrēs sītis?	\m → \p, para moved from 14 to 13 (NRSVue): the application of the psalm begins here; 14 Quamquam answers 13
+1Pet.3.14	para	edge	\v 14 Quamquam etiam sī propter jūstitiam ferātis injūriam, fēlīcēs estis. \qt “Quæ vērō metuunt illī, vōs nē metuite, nēve turbāminī,”\qt*	para moved to 13 (one unit; see 13)
+1Pet.3.16	punct	high	\v 16 vōbīs bene cōnsciī, ut, cum nunc dē vōbīs, [ceu maleficīs,] maledīcant, contrā fīat, ut pudeat eōs, quī vestrōs bonōs in chrīstiānitāte mōrēs incessunt.	cum clause marked off on both sides
+1Pet.3.17	punct	edge	\v 17 Præstat enim rēctē facientēs, sī ita ferat Deī voluntās, adversa patī quam prāvē facientēs,	no comma before comparative quam; verse-final colon → , before the causal sīquidem clause (18)
+1Pet.3.18	punct	edge	\v 18 sīquidem Chrīstus quoque semel prō nōbīs\f + \fr 3:18 \ft Græcē περὶ ἁμαρτιῶν, ‘prō peccātīs’.\f* passus est, jūstus prō injūstīs, quō nōs ad Deum addūceret, carne necātus, Spīritū in vītam revocātus.	sīquidem subordinate (Greek ὅτι), continues 17: lowercase; verse-final colon → . (19 begins with In quō)
+1Pet.3.20	punct	high	\v 20 quī ōlim nōn pāruerant, cum semel exspectāret Deī clēmentia, temporibus Nōæ, cum exstruerētur arca; in quā paucæ, hoc est, octō animæ in aquā cōnservātæ sunt.	colon → ; before the relative in quā
+1Pet.3.22	punct	high	\v 22 quī est ad Deī dextram, profectus in cælum, angelīs eī et potestātibus potentātibusque subjectīs.	no comma before et joining nouns of one ablative absolute
+1Pet.4.1	punct	high	\p \v 1 Igitur Chrīstō [prō vōbīs] carne supplicium passō, vōs quoque eādem mente armāminī, sīquidem, quī carne supplicium tulit, is peccāre dēsiit,	colon → , before the causal sīquidem clause (Greek ὅτι); relative clause marked off on both sides
+1Pet.4.3	punct	high	\v 3 Satis est enim nōbīs præteritō vītæ tempore extrāneīs mōrem gessisse, versantēs in libīdinibus, cupiditātibus, vīnolentiīs, cōmessātiōnibus, pōtātiōnibus et nefāriīs deastrōrum cultūrīs.	no comma before et joining the last of a list governed by one preposition
+1Pet.4.4	punct	high	\v 4 Atque id sānē mīrantur illī, nōn concurrere vōs ad eandem luxuriæ profūsiōnem, et maledīcunt,	5 is a participle phrase without a verb of its own: verse-final colon → ,
+1Pet.4.5	punct	high	\v 5 redditūrī ratiōnem eī, quī et vīvōs est et mortuōs jūdicātūrus.	continues 4: lowercase
+1Pet.4.7	punct	high	\p \v 7 Omnium autem fīnis īnstat. Quōcircā este frūgī et ad supplicātiōnēs sōbriī,	no comma before et joining two predicates of one verb
+1Pet.4.8	punct	high	\v 8 ac ante omnia mūtuam cāritātem intentam habēte; nam cāritās multa peccāta tegit.	colon → ; before nam
+1Pet.4.11	punct	edge	\v 11 Sī quis loquitur, ut dīvīna ōrācula; sī quis subministrat, ut ex facultāte, quam Deus suppeditet, quō in cūnctīs celebrētur Deus per Jēsum Chrīstum, cujus est glōria et imperium in perpetua sæcula. Āmēn.	colon → ; between the parallel sī clauses (high); colon → . before Āmēn (edge: the book's convention?)
+1Pet.4.12	punct	high	\p \v 12 Cārissimī, nōlīte istud incendium, quod vestrī perīclitandī grātiā vōbīs accidit, quasi novum aliquid vōbīs ūsū veniat, admīrārī,	verse-final colon → , before the contrasting sed (13; Greek ἀλλὰ)
+1Pet.4.13	punct	high	\v 13 sed quātenus Chrīstī suppliciōrum participēs estis, gaudēte, ut tum quoque, cum exsistet ejus glōria, lætitiā exsultētis.	sed continues 12's nōlīte: lowercase
+1Pet.4.15	punct	high	\v 15 Absit enim, ut aliquis vestrum suppliciō adficiātur ut homicīda aut fūr aut facinorōsus aut ut aliēnī appetēns.	no comma in an aut … aut list; verse-final colon → . (16 begins a sentence with At)
+1Pet.4.16	punct	edge	\v 16 At sī ut Chrīstiānus, nē pudeat eum, quīn Deum hāc in parte condecoret,	verse-final colon → , before the causal quandoquidem clause (17; Greek ὅτι)
+1Pet.4.17	punct	edge	\v 17 quandoquidem ejusmodī tempus est, ut pœna ā dīvīnā domō incipiat. Quod sī capitur ā nōbīs initium, quis futūrus est exitus eōrum, quī dīvīnō nōn pārent euangeliō?	quandoquidem subordinate, continues 16: lowercase (as 1:16)
+1Pet.5.2	punct	high	\v 2 pāscite istud ovīle Chrīstī\f + \fr 5:2 \ft Græcē τὸ ποίμνιον τοῦ θεοῦ, ‘ovīle Deī’.\f*, id nōn invītī, sed sponte cūrantēs; nōn avārē, sed alacriter;	3 continues the list of manners (Greek μηδʼ): verse-final colon → ; like the one before it
+1Pet.5.3	punct	high	\v 3 neque ut gregibus imperantēs, sed ut quī ovīlis exempla sītis.	continues 2's list: lowercase
+1Pet.5.5	punct	high	\p \v 5 Similiter jūniōrēs, pārēte seniōribus, et omnēs invicem [obsequendō,] modestiā ōrnāminī; nam \q1 \qt “Deus et superbīs adversātur,\qt* \q2 \qt et modestōrum fautor est.”\qt*	vocative marked off (as 3:1); colon → ; before nam
+1Pet.5.7	punct	high	\v 7 omnī vestrī cūrā in eum rejectā, quippe cui cūræ sītis.	colon → , before the causal relative clause (quippe cui; Greek ὅτι)
+1Pet.5.8	punct	high	\p \v 8 Sōbriī este, vigilāte; nam adversārius noster\f + \fr 5:8 \ft Græcē ὑμῶν, ‘vester’.\f* diabolus, ut leō rūgiēns, circuit, quærēns, quem dēvoret.	colon → ; before nam; the comparison ut leō rūgiēns marked off on both sides (else a comma parts subject and verb)
+1Pet.5.9	punct	high	\v 9 Cui resistite fidē firmī, scientēs eadem vestrīs, quī in orbe dēgunt, frātribus ūsū venīre patienda.	no comma before the accusative and infinitive
+1Pet.5.11	punct	edge	\v 11 Eī [glōria et] imperium in perpetua sæcula. Āmēn.	colon → . before Āmēn (edge, as 4:11)
+1Pet.5.12	punct	high	\p \v 12 Per Silvānum, vōbīs fīdum, ut arbitror, frātrem, paucīs scrīpsī, commonefaciēns et testificāns istud esse vērum Deī beneficium, in quō stātis.	no comma before the accusative and infinitive
+1Pet.5.14	punct	edge	\v 14 Salūtāte inter vōs cāritātis ōsculō. Pāx vōbīs, quotquot estis in Chrīstō [Jēsū. Āmēn.]	colon → . before Āmēn, inside the TR bracket (edge, as 4:11)

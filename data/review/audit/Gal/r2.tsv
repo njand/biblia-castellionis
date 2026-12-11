@@ -1,0 +1,26 @@
+id	kinds	confidence	usfm	reason
+Gal.4.1	punct	high	\p \v 1 Sīc autem dīcō: quamdiū hērēs puer est, nihil differt ā servō, et tamen est omnium dominus.	verse-final colon → . (4:2 begins a sentence, Sed)
+Gal.4.7	punct	edge	\v 7 Itaque nōn jam servus es, sed fīlius; quod sī fīlius, etiam hērēs Deī per Chrīstum\f + \fr 4:7 \ft Cōdicēs antīquiōrēs habent κληρονόμος διὰ θεοῦ, ‘hērēs per Deum’.\f*.	colon → ; (consequence, not explanation); edge: comma after the elliptic sī clause
+Gal.4.10	punct	high	\v 10 Diēs observātis et mēnsēs et tempora et annōs.	no comma in an et … et list sharing one verb
+Gal.4.12	para	edge	\p \v 12 Este meī similēs, quoniam et ego sum vestrī. Frātrēs, ōrō vōs. Nūllam mihi fēcistis injūriam.	edge: the Latin turns from reproach to personal appeal; NRSVue breaks here
+Gal.4.19	punct	edge	\p \v 19 Fīliolī meī, quōs iterum parturiō, dōnec fōrmētur in vōbīs Chrīstus,	edge: vocative + relative have no verb of their own; the colon → comma, the sentence goes on in 4:20
+Gal.4.20	punct	edge	\v 20 vellem equidem nunc apud vōs adesse vōcemque meam mūtāre, quoniam in vōbīs dubitō.	edge: lower case after 4:19's comma; no comma before -que joining infinitives under one verb (high)
+Gal.4.22	punct	high	\v 22 Scrīptum est enim Abrāhāmum duōs habuisse fīliōs, ūnum ex ancillā, alterum ex līberā.	no comma before the accusative and infinitive; verse-final colon → . (4:23 begins Quōrum)
+Gal.4.24	punct	high	\v 24 Quæ rēs aliud significant. Nam eæ sunt duo fœdera: ūnum ā monte Sīnā, in servitūtem gignēns, vidēlicet Hagar.	verse-final colon → . (4:25 begins Nam)
+Gal.4.26	note	high	\v 26 At superior Hierosolyma lībera est, quæ māter est [omnium] nostrum.	TR-only πάντων bracketed (decision 52); SBLGNT and NRSVue lack it
+Gal.4.27	punct	high	\v 27 Scrīptum est enim: \q1 \qt “Lætāre, sterilis,\qt* \q2 \qt quæ nōn paris;\qt* \q1 \qt ērumpe in clāmōrem,\qt* \q2 \qt quæ nōn ēnīteris.\qt* \q1 \qt Nam plūrēs futūrī sunt dēsertæ nātī\qt* \q2 \qt quam virum habentis.”\qt*	vocative sterilis marked off; colon between parallel commands → ;; no comma before comparative quam
+Gal.4.29	punct	high	\v 29 Sed ut tunc, quī hūmānitus erat genitus, genitum dīvīnitus īnfestābat, ita fit etiam nunc.	ut … ita: colon → comma closing the ut clause
+Gal.4.30	punct	high	\v 30 Vērum quid ajunt litteræ? \qt “Ējice ancillam ejusque fīlium: nōn enim hērēs erit ancillæ fīlius cum līberæ fīliō.”\qt*	no comma before -que joining two objects of one verb
+Gal.5.7	punct	high	\v 7 Currēbātis bene. Quis vōs impedīvit, quō minus vēritātī obtemperārētis?	statement and question are two sentences: comma → . and capital
+Gal.5.12	punct	high	\v 12 Ō utinam excīdantur, quī vōs inquiētant!	ō exclaims: . → !
+Gal.5.16	punct	edge	\p \v 16 Dīcō autem: obtemperāte Spīrituī, nēve carnis cupiditātem exsequiminī.	edge: colon before the command that dīcō announces (as 4:1 Sīc autem dīcō:)
+Gal.5.17	punct	high	\v 17 Carō enim, contrā quam Spīritus, et Spīritus, contrā quam carō, concupīscit. Atque hæc ita sunt inter sēsē contrāria, ut nōn, quæ velītis, ea faciātis.	relative clause quæ velītis marked off both sides
+Gal.5.21	punct	edge	\v 21 invidiæ, [homicīdia,] ēbrietātēs, cōmessātiōnēs et hīs similia. Quæ quī faciunt, hoc vōbīs prædīcō, quemadmodum jam prædīxī, iī dīvīnum rēgnum nōn obtinēbunt.	no comma before et closing the list (high); edge: colon → . (the warning is not an explanation of the list) and the parenthesis set off by commas instead of ( )
+Gal.5.22	para	edge	\p \v 22 At Spīritūs frūctus est cāritās, gaudium, pāx, clēmentia, benignitās, bonitās, fidēs,	edge: At turns from the flesh's works to the Spirit's fruit; NRSVue breaks here
+Gal.5.23	punct	high	\v 23 lēnitās, continentia; contrā tālia nōn est lēx.	colon after the list's end is not before a list or explanation → ;
+Gal.6.4	punct	high	\v 4 Explōret autem suum quisque opus; ita dēmum in sē ipsō tantum, quod glōriētur, habēbit, nōn in alterō.	two main clauses joined in sense (consequence): comma → ;
+Gal.6.6	para	edge	\p \v 6 Commūnicet autem, quī doctrīnā ērudītur, cum eō, ā quō ērudītur, omnia bona.	edge: new precept (support of teachers); NRSVue breaks here
+Gal.6.10	punct	high	\v 10 Ergō ut tempus habēmus, benefaciāmus cum omnibus, tum maximē fideī domesticīs.	no comma between the verb and its cum … tum complement
+Gal.6.13	punct	high	\v 13 Nam nē ipsī quidem, quī circumcīduntur, lēgī pārent; sed ideō vōs circumcīdī volunt, ut in vestrā carne glōrientur.	colon before sed is no explanation → ;
+Gal.6.17	para	edge	\p \v 17 Deinceps nēmō mihi negōtia facessat: ego enim [Dominī nostrī] Jēsū [Chrīstī] notās in corpore meō gestō.	edge: closing plea; NRSVue breaks here
+Gal.6.18	para	edge	\p \v 18 Dominī nostrī Jēsū Chrīstī grātia adsit animīs vestrīs, frātrēs. Āmēn. \cls Ad Galatās scrīpta est Rōmæ.	edge: the closing blessing as its own paragraph; NRSVue breaks here

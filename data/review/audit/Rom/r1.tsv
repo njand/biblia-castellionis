@@ -1,0 +1,55 @@
+id	kinds	confidence	usfm	reason
+Rom.1.3	punct	high	\v 3 dē Fīliō suō, ortō ex Dāvīdis sēmine, quod ad carnem attinet,	colon → , (the apposition runs on into 4)
+Rom.1.4	punct	high	\v 4 dēfīnītō Deī Fīliō cum potentiā secundum Spīritum Sānctificum, dum ex mortuīs resurgit Jēsūs Chrīstus, Dominus noster,	continues 3: capital → dēfīnītō; final colon → , (5 is a relative clause)
+Rom.1.5	punct	high	\v 5 per quem grātiam sumus et apostolātum adeptī, ut obœdiātur fideī ob ejus nōmen apud omnēs gentēs,	relative clause continues the sentence: Per → per
+Rom.1.6	punct	edge	\v 6 in quibus vōs quoque estis vocātī Jēsū Chrīstī,	edge: final colon → , so the address in 7 completes the salutation's one sentence
+Rom.1.7	punct	edge	\v 7 omnibus, quī Rōmæ estis, Deō cārīs, vocātīs sānctīs, grātiam et pācem ā Deō Patre nostrō et Dominō Jēsū Chrīstō.	edge: Omnibus → omnibus (with 6); no comma before et joining Deō Patre / Dominō
+Rom.1.9	punct	high	\v 9 Testis enim mihi Deus est, quem ex animō in ejus Fīliī euangeliō colō, mē sine intermissiōne mentiōnem vestrī facere semper in meīs supplicātiōnibus,	parentheses → commas round the relative clause
+Rom.1.10	punct	high	\v 10 precantem, ut, quod Deī voluntāte fīat, tandem aliquandō commoditātem adipīscar itineris, ad vōs vīsendōs.	parentheses → commas round the relative clause
+Rom.1.13	punct	edge	\v 13 Nōlō enim vōs ignōrāre, frātrēs: mē sæpe statuisse adīre vōs, sed hāctenus prohibitus sum, ut profectum aliquem apud vōs quoque faciam, quemadmodum apud cēterās nātiōnēs.	edge: parentheses → commas; the ut-clause then follows the sed-clause, which may mislead (keep the parentheses?)
+Rom.1.15	punct	high	\v 15 Ita, quod in mē est, parātus sum vōs quoque, quī Rōmæ estis, euangeliō īnstituere.	no comma before the infinitive
+Rom.1.20	punct	high	\v 20 Etenim quæ ejus sunt inaspectābilia, cujusmodī est ejus sempiterna potentia atque dīvīnitās, ea ex mundī opificiō, dum cōnsīderantur per opera, perspiciuntur, ut sint inexcūsābilēs,	colon before ut → , ; final colon → , (21's quoniam-clause depends on it)
+Rom.1.21	punct	edge	\v 21 quoniam, cognitō Deō, nōn eī dignam Deō glōriam grātiamque tribuērunt, sed vānīs cōgitātiōnibus ūsī sunt, cālīgāvitque eōrum īnsipiēns animus.	edge: Quoniam → quoniam (continues 20); colon before sed → , ; final colon → . (22 begins a sentence)
+Rom.1.22	punct	high	\v 22 Sapientēs sē professī, stultōs præstitērunt.	verse-final colon → . (23 Et can begin a sentence)
+Rom.1.23	punct	high	\v 23 Et immortālis Deī glōriam ad imāginēs similēs hominis mortālis et volucrum et quadrupedum et serpentium trānstulērunt.	no commas in an et … et list
+Rom.1.24	punct	high	\p \v 24 Quārē Deus eōs permīsit animī suī cupiditātibus, in tantam impūritātem, ut ipsī sua corpora in sēsē dēturpent,	final colon → , (25 is a causal quod-clause with no main verb of its own)
+Rom.1.25	punct	edge	\v 25 quod Deī vēritātem in falsitātem trānstulerint, et rēs creātās suprā creātōrem venerātī coluerint, quī est laudandus in sempiternum. Etiam.	Quod → quod (continues 24); edge: colon before Etiam (= Amen) → . Etiam.
+Rom.1.28	punct	edge	\v 28 Ac quemadmodum Deī cognitiōne nōn probē ūsī sunt, ita permīsit eōs Deus in improbam mentem, ita ut nefāria faciant,	edge: . → , because plēnī (29–31) agrees with the subject of faciant
+Rom.1.29	punct	edge	\v 29 plēnī omnis injūstitiæ, [stuprī,] perversitātis, avāritiæ, malitiæ; refertī invidiā, cæde, jūrgiō, fraudulentiā, nēquitiā;	edge: Plēnī → plēnī (with 28); colons between list groups → ;
+Rom.1.30	punct	high	\v 30 susurrōnēs, maledicī, Deī ōsōrēs, contumēliōsī, superbī, arrogantēs, malōrum inventōrēs, contumācēs ergā parentēs,	the list continues after 29's ; : Susurrōnēs → susurrōnēs
+Rom.1.31	punct	high	\v 31 īnsipientēs, īnsociābilēs, inhūmānī, [perfidiōsī,] immisericordēs.	verse-final colon → . (32 Quī begins a sentence)
+Rom.2.2	punct	high	\v 2 Scīmus autem sevērum Deī jūdicium in eōs futūrum, quī tālia faciunt.	no comma before an accusative and infinitive
+Rom.2.3	punct	high	\v 3 An vērō hoc putās, homō tū, quī eōs damnās, quī tālia faciunt, et facis eadem, tē Deī jūdicium ēvāsūrum?	parentheses → commas (vocative and its relative clause marked off)
+Rom.2.4	punct	edge	\v 4 An dīvitem ejus benignitātem et facilitātem ac lentitūdinem contemnis, ignōrāns tē Deī benignitāte ad sānitātem invītārī?	no comma before ac (shared verb); edge: ? Ignōrāns → , ignōrāns (the participle belongs to contemnis, one question in the Greek); no comma before acc. + inf.
+Rom.2.5	punct	high	\v 5 Tū vērō, quæ tua est dūritās et dēplōrātus animus, congeris ipse tibi supplicium in suppliciī diem et repræsentātiōnis jūstī Deī jūdiciī,	no comma before et joining words that share a verb or noun (twice)
+Rom.2.7	punct	high	\v 7 Hoc est, iīs, quī, in rēctē factīs persevērantēs, glōriam honōremque et immortālitātem quærunt, vītam sempiternam;	participle phrase marked off on both sides; no commas before -que/et in a list that shares a verb; colon → ; (contrast with 8's autem)
+Rom.2.8	punct	high	\v 8 Contentiōsīs autem et in vēritātem contumācibus, injūstitiæ vērō obœdientibus, imminet sævitia et pœna.	no comma before et joining words that share a verb
+Rom.2.9	punct	high	\v 9 Calamitās et angustia, omnī hominis animæ prāvē agentis, cum Græcī, tum Jūdæī;	final , → ; between two verbless main clauses in contrast (10 glōria vērō)
+Rom.2.10	punct	high	\v 10 glōria vērō et honōs et pāx omnī rēctē facientī, cum Græcō, tum Jūdæō.	no commas in an et … et list
+Rom.2.11	punct	high	\v 11 Nūllum est enim apud Deum persōnārum discrīmen.	verse-final colon → . (12 Nam begins a sentence)
+Rom.2.12	punct	high	\v 12 Nam quīcumque sine lēge peccāverint, sine lēge etiam perībunt; item quīcumque cum lēge peccāverint, per lēgem damnābuntur.	colon → ; between two parallel main clauses
+Rom.2.14	punct	high	\v 14 Cum enim exterārum nātiōnum hominēs, lēgem nōn habentēs, nātūrā lēgitima faciant, iī, lēgem nōn habentēs, ipsī sibi lēx sunt.	participle phrase marked off on both sides; verse-final colon → . (15 Quī quidem begins a sentence)
+Rom.2.15	punct	edge	\v 15 Quī quidem ostendant lēgis opus in suīs animīs īnscrīptum, id quod testābitur eōrum cōnscientia; et utrōrumque cōgitātiōnēs eōs vel accūsābunt vel dēfendent.	edge: colon before the appositive id quod → , ; second colon → ; ; no comma in vel … vel
+Rom.2.18	punct	high	\v 18 et ejus voluntātem cognōscis, et præstābilia approbās, īnstrūctus lēge,	final colon → , (19 -que continues the series begun in 17)
+Rom.2.19	punct	high	\v 19 tibique persuādēs tē cæcōrum esse ducem, lūmen eōrum, quī sunt in tenebrīs,	Tibique → tibique (continues 17–18); no comma before an accusative and infinitive
+Rom.2.21	punct	high	\v 21 Ergō quī alterum docēs, tē ipsum nōn docēs? Quī prædicās nōn esse fūrandum, fūrāris?	capital after ?; no comma before an infinitive
+Rom.2.22	punct	high	\v 22 Quī adulterandum negās, adulterās? Quī deastrōs dētestāris, sacrilegium committis?	capital after ?
+Rom.2.26	punct	edge	\v 26 Quod sī præpūtiātus lēgis īnstitūta cōnservat, nīmīrum ejus præpūtium prō circumcīsiōne habēbitur;	edge: verse-final colon → ; (27 Damnābitque continues it; or . with Damnābitque capitalized?)
+Rom.2.27	punct	edge	\v 27 damnābitque, quī nātūrā præpūtiātus lēgem exsequitur, tē, quī, litteram et circumcīsiōnem habēns, contrā lēgem facis.	edge: Damnābitque → damnābitque (with 26); participle phrase marked off on both sides
+Rom.2.28	punct	high	\v 28 Nōn enim is Jūdæus est, quī manifestō est; nec ea circumcīsiō est, quæ manifestō in carne est.	colon → ; ; verse-final colon → . (29 Sed begins a sentence)
+Rom.2.29	punct	high	\v 29 Sed is Jūdæus est, quī occultē est; et ea circumcīsiō est, quæ cordis est, Spīritū, nōn litterīs. Cujus Jūdæī laus nōn ab hominibus est, sed ā Deō.	colon → ; between main clauses; colon before the connecting relative → . (cujus → Cujus)
+Rom.3.3	form	edge	\v 3 Quid enim, sī diffīdērunt nōnnūllī? Num eōrum diffīdentia Deī fidem abolēbit?	edge: the lookup gives diffidērunt only as diffindō "split"; the sense (ἠπίστησαν, cf. diffīdentia) is diffīdō, so ī (Castellio's perfect diffīdī)
+Rom.3.9	punct	high	\p \v 9 Quid ergō? Antecellimus? Nēquāquam. Convīcimus enim et Jūdæōs et Græcōs omnēs peccātō subesse,	capital after ?; no comma before an accusative and infinitive
+Rom.3.10	punct	high	\v 10 quemadmodum est in litterīs: \q1 \qt “Nōn est jūstus,\qt* \q2 \qt nē ūnus quidem.\qt*	verse-final colon → . (11 Nōn est begins a sentence)
+Rom.3.12	punct	high	\q1 \v 12 \qt Omnēs pariter dēflectunt,\qt* \q2 \qt nēquamque sunt;\qt* \q1 \qt nōn est, quī rēctē faciat,\qt* \q2 \qt nōn est, nē ūnus quidem.\qt*	colon → ; between main clauses
+Rom.3.13	punct	high	\q1 \v 13 \qt Sepulcrum patēns eōrum guttur est,\qt* \q2 \qt linguīs suīs ad dolum ūtuntur;\qt* \q2 \qt aspidum vīrus habent in labiīs.\qt*	colon → ; between main clauses
+Rom.3.14	punct	high	\q1 \v 14 \qt Eōrum ōs exsecrātiōne\qt* \q2 \qt amārulentiāque plēnum est.\qt*	verse-final colon → . (15 Pedēs begins a sentence)
+Rom.3.15	punct	high	\q1 \v 15 \qt Pedēs ad fundendum sanguinem vēlōcēs.\qt*	verse-final colon → . (16 Exitium begins a sentence)
+Rom.3.16	punct	high	\q2 \v 16 \qt Exitium et calamitās est in eōrum viīs.\qt*	verse-final colon → . (17 Et can begin a sentence)
+Rom.3.23	punct	high	\v 23 nam omnēs peccāvērunt, dīvīnāque glōriā carent,	final colon → , (24 jūstificandī agrees with omnēs)
+Rom.3.24	punct	high	\v 24 jūstificandī grātīs ejus beneficiō, per līberātiōnem, quæ fit in Chrīstō Jēsū.	Jūstificandī → jūstificandī (continues 23); relative clause marked off; final colon → . (25 Quem, a connecting relative, begins a sentence)
+Rom.3.27	punct	high	\p \v 27 Ubi est ergō glōriātiō? Exclūsa est. Quā lēge? Operum? Nōn, sed fideī lēge.	capital after ? (twice; Operum is a new question, not an alternative)
+Rom.3.28	punct	high	\v 28 Cēnsēmus ergō fidē jūstificārī hominem absque lēgis operibus.	no comma before an accusative and infinitive
+Rom.3.29	punct	high	\v 29 An Jūdæōrum sōlum Deus est? an nōn etiam extrāneōrum? Est etiam extrāneōrum,	final . → , (30 Quandoquidem is a dependent clause with no main clause of its own)
+Rom.3.30	punct	high	\v 30 quandoquidem ūnus Deus est, quī et circumcīsiōnem fidē et præpūtium per fidem jūstificet.	Quandoquidem → quandoquidem (with 29); no comma in et … et
+Rom.3.31	punct	high	\v 31 Ergō lēgem abrogāmus per fidem? Absit; immō lēgem stabilīmus.	colon → ; (contrast)

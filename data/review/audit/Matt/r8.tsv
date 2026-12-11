@@ -1,0 +1,49 @@
+id	kinds	confidence	usfm	reason
+Matt.22.2	punct	high	\v 2 “In rēgnō cælestī similiter accidit, atque in rēge quōdam, quī fīliī suī nūptiās factūrus,	relative clause (its verb dīmīsit in v3) marked off
+Matt.22.3	punct	high	\v 3 dīmīsit servōs suōs, quī invītātōs ad nūptiās vocārent. Sed illī nōluērunt venīre.	sentence runs on from v2 (quī … dīmīsit): no capital
+Matt.22.4	punct	edge	\v 4 Itaque aliōs item servōs mīsit, dīcēns: ‘Dīcite invītātīs, mē meum parāsse prandium, meōs juvencōs et altilia esse mactāta, et omnia parāta; veniant ad nūptiās.’	the command veniant is a new main clause: comma → ;
+Matt.22.6	punct	high	\v 6 Cēterī comprehēnsōs ejus servōs cum ignōminiā perēmērunt.	no comma between object and verb
+Matt.22.10	punct	high	\v 10 Ita profectī in viās illī servī, congregārunt, quotquot invēnērunt, tum malōs, tum bonōs, ita ut complērentur nūptiæ convīvīs.	relative clause quotquot invēnērunt marked off both sides
+Matt.22.11	para,quote	edge	\p \v 11 “Ingressus autem rēx ad convīvās spectandōs, animadvertit ibi quendam nōn nūptiālī vestītū indūtum,	new scene (the king's inspection), NRSVue breaks here; speech reopens with “
+Matt.22.12	punct	high	\v 12 et, ‘Amīce,’ inquit eī, ‘quī fit, ut hūc intrāverīs sine vestīmentō nūptiālī?’ Cumque ille obmūtuisset,	ut clause completing fit marked off
+Matt.22.17	punct	edge	\v 17 Dīc ergō nōbīs, quid cēnseās, liceatne pendere tribūtum Cæsarī, necne.”	indirect question marked off; no ? after an indirect question (Latin is indirect, Greek and NRSVue direct)
+Matt.22.18	punct	high	\v 18 At Jēsūs, cognitā eōrum malitiā, dīxit: “Quid mē temptātis, simulātōrēs?	ablative absolute marked off both sides
+Matt.22.24	punct	high	\v 24 “Magister, jussit Mōsēs, ut, sī quis mortuus fuerit sine līberīs, dūcat ejus frāter ejus uxōrem, frātrīque suō prōlem suscitet.	sī clause marked off both sides
+Matt.22.31	punct	high	\v 31 Dē resurrēctiōne autem mortuōrum nōn lēgistis, quod vōbīs ā Deō hīs verbīs dictum est?	relative clause marked off
+Matt.22.32	punct	edge	\v 32 \qt ‘Ego sum Deus Abrāhāmī, Deus Isaacī, et Deus Jācōbī.’\qt* Nōn est Deus mortuōrum Deus, sed vīventium.”	no comma between subject and predicate (God is not God of the dead)
+Matt.22.45	punct	high	\m \v 45 Quod sī eum Dāvīd Dominum vocat, quī fit, ut sit ejus prōgnātus?”	ut clause completing fit marked off
+Matt.23.9	punct	high	\v 9 Nēve patrem vōbīs in terrīs vocāte; ūnus est enim vester Pater, quī est in cælīs.	relative clause marked off
+Matt.23.13	punct	high	\p \v 13 “Væ vōbīs autem, scrībæ et Pharisæī simulātōrēs, quī cæleste rēgnum aliīs præclūditis, utpote quī nec intrētis ipsī, nec intrāre cōnantēs sinātis intrāre.	vocative marked off
+Matt.23.14	punct	high	\v 14 [Væ vōbīs, scrībæ et Pharisæī simulātōrēs, quī viduārum domōs comeditis, idque longārum precum prætextū. Itaque eō graviōrēs dabitis pœnās.]	vocative marked off
+Matt.23.15	punct	high	\v 15 Væ vōbīs, scrībæ et Pharisæī simulātōrēs, quī et mare et terram peragrātis, ut ūnum adscīscātis adventīcium, quod ubi factum est, efficitis eum duplō gehennā digniōrem, quam estis vōs.	vocative marked off
+Matt.23.16	punct	high	\p \v 16 “Væ vōbīs, ducēs cæcī, quī dīcitis, sī quis per templum jūret, nihil esse, sīn quis per templī aurum jūret, eum tenērī.	vocative marked off
+Matt.23.17	punct	high	\v 17 Ō stultī et cæcī! Utrum enim majus est: aurum an templum, quod aurum cōnsecrat?	no comma before an; relative clause marked off
+Matt.23.19	punct	high	\v 19 Ō stultī et cæcī! Utrum enim majus est: dōnārium an āra, quæ dōnārium cōnsecrat?	no comma before an; relative clause marked off
+Matt.23.20	punct	high	\v 20 Itaque quī per āram jūrat, is et per eam jūrat et per quidquid est super eā.	no comma in an et … et pair (as v21)
+Matt.23.22	punct	high	\v 22 Et quī per cælum jūrat, is et per Deī solium jūrat et per eum, quī sedet in eō.	no comma in an et … et pair; relative clause marked off
+Matt.23.23	punct	high	\p \v 23 “Væ vōbīs, scrībæ et Pharisæī simulātōrēs, quī mentam et anēthum et cumīnum decumātis, omissīs, quæ sunt in lēge graviōra, scīlicet jūre et pietāte atque fidē. Oportēbat et hæc facere et illa nōn omittere.	vocative and relative clause marked off; no comma before et joining words sharing a verb or in et … et
+Matt.23.25	punct	high	\p \v 25 “Væ vōbīs, scrībæ et Pharisæī simulātōrēs, quī pōculī scutellæque partem exteriōrem pūrgātis, cum ea intus rapīnā intemperantiāque referta sint.	vocative marked off
+Matt.23.26	punct	high	\v 26 Ō Pharisæe cæce, pūrgā prius interiōra pōculī et scutellæ, ut eōrum exteriōra quoque pūra sint.	no comma before et joining two genitives
+Matt.23.27	punct	high	\p \v 27 “Væ vōbīs, scrībæ et Pharisæī simulātōrēs, quī similēs estis incrustātīs sepulcrīs, quæ forīs quidem pulchra videntur, sed intus ossibus mortuōrum et omnī fœditāte plēna sunt.	vocative marked off; no comma before et joining two ablatives
+Matt.23.28	punct	high	\v 28 Sīc et vōs forīs quidem aliīs jūstī esse vidēminī, sed intus simulātiōnis estis scelerisque plēnī.	no comma before -que joining two genitives of plēnī
+Matt.23.29	punct	high	\p \v 29 “Væ vōbīs, scrībæ et Pharisæī simulātōrēs, quī vātum sepulcra exstruitis, et jūstōrum monumenta ōrnātis,	vocative marked off
+Matt.23.31	punct	high	\v 31 Itaque ipsī dē vōbīs testāminī vōs eōrum esse posterōs, quī vātēs interfēcērunt.	no comma before an accusative and infinitive
+Matt.23.34	punct	high	\p \v 34 “Itaque ego ad vōs missūrus sum vātēs et sapientēs et litterātōs, quōs partim interficiētis, ac in crucem tollētis, partim verberābitis in vestrīs collēgiīs, ac ex aliā in aliam urbem persequēminī,	no comma in an et … et list
+Matt.23.37	punct	edge	\p \v 37 “Hierosolyma, Hierosolyma, quæ vātēs occīdis, et ad tē missōs lapidās, quotiēns voluī congregāre tuōs nātōs, quōmodo gallīna suōs pullōs sub ālās congregat, et nōluistis!	quotiēns = how often!: . → ! (Greek and NRSVue ask or exclaim)
+Matt.23.39	punct	edge	\v 39 Sīc enim habētōte vōs nōn esse mē vīsūrōs deinceps, dōnec dīcātis: \qt ‘Bene sit venientī in nōmine Dominī.’”\qt*	no comma before the accusative and infinitive; colon before the quotation
+Matt.24.2	punct	edge	\v 2 At Jēsūs: “Vidētisne hæc omnia?” inquit iīs. “Hoc vōbīs cōnfirmō: fore, ut hīc nūllus lapis super lapidem relinquātur, quīn dīruātur.”	hoc leads up to the accusative and infinitive: comma → colon; ut clause completing fore marked off
+Matt.24.3	punct	high	\p \v 3 Sedentem autem eum in Monte Olīvārum, adgressī sunt discipulī seorsum hīs verbīs: “Dīc nōbīs, quandō hæc futūra sint, et quod signum sit adventūs tuī interitūsque mundī.”	indirect question marked off; no comma before -que joining two genitives
+Matt.24.4	punct	high	\v 4 Quibus Jēsūs ita respondit: “Vidēte, nē quis vōs fallat.	nē clause marked off
+Matt.24.6	punct	high	\v 6 Futūrum est autem, ut bella bellōrumque rūmōrēs audiātis. Vidēte, nē perturbēminī; oportet enim omnia fierī, sed nōndum fīnis erit.	ut clause completing futūrum est and nē clause marked off
+Matt.24.7	punct	high	\v 7 Cōnsurget enim gēns contrā gentem, et rēgnum contrā rēgnum, eruntque famēs [et pestēs] et terræ mōtūs certīs locīs,	no comma before et joining subjects of erunt
+Matt.24.15	punct	high	\p \v 15 “Cum autem calamitōsum nefās, quod ā Daniēle vāte prædictum est, stāre vīderitis in locō sacrō (quī legit, intellegat),	relative clause inside the parenthesis marked off; the parenthesis kept (a true aside, NRSVue has it too)
+Matt.24.19	punct	edge	\v 19 Hei ventrem ferentibus et lactantibus in illō tempore!	hei exclaims: . → !; no comma before et joining two datives
+Matt.24.24	punct	edge	\v 24 Exsistent enim falsī Chrīstī falsīque vātēs, quī tanta portenta ac prōdigia ēdent, ut dēcipiantur, sī fierī posset, etiam ēlēctī.	no comma before -que joining two subjects; parenthesis → commas (a sī clause inside the ut clause)
+Matt.24.34	punct	edge	\v 34 Hoc vōbīs cōnfirmō: nōn prius hanc ætātem præteritūram esse, quam fīant hæc omnia.	hoc leads up to the accusative and infinitive: comma → colon (as 24:2)
+Matt.24.38	punct	high	\v 38 Ut enim tempore, quod fuit ante dīluvium, comedēbātur, pōtābātur, contrahēbantur invicem mātrimōnia, usque ad diem, quō Nōa in arcam ingressus est,	relative clause marked off
+Matt.24.42	punct	high	\v 42 Vigilāte igitur, quandoquidem nescītis, quā hōrā vester erus ventūrus sit.	indirect question marked off
+Matt.24.43	punct	high	\v 43 Illud autem scītis, sī scīret paterfamiliās, quā vigiliā fūr ventūrus esset, vigilātūrum esse, neque domum suam perfodī passūrum.	indirect question marked off
+Matt.24.45	punct	high	\p \v 45 “Quod sī quis est fidēlis servus atque prūdēns, quem erus præfēcerit suæ familiæ, ut eī alimōniam suō tempore præbeat,	no comma before atque joining two adjectives
+Matt.24.46	punct	high	\v 46 beātus est ille servus, quem, cum vēnerit ejus erus, offenderit suum officium facientem.	relative clause and cum clause marked off
+Matt.24.48	punct	edge	\v 48 Quod sī malus ille servus, cum suō animō cōgitāns erum suum diū adventum differre,	participle phrase marked off from its subject; no comma before the accusative and infinitive
+Matt.24.50	punct	high	\v 50 veniet illīus servī dominus inexspectātō eī diē ignōtāque hōrā,	no comma before -que joining two ablatives

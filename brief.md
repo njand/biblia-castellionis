@@ -101,4 +101,9 @@ Written in the USFM master (markers listed in PLAN.md §3); every output renders
   **Reported discourse is not marked**: indirect statements, questions and commands stand as plain Latin
   (decided 2026-11-05). About 33 reported passages in the finished chapters are still in ‘…’ (John 17,
   Luke 10, Mark 6); the pipeline proposes removing them.
-- Punctuation may be modernized for clarity.
+- **Punctuation, capitals and paragraph breaks** follow modern critical editions of Latin prose
+  (`docs/style-rules.md`, decision 91, 2026-12-09): colons only before speech, an explanation, a list or a title;
+  commas by the syntax (every subordinate clause, ablative absolute, vocative and parenthesis marked off; none
+  between subject, verb and object); exclamation marks only where the Latin exclaims; a capital to begin every
+  sentence, after `?` and `!` too; paragraphs where the Latin turns, with Castellio's own breaks and the NRSVue's as
+  evidence. The printed text (`text/orig/`) keeps Castellio's marks.

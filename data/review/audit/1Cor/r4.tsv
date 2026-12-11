@@ -1,0 +1,46 @@
+id	kinds	confidence	usfm	reason
+1Cor.10.5	punct	edge	\v 5 Et tamen eōrum plērīque Deō acceptī nōn fuērunt; sunt enim in sōlitūdine prōstrātī.	colon → ; before an enim reason the clause before does not lead up to (edge: could stand as explanation)
+1Cor.10.8	punct	high	\v 8 Nēve scortēmur, quemadmodum eōrum nōnnūllī scortātī sunt, ideōque cecidērunt ūnō diē vīgintī tria mīllia.	colon → comma before the quemadmodum clause (as 10:9)
+1Cor.10.10	punct	high	\v 10 Nēve murmurāte, quemadmodum eōrum nōnnūllī murmurārunt, itaque ab exterminātōre periērunt.	colon → comma, as the parallel 10:9 (no speech, list or explanation)
+1Cor.10.13	punct	high	\v 13 Nūlla vōs, nisi hūmāna, invāsit temptātiō. Sed ita fidēlis Deus est, ut vōs nōn sit temptārī permissūrus, suprā quam possītis, sed cum temptātiōne ejusmodī ēventum factūrus, ut ferendō vincere possītis.	colon → comma before sed: the sed member continues the ut clause (sit … factūrus)
+1Cor.10.17	punct	edge	\v 17 Quandoquidem ūnus pānis, ūnum corpus multī sumus; omnēs enim sumus ejusdem pānis participēs.	colon → ; before an enim reason (edge, as 10:5)
+1Cor.10.19	punct	high	\v 19 Quid ergō est, quod dīcō? Sacrificāta deastrīs esse aliquid? aut deastrōs esse aliquid?	capital after ?: a new question, not an alternative; aut stays lower case
+1Cor.10.21	punct	high	\v 21 Nōn potestis et Dominī et dæmoniōrum pōculum bibere; nōn potestis et Dominī et dæmoniōrum mēnsam participāre.	colon → ; between two parallel main clauses
+1Cor.10.22	punct	high	\v 22 Inrītandusne nōbīs Dominus est? Num sumus eō potentiōrēs?	capital after ?: num opens a new question, not an alternative
+1Cor.10.31	para	edge	\p \v 31 Ergō sīve comeditis, sīve bibitis, seu quid aliud facitis, omnia ad Deī glōriam facite.	paragraph: ergō sums up the section; NRSVue breaks here (edge: no present break)
+1Cor.10.32	punct	high	\v 32 Præbēte vōs et Jūdæīs et Græcīs et ecclēsiæ dīvīnæ innoxiōs,	no comma in an et … et list; verse-final colon → comma, 10:33 is a dependent quemadmodum clause
+1Cor.10.33	punct	high	\v 33 quemadmodum ego quoque omnia omnibus indulgeō, nōn meæ, sed multōrum studēns ūtilitātī, ut serventur.	lower case: the quemadmodum clause continues 10:32 and cannot begin a sentence
+1Cor.11.2	punct	high	\p \v 2 Laudō equidem vōs, frātrēs, quod omnia mea meministis, et īnstitūta, quemadmodum vōbīs trādidī, sīc tenētis.	colon → comma: the et member continues the praise (no speech, list or explanation)
+1Cor.11.3	punct	high	\v 3 Volō autem scīre vōs omnis virī caput esse Chrīstum, fēminæ caput esse virum, Chrīstī caput esse Deum.	no comma before the accusative and infinitive; colons in an asyndetic list → commas
+1Cor.11.4	punct	edge	\v 4 Omnis vir, opertō capite supplicāns aut vāticināns, caput suum turpificat.	no comma before aut joining two participles; the participle phrase marked off (edge: restrictive, could stand unmarked)
+1Cor.11.5	punct	edge	\v 5 Rūrsus omnis mulier, dētēctō capite supplicāns aut vāticināns, caput suum turpificat; nam prōrsus perinde est, ac sī tōnsa foret.	as 11:4; colon → ; before a nam reason (edge, as 10:5)
+1Cor.11.8	punct	high	\v 8 Nōn enim est vir ex muliere, sed ex virō mulier,	verse-final . → comma: 11:9 is a cum clause depending on this sentence
+1Cor.11.9	punct	high	\v 9 cum nōn propter mulierem creātus sit vir, sed propter virum mulier.	lower case: the cum clause cannot begin a sentence (see 11:8)
+1Cor.11.11	punct	high	\v 11 Cēterum neque vir sine fēminā neque fēmina sine virō in Dominō.	no comma inside a neque … neque pair sharing one (understood) verb
+1Cor.11.12	punct	high	\v 12 Ut enim ex virō fēmina, sīc vir per fēminam; omnia autem ex Deō.	colon → ; (contrast with autem)
+1Cor.11.13	punct	high	\v 13 Ipsī apud vōs jūdicāte, an decōrum sit fēminam Deō supplicāre dētēctam.	an … sit is an indirect question: no ?; no comma before the accusative and infinitive
+1Cor.11.14	punct	high	\v 14 An nē ipsa quidem nātūra vōs docet virō comam alere dēdecorī esse?	no comma before the infinitive clause, nor between its subject (comam alere) and verb
+1Cor.11.15	punct	high	\v 15 Fēminæ autem comam alere decōrum esse? Quandoquidem coma prō amictū data est.	no comma between the infinitive subject and its verb
+1Cor.11.18	punct	high	\v 18 Prīmum enim convenientibus vōbīs in cōntiōnem, audiō dissidia in vōbīs esse, et nōnnihil crēdō.	verse-final colon → .: 11:19 Oportet enim begins a sentence
+1Cor.11.22	punct	high	\v 22 Numnam domōs nōn habētis ad edendum ac bibendum? an dīvīnam cōntiōnem contemnitis, et egēnōs pudōre adficitis? Quid vōbīs dīcam? Laudem vōs? In hōc nōn laudō.	capitals after ?: laudem and in begin new sentences; an stays lower case (alternative)
+1Cor.11.23	punct	edge	\p \v 23 Nam, quemadmodum ego et ā Dominō accēpī et vōbīs trādidī, Dominus Jēsūs, quā nocte prōdēbātur, sūmptum pānem,	parentheses → commas round the quemadmodum clause; no comma in et … et (edge: parentheses could stay)
+1Cor.11.24	punct	high	\v 24 āctīs grātiīs, frēgit, ac dīxit: “[Sūmite, comedite;] hoc meum corpus est, prō vōbīs [frangendum]. Hoc facitōte ad meī memoriam.”	colon inside the speech → ; (no explanation or list follows)
+1Cor.11.30	punct	high	\v 30 Proptereā apud vōs multī sunt ægrī et īnfirmī, et frequentēs obdormiērunt.	no comma before et joining two predicate adjectives that share sunt; the comma before the clause with its own subject stays
+1Cor.11.31	punct	high	\v 31 Sī enim dē nōbīs ipsī rēctē jūdicārēmus, nōn pūnīrēmur.	verse-final colon → .: 11:32 begins a sentence
+1Cor.11.33	punct	high	\p \v 33 Quōcircā, frātrēs meī, dum ad comedendum convenītis, alius alium exspectāte.	vocative marked off both sides
+1Cor.11.34	punct	high	\v 34 Quod sī quis ēsurit, domī cibum capiat, nē ad pœnam conveniātis. Reliqua, cum vēnerō, compōnam.	cum clause marked off both sides
+1Cor.12.3	punct	high	\v 3 Itaque dēclārō vōbīs nēminem esse, quī, dīvīnō adflātū loquēns, Jēsum verbīs exsecrētur, itemque nēminem esse, quī Dominum possit Jēsum dīcere, nisi per Sānctum Spīritum.	no comma before the accusative and infinitive; participle phrase marked off both sides; colon → comma between the two accusative-and-infinitive clauses under dēclārō
+1Cor.12.4	para,punct	edge	\p \v 4 Sed discrīmina sunt dōnōrum, cum sit īdem Spīritus.	verse-final colon → .: 12:5 Et discrīmina begins a sentence (high); paragraph at sed: the gifts themselves after the 12:1–3 preface, NRSVue breaks here (edge)
+1Cor.12.8	punct	high	\v 8 Huic enim per Spīritum datur ōrātiō sapientiæ, illī ōrātiō scientiæ ex eōdem Spīritū,	colons in an asyndetic list (12:8–10) → commas
+1Cor.12.9	punct	high	\v 9 aliī fidēs per eundem Spīritum, aliī dōna sānātiōnum per eundem Spīritum,	list continues from 12:8: lower case, verse-final colon → comma
+1Cor.12.10	punct	high	\v 10 aliī prōdigiōrum effectiōnēs, aliī vāticinātiō, aliī spīrituum dījūdicātiōnēs, aliī genera linguārum, aliī interpretātiō linguārum.	list continues from 12:9: lower case, colons → commas
+1Cor.12.12	punct	edge	\p \v 12 Quemadmodum enim corpus ūnum est, et membra habet multa, omniaque membra corporis ūnīus, multa cum sint, ūnum corpus est, sīc etiam Chrīstus.	cum clause marked off both sides; colon → comma before the correlative main clause sīc (edge: the colon could stand as leading up)
+1Cor.12.17	punct	high	\v 17 Sī tōtum corpus oculus est, ubi audītus? Sī tōtum audītus, ubi olfactus?	capital after ?: a new question
+1Cor.12.21	punct	high	\v 21 Neque vērō potest oculus dīcere manuī: “Nōn egeō tē” aut rūrsum caput pedibus: “Nōn egeō vōbīs.”	colon after the first speech → none: aut joins the second speaker under the same potest dīcere
+1Cor.12.23	punct	high	\v 23 Et quō quæque in corpore inhonestiōra jūdicāmus, eō majōre honōre ea stīpāmus, et nostrī inhonestissima quæque maximam honestātem obtinent,	colon → comma between coordinated main clauses with their own subjects
+1Cor.12.25	punct	edge	\v 25 nē esset in corpore dissidium, sed eadem membra alia aliōrum cūram gererent,	verse-final colon → comma: 12:26's subjunctives (condolēscerent, congrātulārentur) continue the purpose clause (edge: could be read as a new sentence)
+1Cor.12.26	punct	edge	\v 26 ac sīve dolēret ūnum membrum, ūnā condolēscerent cūncta membra; sīve in honōre esset ūnum membrum, omnia membra congrātulārentur.	lower case: continues the purpose clause of 12:25 (edge, with 12:25)
+1Cor.12.27	punct	high	\p \v 27 Vōs vērō aliquātenus Chrīstī corpus estis atque membra.	verse-final colon → .: 12:28 Et aliōs statuit Deus begins a sentence
+1Cor.12.29	punct	high	\v 29 Numquid omnēs sunt apostolī? Numquid omnēs vātēs? Numquid omnēs magistrī? Numquid omnēs portentificī?	capitals after ?: each numquid opens a new question
+1Cor.12.30	punct	high	\v 30 Numquid omnēs habent sānātiōnum dōtēs? Numquid omnēs linguīs loquuntur? Numquid omnēs interpretantur?	capitals after ?: each numquid opens a new question
+1Cor.12.31	punct	high	\v 31 Adfectāte sānē præstantissimās quāsque dōtēs; sed tamen excellentiōrem viam jam vōbīs ostendam.	colon → ; before sed (contrast)

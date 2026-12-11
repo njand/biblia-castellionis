@@ -1,0 +1,59 @@
+id	kinds	confidence	usfm	reason
+1John.1.5	punct	edge	\p \v 5 Est autem hoc nūntium, quod et ab illō audīvimus, et vōbīs nūntiāmus, Deum esse lūmen, nec ūllās in eō tenebrās esse.	2.4 relative clause closed before the acc.+inf. in apposition to hoc nūntium (edge: comma vs colon, and the acc.+inf. may hang on nūntiāmus)
+1John.1.7	punct	high	\v 7 Sī in lūce versāmur, ut ipse in lūce est, nōbīs est inter nōs commūnitās; nōsque Jēsū [Chrīstī] sanguis, ejus Fīliī, expūrgat ab omnī peccātō.	2.2 colon → ; (coordinated clause, not an explanation)
+1John.2.1	punct	high	\p \v 1 Fīliolī meī, hæc vōbīs scrībō, ut nōn peccētis. Quod sī quis peccāverit, patrōnum habēmus ad Patrem, Jēsum Chrīstum, jūstum.	2.2 colon → . (new sentence, as the Greek); verse-final colon → . (2:2 begins Quī with a capital)
+1John.2.2	punct	high	\v 2 Quī īdem piāculum est peccātōrum nostrōrum; nec sōlum nostrōrum, sed etiam tōtīus mundī.	2.2 colon → ; (no speech, list or explanation)
+1John.2.4	punct	high	\v 4 Quī eum sibi nōtum esse dīcit, et tamen ejus præceptīs nōn pāret, mendāx est, nec in eō est vēritās.	2.2 verse-final colon → . (2:5 begins Quī vērō, a new sentence)
+1John.2.7	note	high	\p \v 7 Frātrēs, nōn novam præceptiōnem vōbīs scrībō, sed veterem præceptiōnem, quam ā prīncipiō habuistis. Præceptiō vetus est sermō, quem audīstis [prīncipiō].	TR-only ἀπ’ ἀρχῆς (second) bracketed, decision 52
+1John.2.13	slip	edge	\v 13 Scrībō vōbīs, patrēs, quia eum, quī ā prīncipiō est, nōvistis. Scrībō vōbīs, juvenēs, quia malum vīcistis. Scrībō vōbīs, nātī, quia Patrem nōstis.	KJV versification: the children clause (TR γράφω ὑμῖν παιδία, Castellio Scrībō) ends 2:13 in the KJV; moved from 2:14
+1John.2.14	slip	edge	\v 14 Scrīpsī vōbīs, patrēs, quia eum, quī ā prīncipiō est, nōstis. Scrīpsī vōbīs, adulēscentēs, quoniam fortēs estis, in vōbīsque manet Deī sermō, et malum vīcistis.	KJV versification: children clause moved to 2:13
+1John.2.17	punct	high	\v 17 Et mundus abit et ejus cupiditās. Sed quī Deī voluntātī pāret, is manet in sempiternum.	2.5 no comma before et joining subjects that share abit
+1John.2.18	punct	high	\p \v 18 Nātī, ultimum tempus est; et quemadmodum ventūrum audīstis antichrīstum, nunc quoque multī sunt antichrīstī; unde ultimum tempus esse intellegimus.	2.2 two colons → ; (coordinated clause; consequence)
+1John.2.19	punct	high	\v 19 Ā nōbīs profectī sunt, sed nōn erant ex nōbīs. Sī enim ex nōbīs fuissent, nōbīscum mānsissent; sed dēclārandum fuit nōn omnēs ex nōbīs esse.	2.2 colon → ; (contrast); 2.5 no comma before the acc.+inf.
+1John.2.20	punct	high	\v 20 Et vōs, ā Sānctō ūnctī, nōvistis omnia\f + \fr 2:20 \ft Cōdicēs antīquiōrēs habent οἴδατε πάντες, ‘nōstis omnēs’.\f*.	2.4 participle phrase marked off both sides (no comma between subject and verb)
+1John.2.21	punct	high	\v 21 Nōn ideō vōbīs scrīpsī, quod vērum nesciātis, sed quod vērum scītis, et quod nihil falsum ex vērō est.	2.2 colon → , before sed (nōn … sed one sentence)
+1John.2.22	punct	high	\v 22 Quis est mendāx, nisi quī Jēsum negat esse Chrīstum? Is antichrīstus est, quī Patrem negat et Fīlium.	2.5 no comma before et joining objects of negat
+1John.2.27	punct	high	\v 27 Et tamen iī estis, in quibus ūnctiō, quam ab eō accēpistis, maneat; neque vōbīs opus est, ut quisquam vōs doceat, quippe cum eadem ūnctiō vōs dē cūnctīs doceat, vērāque sit, et falsitātis expers; ac quemadmodum ille vōs docuit, sīc maneātis in eō.	2.2 two colons → ; (joined main clauses)
+1John.2.29	punct	high	\v 29 Sī scītis eum esse jūstum, cognōscite, quīcumque jūsta faciat, ex eō esse nātum.	2.5 no comma before the acc.+inf. after scītis
+1John.3.2	punct	high	\v 2 Cārissimī, nōs nunc Deī fīliī sumus, tametsī nōndum patet, quid sīmus futūrī. Scīmus autem, cum id patefactum fuerit, nōs ejus fore similēs, utpote quem cernēmus, ut est.	2.2 colon → , before the dependent relative (utpote quem)
+1John.3.5	punct	high	\v 5 Et scītis illum ideō advēnisse, ut peccāta nostra auferret, nec ūllum in eō esse peccātum.	2.5 no comma before the acc.+inf.
+1John.3.6	punct	high	\v 6 Quisquis in eō manet, nōn peccat; quisquis peccat, eum nōn didicit, neque nōvit.	2.2 colon → ; (contrasting main clauses)
+1John.3.8	punct	high	\v 8 Quī peccātum committit, ex diabolō est, sīquidem ā prīncipiō diabolus peccat. Ideō patefactus est Deī Fīlius, ut diabolī opera abolēret.	2.2 colon → , before the dependent sīquidem clause
+1John.3.9	punct	high	\v 9 Quisquis ex Deō nātus est, peccātum nōn committit, quod Deī sēmen in eō manet; ideōque peccāre nequit, quod ex Deō nātus est.	2.2 colon → ; (consequence)
+1John.3.10	punct	high	\v 10 In eō manifestī sunt Deī fīliī et diabolī fīliī, quod quisquis jūsta nōn facit, is Deī nōn est; itemque quī frātrem suum nōn amat.	2.5 no comma before et joining subjects of sunt
+1John.3.11	punct	high	\p \v 11 Nam hæc est, quam prīncipiō audīstis, dēnūntiātiō, ut amēmus inter nōs.	2.2 verse-final colon → . (3:12 Nōn ut Caīnus can begin a sentence, as it does)
+1John.3.12	punct	high	\v 12 Nōn ut Caīnus, quī, cum ā malō esset, frātrem suum interēmit. Cujus autem grātiā eum interēmit? Quoniam ejus opera erant mala, cum frātris essent jūsta.	2.4 cum clause marked off both sides; 2.1 capital after ? (the answer is a new sentence)
+1John.3.14	punct	high	\v 14 Nōs scīmus nōs ā morte ad vītam migrāsse, quoniam frātrēs amāmus. Quī [frātrem] nōn amat, manet in morte.	2.5 no comma before the acc.+inf.; verse-final colon → . (3:15 begins Quisquis)
+1John.3.15	punct	high	\v 15 Quisquis frātrem suum ōdit, homicīda est. Scītis autem nēminem esse homicīdam, quī æternam vītam habeat in sē manentem.	2.5 no comma before the acc.+inf.
+1John.3.20	punct	high	\v 20 Quod sī nōs damnat animus noster, major est Deus quam noster animus, et cūncta nōvit.	2.5 no comma before comparative quam
+1John.3.21	punct	high	\v 21 Cārissimī, sī noster animus nōs nōn damnat, cōnfīdentiam habēmus ad Deum.	2.2 verse-final colon → . (3:22 begins Ac quidquid, a new sentence)
+1John.3.24	punct	high	\v 24 Ac quī ejus præceptīs obœdit, et ipse in illō et ille in ipsō manet. Atque hinc eum in nōbīs manēre cognōscimus, vidēlicet ex Spīritū, quō nōs dōnāvit.	2.5 no comma in an et … et pair
+1John.4.1	punct	high	\p \v 1 Cārissimī, nē cuivīs spīrituī crēdite, sed spīritus explōrāte, an ex Deō sint; nam multī falsī vātēs in mundum prōdiērunt.	2.2 colon → ; before nam
+1John.4.3	punct	high	\v 3 Quisquis autem spīritus Jēsum [Chrīstum corporātum vēnisse] nōn cōnfitētur, is ā Deō nōn est. Atque hoc illud est dē antichrīstō, quod audīstis ventūrum esse, quī jam nunc in mundō est.	2.5 no comma before the acc.+inf. ventūrum esse (inside the relative clause)
+1John.4.4	punct	high	\v 4 Vōs ā Deō estis, fīliolī, et eōs vīcistis, quoniam major est, quī in nōbīs\f + \fr 4:4 \ft Græcē ἐν ὑμῖν, ‘in vōbīs’.\f*, quam quī in mundō est.	2.2 colon → , before the dependent quoniam clause
+1John.4.5	punct	high	\v 5 Illī ā mundō sunt; itaque ā mundō loquuntur, eōsque mundus audit.	2.2 colon → ; (consequence)
+1John.4.6	punct	high	\v 6 Nōs ā Deō sumus; Deum quī nōvit, nōs audit; quī ā Deō nōn est, nōn audit nōs. Inde quis vēritātis, quis sit errōris spīritus, dīgnōscimus.	2.2 two colons → ; (joined main clauses)
+1John.4.7	punct	high	\p \v 7 Cārissimī, amēmus nōs inter nōs; nam amor ā Deō est, ac quisquis amat, ex Deō nātus est, Deumque nōvit.	2.2 colon → ; before nam; colon → , before ac (both under nam, as the Greek's ὅτι … καί)
+1John.4.8	punct	high	\v 8 Quī nōn amat, nōn nōvit Deum; nam Deus amor est.	2.2 colon → ; before nam
+1John.4.13	punct	high	\v 13 Hinc et nōs in eō et in nōbīs eum manēre intellegimus, quod nōbīs suum Spīritum impertīvit.	2.5 no comma in an et … et pair; verse-final colon → . (4:14 begins Et nōs vīdimus)
+1John.4.14	punct	high	\v 14 Et nōs vīdimus et testāmur ā Patre lēgātum esse Fīlium, Servātōrem mundī.	2.5 no comma before the acc.+inf.
+1John.4.15	punct	high	\v 15 Quisquis Jēsum Deī esse Fīlium cōnfessus fuerit, et in eō Deus et is in Deō manet.	2.5 no comma in an et … et pair
+1John.4.16	punct	high	\v 16 Et nōs amōrem, quō nōs Deus prōsequitur, nōvimus ac crēdimus. Deus amor est; et quī in amōre manet, in Deō manet, et Deus in eō.	2.2 colon → ; (joined main clauses)
+1John.4.17	punct	high	\v 17 In eō perfectō amōre præditī sumus, sī dē jūdiciī diē cōnfīdimus, quod, quālis ille est, tālēs nōs sīmus in hoc mundō.	2.4 quālis clause marked off both sides
+1John.4.18	punct	high	\v 18 In amōre metus nōn est; quīn perfectus amor forās quatit metum, quoniam metus cruciātum habet; quīque metuit, perfectō amōre nōn est.	2.2 two colons → ; (joined main clauses)
+1John.5.1	punct	high	\p \v 1 Quisquis Jēsum crēdit esse Chrīstum, ex Deō nātus est; et quisquis genitōrem amat, etiam ex eō nātum amat.	2.2 colon → ; (joined main clauses)
+1John.5.2	punct	high	\v 2 Hinc intellegimus amārī ā nōbīs Deī fīliōs, sī Deum amāmus, ejusque præceptīs obtemperāmus.	2.5 no comma before the acc.+inf.
+1John.5.3	punct	high	\v 3 Is enim Deī amor est, sī ejus præceptīs obtemperāmus; quæ sānē ejus præcepta gravia nōn sunt.	2.2 colon → ; before the connecting relative (a main clause)
+1John.5.4	punct	high	\v 4 Nam quidquid ex Deō nātum est, vincit mundum; et hæc victōria est, quæ vīcit mundum, fidēs nostra.	2.2 colon → ; (joined main clauses)
+1John.5.5	punct	high	\v 5 Quis est, quī vincit mundum, nisi quī crēdit Jēsum esse Deī Fīlium?	2.5 no comma before the acc.+inf.
+1John.5.6	punct	high	\v 6 Hic est, quī vēnit per aquam et sanguinem, Jēsūs Chrīstus: nōn in aquā sōlum, sed in aquā et sanguine. Et Spīritus est, quī testātur, sīquidem Spīritus est vēritās.	2.2 verse-final colon → . (5:7 already begins Quoniam with a capital)
+1John.5.7	punct	edge	\v 7 Quoniam trēs sunt, quī testantur [in cælō, Pater, Sermō et Spīritus Sānctus; et hī trēs ūnum sunt.	2.5 no comma before et closing the list; 2.2 colon → ; (edge: inside the bracketed TR passage)
+1John.5.8	punct	edge	\v 8 Item trēs sunt, quī testantur in terrā] Spīritus et aqua et sanguis; quī trēs ūnum sunt.	2.5 no commas in an et … et list; 2.2 colon → ; (edge: the bracket's edge)
+1John.5.9	punct	high	\p \v 9 Sī hominum testimōnium admittimus, Deī testimōnium majus est. Atque hoc est, quod Deus dē Fīliō suō testimōnium dīxit.	2.2 verse-final colon → . (5:10 begins Quī crēdit, not the testimony's content)
+1John.5.10	punct	high	\v 10 Quī crēdit in Deī Fīlium, is in sē Deī testimōnium habet. Quī Deō nōn crēdit, mendācem facit eum, quod testimōniō fidem nōn habeat, quod dīxit Deus dē Fīliō suō.	2.2 colon → , before the dependent quod clause
+1John.5.11	punct	high	\v 11 Est autem hoc testimōnium, quod æternā vītā dōnāvit nōs Deus, quæ vīta in ejus Fīliō est.	2.2 verse-final colon → . (5:12 begins Quī Deī Fīlium habet)
+1John.5.12	punct	high	\v 12 Quī Deī Fīlium habet, vītam habet; quī Deī Fīlium nōn habet, vītam nōn habet.	2.2 colon → ; (contrast)
+1John.5.15	punct	high	\v 15 Quod sī nōs ab eō audīrī scīmus, quidquid poscāmus, scīmus ea obtinuisse nōs, quæ ab eō poposcimus.	2.5 no comma before the acc.+inf.
+1John.5.18	punct,note	edge	\p \v 18 Scīmus, quisquis ex Deō nātus est, eum nōn peccāre; nam ex Deō nātus sē ipsum\f + \fr 5:18 \ft Cōdicēs antīquiōrēs habent αὐτόν, ‘eum’.\f* servat, nec eum malus attingit.	2.2 colon → ; before nam (high); note edge: TR ἑαυτόν, SBLGNT αὐτόν (the one born of God keeps him: said of Christ)
+1John.5.19	punct	high	\v 19 Scīmus nōs ā Deō esse, tōtumque mundum in malō jacere.	2.5 no comma before the acc.+inf.
+1John.5.20	punct	high	\v 20 Scīmus item Deī Fīlium vēnisse, et nōs eō ingeniō dōnāsse, ut vērum cognōscāmus Deum; sumusque in vērō, in ejus Fīliō Jēsū Chrīstō. Is vērus est Deus, æternaque vīta.	2.5 no comma before the acc.+inf.; 2.2 colon → ;

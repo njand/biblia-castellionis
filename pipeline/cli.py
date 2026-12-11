@@ -346,6 +346,12 @@ def main(argv):
     nts = sub.add_parser("notes", help="candidates for light notes (NT and OT) → data/review/<book>-notes-candidates.md")
     nts.add_argument("names", nargs="+")
 
+    aud = sub.add_parser("audit", help="the final audit's checks and reading packets → data/review/audit/, build/audit/")
+    aud.add_argument("names", nargs="*", help="books (default: every settled book)")
+    aud.add_argument("--no-packets", action="store_true", help="the flags only")
+    aud.add_argument("--proposals", action="store_true",
+                     help="the readers' verses (data/review/audit/<osis>/r*.tsv) → data/review/<osis>-audit.md")
+
     sub.add_parser("latin", help="read-only Latin lookups (see `python -m pipeline latin --help`)")
 
     args = parser.parse_args(argv)
@@ -373,6 +379,13 @@ def main(argv):
                     print(f"{kind:4} → {shown}")
                 else:
                     print(f"{kind:4}   {item}")
+    elif args.command == "audit":
+        from pipeline import audit
+        if args.proposals:
+            for book in books.select(args.names):
+                audit.proposals(book.osis)
+        else:
+            audit.run(args.names, with_packets=not args.no_packets)
     elif args.command == "notes":
         for name in args.names:
             print(f"→ {notes.write(name).relative_to(paths.ROOT).as_posix()}")

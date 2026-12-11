@@ -1,0 +1,37 @@
+id	kinds	confidence	usfm	reason
+1Cor.4.1	punct	high	\p \v 1 Sīc dē nōbīs exīstiment hominēs, ut dē Chrīstī ministrīs et dīvīnōrum arcānōrum dispēnsātōribus.	no comma before et joining words that share a verb
+1Cor.4.2	punct	high	\v 2 Cēterum quod in dispēnsātōribus requīritur, ut fidēlis quis comperiātur.	verse-final colon → . (4:3 begins a sentence)
+1Cor.4.3	punct	high	\v 3 Ego vērō minimī faciō dē mē vel ā vōbīs vel omnīnō hūmānā diē jūdicārī; quīn neque ipse dē mē sententiam ferō.	no comma before the infinitive or before vel; colon → ; before quīn
+1Cor.4.6	punct	high	\p \v 6 Hæc ego, frātrēs, in mē et in Apollō dērīvāvī, propter vōs, ut in nōbīs discātis nēminī suprā quam scrīptum est arrogāre, nē alius dē aliō contrā alterum tumeātis.	no comma before the infinitive phrase or before comparative quam
+1Cor.4.7	punct	high	\v 7 Quis enim dē tē jūdicātūrus est? Quid vērō habēs, quod nōn aliunde habeās? Quod sī aliunde habēs, quid tē jactās, perinde ac sī nōn aliunde habērēs?	capital after ? (flag)
+1Cor.4.8	punct	high	\v 8 Jam vōs saturī, jam dīvitēs estis, sine nōbīs rēgnātis; atque utinam rēgnārētis, ut nōs quoque ūnā vōbīscum rēgnārēmus.	colon → ; (no speech, list or explanation)
+1Cor.4.9	punct	high	\v 9 Nōs enim postrēmōs apostolōs Deus, putō, prō necandīs habet, quī mundō, et angelīs et hominibus spectāculum sīmus.	colon → comma before the dependent relative clause
+1Cor.4.10	punct	high	\v 10 Nōs propter Chrīstum stultī sumus, vōs in Chrīstō prūdentēs; nōs imbēcillī, vōs fortēs; vōs glōriōsī, nōs īnfāmēs.	colons → ; between list items with commas of their own
+1Cor.4.12	punct	high	\v 12 et labōrāmus, nostrīs ipsīs manibus operantēs. Convīciīs appetītī, fausta precāmur; īnsectātī patimur.	colon → ; between parallel clauses; verse-final colon → . (4:13 begins a sentence)
+1Cor.4.13	punct	high	\v 13 Cum maledīcitur nōbīs, sōlāmur; hāctenus prō mundī recrēmentīs ac pūblicīs quisquiliīs dūcimur.	colon → ;
+1Cor.4.14	punct	high	\p \v 14 Nōn equidem, ut vōs pudōre adficiam, hæc scrībō, sed ut cārissimōs mihi nātōs commonefaciō.	colon → comma before sed
+1Cor.4.18	punct	high	\p \v 18 Enimvērō perinde, quasi ad vōs ego ventūrus nōn sim, īnflātī sunt quīdam.	verse-final colon → . (4:19 begins Sed veniam)
+1Cor.4.21	punct	high	\v 21 Utrum vultis, cum virgā veniam ad vōs an cum cāritāte animōque mānsuētō?	no comma before an or before -que joining words
+1Cor.5.1	punct	high	\p \v 1 Omnīnō audītur apud vōs esse stuprum, et quidem tāle stuprum, quāle nē apud extrāneōs quidem [nōminātur], ut uxōrem quīdam patris habeat.	no comma before the accusative and infinitive; verse-final colon → . (5:2 begins a sentence)
+1Cor.5.2	punct	high	\v 2 Et vōs īnflātī estis? Et nōn potius lūgētis, ut dē mediō vestrum tollātur, quī facinus istud commīsit?	capital after ? (flag)
+1Cor.5.4	form	edge	\v 4 in nōmine Dominī nostrī Jēsū [Chrīstī], congregātīs vōbīs et animō meō cum Dominī nostrī Jēsū [Chrīstī] potentiā,	decision 52: SBLGNT lacks Χριστοῦ twice (TR adds); bracket as 5:1 and 5:7 do
+1Cor.5.5	form	edge	\v 5 istum, inquam, dēdere Satanæ ad perniciem carnis, ut animus servētur ad diem Dominī [Jēsū].	decision 52: SBLGNT lacks Ἰησοῦ (TR adds); bracket
+1Cor.5.6	punct	high	\v 6 Nōn est honesta vestra glōriātiō. An nescītis exiguō fermentō massam tōtam fermentārī?	no comma before the accusative and infinitive
+1Cor.5.7	punct	high	\v 7 Expūrgāte ergō vetus fermentum, ut sītis nova massa, sīcut estis īnfermentātī. Etenim pascha nostrum [prō nōbīs] immolātus est Chrīstus.	verse-final colon → . (5:8 begins Proinde)
+1Cor.5.8	punct	high	\v 8 Proinde fēstum agāmus, nōn vetere fermentō, neque improbitātis malitiæque fermentō, sed sincēritātis vēritātisque pānibus īnfermentātīs.	no comma before -que joining words
+1Cor.5.10	punct	high	\v 10 id nōn scrīpsī dē omnibus hujus mundī impudīcīs aut avārīs aut rapācibus aut deastricolīs; aliōquī vōbīs esset ex orbe migrandum.	no comma before aut joining words; colon → ; (consequence)
+1Cor.5.11	punct	high	\v 11 Sed quod cum iīs nōn esse contrahendum scrīpsī, id eō pertinet, ut sī quis, quī frāter nōminētur, impudīcus est aut avārus aut deastricola aut convīciātor aut ēbriōsus aut rapāx, cum ejusmodī homine nē quidem cibum capiātis.	no comma before aut joining words that share a verb
+1Cor.5.12	punct	edge	\v 12 Nam dē aliēnīs quidem, quid mē jūdicāre attinet, cum vōbīs sit dē vestrīs jūdicandum?	flag: the cum clause belongs to the question; one ? at its end rather than a capitalized fragment
+1Cor.6.2	punct	high	\v 2 An nescītis sānctōs dē mundō jūdicium esse factūrōs? Quod sī ā vōbīs dē mundō jūdicandum est, an tantillīs indignī jūdiciīs estis?	no comma before the accusative and infinitive
+1Cor.6.3	punct	high	\v 3 An vōs præterit nōs etiam dē angelīs sententiam esse lātūrōs, nēdum dē hujus vītæ negōtiīs?	no comma before the accusative and infinitive
+1Cor.6.7	punct	high	\v 7 Jam quidem omnīnō vitium in vōbīs est, quod inter vōs contrōversiās habētis. Cūr nōn potius injūriam patiminī? Cūr nōn potius fraudāminī?	capital after ? (flag)
+1Cor.6.9	punct	high	\p \v 9 An vōs latet injūstōs nōn esse dīvīnum rēgnum adeptūrōs?	no comma before the accusative and infinitive
+1Cor.6.10	punct	edge	\v 10 Nē errāte: nec impudīcī nec deastricolæ nec adulterī nec mollēs nec pædīcōnēs nec fūrēs nec avārī nec ēbriōsī nec convīciātōrēs nec rapācēs dīvīnum rēgnum cōnsequentur.	no comma between subject and verb; nec … nec list treated as et … et (edge: the nec list)
+1Cor.6.11	punct	high	\v 11 Et tālēs quidem nōnnūllī erātis, sed ablūtī estis, sed sānctī, sed jūstī factī per nōmen Dominī Jēsū perque Deī nostrī Spīritum.	colon → comma before sed; no comma before -que joining phrases
+1Cor.6.12	punct	high	\p \v 12 “Quidvīs mihi licet,” tametsī nōn quidvīs condūcit. “Quidvīs mihi licet,” tametsī ego nūllī reī mancipābor.	colon → . between two parallel sentences (Greek .)
+1Cor.6.13	punct	high	\v 13 “Et dapēs ventrī, et dapibus venter”; et hunc et illās abolēbit Deus. At corpus nōn stuprō, sed Dominō, et Dominus corporī.	colon → ; (Paul's answer to the saying, contrast)
+1Cor.6.15	punct	high	\v 15 An nescītis corpora vestra Chrīstī esse membra? Ergō Chrīstī membra tollam, et scortī membra faciam? Absit.	no comma before the accusative and infinitive
+1Cor.6.16	punct	high	\v 16 An nescītis eum, quī cum scortō cōpulātur, ūnum esse corpus? \qt “Fīet enim,”\qt* inquit ille, \qt “ex duōbus ūna carō.”\qt*	no comma before the accusative and infinitive
+1Cor.6.18	punct	high	\p \v 18 Fugite stuprum. Omne aliud peccātum, quodcumque committit homō, extrā corpus est, sed quī scortātur, is intrā suum corpus peccat.	colon → comma before sed
+1Cor.6.19	punct	edge	\v 19 An ignōrātis vestrum corpus templum esse Sānctī Spīritūs, quī in vōbīs est, quem ā Deō habētis, neque vōs esse vestrōs,	flag: neque vōs esse vestrōs is the question's second accusative and infinitive; ? moved to 6:20 rather than a capitalized fragment; no comma before the accusative and infinitive
+1Cor.6.20	punct	edge	\v 20 quippe pretiō ēmptōs? Honōrāte sānē Deum vestrīs et corporibus [et animīs, quæ Deī sunt].	the question closes here (with 6:19); the command begins a new sentence

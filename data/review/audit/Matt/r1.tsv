@@ -1,0 +1,31 @@
+id	kinds	confidence	usfm	reason
+Matt.1.6	punct	high	\q2 \v 6 Īsæus Dāvīdem rēgem. \q1 Dāvīd rēx Solomōnem (ex eā, quæ fuerat Ūrīæ).	no comma before the parenthesis; relative clause marked off
+Matt.1.7	note	high	\q2 \v 7 Solomō Roboāmum. \q2 Roboāmus Ābīam\f + \fr 1:7 \ft Ābīās est Ābīamus (Rēg. I 14:31–15:8).\f*. \q2 Ābīās Asam.	note straight after its word, before the full stop
+Matt.1.16	punct	high	\q2 \v 16 Jācōbus Jōsēphum, Marīæ virum, ex quā nātus est Jēsūs nōmine Chrīstus.	detached apposition Marīæ virum marked off
+Matt.1.19	slip	high	\v 19 Jōsēphus vērō vir ejus, quī jūstus esset, nec in eam vellet exemplum ēdere, statuit eam clam repudiāre.	S: soft hyphen (U+00AD) inside Jōsēphus
+Matt.1.24	punct	edge	\v 24 Igitur experrēctus ā somnō Jōsēphus fēcit, ut eī præcēperat Dominī angelus, adscīvitque suam conjugem,	no comma between subject and verb; comparative ut clause marked off both sides
+Matt.1.25	punct	high	\v 25 nec eam cognōvit, dōnec ea peperit fīlium [suum prīmōgenitum], quem Jēsum nōmine vocāvit.	comma before the relative outside the bracket, so it stands when the bracket is dropped
+Matt.2.2	punct	edge	\v 2 et ubinam esset Jūdæōrum nātus rēx, quæsīvērunt. Sēsē enim ejus vīdisse stēllam in Oriente, itaque eum adōrātum vēnisse.	indirect question marked off before its verb
+Matt.2.3	punct	high	\v 3 Quibus audītis, turbātus ūnā cum tōtā Hierosolymā rēx,	comma after the ablative absolute
+Matt.2.4	slip,punct	high	\v 4 convocātīs omnibus pontificibus et scrībīs populī, scīscitātus est ab iīs, ubinam Chrīstus nāscitūrus esset.	S: nascitūrus → nāscitūrus (Gaffiot nāscĭtūrus; the text's nāscitur, nāscī); no comma before et joining two nouns; indirect question marked off
+Matt.2.7	punct	high	\p \v 7 Tunc Hērōdēs, clam vocātīs Magīs, perquīsīvit ab iīs tempus, quō stēlla appāruisset,	ablative absolute marked off both sides; relative quō marked off
+Matt.2.8	punct	high	\v 8 eōsque Bēthlehemam dīmīsit, ita dīcēns: “Īte, et dē puerō dīligenter inquīrite, ac, cum invēneritis, certiōrem mē facitōte, ut ego quoque ad eum adōrandum proficīscar.”	cum clause marked off both sides
+Matt.2.9	punct	high	\v 9 Igitur illī, audītō rēge, profectī sunt, ac tum stēlla, quam in Oriente vīderant, eōs antecessit, dōnec vēnit stetitque suprā locum, ubi puer erat.	relative ubi marked off
+Matt.2.10	punct	high	\v 10 Illī, vīsā stēllā, maximō gaudiō lætātī sunt,	ablative absolute marked off both sides
+Matt.2.13	slip	high	\p \v 13 Dīgressīs illīs, Dominī angelus Jōsēphō in somnīs appāret: “Surge,” inquit, “et adsūmptō puerō ejusque mātre, fuge in Ægyptum, et illīc estō, dōnec ego tē moneam. Quæsītūrus est enim puerum Hērōdēs, ad necem.”	S: soft hyphens (U+00AD) in adsūmptō and Quæsītūrus; no comma before -que joining two nouns
+Matt.2.14	punct	high	\v 14 Igitur ille surgit, et ūnā cum puerō ejusque mātre noctū concessit in Ægyptum,	no commas round -que joining two nouns
+Matt.2.15	quote	high	\v 15 ibique fuit usque ad Hērōdis obitum, ut cōnfieret quod fuerat ā Dominō dictum per vātem ita dīcentem: \qt “Ex Ægyptō ēvocāvī fīlium meum.”\qt*	quotation marks inside \qt, as at 1:23
+Matt.2.16	form,punct	high	\p \v 16 Tunc Hērōdēs, vidēns sē ā Magīs inlūsum esse, adeō īrātus est, ut mīserit interfectum puerōs, quotquot Bēthlehemæ et in tōtō ejus territōriō erant, īnfrā bīmātum, prō tempore, quod ā Magīs perquīsierat.	magīs → Magīs as in the same verse and 2:1, 2:7; no comma before et joining two places; relative quod marked off
+Matt.2.20	punct	high	\v 20 et eum sīc adloquitur: “Surge, et ūnā cum puerō ejusque mātre proficīscere in Isrāēlīticam terram; mortuī sunt enim, quī puerī vītam petēbant.”	no commas round -que joining two nouns
+Matt.2.21	punct	high	\v 21 Ita ille surgit, et adsūmptō puerō ejusque mātre, contendit in terram Isrāēlīticam.	no comma before -que joining two nouns
+Matt.2.23	punct	high	\v 23 iitque commorātum in oppidum quoddam Nāzaretha dictum, ut id fieret, quod ā vātibus prædictum erat, Nāzaræum vocātum īrī.	relative quod marked off
+Matt.3.3	punct	high	\v 3 Is est enim, quī dictus est ab Ēsāiā vāte, dīcente: \q1 \qt “Vōx clāmantis in sōlitūdine:\qt* \q1 \qt ‘Parāte viam Dominī;\qt* \q2 \qt rēctās facite sēmitās ejus.’”\qt*	relative quī marked off
+Matt.3.4	punct	high	\p \v 4 Habēbat autem Jōhannēs ex camēlīnīs pilīs indūmentum, lateribus pelliciō cingulō circumdatīs. Cibus ejus erant lōcustæ et mel silvestre.	no comma before et joining two nouns
+Matt.3.5	punct	high	\v 5 Tunc ad eum proficīscēbātur Hierosolyma omnisque Jūdæa et Jordānis ōra,	no commas before -que and et joining subjects of one verb
+Matt.3.9	punct	high	\v 9 nēve animum indūcite sīc apud vōs dīcere: ‘Patrem habēmus Abrāhāmum.’ Dīcō enim vōbīs posse Deum ex hīs saxīs suscitāre nātōs Abrāhāmō.	colon before the quoted words; no comma before the accusative and infinitive
+Matt.3.10	punct	edge	\v 10 Jam vērō secūris arborum rādīcī admōta est. Itaque arbor omnis, frūctum bonum nōn ēdēns, excīdenda est, et in ignem injicienda.	participle phrase marked off both sides (edge: it restricts arbor omnis; or drop the comma instead)
+Matt.3.11	punct	high	\p \v 11 “Ego quidem baptīzō vōs aquā ad vītæ ēmendātiōnem, sed post mē venit, quī quidem adeō mē præstantior est, ut ego nōn sim dignus, quī ejus calciāmenta portem. Is vōs Sānctō Spīritū et igne baptīzābit.	dignus, quī
+Matt.3.12	punct	high	\v 12 Is, in manū suum habēns ventilābrum, āream suam expūrgābit, frūmentumque suum comportābit in horreum, paleam autem ignī cremābit inexstīnctō.”	participle phrase marked off both sides
+Matt.3.14	punct	high	\v 14 Sed eum prohibēbat Jōhannēs, dīcēns: “Mihi, ut ā tē baptīzer, opus est, et tū venīs ad mē?”	ut clause marked off both sides
+Matt.3.15	para	high	\v 15 Cui respondēns Jēsūs: “Sine modo,” inquit; “sīc enim decet nōs omnī jūstitiā perfungī.” Tunc ille eum sinit.	an answer in a running exchange (13–15): no break; NRSVue none
+Matt.3.16	punct	high	\p \v 16 Et Jēsūs, simul ac baptīzātus est, ascendit ab aquā, et ecce apertīs eī cælīs, vīdit Jōhannēs\f + \fr 3:16 \ft Græcē εἶδε, ‘vīdit’, sine nōmine.\f* Deī Spīritum dēscendentem, quasi columbam, et in eum venientem.	simul ac clause marked off both sides

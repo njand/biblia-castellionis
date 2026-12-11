@@ -1,0 +1,25 @@
+id	kinds	confidence	usfm	reason
+Titus.1.1	punct	high	\p \v 1 Paulus, Deī servus et Jēsū Chrīstī apostolus, quod attinet ad fidem ēlēctōrum Deī et vēritātis cognitiōnem,	detached apposition marked off (as Phlm 1:1); no comma before et joining the two objects of ad
+Titus.1.4	note,punct	edge	\v 4 Titō germānō, quod ad commūnem fidem attinet, fīliō, grātiam, [misericordiam,] pācem ā Deō Patre et [Dominō] Jēsū Chrīstō Servātōre nostrō.	edge: Dominō is TR-only (Κυρίου; SBLGNT Χριστοῦ Ἰησοῦ), bracket per decision 52?; no comma before et joining the objects of ā
+Titus.1.6	punct	high	\v 6 sī quis est inculpātus, ūnīus uxōris vir, līberōs habēns fīdentēs, nōn luxū īnfāmēs aut contumācēs.	no capital after the colon closing 1:5
+Titus.1.7	punct	high	\v 7 Decet enim episcopum inculpātum esse, ut Deī dispēnsātōrem, nōn audācem, nōn īrācundum, nōn vīnolentum, nōn percussōrem, nōn avārum,	colon → comma before sed (the list goes on in 1:8)
+Titus.1.8	punct	high	\v 8 sed hospitālem, virtūtis amantem, frūgī, jūstum, pium, temperantem,	lowercase sed, continuing 1:7
+Titus.1.9	punct	high	\v 9 fīdī sermōnis, quī in docendō adhibētur, dēfēnsōrem, quō possit et sānā doctrīnā cohortārī et contrādīcentēs refellere.	no comma in et … et
+Titus.1.10	punct	high	\p \v 10 Sunt enim multī refrāctāriī et vāniloquī atque vafrī, præsertim circumcīsī, quōs refūtāre oportet.	no comma before et/atque joining predicate adjectives
+Titus.1.13	punct	high	\v 13 Hoc testimōnium vērum est; quamobrem argue eōs sevērē, ut sint in fidē sānī,	colon → ; (consequence)
+Titus.1.14	punct	high	\v 14 nōn addictī Jūdaicīs fābulīs hominumque præceptīs, vēritātem āversantium.	no comma before -que joining the datives
+Titus.1.15	punct	high	\p \v 15 Pūrīs quidem pūra sunt omnia; sed pollūtīs et īnfidēlibus nihil pūrum; quīn pollūta est eōrum et mēns et cōnscientia.	colons → ; (contrast, escalation)
+Titus.1.16	punct	high	\v 16 Deum sē scīre profitentur, et eundem factīs negant, nefāriī et contumācēs et ad omne bonum opus ineptī.	no comma in an et … et list
+Titus.2.1	punct	edge	\p \v 1 Tū vērō loquere, quæ sānam deceant doctrīnam.	edge: relative clause marked off, though it is loquere's object
+Titus.2.6	punct	high	\v 6 Jūniōrēs item exhortāre, ut sint frūgī,	colon → comma: 2:7's participle continues the sentence
+Titus.2.7	punct	high	\v 7 in cūnctīs tē ipsum rēctē factōrum exemplum præstāns, in doctrīnā integritātem, gravitātem,	lowercase: continues 2:6
+Titus.2.12	punct	high	\v 12 quæ nōs ērudiat, ut impietātī mundānīsque cupiditātibus valē dictō, frūgāliter et jūstē piēque vīvāmus in hōc sæculō,	no comma before -que inside the ablative absolute
+Titus.2.13	punct	high	\v 13 exspectantēs spērātam beātitūdinem adventumque glōriōsum magnī Deī, et Servātōris nostrī Jēsū Chrīstī,	no comma before -que joining the objects (comma after Deī kept: see report)
+Titus.3.1	punct	high	\p \v 1 Eōs commonefacitō, ut magistrātibus et potestātibus pāreant, et imperāta faciant, ad omne rēctē factum parātī sint.	verse-final colon → . (3:2 begins a sentence)
+Titus.3.2	punct	high	\v 2 Nēminī maledīcant; nē sint contentiōsī, sed æquanimēs, summam ergā omnēs hominēs cōmitātem exserentēs.	colon → ; between jussives
+Titus.3.5	punct	high	\v 5 nōn ob jūstitiæ opera, quæ fēcerīmus nōs, sed prō suā misericordiā servāvit nōs, lavācrō renāscentiæ renovātiōnisque Spīritūs Sānctī,	no comma before -que joining the genitives
+Titus.3.8	punct	high	\v 8 Certa rēs est. Hæc tē adsevērāre volō, quō cūrent rēctē factīs fungī, quī Deō cōnfīdunt. Hæc sunt præclāra et hominibus ūtilia.	no comma before et joining predicate adjectives
+Titus.3.9	punct	high	\p \v 9 Stultīs autem quæstiōnibus et antīquitātibus et lītibus pugnīsque lēgālibus supersedētō; sunt enim inūtilēs atque fūtilēs.	no commas in the et … et list; colon → ; before enim
+Titus.3.11	punct	high	\v 11 sciēns eum perversum esse, et ita peccāre, ut ipse ā sē ipsō damnētur.	no comma before the accusative and infinitive
+Titus.3.12	punct	high	\p \v 12 Cum ad tē Artemam aut Tychicum mīserō, cūrā, ut ad mē veniās Nīcopolim; illīc enim hiemāre statuī.	colon → ; before enim
+Titus.3.15	para	edge	\p \v 15 Salūtant tē meī comitēs omnēs. Salūtā eōs, quī nōs amant in fidē. Adsit vōbīs omnibus grātia[: Āmēn]. \cls Scrīpta Nīcopolī Macedoniæ.	edge: closing greetings as their own paragraph (NRSVue; as Phlm 23)
