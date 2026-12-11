@@ -284,7 +284,8 @@ Before any new chapter is produced:
 | M4 | Genesis 28–50, Exodus | Existing TXT work + Wikisource | Release "Pentateuchus I" |
 | M5 | OT books on Wikisource | Leviticus, Judges, Ruth, Kings, Job, Esther, minor prophets, … | Fewer witnesses (1738 base, 1726–27, 1750). From 2026-11-19 (decision 85) read line by line on 1738's pages like M6, Wikisource one voter among the OCRs (§4, phase 1) |
 | M6 | OT books *not* on Wikisource | Numbers, Deuteronomy, Chronicles, Psalms, Isaiah, Jeremiah, Ezekiel, Daniel, … | **No base text:** start from three OCRs voting (1738, 1726–27, 1750), with Claude reading the 1738 page images (decision 68; Numbers and Deuteronomy so). The same route as M5 since decision 85 |
-| M7 | Apocrypha (in scope; decision 2) | Judith, Tobit, Wisdom, Sirach, Maccabees | Wikisource has some |
+| M7 | Apocrypha (in scope; decision 2) | 3 Esdras, Tobit, Judith (settled 2026-12-10/11); Wisdom (1738 leaves 756–771), Sirach (772–819), the Letter of Jeremiah and Baruch (939–945), 4 Esdras (~1068–1095; in scope not yet decided, not in `books.py`), 1–2 Maccabees (1096–1154); Susanna and Bel (read, in `text/draft/DAN.usfm`) | Wikisource has some. 1738 prints them among the Old Testament books; the edition gathers them between the Testaments (decisions 55, 93) |
+| M8 | **An edition without the Apocrypha** (Nathan, 2026-12-11) | The whole Bible as the 66 books, built from the same USFM: the Apocrypha section left out, and the Greek additions Castellio set inside canonical books left out with it (§7a item 6) | Needs the additions marked in `text/` first (by proposal, like any change to a settled chapter); then a build option |
 
 ### 7a. Further work (added 2026-11-11, not scheduled)
 
@@ -348,6 +349,35 @@ Ideas Nathan has raised. None is started; each needs a decision on scope before 
    spelling, macrons, layout, the light notes; from `docs/editions.md`), a note on the base texts (1573, with 1556 as
    reference), and possibly a page of abbreviations and conventions (brackets, footnote letters). To decide: the
    language (Latin, English, or both), and which pieces the whole Bible and the other partial editions share.
+6. **An edition without the Apocrypha** (Nathan, 2026-12-11; milestone M8). A second whole-Bible edition of the
+   66 books, generated from the same `text/*.usfm` (nothing forked by hand), for readers who want the Protestant
+   canon. What it leaves out:
+   - **The Apocrypha section**: 3 Esdras, Tobit, Judith, Wisdom, Sirach, Baruch and the Letter of Jeremiah,
+     1–2 Maccabees (and 4 Esdras, if it is taken in), and Susanna and Bel (Daniel 13–14). Leaving out whole books
+     is what `build`'s book selection already does.
+   - **The Greek additions inside canonical books**, which have no marks of their own today (only notes):
+     Esther's additions (A–F), set inside the KJV verses they follow (e.g. 3:13, the letter after 8:12, 4:17's
+     prayers, 10:3); the Prayer of Azariah and the Song of the Three, inside Daniel 3:23; the Prayer of Manasses,
+     four paragraphs inside 2 Chronicles 33:13; Psalm 151 (`\c 151` with its `\d`).
+   How: mark each addition in `text/` with a user marker the builders know (a span such as `\zgr …\zgr*`, or
+   milestones `\zgr-s\*` / `\zgr-e\*` where it crosses paragraphs), proposed in a review file with exact Apply
+   lines, since settled chapters are changed only by accepted proposals; `publish.parse` learns the marker (the
+   full edition shows the text as now, the other drops it); notes inside or about a dropped passage, and head
+   notes that mention the additions, go with it (or carry their own condition, as `\zapoc` does in
+   `text/FRT.usfm`); the front matter's mentions of the Apocrypha already sit in `\zapoc`. The verse numbers do
+   not change: every addition sits inside a KJV verse, or is a chapter (Psalm 151, Daniel 13–14) the KJV lacks.
+   To decide:
+   - **The shorter Greek pluses** Castellio took into a verse (Proverbs' sixteen, noted *Castelliō ex Græcō
+     addit*; Daniel 7:9; others noted in 1–2 Samuel, Ezekiel and elsewhere): they are his readings of the text
+     rather than books of the Apocrypha. Recommended: kept, with their notes, as in the full edition.
+   - **Additions woven into a verse's own sentence** (Esther 5:1–4, which Castellio enlarged from the Greek and
+     the Vulgate): no clean cut exists without writing Latin he did not write. Recommended: kept as printed, the
+     note saying so; only the self-contained additions are dropped.
+   - **The name and outputs**: the title (e.g. *Biblia Sacra … sine librīs apocryphīs*, or the 66 books named in
+     the colophon), and which formats get it (PDF, EPUB, TXT; the site probably keeps one text, with the
+     Apocrypha section as now).
+   - Whether to wait for M7 to finish (recommended: the markup can be proposed now for the settled books; the
+     build option after M7, so both editions are released together).
 
 ## 8. Decisions (taken 2026-11-05)
 
