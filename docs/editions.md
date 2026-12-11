@@ -215,7 +215,8 @@ last of the letters); James follows Philemon (canvases 916–919). Wikisource ag
   the Clementine Vulgate (*obdurare corda vestra*, *qui tentantur*, *in aeternum*, *interpretatur rex justitiae*), yet
   1573 prints no *L.* … *G.* marks there: whether Castellio or Perna's editor made them cannot be told from the print.
 - **1573's misprints kept out**: Heb 7:5 no *ducentes* (*qui à Leui genus ſacerdotium ineunt*, canvas 932; the clause
-  needs it; 1556 and the early line have it, 1758 and 1726–27 follow 1573 without it); 11:4 *mortuis adhuc loquitur*
+  needs it; 1556 and the early line have it, 1758 and 1726–27 follow 1573 without it; 1556 read again 2026-12-11,
+  e-rara page 10282450, *genus ducentes*); 11:4 *mortuis adhuc loquitur*
   (1556 and every other printing *mortuus*).
 - **Verse numbers**: 1573 numbers Heb 7:28 at *Hoc enim semel fecit* (so its 7:29 is the KJV's 7:28) and 8:14 at *Quod
   autem antiquatur*; the KJV's numbering is kept (`data/versification/Heb.draft.edits.tsv`). Jas 4:11: 1573's verse 10

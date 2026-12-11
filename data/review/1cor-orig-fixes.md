@@ -11,7 +11,7 @@ edited text's items are accepted under the standing order (misreadings, checked 
 Checked and left alone: 16:4, where the reader thought *pretium* missing: the printed text has *operæprecium*, one
 word, as 1573 prints it.
 
-**Decision:**
+**Decision:** accept (Nathan, 2026-12-11, ruling 10 on the NT audit: "Apply the recommendations")
 
 1. **1 Corinthians 14:25** (printed text) *sit* → *fit*.
     **Apply:** `1Cor.14.25` la: `ita sit, vt` → `ita fit, vt`

@@ -1,0 +1,16 @@
+id	verdict	old	new	note
+Rev.5.5	yes	\v 5	\p \v 5	angel → elder
+Rev.5.8	yes	\v 8	\p \v 8	elder → creatures and elders' hymn
+Rev.6.5	yes	animal dīcēns: “Venī [spectātum].” Hīc ego aspiciō nigrum equum,	animal dīcēns: “Venī [spectātum].” \p Hīc ego aspiciō nigrum equum,	third creature → voice among creatures
+Rev.7.13	yes	\v 13	\p \v 13	hymn → elder
+Rev.7.14	yes	\v 14	\p \v 14	elder → John
+Rev.7.14	yes	\v 14 Cui ego: “Domine, tūte scīs.” Et ille: “Hī sunt,” inquit,	\v 14 Cui ego: “Domine, tūte scīs.” \p Et ille: “Hī sunt,” inquit,	John → elder
+Rev.10.8	yes	\v 8	\p \v 8	angel's oath → voice from heaven
+Rev.10.9	yes	\v 9	\p \v 9	voice → John
+Rev.10.9	yes	“Dā mihi libellum,” inquam. Et ille: “Accipe,” inquit,	“Dā mihi libellum,” inquam. \p Et ille: “Accipe,” inquit,	John → angel
+Rev.10.11	no			same angel goes on
+Rev.18.19	no			same sailors continue
+Rev.19.10	no			angel again; John only falls
+Rev.21.5	no			same speaker from the throne
+Rev.21.6	no			same speaker from the throne
+Rev.22.10	no			same angel goes on

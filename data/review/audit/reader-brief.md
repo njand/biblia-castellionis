@@ -32,7 +32,8 @@ Testament), and return what should change. **You write only your two output file
   intellegit.\f*`. NT: *Cōdicēs antīquiōrēs habent* Greek, ‘Latin’ (or *addunt*, *habent … sine …*); *Græcē* Greek,
   ‘Latin’. OT: *Hebraicē* Hebrew, ‘Latin’; *Castelliō … legit*; *vōx/locus obscūrus*; *ut Vulgāta*; *Castelliō fīnxit*.
   No reasons, no modern opinions, no cross-references beyond *C:V*. Phrases the critical texts omit are bracketed
-  […] (decision 52), not noted. **P, paraphrase**: nothing.
+  […] (decision 52), not noted; a single word only when it is a content word (name, title, noun, verb, adjective, adverb, numeral, *Āmēn*) and
+  the Latin still reads, never a pronoun, conjunction or particle. **P, paraphrase**: nothing.
 - **Every existing note**: at its word, accurate, in the formulas, still needed.
 - **Punctuation, capitals, quotation marks, paragraphs**: the rule card below, on every verse.
 
@@ -42,6 +43,7 @@ Testament), and return what should change. **You write only your two output file
   *-ne … an*) or a tag (*inquit*). `?` after every direct question, none after an indirect one. `!` only where the
   Latin exclaims (*heu*, *vae*, *ō*; *quam*/*quantus*/*ut* = how!), never after a command or a vocative.
 - **Colon** only before speech or a quotation, an explanation that the clause before leads up to, a list, a title.
+  Before *nam*/*enim* giving a reason: `;`, or `.` when the reason is long; never `,`.
   Elsewhere `;` (two clauses joined in sense: contrast, consequence) or `.` (a new action or subject). A verse-final
   colon where the narrative goes on: `.` if the next verse can begin a sentence, else what the syntax needs.
 - **Semicolon** between closely joined main clauses, and between list items with commas of their own; never before a
@@ -54,16 +56,21 @@ Testament), and return what should change. **You write only your two output file
   parentheses; coordinated main clauses each with its own subject or long (always before *sed*, *vērum*, *at*); a
   list without conjunctions; a detached apposition (*Jōhannēs, Zebedæī fīlius,*), not a naming title (*rēx Hērōdēs*).
 - **No comma**: between subject, verb and object; before an infinitive or an accusative and infinitive (*dīxit sē
-  venīre*); before *et*, *-que*, *aut*, *vel* joining words that share a verb; in an *et … et …* list; before *an*;
-  before comparative *quam*; after a conjunction that an ablative absolute follows (*ut Jēsū … convīvante, cum*).
+  venīre*); before *et*, *-que*, *aut*, *vel* joining words that share a verb; in an *et … et …* (or *nec*, *neque*, *vel*, *tum*) list of single words or short phrases (long members, or names with appositions, keep their commas); before *an*;
+  before comparative *quam*; after a conjunction that an ablative absolute, a participle phrase or a nested clause
+  follows (*ut Jēsū … convīvante, cum*; *ut sī quis scīret …, indicāret*; *et quæ tibi fēcerit Deus, narrātō*): the
+  nested part is closed by a comma, not opened by one.
   Two verbs with one subject keep Castellio's comma or its lack. Castellio's comma stays wherever no rule removes it.
 - **Quotation marks**: “…”, ‘…’ inside; reported speech unmarked; a speech running into a new paragraph reopens with
   “ (the paragraph before left open), also when the new paragraph has its own *inquit*; set-off quoted Scripture
   in a speech opens “‘ on its line. The prophets' oracles keep their book's convention.
 - **Paragraphs**: a break where the Latin turns (new scene, time, place, episode; a new speech that is not an answer
   in a running exchange; a new section of a letter or law; a new stanza). Evidence in order: the Latin; Castellio's
-  own (`¶`); the NRSVue; the present break (mostly the BSB's) to settle a tie. One exchange stays one paragraph.
-  Never break inside one of Castellio's sentences; none over about 250 words. `\p` stands before the verse's `\v`.
+  own (`¶`); the NRSVue; the present break (mostly the BSB's) to settle a tie. **Dialogue: a new paragraph at each
+  change of speaker**, inside a verse too: write `\p` before the words that introduce the new speaker (*Et Jēsūs:*)
+  or before the speech when *inquit* follows it. One speaker's speech stays one paragraph; reported speech is not
+  dialogue. Never break inside one of Castellio's sentences; none over about 250 words. At a verse's start `\p`
+  stands before its `\v`; inside a verse it stands on its own line in the verse's text.
   Poetry lines (`\q1`, `\q2`) stay unless plainly wrong.
 
 **Confidence**: *high* when the rules or the evidence decide; *edge* when you had to argue. A verse with any edge

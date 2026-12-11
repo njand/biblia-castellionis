@@ -8,25 +8,30 @@ Built by `python -m pipeline audit 2Cor --proposals` from the readers' verses (`
 
 1. **5:18** (note) TR-only Ἰησοῦ bracketed (decision 52)
     **Apply:** `2Cor.5.18` la: `Jēsum` → `[Jēsum]`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 2. **10:7** (punct,note) no comma before acc.+inf.; colon after sī-clause → comma; final Chrīstī = TR-only Χριστοῦ, bracketed
     **Apply:** `2Cor.10.7` la: `persuāsit,` → `persuāsit`
     **Apply:** `2Cor.10.7` la: `Chrīstī:` → `Chrīstī,`
     **Apply:** `2Cor.10.7` la: `Chrīstī.` → `[Chrīstī].`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 3. **11:31** (note) nostrī, Chrīstī = TR-only ἡμῶν, Χριστοῦ, bracketed
     **Apply:** `2Cor.11.31` la: `nostrī` → `[nostrī]`
     **Apply:** `2Cor.11.31` la: `Chrīstī,` → `[Chrīstī],`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 4. **12:9** (punct,note) colon before nam → ;; second mea = TR-only μου (NRSVue fn 'my power'), bracketed
     **Apply:** `2Cor.12.9` la: `grātia:` → `grātia;`
     **Apply:** `2Cor.12.9` la: `mea fortitūdō` → `[mea] fortitūdō`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 5. **13:2** (punct,note) no comma in et … et; no comma before acc.+inf.; scrībō = TR-only γράφω, bracketed; final ; → comma (13.3 quandoquidem depends)
     **Apply:** `2Cor.13.2` la: `prædīxī,` → `prædīxī`
     **Apply:** `2Cor.13.2` la: `scrībō,` → `[scrībō],`
     **Apply:** `2Cor.13.2` la: `omnibus,` → `omnibus`
     **Apply:** `2Cor.13.2` la: `parsūrum;` → `parsūrum,`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 ## Punctuation and capitals (`docs/style-rules.md`)
 
@@ -372,7 +377,7 @@ Built by `python -m pipeline audit 2Cor --proposals` from the readers' verses (`
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 125, 126, 127, 128, 143, 144 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 109. **1:13** (punct) edge: no comma before comparative quam after alia; colon → ;; ut spērō marked off
     **Apply:** `2Cor.1.13` la: `scrībimus,` → `scrībimus`

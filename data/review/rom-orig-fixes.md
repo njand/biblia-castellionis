@@ -8,7 +8,7 @@ edited text both carry *fit*. Once accepted, apply the printed-text item with
 `python -m pipeline review apply data/review/rom-orig-fixes.md --items 1 --to text/orig/ROM.usfm --write`; the
 edited text's item is accepted under the standing order (a misreading, checked on the page).
 
-**Decision:**
+**Decision:** accept (Nathan, 2026-12-11, ruling 10 on the NT audit: "Apply the recommendations")
 
 1. **Romans 7:3** (printed text) *fit* → *sit*: 1573 prints *ſit* (s for ſ, decision 58).
     **Apply:** `Rom.7.3` la: `non fit,` → `non sit,`

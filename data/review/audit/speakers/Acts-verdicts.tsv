@@ -1,0 +1,86 @@
+id	verdict	old	new	note
+Acts.1.7	yes	\v 7	\p \v 7	disciples → Jesus
+Acts.1.11	yes	\v 11	\p \v 11	Jesus → two men
+Acts.1.23	yes	\v 23	\p \v 23	Peter → group praying
+Acts.2.12	no			same crowd goes on
+Acts.2.38	yes	\v 38	\p \v 38	crowd → Peter
+Acts.3.5	no			Peter again, lame man between
+Acts.4.19	yes	\v 19	\p \v 19	council → Peter and John
+Acts.5.8	yes	mihi, an tantī prædium addīxerītis.” “Etiam,” inquit illa,	mihi, an tantī prædium addīxerītis.” \p “Etiam,” inquit illa,	Peter → Sapphira
+Acts.5.9	yes	\v 9	\p \v 9	Sapphira → Peter
+Acts.5.29	yes	\v 29	\p \v 29	high priest → Peter and apostles
+Acts.7.1	yes	ita dīxit: “Sīcine sē rēs habet?” Tum ille hujusmodī ōrātiōnem	ita dīxit: “Sīcine sē rēs habet?” \p Tum ille hujusmodī ōrātiōnem	high priest → Stephen
+Acts.7.58	no			Stephen speaks again; stoning narrative
+Acts.7.60	no			same Stephen continues
+Acts.8.20	yes	\v 20	\p \v 20	Simon → Peter
+Acts.8.24	yes	\v 24	\p \v 24	Peter → Simon
+Acts.8.31	yes	\v 31	\p \v 31	Philip → eunuch
+Acts.8.32	no			Scripture quotation
+Acts.8.36	no			eunuch again; Philip taught in between
+Acts.8.37	yes	tōtō animō crēdis,” inquit, “licet.” “Crēdō,” inquit ille, “Deī	tōtō animō crēdis,” inquit, “licet.” \p “Crēdō,” inquit ille, “Deī	Philip → eunuch
+Acts.9.5	yes	\v 5	\p \v 5	heavenly voice → Saul
+Acts.9.5	yes	\v 5 Et ille: “Quis es, Domine?” “Ego sum Jēsūs,” inquit	\v 5 Et ille: “Quis es, Domine?” \p “Ego sum Jēsūs,” inquit	Saul → the Lord
+Acts.9.6	yes	\v 6	\p \v 6	the Lord → Saul (no candidate: bracketed opening; added by Claude)
+Acts.9.6	yes	“Domine, quid mē vīs facere?” inquit. Cui Dominus:] “Surge, et in	“Domine, quid mē vīs facere?” inquit. \p Cui Dominus:] “Surge, et in	Saul → the Lord (break before Cui Dominus)
+Acts.9.10	yes	vīsum sīc adlocūtus est: “Ananīā.” Et ille: “Quid est,” inquit,	vīsum sīc adlocūtus est: “Ananīā.” \p Et ille: “Quid est,” inquit,	Lord → Ananias
+Acts.9.11	yes	\v 11	\p \v 11	Ananias → the Lord
+Acts.9.13	yes	\v 13	\p \v 13	Lord → Ananias
+Acts.9.15	yes	\v 15	\p \v 15	Ananias → the Lord
+Acts.9.17	yes	\v 17	\p \v 17	Lord → Ananias, now speaking to Saul
+Acts.9.19	yes	est. \v 19 Ac cibō captō convaluit. Fuit autem Saulus cum	est. \v 19 Ac cibō captō convaluit. \p Fuit autem Saulus cum	Ananias → Damascus hearers, sentence leading in
+Acts.10.4	yes	\v 4	\p \v 4	angel → Cornelius
+Acts.10.4	yes	“Quid est, domine?” inquit. Cui ille: “Tuæ precēs ac	“Quid est, domine?” inquit. \p Cui ille: “Tuæ precēs ac	Cornelius → angel
+Acts.10.14	yes	\v 14	\p \v 14	voice → Peter
+Acts.10.15	yes	\v 15	\p \v 15	Peter → voice
+Acts.10.21	yes	\v 21	\p \v 21	Spirit → Peter
+Acts.10.22	yes	\v 22	\p \v 22	Peter → Cornelius envoys
+Acts.10.27	no			Peter continues; no one answers
+Acts.10.30	yes	\v 30	\p \v 30	Peter → Cornelius
+Acts.12.7	no			same angel goes on
+Acts.12.8	no			same angel goes on
+Acts.12.11	yes	\v 11	\p \v 11	angel → Peter
+Acts.13.16	yes	\v 16	\p \v 16	synagogue rulers → Paul
+Acts.14.14	yes	\v 14	\p \v 14	crowd → Barnabas and Paul
+Acts.15.13	yes	\v 13	\p \v 13	Peter → James
+Acts.16.18	yes	\v 18	\p \v 18	slave girl → Paul
+Acts.16.19	yes	\v 19	\p \v 19	Paul → girl's masters
+Acts.16.29	yes	\v 29	\p \v 29	Paul → jailer
+Acts.16.31	yes	\v 31	\p \v 31	jailer → Paul and Silas
+Acts.16.37	yes	\v 37	\p \v 37	jailer → Paul
+Acts.18.9	yes	\v 9	\p \v 9	Paul → the Lord in vision
+Acts.19.2	yes	adeptī estis, cum crēdidistis?” Cui illī: “Nōs vērō nē	adeptī estis, cum crēdidistis?” \p Cui illī: “Nōs vērō nē	Paul → disciples
+Acts.19.3	yes	\v 3	\p \v 3	disciples → Paul
+Acts.19.3	yes	“Quā igitur ratiōne baptīzātī estis?” “Jōhannis baptismate,”	“Quā igitur ratiōne baptīzātī estis?” \p “Jōhannis baptismate,”	Paul → disciples
+Acts.19.4	yes	\v 4	\p \v 4	disciples → Paul
+Acts.19.15	yes	\v 15	\p \v 15	exorcists → evil spirit
+Acts.19.34	no			same Ephesian crowd cries again
+Acts.19.35	yes	\v 35	\p \v 35	crowd → town clerk
+Acts.21.13	yes	\v 13	\p \v 13	Agabus and friends → Paul
+Acts.21.14	yes	\v 14	\p \v 14	Paul → his companions
+Acts.21.36	no			crowd cry, only reported; no alternation
+Acts.21.37	yes	“Licetne mihi tēcum loquī?” Et ille: “Scīsne Græcē?”	“Licetne mihi tēcum loquī?” \p Et ille: “Scīsne Græcē?”	Paul → tribune
+Acts.21.38	no			same tribune goes on
+Acts.21.39	yes	\v 39	\p \v 39	tribune → Paul
+Acts.22.3	no			Paul continues his defence
+Acts.22.25	yes	\v 25	\p \v 25	crowd → Paul
+Acts.22.26	yes	\v 26	\p \v 26	Paul → centurion
+Acts.22.27	yes	\v 27	\p \v 27	centurion → tribune
+Acts.22.27	yes	“Dīc mihi,” inquit, “esne Rōmānus?” “Etiam,” inquit ille. \v 28	“Dīc mihi,” inquit, “esne Rōmānus?” \p “Etiam,” inquit ille. \v 28	tribune → Paul
+Acts.22.28	yes	\v 28	\p \v 28	Paul → tribune
+Acts.22.28	yes	pretiō istīus cīvitātis jūs redēmī.” Cui Paulus: “At ego nātus	pretiō istīus cīvitātis jūs redēmī.” \p Cui Paulus: “At ego nātus	tribune → Paul
+Acts.23.3	no			Paul again; Ananias only in indirect speech
+Acts.23.4	yes	\v 4	\p \v 4	Paul → bystanders
+Acts.23.5	yes	\v 5	\p \v 5	bystanders → Paul
+Acts.23.9	yes	\v 9	\p \v 9	Paul → scribes
+Acts.23.18	yes	\v 18	\p \v 18	Paul → centurion, then tribune
+Acts.23.20	yes	\v 20	\p \v 20	centurion → Paul's nephew
+Acts.23.25	no			tribune's letter, same tribune
+Acts.25.9	no			Festus again; Paul indirect only
+Acts.25.12	yes	\v 12	\p \v 12	Paul → Festus
+Acts.25.22	yes	\v 22	\p \v 22	Festus → Agrippa
+Acts.25.22	yes	“Vellem ego quoque hominem audīre.” Et ille: “Crās,” inquit,	“Vellem ego quoque hominem audīre.” \p Et ille: “Crās,” inquit,	Agrippa → Festus
+Acts.26.1	yes	est tibi prō tē ipsō dīcere.” Tum Paulus porrēctā manū sē	est tibi prō tē ipsō dīcere.” \p Tum Paulus porrēctā manū sē	Agrippa → Paul
+Acts.26.25	yes	\v 25	\p \v 25	Festus → Paul
+Acts.26.28	yes	\v 28	\p \v 28	Paul → Agrippa
+Acts.26.29	yes	\v 29	\p \v 29	Agrippa → Paul
+Acts.28.21	yes	\v 21	\p \v 21	Paul → Roman Jews

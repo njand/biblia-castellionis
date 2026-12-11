@@ -8,6 +8,7 @@ Built by `python -m pipeline audit 1John --proposals` from the readers' verses (
 
 1. **2:7** (note) TR-only ἀπ’ ἀρχῆς (second) bracketed, decision 52
     **Apply:** `1John.2.7` la: `prīncipiō.` → `[prīncipiō].`
+    **Decision:** superseded by data/review/nt-audit-brackets.md (Nathan's ruling 2C, 2026-12-11)
 
 ## Punctuation and capitals (`docs/style-rules.md`)
 
@@ -179,7 +180,7 @@ Built by `python -m pipeline audit 1John --proposals` from the readers' verses (
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 54, 55 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 53. **1:5** (punct) 2.4 relative clause closed before the acc.+inf. in apposition to hoc nūntium (edge: comma vs colon, and the acc.+inf. may hang on nūntiāmus)
     **Apply:** `1John.1.5` la: `nūntiāmus` → `nūntiāmus,`

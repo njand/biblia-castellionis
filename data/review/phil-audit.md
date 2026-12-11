@@ -157,7 +157,7 @@ Built by `python -m pipeline audit Phil --proposals` from the readers' verses (`
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 48, 49, 53, 54 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 44. **1:7** (punct) 2.5 no comma before acc.+inf. (æquum est mē … sentīre); et … et list; edge: colon → , before the resumptive vōs omnēs; inquam marked off
     **Apply:** `Phil.1.7` la: `est,` → `est`

@@ -411,7 +411,7 @@ Built by `python -m pipeline audit Heb --proposals` from the readers' verses (`d
 
 ## Edge cases, for Nathan
 
-**Decision:** 
+**Decision:** accept 122, 141 (Nathan, 2026-12-11, rulings on the NT audit: 4B lists, 7C verse moves, 8 notes; data/review/nt-audit-lists.md, nt-audit-verse-moves.md, nt-audit-notes.md); the rest wait on his other answers
 
 118. **1:3** (note,punct) no comma before et joining two predicates of sit (high); edge: [nostrōrum] = TR-only ἡμῶν, bracket per decision 52
     **Apply:** `Heb.1.3` la: `splendor,` → `splendor`

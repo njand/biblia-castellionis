@@ -39,7 +39,9 @@ them are dated in `HUMAN.md` § Decided.
   has (the coinages) stay. Applied to the existing notes in `data/review/notes-minor.md`.
 - **Passages not in the earliest manuscripts** stay in Castellio's text, bracketed as NA28 and SBLGNT do (decision
   52): ⟦…⟧ around Mark 16:9–20 and John 7:53–8:11, […] around the verses and phrases the critical texts leave out;
-  the front matter explains them.
+  the front matter explains them. A single word is bracketed only when it is a content word (a name, title, noun,
+  verb, adjective, adverb, numeral, *Āmēn*) and the Latin still reads with it bracketed; pronouns, conjunctions and particles, which Latin
+  needs whatever Greek it renders, are left unbracketed (Nathan's ruling 2C, 2026-12-11).
 - **Chapter summaries** (the editions' *argumenta*) are **not printed** (decision 50, 2026-11-12, reversing decision 3).
   The witnesses keep them as verse 0 (`Matt.14.0`); the builds still understand `\cd` should that change.
 - **Apocrypha**: in scope, but after the 66 books (milestone M7). In the published Bible they stand in a **section of
