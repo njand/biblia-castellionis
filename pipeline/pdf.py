@@ -13,7 +13,7 @@ import re
 import shutil
 import subprocess
 
-from pipeline import frontmatter, latex, paths, publish
+from pipeline import books, frontmatter, latex, paths, publish
 
 MAIN = paths.ROOT / "pipeline" / "templates" / "preamble.tex"
 TITLE = paths.ROOT / "pipeline" / "templates" / "title.tex"
@@ -178,15 +178,14 @@ def document(selected, title, version, gutter=None):
              # the front matter (text/FRT.usfm), in one column, roman page numbers, before the first book
              "\\pagestyle{praefatio}\n", frontmatter.to_tex(frontmatter.load(selected)),
              "\\clearpage\n\\pagestyle{plain}\n\n\\mainmatter\n"]
-    testaments = {book.info.testament for book in selected}
-    if len(testaments) == 1:     # the books grouped under their testament in the contents, as the front matter is
-        name = "Vetus Fœdus" if testaments == {"vetus"} else "Novum Fœdus"
-        parts.append(f"\\IndexTitulus{{{name}}}\n")
+    sections = {book.info.section for book in selected}
+    if len(sections) == 1:       # the books grouped under their section in the contents, as the front matter is
+        parts.append(f"\\IndexTitulus{{{books.SECTIONS[next(iter(sections))]}}}\n")
     current = None
-    for book in selected:
-        if len(testaments) > 1 and book.info.testament != current:
-            current = book.info.testament
-            parts.append("\n\\book{" + ("Vetus Fœdus" if current == "vetus" else "Novum Fœdus") + "}\n")
+    for book in selected:       # the Apocrypha a section of their own between the Testaments (decision 55)
+        if len(sections) > 1 and book.info.section != current:
+            current = book.info.section
+            parts.append("\n\\book{" + books.SECTIONS[current] + "}\n")
         usfm = latex.usfm_path(book.info).read_text(encoding="utf-8")
         parts.append(f"\n% ---- {book.info.osis}: generated from text/{book.info.usfm}.usfm\n")
         parts.append(latex.to_latex(usfm))
