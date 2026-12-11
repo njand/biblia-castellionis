@@ -74,6 +74,7 @@ BOOKS = [
     _ot("Hag", "HAG", "haggaeus", "Haggaeus"),
     _ot("Zech", "ZEC", "zacharias", None),
     _ot("Mal", "MAL", "malachias", "Malachias"),
+    _ap("1Esd", "1ES", "esdrae liber 3", None),   # Castellio's Esdrae Liber III (the Greek 1 Esdras), before Tobit in 1554, 1573, 1738
     _ap("Tob", "TOB", "tobias", "Tobias"),
     _ap("Jdt", "JDT", "juditha", "Juditha"),
     _ap("Wis", "WIS", "sapientia", "Sapientia"),

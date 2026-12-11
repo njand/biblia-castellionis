@@ -1,0 +1,58 @@
+id	kinds	confidence	usfm	reason
+Phil.1.5	punct	high	\v 5 quod euangelium hāctenus ā prīmā diē participāverītis,	2.2 verse-final colon → , (v. 6 participle cōnfīdēns continues the sentence)
+Phil.1.6	punct	high	\v 6 Hoc fore cōnfīdēns, ut quī in vōbīs rem bonam inchoāvit, īdem absolvat usque ad diem Jēsū Chrīstī.	2.2 verse-final colon → . (v. 7 Quemadmodum begins a sentence)
+Phil.1.7	punct	edge	\v 7 Quemadmodum æquum est mē hoc dē vōbīs omnibus sentīre, quod vōs in animō habeam, et in vinculīs meīs et in causæ dictiōne et euangeliī cōnfirmātiōne, vōs omnēs, inquam, conlātī in mē beneficiī ūnā participēs.	2.5 no comma before acc.+inf. (æquum est mē … sentīre); et … et list; edge: colon → , before the resumptive vōs omnēs; inquam marked off
+Phil.1.8	punct	high	\v 8 Nam vōs omnēs (testis mihi Deus est) dignā Jēsū Chrīstō adfectiōne dēsīderō.	2.2 verse-final colon → . (v. 9 Atque hoc precor new sentence)
+Phil.1.13	punct	high	\v 13 ut mea vincula in chrīstiānitāte facta sint perspicua per tōtum prætōrium, cēterīsque cūnctīs.	2.2 verse-final colon → . (v. 14 Adeō begins with a capital)
+Phil.1.15	punct	high	\p \v 15 Et nōnnūllī quidem invidē ac dissentientēs, nōnnūllī etiam, quod ita sentiant, Chrīstum prædicant.	2.5 no comma before ac joining words; 2.4 quod-clause marked off both sides
+Phil.1.16	punct	high	\v 16 Et illī quidem, quī id cum dissidentiā faciunt, Chrīstum nōn castē pūblicant, putantēs sē adflīctiōnem meīs additūrōs vinculīs.	2.5 no comma before acc.+inf.; 2.2 verse-final colon → . (v. 17 Iī vērō new sentence)
+Phil.1.17	punct	high	\v 17 Iī vērō faciunt amōre, scientēs eum esse mē, per quem dēfendātur euangelium.	2.5 no comma before acc.+inf. eum esse mē
+Phil.1.18	punct	high	\v 18 Sed quid? Certē quōquōmodo, sīve in speciem, seu vērē, Chrīstus pūblicātur, id quod et gaudeō et gaudēbō.	2.1 capital after ?; 2.2 colon → , before the relative id quod
+Phil.1.19	punct	high	\v 19 Sciō enim hoc mihi salūtī futūrum per vestrās precēs et Spīritūs Jēsū Chrīstī suppeditātiōnem,	2.5 no comma before acc.+inf.; none before et joining two nouns
+Phil.1.20	punct	high	\v 20 quemadmodum intentus exspectō, futūrumque spērō, ut nūllā in rē cōnfūter, sed summā cum loquendī lībertāte, ut semper, sīc nunc quoque Chrīstus ēvehātur in meō corpore, seu per vītam, seu per mortem.	2.2 colon → , (exspectō … spērō coordinated inside the quemadmodum clause)
+Phil.1.21	para	edge	\v 21 Nam mihi et vīvere Chrīstus est, et morī lucrum.	2.6 Nam continues the thought; NRSVue no break; remove \p
+Phil.1.22	punct	high	\v 22 Quod sī mihi in eō situs est profectus operis, sī vīvam in corpore, utrum ēligam, nesciō.	2.4 indirect question utrum ēligam marked off
+Phil.1.23	punct	high	\v 23 Distrahor enim ā duōbus, et migrāre quidem cupiō ac cum Chrīstō esse: nam id multō melius esset.	2.5 no comma before ac joining two infinitives of cupiō
+Phil.1.24	punct	high	\v 24 Vērum in corpore manēre magis necessārium est, propter vōs.	2.5 no comma between subject (infinitive) and verb
+Phil.1.25	punct	high	\v 25 Quā quidem rē frētus, sciō mē mānsūrum et apud vōs omnēs remānsūrum esse ad vestrum profectum fideīque lætitiam,	2.5 no comma before acc.+inf., before et joining infinitives, before -que joining nouns
+Phil.1.27	punct	high	\p \v 27 Tantum dignam Chrīstī euangeliō vītam agite, ut sīve vōs adībō ac vidēbō, sīve aberō, audiam eōs esse vōs, quī stētis in ūnō spīritū, ūnō animō, cum euangelicā fidē dīmicantēs, nec ūllā in rē ab adversāriīs percellāminī,	2.5 no comma before acc.+inf. eōs esse vōs
+Phil.1.28	punct	high	\v 28 quod et illīs exitiī et vōbīs salūtis sit argūmentum,	2.5 no comma in an et … et list
+Phil.1.30	punct	high	\v 30 idem certāmen habentibus, quāle in mē et vīdistis et nunc audītis.	2.5 no comma in et … et
+Phil.2.3	punct	high	\v 3 nihil per dissidentiam aut ostentātiōnem, sed cum modestiā, alius alium sibi præcellere exīstimantēs,	2.2 verse-final colon → , (v. 4 a second participle phrase of the same sentence)
+Phil.2.4	punct	high	\v 4 nōn sua quisque cūrantēs, vērum etiam aliēna.	2.1 lower case: the participle phrase continues v. 3's sentence
+Phil.2.5	para	edge	\v 5 Nam sīc animātī esse dēbētis, ut Chrīstus Jēsūs,	2.6 Nam continues the exhortation of 1–4; NRSVue no break; remove \p
+Phil.2.6	punct	edge	\b \q1 \v 6 quī, cum in Deī fōrmā foret, \q2 nōn rapīnæ habuit suam cum Deō æquālitātem,	2.4 cum-clause marked off both sides (edge: comma after the relative quī)
+Phil.2.7	punct	high	\q1 \v 7 sed sē ipsum eō usque ad nihilum redēgit, \q2 ut sūmptā servīlī fōrmā, \q2 factus sit hominum similis; \q1 et figūrā repertus ut homō,	2.5 no comma after ut before the ablative absolute; 2.2 colon → ; (two main clauses joined in sense)
+Phil.2.10	punct	high	\q1 \v 10 ut ad Jēsū nōmen omne sē genū flectat, \q2 cælestium et terrestrium et subterrāneōrum,	2.5 no commas in an et … et list; 2.2 verse-final colon → , (v. 11 continues the ut-clause)
+Phil.2.11	punct	high	\q1 \v 11 omnisque lingua cōnfiteātur Dominum esse Jēsum Chrīstum, \q2 ad Deī Patris glōriam.	2.1 lower case (ut-clause continues from v. 10); 2.5 no comma before acc.+inf.
+Phil.2.13	punct	high	\v 13 Deus enim is est, quī prō suā benevolentiā in vōbīs efficit, ut et velītis et efficiātis.	2.5 no comma between relative subject and verb; none in et … et
+Phil.2.14	punct	high	\v 14 Omnia facite sine fremitibus prāvīsque cōgitātiōnibus,	2.5 no comma before -que joining nouns; 2.2 verse-final colon → , (v. 15 ut-clause depends on facite)
+Phil.2.15	slip,punct	edge	\v 15 ut inreprehēnsī integrīque sītis, inculpātī Deī fīliī, in mediō prāvī perversīque generis hominum; quōs inter micāte tamquam in mundō lūmināria,	S: vītālem doctrīnam sustinentēs = λόγον ζωῆς ἐπέχοντες, KJV and SBLGNT v. 16: moved; 2.1 Ut → ut (depends on v. 14 facite); edge: colon → ; before the connecting relative with imperative
+Phil.2.16	slip	edge	\v 16 vītālem doctrīnam sustinentēs, quod mihi sit glōriātiōnī in diē Chrīstī: quod nōn nēquidquam cucurrerim, neque nēquidquam labōrāverim.	S: words moved from v. 15 (Greek λόγον ζωῆς ἐπέχοντες opens v. 16)
+Phil.2.19	punct	high	\p \v 19 Spērō autem fore per Dominum Jēsum, ut Tīmotheum brevī mittam vōbīs, ut ego quoque recreer, cognitō vestrārum rērum statū.	2.5 no comma before the infinitive fore
+Phil.2.20	punct	high	\v 20 Nēminem enim habeō eī parem animō, quī vestra germānē cūret.	2.2 verse-final colon → . (v. 21 Omnēs enim new sentence)
+Phil.2.24	punct	high	\v 24 Cōnfīdō autem fore per Dominum, ut ego ipse brevī veniam.	2.5 no comma before the infinitive fore
+Phil.2.25	punct	edge	\p \v 25 Necessārium autem putāvī Epaphrodītum, frātrem et collēgam commīlitōnemque meum, vestrum autem apostolum et meī mūneris vicārium, ad vōs mittere,	2.5 no comma before acc.+inf., before -que and et joining nouns; edge: verse-final . → , (v. 26 Quandoquidem is subordinate)
+Phil.2.26	punct	edge	\v 26 quandoquidem dēsīderābat vōs omnēs, dē eō ānxius, quod sē ægrōtāsse audīvissētis.	2.1 edge: lower case, the quandoquidem-clause depends on v. 25 (Greek ἐπειδή after a comma)
+Phil.2.27	punct	edge	\v 27 Ægrōtāvit enim ita, ut mortī proximus esset. Vērum Deus ejus miseritus est, nec ejus sōlum, sed etiam meī, nē dolōrem super dolōrem habērem.	2.2 edge: colon → , (an extension, not an explanation)
+Phil.2.29	punct	high	\v 29 Quārē eum excipite per Dominum, cum omnī lætitiā, et tālēs in honōre habēte.	2.2 verse-final colon → . (v. 30 Nam new sentence)
+Phil.3.1	punct	high	\p \v 1 Cēterum, meī frātrēs, gaudēte in Dominō. Eadem vōbīs scrībere neque mē piget et vōbīs tūtum est.	2.5 no comma between the infinitive subject and its verbs; none in neque … et
+Phil.3.3	punct	high	\v 3 Nōs enim sumus circumcīsī, quī Spīritū Deum colimus\f + \fr 3:3 \ft Cōdicēs antīquiōrēs habent πνεύματι θεοῦ λατρεύοντες, ‘Deī Spīritū colentēs’.\f*, et in Chrīstō Jēsū glōriāmur, nōn carne frētī.	2.2 verse-final colon → . (v. 4 Quamquam, corrective, begins a sentence); note kept
+Phil.3.10	punct	high	\v 10 eum ejusque et resurrēctiōnis vim et suppliciōrum commūnitātem cognōscendō, dum ad ejus mortem cōnfōrmor,	2.5 no comma before -que joining words, none in et … et; 2.2 verse-final colon → , (v. 11 sī-clause continues)
+Phil.3.11	punct	high	\v 11 sī quā ad mortuōrum resurrēctiōnem perveniam.	2.1 lower case: the sī-clause belongs to the sentence of vv. 8–10
+Phil.3.12	punct	high	\p \v 12 Nōn quia jam cōnsecūtus sim aut jam perfectus, sed persequor, ut comprehendam, quātenus ā Chrīstō Jēsū sum comprehēnsus.	2.5 no comma before aut joining words that share a verb
+Phil.3.13	slip,punct	edge	\v 13 Frātrēs, ego mē nōndum adsecūtum esse arbitror; vērumtamen, quæ sunt ā tergō, oblīvīscēns, et ad anteriōra mē intendēns,	S: forgetting/reaching forth (ἓν δέ … ἐπεκτεινόμενος) is v. 13 in SBLGNT and KJV: moved from v. 14; colon → ; (contrast)
+Phil.3.14	slip	edge	\v 14 ad scopum contendō, ad palmam, ad quam supernē vocātus sum dīvīnitus per Chrīstum Jēsum.	S: v. 14 begins at κατὰ σκοπὸν διώκω; the participle phrase moved to v. 13
+Phil.3.18	punct	high	\v 18 Nam multī ita sē gerunt (quōs et sæpe vōbīs dīxī et nunc plōrāns dīcō) chrīstiānæ crucis hostēs.	2.5 no comma in et … et; 2.2 verse-final colon → . (v. 19 Quōrum begins a sentence)
+Phil.3.19	punct	high	\v 19 Quōrum exitus est exitium, quī et ventrem prō deō habent et glōriam sibi in suā turpitūdine conlocant, quī terrestria sapiunt.	2.2 colons → , before the relative clauses; 2.5 no comma in et … et
+Phil.4.2	para	edge	\p \v 2 Euodiam exhortor, et Syntychēn exhortor, idem ut sentiant in Dominō.	2.6 new section: the appeal to Euodia and Syntyche after the closing charge of v. 1; NRSVue breaks
+Phil.4.3	punct	high	\v 3 Quīn tē quoque, vērē socie, rogō, iīs opitulāre, quæ mēcum certāverint in euangeliō, ūnā cum Clēmente reliquīsque meīs collēgīs, quōrum nōmina sunt in librō vītæ.	2.5 no comma before -que joining nouns
+Phil.4.6	punct	high	\v 6 Nihil este sollicitī, sed omnī in rē efficite precibus et supplicātiōnibus cum grātiārum āctiōne, ut vestra postulāta Deō dēclārentur.	2.2 verse-final colon → . (v. 7 Et dīvīna pāx new sentence)
+Phil.4.8	punct	high	\p \v 8 Cēterum, frātrēs, quæ vēra sint, quæ gravia, quæ jūsta, quæ casta, quæ amābilia, quæ fausta, sī qua virtūs et sī qua laus est, ea cōgitāte,	2.5 no comma before et joining two sī-clauses that share est
+Phil.4.9	punct	high	\v 9 quæ didicistis et accēpistis et audīstis et vīdistis in mē. Hæc agite, et Deus pācis vōbīs aderit.	2.5 no commas in the polysyndeton et … et
+Phil.4.10	punct	edge	\p \v 10 Gāvīsus sum autem per Dominum magnopere, quod tandem aliquandō reviruit vestra dē mē cūra, tametsī cūram habēbātis, sed opportūnitāte carēbātis.	2.2 edge: colon → , before the tametsī-clause (dependent; no ; allowed)
+Phil.4.12	punct	high	\v 12 Sciō dēprimī, sciō et excellere: in omnibus ubīque rēbus ēdoctus sum et saturārī et ēsurīre, et abundāre et carēre.	2.5 no comma before the infinitives of ēdoctus sum
+Phil.4.16	punct	high	\v 16 Quī mihi Thessalonīcam semel atque iterum, quæ opus essent, mīsistis.	2.2 verse-final colon → . (v. 17 Nōn quia begins a sentence)
+Phil.4.18	punct	edge	\v 18 Habeō autem omnia, et abundō; cumulātus sum, acceptīs ab Epaphrodītō iīs, quæ mīsistis, quī suāvis odor est, sacrificium Deō grātum atque acceptum.	2.2 edge: colon → ; (an intensification, not an explanation)
+Phil.4.20	punct	high	\v 20 Deō autem Patrīque nostrō glōria in perpetua sæcula. Āmēn.	2.2 colon → . before Āmēn (not speech, explanation, list or title)
+Phil.4.23	punct	high	\v 23 Dominī nostrī Jēsū Chrīstī grātia adsit vōbīs omnibus. [Āmēn.] \cls Missa Rōmā per Epaphrodītum.	2.2 colon → . before [Āmēn.]

@@ -1,0 +1,14 @@
+id	kinds	confidence	usfm	reason
+Jude.1.1	punct	high	\p \v 1 Jūdās, Jēsū Chrīstī servus, Jācōbī frāter, sānctificātīs\f + \fr 1:1 \ft Cōdicēs antīquiōrēs habent ἠγαπημένοις, ‘dīlēctīs’.\f* in Deō Patre et Jēsū Chrīstō reservātīs, vocātīs,	no comma before et joining two participles
+Jude.1.2	punct	high	\v 2 misericordiam et pācem et cāritātem plūrimam dīcit.	no commas in an et … et … list
+Jude.1.3	punct	high	\p \v 3 Cārissimī, cum vōbīs dē commūnī salūte scrībere summō studiō contenderem, necesse habuī vōs scrībendō cohortārī, ut fidē, quæ semel sānctīs est trādita, certētis.	no comma before the infinitive; relative clause quæ … trādita marked off both sides
+Jude.1.5	punct	high	\p \v 5 Illud autem vōbīs, quod semel didicistis, commemorāre volō, quod Dominus\f + \fr 1:5 \ft Cōdicēs antīquiōrēs habent Ἰησοῦς, ‘Jēsūs’.\f*, cum populum ex Ægyptō servāsset, rūrsum eōs, quī nōn cōnfīderant, perdidit.	verse-final colon → . (1:6 Angelōsque … cūrāvit can begin a sentence)
+Jude.1.7	punct	high	\v 7 Ut Sodoma et Gomorra fīnitimæque urbēs, quoniam cōnsimilī modō meretrīcātæ, impudīcī corporis libīdinibus obsecūtæ sunt, jacent ad exemplum, pœnās igne luentēs sempiternō.	no comma before -que joining subjects
+Jude.1.8	punct	high	\p \v 8 Similiter hī quoque somniantēs corpora habent pollūta, et dominātum repudiant, dignitātibusque maledīcunt.	no comma between subject and verb (somniantēs has no words of its own)
+Jude.1.10	punct	high	\v 10 Istī vērō et quæ ignōrant, dē iīs maledīcunt; et quæ nātūrāliter, brūtōrum animālium mōre, intellegunt, in iīs corruptī sunt.	colon → ; (two contrasted main clauses)
+Jude.1.14	slip	edge	\p \v 14 Dē hīs etiam vāticinātus est septimus ab Ādamō Henōchus, dīcēns: “Ventūrus est Dominus cum suīs sānctīs legiōnibus,	edge: Ventūrus est … legiōnibus belongs to 1:14 (Greek and KJV: Ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ ends 1:14); moved from 1:15
+Jude.1.15	slip	edge	\v 15 ut in omnēs jūdicium exerceat, omnēsque eōrum impiōs convincat omnium, quæ patrāverint, impiē factōrum, omniumque, quæ contrā eum atrōciter dīxerint, sontēs, impiī.”	edge: opening words moved to 1:14 (ποιῆσαι κρίσιν begins 1:15)
+Jude.1.18	punct	high	\v 18 quī vōbīs dīxērunt futūrōs postrēmō tempore inlūsōrēs, ex suīs impiīs cupiditātibus vīventēs.	no comma before the acc.+inf.
+Jude.1.22	punct	high	\v 22 et aliōs miserāminī, dēlēctum habentēs.	verse-final colon → . (1:23 Aliōs … servāte begins a sentence)
+Jude.1.24	punct	high	\p \v 24 Eī vērō, quī vōs expertēs dēlictī servāre et in glōriæ suæ cōnspectū inculpātōs cum lætitiā sistere potest,	no comma before et joining two infinitives of potest
+Jude.1.25	punct	high	\v 25 sōlī [sapientī] Deō Servātōrī nostrō\f + \fr 1:25 \ft Cōdicēs antīquiōrēs addunt διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν, ‘per Jēsum Chrīstum Dominum nostrum’, et πρὸ παντὸς τοῦ αἰῶνος, ‘ante omne sæculum’.\f* glōria et magnitūdō, imperium et potentia, nunc et in omnia sæcula. Āmēn.	: Āmēn → . Āmēn (as Rom, Gal, Heb)

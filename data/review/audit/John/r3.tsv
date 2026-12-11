@@ -1,0 +1,91 @@
+id	kinds	confidence	usfm	reason
+John.7.1	punct	high	\p \v 1 Posteā versābātur Jēsūs in Galilæā; nōlēbat enim in Jūdæā versārī, quod eum cōnārentur interficere Jūdæī.	colon → ; (reason clause with enim, not led up to)
+John.7.6	punct	high	\v 6 Et Jēsūs ait iīs: “Nōndum adest meum tempus; at vestrum tempus semper est parātum.	colon → ; (contrast)
+John.7.7	punct	high	\v 7 Nōn potest mundus ōdisse vōs; at mē ōdit, quoniam ego testor ejus opera esse mala.	colon → ; (contrast)
+John.7.8	punct	high	\v 8 Vōs ascendite ad hoc fēstum; ego nōndum ad hoc fēstum ascendō\f + \fr 7:8 \ft Cōdicēs antīquiōrēs habent οὐκ ἀναβαίνω, ‘nōn ascendō’.\f*, quod meum tempus nōndum est complētum.”	colon → ; (contrast); note checked, kept
+John.7.10	punct, para	high	\p \v 10 Deinde, postquam ascendērunt ejus frātrēs, ascendit et ipse ad fēstum, nōn palam, sed suboccultē.	postquam clause marked off both sides; new scene (Jesus goes up), NRSVue breaks here
+John.7.11	punct	high	\v 11 Igitur Jūdæī eum in fēstō requīrēbant, et ubinam esset ille, quærēbant.	verse-final colon → . (12 begins a sentence)
+John.7.15	punct	high	\v 15 mīrantibus Jūdæīs, et quō pactō litterās nōsset, quærentibus, cum nōn didicisset.	indirect question marked off both sides
+John.7.16	punct	high	\v 16 Quibus Jēsūs hāc ōrātiōne respondit: “Mea doctrīna, mea nōn est, sed ejus, quī mē mīsit.	comma before relative quī
+John.7.17	punct	high	\v 17 Sī quis volet ejus voluntātī pārēre, cognōscet dē doctrīnā, utrum ea sit ā Deō an ego meā sponte loquar.	indirect question marked off; no comma before an
+John.7.18	punct	high	\v 18 Quī suā sponte loquitur, suæ ipsīus glōriæ studet; quī vērō ejus, ā quō missus est, glōriæ studet, is vērāx est et ab injūstitiā aliēnus.	colon → ; (contrast); no comma before et sharing est
+John.7.22	punct	high	\v 22 Ideō vōbīs circumcīsiōnem trādidit Mōsēs, nōn quod ea sit ā Mōse, sed ā majōribus; et circumcīditis Sabbatō hominem.	colon → ;
+John.7.23	punct	high	\v 23 Sī circumcīsiōnem accipit homō Sabbatō, ut nōn solvātur Mōsis lēx, mihi succēnsētis, quod tōtum hominem sānum effēcī Sabbatō?	colon after the sī/ut clauses → comma
+John.7.25	punct	high	\p \v 25 Dīcēbant ergō quīdam Hierosolymītānōrum: “Nōnne hic est, quem cōnantur occīdere?	comma before relative quem
+John.7.26	punct	high	\v 26 Atquī apertē loquitur, nec eī quidquam contrādīcitur. Num vērē nōrunt procerēs eum vērē esse Chrīstum?	no comma before accusative and infinitive
+John.7.27	punct	high	\v 27 Sed hunc scīmus, unde sit; at Chrīstus, cum vēnerit, unde sit, nēmō sciet.”	indirect question and cum clause marked off; colon → ; (contrast)
+John.7.28	punct	high	\v 28 At Jēsūs, in fānō clāmāns, docēbat hujusmodī verbīs: “Scīlicet vōs mē nōstis, et unde sim, nōstis; ego vērō meā sponte nōn vēnī, sed ab eō missus, quī vērāx est, quem vōs nōn nōstis.	participle phrase marked off; indirect question marked off; colon → ; (contrast); comma before relative quī
+John.7.31	punct	high	\v 31 At ex plēbe frequentēs eī fidem habuērunt, et ita dictitābant: “Chrīstus, cum vēnerit, num plūra portenta ēdet quam hic ēdidit?”	cum clause marked off; no comma before comparative quam
+John.7.33	punct	high	\v 33 Quibus Jēsūs ita dīxit: “Postquam adhūc parvō tempore apud vōs fuerō, discēdam ad eum, quī mē mīsit.	comma before relative quī
+John.7.34	punct	high	\v 34 Quærētis mē, nec inveniētis; atque ubi erō ego, eō vōs venīre nōn potestis.”	colon → ;
+John.7.35	punct	high	\v 35 At Jūdæī sīc apud sēsē dictitāre: “Quōnam abitūrus est hic, ut nōs eum nōn sīmus inventūrī? Num in dispersās Græcōrum nātiōnēs discessūrus est doctūrusque Græcōs?	no comma before -que sharing est
+John.7.36	punct	high	\v 36 Quod est id dictum, quō dīxit: ‘Quærētis mē, nec inveniētis; et ubi erō ego, eō vōs venīre nōn potestis’?”	colon → ; as in 7:34
+John.7.39	form	edge	\v 39 Id autem dīcēbat dē Spīritū, quem acceptūrī erant, quī in eum crēderent. Nōndum enim erat Spīritus [Sānctus], utpote cum Jēsūs nōndum glōriōsus esset factus.	decision 52: Sānctus = TR ἅγιον, which SBLGNT omits → bracketed (edge: one word)
+John.7.40	punct	high	\p \v 40 Plērīque igitur ex plēbe, audītā eā ōrātiōne, dīcēbant eum esse vērē vātem.	ablative absolute marked off
+John.7.41	punct	edge	\v 41 Aliī dīcēbant esse Chrīstum; aliī Chrīstum ā Galilæā profectūrum negābant,	colon → ; between the two parties; verse-final colon → comma, 42 is a quippe cum clause that cannot stand alone
+John.7.42	punct	edge	\v 42 quippe cum in Litterīs habērētur ex Dāvīdis sēmine et ā Bēthlehemā, quō in vīcō fuerat Dāvīd, profectūrum esse Chrīstum.	lower case after 41's comma; no comma before acc+inf nor before et sharing it; parenthesis → commas round the relative clause (flag)
+John.7.43	punct	high	\v 43 Itaque propter eum exstitit in vulgō dissidium.	verse-final colon → . (44 begins a sentence)
+John.7.44	punct	high	\v 44 Atque eōrum nōnnūllī eum comprehendere volēbant; sed nūllus eī manūs injēcit.	colon → ;
+John.7.45	punct, form	edge	\p \v 45 Vēnērunt igitur ministrī ad pontificēs et Pharisæōs, et quærentibus illīs, cūr eum nōn addūxissent,	indirect question marked off; Pontificēs → pontificēs as 7:32 (edge: capital)
+John.7.49	punct	edge	\v 49 At ista plēbs, ignāra lēgis, nefāria est.	the attribute ignāra lēgis marked off both sides rather than a comma between subject and verb
+John.7.53	para	edge	\p \v 53 ⟦Ita in suam quisque domum discessērunt.	the bracketed passage begins (NRSVue heading here); edge: leaves 7:53 a one-verse paragraph before 8:1
+John.8.2	punct	high	\v 2 Deinde māne rūrsus vēnit in fānum, omnīque ad eum veniente populō, cōnsīdet, et eōs docet.	ablative absolute closed by a comma
+John.8.4	punct	high	\v 4 sīc eum adloquuntur: “Magister, hæc mulier dēprehēnsa est in ipsō facinore, cum adulterāret.	comma before cum clause
+John.8.7	punct	high	\v 7 Ac illīs eum interrogāre pergentibus, ērēxit sē; et, “Quī vestrum peccātī expers est, prīmus in eam lapidem jaciat.”	colon → ;
+John.8.9	punct	high	\v 9 Quō audītō illī discēdunt singulī, ā seniōribus exōrsī; relictusque est sōlus Jēsūs et adstāns in mediō fēmina.	colon → ;; no comma before et joining subjects of one verb
+John.8.10	punct	high	\v 10 Tum Jēsūs, ut sēsē ērēxit, et nēminem, exceptā muliere, vīdit, dīxit eī: “Mulier, ubi sunt illī accūsātōrēs tuī? Nūllus tē condemnāvit?”	ut clause marked off both sides
+John.8.15	punct	high	\v 15 Vōs mōre hominum jūdicātis; ego nēminem jūdicō.	colon → ; (contrast); verse-final colon → . (16 begins a sentence)
+John.8.16	punct	high	\v 16 Et sī jūdicārem ego, jūdicium meum vērum esset, utpote quī nōn sim sōlus, sed ūnā mēcum etiam adsit, quī mīsit mē Pater.	colon before the dependent utpote quī clause → comma
+John.8.17	punct	high	\v 17 In vestrā quoque lēge scrīptum est duōrum hominum testimōnium esse vērum.	no comma before accusative and infinitive
+John.8.18	punct	high	\v 18 Dē mē et ego ipse testimōnium dīcō, et dīcit etiam is, quī mē mīsit, Pater.”	relative clause marked off
+John.8.20	punct	high	\v 20 Hanc ōrātiōnem habuit Jēsūs apud fiscum, docēns in fānō; nec eum comprehendit quisquam, quod nōndum vēnerat ejus hōra.	colon → ;
+John.8.23	punct	high	\v 23 At ille: “Vōs īnfernē estis,” inquit iīs, “ego supernē sum; vōs ex hōc mundō estis, ego nōn sum ex hōc mundō.	colon → ;
+John.8.24	punct	high	\v 24 Itaque dīxī vōbīs vōs in peccātīs vestrīs moritūrōs. Nisi enim mē eum esse crēdideritis, in peccātīs vestrīs moriēminī.”	no comma before accusative and infinitive
+John.8.25	punct	high	\v 25 Et illī: “Tū quis es?” inquiunt eī. Quibus Jēsūs: “Id, quod jam dūdum vōbīs ēloquor,” inquit.	relative clause marked off
+John.8.26	punct	high	\v 26 “Multa habeō dē vōbīs dīcere, et quidem cum jūdiciō; sed ut quī mē mīsit vērāx est, sīc ego ea dēmum, quæ ex eō audīvī, apud orbem ēloquor.”	colon → ;
+John.8.28	punct	edge	\v 28 Jēsūs sīc eōs adloquitur: “Postquam Fīlium Hominis extuleritis, tum intellegētis eum esse mē, quī meā sponte faciam nihil, sed sīcut mē docuit Pater meus, hæc loquī,	no comma before acc+inf; inner colon → comma (sed … loquī still hangs on intellegētis); verse-final colon → comma, 29 goes on with adesse
+John.8.29	punct, form	edge	\v 29 eumque, quī mē mīsit, adesse mihi. Nōn mē dēseruit sōlum [Pater], quandoquidem ego semper, quæ eī accepta sint, faciō.”	lower case, the acc+inf of 28 going on; relative clauses marked off; Pater = TR ὁ πατήρ, which SBLGNT omits → bracketed (decision 52)
+John.8.33	punct	high	\v 33 Illī contrā: “Abrāhāmī prōgeniēs sumus, neque cuiquam umquam servīvimus; quī fit, ut tū dīcās nōs līberōs factum īrī?”	colon → ;; comma before ut completing fit; none before acc+inf
+John.8.35	punct	high	\v 35 Servus autem domī nōn manet perpetuō; fīlius manet perpetuō.	colon → ; (contrast)
+John.8.37	punct	high	\v 37 Sciō vōs Abrāhāmī prōgeniem esse; sed cupitis interficere mē, quoniam ōrātiō mea in vōbīs locum nōn habet.	colon → ;
+John.8.38	punct	high	\v 38 Ego, quod ā Patre meō cognōvī, loquor; itidem vōs, quod didicistis ā patre vestrō, facitis.”	relative clauses marked off both sides; colon → ;
+John.8.41	punct	high	\v 41 Vōs patre vestrō digna facitis.” Cui illī: “Nōs ex stuprō nātī nōn sumus; ūnum Patrem habēmus Deum.”	colon → ;
+John.8.42	punct	high	\v 42 “Sī Deus esset Pater vester,” inquit iīs Jēsūs, “amārētis mē; ego enim ā Deō profectus vēnī. Nec enim meā sponte vēnī, sed ille mē mīsit.	colon → ;
+John.8.43	punct	high	\v 43 Cūr meam ōrātiōnem nōn agnōscitis? Quia mea dicta audīre nōn potestis.	capital after ? (flag)
+John.8.44	punct	high	\v 44 Vōs ex patre Diabolō estis, patrisque vestrī libīdinibus libenter obtemperātis. Ille jam ab initiō fuit homicīda, nec in vēritāte perstitit, quippe quī nōn sit vēritāte præditus. Quandō falsum loquitur, dē suō loquitur, ut quī sit mendāx mendāciīque pater.	no comma before -que joining two predicates of sit
+John.8.46	punct	high	\v 46 Quis mē vestrum coarguerit peccātī? Quod sī vērum dīcō, cūr mihi vōs nōn crēditis?	capital after ? (flag)
+John.8.48	punct	high	\p \v 48 Tum contrā Jūdæī: “An nōn rēctē dīcimus nōs tē esse et Samarītānum et dæmonium habēre?”	no comma before acc+inf nor inside et … et
+John.8.49	punct	high	\v 49 Quibus Jēsūs respondit: “Ego dæmonium nōn habeō, sed Patrem meum honōrō; vōs vērō mē probrō adficitis.	colon → ; (contrast)
+John.8.50	punct	high	\v 50 Sed nōn ego meæ glōriæ studeō; est, quī studeat, et cum ratiōne.	colon → ;; relative clause marked off
+John.8.52	punct	high	\v 52 Tum Jūdæī: “Nunc intellegimus tē dæmonium habēre. Abrāhāmus ipse mortuus est, ipsīque vātēs; et tū dīcis, sī quis ōrātiōnī tuæ pāruerit, eum numquam vīsūrum esse mortem?	first colon → . (new statement), second → ;
+John.8.53	punct	high	\v 53 Num tū major es patre nostrō Abrāhāmō? Quī tamen mortuus est, et vātēs ipsī mortuī sunt. Quem tū tē facis?”	capital after ? (flag; relative connective); colon before a new question → .
+John.8.54	punct	high	\v 54 Respondit Jēsūs: “Sī ego mē ipsum laudārem, laudātiō mea nihil esset. Est Pater meus, quī mē laudat, quem vōs dīcitis esse vestrum Deum,	relative clause marked off
+John.8.55	punct	high	\v 55 et tamen eum nōn nōvistis. At ego eum nōvī; et sī eum mihi nōtum esse negārem, vestrī similis essem, mendāx. Sed eum nōvī, ejusque dictīs pāreō.	colon → ;
+John.9.1	punct	high	\p \v 1 Præteriēns autem Jēsūs vīdit hominem ā nātīvitāte cæcum,	no comma between subject and verb (bare participle)
+John.9.2	punct	high	\v 2 dē quō sīc eum interrogārunt ejus discipulī: “Magister, utrum quia peccāverit hic an quia ejus parentēs, cæcus nātus est?”	no comma before an
+John.9.4	punct	high	\v 4 Mihi\f + \fr 9:4 \ft Cōdicēs antīquiōrēs habent ἡμᾶς δεῖ, ‘nōs oportet’.\f* agenda sunt ejus, quī mē mīsit, negōtia, dum diēs est. Veniet nox, cum operārī nēmō potest.	relative clause marked off; note checked, kept
+John.9.7	punct	high	\v 7 eīque jussit, ut īret lōtum in piscīnā Siloā, quod verbum idem est atque missus. Atque ille iit, et lāvit, rediitque vidēns.	comma before ut completing jussit
+John.9.8	punct	high	\v 8 Tum vīcīnī, et quī eum ante cæcum esse vīderant, quærēbant, num is esset, quī anteā sedēbat et mendīcābat.	indirect question marked off
+John.9.9	punct	high	\v 9 Aliī eum esse, aliī ejus similem esse dīcēbant. Ipse eum sē esse ajēbat.	no comma before acc+inf; verse-final colon → . (10 begins a sentence)
+John.9.11	punct	high	\v 11 sīc respondit: “Homō nōmine Jēsūs lutum fēcit, et mihi oculōs inlēvit, jussitque, ut īrem ad piscīnam Siloam, et lavārem. Ego iī, et lāvī, et dispexī.”	no comma between subject and verb; comma before ut completing jussit
+John.9.13	punct	high	\p \v 13 Illī eum, quī fuerat aliquandō cæcus, ad Pharisæōs dūcunt.	relative clause marked off both sides
+John.9.16	punct	high	\v 16 Tum quīdam Pharisæōrum dīcere eum hominem ā Deō nōn esse, quod Sabbatum nōn ageret. Aliī sīc dīcere: “Quī posset improbus homō tam prōdigiōsa facere?” Ita, cum esset inter eōs dissēnsiō,	no comma before acc+inf; cum clause marked off
+John.9.18	punct, para	high	\p \v 18 At Jūdæī eum et cæcum fuisse et dispexisse nōn crēdidērunt, dōnec arcessītōs ejus parentēs, quī dispexerat,	no comma inside et … et nor before the verb; relative marked off; new scene (the parents), NRSVue breaks here
+John.9.19	punct	high	\v 19 sīc interrogārunt: “Hicine fīlius est vester, quem vōs dīcitis cæcum esse nātum? Quī fit ergō, ut nunc cernat?”	comma before ut completing fit
+John.9.20	punct	high	\v 20 Quibus ejus parentēs ita respondērunt: “Hunc fīlium esse nostrum et cæcum fuisse nātum scīmus;	no comma before et joining two acc+inf of scīmus; verse-final colon → ; (contrast with 21)
+John.9.21	punct	high	\v 21 Quōmodo vērō nunc cernat, nescīmus; aut quis eī aperuerit oculōs, nōs nescīmus. Ipse jam grandis est, ipsum interrogāte; ipse dē sē ipsō loquētur.”	colons → ; . ;
+John.9.23	punct	high	\v 23 Hanc ob causam dīxērunt ejus parentēs jam grandem esse; ipsum interrogārent.	no comma before acc+inf; colon → ;
+John.9.24	punct	high	\p \v 24 Illī igitur dēnuō hominem ēvocārunt, quī cæcus fuerat, eīque dīxērunt: “Tribue Deō glōriam; nōs scīmus hunc hominem improbum esse.”	colon → ;
+John.9.25	punct	high	\v 25 Et ille respondēns: “An improbus sit,” inquit, “nesciō; ūnum sciō: mē, quī cæcus fuī, nunc vidēre.”	colon → ;; colon before the explanation ūnum leads up to
+John.9.26	punct	high	\v 26 Et illī rūrsum: “Quid tibi fēcit?” inquiunt eī. “Quō pactō tuōs oculōs aperuit?”	a second direct question: new sentence, capital
+John.9.27	punct	high	\v 27 Quibus ille respondit: “Jam vōbīs dīxī, nec audīstis. Quid rūrsum vultis audīre? Num vōs quoque vultis ejus discipulī fierī?”	colon → .; capital after ? (flag)
+John.9.28	punct	high	\v 28 At illī eī convīcium fēcērunt; et, “Tū es ejus discipulus,” inquiunt, “nōs vērō Mōsis discipulī sumus.	colon → ;; colon after inquiunt → comma (the sentence goes on)
+John.9.29	punct	high	\v 29 Nōs scīmus cum Mōse locūtum esse Deum; hic autem unde sit, nescīmus.”	no comma before acc+inf; colon → ; (contrast); indirect question closed
+John.9.30	punct	high	\v 30 At homō contrā: “Ergō in eō est admīrābilitās,” inquit, “quod vōs nescītis, unde sit, et tamen oculōs meōs aperuit.	indirect question marked off
+John.9.31	punct	high	\v 31 Jam scīmus improbōs ā Deō nōn audīrī; sed sī quis pius est, et ejus voluntātī pāret, hunc audit.	no comma before acc+inf; colon → ;
+John.9.32	punct	high	\v 32 Numquam fandō audītum est quemquam aperuisse oculōs cæcī nātī.	no comma before acc+inf
+John.9.35	punct	high	\p \v 35 Jēsūs, audiēns eum ab illīs forās ējectum, nactus eum, sīc est adlocūtus: “Crēdisne in Deī Fīlium\f + \fr 9:35 \ft Cōdicēs antīquiōrēs habent τὸν υἱὸν τοῦ ἀνθρώπου, ‘in Fīlium Hominis’.\f*?”	participle phrase marked off (no comma before its object); note checked, kept
+John.9.37	punct	high	\v 37 Cui Jēsūs: “Vidēs eum,” inquit, “is est, quī tēcum loquitur.”	colon before speech as elsewhere; comma after inquit, sentence goes on; relative marked off
+John.9.39	punct	high	\v 39 Et Jēsūs: “Ad ejusmodī discrīmen ego in hunc,” inquit, “orbem vēnī, ut quī nōn vident, videant, et quī vident, cæcī fīant.”	colon inside the ut clause → comma
+John.9.40	punct	high	\v 40 Hīs audītīs, Pharisæī, quī ūnā erant, dīxērunt eī: “An et nōs cæcī sumus?”	relative clause marked off both sides
+John.9.41	punct	high	\v 41 Quibus Jēsūs: “Sī cæcī essētis,” inquit, “nōn essētis in vitiō; nunc, quia dīcitis vōs cernere, manet vestrum peccātum.	colon → ;; quia clause marked off; no comma before acc+inf

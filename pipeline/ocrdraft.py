@@ -682,14 +682,22 @@ def modern_text(text, forms):
     return re.sub(r"\s+", " ", "".join(out)).strip()
 
 
+def _word_start(word):
+    """True if a word can begin so: a consonant before another consonant only as a Latin onset (pr, tr, cl, sc, ch …).
+    Judith 16:1 *ORdimini* is one word, Ordimini; Ps 79:1 *ODeus* the interjection and Deus."""
+    w = word.lower()
+    return w[0] in "aeiouy" or w[1] in "aeiouyhlr" or w[:2] in {"sc", "sp", "st", "sm", "sq", "gn", "ps", "pt", "tm", "mn", "x"}
+
+
 def drop_capital(text):
     """A chapter's first word as 1738 prints it beside a drop capital (INterea, HAec, EX) in lower case after its
     first letter. A drop capital O before a capitalized word is the interjection (1738 Ps 79:1 *ODeus*, 80:1
-    *OPastor*, 84:1 *OAmabiles*: O Deus, O pastor, O amabiles; the word's capital is the small capital beside the
+    *OPastor*, 84:1 *OAmabiles*: O Deus, O pastor, O amabiles, but not where the two letters cannot begin a word: *ORdimini*; the word's capital is the small capital beside the
     drop capital, kept only for God's names), but not before V, the small capital of a word (*OVate*: Ovate)."""
     text = re.sub(r"^O([A-UW-Z])([a-z]+)",
-                  lambda m: "O " + (m.group(1) if re.match(r"(?:Deu|Dom|Iou|Jov)", m.group(0)[1:]) else
-                                    m.group(1).lower()) + m.group(2), text)
+                  lambda m: m.group(0) if not _word_start(m.group(1) + m.group(2)) else
+                  "O " + (m.group(1) if re.match(r"(?:Deu|Dom|Iou|Jov)", m.group(0)[1:]) else
+                          m.group(1).lower()) + m.group(2), text)
     return re.sub(r"^([A-Z])([A-Z]+)(?=[a-z]|\b)", lambda m: m.group(1) + m.group(2).lower(), text)
 
 

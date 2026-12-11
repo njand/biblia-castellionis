@@ -1,0 +1,69 @@
+id	kinds	confidence	usfm	reason
+Mark.5.2	punct	high	\v 2 eīque, simul ac ex nāvī ēgressus est, occurrit ex monumentīs homō impūrum habēns spīritum,	simul ac clause marked off both sides
+Mark.5.8	para,punct	high	\v 8 Ille enim eī dīcēbat: “Exī, impūre spīritus, ex homine,”	one exchange (enim explains v7): \p off; vocative marked off
+Mark.5.9	para,punct	high	\v 9 eumque interrogābat, quod eī nōmen esset. Cui ille respondit: “Legiō mihi nōmen est, quoniam multī sumus,”	indirect question marked off; answer in a running exchange: mid-verse \p off
+Mark.5.11	para,punct	edge	\v 11 Erat autem illīc apud montēs porcōrum grex ingēns, quī pāscēbat.	edge: \p off (same exchange, v12 the demons ask again; NRSVue none); relative clause marked off
+Mark.5.14	punct	high	\p \v 14 Subulcī autem fūgērunt, idque et in urbe et per rūra nūntiārunt. Itaque profectī hominēs ad videndum, quid accidisset,	no comma in et … et; indirect question marked off
+Mark.5.18	punct	high	\p \v 18 Eum autem in nāvem ingressum, rogābat, quī furiōsus fuerat, ut esset eī comes.	relative clause marked off both sides
+Mark.5.19	punct	high	\v 19 Vērum Jēsūs nōn permīsit eī, sed dīxit: “Abī domum tuam, ad tuōs, iīsque nūntiātō, quæ tibi Dominus, tuī miseritus, fēcerit.”	indirect question opened; participle phrase marked off both sides
+Mark.5.21	punct	high	\p \v 21 Jēsū autem rūrsus in nāvī trājectō, convēnit ad eum frequēns hominum multitūdō.	verse-final colon → . (v22 begins a sentence)
+Mark.5.22	punct	high	\v 22 Cumque esset apud lacum, vēnit quīdam magistrōrum collēgiī, nōmine Jaīrus, quī eō vīsō, eī ad pedēs accidit,	capital after 5:21's new stop
+Mark.5.23	punct	high	\v 23 eumque multum ōrāvit, dīcēns fīliolam suam in extrēmō esse perīculō; venīret, eīque manūs impōneret, ut servārētur, ac revalēsceret.	no comma before acc. + inf.; ut clause opened
+Mark.5.26	punct	high	\v 26 et multa ā multīs passa medicīs, omnī suā rē cōnsūmptā, nōn sōlum nihil prōfēcerat, sed in dēterius vēnerat,	the sentence's main verb is vēnit (v27): . → , (mulier has no verb otherwise)
+Mark.5.27	punct	high	\v 27 cum dē Jēsū audīsset, vēnit ā tergō inter turbam, ejusque vestīmentum tetigit;	lower case, the sentence runs on from v25
+Mark.5.30	punct	high	\p \v 30 Et Jēsūs, statim apud sēsē vim ā sē profectam cognōscēns, conversus in turbā, dīxit: “Quis mea vestīmenta tetigit?”	participle phrases marked off
+Mark.5.31	para,punct	high	\v 31 Cui ejus discipulī: “Vidēs tē ā turbā premī, et quæris, quis tē tetigerit?”	answer in a running exchange: \p off; indirect question opened
+Mark.5.32	para	edge	\v 32 Sed cum ille circumspiceret, ut eam vidēret, quæ id fēcerat,	edge: \p off, same exchange 30–34 (NRSVue none)
+Mark.5.33	punct	high	\v 33 territa mulier, et tremebunda, sciēns, quid sibi accidisset, vēnit, et eī accidit, remque omnem, ut sēsē habēbat, dīxit.	indirect question marked off
+Mark.5.35	punct	high	\p \v 35 Adhūc eō loquente, veniunt ā magistrō collēgiī, quī eī dīcunt: “Tua fīlia mortua est. Quid jam molestus es magistrō?”	statement and direct question: comma → . (Greek ·)
+Mark.5.36	para	edge	\v 36 At Jēsūs, simul ac quid dīcerētur audīvit, dīxit magistrō collēgiī: “Nē metue; tantum crēde.”	edge: \p off, Jesus answers the report (NRSVue none)
+Mark.5.37	punct	high	\p \v 37 Nōn sīvit autem quemquam sē subsequī, præter Petrum et Jācōbum et Jōhannem, Jācōbī frātrem.	no commas in et … et list; detached apposition
+Mark.5.38	punct	high	\v 38 Deinde ubi vēnit in ædēs magistrī collēgiī, videt tumultum et plōrantēs multumque ejulantēs,	no comma before et/-que joining objects of one verb
+Mark.5.40	para,punct	edge	\v 40 At illī eum dērīdēre. Ipse, ējectīs omnibus, adsūmptō puellæ patre atque mātre, et suīs comitibus, ingreditur eō, ubi jacēbat puella,	edge: mid-verse \p off, same scene (NRSVue none); ubi clause opened
+Mark.5.42	punct	edge	\v 42 Statimque surrēxit puella, et ambulāre cœpit (erat autem annōrum duodecim); unde illī vehementer attonitī sunt.	edge: unde begins a new clause after the parenthesis; ; added
+Mark.6.2	punct	high	\v 2 Atque ubi advēnit sabbatum, cœpit in collēgiō docēre, ita ut multī audientēs, attonitī dīcerent: “Unde eī hæc? Et quæ est, quæ eī data est, sapientia, et quæ fīunt ejus manibus mīrācula?	capital after ? (et is no alternative); relative clause marked off
+Mark.6.3	punct	high	\v 3 An nōn is est faber, Marīæ fīlius, Jācōbī et Jōsis et Jūdæ et Simōnis frāter? Et nōnne sunt hīc apud nōs ejus sorōrēs?” Itaque in eō offendēbantur.	no commas in et … et list; ? after the first direct question (Greek two questions)
+Mark.6.4	punct	high	\v 4 Et Jēsūs dīcēbat iīs nōn esse vātem inhonōrātum, nisi in suā patriā et apud cōnsanguineōs domīque suæ.	no comma before acc. + inf.; none before et joining phrases
+Mark.6.5	punct	high	\v 5 Itaque nōn potuit illīc ūllum facere mīrāculum, nisi quod paucōs ægrōtōs, impositīs manibus, sānāvit,	ablative absolute closed
+Mark.6.6	para,punct	edge	\v 6 admīrātus eōrum īnfīdentiam. \p Obībat autem vīcōs undique fīnitimōs, docēns.	edge: \p moved to 6b where the Latin turns (NRSVue there); verse-final colon → .
+Mark.6.7	para,punct	edge	\v 7 Vocātōsque duodecim, cœpit bīnōs dīmittere, iīsque in spīritūs impūrōs potestātem dedit.	edge: \p moved to 6b; verse-final colon → . (v8 begins a sentence)
+Mark.6.8	punct	high	\v 8 Præcēpitque, nē quid ad iter circumferrent, nisi baculum tantum, nōn pēram, nōn pānem, nōn æs in crumēnā,	nē clause opened
+Mark.6.11	punct	high	\v 11 Et quīcumque vōs nōn admīserint, nec audierint, vōs illinc proficīscentēs, excutite pulverem, quī suberit vestrīs pedibus, quod sit iīs testimōniō. [Hoc vōbīs cōnfirmō mītius āctum īrī cum Sodomīs et Gomorrīs in diē jūdiciī quam cum illā cīvitāte.]”	no comma before acc. + inf. or comparative quam
+Mark.6.14	punct	high	\p \v 14 Id cum audīsset rēx Hērōdēs (nam celebre factum erat ejus nōmen), dīcēbat Jōhannem, quī baptīzāre solitus fuerat, ex mortuīs surrēxisse, ideōque eum tam esse factīs potentem.	cum clause closed after the parenthesis; no comma before acc. + inf.
+Mark.6.17	para,punct	edge	\p \v 17 Nam ipse Hērōdēs Jōhannem capiendum cūrāverat, et in custōdiā vinciendum, propter Hērōdiadem, Philippī suī frātris uxōrem, quam ipse dūxerat in mātrimōnium.	edge: \p where the story turns back to John's arrest (NRSVue there); detached apposition marked off
+Mark.6.18	punct	high	\v 18 Dīcēbat enim Jōhannēs Hērōdī nōn licēre eī uxōrem habēre suī frātris.	no comma before acc. + inf.
+Mark.6.19	punct	edge	\v 19 Hērōdias autem imminēbat Jōhannī, eumque interficere volēbat; sed nōn poterat,	colon → ; (contrast); edge: verse end . → , since v20 is a proptereā quod clause with no main verb
+Mark.6.20	punct,note	edge	\v 20 proptereā quod Hērōdēs Jōhannem verēbātur, sciēns virum esse jūstum atque sānctum, eumque observābat, eīque multīs in rēbus auscultābat\f + \fr 6:20 \ft Cōdicēs antīquiōrēs habent πολλὰ ἠπόρει, ‘multum hæsitābat’.\f*, et eum libenter audiēbat.	edge: lower case, continues v19; no comma before atque joining two adjectives; R note (TR ἐποίει: Herod obeyed John in many things, older text: much perplexed)
+Mark.6.21	punct	high	\p \v 21 Accidit autem opportūna diēs, quā Hērōdēs optimātibus tribūnīsque et prīmātibus Galilææ nātālicia dabat.	verse-final colon → . (v22 begins a sentence)
+Mark.6.25	punct	high	\v 25 Itaque illa statim festīnanter ad rēgem ingressa, petīvit hīs verbīs: “Volō, ut mihi dēs prōtinus in catīnō caput Jōhannis Baptistæ.”	ut clause opened; no comma between verb and object
+Mark.6.26	punct	high	\v 26 Id quod dolēns rēx, tamen propter jūsjūrandum et convīvās nōluit eī dēnegāre.	verse-final colon → . (v27 begins a sentence)
+Mark.6.28	punct	high	\v 28 Et ejus caput in catīnō attulit, ac puellæ trādidit; quod puella porrō suæ mātrī dedit.	colon → ; (new action, no explanation)
+Mark.6.30	punct	high	\p \v 30 Convēnērunt autem ad Jēsum apostolī, eīque omnia, quæque fēcerant, quæque docuerant, renūntiāvērunt.	relative clauses marked off both sides
+Mark.6.32	punct	high	\v 32 Itaque discessit in dēsertum locum, in nāvī, seorsum.	verse-final colon → . (v33 begins a sentence)
+Mark.6.36	punct	high	\v 36 Dīmitte eōs, ut in fīnitimōs pāgōs vīcōsque profectī pānēs sibi comparent; nam quod comedant, nōn habent.”	colon → ; (reason, not an explanation led up to)
+Mark.6.38	punct	high	\v 38 Et ille: “Quot pānēs habētis?” inquit iīs. “Īte vīsum.” Quō cognitō, cum quīnque et duōs piscēs dīxissent,	no comma before et joining objects
+Mark.6.41	punct	high	\v 41 ille, sūmptīs quīnque pānibus et duōbus piscibus, cælum suspiciēns, laudēs ēgit, frēgitque pānēs, et suīs discipulīs trādidit, ut illīs appōnerent, duōsque piscēs distribuit omnibus,	ablative absolute marked off; no comma before et inside it
+Mark.6.43	punct	high	\v 43 et sublāta sunt fragmentōrum duodecim canistra plēna, nec nōn ex piscibus.	verse-final colon → . (v44 begins a sentence)
+Mark.6.47	para	edge	\p \v 47 Sub vesperam cum esset nāvis in mediō lacū, et ipse sōlus in terrā,	edge: \p at the new time (evening), NRSVue there
+Mark.6.48	punct	high	\v 48 vīdit eōs in rēmigandō vexārī, quippe cum ventus esset iīs contrārius. Deinde circā quārtam noctis vigiliam vēnit ad eōs, per lacum ingrediēns, eōsque volēbat præterīre.	colon before a dependent clause → ,
+Mark.6.49	punct	high	\v 49 At illī, eum lacū ambulantem cōnspicātī et spectrum esse ratī, exclāmāre.	participle phrases marked off; verse-final colon → . (no speech follows; v50 begins a sentence)
+Mark.6.51	punct	high	\v 51 Ad eōsque ascendit in nāvem, et ventus posuit; id quod illī suprā modum attonitī, apud sēsē mīrārī.	colon → ;
+Mark.6.53	punct	high	\p \v 53 Postquam trājēcērunt, vēnērunt in agrum Gennezarethānum.	verse-final colon → . (v54 begins a sentence)
+Mark.6.54	punct	edge	\v 54 Ac simul ac appulsī ex nāvī ēgressī sunt, incolæ, eō cognitō,	edge: comma off the bare participle appulsī; ablative absolute marked off
+Mark.6.55	punct	high	\v 55 tōtam illam fīnitimam regiōnem percurrērunt, cœpēruntque in grabātīs male adfectōs eō adferre, ubi eum esse audiēbant.	verse-final colon → . (v56 begins a sentence)
+Mark.6.56	punct	high	\v 56 Ac quōcumque intrābat in vīcōs, in urbēs aut pāgōs, prōpōnēbant per fora ægrōtantēs, eumque rogābant, ut vel ejus togæ limbum tangerent; ac quīcumque eum tangēbant, sānābantur.	colon → ;; relative clause closed
+Mark.7.1	punct	high	\p \v 1 Convēnērunt autem ad eum Pharisæī et quīdam scrībārum, quī Hierosolymīs vēnerant.	no comma before et joining subjects; verse-final colon → . (v2 begins a sentence)
+Mark.7.3	punct	high	\v 3 Nam Pharisæī Jūdæīque omnēs nōn nisi sæpe lōtīs manibus epulantur, tenentēs veterum īnstitūtum.	no comma before -que joining subjects
+Mark.7.4	punct	edge	\v 4 Item ā forō nōn nisi lōtī epulantur, aliaque multa sunt, quæ tenenda accēpērunt: pōculōrum lōtiōnēs et urceōrum et ærāmentōrum et lectōrum.	edge: colon before the list; no commas in et … et list
+Mark.7.5	punct	high	\v 5 Deinde sīc eum interrogant Pharisæī et scrībæ: “Cūr nōn agunt tuī discipulī, ut veterum postulat īnstitūtiō, sed inlōtīs manibus cibum capiunt?”	no comma before et joining subjects
+Mark.7.8	punct	high	\m \v 8 Nam relictō Deī præceptō, tenētis hominum īnstitūtum[, urceōrum, pōculōrumque lōtiōnēs; et alia hīs cōnsimilia multa facitis].”	colon → ;
+Mark.7.9	para	edge	\p \v 9 “Probē,” inquit iīs, “Deī præceptum antīquātis, ut vestram cōnservētis īnstitūtiōnem.	edge: a new speech (inquit; Greek Καὶ ἔλεγεν), NRSVue breaks here
+Mark.7.15	punct	high	\v 15 Nihil est extrā hominem, quod in eum intret, quod eum possit inquināre; sed quæ ex eō prōdeunt, ea sunt, quæ hominem polluunt.	colon → ; (contrast); relative clause opened
+Mark.7.17	para	high	\p \v 17 Ubi autem ā turbā domum ingressus est, interrogārunt eum ejus discipulī dē illā similitūdine.	new scene (indoors, away from the crowd); NRSVue breaks
+Mark.7.18	punct	edge	\v 18 Quibus ille: “Adeōne vōs quoque tardī estis? An nōndum intellegitis nihil, quod extrīnsecus in hominem intrat, posse eum coinquināre,	no comma before acc. + inf.; relative clause marked off; edge: ? → , since the question runs on through v19's utpote cum clause
+Mark.7.19	punct,note	edge	\v 19 utpote cum nōn in ejus cor, sed in ventrem et in lātrīnam ferātur, expūrgāns omnēs cibōs\f + \fr 7:19 \ft Cōdicēs antīquiōrēs habent καθαρίζων, ‘pūrōs dēclārāns’ (Jēsūs).\f*?”	edge: lower case and ? (the question of v18 ends here); R note: TR καθαρίζον (the body purges the food), older text Jesus declares all foods clean, a point of teaching
+Mark.7.24	punct	high	\p \v 24 Illinc profectus, discessit in Tyrī [Sīdōnisque] cōnfīnia, ingressusque domum, nōlēbat id scīre quemquam; sed nōn potuit latēre.	colon → ; (contrast)
+Mark.7.27	punct	high	\v 27 At Jēsūs dīxit eī: “Sine prius satiārī nātōs. Nōn enim convenit sūmere nātōrum pānem et catellīs objicere.”	no comma before et joining infinitives of one verb
+Mark.7.31	punct	high	\p \v 31 Rūrsum profectus ex Tyriīs Sīdōniīsque fīnibus, vēnit ad Galilææ lacum, per mediōs fīnēs Decapolis,	no comma before -que; participle phrase closed
+Mark.7.33	punct	high	\v 33 Atque ille, eō seorsum extrā turbam sēductō, immīsit suōs digitōs in ejus aurēs, spuitque, et ejus linguam tetigit.	ablative absolute marked off; verse end , → . (v34 begins Et with a capital)
+Mark.7.35	punct	high	\v 35 Ac prōtinus illīus et aurēs apertæ, et solūtum est linguæ vinculum, ita ut rēctē loquerētur.	no comma between illīus and its noun phrase

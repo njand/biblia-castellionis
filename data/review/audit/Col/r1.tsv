@@ -1,0 +1,47 @@
+id	kinds	confidence	usfm	reason
+Col.1.6	punct	edge	\v 6 quod ad vōs pervēnit, quemadmodum etiam in tōtō orbe prōficit, sīcut in vōbīs, ex quō diē Deī beneficium vērē audīstis ac cognōvistis,	verse-final colon → , : 1:7's quemadmodum clause cannot stand as a sentence
+Col.1.7	punct	edge	\v 7 quemadmodum ex Epaphrā didicistis, cōnservō nostrō cārissimō, quī fīdus est prō vōbīs minister Chrīstī,	capital off: continues 1:6
+Col.1.9	punct	high	\p \v 9 Itaque nōs, ex quō diē id audīvimus, nōn dēsinimus prō vōbīs ōrāre ac poscere, ut ejus voluntātis cognitiōne repleāminī, cum omnī sapientiā prūdentiāque dīvīnā,	no comma before ac/-que joining words that share a verb
+Col.1.12	punct	high	\v 12 Agimusque Patrī grātiās, quī nōs idōneōs reddidit ad participandam sānctōrum sortem in lūce.	verse-final colon → . (1:13 Quī begins a sentence)
+Col.1.14	punct	high	\v 14 in quō Fīliō līberātiōnem habēmus [per ejus sanguinem], peccātōrum veniam.	comma out of the bracket (detached apposition); verse-final colon → . before 1:15 Quī
+Col.1.16	punct	high	\v 16 utpote per quem condita sunt omnia, tum quæ in cælīs, tum quæ in terrā sunt; tum aspectābilia, tum inaspectābilia, et solia et dominātūs et prīncipātūs et potestātēs; omnia et per eum et propter eum condita sunt,	colons → ; ; no commas in et … et lists
+Col.1.18	punct	edge	\v 18 et is corporis ecclēsiæ caput est. Is est prīncipium, prīmōgenitus ex mortuīs, ut sit is in omnibus prīnceps,	verse-final colon → , : 1:19 quoniam clause cannot stand alone
+Col.1.19	punct	edge	\v 19 quoniam per eum vīsum est Patrī omnem ūniversitātem inhabitāre,	capital off (continues 1:18; edge); no comma before the infinitive (high)
+Col.1.21	slip,punct	edge	\p \v 21 Et vōs aliquandō mentibus aliēnōs atque hostēs in prāvē factīs, nunc reconciliāvit	nunc reconciliāvit moved from 22: TR νυνὶ δὲ ἀποκατήλλαξεν ends KJV 1:21 (edge: verse division); no comma before atque joining words
+Col.1.22	slip,punct	edge	\v 22 ejus hūmānō corpore per mortem, quō vōs in suō cōnspectū sānctōs, inculpātōs, et crīminis expertēs redderet,	nunc reconciliāvit to 1:21 (KJV division); verse-final colon → , : 1:23 sī clause depends on it
+Col.1.23	punct	edge	\v 23 sī modo permanētis fidē fundātī atque fīxī, neque dē euangeliī spē dīmovēminī, quod audīstis, quod in omnī creātūrā subjectā cælō prædicātum est, cujus ego Paulus factus sum minister.	capital off: conditional continues 1:22
+Col.1.24	punct	high	\p \v 24 Nunc lætor in iīs, quæ prō vōbīs patior; et quæ dēsunt Chrīstī calamitātēs, meō corpore suppleō, prō ejus corpore, quæ ecclēsia est,	colon → ; between main clauses
+Col.1.26	punct	high	\v 26 Quod mystērium, ab omnī sæculōrum ævō cēlātum, nunc patefactum est ejus sānctīs,	participle phrase marked off both sides
+Col.1.28	punct	high	\v 28 quem nōs nūntiāmus, omnem hominem admonentēs, omnem hominem cum omnī sapientiā docentēs, ut omnem hominem reddāmus in Chrīstō Jēsū perfectum.	verse-final colon → . (1:29 In quod begins a sentence)
+Col.2.1	punct	edge	\p \v 1 Volō enim scīre vōs, quantum prō vōbīs et Lāodicēnsibus, et quīcumque mē corpore præsentem nōn vīdērunt, certāmen habeam,	. → , : 2:2's tum ut … clauses depend on it
+Col.2.2	punct	edge	\v 2 tum ut cōnfirmentur eōrum animī, cāritāte connexōrum; tum ut tam dīvite, tam plēnā abundent perītiā, ut Deī Patrisque et Chrīstī mystērium\f + \fr 2:2 \ft Cōdicēs antīquiōrēs habent τοῦ μυστηρίου τοῦ θεοῦ, Χριστοῦ, ‘mystēriī Deī, id est Chrīstī’.\f* percipiant,	capital off (continues 2:1); colon → ; between the tum … tum clauses
+Col.2.5	punct	high	\v 5 Quamvīs enim corpore absim, at animō quidem apud vōs sum, gaudēns spectānsque vestrum ōrdinem et vestræ in Chrīstum fideī firmitātem.	no comma before et joining objects of one verb
+Col.2.7	punct	high	\v 7 ut in eō rādīcātī ædificēminī, et in fidē, ut doctī estis, cōnfirmēminī, in eā cum grātiārum āctiōne excellentēs.	parentheses → commas round the ut clause
+Col.2.8	punct	high	\v 8 Vidēte, nē quis sit, quī vōs philosophiā fallāciāque vānā prædētur, ex hominum īnstitūtiōne mundīque rudīmentīs, nōn ex Chrīstō,	no comma before -que joining words
+Col.2.9	punct	high	\v 9 in quō tōta dīvīnitātis plēnitūdō corporāliter habitat.	verse-final colon → . (2:10 Et vōs begins a sentence)
+Col.2.10	punct	high	\v 10 Et vōs in eō estis perfectī, quī caput est omnis prīncipātūs et potestātis.	verse-final colon → . (2:11 In quō begins a sentence)
+Col.2.12	punct	high	\v 12 ūnā cum eō sepultī in baptismate; in quō etiam simul resurrēxistis, per conlocātam in Deī vī fīdūciam, quī eum ex mortuīs suscitāvit.	colon → ; (clauses joined in sense)
+Col.2.16	punct	high	\p \v 16 Quārē nēmō vōs damnet ob cibum aut pōtiōnem aut fēstōrum discrīmen aut novilūnia aut sabbata,	no comma before aut joining words of one verb
+Col.2.18	punct	high	\v 18 Nēmō vōs supplantet, in modestiā angelōrumque cultū sibi placēns, in iīs, quæ nōn didicit, sēsē jactāns, suā hūmānā mente temere tumēns,	verse-final colon → , : 2:19 neque caput tenēns continues the participles
+Col.2.19	punct	high	\v 19 neque caput tenēns, ā quō tōtum corpus, dum commissūrīs cōpulīsque compāctum regitur, dīvīnō crēscit incrēmentō.	capital off: continues 2:18
+Col.2.20	punct	edge	\v 20 Quod sī ūnā cum Chrīstō, quod ad mundī rudīmenta attinet, mortuī estis, cūr, tamquam in mundō vīventēs, ūtiminī placitīs:	? moved to the end of 2:21 (the question runs through the quoted rules; G and NRSVue); colon before the quotation
+Col.2.21	punct	edge	\v 21 “Nē tetigerīs, nēve gustāverīs, nēve attrectāverīs”?	the question closes after the quotation; colon → ?
+Col.2.23	punct	edge	\v 23 Ista vērō placita sunt ex hominum præceptīs atque doctrīnīs. Quæ quidem sunt ejusmodī, ut ratiōnem habeant sapientiæ, ob religiōnis speciem atque modestiam et corporis vexātiōnem sevēram.	colon → . before connecting quæ quidem (edge: or ,); no comma before et joining objects of ob (high)
+Col.3.6	punct	high	\v 6 propter quæ invādit īra Deī contumācēs hominēs.	verse-final colon → . (3:7 In quibus begins a sentence)
+Col.3.9	punct	high	\v 9 Nōlīte aliī in aliōs mentīrī, exūtī veterem hominem cum suīs āctiōnibus,	. → , : 3:10 indūtīque continues the participle
+Col.3.10	punct	edge	\v 10 indūtīque novum, quī cognitiōne renovātur ad imāginem conditōris suī.	capital off (continues 3:9; high); verse-final colon → . before 3:11 Ubi (edge)
+Col.3.13	punct	high	\v 13 alius alium ferentēs, et invicem condōnantēs, sī quis habet, quod dē aliquō expostulet; quemadmodum Chrīstus vōbīs condōnāvit, sīc vōs quoque facite.	colon → ; (a new main clause)
+Col.3.14	punct	high	\v 14 Sed super hæc omnia cāritātem, quæ perfectiōnis vinculum est;	verse-final colon → ; before 3:15 -que clause
+Col.3.15	punct	high	\v 15 vigeatque dīvīna pāx\f + \fr 3:15 \ft Cōdicēs antīquiōrēs habent ἡ εἰρήνη τοῦ Χριστοῦ, ‘Chrīstī pāx’.\f* in vestrīs animīs, ad quam estis in ūnō corpore vocātī, et este grātī.	capital off after ;
+Col.3.16	punct	edge	\v 16 Chrīstī sermō largē in vōbīs habitet, summā cum sapientiā. Docēte et commonefacite alius alium, carminibus Deīque laudātiōnibus et dīvīnīs cantiōnibus Dominum animīs grātē canentēs.	no comma between verb and object alius alium; none before -que/et in the list; verse-final colon → . (3:17 Ac begins a sentence)
+Col.3.22	slip,punct	edge	\p \v 22 Servī, obœdīte in omnī rē vestrīs, quod ad carnem attinet, dominīs, nōn ad oculum serviendō, ut hominum captantēs grātiam, sed cum animī simplicitāte, metuentēs Deum.	metuentēs Deum moved from 3:23: G/TR φοβούμενοι τὸν κύριον/Θεόν end v. 22; colon → , before sed
+Col.3.23	slip,punct	edge	\v 23 Ac quidquid facitis, id ex animō agitōte, tamquam Dominō, nōn hominibus servientēs,	metuentēs Deum to 3:22; verse-final colon → , : 3:24 scientēs continues
+Col.3.24	punct	high	\v 24 scientēs fore, ut ā Dominō hērēditātem præmiō accipiātis, quippe cum Dominō Chrīstō serviātis.	capital off: participle continues 3:23
+Col.4.1	punct	high	\p \v 1 Dominī, ex jūstō æquōque cum servīs agite, scientēs vōs quoque Dominum habēre in cælīs.	no comma before the accusative and infinitive
+Col.4.2	punct	high	\p \v 2 Supplicātiōnī incumbite, in eā cum grātiārum āctiōne vigilantēs,	. → , : 4:3 ōrantēs continues the participles
+Col.4.3	punct	high	\v 3 ōrantēs simul prō nōbīs quoque, ut Deus nōbīs portam sermōnis aperiat, quō Chrīstī mystērium ēloquāmur, propter quod vīnctus sum,	capital off (continues 4:2); . → , : 4:4 ut clause depends on it
+Col.4.4	punct	high	\v 4 ut id ita patefaciam, ut loquī dēbeō.	capital off: purpose clause continues 4:3
+Col.4.7	punct	high	\p \v 7 Dē mē omnia vōbīs expōnet Tychicus, cārus frāter fidēlisque minister et cōnservus in Dominō.	no comma before -que/et inside the apposition
+Col.4.15	punct	high	\p \v 15 Salūtāte Lāodicēnsēs frātrēs et Nympham et ejus domūs ecclēsiam.	no commas in an et … et list of objects
+Col.4.16	punct	high	\v 16 Cumque lēcta fuerit apud vōs epistula, facite, ut etiam in Lāodicēnsium ecclēsiā legātur, itemque ut Lāodicēnsem epistulam vōs quoque legātis.	verse-final colon → . (4:17 Et Archippō begins a sentence)
+Col.4.18	note,punct	edge	\p \v 18 Salūtātiō meā manū Paulī. Mementōte meōrum vinculōrum. Adsit vōbīs Deī grātia. [Āmēn.] \cls Scrīpta est Rōmæ, missa per Tychicum et Onēsimum.	[Deī] unbracketed: not a TR word (TR ἡ χάρις μεθ' ὑμῶν), Castellio's own: paraphrase; colon → . before the bracketed Āmēn

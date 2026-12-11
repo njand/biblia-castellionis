@@ -1,0 +1,24 @@
+id	kinds	confidence	usfm	reason
+2Thess.1.1	punct	high	\p \v 1 Paulus et Silvānus et Tīmotheus, Thessalonīcēnsium ecclēsiæ, quæ Deī Patris nostrī est et Dominī Jēsū Chrīstī,	no comma in the et … et list of senders; none before et Dominī, which shares est inside the relative clause
+2Thess.1.2	punct	high	\v 2 Grātiam et pācem ā Deō Patre nostrō et Dominō Jēsū Chrīstō.	no comma before et joining ablatives under one ā
+2Thess.1.4	punct	high	\v 4 ut nōs ipsī dē vōbīs glōriēmur in dīvīnīs ecclēsiīs, dē patientiā atque fidē, quā præditī estis in omnibus, quās sustinētis, vexātiōnibus ac calamitātibus.	verse-final colon → . (1:5 begins a sentence, Quod indiciō est)
+2Thess.1.5	punct	high	\p \v 5 Quod indiciō est fore, ut jūstō Deī jūdiciō dīvīnum rēgnum cōnsequāminī, prō quō patiminī.	no comma before the infinitive fore; the comma before ut stays
+2Thess.1.9	punct	high	\v 9 quī æternō exitiō pœnās dabunt Dominō ejusque glōriōsæ potentiæ,	no comma before -que joining datives that share dabunt
+2Thess.1.11	punct	high	\p \v 11 Eam ob rem nōs semper prō vōbīs ōrāmus, ut vōs Deus eō, in quem vocātī estis, statū dignōs reddat, perficiatque, ut bonitātem ac fideī opus et libentissimē et fortiter persequāminī atque absolvātis,	no comma between the object opus and its verbs (et … et adverbs)
+2Thess.2.1	punct	high	\p \v 1 Rogāmus autem vōs, frātrēs, quod attinet ad adventum Dominī nostrī Jēsū Chrīstī et nostrī ad eum aggregātiōnem,	no comma before et joining the two objects of ad inside the quod clause
+2Thess.2.2	punct	edge	\v 2 nē citō dē sententiā dīmoveāminī, nēve turbēminī, nec spīritū nec ōrātiōne nec epistulā, cujus nōs auctōrēs esse videāmur, quasi īnstet Chrīstī diēs.	edge: nec … nec … nec series taken as an et … et list, its inner commas off
+2Thess.2.3	punct	edge	\v 3 Nēmō vōs ūllō modō dēcipiat; nam nōn prius id futūrum est, quam vēnerit dēfectiō, et patefactus fuerit homō flāgitiōsus, homō ille perditus,	edge: colon → ; before nam (a reason, not an explanation the clause leads up to)
+2Thess.2.4	punct	high	\v 4 quī adversātur, et sē suprā quidquid dīcitur deus aut nūmen, extollit, adeō, ut in Deī templō [tamquam Deus] sedeat, sēsē Deum esse ostendēns.	no comma before aut joining words under dīcitur; colon → , before the dependent result clause adeō, ut
+2Thess.2.5	punct	high	\v 5 Annōn meministis mē, cum adhūc apud vōs essem, hæc vōbīs dīcere?	no comma before the accusative and infinitive mē … dīcere
+2Thess.2.6	punct	high	\v 6 Et nunc scītis, quid obstet, quō minus exsistat ille suō tempore.	verse-final colon → . (2:7 begins a sentence)
+2Thess.2.7	punct	high	\v 7 Sceleris enim mystērium jam agitur; superest tantum, ut, quī nunc tenet, ē mediō tollātur.	colon → ; (contrast); verse-final colon → . (2:8 Tum dēmum begins a sentence)
+2Thess.2.8	punct	high	\v 8 Tum dēmum exsistet ille scelerōsus, quem Dominus ōris suī spīritū cōnficiet, adventūsque suī clāritāte dēlēbit.	verse-final colon → . (2:9 Cujus begins a sentence)
+2Thess.2.10	punct	high	\v 10 cumque omnī scelerum fraude conjūnctus, apud peritūrōs quidem, quoniam vēritātis amōrem, quō salvī fierent, nōn admīserint.	colon → , before the dependent quoniam clause
+2Thess.2.13	punct	high	\p \v 13 Nōs vērō dēbēmus Deō grātiās agere immortālēs dē vōbīs, frātrēs, Dominō dīlēctī, quod vōs prīncipiō\f + \fr 2:13 \ft Cōdicēs antīquiōrēs habent ἀπαρχήν, ‘prīmitiās’.\f* Deus ēlēgerit ad salūtem per Spīritūs sānctimōniam fidemque vēritātis.	no comma before -que joining the two objects of per
+2Thess.2.16	para,punct	high	\p \v 16 Ipse vērō Dominus noster Jēsūs Chrīstus et Deus Pater noster, quī nōs prō suō favōre adamāvit, æternōque sōlātiō et bonā spē dōnāvit,	paragraph: exhortation turns to prayer (NRSVue breaks here); no comma before et joining the two subjects
+2Thess.3.2	punct	edge	\v 2 utque dēfendāmur ab importūnīs et malīs hominibus; nec enim omnium est fidēs.	edge: colon → ; before the reason nec enim (as 2:3 before nam)
+2Thess.3.4	punct	high	\v 4 Atque equidem dē vōbīs per Dominum cōnfīdimus vōs, quæ vōbīs præcipimus, ea et facere et factūrōs esse.	no comma before the accusative and infinitive vōs … facere
+2Thess.3.5	punct	high	\v 5 Dominus vērō vestrōs dīrigat animōs ad dīvīnam cāritātem chrīstiānamque patientiam.	no comma before -que joining the two objects of ad
+2Thess.3.8	punct	high	\v 8 ut nē vīctum quidem grātīs ā quōquam accēperīmus, sed operōsō labōre noctēs et diēs fūnctī fuerīmus, nē cui vestrum gravēs essēmus.	verse-final colon → . (3:9 Nōn quia begins a sentence)
+2Thess.3.14	para	edge	\p \v 14 Quod sī quis dictīs nostrīs nōn obtemperat, eum per epistulam significāte, et ab ejus commerciō abstinēte, ut eum pudeat.	edge: paragraph; the Latin turns from the idle to the disobedient (Quod sī), NRSVue breaks here
+2Thess.3.16	punct	high	\p \v 16 Ipse pācis Dominus pāce vōs et semper et omnīnō dōnet. Dominus vōbīs adsit omnibus.	no comma between subject and verb

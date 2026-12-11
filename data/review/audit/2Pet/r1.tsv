@@ -1,0 +1,34 @@
+id	kinds	confidence	usfm	reason
+2Pet.1.2	punct	high	\v 2 grātiam et pācem plūrimam dīcit, in Deī et Jēsū Dominī nostrī cognitiōne.	verse-final colon → . (1:3 begins a sentence)
+2Pet.1.8	punct	high	\v 8 Hæc enim, sī in vōbīs inerunt et abundābunt, nōn ōtiōsōs vōs aut inertēs efficient ad Dominī nostrī Jēsū Chrīstī cognitiōnem.	sī-clause marked off both sides
+2Pet.1.10	punct	high	\v 10 Proinde magis studēte, frātrēs, rēctē factīs ratum efficere vestrī vocātum ac ēlēctiōnem. Hæc enim facientēs, numquam dēlinquētis.	verse-final colon → . (1:11 Ita enim begins a sentence)
+2Pet.1.12	punct	high	\p \v 12 Itaque nōn neglegam vōs semper dē hīs commonefacere, quamquam gnārōs et in præsentī vēritāte fīxōs.	no comma before et joining gnārōs/fīxōs
+2Pet.1.13	punct	high	\v 13 Vērumtamen æquum esse jūdicō, quamdiū sum in hōc domiciliō, excitāre vōs admonitiōne,	verse-final colon → , (1:14 sciēns has no finite verb; continues the sentence)
+2Pet.1.14	punct	high	\v 14 sciēns brevī fore, ut meum domicilium dēpōnam, quemadmodum mihi Dominus noster Jēsūs Chrīstus significāvit.	Sciēns → sciēns (continues 1:13); no comma before the infinitive fore
+2Pet.1.15	punct	high	\v 15 Vērum dabō operam, ut vōs post meum discessum adsiduam hōrum mentiōnem facere valeātis.	no comma between subject vōs and object/verb inside the ut-clause
+2Pet.1.16	punct	high	\p \v 16 Nōn enim sciolās secūtī fābulās, potentiam vōbīs et adventum Dominī nostrī Jēsū Chrīstī dēclārāvimus, sed ipsī ejus majestātem contemplātī,	colon before sed → ,
+2Pet.1.19	punct	edge	\p \v 19 Adde, quod habēmus firmiōrem fātidicum sermōnem, in quem rēctē facitis, quod estis intentī, tamquam in lūcentem in obscūrō locō lucernam, dōnec diēs illūcēscat, et lūcifer oriātur in cordibus vestrīs,	comma before quod-clause (high); edge: verse-final colon → , since 1:20 dum tamen is a proviso, not a sentence
+2Pet.1.20	punct	edge	\v 20 dum tamen hoc prīmum intellegātis nūllum fātidicum scrīptum prīvātæ explānātiōnis esse.	edge: Dum → dum (proviso continues 1:19); no comma before the acc.+inf. (or a colon after hoc prīmum intellegātis?)
+2Pet.2.3	punct	high	\v 3 quīque vōs per avāritiam fictītiīs verbīs nūndinābuntur; quōrum supplicium jamdiū nōn ōtiātur, neque perniciēs dormītat.	colon before the relative quōrum → ;
+2Pet.2.4	punct	edge	\p \v 4 Nam sī Deus angelīs, quī peccāverant, nōn pepercit, quīn eōs in tartareārum tenebrārum catēnās præcipitātōs conjēcit, ad jūdicium custōdiendōs;	edge: protasis continues in 2:5–7; colon → ;
+2Pet.2.5	punct	edge	\v 5 et antīquō generī adeō nōn pepercit, ut octāvō Nōā, jūstitiæ præcōne, cōnservātō, impiōrum generī dīluvium invēxerit;	edge: Et → et (protasis continues); detached apposition jūstitiæ præcōne marked off; colon → ;
+2Pet.2.6	punct	edge	\v 6 et Sodomōrum Gomorræque urbēs in cinerem redāctās, ēversiōne pūnīvit, documentum statuēns eōrum, quī impiī essent futūrī;	edge: Et → et; no comma before -que joining words; colon → ;
+2Pet.2.7	punct	edge	\v 7 et jūstum Lōtum, quī ā libīdinōsīs nefāriōrum mōribus vexābātur, tūtātus est.	edge: Et → et (last member of the protasis)
+2Pet.2.8	punct	high	\v 8 Nam jūstus ille, inter eōs habitāns, jūstum animum noctēs et diēs, scelestōrum operum et aspectū cruciābat et audītū.	participle phrase marked off both sides
+2Pet.2.9	punct	high	\v 9 Scit Dominus et piōs ex perīculīs ēripere et injūstōs ad jūdiciī diem cruciandōs custōdīre,	no comma in an et … et … pair of infinitives
+2Pet.2.10	punct	high	\v 10 maximē quī, corporī obsequentēs, in obscēnīs cupiditātibus dēgunt, dominātumque contemnunt, audācēs, īnsolentēs, quī dē dignitātibus maledīcere nōn horrent,	participle phrase marked off; verse-final colon → , (2:11 is a cum-clause)
+2Pet.2.11	note,punct	high	\v 11 cum angelī, vīribus et potestāte majōrēs, nōn ferant contrā eōs [apud Dominum] maledicam sententiam.	Cum → cum (continues 2:10); apud Dominum TR-only (παρὰ Κυρίῳ), bracketed
+2Pet.2.13	punct	high	\v 13 et injūstitiæ præmium lātūrī; quī voluptātem in cotīdiānīs pōnant dēliciīs, lābēs et maculæ, quī dē vōbīs in suīs errōribus convīvantēs jocantur,	colon → ; (not before speech, list or explanation)
+2Pet.2.14	punct	edge	\v 14 oculōs habentēs dēgeneris perpetuīque peccātī plēnōs, inēscantēs īnfirmās animās, animum rapīnīs exercitātum habentēs, hominēs intestābilēs,	edge: semicolons between participle phrases without inner commas → commas
+2Pet.2.21	punct	high	\v 21 Satius enim fuisset iīs jūstitiæ viam nōn cognōvisse quam eā cognitā, ā trāditā sibi sānctā disciplīnā retrō recessisse.	no comma before the infinitive or before comparative quam; verse-final colon → . (2:22 Iīsque begins a sentence)
+2Pet.3.2	punct	high	\v 2 ut vetera dicta sānctōrum vātum et nostram, quī Dominī Servātōrisque lēgātī sumus, disciplīnam recordēminī,	no comma before et joining two objects; verse-final colon → , (3:3 participle continues)
+2Pet.3.3	punct	edge	\v 3 hoc in prīmīs scientēs ventūrōs esse postrēmīs temporibus inlūsōrēs, suīs cupiditātibus obsequentēs,	Hoc → hoc; no comma before the acc.+inf. (high); edge: verse-final colon → , since 3:4 quī dīcant continues
+2Pet.3.4	punct	edge	\v 4 quī dīcant: “Ubi est ejus prōmissus adventus? Nam ex quō majōrēs obdormīvērunt, omnia eōdem in statū manent ab orbe conditō.”	edge: Quī → quī (relative of characteristic continuing 3:3)
+2Pet.3.5	punct	edge	\v 5 Illud enim eōs volentēs præterit cælōs ōlim terramque et ex aquā et in aquā, Deī jussū, cōnstitisse,	edge: no comma before the acc.+inf. (or a colon after præterit)
+2Pet.3.9	punct	high	\v 9 Nōn tardat Dominus prōmissum, ut nōnnūllī tarditātem interpretantur, sed lentus est ergā nōs, nōlēns quemquam perīre, sed omnēs ad sānitātem redīre.	colon before sed → ,
+2Pet.3.11	punct	high	\v 11 Quod cum sint hæc omnia dissipanda, quālēs decet esse vōs in sānctīs mōribus ac pietātibus exspectantēs properantēsque diēī adventum Deī?	no comma before -que joining words
+2Pet.3.13	punct	high	\v 13 Novōs autem cælōs terramque novam ex ejus prōmissō exspectāmus, in quibus habitet jūstitia.	no comma before -que joining words
+2Pet.3.15	punct	high	\v 15 Et Dominī nostrī lentitūdinem prō salūte dūcite, quemadmodum noster cārissimus frāter Paulus, prō eā, quā dōnātus est, sapientiā, vōbīs scrīpsit,	colon before the dependent quemadmodum-clause → ,
+2Pet.3.16	punct	high	\v 16 ut in omnibus epistulīs, dē hīsce rēbus in iīs loquēns, in quibus īnsunt obscūra quædam, quæ indoctī īnfirmīque, ut et cētera scrīpta, in suam perniciem dētorquent.	colon before the relative in quibus → ,
+2Pet.3.17	punct	high	\p \v 17 Vōs igitur, cārissimī, id præcognōscentēs, cavēte, nē in nefāriōrum errōrem abductī, excidātis ex vestrā firmitāte.	verse-final colon → . (3:18 Et crēscite begins a sentence)
+2Pet.3.18	punct	edge	\v 18 Et crēscite in beneficiō ac cognitiōne Dominī nostrī Servātōrisque Jēsū Chrīstī. Cui glōria et nunc et in diem sempiternam. Āmēn.	edge: colon before the doxology → . Cui (Greek and NRSVue a new sentence); : Āmēn → . Āmēn as Rom, Gal, Heb

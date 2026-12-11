@@ -1,0 +1,50 @@
+id	kinds	confidence	usfm	reason
+2Cor.1.2	punct	high	\v 2 Grātiam et pācem ā Deō Patre nostrō et Dominō Jēsū Chrīstō.	no comma before et joining two nouns under one ā
+2Cor.1.3	punct	high	\p \v 3 Conlaudandus Deus et Pater Dominī nostrī Jēsū Chrīstī, misericordiæ Pater et omnis cōnsōlātiōnis Deus,	no comma before et inside the one apposition
+2Cor.1.6	punct	high	\v 6 Nam sīve adflīgimur, id fit prō vestrā cōnsōlātiōne atque salūte, quæ agitur in tolerandīs iīsdem malīs, quæ nōs quoque patimur; sīve cōnfirmāmur, id fit prō vestrā cōnsōlātiōne et salūte.	colon between sīve … sīve clauses → ;; verse-final colon → . (7 Ac firmam … begins a sentence)
+2Cor.1.8	punct	high	\p \v 8 Nōlumus enim vōs ignōrāre, frātrēs, quantā adflīctiōne et quam omnīnō vīribus nostrīs majōre pressī fuerīmus in Asiā, usque adeō, ut etiam dē vītā dubitārēmus.	no comma before et joining two ablatives sharing pressī fuerīmus
+2Cor.1.10	punct	high	\v 10 quī nōs ā tantā morte et dēfenderit et dēfendat, quem spērāmus etiam deinceps dēfēnsūrum esse,	no comma in an et … et … pair
+2Cor.1.13	punct	edge	\v 13 Nōn enim alia vōbīs scrībimus quam quæ legitis, aut etiam recognōscitis; et, ut spērō, ad extrēmum recognōscētis,	edge: no comma before comparative quam after alia; colon → ;; ut spērō marked off
+2Cor.1.15	para,punct	edge	\p \v 15 Atque hāc fīdūciā volēbam prius ad vōs venīre, ut alterum beneficium acciperētis,	edge para: the travel plan begins (NRSVue breaks here); colon → , (16's infinitives depend on volēbam)
+2Cor.1.16	punct	high	\v 16 et istāc in Macedoniam trānsīre, rūrsumque ex Macedoniā ad vōs venīre, et ā vōbīs in Jūdæam dēdūcī.	Et → et: the infinitives continue 15's sentence
+2Cor.1.17	punct	high	\v 17 Hoc igitur dēlīberāns, numquid levitāte ūsus sum? aut quæ dēlīberō, hūmānō mōre dēlīberō, ut sit apud mē “etiam, etiam” et “nōn, nōn”?	colon before et joining the two quoted words → none
+2Cor.1.18	punct	high	\v 18 Fidēlis est Deus, quod nostra ad vōs ōrātiō nōn fuit “etiam” et “nōn.”	no comma before et joining words that share fuit
+2Cor.1.19	punct	high	\v 19 Nam Deī Fīlius Jēsūs Chrīstus, quī apud vōs per nōs prædicātus est, per mē et Silvānum et Tīmotheum, nōn fuit “etiam” et “nōn,” sed in eō fuit “etiam.”	no commas in the et … et list nor before et joining the quoted words; colon before sed → ,
+2Cor.1.22	punct	high	\v 22 is, quī nōs cōnsignāvit, et Spīritūs arrabōnem nostrīs animīs indidit.	relative clause marked off after is; Castellio's comma between the two verbs kept
+2Cor.1.23	para,punct	edge	\p \v 23 Ego vērō animī meī testem appellō Deum mē, parcendī vōbīs causā, nōndum Corinthum vēnisse.	edge para: the reason for not coming (NRSVue breaks here, through 2:4); no comma before the accusative and infinitive; verse-final colon → .
+2Cor.1.24	punct	high	\v 24 Nōn quod vōbīs fīdūciam dērogēmus, sed cōnsulimus vestrō gaudiō; nam fīdūciā stātis.	colon before a nam clause → ;
+2Cor.2.1	punct	high	\p \v 1 Sed hoc ego apud mē dēcrēvī nōn vōs rūrsum vīsere cum dolōre.	no comma before the infinitive
+2Cor.2.3	punct	high	\v 3 Atque id ipsum vōbīs ideō scrīpsī, nē, sī vēnissem, dolōre adficerer ab iīs, per quōs gaudēre dēbeō, persuāsum habēns dē vōbīs omnibus meum gaudium omnium esse vestrum.	colon before the participle phrase → ,; no comma before the accusative and infinitive
+2Cor.2.4	punct	high	\v 4 Nam multā cum animī angustiā atque angōre vōbīs scrīpsī, multīs cum lacrimīs, nōn quō dolērētis, sed amōrem ut cognōscerētis, quō vōs singulāriter prōsequimur.	colon before sed → ,
+2Cor.2.10	punct	edge	\v 10 Cui autem vōs condōnātis, ego quoque condōnō. Etenim ego sī quid eī condōnāvī, cui condōnāvī, id fēcī propter vōs in persōnā Chrīstī,	edge: 11's nē clause depends on fēcī, so . → ,
+2Cor.2.11	punct	edge	\v 11 nē circumveniāmur ā Satanā; nec enim ejus cōnātūs ignōrāmus.	edge: Nē → nē (continues 10); colon before nec enim → ;
+2Cor.2.12	punct	high	\p \v 12 Cum autem in Trōadem ob Chrīstī euangelium vēnissem, et esset mihi in Dominī negōtiō aperta jānua,	verse-final colon after the cum clause → , (13 is its main clause)
+2Cor.2.13	punct	high	\v 13 nūllam animī requiētem habuī, quod Titum frātrem meum nōn invēnissem. Itaque illīs valē dictō, profectus sum in Macedoniam.	Nūllam → nūllam: main clause of 12's cum clause
+2Cor.2.15	punct	high	\v 15 Sīquidem Chrīstī suāvis odor sumus Deō, in iīs, quī servantur, et in iīs, quī pereunt.	verse-final colon → . (16 Quōrum begins a sentence)
+2Cor.2.17	punct	high	\v 17 Nec enim sumus ut multī, quī dīvīnam doctrīnam caupōnantur, sed ut ex sincēritāte, sed ut ex Deō, in Deī cōnspectū, in Chrīstī negōtiō loquimur.	colon before sed → ,
+2Cor.3.1	punct	edge	\p \v 1 Ingredimur rūrsum nōs ipsōs commendāre? an vērō nihil egēmus, ut quīdam, commendātītiīs vel ad vōs vel ā vōbīs epistulīs?	edge: parentheses (ut quīdam) → commas; no comma before vel joining phrases that share epistulīs
+2Cor.3.2	punct	high	\v 2 Epistula nostra vōs estis, īnscrīpta nostrīs animīs, cognōscenda legendaque cūnctīs hominibus.	verse-final colon → . (3 Estque begins a sentence)
+2Cor.3.3	punct	high	\v 3 Estque perspicuum vōs esse Chrīstī epistulam, ā nōbīs administrātam, nōn ātrāmentō, sed vīventis Deī Spīritū dēscrīptam, nōn in lapideīs, sed in carneīs animī tabulīs.	no comma before the accusative and infinitive
+2Cor.3.4	punct	high	\v 4 In eā autem apud Deum persuāsiōne sumus per Chrīstum.	verse-final colon → . (5 Nōn quia begins a sentence)
+2Cor.3.5	punct	high	\v 5 Nōn quia per nōs ipsōs sīmus idōneī, quī aliquid, ut per nōs ipsōs vel cōgitēmus, sed quod idōneī sumus, id ā Deō est,	colon before sed → ,
+2Cor.3.6	punct	high	\v 6 quī nōs idōneōs reddidit nōvī fœderis ministrōs, nōn litteræ, sed spīritūs; nam littera perimit, at Spīritus vīvificat.	colon before a nam clause → ;
+2Cor.3.7	punct	high	\p \v 7 Quod sī mortis ministerium in litterīs impressum in lapidibus, tamen tantī fuit splendōris, ut nōn possent Isrāēlītæ in Mōsis vultum intuērī, propter ejus vultūs splendōrem peritūrum,	verse-final colon after the sī clause → , (8 is its main clause)
+2Cor.3.8	punct	high	\v 8 nōnne magis Spīritūs ministerium erit cum splendōre conjūnctum?	Nōnne → nōnne: main clause of 7's sī clause
+2Cor.3.11	punct	high	\v 11 Sī enim quod perit, tamen cum splendōre conjūnctum est, multō magis quod manet, est cum splendōre.	colon between protasis and apodosis → ,
+2Cor.3.12	para,punct	edge	\p \v 12 Habentēs igitur hujusmodī spem, magnā perspicuitāte ūtimur,	edge para: igitur opens the veil section (NRSVue breaks here); colon → , (13 Nōn ut … completes ūtimur)
+2Cor.3.13	punct	high	\v 13 nōn ut Mōsēs vultuī suō vēlāmen obtendēbat, nē Isrāēlītæ in reī peritūræ fīnem intuērentur, sed mentēs habērent torpentēs.	Nōn → nōn: continues 12's sentence
+2Cor.3.17	punct	high	\v 17 Dominus autem Spīritus est; ubi vērō Dominī Spīritus est, ibi est lībertās.	colon between two joined main clauses → ;
+2Cor.3.18	punct	high	\v 18 Nōs vērō omnēs, dētēctā faciē splendōrem Dominī speculantēs, in eandem trānsfōrmāmur imāginem, splendōre perpetuandō, tamquam ā Dominī Spīritū.	participle phrase marked off both sides
+2Cor.4.1	punct	edge	\p \v 1 Proptereā, habentēs hanc administrātiōnem, quæ dīvīnā est in nōs clēmentiā, nōn dēfetīscimur.	edge: parentheses round the relative clause → commas; participle phrase marked off; verse-final colon → . (2 Quīn begins a sentence)
+2Cor.4.3	punct	high	\v 3 Quod sī tēctum est nostrum euangelium, tēctum est pereuntibus.	verse-final colon → . (4 Quōrum begins a sentence)
+2Cor.4.5	punct	high	\v 5 Nōn enim nōs ipsōs prædicāmus, sed Chrīstum Jēsum Dominum; nōs autem vestrōs servōs, per Jēsum.	colon between contrasted clauses → ;
+2Cor.4.6	note	edge	\v 6 Nam Deus, quī lūcem ex tenebrīs lūcēre jussit, is est, quī nostrīs inlūxit animīs, ad clāritātem cognitiōnis glōriæ Deī in [Jēsū] Chrīstī persōnā.	edge: SBLGNT lacks Ἰησοῦ (TR has it); bracket as 4:10 [Dominī]
+2Cor.4.7	punct	high	\p \v 7 Habēmus autem thēsaurum hunc in testāceīs vāsīs, ut tam excellēns potentia sit Deī, nōn ex nōbīs,	colon before the ut clause → ,
+2Cor.4.8	punct	high	\v 8 quī in omnibus premimur quidem, sed nōn opprimimur; æstuāmus, sed nōn exæstuāmus;	list items with commas of their own: colons → ;
+2Cor.4.9	punct	edge	\v 9 vexāmur, sed nōn dēserimur; dējicimur, sed nōn perīmus,	Vexāmur → vexāmur (the list goes on); colon → ;; edge: final colon → , before 10's participle phrase, which belongs to the whole list
+2Cor.4.10	punct	high	\v 10 semper [Dominī] Jēsū occīsiōnem in corpore circumferentēs, ut etiam Jēsū vīta in nostrō corpore repræsentētur.	Semper → semper: participle phrase without a verb continues 8–9
+2Cor.4.13	punct	high	\v 13 Ac eōdem fīdūciæ spīritū præditī, ut fert scrīptum illud: \qt “Crēdidī, ideōque locūtus sum”\qt*, nōs quoque crēdimus, ideōque loquimur,	colon after the quotation → , (closes the ut clause before the main clause)
+2Cor.4.14	note,punct	edge	\v 14 scientēs futūrum esse, ut, quī [Dominum] Jēsum suscitāvit, īdem nōs quoque per Jēsum\f + \fr 4:14 \ft Cōdicēs antīquiōrēs habent σὺν Ἰησοῦ, ‘cum Jēsū’.\f* suscitet, ac vōbīscum sistat.	edge: SBLGNT lacks κύριον (TR has it; NRSVue footnote) → [Dominum]; no comma before futūrum esse; relative clause marked off after ut
+2Cor.4.16	punct	high	\p \v 16 Hanc ob causam nōn dēfetīscimur, quīn, etiamsī exterior noster homō corrumpātur, at interior quidem renovātur in diēs.	etiamsī clause marked off both sides
+2Cor.4.17	punct	high	\v 17 Brevis enim levisque nostra calamitās, incrēdibile dictū, quam sempiternam quamque gravem nōbīs glōriam pariat,	no comma before -que joining words that share pariat
+2Cor.4.18	punct	high	\v 18 nōn spectantibus ea, quæ cernuntur, sed quæ nōn cernuntur. Nam quæ cernuntur, temporāria sunt; quæ vērō nōn cernuntur, sempiterna.	colon between contrasted clauses → ;

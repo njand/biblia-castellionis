@@ -1,0 +1,63 @@
+id	kinds	confidence	usfm	reason
+Acts.4.1	punct	high	\p \v 1 Iīs ad populum verba facientibus, præstō fuērunt pontificēs et fānī antistes ac Saddūcæī,	no comma before et/ac joining subjects of one verb
+Acts.4.4	punct	high	\v 4 Multī autem eōrum, quī illam ōrātiōnem audierant, crēdidērunt; quōrum fuit virōrum numerus ad quīnque mīllia.	colon → ; (not speech or explanation)
+Acts.4.5	para	high	\p \v 5 Postrīdiē convēnērunt eōrum magistrātūs et scrībæ Hierosolymam,	new day, new scene; NRSVue breaks here
+Acts.4.6	punct	high	\v 6 et Annās pontifex et Caiāphās et Jōhannēs et Alexander ac quotquot erant ex genere pontificiō.	no commas in et … et list; verse-final colon → . (4.7 begins a sentence)
+Acts.4.7	punct	high	\v 7 Atque illīs in mediō conlocātīs, scīscitātī sunt, quānam potestāte aut quō nōmine illud fēcissent.	no comma before aut joining words of one verb
+Acts.4.8	punct	high	\v 8 Tum Petrus, Sānctō Spīritū replētus, ad illōs sīc verba fēcit: “Magistrātūs populī et [Isrāēlītārum] senātōrēs,	participle phrase marked off both sides; no comma before et joining the vocatives
+Acts.4.9	punct	high	\v 9 sī nōs hodiē dē conlātō in hominem īnfirmum beneficiō interrogāmur, quānam rē is sānātus sit,	verse-final colon → , : the sī clause's apodosis is 4.10
+Acts.4.10	punct	high	\v 10 hoc vōbīs et cūnctō Isrāēlītārum populō nōtum estō, hunc per nōmen Jēsū Chrīstī Nāzarēnī, quem vōs crucī fīxistis, quem Deus excitāvit ex mortuīs, per hoc, inquam, hunc adstāre in vestrō cōnspectū sānum.	Hoc → hoc, continuing 4.9's sentence
+Acts.4.11	punct	high	\v 11 Is est \qt ‘lapis ille ā vōbīs ædificantibus rejectus, quī adhibitus est ad caput angulī’\qt*.	verse-final colon → . (4.12 begins a sentence)
+Acts.4.13	punct	high	\p \v 13 Hīc illī, Petrī Jōhannisque cōnfīdentiam spectantēs et hominēs inlitterātōs ac imperītōs esse animadvertentēs, mīrābantur, et eōs Jēsū comitēs fuisse recognōscēbant.	participle phrases marked off as one; no comma before et joining them, none between acc.+inf. and its verb
+Acts.4.14	punct	high	\v 14 Hominem autem cernentēs cum iīs adstantem, eum, quī cūrātus fuerat, nihil, quod contrādīcerent, habēbant.	relative clause quī cūrātus fuerat marked off both sides
+Acts.4.16	punct	edge	\v 16 “Quid faciēmus hīs hominibus? Nam cōnspicuum ab iīs prōdigium esse factum omnibus Hierosolymæ incolīs manifestius est quam ut īnficiārī possīmus.	edge: no comma between the acc.+inf. subject and manifestius est; none before comparative quam
+Acts.4.18	punct	high	\v 18 Itaque illīs ēvocātīs, ēdīxērunt, nē omnīnō vōcem mitterent, nēve docērent nōmine Jēsū.	ablative absolute marked off (none after Itaque)
+Acts.4.19	punct	high	\v 19 At Petrus et Jōhannēs sīc iīs respondērunt: “Utrum apud Deum æquum sit vōbīs obtemperāre potius quam Deō, dījūdicāte.	no comma before the infinitive, none before comparative quam
+Acts.4.20	punct	high	\v 20 Nōs enim, quæ et vīdimus et audīvimus, ea nōn ēloquī nōn possumus.”	no comma in et … et
+Acts.4.21	punct	high	\v 21 Illī vērō interminātī dīmīsērunt eōs, nūllam eōrum pūniendī ratiōnem invenientēs, propter populum, quod omnēs eam ob rem Deō grātiās agēbant.	bare participle: no comma between subject and verb
+Acts.4.23	punct	high	\p \v 23 Illī dīmīsī ad suōs sē contulērunt, et, quæ sibi pontificēs et senātōrēs dīxissent, retulērunt.	bare participle: no comma before the verb; colon → , (two verbs, one subject)
+Acts.4.24	punct	high	\v 24 Quibus audītīs, illī vōcem ūniversī ad Deum sustulērunt, et ita dīxērunt: “Domine, tū Deus es, quī cælum et terram et mare, quæque in iīs īnsunt, omnia fēcistī.	no commas in et … et list
+Acts.4.25	punct	high	\v 25 Quī tuī Dāvīdis ōre sīc dīxistī\f + \fr 4:25 \ft Cōdicēs antīquiōrēs addunt τοῦ πατρὸς ἡμῶν et διὰ πνεύματος ἁγίου, ‘patris nostrī’ et ‘per Spīritum Sānctum’.\f*: \q1 \qt “‘Quid tumultuantur gentēs?\qt* \q2 \qt Populī vāna cōnantur?\qt*	capital after ? (a second question, not an alternative)
+Acts.4.29	punct	high	\v 29 Quamobrem, Domine, aspice minās eōrum, tuīsque dā cum omnī lībertāte tuum sermōnem ēloquī,	no comma before the infinitive phrase
+Acts.4.31	punct	high	\v 31 Illīs comprecātīs, contremuit locus, in quō erant congregātī; replētīque sunt omnēs Sānctō Spīritū, dīvīnumque sermōnem līberē ēloquēbantur.	colon → ;
+Acts.4.32	punct	high	\p \v 32 Erat autem multitūdinis eōrum, quī crēdiderant, ūna mēns ūnusque animus; neque quisquam suārum facultātum quidquam suum esse dīcēbat, sed erant iīs omnia commūnia.	no comma before -que joining subjects; colon → ;
+Acts.4.34	punct	edge	\v 34 Nec enim quisquam in iīs erat egēnus; nam quotquot prædia aut domōs habēbant, vēndēbant, et vēnditōrum pretia adferēbant,	edge: colon → ; before nam (a reason, not an explanation led up to)
+Acts.5.1	punct	high	\p \v 1 Quīdam vir autem, Ananīās nōmine, cum Sapphīrā conjuge suā, possessiōnem vēndidit.	verse-final colon → . (5.2 begins a sentence)
+Acts.5.2	punct	high	\v 2 Et dētractā pretiī parte, uxōre cōnsciā, partem aliquam attulit, et ad pedēs apostolōrum dēposuit.	no comma after a conjunction an ablative absolute follows
+Acts.5.5	punct	high	\v 5 Hīs verbīs audītīs, Ananīās corruit, et exanimātus est. Quæ quīcumque audiērunt, magnō sunt timōre perculsī.	colon → . (new subject)
+Acts.5.7	punct, para	high	\p \v 7 Deinde, interjectō trium fermē hōrārum spatiō, ejus uxor, ignāra reī, ingressa est.	new time and person (Sapphira); NRSVue breaks; verse-final colon → .
+Acts.5.9	punct	high	\v 9 Cui Petrus: “Vōsne,” inquit, “ad Dominī Spīritum temptandum cōnspīrāsse? Scītō eōrum, quī virum tuum sepeliērunt, pedēs esse prō foribus, quī tē efferant.”	no comma before acc.+inf.; relative clause marked off both sides
+Acts.5.10	punct	high	\v 10 Atque illa prōtinus ad illīus pedēs corruit exanimis. Et adulēscentēs, ingressī mortuamque nactī, extulērunt, et apud ejus virum sepeliērunt.	participle phrase marked off as one; no comma before -que joining the participles
+Acts.5.11	punct	high	\v 11 Itaque metus ingēns tōtam ecclēsiam et omnēs hæc audientēs pervāsit.	no comma before et joining objects of one verb
+Acts.5.13	punct	edge	\v 13 nec iīs sēsē cēterōrum quisquam audēbat adjungere, sed eōs magnī faciēbat populus;	edge: inside the parenthesis, colon → ; (and 5.14 lowercased); or . keeping Accēdēbat?
+Acts.5.14	punct	edge	\v 14 accēdēbat autem magis magisque, quī Dominō crēderent, ingēns tum virōrum, tum fēminārum multitūdō),	edge: Accēdēbat → accēdēbat after 5.13's ;; comma moved outside the closing parenthesis (5.15 adeō ut continues 5.12)
+Acts.5.16	punct	high	\v 16 Conveniēbant etiam vulgō ex fīnitimīs urbibus Hierosolymam, addūcentēs ægrōtōs et ab immundīs spīritibus vexātōs, quī cūrābantur omnēs.	no comma before et joining objects
+Acts.5.17	punct	high	\p \v 17 Itaque surrēxit pontifex et omnēs ejus gregālēs (quæ Saddūcæōrum secta est)	no comma before et joining subjects
+Acts.5.19	punct	high	\v 19 Sed Dominī angelus noctū carceris portās aperuit, et ēductīs iīs, dīxit:	ablative absolute marked off (none after et)
+Acts.5.21	punct	high	\v 21 Hōc audītō, illī, sub dīlūculum ingressī in fānum, docent. Pontifex autem et ejus gregālēs adfuērunt, et conciliō omnīque Isrāēlītārum senātū convocātō, mīsērunt in carcerem, quī eōs addūcerent.	participle phrase marked off; colon → , (two verbs, one subject); no comma after et before the ablative absolute
+Acts.5.22	punct	high	\v 22 At ministrī, postquam eō vēnērunt, nec eōs in custōdiā invēnērunt, reversī sunt.	verse-final colon → . (5.23 has its own verb)
+Acts.5.23	punct	high	\v 23 Et sē carcerem quidem dīligentissimē clausum comperiisse renūntiārunt, et custōdēs forīs ante portās adstantēs; sed, cum aperuissent, intus invēnisse nēminem.	no comma between acc.+inf. and its verb; colon → ; before sed
+Acts.5.24	punct	high	\p \v 24 Hīs verbīs audītīs, [summus sacerdōs et] fānī antistes ac pontificēs dē iīs ambigēbant, quidnam id esset.	no comma before et/ac joining subjects, none between subject and verb
+Acts.5.25	punct	high	\v 25 Intereā advēnit quīdam, quī iīs nūntiāvit virōs illōs, quōs in custōdiam dedissent, esse in fānō, et ibi plēbem docēre.	no comma before acc.+inf.
+Acts.5.26	punct	edge	\v 26 Tum eō profectus antistes cum ministrīs eōs addūxit, nōn vī; metuēbant enim, nē ipsī ā plēbe lapidārentur.	no comma between subject and verb; edge: colon → ; before enim (or keep as explanation)
+Acts.5.27	para	edge	\p \v 27 Ita adductōs statuērunt in conciliō, eōsque pontifex hujusmodī ōrātiōne interrogāvit:	edge: the hearing begins; NRSVue breaks; Latin continuous (Ita adductōs)
+Acts.5.29	punct	high	\v 29 Tum Petrus et apostolī sīc respondērunt: “Pārendum Deō magis est quam hominibus.	no comma before comparative quam
+Acts.5.31	punct	high	\v 31 Hunc Deus ductōrem Servātōremque suā dextrā extulit, ad conciliandum Isrāēlītīs vītæ corrēctiōnem peccātōrumque veniam.	no comma before -que joining objects
+Acts.5.32	punct	high	\v 32 Et nōs sumus eī testēs hārum rērum Sānctusque Spīritus, quem Deus eī obœdientibus impertīvit.”	no comma before -que joining subjects of one verb
+Acts.5.36	punct	high	\v 36 Nam superiōribus diēbus exstitit Theudās, quī sēsē dīcēbat esse aliquem, cum quō hominēs ad numerum quadringentōrum sēsē conjūnxērunt. Et is occīsus est, et, quotquot eī pārēbant, dēlētī, et ad nihilum redāctī.	quotquot clause marked off both sides
+Acts.5.38	punct	high	\v 38 Nunc quoque vōbīs suādeō, ut vōbīs ab hīs hominibus temperētis, eōsque missōs faciātis. Sī enim ab hominibus est hoc cōnsilium atque opus, abolēbitur;	verse-final colon → ; (contrast with 5.39 sīn)
+Acts.5.39	punct	high	\v 39 sīn ā Deō est, id abolēre nōn potestis, nē forte cum Deō pugnāre comperiāminī.” Huic illī obtemperārunt.	Sīn → sīn after 5.38's ;
+Acts.5.41	punct	high	\v 41 Illī vērō ex conciliō lætī discēdunt, quod dignī habitī essent, quī propter ejus nōmen adficerentur ignōminiā.	verse-final colon → . (5.42 begins a sentence)
+Acts.5.42	punct	high	\v 42 Ac cotīdiē et in fānō et intrā parietēs docēre et Jēsum Chrīstum nūntiāre nōn intermittunt.	no commas in et … et, none before et joining infinitives, none between the infinitives and their verb
+Acts.6.2	punct	high	\v 2 Itaque duodecim convocātā discipulōrum multitūdine, sīc verba fēcērunt: “Nōn placet nōs, omissō Deī sermōne, ministrāre mēnsīs.	no comma before acc.+inf.
+Acts.6.3	punct	high	\v 3 Quōcircā, frātrēs, dispicite hominēs ex vōbīs bene audientēs septem, Sānctō Spīritū sapientiāque plēnōs, quibus hoc negōtium mandābimus.	verse-final colon → . (6.4 begins a sentence)
+Acts.6.5	punct	high	\v 5 Placuit hæc ōrātiō ūniversæ multitūdinī; ēlēgēruntque Stephanum, virum fideī Spīritūsque Sānctī plēnum, et Philippum et Prochorum et Nīcānorem et Tīmōnem et Parmenam et Nīcolāum adventītium Antiochēnum,	colon → ; (consequence); no commas in et … et list
+Acts.6.6	punct	high	\v 6 quōs in apostolōrum cōnspectū statuērunt, quī comprecātī manūs iīs imposuērunt.	bare participle: no comma between subject and verb
+Acts.6.7	para	edge	\p \v 7 Ita augēbātur dīvīnus sermō, crēscēbatque discipulōrum numerus Hierosolymæ vehementer, ingēnsque sacerdōtum multitūdō fideī obœdiēbat.	edge: Luke's summary (Ita …); NRSVue breaks here
+Acts.6.8	punct	high	\p \v 8 Stephanus vērō, fideī\f + \fr 6:8 \ft Cōdicēs antīquiōrēs habent χάριτος, ‘grātiæ’.\f* potentiæque plēnus, mīrācula prōdigiaque magna vulgō faciēbat.	adjective phrase with words of its own marked off both sides
+Acts.6.9	punct	high	\v 9 Cumque exstitissent quīdam ex eō collēgiō, quod Lībertīnōrum appellātur, et Cȳrēnēnsium et Alexandrīnōrum Cilicumque et Asiānōrum, quī cum Stephanō contenderent,	no commas in the et … et / -que list
+Acts.6.10	punct	high	\v 10 nōn poterant sapientiæ et Spīrituī, quō loquēbātur, resistere.	Nōn → nōn: main clause of 6.9's cum clause
+Acts.6.11	punct	high	\v 11 Itaque adlēgārunt hominēs, quī sē eum impiē dē Mōse dēque Deō loquentem audīsse dīcerent.	no commas round dēque joining phrases; verse-final colon → . (reported speech, 6.12 begins a sentence)
+Acts.6.12	punct	high	\v 12 Commōvēruntque populum et senātōrēs atque scrībās, et eum invāsērunt, correptumque in concilium dūxērunt.	no comma before atque joining objects
+Acts.6.13	punct	high	\v 13 Ac falsōs testēs immīsērunt, quī ita dīcerent: “Hic homō nōn dēsinit [impia] contrā sacrum hunc locum contrāque lēgem loquī.	no comma before -que joining phrases of one verb
+Acts.6.14	punct	high	\v 14 Audīvimus enim eum dīcere Jēsum illum Nāzarēnum dēlētūrum esse hunc locum, et trāditōs nōbīs ā Mōse rītūs mūtātūrum.”	no comma before acc.+inf.

@@ -1,0 +1,61 @@
+id	kinds	confidence	usfm	reason
+1Cor.13.1	punct	high	\p \v 1 Sī et hominum loquar et angelōrum linguīs, neque cāritāte sim præditus, sum æs resonāns aut cymbalum tinniēns.	no comma before aut joining words that share a verb
+1Cor.13.2	punct	high	\v 2 Et sī tantum dīvīnātiōnis habeam, ut omnia arcāna scientiamque omnem teneam, et sī adeō omnī sim fidē præditus, ut vel montēs trānsmoveam, et tamen cāritāte nōn sim præditus, nihil sum.	no comma before -que joining two objects of teneam
+1Cor.13.4	punct	high	\p \v 4 Cāritās patiēns est, benigna est; cāritās nōn æmulātur, nōn est temerāria, nōn tumet,	colon → ; (no explanation, list goes on)
+1Cor.13.6	punct	high	\v 6 nōn gaudet injūstitiā, sed vēritāte lætātur.	verse-final colon → . (v. 7 Omnia begins a sentence)
+1Cor.13.11	para, punct	edge	\v 11 Dum puer eram, ut puer loquēbar, ut puer sentiēbam, ut puer cōgitābam; sed vir factus, puerīlia dēlēvī.	colon → ; before sed; edge: \p removed, the child image continues the argument of 8–12 (NRSVue one paragraph 8–13)
+1Cor.13.12	punct	high	\v 12 Nunc enim per speculum cernimus per ambāgēs; at tunc præsentēs cōram. Nunc aliquātenus cognōscō; at tunc recognōscam, quemadmodum recognitus sum.	two colons → ; before at (contrast)
+1Cor.13.13	punct	high	\p \v 13 Nunc quidem manet fidēs, spēs, cāritās; sed hārum trium maxima est cāritās.	colon → ; before sed
+1Cor.14.4	punct	high	\v 4 Quī peregrīnā linguā loquitur, ipse sibi prōdest; quī vērō vāticinātur, is cōntiōnī prōdest.	colon → ; (contrast)
+1Cor.14.5	punct	high	\v 5 Vellem equidem vōs omnēs peregrīnīs loquī linguīs; sed magis ut vāticinēminī. Major est enim, quī vāticinātur, quam quī aliēnīs loquitur linguīs, nisi sī interpretētur, ut cōntiō capiat ūtilitātem.	colon → ; before sed
+1Cor.14.6	punct	high	\p \v 6 Aliōquin, frātrēs, sī ego vōs aliēnīs linguīs adlocūtum veniam, quid vōbīs prōderō, nisi īnsit in ōrātiōne meā patefactiō aut cognitiō aut vāticinātiō aut doctrīna?	no comma before aut in an aut … aut list of subjects
+1Cor.14.14	punct	high	\v 14 Sī enim peregrīnā linguā ōrem, animō quidem ōrō; sed, quod ad sententiam attinet, sum īnfrūctuōsus.	colon → ; before sed; quod-clause marked off both sides
+1Cor.14.15	punct	high	\v 15 Quid ergō est? Ita animō ōrābō, ut significanter ōrem; ita animō cantābō, ut significanter cantem.	colon → ; (parallel clauses)
+1Cor.14.17	punct	high	\v 17 Nam tū quidem rēctē grātiās agis; sed alter nōn juvātur.	colon → ; before sed
+1Cor.14.18	punct	high	\v 18 Agō Deō meō grātiās, quod magis quam vestrum quisquam linguās teneō peregrīnās.	no comma before comparative quam (no verb of its own)
+1Cor.14.20	punct	high	\p \v 20 Frātrēs, nē este mentibus īnfantēs; sed vitiīs este puerī, mentibus autem adultī.	colon → ; before sed
+1Cor.14.22	punct	high	\m \v 22 Itaque linguæ portentō sunt nōn fīdentibus, sed īnfīdentibus; vāticinātiō vērō nōn īnfīdentibus, sed fīdentibus.	colon → ; (contrast)
+1Cor.14.23	punct	high	\v 23 Igitur sī convēnerit eōdem ūniversa cōntiō, et omnēs peregrīnīs loquantur linguīs, sī eō inlitterātī aut īnfīdentēs intrent, nōnne vōs īnsānīre dīcent?	no comma before aut joining two subjects
+1Cor.14.24	punct	high	\v 24 Sed sī omnēs vāticinentur, et intret aliquis īnfīdēns aut inlitterātus, arguitur ab omnibus, explōrātur ab omnibus,	no comma before aut joining two words
+1Cor.14.25	slip, punct	edge	\v 25 atque ita ejus animī arcāna fīunt perspicua; ita fit, ut prōnus accidat, adōretque Deum, cōnfitēns Deum rēvērā in vōbīs esse.	edge S: sit → fit (long ſ for f; idiom ita fit, ut; Greek καὶ οὕτως), check the 1573 page; colon → ; ; no comma before the acc. + inf. after cōnfitēns
+1Cor.14.26	punct	high	\p \v 26 Quid ergō est, frātrēs? Quandō coītis, carmen habet aliquis vestrum, doctrīnam habet, linguam habet, patefactiōnem habet, interpretātiōnem habet; omnia ad ūtilitātem fīant.	comma → ; before the new main clause after the list (Greek ·)
+1Cor.14.27	punct	high	\v 27 Sī quis peregrīnā loquitur linguā, fīat id per duōs aut ad summum trēs, idque alternīs, et ūnus interpretētur.	no comma before aut joining words that share fīat
+1Cor.14.34	para	high	\p \v 34 Uxōrēs vestræ in cōntiōnibus tacentō: nōn enim concēditur iīs loquī, sed pārēre, quemadmodum disciplīna dīcit.	\p: new section of instruction (women); NRSVue breaks here; 33 ends Castellio's sentence
+1Cor.14.35	punct	high	\v 35 Quod sī quid discere volunt, domī suōs virōs interrogantō. Turpe est enim fēminīs in cōntiōne loquī.	no comma before the infinitive
+1Cor.14.40	punct	high	\v 40 Omnia decenter fīant et ōrdine.	no comma before et joining two adverbs of one verb
+1Cor.15.1	punct	high	\p \v 1 Dēclārō autem vōbīs, frātrēs, euangelium, quod vōs docuī, et quod accēpistis, et in quō stātis,	relative clauses marked off; verse-final . → , (v. 2 continues the relatives, cannot begin a sentence)
+1Cor.15.2	punct	high	\v 2 et per quod servābiminī, quā ratiōne vōs docuerim, sī tenētis, nisi sī frūstrā crēdidistis.	Et → et, continuing 15:1
+1Cor.15.3	punct	high	\v 3 In prīmīs enim vōbīs trādidī, id quod accēperam, Chrīstum mortuum esse propter peccāta nostra, ut est in litterīs,	verse-final colon → , (vv. 4–6 go on with the acc. + inf. under trādidī)
+1Cor.15.4	punct	high	\v 4 et sepultum esse, et tertiō diē resurrēxisse, ut in litterīs habētur,	Et → et (continues 15:3); verse-final colon → ,
+1Cor.15.5	punct	high	\v 5 et appāruisse Cēphæ, deinde duodecim,	Et → et (continues 15:3); verse-final colon → ,
+1Cor.15.6	punct	high	\v 6 deinde appāruisse plūsquam quīngentīs frātribus semel, quōrum plērīque sunt adhūc superstitēs, nōnnūllī obdormiērunt.	Deinde → deinde: appāruisse still depends on trādidī (15:3)
+1Cor.15.9	punct	high	\v 9 Ego enim sum apostolōrum minimus, indignus, quī vocer apostolus, quī dīvīnam ecclēsiam īnsectātus sim.	comma before the relative after indignus (dignus, quī)
+1Cor.15.10	punct	high	\v 10 Sed Deī beneficiō sum quod sum; et ejus in mē beneficium adeō ināne nōn fuit, ut plūs quam eōrum quisquam labōrāverim; vel potius nōn ego, sed Deī grātia, quæ mihi aderat.	two colons → ; (no speech or explanation)
+1Cor.15.11	punct	high	\v 11 Igitur et ego et illī ita prædicāmus; et ita vōs crēdidistis.	colon → ;
+1Cor.15.12	punct	high	\p \v 12 Quod sī Chrīstus ex mortuīs surrēxisse prædicātur, quī fit, ut quīdam apud vōs mortuōrum resurrēctiōnem fore negent?	comma before ut completing fit
+1Cor.15.15	punct	high	\v 15 Ac falsī dē Deō testēs dēprehendimur, quī contrā Deum testificātī sīmus eum suscitāsse Chrīstum, quem nōn suscitāvit, sīquidem mortuī nōn resurgent.	no comma before the acc. + inf.
+1Cor.15.16	punct	high	\v 16 Sī enim mortuī nōn resurgent, nē Chrīstus quidem resurrēxit.	verse-final colon → . (v. 17 begins a sentence)
+1Cor.15.17	punct	high	\v 17 Et sī Chrīstus nōn resurrēxit, vāna est vestra fidēs; adhūc estis in peccātīs vestrīs.	comma closing the sī-clause; colon → ;
+1Cor.15.20	punct	high	\p \v 20 At nunc Chrīstus ex mortuīs surrēxit; fuit eōrum, quī obdormiēre, prīmitiæ.	colon → ;
+1Cor.15.23	punct	high	\v 23 Sed suō quisque in ōrdine: prīmitiæ Chrīstus, deinde Chrīstiānī in ejus adventū.	verse-final colon → . (v. 24 Deinde begins a sentence); the first colon (list) kept
+1Cor.15.24	punct	high	\v 24 Deinde fīnis erit, cum rēgnum trādiderit Deō et Patrī, cum quidem omnem prīncipātum, omnem potentātum ac potestātem abolēverit.	no comma before ac joining two objects
+1Cor.15.25	punct	high	\v 25 Oportet enim eum rēgnāre, dōnec ille omnēs hostēs sub ejus pedēs subjēcerit.	verse-final colon → . (v. 26 begins a sentence)
+1Cor.15.29	punct	high	\p \v 29 Aliōquin quid facient, quī prō mortuīs baptīzantur, sī omnīnō mortuī nōn resurgent? Quōrsum prō mortuīs baptīzantur?	relative clause marked off both sides
+1Cor.15.34	punct	high	\v 34 Este sōbriī, ut æquum est, et nē peccāte. Ignōrant enim nōnnūllī Deum; quod ideō dīcō, ut vōs pudeat.	colon → ;
+1Cor.15.36	punct	edge	\v 36 Ō dēmēns, tū, quod seris, id nōn vīvīscit, quīn mortuum sit.	edge: colon after the vocative Ō dēmēns → , (or !?); relative quod seris marked off; verse-final colon → . (v. 37 begins a sentence)
+1Cor.15.37	punct	high	\v 37 Et quod seris, nōn gignendum corpus seris, sed nūdum grānum, verbī grātiā, frūmentī aut cujuspiam alterīus reī.	no comma before aut joining two genitives
+1Cor.15.42	para	high	\p \v 42 Tālis est etiam mortuōrum resurrēctiō. Seritur cum mortālitāte, resurgētur cum immortālitāte.	\p: turns from the analogy to the resurrection itself; NRSVue breaks here
+1Cor.15.45	punct	high	\v 45 Cumque ita scrīptum sit factum esse prīmum hominem Ādamum animantem vīvum, ultimus Ādamus spīritus est vīvificus.	no comma before the acc. + inf.
+1Cor.15.47	punct	high	\v 47 Prīmus homō ex terrā terrēnus; secundus homō dē cælō [cælestis].	colon → ; (contrast)
+1Cor.15.48	punct	high	\v 48 Quālis terrēnus, tālēs etiam terrēnī; et quālis cælestis, tālēs etiam cælestēs.	colon → ;
+1Cor.15.51	punct	high	\p \v 51 Equidem arcānum quiddam vōbīs dīcō. Omnēs quidem nōn obdormiēmus, sed omnēs mūtābimur,	verse-final . → , (v. 52 has no verb of its own; Greek ,)
+1Cor.15.52	punct	high	\v 52 ūnō temporis pūnctō oculīque mōmentō, ad ultimum clangōrem. Clangētur enim, et mortuī resurgent incorruptibilēs, et nōs mūtābimur.	Ūnō → ūnō (continues 15:51); no comma before -que
+1Cor.15.54	punct	high	\v 54 Cum autem hoc corruptibile incorruptam nātūram, et hoc mortāle immortālitātem induerit, tunc accidet id, quod illō scrīptō dīcitur: \qt “Absorpta mors est victōriōsē.”\qt*	relative clause marked off
+1Cor.15.58	para	edge	\p \v 58 Proinde, frātrēs meī cārissimī, præstāte vōs cōnstantēs, immōbilēs, semper excellentēs in Dominī negōtiō, scientēs vestrum in rē dominicā labōrem nōn esse vānum.	edge: \p for the closing exhortation (Proinde); NRSVue breaks here
+1Cor.16.9	punct	high	\v 9 Nam mihi jānua magna patet et efficāx, et multī sunt adversāriī.	no comma before et joining the two adjectives of jānua
+1Cor.16.12	punct	high	\p \v 12 Quod ad Apollō frātrem attinet, multum eum hortātus sum, ut ad vōs cum frātribus venīret, sed prōrsus nōn erat voluntās nunc eundī; vērum veniet, cum erit eī commodum.	colon → ; before vērum
+1Cor.16.15	punct	edge	\p \v 15 Cohortor autem vōs, frātrēs (scītis Stephanæ [et Fortūnātī] familiam esse Achāiæ prīmitiās, et sēsē ad ministerium addīxisse sānctīs),	edge: the scītis-clause interrupts the exhortation, whose content is the ut-clause of 16:16: set in parentheses (as at 14:10) instead of the colon; verse-final colon → , (16:16 cannot begin a sentence)
+1Cor.16.16	punct	edge	\v 16 ut vōs quoque tālibus et omnī adjuvantī labōrantīque pāreātis.	edge: Ut → ut, the ut-clause completes Cohortor (15:15); no commas before et and -que joining the datives of pāreātis
+1Cor.16.17	punct	edge	\v 17 Gaudeō equidem adventū Stephanæ et Fortūnātī et Achāicī, quod hī dēfectum vestrī supplēvērunt,	no comma in an et … et list; edge: verse-final colon → , since 16:18 Quippe quī continues the quod-clause
+1Cor.16.18	punct	edge	\v 18 quippe quī et meum et vestrum animum recreāverint. Tālēs ergō recognōscite.	edge: Quippe → quippe, continuing 16:17
+1Cor.16.24	punct	high	\v 24 Meus amor in Chrīstō Jēsū vōbīs omnibus adsit. [Āmēn.] \cls Ad Corinthiōs prīma scrīpta est Philippīs, missa per Stephanam et Fortūnātum et Achāicum et Tīmotheum.	no commas in the et … et list of the subscription

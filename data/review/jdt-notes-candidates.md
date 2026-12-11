@@ -1,0 +1,456 @@
+# Jdt: candidates for light notes
+
+Built by `python -m pipeline notes Jdt` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `jdt-notes.md`.
+
+Latin: 344 verses (settled and draft); already noted: 0. BSB notes naming a version: 0 verses (against MT 0, with MT 0, other 0); WEB notes besides: 0. Numerals differing from the Hebrew: 0. Latin far shorter than the Hebrew: 0. Castellio's G. … H. marks: 94. **The OSHB's Hebrew is not at hand or its numbering is unchecked: no numbers or lengths.**
+
+## Castellio's marks (94 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **1:4** 1738: pedes  patcbant.  G.  Fortas  in  al- 5 / ritudinem  cubitorum  feptuage- | 1750: pedes patebant. G. Portas in al- / titudinem cubitorum  fcptuage-
+   - Latin: Ejus turres centenum cubitorum exstruxit, in latitudinem sexaginta cubitorum fundatas, quarum quadraturae latera utraque vicenos pedes patebant.
+   - 1738: Eius turres centenum cubitorum exstruxit, in latitudinem sexaginta cubitorum fundatas, L. quarum quadraturæ latera vtraque vicenos pedes patebant. G.
+   - Vulgate: Per quadrum vero earum latus utrumque vicenorum pedum spatio tendebatur, posuitque portas ejus in altitudinem turrium:
+   - LXX: καὶ τοὺς πύργους αὐτοῦ ἔστησεν ἐπὶ ταῖς πύλαις αὐτῆς πηχῶν ἑκατὸν, καὶ τὸ πλάτος αὐτῆς ἐθεμελίωσεν εἰς πήχεις ἑξήκοντα.
+- **1:6** 1750: gloriantem, G. Nabuchodonofor / Aflyriae rex anno regni fui duode-
+   - Latin: Hunc Arphaxadum tam valida exercitus sui potentia et quadrigarum adparatu gloriantem, Nabuchodonosor Assyriae rex anno regni sui duodecimo Ninivae in magna illa urbe regnans, bello adgressus est in magno quodam campo, in finibus Ragau posito.
+   - 1738: Hunc Arphaxadum L. tam valida exercitus sui potentia et quadrigarum adparatu gloriantem, G. Nabuchodonosor Assyriæ rex anno regni sui duodecimo Niniuæ in magna illa vrbe regnans, bello adgressus est in magno quodam campo, in finibus Ragau posito.
+   - Vulgate: et gloriabatur quasi potens in potentia exercitus sui, et in gloria quadrigarum suarum. Anno igitur duodecimo regni sui, Nabuchodonosor rex Assyriorum, qui regnabat in Ninive civitate magna, pugnavit contra Arphaxad, et obtinuit eum
+   - LXX: Καὶ ἐποίησε πόλεμον ἐν ταῖς ἡμέραις ἐκείναις ὁ βασιλεὺς Ναβουχοδονόσορ πρὸς βασιλέα Ἀρφαξὰδ ἐν τῷ πεδίῳ τῷ μεγάλῳ, τοῦτό ἐστιν ἐν τοῖς ὁρίοις Ῥαγαῦ.
+- **1:8** 1738: elatus ,  G.  mifit  arcesfitum  omnes / Perfidis  incolas ,  et  ad  occafum  ha- | 1750: elatus, G. mifit arceffitum omnes / Perfidis incolas, ct ad occafum ha-
+   - Latin: Tum Nabuchodonosor et imperio auctus, et animo elatus, misit arcessitum omnes Persidis incolas, et ad occasum habitantes, et Ciliciae, Damasci, Libani et Antilibani incolas,
+   - 1738: Tum Nabuchodonosor L. et imperio auctus, et animo elatus, G. misit arcessitum omnes Persidis incolas, et ad occasum habitantes, et Ciliciæ, Damasci, Libani et Antilibani incolas,
+   - Vulgate: Tunc exaltatum est regnum Nabuchodonosor, et cor ejus elevatum est: et misit ad omnes qui habitabant in Cilicia, et Damasco, et Libano,
+   - LXX: Καὶ ἀπέστειλε Ναβουχοδονόσορ ὁ βασιλεὺς Ἀσσυρίων ἐπὶ πάντας τοὺς κατοικοῦντας τὴν Περσίδα, καὶ ἐπὶ πάντας τοὺς κατοικοῦντας πρὸς δυσμαῖς, τοὺς κατοικοῦντας Κιλικίαν καὶ Δαμασκὸν, τὸν Λίβανον καὶ Ἀντιλίβανον, καὶ πάντας τοὺς κατοικοῦντας κατὰ πρόσωπον παραλίας,
+- **1:9** 1738: Cedaris ,  G.  Galaaditidis ,  fuperio- / ris  Galilaeae,  et  magni  Esdrelonis | 1750: Cedaris, G. Galaaditidis, firperio- / ris Galilaeae, et magni Esdrelonis
+   - Latin: omnesque maritimos tum Carmeli Cedaris, Galaaditidis, superioris Galilaeae, et magni Esdrelonis campi gentes, omnesque Samariae incolas atque civitates,
+   - 1738: omnesque maritimos tum Carmeli L. Cedaris, G. Galaaditidis, superioris Galilææ, et magni Esdrelonis campi gentes, omnesque Samariæ incolas atque ciuitates,
+   - Vulgate: et ad gentes quæ sunt in Carmelo et Cedar, et inhabitantes Galilæam in campo magno Esdrelon,
+   - LXX: καὶ τοὺς ἐν τοῖς ἔθνεσι τοῦ Καρμήλου, καὶ Γαλαὰδ, καὶ τὴν ἄνω Γαλιλαίαν, καὶ τὸ μέγα πεδίον Ἐσδρηλὼμ,
+- **2:7** 1738: munitas  vrbcs  mihi  fubigas.     G. / Nam  dispeream  c^o  et  regni  mei | 1750: munitas vrbes mihi fubigas. G. / f a 5
+   - Latin: Tu vero profectus, omnes eorum fines mihi occupabis: et dedentes se, in diem, quo de eis disceptetur, mihi conservabis. Contumacibus autem ne peperceris, quin eos caedibus et praedae ubique terrarum exponas: neque ulli regno parcas, et omnes munitas urbes mihi subigas. Nam dispeream ego et regni mei potentia, nisi, quae verbis dixi, re praestabo.
+   - 1738: Tu vero profectus, omnes eorum fines mihi occupabis: et dedentes se, in diem, quo de eis disceptetur, mihi conseruabis. Contumacibus autem ne peperceris, quin eos cædibus et prædæ vbique terrarum exponas: L. neque vlli regno parcas, et omnes munitas vrbes mihi subigas. G. Nam dispeream ego et regni mei potentia, nisi, quæ verbis dixi, re præstabo.
+   - Vulgate: Non parcet oculus tuus ulli regno, omnemque urbem munitam subjugabis mihi.
+   - LXX: Σὺ δὲ ἐξελθὼν προκαταλήψῃ μοι πᾶν ὅριον αὐτῶν, καὶ ἐκδώσουσί σοι ἑαυτοὺς, καὶ διατηρήσεις ἐμοὶ αὐτοὺς εἰς ἡμέραν ἐλεγμοῦ αὐτῶν. Ἐπὶ δὲ τοὺς ἀπειθοῦντας οὐ φείσεται ὁ ὀφθαλμός σου, δοῦναι αὐτοὺς εἰς φόνον καὶ ἁρπαγὴν ἐν πάσῃ τῇ γῇ σου. Ὅτι ζῶν ἐγὼ, καὶ τὸ κράτος τῆς βασιλείας μου, λελάληκα, καὶ ποιήσω ταῦτα ἐν χειρί μου.
+- **2:10** 1738: Syria  in  transitu  cogeie  ftamif, )  G. / item  ingentemauri  argenrique  vim
+   - Latin: Tum maximum camelorum asinorumque ad sarcinas gestandas numerum et oves bovesque et capras ad commeatum innumerabiles adsumsit, magnamque vim cibariorum ad omnes homines (nam frumentum quidem ex omni Syria in transitu cogere statuit,) item ingentem auri argentique vim ex fisco regis.
+   - 1738: Tum maximum camelorum asinorumque ad sarcinas gestandas numerum et oues bouesque et capras ad commeatum innumerabiles adsumsit, magnamque vim cibariorum ad omnes homines L. (nam frumentum quidem ex omni Syria in transitu cogere statuit,) G. item ingentem auri argentique vim ex fisco regis.
+   - Vulgate: Omnemque expeditionem suam fecit præire in multitudine innumerabilium camelorum, cum his quæ exercitibus sufficerent copiose, boum quoque armenta, gregesque ovium, quorum non erat numerus. Frumentum ex omni Syria in transitu suo parari constituit. Aurum vero et argentum de domo regis assumpsit multum nimis.
+   - LXX: Καὶ ἔλαβε καμήλους καὶ ὄνους καὶ ἡμιόνους εἰς τὴν ἀπαρτίαν αὐτῶν, πλῆθος πολὺ σφόδρα, καὶ πρόβατα καὶ βόας καὶ αἶγας εἰς τὴν παρασκευὴν αὐτῶν, ὧν οὐκ ἦν ἀριθμός, καὶ ἐπισιτισμὸν παντὶ ἀνδρὶ εἰς πλῆθος, καὶ χρυσίον καὶ ἀργύριον ἐξ οἴκου βασιλέως πολὺ σφόδρα.
+- **2:13** 1738: L.  Aiigem ,  G.  ad  finiltram  fuperio- / 13  ris  Ciiiciae  pofitum.    Inde  cum  fuis | 1738: vrbem  celeberrimam  euertit ,   G. / Pfaudios  et  Lydios  excidit ,  omnes- | 1750: L. Augem, G. ad finiftram fuperio- / ris Ciliciae pofitum. Inde cum fuis | 1750: vrbem celeberrimam euertit, G. / Phudios etLydios excidit, omnes-
+   - Latin: Inde cum suis omnibus copiis, peditatu, equitatu et quadrigis, montanos adortus eorum omnia castella pervasit, munita loca expugnavit, Melothum urbem celeberrimam evertit, Phudios et Lydios excidit, omnesque Rassenses et Ismaelitas contra deserta ad austrum regionis Chelleorum depopulatus est.
+   - 1738: Inde cum suis omnibus copiis, peditatu, equitatu et quadrigis, montanos adortus L. eorum omnia castella peruasit, munita loca expugnauit, Melothum vrbem celeberrimam euertit, G. Phudios et Lydios excidit, omnesque Rassenses et Ismaelitas contra deserta ad austrum regionis Chelleorum depopulatus est.
+   - Vulgate: Effregit autem civitatem opinatissimam Melothi, prædavitque omnes filios Tharsis et filios Ismaël qui erant contra faciem deserti, et ad austrum terræ Cellon.
+   - LXX: Καὶ ἔλαβε πᾶσαν τὴν δύναμιν αὐτοῦ, τοὺς πεζοὺς, καὶ τοὺς ἱππεῖς, καὶ τὰ ἅρματα αὐτοῦ, καὶ ἀπῆλθεν ἐκεῖθεν εἰς τὴν ὀρεινήν. Καὶ διέκοψε τὸ Φοὺδ καὶ Λοὺδ, καὶ ἐπρονόμευσαν πάντας υἱοὺς Ῥασσὶς, καὶ υἱοὺς Ἰσμαὴλ τοὺς κατὰ πρόσωπον τῆς ἐρήμου πρὸς Νότον τῆς Χελλαίων.
+- **2:16** 1738: dit ,  G.  ouilia  et  bouilia  ad  nihilum / redegit,  vrbes  diripuit,  campos  per-
+   - Latin: Tum in Damascenum campum degressus tempore messis triticeae, eorum omnes segetes incendit, arbores et vineas succidit, ovilia et bovilia ad nihilum redegit, urbes diripuit, campos pervastavit, et omnem sobolem ferro trucidavit.
+   - 1738: Tum in Damascenum campum degressus tempore messis triticeæ, eorum omnes segetes incendit, L. arbores et vineas succidit, G. ouilia et bouilia ad nihilum redegit, vrbes diripuit, campos peruastauit, et omnem sobolem ferro trucidauit.
+   - Vulgate: Et post hæc descendit in campos Damasci in diebus messis, et succendit omnia sata, omnesque arbores, et vineas fecit incidi:
+   - LXX: Καὶ κατέβη εἰς πεδίον Δαμασκοῦ ἐν ἡμέραις θερισμοῦ πυρῶν, καὶ ἐνέπρησε πάντας τοὺς ἀγροὺς αὐτῶν· καὶ τὰ ποίμνια καὶ τὰ βουκόλια ἔδωκεν εἰς ἀφανισμὸν, καὶ τὰς πόλεις αὐτῶν ἐσκύλευσε, καὶ τὰ πεδία αὐτῶν ἐξελίκμησε, καὶ ἐπάταξε πάντας τοὺς νεανίσκους αὐτῶν ἐν στόματι ῥομφαίας.
+- **3:2** 1738: fobalenfis,  Lyci.c,  atque  Ciiiciae,  G. / legatos  ad  eum  de  pace  miferunt, | 1750: fobalenfis,Lyciae,atque Ciliciae, G. / 
+   - Latin: eoque timore perculsi omnium reges et principes civitatum atque regionum Syriae, Mesopotamiae, Syriae sobalensis, Lyciae, atque Ciliciae, legatos ad eum de pace miserunt, cum mandatis hujusmodi:
+   - 1738: eoque timore perculsi L. omnium reges et principes ciuitatum atque regionum Syriæ, Mesopotamiæ, Syriæ sobalensis, Lyciæ, atque Ciliciæ, G. legatos ad eum de pace miserunt, cum mandatis huiusmodi:
+   - Vulgate: Tunc miserunt legatos suos universarum urbium ac provinciarum reges ac principes, Syriæ scilicet Mesopotamiæ, et Syriæ Sobal, et Libyæ, atque Ciliciæ: qui venientes ad Holofernem, dixerunt:
+   - LXX: Καὶ ἀπέστειλαν πρὸς αὐτὸν ἀγγέλους λόγοις εἰρηνικοῖς, λέγοντες,
+- **3:4** 1738: colles,  G.  agros  frumentarios ,  gre- / ges  L.  ouuun  et  caprarum  g.  ar* | 1738: lorum ,  G.  omnesque  tabernaculo- / rum  noftrorum  cafas  in  tuam  po- | 1750: colles, G. agros frumentarios, gre- / ges L. omniuni et caprarum G. ar- | 1750: ges L. omniuni et caprarum G. ar- / menta, L.boum, equorum et came- | 1750: lorum, G. omnesque tabernaculo. / rum noftrorum cafas in tuam po-
+   - Latin: Ecce omnia domicilia nostra, loca, montes, colles, agros frumentarios, greges ovium et caprarum armenta, boum, equorum et camelorum, omnesque tabernaculorum nostrorum casas in tuam potestatem et arbitrium permittimus, oppidaque nostra et oppidanos tuo subjicimus imperio.
+   - 1738: Ecce omnia domicilia nostra, loca, L. montes, colles, G. agros frumentarios, greges L. ouium et caprarum G. armenta, L. boum, equorum et camelorum, G. omnesque tabernaculorum nostrorum casas in tuam potestatem et arbitrium permittimus, oppidaque nostra et oppidanos tuo subiicimus imperio.
+   - Vulgate: Omnis civitas nostra, omnisque possessio, omnes montes, et colles, et campi, et armenta boum, gregesque ovium, et caprarum, equorumque et camelorum, et universæ facultates nostræ atque familiæ, in conspectu tuo sunt: sint omnia nostra sub lege tua. Nos, et filii nostri, servi tui sumus.
+   - LXX: Ἰδοὺ αἱ ἐπαύλεις ἡμῶν, καὶ πᾶν πεδίον πυρῶν, καὶ τὰ ποίμνια καὶ τὰ βουκόλια, καὶ πᾶσαι αἱ μάνδραι τῶν σκηνῶν ἡμῶν παράκεινται πρὸ προσώπου σου· χρῆσαι καθʼ ὃ ἂν ἀρέσκῃ σοι. Ἰδοὺ καὶ αἱ πόλεις ἡμῶν, καὶ οἱ κατοικοῦντες ἐν αὐταῖς δοῦλοί σου εἰσίν· ἐλθὼν ἀπάντησον αὐταῖς ὡς ἔστιν ἀγαθὸν ἐν ὀφθαλμοῖς σου.
+- **3:7** 1738: 7tein.  G.  Hjsc  mandara  poftquam / homines  Olofernem  adgrofi  retu-
+   - Latin: Haec mandata postquam homines Olofernem adgressi retulerunt: ille cum suis copiis descendit in oram maritimam, et urbes munitas praesidiis firmavit, atque ex eis lectissimos quosque homines in auxilium adscivit,
+   - 1738: Hæc mandata postquam homines Olofernem adgressi retulerunt: ille cum suis copiis descendit in oram maritimam, et vrbes munitas præsidiis firmauit, atque ex eis lectissimos quosque homines in auxilium adsciuit,
+   - Vulgate: Tunc descendit de montibus cum equitibus in virtute magna, et obtinuit omnem civitatem, et omnem inhabitantem terram. De universis autem urbibus assumpsit sibi auxiliarios viros fortes, et electos ad bellum.
+   - LXX: Καὶ παρεγένοντο οἱ ἄνδρες πρὸς Ὀλοφέρνην, καὶ ἀπήγγειλαν αὐτῷ κατὰ τὰ ῥήματα ταῦτα. Καὶ κατέβη ἐπὶ τὴν παραλίαν αὐτὸς καὶ ἡ δύναμις αὐτοῦ, καὶ ἐφρούρησε τὰς πόλεις τὰς ὑψηλάς· καὶ ἔλαβεν ἐξ αὐτῶν εἰς συμμαχίαν ἄνδρας ἐπιλέκτους.
+- **3:8** 1738: s,  G.  eorumque  rinitimi  omnes  L. / venienti  obuiam  progresfi ,  G.  emn | 1738: venienti  obuiam  progresfi ,  G.  emn / cum  coronis,  choreis  et  tympanis | 1750: lis, G. eorumque finitimi omnes L., /  | 1750: venienti obuiam progreffi, G. eum / 
+   - Latin: tantusque ejus terror nationes illas invasit, ut omnium urbium incolae, principes et magistratus cum populis, eorumque finitimi omnes venienti obviam progressi, eum cum coronis, choreis et tympanis exciperent.
+   - 1738: L. tantusque eius terror nationes illas inuasit, vt omnium vrbium incolæ, principes et magistratus cum populis, G. eorumque finitimi omnes L. venienti obuiam progressi, G. eum cum coronis, choreis et tympanis exciperent.
+   - Vulgate: Tantusque metus provinciis illis incubuit, ut universarum urbium habitatores principes et honorati simul cum populis exirent obviam venienti, excipientes eum cum coronis et lampadibus, ducentes choros in tympanis et tibiis.
+   - LXX: Καὶ ἐδέξαντο αὐτὸν αὐτοὶ, καὶ πᾶσα ἡ περίχωρος αὐτῶν μετὰ στεφάνων καὶ χορῶν καὶ τυμπάνων.
+- **3:9** 1738: runt,  G.  quin  eortim  fines  omnes / peruaftaret,  L.  vrbes  euerteret,  G. | 1738: peruaftaret,  L.  vrbes  euerteret,  G. /  | 1750: runt, G. quin corum fines omnes / peruaftaret, L. vrbes euerteret, G. | 1750: peruaftaret, L. vrbes euerteret, G. / lucosque fuccideret : | in animo
+   - Latin: Quae quamvis facerent: ejus tamen pectoris ferocitatem adeo mitigare non potuerunt, quin eorum fines omnes pervastaret, urbes everteret, lucosque succideret:
+   - 1738: L. Quæ quamuis facerent: eius tamen pectoris ferocitatem adeo mitigare non potuerunt, G. quin eorum fines omnes peruastaret, L. vrbes euerteret, G. lucosque succideret:
+   - Vulgate: Nec ista tamen facientes, ferocitatem ejus pectoris mitigare potuerunt: nam et civitates eorum destruxit, et lucos eorum excidit.
+   - LXX: Καὶ κατέσκαψε πάντα τὰ ὅρια αὐτῶν, καὶ τὰ ἄλση αὐτῶν ἐξέκοψε· καὶ ἦν δεδογμένον αὐτῷ ἐξολοθρεῦσαι πάντας τοὺς θεοὺς τῆς γῆς, ὅπως αὐτῷ μόνῳ τῷ Ναβουχοδονόσορ λατρεύσωσι πάντα τὰ ἔθνη, καὶ πᾶσαι αἱ γλῶσσαι καὶ πᾶσαι αἱ φυλαὶ αὐτῶν ἐπικαλέσωνται αὐτὸν εἰς θεόν.
+- **3:10** 1738: mandato  G.  omnes  orbis  terranim / deos  perdere :  vt  folum  Nabu- | 1750: mandato G. omnes orbis terrarum / deos perdere: vt folum Nabu-
+   - Latin: in animo habens ex Nabuchodonosoris mandato omnes orbis terrarum deos perdere:
+   - 1738: in animo habens L. ex Nabuchodonosoris mandato G. omnes orbis terrarum deos perdere:
+   - Vulgate: Præceperat enim illi Nabuchodonosor rex, ut omnes deos terræ exterminaret, videlicet ut ipse solus diceretur deus ab his nationibus quæ potuissent Holofernis potentia subjugari.
+- **3:11** 1738: ent  Olofertirpotentia  fubigi :  G. / eumque  nationes  h.e  deum  inuo- | 1750: fent Olofernis potentia fubigi: G. / eumque nationes hae Deum inuo-
+   - Latin: ut solum Nabuchodonosorem colerent omnes gentes atque linguae, quae potuissent Olofernis potentia subigi: eumque nationes hae deum invocarent.
+   - 1738: vt solum Nabuchodonosorem colerent omnes gentes atque linguæ, L. quæ potuissent Olofernis potentia subigi: G. eumque nationes hæ deum inuocarent.
+- **3:13** 1738: vrbibus :  G.  illic  vnius  menfis  fpa- / tiumfuit,  dum  omnem  copiarum | 1750: vrbibus: G. illic vnius menfis fpa. / tium fuit, dum omnem copiarum
+   - Latin: et positis inter Gaebam et Scythopolim castris, captis Idumaeorum urbibus: illic unius mensis spatium fuit, dum omnem copiarum suarum colligit adparatum.
+   - 1738: et positis inter Gæbam et Scythopolim castris, L. captis Idumæorum vrbibus: G. illic vnius mensis spatium fuit, dum omnem copiarum suarum colligit adparatum.
+   - Vulgate: accepitque civitates eorum, et sedit ibi per triginta dies, in quibus diebus adunari præcepit universum exercitum virtutis suæ.
+   - LXX: Καὶ κατεστρατοπέδευσεν ἀναμέσον Γαιβαὶ καὶ Σκυθῶν πόλεως, καὶ ἦν ἐκεῖ μῆνα ἡμερῶν εἰς τὸ συλλέξαι πᾶσαν τὴν ἀπαρτίαν τῆς δυνάμεως αὐτοῦ.
+- **4:2** 1738: rumque  templa  fecerat.    G.  Nam / eis  recenter  ex  captiuitate  reuoca- | 1750: rumque templa fecerat, G. Nam / cis.recenter ex captiuitate reuoca-
+   - Latin: magno timore perturbati sunt, ne idem in Hierosolymam et Domini Dei templum faceret, quod in ceteras urbes earumque templa fecerat. Nam eis recenter ex captivitate revocatis, populus nuper congregatus erat ex Judaea, et vasa atque ara et templum, quae fuerant polluta, erant lustrata.
+   - 1738: magno timore perturbati sunt, ne idem in Hierosolymam et Domini Dei templum faceret, L. quod in ceteras vrbes earumque templa fecerat. G. Nam eis recenter ex captiuitate reuocatis, populus nuper congregatus erat ex Iudæa, et vasa atque ara et templum, quæ fuerant polluta, erant lustrata.
+   - Vulgate: Tremor et horror invasit sensus eorum, ne hoc faceret Jerusalem et templo Domini, quod fecerat ceteris civitatibus et templis earum.
+   - LXX: καὶ ἐφοβήθησαν σφόδρα σφόδρα ἀπὸ προσώπου αὐτοῦ, καὶ περὶ Ἱερουσαλὴμ καὶ τοῦ ναοῦ Κυρίου Θεοῦ αὐτῶν ἐταράχθησαν· ὅτι προσφάτως ἦσαν ἀναβεβηκότες ἐκ τῆς αἰχμαλωσίας, καὶ νεωστὶ πᾶς ὁ λαὸς συνελέλεκτο τῆς Ἰουδαίας, καὶ τὰ σκεύη, καὶ τὸ θυσιαστήριον, καὶ ὁ οἶκος, ἐκ τῆς βεβηλώσεως ἡγιασμένα ἦν,
+- **5:3** 1738: tas  G.  vrbes  incolant:  quanta  fit / eorum  exercitus  multitudo :  qua | 1738: amice  excipere  G.  neglexerint. / Turn  Achior  omnium  Amroonita-4 | 1750: tas G. vibes incolant: quanta fit / corum exercitus multitudo: qua | 1750: amice excipere G. neglexerint. / Tum Achior omnium Ammonita-
+   - Latin: narrate mihi, vos Chananaei, de istius nationis hominibus, qui montana tenent, quas, quales et quantas urbes incolant: quanta sit eorum exercitus multitudo: qua in re positum sit eorum robur et potentia: et cur soli occidentalium mihi obviam venire, meque amice excipere neglexerint.
+   - 1738: narrate mihi, vos Chananæi, de istius nationis hominibus, qui montana tenent, quas, L. quales et quantas G. vrbes incolant: quanta sit eorum exercitus multitudo: qua in re positum sit eorum robur et potentia: et cur soli occidentalium mihi obuiam venire, L. meque amice excipere G. neglexerint.
+   - Vulgate: et dixit eis: Dicite mihi quis sit populus iste, qui montana obsidet: aut quæ, et quales, et quantæ sint civitates eorum: quæ etiam sit virtus eorum, aut quæ sit multitudo eorum, vel quis rex militiæ illorum: et quare præ omnibus qui habitant in oriente, isti contempserunt nos, et non exierunt obviam nobis ut susciperent nos cum pace?
+   - LXX: καὶ εἶπεν αὐτοῖς, ἀναγγείλατε δή μοι, υἱοὶ Χαναὰν, τίς ὁ λαὸς οὗτος ὁ καθήμενος ἐν τῇ ὀρεινῇ, καὶ τίνες ἃς κατοικοῦσι πόλεις; καὶ τὸ πλῆθος τῆς δυνάμεως αὐτῶν, καὶ ἐν τίνι τὸ κράτος αὐτῶν, καὶ ἡ ἰσχὺς αὐτῶν, καὶ τίς ἀνέστηκεν ἐπʼ αὐτῶν βασιλεὺς ἡγούμενος στρατηγίας αὐτῶν; Καὶ διὰ τί κατενωτίσαντο τοῦ μὴ ἐλθεῖν εἰς ἀπάντησίν μοι παρὰ πάντας τοὺς κατοικοῦντας ἐν δυσμαῖς;
+- **5:7** 1738: ftti  etant,  G.  vnum  fibi  cxleftem / Deum  ad  adorandnm  delegisfent: | 1750: fiti erant, G. vnum fibi caclcftem / Deum ad adorandum delegiflent:
+   - Latin: Quum enim deos patrios Chaldaeorum sequi recusarent, patriisque ritibus relictis, qui in deorum multitudine positi erant, unum sibi caelestem Deum ad adorandum delegissent: ejecti ex illorum deorum conspectu in Mesopotamiam profugerunt.
+   - 1738: Quum enim deos patrios Chaldæorum sequi recusarent, patriisque ritibus relictis, L. qui in deorum multitudine positi erant, G. vnum sibi cælestem Deum ad adorandum delegissent: eiecti ex illorum deorum conspectu in Mesopotamiam profugerunt.
+   - Vulgate: Hic primum in Mesopotamia habitavit, quoniam noluerunt sequi deos patrum suorum, qui erant in terra Chaldæorum. Deserentes itaque cæremonias patrum suorum, quæ in multitudine deorum erant,
+   - LXX: καὶ παρῴκησαν τὸ πρότερον ἐν τῇ Μεσοποταμίᾳ, ὅτι οὐκ ἐβουλήθησαν ἀκολουθῆσαι τοῖς θεοῖς τῶν πατέρων αὐτῶν, οἳ ἐγένοντο ἐν γῇ Χαλδαίων· καὶ ἐξέβησαν ἐξ ὁδοῦ τῶν γονέων αὐτῶν, καὶ προσεκύνησαν τῷ Θεῷ τοῦ οὐρανοῦ, Θεῷ ᾧ ἐπέγνωσαν· καὶ ἐξέβαλον αὐτοὺς ἀπὸ προσώπου τῶν θεῶν αὐτῶν, καὶ ἔφυγον εἰς Μεσοποταμίαν, καὶ παρῴκησαν ἐκεῖ ἡμέρας πολλάς.
+- **5:10** 1738: qnadringentos,  G.  in  tantamexcre- / uere  multitudincm ,  \t  corum  ge- | 1750: quadringentos, G. in tantam excre- / vere multitudinem, vt corum ge-
+   - Latin: ubi tamdiu commorati, quamdiu victus suppeditavit, videlicet annos quadringentos, in tantam excrevere multitudinem, ut eorum genus esset innumerabile.
+   - 1738: vbi tamdiu commorati, quamdiu victus suppeditauit, L. videlicet annos quadringentos, G. in tantam excreuere multitudinem, vt eorum genus esset innumerabile.
+- **5:11** 1738: conftniendarum  G.  opprimeret, / eisque  pro  feruis  vteretur :  Deurn | 1750: conftruendarum G. opprimeret, / eisque pro feruis vteretur: Deum
+   - Latin: Deinde quum exstitisset Aegypti rex, qui eos circumveniret, et labore faciendorum laterum, et urbium construendarum opprimeret, eisque pro servis uteretur: Deum suum imploravere, qui totam Aegyptum cladibus adfecit irremediabilibus. Itaque eos Aegyptii ab se ejecerunt.
+   - 1738: Deinde quum exstitisset Aegypti rex, qui eos circumueniret, et labore faciendorum laterum, L. et vrbium construendarum G. opprimeret, eisque pro seruis vteretur: Deum suum implorauere, qui totam Aegyptum cladibus adfecit irremediabilibus. Itaque eos Aegyptii ab se ejecerunt. L.
+   - Vulgate: Cumque gravaret eos rex Ægypti, atque in ædificationibus urbium suarum in luto et latere subjugasset eos, clamaverunt ad Dominum suum, et percussit totam terram Ægypti plagis variis.
+   - LXX: Καὶ ἐπανέστη αὐτοῖς ὁ βασιλεὺς Αἰγύπτου, καὶ κατεσοφίσαντο αὐτοὺς ἐν πόνῳ καὶ ἐν πλίνθῳ, καὶ ἐταπείνωσαν αὐτοὺς, καὶ ἔθεντο αὐτοὺς εἰς δούλους. Καὶ ἀνεβόησαν πρὸς τὸν Θεὸν αὐτῶν, καὶ ἐπάταξε πᾶσαν τὴν γῆν Αἰγύπτου πληγαῖς, ἐν αἷς οὐκ ἦν ἴασις· καὶ ἐξέβαλον αὐτοὺς οἱ Αἰγύπτιοι ἀπὸ προσώπου αὐτῶν.
+- **5:12** 1738: G.  Deus  illis  L.  ftigientibns  G.  mare / rubrum  ficcauit,  L.itavt  ab  vtio- | 1750: G. Deus illis L. fugientibus G. mare / rubrum ficcauit, L. ita vt ab vtro-
+   - Latin: Sed quum, remissa clade, eos retrahere, rursumque in servitutem redigere conarentur: Deus illis fugientibus mare rubrum siccavit, ita ut ab utroque latere aqua in muri firmitatem concreta staret, qua illi via in sicco, per medium maris solum, pertransiverunt.
+   - 1738: Sed quum, remissa clade, eos retrahere, rursumque in seruitutem redigere conarentur: G. Deus illis L. fugientibus G. mare rubrum siccauit, L. ita vt ab vtroque latere aqua in muri firmitatem concreta staret, qua illi via in sicco, per medium maris solum, pertransiuerunt.
+   - Vulgate: Cumque ejecissent eos Ægyptii a se, et cessasset plaga ab eis, et iterum eos vellent capere, et ad suum servitium revocare, fugientibus his, Deus cæli mare aperuit, ita ut hinc inde aquæ quasi murus solidarentur, et isti pede sicco fundum maris perambulando transirent.
+   - LXX: Καὶ κατεξήρανεν ὁ Θεὸς τὴν ἐρυθρὰν θάλασσαν ἔμπροσθεν αὐτῶν,
+- **5:14** 1738: ad  montem  Sinam ,  G.  ec  cadssbar- / nem  L.  peruenerunt.vbi  morratiutn | 1750: ad montem Sinam, G. et Cadesbar- / nem L, peruenerunt,vbi mortalium
+   - Latin: Trajecti mare rubrum, ad montem Sinam, et Cadesbarnem pervenerunt, ubi mortalium nemo consistere umquam aut habitare potuerat.
+   - 1738: Traiecti mare rubrum, ad montem Sinam, G. et Cadesbarnem L. peruenerunt, vbi mortalium nemo consistere vmquam aut habitare potuerat.
+   - Vulgate: Egressi vero mare Rubrum, deserta Sina montis occupaverunt, in quibus numquam homo habitare potuit, vel filius hominis requievit.
+   - LXX: καὶ ἤγαγεν αὐτοὺς εἰς ὁδὸν τοῦ Σινὰ, καὶ Κάδης Βαρνὴ, καὶ ἐξέβαλον πάντας τοὺς κατοικοῦντας ἐν τῇ ἐρήμῳ.
+- **5:15** 1750: quadraginta acceperunt: G. eicctif- / que aDco omnibus folitudinis in-
+   - Latin: Ibi dulces ex amaris fontes ad bibendum habuerunt, et victum de caelo per annos quadraginta acceperunt; ejectisque a Deo omnibus solitudinis incolis, Amorraeorum fines occuparunt, et omnes Hesebonios virtute sua perdiderunt, et, trajecto Jordane, omnia montana occuparunt,
+   - 1738: Ibi dulces ex amaris fontes ad bibendum habuerunt, et victum de cælo per annos quadraginta acceperunt; G. eiectisque a Deo omnibus solitudinis incolis, Amorræorum fines occuparunt, et omnes Hesebonios virtute sua perdiderunt, et, traiecto Iordane, omnia montana occuparunt,
+   - Vulgate: Illic fontes amari obdulcati sunt eis ad bibendum, et per annos quadraginta annonam de cælo consecuti sunt.
+   - LXX: Καὶ ᾤκησαν ἐν γῇ Ἀμοῤῥαίων, καὶ πάντας τοὺς Εσεβωνίτας ἐξωλόθρευσαν ἐν τῇ ἰσχύϊ αὐτῶν· καὶ διαβάντες τὸν Ἰορδάνην ἐκληρονόμησαν πᾶσαν τὴν ὀρεινήν.
+- **5:21** 1738: audi  funt  in  captiuiratem ,  G.  eo- / rumque  Dei  fanum  folo  aequatum, | 1750: ducli funt in captiuitatem, G. ¢o- / rumque Dei fanum folo acquatum,
+   - Latin: Jam superioribus annis, quum de ea vivendi via, quam Deus eis praescripserat, deflexissent: diversis diversarum nationum bellis diu profligati, frequentes in extraneas regiones abducti sunt in captivitatem, eorumque Dei fanum solo aequatum, et urbes ab adversariis expugnatae sunt.
+   - 1738: Iam superioribus annis, quum de ea viuendi via, quam Deus eis præscripserat, deflexissent: diuersis diuersarum nationum bellis diu profligati, frequentes in extraneas regiones abducti sunt in captiuitatem, G. eorumque Dei fanum solo æquatum, et vrbes ab aduersariis expugnatæ sunt.
+   - Vulgate: Nam et ante hos annos cum recessissent a via quam dederat illis Deus ut ambularent in ea, exterminati sunt præliis a multis nationibus, et plurimi eorum captivi abducti sunt in terram non suam.
+   - LXX: Ὅτε δὲ ἀπέστησαν ἀπὸ τῆς ὁδοῦ ἧς διέθετο αὐτοῖς, ἐξωλοθρεύθησαν ἐν πολλοῖς πολέμοις ἐπὶ πολὺ σφόδρα, καὶ ᾐχμαλωτεύθησαν εἰς γῆν οὐκ ἰδίαν, καὶ ὁ ναὸς τοῦ Θεοῦ αὐτῶν ἐγενήθη εἰς ἔδαφος, καὶ αἱ πόλεις αὐτῶν ἐκρατήθησαν ὑπὸ τῶν ὑπεναντίων.
+- **5:24** 1738: am  poteltatem  fubiunget.  G.      Sin  *4 / nihil  ab  eis  L.  contra  ipforum  De- | 1738: um G.  commtsfum  eft :  bello  fibi, / domine,    fuperfedendum  cenfeo, | 1750: am poteftatem fubiunget. G.  Sin24 / nihil ab eis L. contra ipforum De- | 1750: um G. commiflum eft : bello tibi, / doinine , füuperfedendum cenfto,
+   - Latin: Sin nihil ab eis contra ipsorum Deum commissum est: bello tibi, domine, supersedendum censeo, ne, eorum Domino et Deo pro ipsis propugnante, totius orbis probra subeamus.
+   - 1738: Sin nihil ab eis L. contra ipsorum Deum G. commissum est: bello tibi, domine, supersedendum censeo, ne, eorum Domino et Deo pro ipsis propugnante, totius orbis probra subeamus.
+   - Vulgate: Si vero non est offensio populi hujus coram Deo suo, non poterimus resistere illis, quoniam Deus eorum defendet illos: et erimus in opprobrium universæ terræ.
+   - LXX: Εἰ δὲ οὐκ ἔστιν ἀνομία ἐν τῷ ἔθνει αὐτῶν, παρελθέτω δὴ ὁ κύριός μου, μήποτε ὑπερασπίσῃ ὁ Κύριος αὐτῶν καὶ ὁ Θεὸς αὐτῶν ὑπὲρ αὐτῶν, καὶ ἐσόμεθα εἰς ὀνειδισμὸν ἐναντίον πάσης τῆς γῆς.
+- **6:3** 1750: montanós, G. qui ab vniuerfo €x- / ercitu tuo, domine Olofernes,
+   - Latin: Ut ergo sciat Achior, se nobis falsa dicere: adoriamur montanos, qui ab universo exercitu tuo, domine Olofernes, conficiantur, ut captis illorum principibus, ferro cum eis trucidetur Achior:
+   - 1738: Vt ergo sciat Achior, se nobis falsa dicere: adoriamur montanos, G, qui ab vniuerso exercitu tuo, domine Olofernes, conficiantur, L. vt captis illorum principibus, ferro cum eis trucidetur Achior:
+   - Vulgate: Ut ergo agnoscat Achior quoniam fallit nos, ascendamus in montana: et cum capti fuerint potentes eorum, tunc cum eisdem gladio transverberabitur:
+   - LXX: Διὸ δὴ ἀναβησόμεθα, καὶ ἔσονται εἰς κατάβρωμα πάσης τῆς στρατιᾶς σου, δέσποτα Ὀλοφέρνη.
+- **6:4** 1750: ter eum G. — Sedato tumultu ho- / minuni confeffium circumftantitm,
+   - Latin: ut sciant omnes gentes, Nabuchodonosorem deum esse terrarum, nec ullum esse praeter eum,
+   - 1738: vt sciant omnes gentes, Nabuchodonosorem deum esse terrarum, nec vllum esse præter eum, G.
+   - Vulgate: ut sciat omnis gens quoniam Nabuchodonosor deus terræ est, et præter ipsum alius non est.
+- **6:12** 1738: verum  esfe  putas :  G.  ne  efto  vultu / adeo  confternato,  L.  et  pallorem | 1750: verum effe putas: G. me efto vultu / adeo confternato, L. et pallorem
+   - Latin: Quod si animo speras, illos non esse superandos, si oraculum tuum verum esse putas: ne esto vultu adeo consternato, et pallorem istum, qui faciem tuam occupat, excute, si quidem, haec mea dicta praestari posse, non arbitraris.
+   - 1738: Quod si animo speras, illos non esse superandos, L. si oraculum tuum verum esse putas: G. ne esto vultu adeo consternato, L. et pallorem istum, qui faciem tuam occupat, excute, si quidem, hæc mea dicta præstari posse, non arbitraris.
+   - Vulgate: Porro autem si prophetiam tuam veram existimas, non concidat vultus tuus: et pallor qui faciem tuam obtinet abscedat a te, si verba mea hæc putas impleri non posse.
+   - LXX: Καὶ εἴπερ ἐλπίζεις τῇ καρδίᾳ σον ὅτι οὐ λημφθήσονται, μὴ συμπεσέτω σου τὸ πρόσωπον· ἐλάλησα, καὶ οὐδὲν διαπεσεῖται τῶν ῥημάτων μου.
+- **6:13** 1738: dignas  gladio  meo  des  poenas.  G. / 
+   - Latin: Atque ut intelligas, te cum illis haec experturum esse: scito, te jam nunc cum illa gente esse conjungendum, ut una cum illis adfectus supplicio, dignas gladio meo des poenas.
+   - 1738: Atque vt intelligas, te cum illis hæc experturum esse: scito, te iam nunc cum illa gente esse coniungendum, vt vna cum illis adfectus supplicio, dignas gladio meo des pœnas. G.
+   - Vulgate: Ut autem noveris quia simul cum illis hæc experieris, ecce ex hac hora illorum populo sociaberis, ut, dum dignas mei gladii pœnas exceperint, ipse simul ultioni subjaceas.
+- **6:16** 1738: nibus  pedibusque  arbori  G.  adliga- / tum,  ad  radicem  montis  proieetum | 1750: nibus pedibusque arbori G. adliga- / tum, ad radicem montis proiectum
+   - Latin: At illi ad montem subeunt, et Achiorem manibus pedibusque arbori adligatum, ad radicem montis projectum relinquunt, seque ad dominum suum recipiunt.
+   - 1738: At illi ad montem subeunt, et Achiorem L. manibus pedibusque arbori G. adligatum, ad radicem montis proiectum relinquunt, seque ad dominum suum recipiunt.
+   - Vulgate: Illi autem divertentes a latere montis, ligaverunt Achior ad arborem manibus et pedibus, et sic vinctum restibus dimiserunt eum, et reversi sunt ad dominum suum.
+   - LXX: Καὶ ὑποδύσαντες ὑποκάτω τοῦ ὄρους, ἔδησαν τὸν Ἀχιὼρ, καὶ ἀφῆκαν ἐῤῥιμμένον ὑπὸ τὴν ῥίζαν τοῦ ὄρους, καὶ ἀπῴχοντο πρὸς τὸν κύριον αὐτῶν.
+- **6:20** 1738: defenforem.       G.  Turn  homines* / vulgo  procidere,  et  Dominum  ado- | 1738: lare,    G.  atque  inuocare  in  hunc / modum :      Domine  Deus  cadeftb,  % | 1750: 2odefenforem, G. Tum homines / vulgo procidere, et Dominum ado- | 1750: lare; G. atque inuocare in hunc / 
+   - Latin: Tum homines vulgo procidere, et Dominum adorare, eumque cum lamentis et fletu uno animo precibus interpellare, atque invocare in hunc modum:
+   - 1738: Tum homines vulgo procidere, et Dominum adorare, L. eumque cum lamentis et fletu vno animo precibus interpellare, G. atque inuocare in hunc modum:
+   - Vulgate: Cumque Achior universa hæc exposuisset, omnis populus cecidit in faciem, adorantes Dominum, et communi lamentatione et fletu unanimes preces suas Domino effuderunt,
+   - LXX: Καὶ πεσόντες ὁ λαὸς προσεκύνησαν τῷ Θεῷ, καὶ ἐβόησαν λέγοντες,
+- **6:22** 1738: die  fupplicationibus ,  G.  Achiorem / multum  laudantes ,  confolabantur, | 1750: die fupplicationibus , G. Achiorem / multum laudantes, confolabantur, | 1750: cundo Deo apud nos degas. G. / Bitur Ozias eum ex concione do-
+   - Latin: Finito fletu, et continuatis toto die supplicationibus, Achiorem multum laudantes, consolabantur, in hunc modum: majorum nostrorum Deus, cujus tu virtutem praedicasti, hanc tibi gratiam referet, ut illorum tu potius interitum videas: utque, quum Dominus Deus noster hanc suis libertatem dederit, tu cum tuis omnibus secundo Deo apud nos degas.
+   - 1738: Finito fletu, et continuatis toto die supplicationibus, G. Achiorem multum laudantes, consolabantur, L. in hunc modum: maiorum nostrorum Deus, cuius tu virtutem prædicasti, hanc tibi gratiam referet, vt illorum tu potius interitum videas: vtque, quum Dominus Deus noster hanc suis libertatem dederit, tu cum tuis omnibus secundo Deo apud nos degas. G.
+   - Vulgate: Finito itaque fletu, et per totam diem oratione populorum completa, consolati sunt Achior, dicentes: Deus patrum nostrorum, cujus tu virtutem prædicasti, ipse tibi hanc dabit vicissitudinem, ut eorum magis tu interitum videas. Cum vero Dominus Deus noster dederit hanc libertatem servis suis, sit et tecum Deus in medio nostri: ut sicut placuerit tibi, ita cum tuis omnibus converseris nobiscum.
+   - LXX: Καὶ παρεκάλεσαν τὸν Ἀχιὼρ, καὶ ἐπῄνεσαν αὐτὸν σφόδρα.
+- **6:23** 1738: 13  cundo  Deo  apud  nos  degas.  G. / Igitur  Ozias  eum  ex  concione  do- | 1738: nam  L.  ei  G.  pnc buit :  et  vocatis / fenatoribus  omnibus,  perado  ie- | 1750: nam L. ei G. praebuit: et vocatis / fenatoribus omnibus, peracto ie-
+   - Latin: Igitur Ozias eum ex concione domum suam abduxit lautamque coenam ei praebuit: et vocatis senatoribus omnibus, peracto jejunio, corpora curarunt.
+   - 1738: Igitur Ozias eum ex concione domum suam abduxit lautamque cœnam L. ei G. præbuit: et vocatis senatoribus omnibus, peracto ieiunio, corpora curarunt.
+   - Vulgate: Tunc Ozias, finito consilio, suscepit eum in domum suam, et fecit ei cœnam magnam. Et vocatis omnibus presbyteris, simul expleto jejunio refecerunt.
+   - LXX: Καὶ παρέλαβεν αὐτὸν Ὀζίας ἐκ τῆς ἐκκλησίας εἰς οἶκον αὐτοῦ, καὶ ἐποίησε πότον τοῖς πρεσβυτέροις· καὶ ἐπεκαλέσαντο τὸν Θεὸν Ἰσραὴλ εἰς βοήθειαν ὅλην τὴν νύκτα ἐκείνην.
+- **7:3** 1738: pra  Dothaim  euaferunt,  G.  et  in / valle  prope  Betuliam  ad  fontem  ca- | 1750: pra Dothaim cuaferunt, G. ct in / valle prope Betuliam ad fontem ca-
+   - Latin: Igitur omnes ad pugnam contra Israelitas parati per crepidinem montis ad apicem usque supra Dothaim evaserunt, et in valle prope Betuliam ad fontem castra fecerunt, patentes in latitudinem a Dothai ad Belbaim, in longitudinem autem a Betulia ad Cyamonem, e regione Esdraelonis positum.
+   - 1738: Igitur omnes ad pugnam contra Israelitas parati per crepidinem montis ad apicem vsque supra Dothaim euaserunt, G. et in valle prope Betuliam ad fontem castra fecerunt, patentes in latitudinem a Dothai ad Belbaim, in longitudinem autem a Betulia ad Cyamonem, e regione Esdraelonis positum.
+   - Vulgate: Omnes paraverunt se pariter ad pugnam contra filios Israël, et venerunt per crepidinem montis usque ad apicem, qui respicit super Dothain, a loco qui dicitur Belma usque ad Chelmon, qui est contra Esdrelon.
+   - LXX: Καὶ παρενέβαλον ἐν τῷ αὐλῶνι πλησίον Βετυλούα ἐπὶ τῆς πηγῆς, καὶ παρέτειναν εἰς εὖρος ἐπὶ Δωθαῒμ καὶ ἕως Βελθὲμ, καὶ εἰς μῆκος ἀπὸ Βετυλούα ἕως Κυαμῶνος, ἥ ἐστιν ἀπέναντι Ἐσδρηλώμ.
+- **7:4** 1738: fuos  dementia,  G.  atque  interim / fie  inter  fefe  diditare :        hi  qui-  5 | 1750: fuos clementia, G. atque interim / fic inter fefe dictitare : hi qui-
+   - Latin: Horum animadversa multitudine non mediocriter perturbati Israelitae, sese ad terram abjicere, et capitibus pulvere conspersis, Israelitarum Deum uno animo orare, ut sua uteretur in suos clementia, atque interim sic inter sese dictitare:
+   - 1738: Horum animaduersa multitudine non mediocriter perturbati Israelitæ, L. sese ad terram abiicere, et capitibus puluere conspersis, Israelitarum Deum vno animo orare, vt sua vteretur in suos clementia, G. atque interim sic inter sese dictitare:
+   - Vulgate: Filii autem Israël, ut viderunt multitudinem illorum, prostraverunt se super terram, mittentes cinerem super capita sua, unanimes orantes ut Deus Israël misericordiam suam ostenderet super populum suum.
+   - LXX: Οἱ δὲ υἱοὶ Ἰσραὴλ, ὡς εἶδον αὐτῶν τὸ πλῆθος, ἐταράχθησαν σφόδρα· καὶ εἶπεν ἕκαστος πρὸς τὸν πλησίον αὐτοῦ, νῦν ἐκλείξουσιν οὗτοι τὸ πρόσωπον τῆς γῆς πάσης, καὶ οὔτε τὰ ὄρη τὰ ὑψηλὰ, οὔτε αἱ φάραγγες, οὔτε οἱ βουνοὶ ὑποστήσονται τὸ βάρος αὐτῶν.
+- **7:6** 1738: centes  infederunt,  G.  et,  accenfis / ignibus,  excubantes,  tota  ilia  node | 1750: centes infederunt, G. et accénfis / ignibusexcubantes, totailla nocte
+   - Latin: Itaque sumtis armis angustos aditus montibus interjacentes insederunt, et, accensis ignibus, excubantes, tota illa nocte sese turribus continuerunt.
+   - 1738: Itaque sumtis armis L. angustos aditus montibus interiacentes insederunt, G. et, accensis ignibus, excubantes, tota illa nocte sese turribus continuerunt.
+   - Vulgate: Et assumentes arma sua bellica, sederunt per loca quæ ad angusti itineris tramitem dirigunt inter montosa, et erant custodientes ea tota die et nocte.
+   - LXX: Καὶ ἀναλαβόντες ἕκαστος τὰ σκεύη τὰ πολεμικὰ αὐτῶν, καὶ ἀνακαύσαντες πυρὰς ἐπὶ τοὺς πύργους αὐτῶν, ἔμενον φυλάσσοντες ὅλην τὴν νύκτα ἐκείνην.
+- **7:7** 1738: L.  circuit ,  G.  tubos  repent  extra / vrbem  patentes,  per  quos  fons  in | 1750: L. circuit, G. tubos reperit extra / vrbem patentes, per quos fons in
+   - Latin: Altero die Olofernes omnem equitatum suum in conspectum Israelitarum, qui erant Betuliae, eduxit; et tum aditus oppidi contemplans circuit, tubos reperit extra urbem patentes, per quos fons in oppidum a meridie influebat.
+   - 1738: Altero die Olofernes omnem equitatum suum in conspectum Israelitarum, qui erant Betuliæ, eduxit; et tum aditus oppidi contemplans L. circuit, G. tubos reperit extra vrbem patentes, per quos fons in oppidum a meridie influebat.
+   - Vulgate: Porro Holofernes, dum circuit per gyrum, reperit quod fons qui influebat, aquæductum illorum a parte australi extra civitatem dirigeret: et incidi præcepit aquæductum illorum.
+   - LXX: Τῇ δὲ ἡμέρᾳ τῇ δευτέρᾳ ἐξήγαγεν Ὀλοφέρνης πᾶσαν τὴν ἵππον αὐτοῦ κατὰ πρόσωπον τῶν υἱῶν Ἰσραὴλ οἳ ἦσαν ἐν Βετυλούᾳ, καὶ ἐπεσκέψατο τὰς ἀναβάσεις τῆς πόλεως αὐτῶν, καὶ τὰς πηγὰς τῶν ὑδάτων αὐτῶν ἐφώδευσε, καὶ προκατελάβετο αὐτὰς, καὶ ἐπέστησεν αὐταῖς παρεμβολὰς ἀνδρῶν πολεμιστῶν, καὶ αὐτὸς ἀνέζευξεν εἰς τὸν λαὸν αὐτοῦ.
+- **7:10** 1738: tur  oppidani.       G.  Turn  omnes  (9 / Efainorum  principes,   omnesque | 1750: retur oppidani; G. Tùni omnes / Efainorum principes, omnesque
+   - Latin: Tum omnes Esainorum principes, omnesque Moabitarum praefecti, et maritimi tractus duces Olofernem adeunt, et eum adloquuntur in hanc sententiam: audi, domine, orationem nostram, ne quid tuae copiae detrimenti capiant.
+   - 1738: Tum omnes Esainorum principes, omnesque Moabitarum præfecti, et maritimi tractus duces Olofernem adeunt, et eum adloquuntur in hanc sententiam: audi, domine, orationem nostram, ne quid tuæ copiæ detrimenti capiant.
+   - Vulgate: Sed filii Ammon et Moab accesserunt ad Holofernem, dicentes: Filii Israël non in lancea nec in sagitta confidunt, sed montes defendunt illos, et muniunt illos colles in præcipitio constituti.
+   - LXX: Καὶ προσελθόντες αὐτῷ πάντες οἱ ἄρχοντες τῶν υἱῶν Ἡσαῦ, καὶ πάντες οἱ ἡγούμενοι τοῦ λαοῦ Μωὰβ, καὶ οἱ στρατηγοὶ τῆς παραλίας, εἶπαν, ἀκουσάτω δὴ λόγον ὁ δεσπότης ἡμῶν, ἵνα μὴ γένηται θραῦσμα ἐν τῇ δυνάμει σου.
+- **7:13** 1738: non  putant.G.  Nos  vero  cum  no- / Kk  5  ftrif | 1750: non putant G. Nos vero cum ño- / ftris in propinqua montium fafligia
+   - Latin: Ita fiet, ut siti confecti dedant oppidum, quod in monte positum expugnari posse non putant. Nos vero cum nostris in propinqua montium fastigia subibimus et ibi castris munitis, prohibebimus, ne quis prorsus exeat ex oppido.
+   - 1738: Ita fiet, vt siti confecti dedant oppidum, L. quod in monte positum expugnari posse non putant. G. Nos vero cum nostris in propinqua montium fastigia subibimus et ibi castris munitis, prohibebimus, ne quis prorsus exeat ex oppido.
+   - LXX: διότι ἐκεῖθεν ὑδρεύονται πάντες οἱ κατοικοῦντες Βετυλούα, καὶ ἀνελεῖ αὐτοὺς ἡ δίψα, καὶ ἐκδώσουσι τὴν πόλιν ἑαυτῶν· καὶ ἡμεῖς καὶ ὁ λαὸς ἡμῶν ἀναβησόμεθα ἐπὶ τὰς πλησίον κορυφὰς τῶν ὀρέων, καὶ παρεμβαλοῦμεν ἐπʼ αὐταῖς εἰς προφυλακὴν, τοῦ μὴ ἐξελθεῖν ἐκ τῆς πόλεως ἄνδρα ἕνα.
+- **7:24** 1738: ro  ftatim  trtiadari ,  G.  quam  fiti / perire,  et  L   omnium  ruortalium | 1750: ro ftatim trucidari, G. quam fiti / perire, et L. omnium mortalium | 1750: probris expofitos, G. videre ob / oculos noftros paruulorum noftro-
+   - Latin: Quamobrem vocate illos et oppidum totum olofernianis omnibus militibus diripiendum dedite. Praestat enim nos eis esse praedae, et Dominum in captivitate viventes concelebrare, aut etiam ferro statim trucidari, quam siti perire, et omnium mortalium probris expositos, videre ob oculos nostros parvulorum nostrorum interitum, uxoresque et liberos nostros exanimari.
+   - 1738: Quamobrem vocate illos et oppidum totum olofernianis omnibus militibus diripiendum dedite. Præstat enim nos eis esse prædæ, L. et Dominum in captiuitate viuentes concelebrare, aut etiam ferro statim trucidari, G. quam siti perire, et L. omnium mortalium probris expositos, G. videre ob oculos nostros paruulorum nostrorum interitum, vxoresque et liberos nostros exanimari.
+   - Vulgate: Et nunc congregate universos qui in civitate sunt, ut sponte tradamus nos omnes populo Holofernis. Melius est enim ut captivi benedicamus Dominum viventes, quam moriamur, et simus opprobrium omni carni, cum viderimus uxores nostras et infantes nostros mori ante oculos nostros.
+   - LXX: Καὶ νῦν ἐπικαλέσασθε αὐτοὺς, καὶ ἔκδοσθε τὴν πόλιν πᾶσαν εἰς προνομὴν τῷ λαῷ Ὀλοφέρνου, καὶ πάσῃ τῇ δυνάμει αὐτοῦ. Κρεῖσσον γὰρ ἡμῖν γενηθῆναι αὐτοῖς εἰς διαρπαγήν· ἐσόμεθα γὰρ εἰς δούλους, καὶ ζήσεται ἡ ψυχὴ ἡμῶν, καὶ οὐκ ὀψόμεθα τὸν θάνατον τῶν νηπίων ἡμῶν ἐν ὀφθαλμοῖς ἡμῶν, καὶ τὰς γυναῖκας καὶ τὰ τέκνα ἡμῶν ἐκλειπούσας τὰς ψυχὰς αὐτῶν.
+- **7:26** 1738: verbis  per  muitas  horas  G.  implo- / rantibus :      L.  peccauimus  et  nos  a? | 1750: verbis per multas horas G. implo- / 
+   - Latin: Tum ingens est in medio coetu exortus ploratus, omnibus uno animo magna voce Dominum Deum hujusmodi verbis per multas horas implorantibus:
+   - 1738: Tum ingens est in medio cœtu exortus ploratus, omnibus vno animo magna voce Dominum Deum L. huiusmodi verbis per multas horas G. implorantibus:
+   - Vulgate: Et cum hæc dixissent, factus est fletus et ululatus magnus in ecclesia ab omnibus, et per multas horas una voce clamaverunt ad Deum, dicentes:
+   - LXX: καὶ ἐγένετο κλαυθμὸς μέγας ἐν μέσῳ τῆς ἐκκλησίας πάντων ὁμοθυμαδὸν, καὶ ἐβόησαν πρὸς Κύριον τὸν Θεὸν φωνῇ μεγάλῃ.
+- **7:28** 1738: perfufus  lacrimis ,  ct ,  G.  bono  efte / animo  fratres,  inquit,  et  diesad- | 1750: peifufus lacrimis, et, G. bono efte / animo fratres, inquit, et dies ad-
+   - Latin: His querimoniis et fletibus defessi, postquam siluerunt: surrexit Ozias perfusus lacrimis, et, bono este animo fratres, inquit, et dies adhuc quinque duremus, quibus Dominus Deus noster suam in nos misericordiam convertat,
+   - 1738: His querimoniis et fletibus defessi, postquam siluerunt: surrexit Ozias perfusus lacrimis, et, G. bono este animo fratres, inquit, et dies adhuc quinque duremus, quibus Dominus Deus noster suam in nos misericordiam conuertat,
+   - Vulgate: Et cum fatigati ex his clamoribus et his fletibus lassati siluissent, exsurgens Ozias infusus lacrimis, dixit: Æquo animo estote, fratres, et hos quinque dies expectemus a Domino misericordiam.
+   - LXX: Καὶ εἶπε πρὸς αὐτοὺς Ὀζίας, θαρσεῖτε ἀδελφοὶ, διακαρτερήσωμεν ἔτι πέντε ἡμέρας, ἐν αἷς ἐπιστρέψει Κύριος ὁ Θεὸς ἡμῶν τὸ ἔλεος αὐτοῦ ἐφʼ ἡμᾶς· οὐ γὰρ ἐγκαταλείψει ἡμᾶς εἰς τέλος.
+- **7:29** 1738: bebit.  G.  Non  enim  nos  deferet / in  perpetuuin.  Quod  ft  praeteri- | 1750: bebit. G. Non enim nos deferet / in perpetuum. Quod fi praeteri-
+   - Latin: Forsitan enim iram suam sedabit, et gloriae sui nominis rationem habebit. Non enim nos deseret in perpetuum. Quod si praeteritis quinque diebus, auxilium non venerit: faciam, quod postulatis.
+   - 1738: L. Forsitan enim iram suam sedabit, et gloriæ sui nominis rationem habebit. G. Non enim nos deseret in perpetuum. Quod si præteritis quinque diebus, auxilium non venerit: faciam, quod postulatis.
+   - Vulgate: Forsitan enim indignationem suam abscindet, et dabit gloriam nomini suo. Si autem transactis quinque diebus non venerit adjutorium, faciemus hæc verba quæ locuti estis.
+   - LXX: Ἐὰν δὲ διέλθωσιν αὗται, καὶ μὴ ἔλθῃ ἐφʼ ἡμᾶς βοήθεια, ποιήσω κατὰ τὰ ῥήματα ὑμῶν.
+- **8:5** 1738: pueliis  manebat ,  G.  latera  centone / fuccinc~ra  habens  et  viduitatis  ve-
+   - Latin: in quo cum suis clausa puellis manebat, latera centone succincta habens et viduitatis vestita indumentis:
+   - 1738: L. in quo cum suis clausa puellis manebat, G. latera centone succincta habens et viduitatis vestita indumentis:
+   - Vulgate: et habens super lumbos suos cilicium, jejunabat omnibus diebus vitæ suæ, præter sabbata et neomenias et festa domus Israël.
+- **8:13** 1738: ftituetis  \  G.  lam  vero  oranipoten- / tem  Dominum  examinantes  fcilicet | 1750: ftituetis? G. Iam vero omnipoten- / tem Dominum examinantes fcilicet
+   - Latin: Vos scilicet et Domino tempus miserationis praescribetis, et diem arbitrio vestro constituetis? Jam vero omnipotentem Dominum examinantes scilicet umquam cognoscetis?
+   - 1738: Vos scilicet et Domino tempus miserationis præscribetis, et diem arbitrio vestro constituetis? G. Iam vero omnipotentem Dominum examinantes scilicet vmquam cognoscetis?
+   - Vulgate: Posuistis vos tempus miserationis Domini, et in arbitrium vestrum, diem constituistis ei.
+   - LXX: Καὶ νῦν Κύριον παντοκράτορα ἐξετάζετε, καὶ οὐθὲν ἐπιγνώσεσθε ἕως τοῦ αἰῶνος·
+- **8:17** 1750: ftragloriemur niodeftia: G. et ex- / audiet vocem noftram , fi ei vifum
+   - Latin: Quamobrem salutem ab eo exspectantes, imploremus ejus auxilium, et nos ei submittentes, eumque modestis animis colentes, oremus cum fletu, ut pro suo erga nos studio nobis misericordiam quamprimum tribuat, ut, sicut illorum superbia sumus animis consternati, sic rursum de nostra gloriemur modestia: et exaudiet vocem nostram, si ei visum fuerit.
+   - 1738: Quamobrem salutem ab eo exspectantes, imploremus eius auxilium, L. et nos ei submittentes, eumque modestis animis colentes, oremus cum fletu, vt pro suo erga nos studio nobis misericordiam quamprimum tribuat, vt, sicut illorum superbia sumus animis consternati, sic rursum de nostra gloriemur modestia: G. et exaudiet vocem nostram, si ei visum fuerit.
+   - Vulgate: Et ideo humiliemus illi animas nostras, et in spiritu constituti humiliato, servientes illi dicamus flentes Domino, ut secundum voluntatem suam sic faciat nobiscum misericordiam suam: ut sicut conturbatum est cor nostrum in superbia eorum, ita etiam de nostra humilitate gloriemur:
+   - LXX: Διόπερ ἀναμένοντες τὴν παρʼ αὐτοῦ σωτηρίαν, ἐπικαλεσώμεθα αὐτὸν εἰς βοήθειαν ἡμῶν, καὶ εἰσακούσεται τῆς φωνῆς ἡμῶν, ἐὰν ᾖ αὐτῷ ἀρεστόν.
+- **8:19** 1750: noftris L. turpiter G. adfecti, peri- / At nos alium Deum non
+   - Latin: At nos alium Deum non novimus: unde sperandum nobis est, fore, ut ille nos nostrumque genus non despiciat.
+   - 1738: At nos alium Deum non nouimus: vnde sperandum nobis est, fore, vt ille nos nostrumque genus non despiciat.
+   - LXX: Ἡμεῖς δὲ ἕτερον θεὸν οὐκ ἐπέγνωμεν πλὴν αὐτοῦ· ὅθεν ἐλπίζομεν ὅτι οὐχ ὑπερόψεται ἡμᾶς, οὐδʼ ἀπὸ τοῦ γένους ἡμῶν.
+- **8:23** 1738: Deum  colerent.      G.  Recordami-z^ / ni,  quo  pado  cum  Abranamo  L. | 1750: li fenatoreseftis, G. a quibus alio- / rum animi pendent, quibus" facra- | 1750: oratione veftra, G. et oflendite, L. / curandum effe G. vt in primis Do- | 1750: curandum effe G. vt in primis Do- / mino Deo noftro gratias agamus,
+   - Latin: Quamobrem fratres, qui divini populi senatores estis, a quibus aliorum animi pendent, quibus sacrarium, quibus fanum, quibus ara nititur, erigite eorum animos oratione vestra, et ostendite, curandum esse, ut in primis Domino Deo nostro gratias agamus, qui nos tentat, ut etiam majores nostros, ut adpareret, an vere Deum colerent.
+   - 1738: Quamobrem fratres, L qui diuini populi senatores estis, G. a quibus aliorum animi pendent, quibus sacrarium, quibus fanum, quibus ara nititur, L. erigite eorum animos oratione vestra, G. et ostendite, L. curandum esse, G. vt in primis Domino Deo nostro gratias agamus, qui nos tentat, vt etiam maiores nostros, L. vt adpareret, an vere Deum colerent.
+   - Vulgate: Et nunc fratres, quoniam vos estis presbyteri in populo Dei, et ex vobis pendet anima illorum, ad eloquium vestrum corda eorum erigite, ut memores sint quia tentati sunt patres nostri, ut probarentur si vere colerent Deum suum.
+   - LXX: Καὶ νῦν ἀδελφοὶ ἐπιδειξώμεθα τοῖς ἀδελφοῖς ἡμῶν, ὅτι ἐξ ἡμῶν κρέμαται ἡ ψυχὴ αὐτῶν, καὶ τὰ ἅγια καὶ ὁ οἶκος καὶ τὸ θυσιαστήριον ἐπεστήρικται ἐφʼ ἡμῖν. Παρὰ ταῦτα πάντα εὐχαριστήσωμεν Κυρίῳ τῷ Θεῷ ἡμῶν, ὃς πειράζει ἡμᾶς καθὰ καὶ τοὺς πατέρας ἡμῶν.
+- **8:24** 1738: parentt  noftro  G.  egerit,  L.  qui / multM  rebus adnerfis  probatus,  Dei | 1750: parente noftro G. egerit, L. qui / multis rebusaduerfis probatus, Dei
+   - Latin: Recordamini, quo pacto cum Abrahamo parente nostro egerit, qui multis rebus adversis probatus, Dei amicus effectus est. Item ut Isaacum tentaverit: et quid Jacobo acciderit in Mesopotamia Syriae, Labanis sui ex matre avunculi oves pascenti:
+   - 1738: G. Recordamini, quo pacto cum Abrahamo L. parente nostro G. egerit, L. qui multis rebus aduersis probatus, Dei amicus effectus est. G. Item vt Isaacum tentauerit: et quid Iacobo acciderit in Mesopotamia Syriæ, Labanis sui ex matre auunculi oues pascenti:
+   - Vulgate: Memores esse debent quomodo pater noster Abraham tentatus est, et per multas tribulationes probatus, Dei amicus effectus est. Sic Isaac, sic Jacob, sic Moyses, et omnes qui placuerunt Deo, per multas tribulationes transierunt fideles.
+   - LXX: Μνήσθητε ὅσα ἐποίησε μετὰ Ἁβραὰμ, καὶ ὅσα ἐπείρασε τὸν Ἰσαὰκ, καὶ ὅσα ἐγένετο τῷ Ἰακὼβ ἐν Μεσοποταμίᾳ τῆς Συρίας ποιμαίνοντι τὰ πρόβατα Λάβαν τοῦ ἀδελφοῦ τῆς μητρὸς αὐτοῦ·
+- **8:27** 1738: perniciem  etienire.      G.  Vt  enim  » / illos  explorandi  eorum  animi  gra-
+   - Latin: Ut enim illos explorandi eorum animi gratia quasi igne probavit: ita nos non punit ille quidem, sed sibi conjunctos Dominus, correctionis gratia verberat.
+   - 1738: G. Vt enim illos explorandi eorum animi gratia quasi igne probauit: ita nos non punit ille quidem, sed sibi coniunctos Dominus, correctionis gratia verberat.
+   - LXX: ὅτι οὐ καθὼς ἐκείνους ἐπύρωσεν εἰς ἐτασμὸν τῆς καρδίας αὐτῶν, καὶ ἡμᾶς οὐκ ἐξεδίκησεν, ἀλλʼ εἰς νουθέτησιν μαστιγοῖ Κύριος τοὺς ἐγγίζοντας αὐτῷ.
+- **8:31** 1750: G. Sum enim facinus editura, quod / omnis pofleritatis noftrae memoria
+   - Latin: Et Juditha, ut igitur, inquit, quod dixi, id a Deo esse sentitis: ita id etiam, quod facere decrevi, an a Deo proficiscatur, periculum facite, Deumque orate, ut meum consilium confirmet. Sum enim facinus editura, quod omnis posteritatis nostrae memoria concelebret.
+   - 1738: Et Iuditha, L. vt igitur, inquit, quod dixi, id a Deo esse sentitis: ita id etiam, quod facere decreui, an a Deo proficiscatur, periculum facite, Deumque orate, vt meum consilium confirmet. G. Sum enim facinus editura, quod omnis posteritatis nostræ memoria concelebret.
+   - Vulgate: Et dixit illis Judith: Sicut quod potui loqui, Dei esse cognoscitis, ita quod facere disposui, probate si ex Deo est, et orate ut firmum faciat Deus consilium meum.
+   - LXX: Καὶ εἶπε πρὸς αὐτοὺς Ἰουδὶθ, ἀκούσατέ μου, καὶ ποιήσω πρᾶγμα ὃ ἀφίξεται εἰς γενεὰς γενεῶν υἱοῖς τοῦ γένους ἡμῶν.
+- **8:34** 1738: !4  turn  meum  fupplicationes.  G.  Cui / Ozias  ee  reliqui  principes:  i  feli- | 1750: ?4tum meum füpplicationes. G. Cui / Ozias et reliquiprintipes: i feli-
+   - Latin: Cui Ozias et reliqui principes: i feliciter, Domino tibi ad nostrorum hostium ultionem praeeunte.
+   - 1738: G. Cui Ozias et reliqui principes: i feliciter, Domino tibi ad nostrorum hostium vltionem præeunte.
+   - Vulgate: Et dixit ad eam Ozias princeps Juda: Vade in pace, et Dominus sit tecum in ultionem inimicorum nostrorum. Et revertentes abierunt.
+   - LXX: Καὶ εἶπεν Ὀζίας καὶ οἱ ἄρχοντες πρὸς αὐτὴν, πορεύου εἰς εἰρήνην, καὶ Κύριος ὁ Θεὸς ἔμπροσθέν σον εἰς ἐκδίκησιν τῶν ἐχθρῶν ἡμῶν.
+- **9:7** 1738: his,  Domine,  contingat  G.  Asfyriis, / qui  copiis  numerofi ,  equis  et  equi- | 1738: olim  G.  Dominum  esfe  bellorum / confectorem ,  qui  Dominus  nomi- | 1750: olim G. Dominum effe bellorum / confectorem , qui Dominus nomi-
+   - Latin: Idem et his, Domine, contingat Assyriis, qui copiis numerosi, equis et equitibus elati, peditum manu insolentes, clipeis, gaesis, arcubus et fundis confidunt, ignorantes te, jam olim Dominum esse bellorum confectorem, qui Dominus nomineris.
+   - 1738: Idem et his, Domine, contingat G. Assyriis, qui copiis numerosi, equis et equitibus elati, peditum manu insolentes, clipeis, gæsis, arcubus et fundis confidunt, ignorantes te, L. iam olim G. Dominum esse bellorum confectorem, qui Dominus nomineris.
+   - Vulgate: Sic fiant et isti, Domine, qui confidunt in multitudine sua, et in curribus suis, et in contis, et in scutis, et in sagittis suis, et in lanceis gloriantur, et nesciunt quia tu ipse es Deus noster, qui conteris bella ab initio, et Dominus nomen est tibi.
+   - LXX: Ἰδοὺ γὰρ Ἀσσύριοι ἐπληθύνθησαν ἐν δυνάμει αὐτῶν, ὑψώθησαν ἐφʼ ἵππῳ καὶ ἀναβάτῃ, ἐγανρίασαν ἐν βραχίονι πεζῶν, ἤλπισαν ἐν ἀσπίδι καὶ ἐν γαισῷ καὶ τόξῳ καὶ σφενδόνῃ, καὶ οὐκ ἔγνωσαν ὅτι σὺ εἶ Κύριος συντρίβων πολέμους· Κύριος ὄνομά σοι.
+- **9:8** 1738: brachium :  G.  rumpe  tua  potentia /  | 1750: brachium : G. rumpe tua potentia / vires corum, et robur iratus frange.
+   - Latin: Erige, sicut olim, tuum brachium: rumpe tua potentia vires eorum, et robur iratus frange. Statuerunt enim tuum profanare sacrarium, tui nominis gloriosi requietis domicilium polluere, et arae cornu ferro demoliri.
+   - 1738: L. Erige, sicut olim, tuum brachium: G. rumpe tua potentia vires eorum, et robur iratus frange. Statuerunt enim tuum profanare sacrarium, tui nominis gloriosi requietis domicilium polluere, et aræ cornu ferro demoliri.
+   - Vulgate: Erige brachium tuum sicut ab initio, et allide virtutem illorum in virtute tua: cadat virtus eorum in iracundia tua, qui promittunt se violare sancta tua, et polluere tabernaculum nominis tui, et dejicere gladio suo cornu altaris tui.
+   - LXX: Σὺ ῥάξον αὐτῶν τὴν ἰσχὺν ἐν δυνάμει σου, καὶ κάταξον τὸ κράτος αὐτῶν ἐν τῷ θυμῷ σου· ἐβουλεύσαντο γὰρ βεβηλῶσαι τὰ ἅγιά σου, μιᾶναι τὸ σκήνωμα τῆς καταπαύσεως τοῦ ὀνόματος τῆς δόξης σου, καὶ καταβαλεῖν σιδήρῳ κέρας θυσιαστηρίου σου.
+- **9:12** 1738: iecerit.    G.  Neque  enim  in  multi- / tudine  fitae  funt  vires  tuae ,  ant  po- | 1738: G.  fed  es  humilium  Dominus.  in-  t| /  | 1750: | | iecerit, G. Nequeenim in multi- / ifi l tudine fitae funt viresttiae,, aut po-
+   - Latin: Hoc enim ad tui nominis memoriam pertinebit, si illum feminea manus dejecerit. Neque enim in multitudine sitae sunt vires tuae, aut potentia in valentibus: neque equorum viribus delectaris, neque tibi umquam placuerunt superbi:
+   - 1738: Hoc enim ad tui nominis memoriam pertinebit, si illum feminea manus deiecerit. G. Neque enim in multitudine sitæ sunt vires tuæ, aut potentia in valentibus: L. neque equorum viribus delectaris, neque tibi vmquam placuerunt superbi:
+   - Vulgate: Erit enim hoc memoriale nominis tui, cum manus feminæ dejecerit eum. Non enim in multitudine est virtus tua, Domine, neque in equorum viribus voluntas tua est, nec superbi ab initio placuerunt tibi: sed humilium et mansuetorum semper tibi placuit deprecatio.
+   - LXX: Οὐ γὰρ ἐν πλήθει τὸ κράτος σου, οὐδὲ ἡ δυναστεία σου ἐν ἰσχύουσιν, ἀλλὰ ταπεινῶν εἶ Θεὸς, ἐλαττόνων εἶ βοηθὸς, ἀντιλήπτωρ ἀσθενούντων, ἀπεγνωσμένων σκεπαστὴς, ἀπηλπισμένων σωτήρ.
+- **9:16** 1738: G.  et  omni  tux  genti  et  nationi / fpecimen  da ,  te  omnis  esfe  potefta-
+   - Latin: Confirma animi mei consilium, ut templum tuum in ea, quam a te habet, sanctitate maneat, et omni tuae genti et nationi specimen da, te omnis esse potestatis imperiique Deum, praeter quem non sit alius defensor gentis Israelitarum.
+   - 1738: L. Confirma animi mei consilium, vt templum tuum in ea, quam a te habet, sanctitate maneat, G. et omni tuæ genti et nationi specimen da, te omnis esse potestatis imperiique Deum, præter quem non sit alius defensor gentis Israelitarum.
+   - Vulgate: et omnes gentes agnoscant quia tu es Deus, et non est alius præter te.
+   - LXX: Καὶ ποίησον ἐπὶ πᾶν τὸ ἔθνος σου, καὶ πάσης φυλῆς ἐπίγνωσιν, τοῦ εἰδῆσαι ὅτι σὺ εἶ ὁ Θεὸς πάσης δυνάμεως καὶ κράτους, καὶ οὐκ ἔστιν ἄλλος ὑπερασπίζων τοῦ γένους Ἰσραὴλ, εἰ μὴ σύ.
+- **10:1** 1738: eo ,  in  quo  L.  ante  Dominum  G.  ia- /  | 1750: eo, in quo L. ante Dominum G. ia- / 
+   - Latin: Postquam, finitis his omnibus verbis, Israelitarum Deum invocandi finem fecit: surgit ex eo, in quo ante Dominum jacuerat, loco,
+   - 1738: Postquam, finitis his omnibus verbis, Israelitarum Deum inuocandi finem fecit: surgit ex eo, in quo L. ante Dominum G. iacuerat, loco,
+   - Vulgate: Factum est autem, cum cessasset clamare ad Dominum, surrexit de loco in quo jacuerat prostrata ad Dominum.
+   - LXX: Καὶ ἐγένετο ὡς ἐπαύσατο βοῶσα πρὸς τὸν Θεὸν Ἰσραὴλ, καὶ συνετέλεσε πάντα τὰ ῥήματα ταῦτα,
+- **10:4** 1750: a virtute proficifcebatur. G. De- 5 / indevini vtrem, et olei obbam an-
+   - Latin: soleas pedibus accommodat, armillas, brachialia, annulos, inaures, denique omnem mundum suum adhibet: et se ad decipiendos hominum, qui eam vidissent, oculos elegantissime componit, augente insuper venustatem Domino, quod omnis is ornatus non a libidine, sed a virtute proficiscebatur.
+   - 1738: soleas pedibus accommodat, armillas, brachialia, annulos, inaures, denique omnem mundum suum adhibet: et se ad decipiendos hominum, qui eam vidissent, oculos elegantissime componit, L. augente insuper venustatem Domino, quod omnis is ornatus non a libidine, sed a virtute proficiscebatur.
+   - Vulgate: Cui etiam Dominus contulit splendorem: quoniam omnis ista compositio non ex libidine, sed ex virtute pendebat: et ideo Dominus hanc in illam pulchritudinem ampliavit, ut incomparabili decore omnium oculis appareret.
+   - LXX: καὶ ἔλαβε σανδάλια εἰς τοὺς πόδας αὐτῆς, καὶ περιέθετο τοὺς χλιδῶνας, καὶ τὰ ψέλλια, καὶ τοὺς δακτυλίους, καὶ τὰ ἐνώτια, καὶ πάντα τὸν κόσμον αὐτῆς· καὶ ἐκαλλωπίσατο σφόδρα εἰς ἀπάτησιν ὀφθαλμῶν ἀνδρῶν, ὅσοι ἂν ἴδωσιν αὐτήν.
+- **10:5** 1738: G.  replet:  atque  ita  confarcinato / omni  fuo  inflrumeiito,  et  ancillae | 1750: G. replet: atqueita confarcinato / omni iuo inftrumento, ctancillae
+   - Latin: Deinde vini utrem, et olei obbam ancillae tradit, et peram farina, palathis, panibus mundis, et caseis replet: atque ita consarcinato omni suo instrumento, et ancillae imposito, exeunt ad oppidi Betuliae portam:
+   - 1738: G. Deinde vini vtrem, et olei obbam ancillæ tradit, et peram farina, palathis, panibus mundis, L. et caseis G. replet: atque ita consarcinato omni suo instrumento, et ancillæ imposito, exeunt ad oppidi Betuliæ portam:
+   - Vulgate: Imposuit itaque abræ suæ ascoperam vini, et vas olei, et polentam, et palathas, et panes, et caseum, et profecta est.
+   - LXX: Καὶ ἔδωκε τῇ ἅβρᾳ αὐτῆς ἀσκοπυτίνην οἴνου, καὶ καμψάκην ἐλαίου, καὶ πήραν ἐπλήρωσεν ἀλφίτων καὶ παλάθης καὶ ἄρτων καθαρῶν, καὶ περιεδίπλωσε πάντα τὰ ἀγγεῖα αὐτῆς, καὶ ἐπέθηκεν ἐπʼ αὐτῇ.
+- **10:10** 1738: orarunt.      G.  He  ilia ,  iubcte  mini  10 / penam oppidi,  inquit,  aperiri,  vt | 1750: orarunt. G. Etilla, iubete mihi 19 / portam oppidi, inquit, aperiri, vt
+   - Latin: Et illa, jubete mihi portam oppidi, inquit, aperiri, ut egrediar, ad ea peragenda, de quibus mecum egistis.
+   - 1738: G. Et illa, iubete mihi portam oppidi, inquit, aperiri, vt egrediar, ad ea peragenda, de quibus mecum egistis.
+   - LXX: Καὶ εἶπε πρὸς αὐτοὺς, ἐπιτάξατε ἀνοῖξαί μοι τὴν πύλην τῆς πόλεως, καὶ ἐξελεύσομαι εἰς τελείωσιν τῶν λόγων, ὧν ἐλαλήσατε μετʼ ἐμοῦ· καὶ συνέταξαν τοῖς νεανίσκοις ἀνοῖξαι αὐτῇ καθότι ἐλάλησαν.
+- **10:11** 1738: ortum  G.  ingresfam  in   vallem  e / confpechi  amiferunt.     Igituriiix,  I* | 1750: ortum G. ingreffam in vallem e / confpe&u amiferunt. Igitur illae !2
+   - Latin: Tum illi juvenibus imperarunt, ut ei aperirent, quemadmodum ea postulaverat: quo facto exiit Juditha una cum ancilla; spectantibus eam oppidanis: donec descenso monte circa lucis ortum ingressam in vallem e conspectu amiserunt.
+   - 1738: Tum illi iuuenibus imperarunt, vt ei aperirent, quemadmodum ea postulauerat: quo facto exiit Iuditha vna cum ancilla; spectantibus eam oppidanis: donec descenso monte L. circa lucis ortum G. ingressam in vallem e conspectu amiserunt.
+   - Vulgate: Judith vero orans Dominum, transivit per portas, ipsa et abra ejus.
+   - LXX: Καὶ ἐποίησαν οὕτως· καὶ ἐξῆλθεν Ἰουδὶθ, αὐτὴ καὶ ἡ παιδίσκη αὐτῆς μετʼ αὐτῆς· ἀπεσκόπευον δὲ αὐτὴν οἱ ἄνδρες τῆς πόλεως ἕως οὗ κατέβη τὸ ὄρος, ἕως διῆλθε τὸν αὐλῶνα, καὶ οὐκ ἔτι ἐθεώρουν αὐτήν.
+- **10:14** 1738: arcana  aperiam,  G.  viamqueaperte / demonfirem ,  qua  omnibus  monta- | 1750: arcana aperiam , G. viamque aperte / demonítrem, qua omnibus monta-
+   - Latin: Confero autem me ad Olofernem copiarum vestrarum imperatorem, ut ei vera nuntiem, et illorum arcana aperiam, viamque aperte demonstrem, qua omnibus montanis sine suorum cujusquam detrimento aut caede potiatur.
+   - 1738: G. Confero autem me ad Olofernem copiarum vestrarum imperatorem, vt ei vera nuntiem, L. et illorum arcana aperiam, G. viamque aperte demonstrem, qua omnibus montanis sine suorum cuiusquam detrimento aut cæde potiatur.
+   - Vulgate: Hac de causa cogitavi mecum, dicens: Vadam ad faciem principis Holofernis, ut indicem illi secreta illorum, et ostendam illi quo aditu possit obtinere eos, ita ut non cadat vir unus de exercitu ejus.
+   - LXX: Κᾀγὼ ἔρχομαι εἰς τὸ πρόσωπον Ὀλοφέρνου ἀρχιστρατήγου δυνάμεως ὑμῶν, τοῦ ἀναγγεῖλαι ῥήματα ἀληθείας, καὶ δείξω πρὸ προσώπου αὐτοῦ ὁδὸν καθʼ ἣν πορεύσεται, καὶ κυριεύσει πάσης τῆς ὀρεινῆς, καὶ οὐ διαφωνήσει τῶν ἀνδρῶν αὐτοῦ σὰρξ μία, οὐδὲ πνεῦμα ζωῆς.
+- **10:17** 1738: i^gratisfima.  G.  Turn  dele&os  ex / fe  centum  homines  ei  et  eius  an- | 1750: V7 gratiflima. -- G. Tum dele&os ex / fe centum homines ei et eius an-
+   - Latin: Tum delectos ex se centum homines ei et ejus ancillae attribuunt, a quibus illa ad Olofernis tabernaculum perducitur.
+   - 1738: G. Tum delectos ex se centum homines ei et eius ancillæ attribuunt, a quibus illa ad Olofernis tabernaculum perducitur.
+   - LXX: Καὶ ἐπέλεξαν ἐξ αὐτῶν ἄνδρας ἑκατὸν, καὶ παρέζευξαν αὐτῇ καὶ τῇ ἅβρᾳ αὐτῆς, καὶ ἤγαγον αὐτὰς ἐπὶ τὴν σκηνὴν Ὀλοφέρνου.
+- **10:19** 1738: braeos  G.  contemnat,  qui  quum / tales  habeant  mulieres ,  L.  pro  qui- | 1738: G.  non  expedit  iJlorum  quem- / quam  relinqui,   qui  dimisii  pos- | 1750: racos G. contemnat, qui quum / tales habeant mulieres, L. pro qui-
+   - Latin: quis Hebraeos contemnat, qui quum tales habeant mulieres, pro quibus merito cum illis pugnemus, non expedit illorum quemquam relinqui, qui dimissi possint totum orbem decipere.
+   - 1738: quis L. Hebræos G. contemnat, qui quum tales habeant mulieres, L. pro quibus merito cum illis pugnemus, G. non expedit illorum quemquam relinqui, qui dimissi possint totum orbem decipere.
+   - Vulgate: Dixeruntque ad eum satellites ejus: Quis contemnat populum Hebræorum, qui tam decoras mulieres habent, ut non pro his merito pugnare contra eos debeamus?
+- **11:8** 1738: G.  intelleximus.  Nam  comprehen- / fus  a  Betulienfibus,  expofuit  eis, | 1750: T PH G. intelleximus. Nam comprehen- / | J fus a Betulienfibus, expofuit eis,
+   - Latin: Jam vero Achior quae in tuo consilio dixerit, et, quid tu eum pati jusseris, intelleximus. Nam comprehensus a Betuliensibus, exposuit eis, quae apud te elocutus esset omnia: cujus tu cave, domine, ne orationem negligas, sed eam memoriae tradas: est enim vera.
+   - 1738: Iam vero Achior quæ in tuo consilio dixerit, L. et, quid tu eum pati iusseris, G. intelleximus. Nam comprehensus a Betuliensibus, exposuit eis, quæ apud te elocutus esset omnia: cuius tu caue, domine, ne orationem negligas, sed eam memoriæ tradas: est enim vera.
+   - Vulgate: Nec hoc latet, quod locutus est Achior, nec illud ignoratur, quod ei jusseris evenire.
+   - LXX: Καὶ νῦν ὁ λόγος ὃν ἐλάλησεν Ἀχιὼρ ἐν τῇ συνεδρείᾳ σου, ἠκούσαμεν τὰ ῥήματα αὐτοῦ, ὅτι περιεποιήσαντο αὐτὸν οἱ ἄνδρες Βετυλούα, καὶ ἀνήγγειλεν αὐτοῖς πάντα ὅσα ἐξελάλησε παρὰ σοί. Διὸ, δέσποτα κύριε, μὴ παρέλθῃς τὸν λόγον αὐτοῦ, ἀλλὰ κατάθου αὐτὸν ἐν τῇ καρδίᾳ σου, ὅτι ἀληθής ἐστιν· οὐ γὰρ ἐκδικᾶται τὸ γένος ἡμῶν, οὐ κατισχύει ῥομφαία ἐπʼ αὐτοὺς, ἐὰν μὴ ἁμάρτωσιν εἰς τὸν Θεὸν αὐτῶν.
+- **11:10** 1738: G.  Ac  ne  tuns  labor  in  itus  et  in- / anis  fiat,  fed  illos  mors  occupet: | 1750: G. Acne tuus labor irritus et in- / anis fiat, fed illos mors occupet:
+   - Latin: Et quoniam sciunt Israelitae, Deum suum sibi esse infensum, tui metu correpti sunt. Ac ne tuus labor irritus et inanis fiat, sed illos mors occupet: scelus quoddam nefarium conceperunt, quo committendo Deum suum irritabunt.
+   - 1738: Et quoniam sciunt Israelitæ, Deum suum sibi esse infensum, tui metu correpti sunt. G. Ac ne tuus labor irritus et inanis fiat, sed illos mors occupet: scelus quoddam nefarium conceperunt, quo committendo Deum suum irritabunt.
+   - Vulgate: Et quoniam sciunt se offendisse Deum suum filii Israël, tremor tuus super ipsos est.
+   - LXX: Καὶ νῦν ἵνα μὴ γένηται ὁ κύριός μου εκβολος καὶ ἄπρακτος, καὶ ἐπιπεσεῖται θάνατος ἐπὶ πρόσωπον αὐτῶν, καὶ κατελάβετο αὐτοὺς ἁμάρτημα ἐν ᾧ παροργιοῦσι τὸν Θεὸν αὐτῶν, ὁπηνίκα ἂν ποιήσωσιν ἀτοπίαν.
+- **11:11** 1738: guinembibere,  G.  et  qux  guftare / Deus  in  legibus  fuis  vetuit,  his | 1750: guinem bibere, G. etquac guftare / | Deus in legibus fuis vetuit, his
+   - Latin: Quum enim commeatu deficiantur, et summa aquae penuria laborent: statuerunt pecora invadere, eorumque sanguinem bibere, et quae gustare Deus in legibus suis vetuit, his omnibus vesci decreverunt, frumentique primitias, et vini oleique decumas, (quae servabant, dicata sacerdotibus, qui Hierosolymae Deo nostro ministrant,) consumere habent in animo, quae nec manibus tangere cuiquam plebejo fas est.
+   - 1738: Quum enim commeatu deficiantur, et summa aquæ penuria laborent: statuerunt pecora inuadere, L. eorumque sanguinem bibere, G. et quæ gustare Deus in legibus suis vetuit, his omnibus vesci decreuerunt, frumentique primitias, et vini oleique decumas, (quæ seruabant, dicata sacerdotibus, qui Hierosolymæ Deo nostro ministrant,) consumere habent in animo, quæ nec manibus tangere cuiquam plebeio fas est.
+   - Vulgate: Insuper etiam fames invasit eos, et ab ariditate aquæ jam inter mortuos computantur. Denique hoc ordinant, ut interficient pecora sua, et bibant sanguinem eorum: et sancta Domini Dei sui, quæ præcepit Deus non contingi, in frumento, vino, et oleo, hæc cogitaverunt impendere, et volunt consumere quæ nec manibus deberent contingere: ergo quoniam hæc faciunt, certum est quod in perditionem dabuntur.
+   - LXX: Ἐπεὶ γὰρ ἐξέλιπεν αὐτοὺς τὰ βρώματα, καὶ ἐσπανίσθη πᾶν ὕδωρ, ἐβουλεύσαντο ἐπιβαλεῖν τοῖς κτήνεσιν αὐτῶν, καὶ πάντα ὅσα διεστείλατο αὐτοῖς ὁ Θεὸς ἐν τοῖς νόμοις αὐτοῦ μὴ φαγεῖν, διέγνωσαν δαπανῆσαι. Καὶ τὰς ἀπαρχὰς τοῦ σίτου, καὶ τὰς δεκάτας τοῦ οἴνου καὶ τοῦ ἐλαίου, ἃ διεφύλαξαν ἁγιάσαντες τοῖς ἱερεῦσι τοῖς παρεστηκόσιν ἐν Ἱερουσαλὴμ ἀπέναντι τοῦ προσώπου τοῦ Θεοῦ ἡμῶν, κεκρίκασιν ἐξαναλῶσαι, ὧν οὐδὲ ταῖς χερσὶ καθῆκεν ἅψασθαι οὐδένα τῶν ἐκ τοῦ λαοῦ.
+- **11:13** 1750: irato: G. ad eiusmodi erga te fa- / 
+   - Latin: Haec ego omnia quum cognoscerem: ab eis aufugi, missa a Deo, illis irato: ad ejusmodi erga te facinus edendum, ut id quicumque mortalium audiverint, obstupescant.
+   - 1738: Hæc ego omnia quum cognoscerem: ab eis aufugi, missa a Deo, L. illis irato: G. ad eiusmodi erga te facinus edendum, vt id quicumque mortalium audiuerint, obstupescant.
+   - Vulgate: Quod ego ancilla tua cognoscens, fugi ab illis, et misit me Dominus hæc ipsa nuntiare tibi.
+   - LXX: Ὅθεν ἐγὼ ἡ δούλη σου ἐπιγνοῦσα ταῦτα πάντα, ἀπέδρων ἀπὸ προσώπου αὐτῶν· καὶ ἀπέστειλέ με ὁ Θεὸς ποιῆσαι μετὰ σοῦ πράγματα, ἐφʼ οἷς ἐκστήσεται πᾶσα ἡ γῆ ὅσοι ἐὰν ἀκούσωσιν αὐτά.
+- **12:19** 1738: ge, L.  nam  mihi  places.        G.  Cui / Iuditha :   bibam   vero ,   domine : | 1750: gc, L. nam mihi places. G. Cuit9 / luditha: bibam vero , domine:
+   - Latin: Cui Juditha: bibam vero, domine: nam hic mihi dies in omni vita mea multo clarissimus illuxit.
+   - 1738: G. Cui Iuditha: bibam vero, domine: nam hic mihi dies in omni vita mea multo clarissimis illuxit.
+   - Vulgate: Et dixit Judith: Bibam, domine, quoniam magnificata est anima mea hodie præ omnibus diebus meis.
+   - LXX: Καὶ εἶπεν Ἰουδὶθ, πίομαι δὴ, κύριε, ὅτι ἐμεγαλύνθη τὸ ζῇν μου ἐν ἐμοὶ σήμερον παρὰ πάσας τὰς ἡμέρας τῆς γενέσεώς μου.
+- **13:6** 1738: G.Nunc  enim  tempus  eft,  fubue-$ / niendi  tux  posfesfioni ,  et  conata | 1738: didi,  G.  perficiendi  in  holtiumper- / niciem,  qui  in  nos  confurrexerunt. | 1750: G. Nunc enim tempus eft, fubue- $ / niendi tuae pofle(fioni, et conata | 1750: didi, G. perficiendi in hoftium per- / niciem, qui in nos confurrexerunt.
+   - Latin: Nunc enim tempus est, subveniendi tuae possessioni, et conata mea, quae per te fieri posse credidi, perficiendi in hostium perniciem, qui in nos consurrexerunt.
+   - 1738: G. Nunc enim tempus est, subueniendi tuæ possessioni, et conata mea, L. quæ per te fieri posse credidi, G. perficiendi in hostium perniciem, qui in nos consurrexerunt.
+   - LXX: ὅτι νῦν καιρὸς ἀντιλαβέσθαι τῆς κληρονομίας σου, καὶ ποιῆσαι τὸ ἐπιτήδευμά μου, εἰς θραῦμα ἔχθρων οἳ ἐπανέστησαν ἡμῖν.
+- **13:12** 1738: G.  clara  voce  fie  eos  adloquitur : / laudate  Detim ,  laudateDcum,  qui | 1738: bi  confidences  dvfenierit,  G.  fed / hoftes  noftros  hac  nocle  meamahu | 1750: G. clara voce fic cos adloquitur: / laudate Deum, laudate Deum, qut | 1750: bi confidentes deferuerit, G. fed / hoftes noftroshac nocte mea manu
+   - Latin: Tum illa in editum locum adscendit, factoque silentio, clara voce sic eos adloquitur: laudate Deum, laudate Deum, qui misericordiam suam Israelis posteritati non denegaverit, neque sibi confidentes deseruerit, sed hostes nostros hac nocte mea manu fregerit.
+   - 1738: Tum illa L. in editum locum adscendit, factoque silentio, G. clara voce sic eos adloquitur: laudate Deum, laudate Deum, qui misericordiam suam Israelis posteritati non denegauerit, L. neque sibi confidentes deseruerit, G. sed hostes nostros hac nocte mea manu fregerit.
+   - Vulgate: dixit Judith: Laudate Dominum Deum nostrum, qui non deseruit sperantes in se, et in me ancilla sua adimplevit misericordiam suam, quam promisit domui Israël: et interfecit in manu mea hostem populi sui hac nocte.
+   - LXX: Ἡ δὲ εἶπε πρὸς αὐτοὺς φωνῇ μεγάλῃ, αἰνεῖτε τὸν Θεόν, αἰνεῖτε· αἰνεῖτε τὸν Θεὸν ὃς οὐκ ἀπέστησε τὸ ἔλεος αὐτοῦ ἀπὸ τοῦ οἴκου Ἰσραὴλ, ἀλλʼ ἔθραυσε τοὺς ἐχθροὺς ἡμῶν διὰ χειρός μου ἐν τῇ νυκτὶ ταύτῃ.
+- **13:15** 1750: raedítus aeterna, G.Hic omnes ve- I / 
+   - Latin: Eum omnes celebrate, qui bonus sit, et clementia praeditus aeterna.
+   - 1738: Eum omnes celebrate, qui bonus sit, et clementia præditus æterna.
+   - Vulgate: Confitemini illi omnes, quoniam bonus, quoniam in sæculum misericordia ejus.
+- **13:19** 1750: rum caput impulerit , G. L. quo 19 / facto tantam tibi hodierno dieno-
+   - Latin: quo facto tantam tibi hodierno die nominis gloriam comparavit, ut tuae virtutis laus tamdiu in hominum mentibus haesura, et linguis celebranda sit, quamdiu immortalis Dei potentiae memores erunt.
+   - 1738: G. L. quo facto tantam tibi hodierno die nominis gloriam comparauit, vt tuæ virtutis laus tamdiu in hominum mentibus hæsura, et linguis celebranda sit, quamdiu immortalis Dei potentiæ memores erunt.
+   - Vulgate: quia hodie nomen tuum ita magnificavit, ut non recedat laus tua de ore hominum qui memores fuerint virtutis Domini in æternum, pro quibus non pepercisti animæ tuæ propter angustias et tribulationem generis tui, sed subvenisti ruinæ ante conspectum Dei nostri.
+   - LXX: ὅτι οὐκ ἀποστήσεται ἡ ἐλπίς σου ἀπὸ καρδίας ἀνθρώπων μνημονευόντων ἰσχὺν Θεοῦ ἕως αἰῶνος.
+- **13:20** 1738: G.  Pro  qua  re  Denm  precor,  vt  tej / ad  aeternum  decus  bonis  adficiat, | 1750: G. Pro qua re Deum precor, vt te 20 / ad aeternum decus bonis adficiat,
+   - Latin: Pro qua re Deum precor, ut te ad aeternum decus bonis adficiat, quae quidem in nostri generis calamitate vitae tuae non peperceris, sed tuum Deo nostro probans institutum, nostram subieris ruinam.
+   - 1738: G. Pro qua re Deum precor, vt te ad æternum decus bonis adficiat, quæ quidem in nostri generis calamitate vitæ tuæ non peperceris, sed tuum Deo nostro probans institutum, nostram subieris ruinam.
+   - LXX: Καὶ ποιήσαι σοι αὐτὰ ὁ Θεὸς εἰς ὕψος αἰώνιον, τοῦ ἐπισκέψασθαί σε ἐν ἀγαθοῖς, ἀνθʼ ὧν οὐκ ἐφείσω τῆς ψυχῆς σου διὰ τὴν ταπείνωσιν τοῦ γένους ἡμῶν, ἀλλʼ ἐπεξῆλθες πτώματι ἡμῶν, ἐπʼ εὐθείαν πορευθεῖσα ἐνώπιον τοῦ Θεοῦ ἡμῶν· καὶ εἶπαν πᾶς ὁ λαός, γένοιτο, γένοιτο.
+- **14:5** 1738: tum  inuenerint,  G.  timorecorrepri / fugient  vos.      Turn  vos  et  omnes
+   - Latin: Tum vos et omnes montani Israelitae eos insecuti passim sternitote per vias. Nam Dominus eos sub vestris pedibus conculcabit.
+   - 1738: Tum vos et omnes montani Israelitæ eos insecuti passim sternitote per vias. L. Nam Dominus eos sub vestris pedibus conculcabit.
+   - Vulgate: Cumque cognoveritis fugere eos, ite post illos securi, quoniam Dominus conteret eos sub pedibus vestris.
+   - LXX: Καὶ ἐπακολουθήσαντες ὑμεῖς, καὶ πάντες οἱ κατοικοῦντες πᾶν ὅριον Ἰσραὴλ, καταστρώσατε αὐτοὺς ἐν ταῖς ὁδοῖς αὐτῶν.
+- **14:6** 1738: culcabit.      G.  Sed  antequam  haec / fiant,vocate  mihiAchiorem  Ammo- | 1750: € culcabit. . G. Sed antequam haec / fiant, vocate mihiAchioremAmmo-
+   - Latin: Sed antequam haec fiant, vocate mihi Achiorem Ammonitam, ut videat et agnoscat stirpis israeliticae contemtorem, a quo ad nos tamquam ad interitum missus est.
+   - 1738: G. Sed antequam hæc fiant, vocate mihi Achiorem Ammonitam, vt videat et agnoscat stirpis israeliticæ contemtorem, a quo ad nos tamquam ad interitum missus est.
+   - LXX: Πρὸ δὲ τοῦ ποιῆσαι ταῦτα, καλέσατέ μοι Ἀχιὼρ τὸν Ἀμμανίτην, ἵνα ἰδὼν ἐπιγνῷ τὸν ἐκφαυλίσαντα τὸν οἶκον τοῦ Ἰσραὴλ, καὶ αὐτὸν ὡς εἰς θάνατον ἀποστείλαντα εἰς ἡμᾶς.
+- **14:12** 1738: a  G.  Poftquam  ea  dicendi  finem  fecit ; / exclamauit  ingenti  voce  populus,
+   - Latin: Postquam ea dicendi finem fecit; exclamavit ingenti voce populus, laetusque per oppidum sermo dissipatus est.
+   - 1738: G. Postquam ea dicendi finem fecit; exclamauit ingenti voce populus, lætusque per oppidum sermo dissipatus est.
+   - LXX: Ὡς δὲ ἐπαύσατο λαλοῦσα, ἠλάλαξεν ὁ λαὸς φωνῇ μεγάλῃ, καὶ ἔδωκε φωνὴν εὐφρόσυνον ἐν τῇ πόλει αὐτῶν.
+- **14:13** 1750: tte, G. in hunc vsque diem. Poft- / quam diluxit: fufpenditur de mu-
+   - Latin: Tum Achior, visis tot Dei Israelitarum facinoribus, magnam Deo fidem habuit: et, sui membri praeputio circumciso, adscitus est in nomen israeliticum, cum omni generis sui posteritate, in hunc usque diem.
+   - 1738: Tum Achior, visis tot Dei Israelitarum facinoribus, magnam Deo fidem habuit: et, sui membri præputio circumciso, adscitus est in nomen israeliticum, L. cum omni generis sui posteritate, G. in hunc vsque diem.
+   - Vulgate: Tunc Achior, videns virtutem quam fecit Deus Israël, relicto gentilitatis ritu, credidit Deo, et circumcidit carnem præputii sui, et appositus est ad populum Israël, et omnis successio generis ejus usque in hodiernum diem.
+   - LXX: Ἰδὼν δὲ Ἀχιὼρ πάντα ὅσα ἐποίησεν ὁ Θεὸς τοῦ Ἰσραὴλ, ἐπίστευσε τῷ Θεῷ σφόδρα, καὶ περιετέμετο τὴν σάρκα τῆς ἀκροβυστίας αὐτοῦ, καὶ προσετέθη πρὸς τὸν οἶκον Ἰσραὴλ ἕως τῆς ἡμέρας ταύτης.
+- **14:18** 1738: G.  Deinde  introgresfus  Bagoas ,  ta- 1  g / bernaculi  atriuinpulfat ;  fufpicatus, | 1750: G. Deinde introgreffus Bagoas ta-18 / bernaculi atrium pulfat; fufpicatus
+   - Latin: Deinde introgressus Bagoas, tabernaculi atrium pulsat; suspicatus, eum cum Juditha dormire.
+   - 1738: G. Deinde introgressus Bagoas, tabernaculi atrium pulsat; suspicatus, eum cum Iuditha dormire.
+   - Vulgate: Tunc ingressus Vagao cubiculum ejus, stetit ante cortinam, et plausum fecit manibus suis: suspicabatur enim illum cum Judith dormire.
+   - LXX: Καὶ εἰσῆλθε Βαγώας, καὶ ἔκρουσε τὴν αὐλαίαν τῆς σκηνῆς· ὑπενοεῖτο γὰρ καθεύδειν αὐτὸν μετὰ Ἰουδίθ.
+- **14:19** 1738: ribus  perciperet,  G.  dimotisfori- / bus  ingresfus  cubiculum,  L.  pro- | 1750: ribus perciperet, G. dimotis fori- / bus ingreffus cubiculum, Ł, pro.
+   - Latin: Sed quum nullum jacentis motum auribus perciperet, dimotis foribus ingressus cubiculum, propius ad fasciam cubicularem accedit:
+   - 1738: L. Sed quum nullum iacentis motum auribus perciperet, G. dimotis foribus ingressus cubiculum, L. propius ad fasciam cubicularem accedit:
+   - Vulgate: Sed cum nullum motum jacentis sensu aurium caperet, accessit proximans ad cortinam, et elevans eam, vidensque cadaver absque capite Holofernis in suo sanguine tabefactum jacere super terram, exclamavit voce magna cum fletu, et scidit vestimenta sua.
+   - LXX: Ὡς δὲ οὐδεὶς ἐπήκουσε, διαστείλας εἰσῆλθεν εἰς τὸν κοιτῶνα, καὶ εὗρεν αὐτὸν ἐπὶ τῆς χελωνίδος ἐῤῥιμεμένον νεκρὸν, καὶ ἡ κεφαλὴ αὐτοῦ ἀφῄρητο ἀπʼ αὐτοῦ.
+- **14:20** 1738: dit :      qua  fubdufta,  G.  L.  inuenit  20 / in  fob  iacentem  in  fuo  cruore  trun- | 1750: dit: qua fubdu&Ga, G. L., inuenit26 / in folo iacentem in fuo cruore trun- | 1750: cum fine capite. G. Tum ingen. «1 / tem et vehementem cum fletu et ge-
+   - Latin: qua subducta, invenit in solo jacentem in suo cruore truncum sine capite.
+   - 1738: qua subducta, G. L. inuenit in solo iacentem in suo cruore truncum sine capite.
+- **14:21** 1738: cum  fine  capite.      G.  Turn  ingen- 1 1 / tern  et  vehementem  cum  fletu  et  ge-
+   - Latin: Tum ingentem et vehementem cum fletu et gemitu clamorem edens, vestesque suas discerpens, tabernaculum intrat, in quo Juditha diversabatur: et, ea non inventa, in medium coetum prosilit, ita vociferans:
+   - 1738: G. Tum ingentem et vehementem cum fletu et gemitu clamorem edens, vestesque suas discerpens, tabernaculum intrat, in quo Iuditha diuersabatur: et, ea non inuenta, in medium cœtum prosilit, ita vociferans:
+   - Vulgate: Et ingressus tabernaculum Judith, non invenit eam, et exiliit foras ad populum,
+   - LXX: Καὶ ἐβόησε φωνῇ μεγάλῃ μετὰ κλαυθμοῦ καὶ στεναγμοῦ καὶ βοῆς ἰσχυρᾶς, καὶ διέῤῥηξε τὰ ἱμάτια αὐτοῦ. Καὶ εἰσῆλθεν εἰς τὴν σκηνὴν οὗ ἦν Ἰουδὶθ καταλύουσα, καὶ οὐχ εὗρεν αὐτήν· καὶ ἐξεπήδησεν εἰς τὸν λαὸν, κράζων,
+- **15:2** 1738: capite,  reli&is  omnibus,  G.disfi- / pati  pasfim ,  qua  per  campos ,  qua | 1750: capite, reli&is omnibus, G. diffi- / pati paffim, qua per campos, qua
+   - Latin: sed dejecto capite, relictis omnibus, dissipati passim, qua per campos, qua per montes diversi fugerent.
+   - 1738: sed L. deiecto capite, relictis omnibus, G. dissipati passim, qua per campos, qua per montes diuersi fugerent.
+   - Vulgate: ita ut nullus loqueretur cum proximo suo, sed inclinato capite, relictis omnibus, evadere festinabant Hebræos, quos armatos super se venire audiebant, fugientes per vias camporum et semitas collium.
+- **15:3** 1738: bant :  G.  neque non,  qui  in  monti- / bus  circa  Betuliam  caftra  fecerant, | 1750: bant: G. neque non qui in monti- / bus circa Betuliam caftra fecerant,
+   - Latin: Hebraeos, quos armatos instare audiebant: neque non, qui in montibus circa Betuliam castra fecerant, in fugam versi sunt.
+   - 1738: L. Hebræos, quos armatos instare audiebant: G. neque non, qui in montibus circa Betuliam castra fecerant, in fugam versi sunt.
+   - LXX: Καὶ οἱ παρεμβεβληκότες ἐν τῇ ὀρεινῇ κύκλῳ Βετυλούα καὶ ἐτράπησαν εἰς φυγήν· καὶ τότε οἱ υἱοὶ Ἰσραὴλ πᾶς ἀνὴρ πολεμιστὴς ἐξ αὐτῶν ἐξεχύθησαν ἐπʼ αὐτούς.
+- **15:4** 1738: dangore  tubarum  atque  vlulatu  G. / efFundere  :  L.et,  quoniam  Asfyrii | 1750: clangore tubarum atque vlulatu G. / effundere: L. et quoniam Aflyríi
+   - Latin: Tunc omnes Israelitae milites in eos sese cum clangore tubarum atque ululatu effundere: et, quoniam Assyrii nullo ordine in fugam ruebant praecipites: Israelitae eos uno agmine persequentes, carpere, quoscumque poterant adsequi.
+   - 1738: Tunc omnes Israelitæ milites in eos sese L. cum clangore tubarum atque vlulatu G. effundere: L. et, quoniam Assyrii nullo ordine in fugam ruebant præcipites: Israelitæ eos vno agmine persequentes, carpere, quoscumque poterant adsequi.
+   - Vulgate: Videntes itaque filii Israël fugientes, secuti sunt illos. Descenderuntque clangentes tubis, et ululantes post ipsos. Et quoniam Assyrii non adunati, in fugam ibant præcipites: filii autem Israël uno agmine persequentes debilitabant omnes quos invenire potuissent.
+- **15:10** 1750: tum montani, tum campeftres G. / L. omnes magnam omnis praedae
+   - Latin: Reliquis potiti sunt Israelitae, a caede reversi, nec non pagani et oppidani, tum montani, tum campestres omnes magnam omnis praedae vim,(quae immensa erat,)copiam tenuerunt.
+   - 1738: Reliquis potiti sunt Israelitæ, a cæde reuersi, nec non pagani et oppidani, tum montani, tum campestres G. L. omnes magnam omnis prædæ vim,(quæ immensa erat,) copiam tenuerunt.
+   - Vulgate: Hi vero qui victores reversi sunt ad Bethuliam, omnia quæ erant illorum attulerunt secum, ita ut non esset numerus in pecoribus et jumentis et universis mobilibus eorum, ut a minimo usque ad maximum omnes divites fierent de prædationibus eorum.
+   - LXX: Οἱ δὲ υἱοὶ Ἰσραὴλ ἀναστρέψαντες ἀπὸ τῆς κοπῆς, ἐκυρίευσαν τῶν λοιπῶν, καὶ αἱ κῶμαι καὶ ἐπαύλεις ἐν τῇ ὀρείνῃ καὶ πεδινῇ ἐκράτησαν πολλῶν λαφύρων· ἦν γὰρ πλῆθος πολὺ σφόδρα.
+- **15:11** 1750: hierofolymitanus L. Betuliam G. / venerunt, tum. vt beneficia, qui-
+   - Latin: Deinde Joacimus pontifex, et Israelitarum senatus hierosolymitanus Betuliam venerunt, tum ut beneficia, quibus Israelitae fuerant divinitus adfecti, confirmarent, tum ut Juditham viderent atque salutarent.
+   - 1738: G. Deinde Ioacimus pontifex, et Israelitarum senatus hierosolymitanus L. Betuliam G. venerunt, tum vt beneficia, quibus Israelitæ fuerant diuinitus adfecti, confirmarent, tum vt Iuditham viderent atque salutarent.
+   - Vulgate: Joacim autem summus pontifex de Jerusalem venit in Bethuliam cum universis presbyteris suis ut videret Judith.
+   - LXX: Καὶ Ἰωακὶμ ὁ ἱερεὺς ὁ μέγας καὶ ἡ γερουσία τῶν υἱῶν Ἰσραὴλ οἱ κατοικοῦντες ἐν Ἱερουσαλὴμ ἦλθον τοῦ θεάσασθαι τὰ ἀγαθὰ ἃ ἐποίησε Κύριος τῷ Ἰσραήλ, καὶ τοῦ ἰδεῖν τὴν Ἰουδὶθ, καὶ λαλῆσαι μετʼ αὐτῆς εἰρήνην.
+- **15:15** 1750: aliis abflinueris. G. Dominum 13 / tibi omnipotentem propitium pre-
+   - Latin: Dominum tibi omnipotentem propitium precamur in omnem temporis aeternitatem.
+   - 1738: G. Dominum tibi omnipotentem propitium precamur in omnem temporis æternitatem.
+- **15:17** 1738: gemmx,  G.  denique  omnis  illius / fnpellex  Iudithae  data  eft:  quam | 1750: gemmae, G. denique omnis illius / fupellex Iudithae data eft: quamr$
+   - Latin: Direpta sunt autem ab illis castra diebus triginta, et Olofernis tabernaculum, omniaque argentea, lecti, pelves, gemmae, denique omnis illius supellex Judithae data est:
+   - 1738: Direpta sunt autem ab illis castra diebus triginta, et Olofernis tabernaculum, omniaque argentea, lecti, pelues, L. gemmæ, G. denique omnis illius supellex Iudithæ data est:
+   - Vulgate: Per dies autem triginta, vix collecta sunt spolia Assyriorum a populo Israël. Porro autem universa quæ Holofernis peculiaria fuisse probata sunt, dederunt Judith in auro, et argento, et vestibus, et gemmis, et omni supellectili: et tradita sunt omnia illi a populo.
+   - LXX: Καὶ ἐλαφύρευσε πᾶς ὁ λαὸς τὴν παρεμβολὴν ἐφʼ ἡμέρας τριάκοντα, καὶ ἔδωκαν τῇ Ἰουδὶθ τὴν σκηνὴν Ὀλοφέρνου, καὶ πάντα τὰ ἀργυρώματα, καὶ τὰς κλίνας καὶ τὰ ὅλκια· καὶ πάντα τὰ σκευάσματα αὐτοῦ· καὶ λαβοῦσα αὕτη ἐπέθηκεν ἐπὶ τὴν ἡμίονον αὐτῆς, καὶ ἔζευξε τὰς ἁμάξας αὐτῆς, καὶ ἐσώρευσεν αὐτὰ ἐπʼ αὐτῶν.
+- **15:21** 1738: citharis,  G.  et  laudes  orecanenti- / bus.  Exoria  eft  autem  Iuditha | 1750: citharis, G. et laudes ore canenti- / bus. Exorfa cft autem Iuditha g1
+   - Latin: Exorsa est autem Juditha carmen hoc inter omnes Israelitas, omni coetu huic accinente laudationi, atque ita dixit:
+   - 1738: Exorsa est autem Iuditha carmen hoc inter omnes Israelitas, omni cœtu huic accinente laudationi, atque ita dixit:
+   - Vulgate: Tunc cantavit canticum hoc Domino Judith, dicens:
+   - LXX: Καὶ ἐξῆρχεν Ἰουδὶθ τὴν ἐξομολόγησιν ταύτην ἐν παντὶ Ἰσραὴλ, καὶ ὑπεφώνει πᾶς ὁ λαὸς τὴν αἴνεσιν ταύτην·
+- **16:10** 1750: buit, G. ad leuandos Ifraélitarum / olabores: faciem fuam vnguento
+   - Latin: faciem suam unguento perunxit: crines fascia redimivit, lineam pallam induit, ad illum decipiendum: eique et oculum suis eripuit soleis, et animam pulchritudine abstulit, et cervicem transadegit acinace.
+   - 1738: faciem suam vnguento perunxit: crines fascia redimiuit, lineam pallam induit, ad illum decipiendum: eique et oculum suis eripuit soleis, et animam pulchritudine abstulit, et ceruicem transadegit acinace.
+   - Vulgate: Unxit faciem suam unguento, et colligavit cincinnos suos mitra; accepit stolam novem ad decipiendum illum. Sandalia ejus rapuerunt oculos ejus; pulchritudo ejus captivam fecit animam ejus: amputavit pugione cervicem ejus.
+   - LXX: Τὸ σανδάλιον αὐτῆς ἥρπασεν ὀφθαλμὸν αὐτοῦ, καὶ τὸ κάλλος αὐτῆς ᾐχμαλώτισε ψυχὴν αὐτοῦ· διῆλθεν ὁ ἀκινάκης τὸν τράχηλον αὐτοῦ.
+- **16:12** 1738: flidti ,  L.  (iti  torridi ,  G.  viuiarunt, / irifirmi  mei  exclamarunt :  quorum | 1750: €i, L. fiti torridi, G. vlularunt, / infirmi mei exclamarunt: quorum
+   - Latin: Tum mei adflicti, siti torridi, ulularunt, infirmi mei exclamarunt: quorum clamore pavefacti illi, in fugam versi sunt.
+   - 1738: Tum mei adflicti, L. siti torridi, G. vlularunt, infirmi mei exclamarunt: quorum clamore pauefacti illi, in fugam versi sunt.
+   - Vulgate: Tunc ululaverunt castra Assyriorum, quando apparuerunt humiles mei, arescentes in siti.
+   - LXX: Τότε ἠλάλαξαν οἱ ταπεινοί μου, καὶ ἐφοβήθησαν οἱ ἀσθενοῦντές μου, καὶ ἐπτοήθησαν· ὕψωσαν τὴν φωνὴν αὐτῶν, καὶ ἀνετράπησαν.
+- **16:20** 1738: elorix  G.  Ixtitiamin  confpeclu  fan- / fhiarii  celebrans  per  tres  menfes, | 1750: Goriae G. laetitiam in confpe&u / fanctuarii celebrans per tres men-
+   - Latin: fuitque populus Hierosolymis, hujus victoriae laetitiam in conspectu sanctuarii celebrans per tres menses, Juditha cum eis manente.
+   - 1738: fuitque populus Hierosolymis, L. huius victoriæ G. lætitiam in conspectu sanctuarii celebrans per tres menses, Iuditha cum eis manente.
+   - Vulgate: Erat autem populus jucundus secundum faciem sanctorum: et per tres menses gaudium hujus victoriæ celebratum est cum Judith.
+   - LXX: Καὶ ἦν ὁ λαὸς εὐφραινόμενος ἐν Ἱερουσαλὴμ κατὰ πρόσωπον τῶν ἁγίων ἐπὶ μῆνας τρεῖς, καὶ Ἰουδὶθ μετʼ αὐτῶν κατέμεινε.

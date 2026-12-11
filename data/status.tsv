@@ -849,115 +849,124 @@ Ezek.45	25	settled	usfm	-	-
 Ezek.46	24	settled	usfm	-	-		
 Ezek.47	23	settled	usfm	-	-		
 Ezek.48	35	settled	usfm	-	-		
-Dan.1	21	settled	-	-	-		
-Dan.2	49	settled	-	-	-		
-Dan.3	30	settled	-	-	-		
-Dan.4	37	settled	-	-	-		
-Dan.5	31	settled	-	-	-		
-Dan.6	28	settled	-	-	-		
-Dan.7	28	settled	-	-	-		
-Dan.8	27	settled	-	-	-		
-Dan.9	27	settled	-	-	-		
-Dan.10	21	settled	-	-	-		
-Dan.11	45	settled	-	-	-		
-Dan.12	13	settled	-	-	-		
-Hos.1	11	settled	-	11	-		
-Hos.2	23	settled	-	-	-		
-Hos.3	5	settled	-	-	-		
-Hos.4	19	settled	-	-	-		
-Hos.5	15	settled	-	-	-		
-Hos.6	11	settled	-	-	-		
-Hos.7	16	settled	-	-	-		
-Hos.8	14	settled	-	-	-		
-Hos.9	17	settled	-	-	-		
-Hos.10	15	settled	-	-	-		
-Hos.11	12	settled	-	-	-		
-Hos.12	14	settled	-	-	-		
-Hos.13	16	settled	-	-	-		
-Hos.14	9	settled	-	-	-		
-Joel.1	20	settled	-	20	-		
-Joel.2	32	settled	-	32	-		
-Joel.3	21	settled	-	21	-		
-Amos.1	15	settled	-	-	-		
-Amos.2	16	settled	-	-	-		
-Amos.3	15	settled	-	-	-		
-Amos.4	13	settled	-	-	-		
-Amos.5	27	settled	-	-	-		
-Amos.6	14	settled	-	-	-		
-Amos.7	17	settled	-	-	-		
-Amos.8	14	settled	-	-	-		
-Amos.9	15	settled	-	-	-		
-Obad.1	21	settled	-	21	-		
-Jonah.1	17	settled	-	17	-		
-Jonah.2	10	settled	-	8	-		
-Jonah.3	10	settled	-	11	-		
-Jonah.4	11	settled	-	11	-		
-Mic.1	16	settled	-	-	-		
-Mic.2	13	settled	-	-	-		
-Mic.3	12	settled	-	-	-		
-Mic.4	13	settled	-	-	-		
-Mic.5	15	settled	-	-	-		
-Mic.6	16	settled	-	-	-		
-Mic.7	20	settled	-	-	-		
-Nah.1	15	settled	-	15	-		
-Nah.2	13	settled	-	13	-		
-Nah.3	19	settled	-	19	-		
-Hab.1	17	settled	-	17	-		
-Hab.2	20	settled	-	20	-		
-Hab.3	19	settled	-	19	-		
-Zeph.1	18	settled	-	18	-		
-Zeph.2	15	settled	-	15	-		
-Zeph.3	20	settled	-	20	-		
-Hag.1	15	settled	-	15	-		
-Hag.2	23	settled	-	23	-		
-Zech.1	21	settled	-	-	-		
-Zech.2	13	settled	-	-	-		
-Zech.3	10	settled	-	-	-		
-Zech.4	14	settled	-	-	-		
-Zech.5	11	settled	-	-	-		
-Zech.6	15	settled	-	-	-		
-Zech.7	14	settled	-	-	-		
-Zech.8	23	settled	-	-	-		
-Zech.9	17	settled	-	-	-		
-Zech.10	12	settled	-	-	-		
-Zech.11	17	settled	-	-	-		
-Zech.12	14	settled	-	-	-		
-Zech.13	9	settled	-	-	-		
-Zech.14	21	settled	-	-	-		
-Mal.1	14	settled	-	14	-		
-Mal.2	17	settled	-	17	-		
-Mal.3	18	settled	-	18	-		
-Mal.4	6	settled	-	6	-		
-Tob.1		fetched	-	33	-		
-Tob.2		fetched	-	22	-		
-Tob.3		fetched	-	22	-		
-Tob.4		fetched	-	25	-		
-Tob.5		fetched	-	34	-		
-Tob.6		fetched	-	22	-		
-Tob.7		fetched	-	21	-		
-Tob.8		fetched	-	24	-		
-Tob.9		fetched	-	12	-		
-Tob.10		fetched	-	19	-		
-Tob.11		fetched	-	28	-		
-Tob.12		fetched	-	23	-	1	
-Tob.13		fetched	-	22	-	2	
-Tob.14		fetched	-	20	-		
-Jdt.1		fetched	-	15	-		
-Jdt.2		fetched	-	16	-		
-Jdt.3		fetched	-	13	-		
-Jdt.4		fetched	-	16	-		
-Jdt.5		fetched	-	24	-		
-Jdt.6		fetched	-	24	-		
-Jdt.7		fetched	-	30	-	1	
-Jdt.8		fetched	-	35	-		
-Jdt.9		fetched	-	16	-		
-Jdt.10		fetched	-	23	-		
-Jdt.11		fetched	-	20	-		
-Jdt.12		fetched	-	20	-		
-Jdt.13		fetched	-	21	-		
-Jdt.14		fetched	-	23	-		
-Jdt.15		fetched	-	21	-		
-Jdt.16		fetched	-	27	-		
+Dan.1	21	settled	usfm	-	-		
+Dan.2	49	settled	usfm	-	-		
+Dan.3	30	settled	usfm	-	-		
+Dan.4	37	settled	usfm	-	-		
+Dan.5	31	settled	usfm	-	-		
+Dan.6	28	settled	usfm	-	-		
+Dan.7	28	settled	usfm	-	-		
+Dan.8	27	settled	usfm	-	-		
+Dan.9	27	settled	usfm	-	-		
+Dan.10	21	settled	usfm	-	-		
+Dan.11	45	settled	usfm	-	-		
+Dan.12	13	settled	usfm	-	-		
+Hos.1	11	settled	usfm	11	-		
+Hos.2	23	settled	usfm	-	-		
+Hos.3	5	settled	usfm	-	-		
+Hos.4	19	settled	usfm	-	-		
+Hos.5	15	settled	usfm	-	-		
+Hos.6	11	settled	usfm	-	-		
+Hos.7	16	settled	usfm	-	-		
+Hos.8	14	settled	usfm	-	-		
+Hos.9	17	settled	usfm	-	-		
+Hos.10	15	settled	usfm	-	-		
+Hos.11	12	settled	usfm	-	-		
+Hos.12	14	settled	usfm	-	-		
+Hos.13	16	settled	usfm	-	-		
+Hos.14	9	settled	usfm	-	-		
+Joel.1	20	settled	usfm	20	-		
+Joel.2	32	settled	usfm	32	-		
+Joel.3	21	settled	usfm	21	-		
+Amos.1	15	settled	usfm	-	-		
+Amos.2	16	settled	usfm	-	-		
+Amos.3	15	settled	usfm	-	-		
+Amos.4	13	settled	usfm	-	-		
+Amos.5	27	settled	usfm	-	-		
+Amos.6	14	settled	usfm	-	-		
+Amos.7	17	settled	usfm	-	-		
+Amos.8	14	settled	usfm	-	-		
+Amos.9	15	settled	usfm	-	-		
+Obad.1	21	settled	usfm	21	-		
+Jonah.1	17	settled	usfm	17	-		
+Jonah.2	10	settled	usfm	8	-		
+Jonah.3	10	settled	usfm	11	-		
+Jonah.4	11	settled	usfm	11	-		
+Mic.1	16	settled	usfm	-	-		
+Mic.2	13	settled	usfm	-	-		
+Mic.3	12	settled	usfm	-	-		
+Mic.4	13	settled	usfm	-	-		
+Mic.5	15	settled	usfm	-	-		
+Mic.6	16	settled	usfm	-	-		
+Mic.7	20	settled	usfm	-	-		
+Nah.1	15	settled	usfm	15	-		
+Nah.2	13	settled	usfm	13	-		
+Nah.3	19	settled	usfm	19	-		
+Hab.1	17	settled	usfm	17	-		
+Hab.2	20	settled	usfm	20	-		
+Hab.3	19	settled	usfm	19	-		
+Zeph.1	18	settled	usfm	18	-		
+Zeph.2	15	settled	usfm	15	-		
+Zeph.3	20	settled	usfm	20	-		
+Hag.1	15	settled	usfm	15	-		
+Hag.2	23	settled	usfm	23	-		
+Zech.1	21	settled	usfm	-	-		
+Zech.2	13	settled	usfm	-	-		
+Zech.3	10	settled	usfm	-	-		
+Zech.4	14	settled	usfm	-	-		
+Zech.5	11	settled	usfm	-	-		
+Zech.6	15	settled	usfm	-	-		
+Zech.7	14	settled	usfm	-	-		
+Zech.8	23	settled	usfm	-	-		
+Zech.9	17	settled	usfm	-	-		
+Zech.10	12	settled	usfm	-	-		
+Zech.11	17	settled	usfm	-	-		
+Zech.12	14	settled	usfm	-	-		
+Zech.13	9	settled	usfm	-	-		
+Zech.14	21	settled	usfm	-	-		
+Mal.1	14	settled	usfm	14	-		
+Mal.2	17	settled	usfm	17	-		
+Mal.3	18	settled	usfm	18	-		
+Mal.4	6	settled	usfm	6	-		
+1Esd.1		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.2		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.3		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.4		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.5		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.6		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.7		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.8		settled	usfm	-	-		settled 2026-12-11, six notes
+1Esd.9		settled	usfm	-	-		settled 2026-12-11, six notes
+Tob.1		settled	usfm	33	-		
+Tob.2		settled	usfm	22	-		
+Tob.3		settled	usfm	22	-		
+Tob.4		settled	usfm	25	-		
+Tob.5		settled	usfm	34	-		
+Tob.6		settled	usfm	22	-		
+Tob.7		settled	usfm	21	-		
+Tob.8		settled	usfm	24	-		
+Tob.9		settled	usfm	12	-		
+Tob.10		settled	usfm	19	-		
+Tob.11		settled	usfm	28	-		
+Tob.12		settled	usfm	23	-	1	
+Tob.13		settled	usfm	22	-	2	
+Tob.14		settled	usfm	20	-		
+Jdt.1		settled	usfm-draft	15	-		settled 2026-12-11, two notes
+Jdt.2		settled	usfm-draft	16	-		settled 2026-12-11, two notes
+Jdt.3		settled	usfm-draft	13	-		settled 2026-12-11, two notes
+Jdt.4		settled	usfm-draft	16	-		settled 2026-12-11, two notes
+Jdt.5		settled	usfm-draft	24	-		settled 2026-12-11, two notes
+Jdt.6		settled	usfm-draft	24	-		settled 2026-12-11, two notes
+Jdt.7		settled	usfm-draft	30	-	1	settled 2026-12-11, two notes
+Jdt.8		settled	usfm-draft	35	-		settled 2026-12-11, two notes
+Jdt.9		settled	usfm-draft	16	-		settled 2026-12-11, two notes
+Jdt.10		settled	usfm-draft	23	-		settled 2026-12-11, two notes
+Jdt.11		settled	usfm-draft	20	-		settled 2026-12-11, two notes
+Jdt.12		settled	usfm-draft	20	-		settled 2026-12-11, two notes
+Jdt.13		settled	usfm-draft	21	-		settled 2026-12-11, two notes
+Jdt.14		settled	usfm-draft	23	-		settled 2026-12-11, two notes
+Jdt.15		settled	usfm-draft	21	-		settled 2026-12-11, two notes
+Jdt.16		settled	usfm-draft	27	-		settled 2026-12-11, two notes
 Wis.1		fetched	-	16	-		
 Wis.2		fetched	-	23	-		
 Wis.3		fetched	-	18	-		

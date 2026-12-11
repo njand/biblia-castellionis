@@ -1,0 +1,59 @@
+id	kinds	confidence	usfm	reason
+Matt.13.1	punct	high	\p \v 1 Quōdam autem diē, ēgressus domō, Jēsūs sēdit apud lacum,	2.4 participle phrase marked off
+Matt.13.2	punct	high	\v 2 tantaque ad eum convēnit hominum multitūdō, ut ipse, cōnscēnsā nāvī, sedēret, et adstante ad lītus omnī multitūdine,	2.4 ablative absolute marked off
+Matt.13.4	punct	high	\v 4 atque eō serente, alia cecidērunt ad viam, sed vēnērunt volucrēs, quæ ea comēdērunt.	2.4 comma closes the ablative absolute
+Matt.13.7	punct	high	\v 7 Alia cecidērunt in spīnās, eaque, crēscentibus spīnīs, suffōcāta sunt.	2.4 ablative absolute marked off
+Matt.13.8	punct	high	\v 8 Alia, in bonam dēlāpsa terram, frūctum extulērunt partim cum centēsimō, partim cum sexāgēsimō, partim cum trīcēsimō.	2.4 participle phrase marked off
+Matt.13.11	punct, para	high	\v 11 Quibus ille respondit ita: “Quoniam vōbīs rēgnī cælestis arcāna nōsse datum est, at illīs nōn datum est.	no commas round the infinitive; \p off: answer in the running exchange (NRSVue no break)
+Matt.13.12	punct	high	\v 12 Quī enim habet, huic dabitur, isque abundābit; quī vērō nōn habet, huic etiam, quod habet, auferētur.	2.4 relative clause marked off both sides
+Matt.13.16	punct	high	\m \v 16 Vestrī vērō beātī sunt oculī, quī videant, et aurēs, quæ audiant.	2.4 relative clauses marked off
+Matt.13.17	punct	high	\v 17 Scītōte enim multōs vātēs et jūstōs cupīsse vidēre, quæ cernitis vōs, neque tamen vīdisse, et audīre, quæ audītis vōs, nec tamen audīsse.	no comma before acc. + inf.; relative clauses marked off
+Matt.13.19	punct	high	\v 19 Cum quis rēgium sermōnem audit, nec intellegit, supervenit malus, quī satum in ejus animō rapit. Hic est, quī secundum viam satus est.	2.4 relative clause marked off
+Matt.13.20	punct	high	\v 20 Quī autem in saxētum satus est, is est, quī, sermōnem audiēns, prōtinus accipit cum lætitiā,	2.4 relative clause and participle phrase marked off
+Matt.13.21	punct	high	\v 21 sed rādīcem in sēsē nōn habet, estque temporārius, ac exortā propter sermōnem calamitāte ac vexātiōne, statim dēscīscit.	2.4 comma closes the ablative absolute
+Matt.13.22	punct	high	\v 22 Quī autem in spīnās satus est, is est, quī sermōnem audit, quem sermōnem hujus vītæ sōlicitūdō et dīvitiārum fraus ita suffōcat, ut sit īnfrūctuōsus.	relative clause marked off; no comma between two subjects sharing a verb
+Matt.13.23	punct	high	\v 23 Quī vērō in terram bonam satus est, is est, quī sermōnem et audit et intellegit, quī sānē frūctum fert, redditque alius centuplum, alius sexāgēcuplum, alius trīgēcuplum.”	2.4 relative clause marked off
+Matt.13.24	punct	high	\p \v 24 Aliam similitūdinem iīs prōposuit hīs verbīs: “Similiter accidit in cælestī rēgnō, ut in homine, quī bonum sēmen sēvit in fundō suō,	2.4 relative clause marked off
+Matt.13.26	punct	high	\v 26 Deinde, ubi germināvit herba, ēdiditque frūctum, tunc appāruērunt etiam malæ herbæ.	2.4 ubi clause marked off both sides
+Matt.13.27	para	edge	\v 27 Igitur servī patremfamiliās sīc convēnērunt: ‘Ere, nōnne bonum sēmen in fundō tuō sēmināstī? Unde igitur habet malās herbās?’	para: the servants' exchange (27–30) stays in the parable's paragraph 24–30 (NRSVue one paragraph); “ reopening dropped
+Matt.13.28	para, punct	edge	\v 28 Quibus ille: ‘Inimīcus homō id fēcit,’ inquit. Et servī: ‘Vīs igitur, ut eās lectum eāmus?’	para: answers in one exchange, mid-verse \p off; “ dropped; comma before ut clause completing vīs
+Matt.13.29	para	edge	\v 29 ‘Nōn,’ inquit ille, ‘nē forte legentēs malās herbās, frūmentum ūnā cum iīs ērādīcētis.	para: answer in the running exchange; “ dropped
+Matt.13.35	punct	high	\v 35 ut fieret, quod ab Ēsāiā\f + \fr 13:35 \ft Græcē διὰ τοῦ προφήτου, ‘per vātem’, sine nōmine.\f* vāte prædictum fuerat hīs verbīs: \q1 \qt “Aperiam in similitūdinēs ōs meum.\qt* \q2 \qt Effābor, quæ ab orbe conditō abdita sunt.”\qt*	2.4 relative clause marked off; note kept
+Matt.13.37	para	high	\v 37 Quibus ille respondit in hunc modum: “Quī bonum sēmen serit, Fīlius Hominis est.	\p off: answer to 36's request (NRSVue no break)
+Matt.13.38	punct	edge	\v 38 Fundus est mundus. Bonum sēmen rēgiī sunt. Malæ herbæ sunt malī fīliī.	no comma between subject and verb (edge: Castellio's comma marks the resumption)
+Matt.13.47	punct	edge	\p \v 47 “Item simile est cæleste rēgnum jactō in mare ēverriculō, et cujusque modī rēs colligentī,	ēverriculō … colligentī is the dative after simile, not an ablative absolute: its commas off (edge)
+Matt.13.48	punct	high	\v 48 quod replētum subdūcunt in lītus, et sedentēs, quæ bona sunt, congerunt in vāsa, mala autem forās jaciunt.	2.4 relative clause marked off
+Matt.13.51	para, punct	high	\p \v 51 “Intellegitis hæc omnia?” inquit iīs Jēsūs. “Etiam, Domine,” inquiunt illī.	mid-verse \p off (one exchange); comma before vocative
+Matt.13.52	para	high	\v 52 Et ille: “Itaque,” inquit iīs, “omnis ērudītus, rēgnī cælestis rēs ēdoctus, similis est hominī patrīfamiliās, quī ex prōmptuāriō suō et recentia dēprōmit et vetera.”	\p off: same exchange (NRSVue 51–52 one paragraph)
+Matt.13.55	punct	high	\v 55 Nōnne hic est fabrī fīlius? Nōnne ejus māter ea est, quæ Marīa vocātur, ejusque frātrēs Jācōbus, et Jōsēs, et Simōn, et Jūdās?	2.4 relative clause marked off
+Matt.13.57	para	high	\v 57 Itaque in eō offendēbantur. At Jēsūs: “Nōn est,” inquit illīs, “vātēs inglōrius, nisi in suā patriā atque domō.”	mid-verse \p off (\p stands before \v; same scene)
+Matt.13.58	para	high	\v 58 Itaque nōn multa illīc ēdidit mīrācula, propter eōrum incrēdulitātem.	\p off: the scene's close (NRSVue no break)
+Matt.14.2	punct	high	\v 2 dīxit suīs eum esse Jōhannem Baptistam, quī revīxisset, ideōque eam mīrāculōrum efficāciam habēret.	no comma before acc. + inf.
+Matt.14.3	punct	high	\v 3 Cēperat enim Jōhannem Hērōdēs, et vīnctum dederat in custōdiam, propter Hērōdiadem, Philippī suī frātris uxōrem,	detached apposition marked off
+Matt.14.4	punct	high	\v 4 quod Hērōdī dīxisset Jōhannēs eī nōn licēre eam habēre.	no comma before acc. + inf.
+Matt.14.7	punct	high	\v 7 ut eī cum jūrejūrandō prōmīserit datūrum esse, quidquid ea postulāsset.	no comma before the infinitive
+Matt.14.9	punct	high	\v 9 Doluit rēx, sed propter jūsjūrandum et convīvās jussit eī darī.	no comma before et joining two nouns under one preposition
+Matt.14.13	punct	edge	\p \v 13 Eō audītō, Jēsūs discessit illinc, in nāvī, in dēsertum locum, seorsum. Quō audītō, secūtum est eum pedibus vulgus hominum ex urbibus.	comma closes the ablative absolute; new subject and action after seorsum: , → . (edge: ; possible)
+Matt.14.16	punct	high	\v 16 Quibus Jēsūs: “Nōn est opus, ut abeant,” inquit. “Præbēte vōs iīs, quod comedant.”	2.4 relative clause marked off
+Matt.14.17	punct	high	\v 17 At illī: “Nōn habēmus hīc nisi quīnque pānēs et duōs piscēs.”	no comma before et joining two objects
+Matt.14.19	punct	high	\v 19 Deinde jussā hominum multitūdine per grāmina discumbere, sūmptīs quīnque pānibus duōbusque piscibus, in cælum intuēns, laudēs ēgit, frāctōsque pānēs trādidit discipulīs, discipulī porrō multitūdinī.	no comma before -que joining two nouns
+Matt.14.22	punct	high	\p \v 22 Deinde statim coēgit Jēsūs suōs discipulōs nāvim cōnscendere et ante sē trājicere, dum ipse hominum multitūdinem dīmittit.	no comma before et joining two infinitives under one verb
+Matt.14.23	punct	high	\v 23 Multitūdine dīmissā, montem cōnscendit seorsum precandī grātiā. Vespere autem, cum sōlus illīc esset,	2.4 cum clause marked off
+Matt.14.30	punct	high	\v 30 Sed ventum cernēns vehementem, timuit, et summergī incipiēns, sīc exclāmāvit: “Domine, servā mē.”	vocative marked off
+Matt.14.31	punct	high	\v 31 Tum Jēsūs continuō, porrēctā manū, eum prehendit, et: “Ō parum fīdēns,” inquit eī, “cūr dubitāstī?”	2.4 ablative absolute marked off
+Matt.14.34	punct	high	\p \v 34 Ita trājectō lacū, vēnērunt in Gennezarethānum agrum.	comma closes the ablative absolute
+Matt.14.35	punct	high	\v 35 Eō cognitō, incolæ significārunt per omnem fīnitimam regiōnem, ut eī addūcerentur, quibuscumque male erat,	2.4 relative clause marked off
+Matt.14.36	punct	high	\v 36 eumque ōrābant, ut vel ejus togæ laciniam tangerent, ac quotquot tetigērunt, sānātī sunt.	2.4 ut clause marked off
+Matt.15.5	punct	high	\v 5 At vōs dīcitis, sī quis suō patrī mātrīve dīxerit sua dōnāria illī prōfutūra,	no comma before acc. + inf.
+Matt.15.6	punct	high	\v 6 nihil opus esse, ut patrem mātremve honōret. Atque ita vestrō īnstitūtō Deī præceptum rescidistis.	2.4 ut clause marked off
+Matt.15.13	quote	high	\v 13 At ille respondēns: “Omnis planta,” inquit, “quam meus Pater cælestis nōn plantāvit, exstirpābitur.	inquit outside the quotation marks
+Matt.15.17	punct	high	\v 17 “An nōndum intellegitis, quidquid in ōs intrat, id in ventrem ferrī et in lātrīnam ējicī?	no comma before et joining two infinitives with one subject
+Matt.15.20	punct	high	\v 20 Hæc sunt, quæ polluunt hominem. Sed inlōtīs manibus cibum capere nōn polluit hominem.”	relative clause marked off; no comma between the infinitive subject and its verb
+Matt.15.22	punct	high	\v 22 Et ecce mulier Chananæa, ab illīs profecta fīnibus, clāmābat ad eum hīs verbīs: “Miserēre meī, Domine Dāvīdide. Fīlia mea male furiāta est.”	! → . after a command and vocative (printed has a colon)
+Matt.15.23	punct	high	\v 23 Sed cum ille nihil eī respondisset, adgressī eum ejus discipulī sīc rogāre: “Absolve eam; clāmat enim pōne nōs.”	two main clauses joined in sense: , → ;
+Matt.15.26	punct	high	\v 26 ille sīc respondit: “Nōn convenit sūmere līberōrum pānem et objicere catellīs.”	no comma before et joining two infinitives
+Matt.15.28	punct	high	\v 28 Tum Jēsūs respondēns: “Ō mulier,” inquit eī, “magna est tua fīdūcia. Obtinētō, quod vīs.” Ita sānāta est ejus fīlia eādem illā hōrā.	2.4 relative clause marked off
+Matt.15.29	punct	high	\p \v 29 Illinc dīgressus Jēsūs vēnit ad lacum Galilææ, et cōnscēnsō monte, cōnsēdit ibi.	comma closes the ablative absolute (none after et)
+Matt.15.30	punct	high	\v 30 Ad eumque vēnit ingēns hominum multitūdō, quī sēcum habēbant claudōs, cæcōs, mūtōs, mutilōs et aliōs multōs, quōs ad Jēsū pedēs abjēcērunt, atque ille eōs sānāvit,	no comma before et closing the list of objects
+Matt.15.32	punct	high	\p \v 32 Jēsūs autem, advocātīs discipulīs suīs, dīxit: “Miseret mē hujus hominum multitūdinis, quī, jam trīduum apud mē hærentēs, nōn habent, quod comedant, et eōs dīmittere jejūnōs nōlō, nē dēfetīscantur in viā.”	2.4 participle phrase and relative clause marked off
+Matt.15.36	punct	high	\v 36 Sūmptōsque septem pānēs et piscēs, āctīs laudibus, frēgit, suīsque discipulīs trādidit, et discipulī multitūdinī,	no comma before et joining two objects

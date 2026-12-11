@@ -1,0 +1,73 @@
+id	kinds	confidence	usfm	reason
+Luke.19.3	punct	high	\v 3 Is, cum cōnārētur Jēsum vidēre, quis esset, neque præ hominum turbā posset, utpote quī esset statūrā parvus,	2.4 cum clause and indirect question marked off
+Luke.19.4	punct	edge	\v 4 præcurrit et in caprifīcum ascendit, ut eum vidēret; nam illāc trānsitūrus erat.	colon → ; before a nam reason (edge: colon of explanation?)
+Luke.19.5	punct	edge	\v 5 Ad eum locum ubi vēnit Jēsūs, suspexit, et eō vīsō sīc eī dīxit: “Zachæe, dēscende properē; hodiē enim mihi domī tuæ manendum est.”	colon → ; before the enim reason (edge, as 19:4)
+Luke.19.8	punct	high	\v 8 Zachæus vērō Dominum sīc adloquī īnstitit: “Scītō mē, Domine, dīmidium facultātum meārum largīrī pauperibus; quod sī quem ūllā rē fraudāvī, reddō quadruplum.”	colon → ; two joined clauses
+Luke.19.9	punct	high	\v 9 Tum Jēsūs eī dīcit salūtem eō diē partam esse eī domuī, quātenus ipse quoque Abrāhāmidēs esset.	no comma before acc. + inf.; verse-final colon → . (19:10 begins a sentence)
+Luke.19.10	punct	high	\v 10 Vēnisse enim Fīlium Hominis ad perdita quærenda atque servanda.	no comma before atque joining two gerundives
+Luke.19.12	punct	high	\v 12 Ait ergō: “Homō quīdam nōbilis, profectūrus in longinquam regiōnem, ut in rēgnī possessiōnem invāderet, deinde reditūrus,	participle phrase marked off both sides
+Luke.19.13	punct	high	\v 13 vocātīs suīs decem servīs, dedit decem minās, iīsque mandāvit, ut negōtiārentur, dōnec ipse revenīret.	comma before ut clause
+Luke.19.14	punct	high	\v 14 Ejus autem cīvēs eum ōderant; itaque missīs post eum lēgātīs, negārunt sē velle, ut is in sē rēgnāret.	colon → ; (consequence); comma before ut clause
+Luke.19.15	punct	high	\p \v 15 “Postquam ille rēgnum adeptus rediit, jussit ad sē servōs illōs arcessī, quibus argentum dederat, ut scīret, quid quisque negōtiandō lucrātus esset.	indirect question marked off
+Luke.19.17	punct	edge	\v 17 Cui ille: ‘Rēctē, bone serve; quoniam in tantillā rē fidēlis fuistī, habētō in decem oppida potestātem.’	colon after the vocative → ; (edge: or .)
+Luke.19.20	punct	high	\v 20 Item vēnit alius: ‘Domine,’ inquit, ‘ecce mina tua, quam ego in linteō compositam habuī.	verse-final colon → . (19:21 Metuēbam enim begins a sentence)
+Luke.19.24	punct	high	\v 24 ‘Auferte eī minam,’ inquit iīs, quī aderant, ‘et eī date, quī decem minās habet.’	relative clauses marked off
+Luke.19.25	punct	high	\v 25 At illī: ‘Domine, habet decem minās.’	vocative comma
+Luke.19.26	punct	edge	\v 26 ‘Ergō scītōte omnī habentī dandum esse,’ inquit; ‘nōn habentī autem, etiam quod habet, auferendum.	colon after inquit → ; (contrast, not speech; edge)
+Luke.19.29	para punct	edge	\p \v 29 Ut autem prope Bēthphagem et Bēthaniam vēnit ad montem, quī vocātur Olīvārum, mīsit discipulōrum suōrum duōs cum hīs mandātīs:	new place: \p (NRSVue 29; edge, 19:28 left a one-sentence paragraph); relative marked off
+Luke.19.30	punct	high	\v 30 “Īte in vīcum, quī est ē regiōne, in quem ingredientēs, inveniētis asellum vīnctum, quem nēmō umquam hominum īnsēdit. Eum solvitōte et addūcitōte.	relative marked off; colon → . (new command)
+Luke.19.31	punct	high	\v 31 Quod sī quis vōs, cūr solvātis, interroget, sīc eī dīcētis Dominō eum opus esse.”	indirect question marked off; no colon before acc. + inf.
+Luke.19.32	punct	high	\v 32 Igitur profectī, quī erant missī, invēnērunt, quod iīs ille dīxerat.	relative clauses marked off
+Luke.19.35	punct	high	\v 35 eumque ad Jēsum addūxērunt. Et injectīs in asellum suīs vestīmentīs, eō Jēsum imposuērunt.	colon → . (new action)
+Luke.19.38	punct	edge	\v 38 “\qt Bene sit venientī rēgī in nōmine Dominī;\qt* pāx in cælō, et glōria in suprēmīs.”	colon → ; between two acclamations (edge)
+Luke.19.39	punct	high	\v 39 At quīdam Pharisæōrum ex turbā dīxērunt eī: “Magister, objūrgā tuōs discipulōs.”	vocative comma
+Luke.19.41	punct	high	\p \v 41 Deinde, ut propius accessit, vīsā urbe dēplōrāvit eam, dīcēns:	ut clause marked off both sides
+Luke.19.42	punct	edge	\v 42 “Ō sī scīrēs tū, et quidem hāc ipsā tuā diē, quæ tibi salūtī forent! Sed nunc tuōs latent oculōs.	ō exclaims: colon → ! and capital (edge)
+Luke.19.44	form punct	high	\v 44 tēque et tuōs in tē nātōs complānābunt, nec in tē lapidem lapidī impositum relinquent, quoniam tempus, quō tuī habita cūra fuerit, nōn nōverīs.”	S/form: printed habita cura (nominative subject of fuerit), not abl. habitā cūrā; colon → , before quoniam
+Luke.19.45	punct	high	\p \v 45 Deinde, in fānum ingressus, cœpit vēndentēs [in eō et ementēs] ējicere, dīcēns iīs:	participle phrase marked off
+Luke.19.46	punct	high	\v 46 “Scrīptum est: \qt ‘Mea domus supplicātiōnis domus est’;\qt* at vōs ex eā \qt ‘latrōnum spēluncam’\qt* fēcistis.”	no comma between subject and predicate; colon → ; before at
+Luke.19.47	para punct	edge	\p \v 47 Docēbat autem cotīdiē in fānō. Pharisæī\f + \fr 19:47 \ft Græcē οἱ ἀρχιερεῖς, ‘pontificēs’.\f* vērō et Scrībæ eum perimere cōnābantur, nec nōn populī prīmāriī.	\p: summary turns (NRSVue 47; edge); verse-final colon → . (19:48 Sed begins a sentence)
+Luke.20.1	punct	high	\p \v 1 Quōdam autem illōrum diērum, eō populum in fānō docente ac īnstituente, adfuērunt pontificēs et scrībæ cum senātōribus, eumque sīc adlocūtī sunt:	2.4 ablative absolute with words of its own marked off
+Luke.20.2	punct	high	\v 2 “Dīc nōbīs, quā potestāte ista faciās, aut quis tibi potestātem istam dederit.”	indirect questions after Dīc: ? → .
+Luke.20.4	punct	high	\v 4 Jōhannis baptisma ā cælōne erat an ab hominibus?”	no comma before an
+Luke.20.6	punct	edge	\v 6 Sīn ab hominibus dīxerimus, ūniversus populus nōs lapidābit; persuāsum est enim eī Jōhannem esse vātem.”	no comma before acc. + inf.; colon → ; before the enim reason (edge, as 19:4)
+Luke.20.7	punct	high	\v 7 Itaque respondērunt sē nescīre unde.	no comma before acc. + inf.
+Luke.20.11	punct	high	\v 11 Ille alterum item servum mīsit, et illī eum quoque, verberātum et contumēliā adfectum, dīmīsērunt inānem.	participle phrase marked off; no comma before et joining the participles
+Luke.20.13	punct	high	\v 13 Tum vīneæ dominus: ‘Quid agam?’ inquit. ‘Mittam fīlium meum cārissimum; fortassis hunc vīsum reverēbuntur.’	new sentence after the question and its inquit: . and capital; colon → ;
+Luke.20.14	punct	edge	\v 14 At colōnī eō vīsō sīc inter sēsē dīcere: ‘Hic est hērēs; agite perimāmus eum, ut nostra fīat hērēditās.’	no comma between subject and verb (bare ablative absolute); colon → ; (consequence; edge)
+Luke.20.19	punct	high	\p \v 19 Igitur pontificēs et scrībæ eī manūs injicere eādem hōrā cōnātī sunt. Intellēxērunt enim eum adversum sē illud exemplum dīxisse; sed populum timuērunt.	no comma before acc. + inf.; colon → ; before sed
+Luke.20.20	para	edge	\p \v 20 Itaque illud observārunt, ut mitterent ēmissāriōs, quī sē virōs bonōs simulārent, ut eum verbīs caperent, atque ita magistrātuī et prætōris potestātī trāderent.	new episode (the tribute question): \p, NRSVue 20 (edge)
+Luke.20.21	punct	high	\v 21 Atque hī sīc eum interrogārunt: “Magister, scīmus tē rēctē dīcere ac docēre, neque persōnæ ratiōnem habēre, sed vērē dīvīnam vītæ viam docēre.	no comma before ac joining two infinitives
+Luke.20.22	punct	high	\v 22 Licetne nōbīs Cæsarī tribūtum pendere an nōn?”	no comma before an
+Luke.20.23	punct	edge	\v 23 At ille, eōrum versūtiam intellegēns, [“Quid mē temptātis?”] inquit:	participle phrase marked off; colon before the bracket removed so the verse reads without it (edge)
+Luke.20.24	punct	high	\v 24 “Ostendite mihi dēnārium. Cujus habet imāginem et titulum?” “Cæsaris,” inquiunt illī respondentēs.	no comma before et joining two objects
+Luke.20.33	punct	high	\v 33 Igitur in resurrēctiōne cujus eōrum futūra est uxor, cum septem eam in mātrimōniō habuerint?”	flag: the cum clause belongs to the question; ? moved to its end
+Luke.20.34	punct	high	\v 34 Et Jēsūs iīs ita respondit: “Hujus vītæ hominēs et dūcunt uxōrēs et nūbunt.	verse-final colon → . (20:35 At quibus begins a sentence)
+Luke.20.35	punct	high	\v 35 At quibus vītam illam adsequī et ex mortuīs surrēxisse contigit, iī nec dūcunt uxōrēs nec nūbunt,	no comma before et joining infinitives; none in a nec … nec pair
+Luke.20.37	punct	high	\v 37 Mortuōs autem resurgere etiam Mōsēs indicāvit in rubō, ubi Dominum dīcit Abrāhāmī Deum et Isaacī Deum et Jācōbī Deum.	no comma between the acc. + inf. object and its verb; none in an et … et list
+Luke.20.41	punct	high	\p \v 41 Et ille: “Quī fit, ut dīcant Chrīstum Dāvīde prōgnātum fore?	comma before ut clause; none before acc. + inf.
+Luke.20.44	punct	high	\m \v 44 Quod sī eum Dāvīd Dominum vocat, quī fit, ut sit eō prōgnātus?”	comma before ut clause
+Luke.20.46	punct	edge	\v 46 “Cavēte Scrībās, quī stolātī libenter ambulant, et in forīs salūtātiōnēs et in collēgiīs prīmās sessiōnēs et prīmās in cēnīs accubitiōnēs amant.	no commas in the et … et list; verse-final colon → . (20:47 Quī begins a sentence; edge)
+Luke.21.3	punct	edge	\v 3 “Hoc certō vōbīs dīcō: hanc viduam plūrimum omnium contulisse.	no comma before acc. + inf.; colon since Hoc leads up to it (edge: or no stop)
+Luke.21.4	punct	high	\v 4 Nam omnēs hī ex eō, quod sibi supererat, contulērunt in dīvīna dōnāria; at hæc ex inopiā suā, quidquid facultātum habēbat, contulit.”	relative marked off; colon → ; before at
+Luke.21.5	punct	high	\p \v 5 Item quibusdam dē fānō dīcentibus pulchrīs esse lapidibus et dōnāriīs ōrnātum, dīxit:	no comma before acc. + inf.
+Luke.21.6	punct	high	\v 6 “Vidētis hæc? Veniet diēs, cum nūllus lapidī lapis impositus relinquētur, quī nōn dissolvātur.”	flag: capital after ?
+Luke.21.7	punct	high	\v 7 Et illī eum interrogantēs: “Magister,” inquiunt, “quandō igitur ista fīent? Et quō signō ista futūra significābuntur?”	flag: capital after ? (et is not an alternative)
+Luke.21.8	note punct	edge	\v 8 Et ille: “Vidēte,” inquit, “nē dēcipiāminī. Multī enim venient meō nōmine, quī sē eum esse dīcant; et quidem tempus īnstat\f + \fr 21:8 \ft Græcē λέγοντες· Ἐγώ εἰμι καί· Ὁ καιρὸς ἤγγικεν, ‘dīcentēs: Ego sum, et: Tempus īnstat’.\f*. Nōlīte igitur eōs adsectārī.	R: in the Greek the impostors say the time is near; the Latin reads as Jesus' own word (edge: needed?); colon → ;
+Luke.21.9	punct quote	edge	\v 9 Cum vērō bella et sēditiōnēs audiētis, nōlīte expavēscere; oportet enim hæc omnia prius fierī, sed nōn continuō fīnis erit.	colon → ; (enim; edge as 19:4); colon → , before sed; speech runs on into the new paragraph at 21:10 (its own inquiēbat): ” removed
+Luke.21.12	para quote	edge	\p \v 12 “Sed ante hæc omnia injicientur vōbīs manūs, et vexābiminī, inque collēgia et custōdiās trādēminī, atque ad rēgēs et prætōrēs meī nōminis causā perdūcēminī.	new section (persecutions before the end): \p reopened with “, NRSVue 12 (edge); verse-final colon → . (21:13 Id quod begins a sentence)
+Luke.21.14	punct	high	\v 14 Igitur animum indūcite causæ dictiōnem nōn præmeditārī.	no comma before the infinitive
+Luke.21.16	punct	high	\v 16 Prōdēminī autem etiam ā parentibus et frātribus et cognātīs et amīcīs, quī vestrum nōnnūllōs necābunt,	no commas in an et … et list
+Luke.21.19	form punct	high	\v 19 Vestrā patientiā vestræ salūtī cōnsulite.	S/form: ablative of means (Greek ἐν τῇ ὑπομονῇ), printed Vestra patientia without accents; nominative makes no sense with cōnsulite; comma then drops
+Luke.21.20	punct	high	\p \v 20 “Cum autem circumdatam exercitibus Hierosolymam vidēbitis, tum scītōte ejus īnstāre vāstitātem.	no comma before acc. + inf.
+Luke.21.21	punct	high	\v 21 Tum quī erunt in Jūdæā, fugiant in montēs; et quī erunt in ejus mediō, discēdant; et quī in agrīs erunt, nē intrent in eam.	colons → ; between three parallel commands
+Luke.21.22	punct	high	\v 22 Nam suppliciī tempora erunt illa, ut ēveniant omnia, quæ scrīpta sunt.	relative marked off
+Luke.21.23	punct	high	\v 23 Hei uterum ferentibus et lactantibus per ea tempora! Nam hæc regiō graviter premētur, et in hunc populum atrōciter sæviētur,	hei exclaims: . → !
+Luke.21.25	form punct	high	\p \v 25 “Et erunt signa in sōle et lūnā et sīderibus, et in terrīs tantus gentium angor trepidantium, marī undīsque resonantibus,	S/form: lūna → lūnā, ablative after in (Greek σελήνῃ); no comma in the et … et list
+Luke.21.26	punct	edge	\v 26 ut hominēs, eōrum metū et exspectātiōne, quæ orbī immineant, exanimentur; nam cælestēs potestātēs concutientur.	colon → ; before nam (edge, as 19:4)
+Luke.21.28	punct	high	\v 28 Hīs autem fierī incipientibus, suspicitōte, et capita attollitōte, quoniam vestra īnstābit līberātiō.”	ablative absolute with words of its own marked off
+Luke.21.29	punct	high	\p \v 29 Tum iīs similitūdinem dīxit: “Cernite fīcum et omnēs arborēs:	no comma before et joining two objects
+Luke.21.32	punct	edge	\v 32 Hoc vōbīs cōnfirmō: nōn prius esse præteritūram ætātem hanc, quam fīant omnia.	no comma before acc. + inf.; colon as in 21:3 (edge)
+Luke.21.34	punct	high	\p \v 34 “Vērum cavēte, nē forte obruantur animī vestrī crāpulā et ēbrietāte et hujus vītæ cūrīs, atque ita vōs nec opīnantēs illa diēs opprimat.	comma before nē clause; no comma in the et … et list; colon → , (opprimat still depends on nē)
+Luke.21.36	punct	high	\v 36 Vigilāte igitur, omnī tempore ōrantēs, ut vōbīs hæc omnia ēventūra effugere liceat et cōram Fīliō Hominis cōnsistere.”	no comma before et joining two infinitives
+Luke.21.37	para punct	edge	\p \v 37 Ita interdiū docēbat in fānō; in noctēs autem exībat, et in monte, quī vocātur Olīvārum, versābātur.	the discourse ends, narrative summary: \p (NRSVue 37; edge); colon → ; (contrast)

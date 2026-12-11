@@ -2,6 +2,57 @@
 
 ## Now
 
+- **Judith settled** (2026-12-11, your "Yes, as recommended"; decision 95): `text/JDT.usfm`, `\mt1 Jūditha`, 344 verses in
+  1738's own numbering (decision 90), prose with the song (16:1–18) as verse, two notes (1:1 the head note on his *L.*…*G.* marks,
+  dropped from the edited text as Tobit's; 7:17 *Mōabītæ*, his own change); 1573's *Argumentum* left to the front matter; four slips
+  in settled books corrected (2 Kgs 25:30, Jer 52:34 *penū*; Isa 5:24 *contempserint*; Ezek 16:31 *neglegendō*). Summary
+  `data/review/jdt1-16-edition.md`. Read on 1738's leaves 586–605 by ten readers; phase 2 by four verse readers, a notes reader and a
+  proofreader (`jdt1-16-phase2/STATUS.md`). Next in the Apocrypha: Esther's Greek additions follow on 1738's leaf 606 (check how
+  Castellio's order and the settled Esther treat them), then the books after. Not committed.
+- **3 Esdras settled** (2026-12-11, your "Yes, as recommended"; decision 94): `text/1ES.usfm`, `\mt1 Esdræ` / `\mt2 Liber
+  Tertius`, 451 verses in 1738's own numbering (decision 90), prose, six notes (the head note on his *G. L.* and his judgment of a
+  lost Hebrew; 1:38; 2:12 Sasbasar; 5:9; his margins at 8:5 and 9:50); Sasbasar's three forms and the lists' Arabic numerals kept
+  as printed; 1573's *Argumentum* left to the front matter; *ineunte vēre* corrected at 1 Chr 20:1, 1 Kgs 20:22, 20:26
+  (`vere-ablative.md`). Summary `data/review/1esd1-9-edition.md`. Read on 1738's leaves 554–570 by nine readers; phase 2 by four
+  verse readers, a notes reader and a proofreader (`1esd1-9-phase2/STATUS.md`). Next in the Apocrypha: Judith (1738 leaves
+  586–605). Not committed.
+- **Tobit settled** (2026-12-10, your "Yes, settle it"): `text/TOB.usfm`, *Tōbīās*, 330 verses in 1738's own numbering
+  (decision 90) with 1:0 a `\d` heading, prose with the hymn of chapter 13 as verse, five notes (decision 93), Castellio's marks dropped
+  and his 13:6 remark a note (decision 92); summary `data/review/tob1-14-edition.md`. The first book of the Apocrypha. Read on 1738's
+  leaves 571–586 by eight readers; phase 2 by three verse readers, a notes reader and a proofreader (`tob1-14-phase2/STATUS.md`).
+  On settling, the printed text's 1:0 marker set as `\d` (`tob-orig-fixes.md`). Castellio's preface to Tobit left to the front
+  matter for now. 3 Esdras settled 2026-12-11 (above). Not committed.
+- **The final audit's pilot on Mark: done, applied, 59 edge cases for you** (2026-12-09). All 16 chapters read
+  (`data/review/audit/Mark/r1–r6`): 361 verses changed, 302 of them (450 Apply lines) applied under your standing
+  order (`data/review/mark-audit.md`), gold rebuilt, tests pass. No slips in the edited text, only Castellio's
+  own words. **Edge cases**, in the file's last section, with an empty Decision line: 1:1 *Deī Fīliī* (bracket, note
+  or leave); notes at 6:20 (*πολλὰ ἠπόρει*) and 7:19 (*καθαρίζων*, Jesus declaring all foods clean), and one Sonnet
+  raised at 1:41 (*ὀργισθείς*); **short TR-only phrases bracketed under decision 52** (9:24, 9:38, 9:45, 10:29, 11:10,
+  12:30, 13:8, 13:11, 13:33; 8:26 went in as high), and how short a phrase may stay unbracketed; paragraph breaks
+  added or removed (5:11–40, 6:6–47, 7:9, 9:9–38, 10:41, 13:3, 14:22, 15:12, 15:40); sentences without a main verb
+  joined to the verse before (6:19–20, 7:18–19, 13:35–36); *Heu! Quid* (1:24), *Hei …!* (13:17); colons after *Hoc
+  vōbīs cōnfirmō* (11:23, 13:30); a dozen comma calls. Still open: *circumsedeō* in Mark against *circumsideō* in Luke,
+  Joshua, 1 Kings. **Printed text**: `data/review/mark-orig-fixes.md`, four OCR misreadings checked on the 1573
+  pages (1:12 *Statimque*, 2:1 *Cum*, 3:1 *Ingressus est*, 4:40 *habeatis?*), waiting for your acceptance.
+  **Sonnet against Opus** (`docs/audit-plan.md` §4.1): on Mark 1 Sonnet found half the rows, applied the comma rule
+  wrongly three times and held no edge case as a row, at about the same share of the window; recommended Opus for
+  every reader. Cost under the lean brief: about 48k tokens and 1.2% of the 5-hour window a chapter.
+- **The final audit: plan revised to your answers** (2026-12-09), `docs/audit-plan.md` §0: the text changes only for
+  slips (misprint, typo, OCR, spelling); other differences from the NRSVue, the primary yardstick, may get a note;
+  every verse of every book read; high-confidence fixes applied under your standing order, only edge cases to you;
+  punctuation, capitals and paragraph breaks judged in the same pass; the New Testament first, Mark as the pilot.
+  **Style rules approved** (decision 91, your "fully update punctuation to modern Latin edition standards"):
+  `docs/style-rules.md`, commas included, applied in the same pass. **The pilot on Mark, begun** (2026-12-09): Mark
+  1–4 read by two readers (`data/review/audit/Mark/r1–r2`), 76 verses changed, 115 Apply lines in
+  `data/review/mark-audit.md`, all matching, none applied. No slips in the edited text; printed-text misreadings to
+  check on the page: 1:12 *Statiinque*, 4:40 *habeatiss*, 3:1 *ingressus, est)*. Edge cases so far: 1:1 *Deī Fīliī*
+  (bracket, note, or leave?), 1:24 *Heu! Quid* or *Heu, quid*; *circumsedeō* in Mark against *circumsideō* in Luke,
+  Joshua, 1 Kings. Cost: about 6–8% of the 5-hour window a chapter, so blocks of three or four chapters. The tools are
+  built (`python -m pipeline audit`; flags in `data/review/audit/`, reading packets in `build/audit/`). They work from
+  the printed text already read and the stored witnesses, with no new OCR; page images only where those disagree
+  (`docs/audit-plan.md` §3.1). Their first run found speeches never closed in Genesis (1:26, 6:21, 9:27). The 266
+  words where the edited and printed texts differ turned out, on sorting, to be the printers' own misprints, kept in
+  the printed text and already corrected in the edited one; three are left to check on the page.
 - **The -ias names made long, applied** (2026-12-09, your "Apply both sections"): `data/review/ias-names.md`. Every
   name from Hebrew *-yāh* with a consonant before the *i* now has *-īās*, *-īæ*, *-īam*, *-īā*: 74 names, 617 words
   in 21 books (*Ezechīās*, *Āzarīās*, *Tōbīās*, *Abdīās*, *Sophonīās*, *Ochozīās*, *Godolīās*…), with Obadiah's and
@@ -1370,6 +1421,12 @@
 | 86 | 2026-11-22 | ***adsistō*, *adsector*, *adstruō* keep *ad-*; *commīnctor*, *cæcūtiō*, *Adarezerō*** (Nathan: "let's add adsisto to the exceptions, and fix it where it was already applied differently", "Enforce adsectat-", leaning to *adstruō* as Gaffiot heads it once *astrum* left the count, "Yes, fix the settled ones"): narrows decision 37 as decision 81 did; stem rules respell assimilated forms back; ten settled words respelled (`data/review/spelling-2026-11-22.md`). |
 | 87 | 2026-11-23 | ***adstringō* keeps *ad-*; *īnfestus* with a short *e*** (Nathan: "‘adstringo’ seems to be more common in the corpus, right? So should we add it to the exceptions? I think I prefer ‘īnfestus’, since the second syllable length is somewhat uncertain. Apply everything else as recommended"): narrows decision 37 as decisions 81 and 86 did; 47 settled words respelled, among them 1 Kgs 19:16 *Namsis*, Matt 1:9–10 *Ezeciās*, Gen 31 *Syr-*, Deut 28:55 *artā* (`data/review/spelling-2026-11-23.md`). |
 | 89 | 2026-11-30 | **Prefix assimilation by the classical evidence** (Nathan, in a side session: "I want to follow the classical evidence as best as possible. Where evidence is sparse or mixed for individual words, draw on the larger patterns to try to maintain consistency", then "No, let's just go with your proposals based on the corpus evidence … update these spellings in Job, and the rest of the Bible, and save these standards for future readings"; confirmed in the Job session, "Apply it all, then settle"; `data/review/assimilation-classical.md`, evidence `assimilation-survey.md`): every compound of *ad-*, *con-*, *in-*, *ob-*, *sub-* spelled as the classical authors mostly spell it, stem by stem: a clear classical majority (≥2:1, ≥20 hits) unless Cicero clearly disagrees; else a clear Cicero majority (≥2:1, ≥10); else the context's pattern: *ad-* kept before *f, g, l, n, q, s* + vowel, *st*, assimilated before *c, p, r, sp, sc, t*; *con-* kept before *l*, assimilated before *m, p, b, r*; *in-* kept before *l, r*, assimilated before *m, p, b*; *ob-* assimilated; *sub-* assimilated but before *r*. **Replaces decision 37's *ad-* assimilated and widens 81, 86, 87.** The settled text respelled in 1,493 words of 1,415 verses in 43 books (*adloquor, adgredior, conlocō, adferō, adficiō, adsum, inlūstrō, inritus, summittō* …; gold rebuilt); 262 rule rows rejected, 5 changed, 92 stem rules added; Job 15:8 *adlēxistī* (the classical perfect), 19:8 *obsæpsit*. The printed texts keep Castellio's spelling. |
+| 90 | 2026-12-09 | **The Apocrypha on 1738, in Castellio's own numbering** (Nathan: "Yes, as recommended", on `data/review/tob1-14-transcription.md`): the base edition for the whole Apocrypha is 1738 (Leipzig), as for the Old Testament; Tobit keeps 1738's verse numbering (329 verses, Castellio's own, which Wikisource follows; the Vulgate has 298, the Greek and the KJV Apocrypha 245), not versified, with Vulgate and LXX maps in phase 2. The repo's KJV table has no Apocrypha. The other books of the Apocrypha likewise keep 1738's numbering unless it proves to be the KJV's. Tobit's printed text approved the same day → `text/orig/TOB.usfm`. |
+| 91 | 2026-12-09 | **Punctuation to modern Latin edition standards, in the audit's one pass** (Nathan: "I want to fully update punctuation to modern Latin edition standards. You are already reading every verse anyway, so let's just add these standards to your output." on `docs/style-rules.md`): colons, semicolons, commas, capitals and paragraph breaks throughout the edited text as modern critical editions set them (Teubner's syntactic practice where editions differ): commas mark off every subordinate clause, ablative absolute, participle with words of its own, vocative and parenthesis, and none stand between subject, verb and object; colons only before speech, an explanation, a list or a title; `!` only where the Latin exclaims; paragraphs by the Latin, Castellio's own breaks, the NRSVue, and the BSB for a tie. Applied under the standing order of the audit (only edge cases to Nathan); `brief.md` Layout points to the rules. The printed text keeps Castellio's marks. |
+| 92 | 2026-12-09 | **Tobit's marks and Castellio's 13:6 remark** (Nathan, answering Claude's two questions): the *G.*, *L.*, *H.* marks (160 lines in 84 verses) dropped from the edited text, their words kept, with **one note** at the head of the book explaining them, not one per passage as Esther and Proverbs; his parenthesis inside 13:6, *(Hactenus ex hebræo. …)*, taken out of the verse and given as a note there. The printed text keeps both. Applied to the draft: `data/review/tob1-14-draft-fixes.md` §1–2 (§3, two printing slips). |
+| 93 | 2026-12-10 | **Tobit's notes, Castellio's parentheses, and the Apocrypha's order** (Nathan, answering Claude's three questions, all as recommended): Tobit's five notes accepted (`data/review/tob1-14-phase2/notes.md`: the head note on his marks from his own preface in 1554/1573, his 13:6 remark, 3:7 *Sara*/*Zara*, 4:19 his annotation on the graves, 14:14 *Aquicar* = *Achior* = *Achiacharus*); his long parentheses, which the preface says mark ill-fitting passages (*his notis ( )*), **kept** in the edited text (6:19–20, 7:10–14, 8:4–6, 11:16–19, 12:7–8), the head note naming them; **the Apocrypha in Castellio's printed order**: 1554, 1573 and 1738 all put 3 Esdras after Nehemiah and before Tobit (decision 55's "after Malachi" was wrong for 3 Esdras), the rest checked book by book as each is reached. |
+| 94 | 2026-12-11 | **3 Esdras settled** (Nathan, "Yes, as recommended", on `data/review/1esd1-9-edition.md`): its six notes accepted (`1esd1-9-phase2/notes.md`); Sasbasar's three forms (*Abassarō* 2:12, *Sannabassarō* 2:15, *Sanabassar-* 6:18, 6:20) kept as printed with the 2:12 note, against decision 88's one form, since they are Castellio's from the Greek; the Arabic numerals of the lists kept as printed (1573 and 1738); 1573's *Argumentum* left to the front matter, as Tobit's preface; *ineunte vēre* (ablative of *vēr*) corrected in three settled verses (`vere-ablative.md`); title `\mt1 Esdræ` / `\mt2 Liber Tertius`. |
+| 95 | 2026-12-11 | **Judith settled** (Nathan, "Yes, as recommended", on `data/review/jdt1-16-edition.md`): Castellio's 241 *L.* … *G.* marks dropped from the edited text with one head note (as Tobit's decision 92); two notes accepted (1:1 head note; 7:17 *Mōabītæ*), none at 7:2; 1573's *Argumentum in Iuditham* left to the front matter; four slips in settled books corrected (`settled-slips-jdt-proof.md`); title `\mt1 Jūditha`. |
 
 ## How to run
 

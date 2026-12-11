@@ -1,0 +1,47 @@
+id	kinds	confidence	usfm	reason
+Matt.25.1	punct	high	\p \v 1 “Tunc similiter accidet in rēgnō cælestī atque in decem virginibus, quæ, sūmptīs suīs lucernīs, profectæ sunt obviam spōnsō.	2.4 ablative absolute marked off (as in 25:3)
+Matt.25.2	punct	high	\v 2 Erant autem eārum quīnque stultæ et totidem prūdentēs,	no comma before et joining words that share erant
+Matt.25.4	punct	high	\v 4 at prūdentēs oleum cum lucernīs sūmpsērunt in suīs vāsīs.	no comma between subject and verb
+Matt.25.6	punct	high	\v 6 Deinde mediā nocte clāmor exstitit: ‘Adventat spōnsus. Prōdite eī obviam.’	! only where the Latin exclaims: none here, and none after a command
+Matt.25.10	punct	edge	\v 10 Euntibus autem illīs ad emendum, vēnit spōnsus, cum quō, quæ parātæ erant, ingressæ sunt ad nūptiās, clausæque sunt forēs.	relative quæ parātæ erant marked off both sides (edge: comma after the connecting cum quō)
+Matt.25.14	punct	high	\p \v 14 “Quemadmodum homō quīdam, peregrē profectūrus, vocāvit servōs suōs, iīsque facultātēs suās trādidit.	2.4 participle with words of its own marked off; no comma between subject and verb
+Matt.25.21	punct	high	\v 21 Et Dominus: ‘Rēctē,’ inquit eī, ‘serve bone et fidēlis. Ego tē, quī in paucīs fidēlis fuerīs, multīs præficiam. Ingredere in Dominī tuī voluptātem.’	no ! after a vocative: ! → .
+Matt.25.23	punct	high	\v 23 Et Dominus: ‘Rēctē,’ inquit eī, ‘serve bone et fidēlis. Quoniam tū in paucīs fīdus fuistī, ego tē multīs præficiam. Ingredere in Dominī tuī voluptātem.’	no ! after a vocative: ! → .
+Matt.25.24	punct	high	\v 24 Quī vērō ūnum talentum accēperat, accessit et ipse et, ‘Domine,’ inquit, ‘sciēbam tē hominem esse sevērum, quī et metās, ubi nōn sēmināstī, et inde colligās, ubi nōn impendistī.	ubi clauses marked off both sides
+Matt.25.26	punct	edge	\v 26 At Dominus eī respondēns: ‘Nēquam,’ inquit, ‘et ignāve serve, cum scīrēs mē et metere, ubi nōn sēmināvī, et inde colligere, ubi nōn impendī,	no ! after a vocative (edge: ! → , since the cum clause runs into dēbuistī 25:27; or . with Cum); no comma before acc. + inf. after scīrēs; ubi clauses marked off
+Matt.25.27	form punct	high	\v 27 dēbuistī meam pecūniam committere mēnsāriīs, ita ego, cum vēnissem, meum cum fēnore recēpissem.	fænore → fēnore (Gaffiot fēnus; the text has fēnus/fēnore in Lev, Neh, Prov, Ezek; macron tool: fænore no source); cum clause marked off
+Matt.25.28	punct	high	\v 28 Quamobrem auferte eī talentum, et eī date, quī habet talenta decem.	relative clause marked off
+Matt.25.29	punct	high	\v 29 Nam omnī habentī dabitur, ita ut abundet; ab eō vērō, quī nōn habet, etiam quod habet auferētur.	relative clause quī nōn habet marked off both sides
+Matt.25.33	punct	high	\v 33 statuetque ovēs ad dextram suam, hædōs autem ad lævam.	stray comma between hædōs and autem
+Matt.25.34	punct	high	\v 34 Deinde dīcet rēx iīs, quī erunt ad ejus dextram: ‘Adeste, beātī Patris meī, possidēte parātum vōbīs rēgnum ab orbe conditō.	relative clause marked off; vocative marked off
+Matt.25.37	punct	high	\v 37 Tum jūstī sīc eī respondēbunt: ‘Domine, quandō tē vīdimus ēsurientem, ut pāverīmus? aut sitientem, ut pōtum dederīmus?	no capital after ? before an alternative (aut)
+Matt.25.38	punct	high	\v 38 Quandō autem tē vīdimus hospitem, ut accēperīmus? aut nūdum, ut vestierīmus?	no capital after ? before an alternative (aut)
+Matt.25.44	punct	high	\v 44 Tum illī quoque sīc eī respondēbunt: ‘Domine, quandō tē vīdimus ēsurientem aut sitientem aut hospitem aut nūdum aut ægrum aut vīnctum, neque subvēnimus?’	no comma before aut joining words that share vīdimus
+Matt.25.45	punct	high	\v 45 Quibus ille sīc respondēbit: ‘Profectō, inquam vōbīs, quātenus vel minimō hōrum nōn fēcistis, mihi nōn fēcistis.’	inquam marked off as a parenthesis
+Matt.26.3	para punct	edge	\p \v 3 Tunc coiērunt pontificēs [et scrībæ] et senātōrēs populī in ātrium pontificis, quī dīcēbātur Caiāphās,	no comma before et joining subjects that share coiērunt (the comma after populī went with them); edge: \p, the scene turns from Jesus' words to the plot (NRSVue breaks here)
+Matt.26.4	punct	high	\v 4 et cōnsultārunt dē Jēsū fraudulenter capiendō ac interficiendō.	no comma before ac joining two gerundives
+Matt.26.13	punct	high	\v 13 Prō certō habētōte fore, ut, ubicumque pūblicābitur euangelium hoc per tōtum orbem, dīcātur id quoque, quod ea fēcit, ad ejus memoriam.”	no comma before the infinitive; fore, ut (as Mark 14:30 in the audit); ubicumque clause marked off
+Matt.26.17	punct	high	\p \v 17 Prīmō autem Azȳmālium diē, discipulī Jēsum convēnērunt, quærentēs, ubinam vellet, ut eī Pascha epulandum parārent.	indirect question marked off; ut completing vellet
+Matt.26.19	punct	high	\v 19 Igitur fēcērunt discipulī, ut iīs mandāverat Jēsūs, et Pascha præparārunt.	ut (as) clause marked off
+Matt.26.21	punct	high	\v 21 epulantibus iīs dīxit: “Certō scītōte fore, ut ūnus vestrum mē prōdat.”	no comma before the infinitive; fore, ut
+Matt.26.24	punct	high	\v 24 Abit quidem Fīlius Hominis, quōmodo dē eō scrīptum est. Sed væ hominī illī, per quem Fīlius Hominis prōdendus est. Satius fuisset hominī illī nōn nāscī.”	no comma before an infinitive
+Matt.26.29	punct	high	\v 29 Sīc autem habētōte nōn mē dehinc bibitūrum esse dē hōc frūctū vīteō, usque ad illam diem, quā eum bibam vōbīscum novum in rēgnō Patris meī.”	no comma before acc. + inf.
+Matt.26.34	punct	high	\v 34 Et Jēsūs: “Hoc tibi cōnfirmō,” inquit eī, “fore, ut hāc ipsā nocte, priusquam gallus cantet, tū mē ter negēs.”	fore, ut; the full stop inside the closing quotation mark (was negēs”.)
+Matt.26.37	punct	high	\v 37 Tum adsūmptō Petrō et duōbus Zebedæī fīliīs, dolēre cœpit atque angī.	no comma before et inside the ablative absolute
+Matt.26.39	punct	high	\v 39 Deinde paululum prōgressus, prōnus prōcidit, et hunc in modum supplicat: “Mī Pater, sī fierī potest, fac, ut effugiam hoc pōculum; quamquam nōn ut ego volō, sed ut tū.”	ut completing fac
+Matt.26.41	punct	high	\v 41 Vigilāte et ōrāte, nē intrētis in temptātiōnem. Spīritus quidem prōmptus est, sed carō īnfirma.”	capital after . (flag; 1573 prints spiritus lowercase after its period)
+Matt.26.46	punct	high	\v 46 Surgite, eāmus. Ēn adest meus prōditor.”	no ! after commands
+Matt.26.47	punct	high	\p \v 47 Adhūc eō loquente, ecce aderat Jūdās, ūnus ex duodecim, et ūnā cum eō ingēns multitūdō, cum gladiīs et fūstibus, ā pontificibus senātōribusque populī.	no comma before et joining two nouns
+Matt.26.49	punct	high	\v 49 Igitur Jēsum prōtinus adgressus, dīxit: “Avē, Rabbi,” eumque deōsculātus est.	vocative marked off
+Matt.26.52	punct	high	\v 52 Tum Jēsūs: “Refer,” inquit eī, “gladium tuum in locum suum. Omnēs enim, quī gladiō ūtuntur, gladiō perībunt.	relative clause marked off both sides
+Matt.26.61	punct	high	\v 61 quī dīxērunt eum dīxisse posse sē Deī templum dīruere et trīduō īnstaurāre.	no comma before acc. + inf.; none before et joining infinitives under posse
+Matt.26.64	punct	high	\v 64 Cui Jēsūs: “Est, ut dīxistī,” inquit, “ac scītōte futūrum esse, ut Fīlium Hominis videātis sedentem ad dextram potestātis et in nūbibus venientem cælestibus.”	ut clause marked off; stray comma between dextram and its genitive; no comma before et joining the two participles
+Matt.26.66	punct	high	\v 66 Quid cēnsētis?” Illī vērō morte dignum esse respondēre.	no comma before the verb governing the acc. + inf.
+Matt.26.68	punct	high	\v 68 dīcentēs: “Dīvīnā nōbīs, Chrīste, quis sit, quī tē percussit.”	relative clause marked off
+Matt.26.69	punct	high	\p \v 69 Intereā Petrum, forīs in ātriō sedentem, adgressa est hīs verbīs ancilla quædam: “Tū quoque erās cum Jēsū Galilæō.”	participle with words of its own marked off both sides
+Matt.26.70	punct	high	\v 70 At ille cōram omnibus negāvit scīre sē, quid illa dīceret.	indirect question marked off
+Matt.26.71	punct	high	\v 71 Deinde ēgressum eum in vestibulum cōnspicāta alia, dīxit iīs, quī illīc erant: “Hic quoque erat cum Jēsū Nāzarēnō.”	relative clause marked off
+Matt.26.72	punct	high	\v 72 Ille vērō rūrsum jūrejūrandō negāvit sē nōvisse hominem.	no comma before acc. + inf.
+Matt.26.73	punct	edge	\v 73 Paulō post, quī aderant, adgrediuntur Petrum: “Profectō,” inquiunt, “tū quoque ex iīs es, nam tua tē locūtiō manifestum reddit.”	edge: headless relative quī aderant (the subject) marked off, as 25:10
+Matt.26.74	punct	high	\v 74 Tum ille sē dīrīs agere et jūrāre cœpit sē nōn nōvisse hominem. Statimque gallus cantāvit.	no comma before et joining infinitives under cœpit; none before acc. + inf.
+Matt.26.75	punct	high	\v 75 Et Petrus, Jēsū dictum recordātus, quī sibi dīxisset fore, ut, priusquam gallus cantāret, ter eum negāret, forās ēgressus est, et acerbē flēvit.	participle phrase marked off; no comma before fore; fore, ut; priusquam clause marked off (as Mark 14:72)

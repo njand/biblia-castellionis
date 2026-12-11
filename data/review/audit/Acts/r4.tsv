@@ -1,0 +1,49 @@
+id	kinds	confidence	usfm	reason
+Acts.10.5	punct	high	\v 5 Itaque mitte Joppēn hominēs, et arcesse Simōnem, nōmine Petrum	no comma before the parenthesis that opens 10:6 (as 10:32 Petrus (is …)
+Acts.10.6	punct	high	\v 6 (is dīversātur apud quendam Simōnem coriārium, cui domus est apud mare) [quī tibi dīcet, quid tē facere oporteat].”	paren flag: parenthesis inside the sentence, lower-case is (as 10:32)
+Acts.10.11	form	edge	\v 11 videt apertum cælum, et dēscendēns ad sē ūtēnsile quoddam, quasi magnum linteum, quattuor capitibus [ligātum,] ad terram dēmittī,	edge: ligātum is the TR's δεδεμένον (καὶ), which SBLGNT lacks; bracket it under decision 52?
+Acts.10.12	punct	high	\v 12 in quō inerant omne genus quadrupedēs terrestrēs, [feræque,] et serpentēs, et āeriæ volucrēs.	2.2 verse-final colon → . (10:13 Exstititque begins a sentence)
+Acts.10.13	form, punct	high	\v 13 Exstititque vōx ad eum: “Age, Petre, mactā et vēscere.”	imperative mactā (as 11:7; Gaffiot mactō, āre); vocative Petre marked off
+Acts.10.14	punct	high	\v 14 At Petrus: “Minimē, Domine; nihil enim umquam impūrum aut immundum comēdī.”	colon before nihil enim → ;
+Acts.10.17	punct	high	\p \v 17 Cumque sēcum ipse dubitāret Petrus, quidnam sibi vellet illud vīsum, quod vīderat, ecce hominēs illī, ā Cornēliō missī, Simōnis domum scīscitātī, aderant prō vestibulō,	colon after the cum clause → comma; participle phrase ā Cornēliō missī marked off
+Acts.10.20	punct	high	\v 20 Tū vērō age, dēscende, ac cum iīs citrā omnem cūnctātiōnem proficīscere; nam ego eōs mīsī.”	colon before nam → ;
+Acts.10.21	punct	high	\v 21 Ita Petrus ad hominēs, [ā Cornēliō ad sē missōs,] dēgressus dīxit: “Is ego sum, quem vōs quæritis; quæ causa est, ob quam adestis?”	colon between two main clauses → ;
+Acts.10.24	punct	high	\p \v 24 Posterō diē Cæsarēam ingressī sunt. Cornēlius vērō eōs præstōlābātur, convocātīs suīs cognātīs ac necessāriīs amīcīs.	no comma before ac joining two nouns of one ablative absolute
+Acts.10.28	punct	high	\v 28 “Vōs scītis, ut nefās sit hominī Jūdæō hærēre aut congredī aliēnigenæ; sed mihi Deus ostendit nēminem profānum impūrumve dīcendum hominem.	colon before sed → ;; no comma before the acc. + inf.; verse-final colon → . (10:29 Itaque begins a sentence)
+Acts.10.30	form, punct	edge	\v 30 Tum Cornēlius: “Nūdius quārtus,” inquit, “ad hanc hōram [jejūnus eram, et] hōrā nōnā domī meæ supplicābam, cum, ecce, vir quīdam stetit in meō cōnspectū, veste splendidā,	edge (form): Nudiūs → Nūdius, Gaffiot nūdĭustertĭus (final -us unmarked); colon before the dependent cum clause → comma
+Acts.10.33	punct	high	\v 33 Ego continuō ad tē mīsī; et tū rēctē fēcistī, quī vēneris. Nunc nōs omnēs in Deī cōnspectū adsumus, ad audienda omnia tibi ā Deō mandāta.”	colon between main clauses → ;
+Acts.10.34	punct	high	\p \v 34 Tunc Petrus in hunc modum ōrātiōnem habuit: “Rēipsā comperiō nōn habēre persōnārum ratiōnem Deum.	no comma before the acc. + inf.; verse-final colon → . (10:35 Quīn begins a sentence)
+Acts.10.38	punct	edge	\v 38 Jēsum dīcō ā Nāzarethā, ut eum Deus Sānctō Spīritū ac potestāte ūnxerit, quī ultrō citrōque commeāns benefaciēbat, et omnēs ā diabolō oppressōs sānābat, quippe cui Deus adesset.	edge: colon before the relative quī → comma (dependent clause; alternative . Quī as a connecting relative)
+Acts.10.39	punct	high	\v 39 Et nōs testēs sumus omnium, quæ cum in reliquō Jūdæōrum agrō, tum Hierosolymæ fēcit.	verse-final colon → . (10:40 Quem begins a sentence)
+Acts.10.42	punct	high	\v 42 Isque nōbīs mandāvit, ut vulgō prædicēmus ac testificēmur eum vīvōrum esse mortuōrumque jūdicem ā Deō dēstinātum.	no comma before the acc. + inf.
+Acts.10.43	punct	high	\v 43 Huic vātēs omnēs testimōnium dant eum esse, per cujus nōmen peccātōrum veniam cōnsequantur, quīcumque in eum crēdant.”	no comma before the acc. + inf.
+Acts.10.44	punct	high	\p \v 44 Adhūc hæc verba loquente Petrō, invāsit Sānctus Spīritus omnēs eam ōrātiōnem audientēs.	verse-final colon → . (10:45 Suntque begins a sentence)
+Acts.11.7	punct	high	\v 7 audīvīque vōcem dīcentem mihi: ‘Age, Petre, mactā et vēscere.’	vocative Petre marked off (as 10:13)
+Acts.11.11	punct	high	\v 11 Et ecce extemplō præstō fuērunt apud eam, in quā eram, domum trēs hominēs, ad mē Cæsarēā missī.	verse-final colon → . (11:12 Cum quibus begins a sentence)
+Acts.11.12	punct	high	\v 12 Cum quibus ut sine omnī dubitātiōne abīrem, jussit mihi Spīritus. Īvērunt autem ūnā mēcum sex frātrēs hī.	verse-final colon → . (11:13 Ac nōbīs begins a sentence)
+Acts.11.16	punct	high	\v 16 Tum ego recordātus sum illud Dominī dictum, quō dīxerat Jōhannem quidem baptīzāvisse aquā, sed nōs Spīritū Sānctō baptīzātum īrī.	no comma before the acc. + inf.
+Acts.11.17	punct	high	\v 17 Quod sī eōdem illōs mūnere dōnāverat Deus, quō etiam nōs, dum Dominō Jēsū Chrīstō fidem adjūnximus, ego quis eram, ut Deum prohibēre possem?”	colon after the sī clause → comma
+Acts.11.20	punct	high	\v 20 Erant autem quīdam ex iīs hominēs Cypriī et Cȳrēnēnsēs, quī, Antiochīam ingressī, loquēbantur cum Græcīs, Dominum Jēsum nūntiantēs.	participle phrase marked off; verse-final colon → . (11:21 Quibus begins a sentence)
+Acts.11.23	punct	high	\v 23 Is, postquam eō pervēnit, vīsā Deī grātiā lætātus, omnēs, ut cum animī dēstinātiōne Dominō hærērent, cohortātus est,	verse-final colon → comma: 11:24 utpote … plēnus has no verb and cannot begin a sentence
+Acts.11.24	punct	high	\v 24 utpote vir bonus, Sānctīque Spīritūs et fideī plēnus. Itaque Dominō accessit aliquanta multitūdō.	lower case utpote, continuing 11:23's sentence
+Acts.11.25	punct	high	\v 25 Profectus est autem Tharsum Barnābās, Saulī requīrendī grātiā.	verse-final colon → . (11:26 Quem begins a sentence)
+Acts.11.26	punct	high	\v 26 Quem nactus dūxit Antiochīam, ac tōtum annum cum ecclēsiā versātī sunt, et aliquantam hominum multitūdinem docuērunt; ac prīmum Antiochīæ discipulī nuncupātī sunt Chrīstiānī.	colon between main clauses → ;
+Acts.11.27	para	high	\p \v 27 Eā tempestāte dēscendērunt Hierosolymīs vātēs Antiochīam.	new time and episode (the prophets, Agabus); NRSVue breaks here
+Acts.11.28	punct	high	\v 28 Quōrum ūnus exstitit, Agabus nōmine, quī, dīvīnitus adflātus, gravem fore tōtō orbe famem significāvit, quæ quidem accidit sub Claudiō Cæsare.	participle phrase marked off; colon before the relative quæ → comma
+Acts.11.29	punct	edge	\v 29 Discipulī autem, prout eōrum cuique suppetēbat, dēcrēvērunt opitulandī grātiā mittere habitantibus in Jūdæā frātribus,	edge: verse-final colon → comma; 11:30 id quod fēcērunt continues the sentence
+Acts.11.30	punct	edge	\v 30 id quod fēcērunt; et ad seniōrēs Barnābæ et Saulī operā mīsērunt.	edge: colon between clauses → ;
+Acts.12.6	punct	high	\v 6 Cum autem eum prōductūrus esset Hērōdēs, et eā nocte dormīret Petrus inter duōs mīlitēs, duābus colligātus catēnīs, et custōdēs ante portam custōdiam agerent,	colon after the cum clause → comma; the main clause is 12:7 ecce adest
+Acts.12.7	punct	high	\v 7 ecce adest Dominī angelus, splendente per domum lūce, quī, pulsātō Petrī latere, eum expergēfēcit, dīcēns: “Surge celeriter.” Ac dēlāpsīs ex ejus manū catēnīs:	lower case ecce, the main clause of 12:6's sentence
+Acts.12.9	punct	high	\v 9 Itaque ille ēgressus eum sequitur; neque rem vēram ab angelō agī intellegēbat, sed sibi spectrum cernere vidēbātur.	no comma between subject and verb (bare participle); colon before neque → ;
+Acts.12.10	punct	high	\v 10 Prætergressī prīmam ac secundam custōdiam, veniunt ad portam ferream, quā in urbem ītur. Quā iīs suā sponte apertā, simul ac ēgressī vīcum ūnum prōcessērunt, discessit ab eō angelus.	colon → . before a new action (Quā … apertā)
+Acts.12.11	punct	high	\v 11 Et Petrus, ut ad sē rediit, ita dīxit: “Nunc vērē sciō Dominum, missō angelō suō, mē ex Hērōdis manū et tantā Jūdaicī populī exspectātiōne ēripuisse.”	no comma before the acc. + inf.; none before et joining two ablatives of ēripuisse
+Acts.12.13	punct	high	\v 13 Ubi Petrus vestibulī forēs pulsāvit, prōdiit ad subauscultandum ancilla, nōmine Rhodē.	verse-final colon → . (12:14 Quæ begins a sentence)
+Acts.12.14	punct	high	\v 14 Quæ, agnitā Petrī vōce, præ lætitiā vestibulum nōn aperuit, sed intrō cucurrit, et Petrum ante vestibulum adesse nūntiāvit.	no comma between the acc. + inf. object and its verb
+Acts.12.15	punct	high	\v 15 At illī eam īnsānīre dīcere. Atque illā sīc sē rem habēre contendente, dīcēbant ejus esse angelum.	no comma before the acc. + inf.
+Acts.12.17	punct	high	\v 17 Ille, indictō manū silentiō, narrāvit iīs, quō pactō sē Dominus ex carcere ēdūxisset, jussitque, ut ea Jācōbō et cēterīs frātribus renūntiārent. Deinde ēgressus concessit aliō.	colon → . before a new action
+Acts.12.18	para	high	\p \v 18 Ortā diē erat nōn mediocris inter mīlitēs turba, quid dē Petrō factum esset.	new time and scene (morning, the soldiers); NRSVue breaks here
+Acts.12.19	punct	high	\v 19 Hērōdēs vērō, cum eum conquīsītum nōn invēnisset, habitā dē custōdibus quæstiōne, eōs ad supplicium agī imperāvit. Et ex Jūdæā dēgressus, Cæsarēæ versātus est.	colon → . before a new action (the move to Caesarea)
+Acts.12.20	punct	high	\p \v 20 Erat autem Hērōdēs Tyriīs et Sīdōniīs īnfēnsus; et illī simul vēnerant ad eum, et Blastō rēgis cubiculāriō inductō, pācem petēbant, quod eōrum ager ex rēgiō alēbātur.	colon between main clauses (new subject) → ;
+Acts.12.21	punct	high	\v 21 Certō autem diē Hērōdēs rēgālī veste indūtus, in soliō sedēns, ad illōs ōrātiōnem habēbat.	verse-final colon → . (12:22 Et populus begins a sentence; no speech follows)
+Acts.12.24	para	edge	\p \v 24 Dīvīna autem doctrīna crēscēbat ac amplificābātur.	edge: summary turning from Herod's death to the mission; NRSVue breaks here; 20–25 is short
+Acts.12.25	punct	high	\v 25 Et Barnābās atque Paulus, mūnere perfūnctī, Hierosolymam rediērunt, adsūmptō etiam Jōhanne, eō, quī Mārcus est cognōminātus.	colon before the ablative absolute → comma

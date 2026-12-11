@@ -1,0 +1,47 @@
+id	kinds	confidence	usfm	reason
+2Tim.1.2	punct	high	\v 2 Tīmotheō cārō fīliō grātiam, misericordiam, pācem ā Deō Patre et Chrīstō Jēsū Dominō nostrō.	no comma before et joining words that share a verb
+2Tim.1.5	punct	edge	\v 5 memoriā repetēns tuam nōn fictam fidem, quæ prius habitāvit in aviā tuā Loide et mātre Eunīcā, et, quōmodo mihi persuāsī, etiam in tē.	paren flag: brackets → commas (parenthesis marked off by commas); no comma before et joining Loide/mātre
+2Tim.1.7	punct	high	\v 7 Nōn enim dedit nōbīs Deus timiditātis spīritum, sed fortitūdinis et cāritātis ac frūgālitātis.	no comma before et/ac joining genitives that share a verb
+2Tim.1.8	punct	high	\v 8 Quamobrem nē tē pudeat testificātiōnis Dominī nostrī, neque meī ejus vīnctī; sed simul euangeliī adversa, Deī virtūte, perpetere,	colon → ; before sed (contrast, no speech or explanation)
+2Tim.1.12	punct	high	\v 12 Ob quam causam hæc patior; sed mē nōn pudet. Sciō enim, cui crēdiderim, et persuāsum habeō eum posse meum dēpositum custōdīre ad illam diem.	colon → ; before sed; colon → , closing the indirect question; no comma before acc. + inf.
+2Tim.1.15	punct	edge	\p \v 15 Āversātī sunt mē, hoc tū nōstī, omnēs Asiānī, quōrum est Phygelus et Hermogenēs.	paren flag: brackets → commas (as 1:5)
+2Tim.1.16	punct	high	\v 16 Tribuat Dominus misericordiam Onēsiphorī familiæ; nam is mē sæpe recreāvit,	colon → ; before nam
+2Tim.1.17	punct	high	\v 17 adeōque eum meæ catēnæ nōn puduit, ut, postquam Rōmam pervēnit, mē dīligenter quæsierit, ac invēnerit.	postquam clause marked off both sides
+2Tim.2.1	punct	high	\p \v 1 Quārē tū, mī fīlī, convalēsce beneficiō in Chrīstō Jēsū positō.	verse-final colon → . (2:2 begins a sentence, Et quæ)
+2Tim.2.7	punct	high	\v 7 Intellege, quæ dīcō; det vērō tibi Dominus industriam in omnibus.	colon → ; between main clauses
+2Tim.2.9	punct	high	\v 9 in quō adversa ferō usque ad vincula, tamquam facinorōsus; vērum dīvīnus sermō vīnctus nōn est.	colon → ; before vērum (contrast)
+2Tim.2.12	punct	high	\q1 \v 12 Sī ūnā tolerāmus, \q2 etiam ūnā rēgnābimus. \q1 Sī negāmus, \q2 ille quoque negābit nōs.	verse-final colon → . (2:13 begins Sī, as 2:11 → 2:12)
+2Tim.2.14	punct	high	\p \v 14 Hæc commemorātō, obtestāns in Dominī cōnspectū nōn esse verbīs pugnandum, quæ rēs nōn modo nihil prōsit, vērum etiam audītōrēs ēvertat.	participle phrase marked off; no comma before the infinitive nōn esse pugnandum
+2Tim.2.16	punct	high	\v 16 Profānās autem verbōrum fūtilitātēs ēvītātō; nam ad multam serpent impietātem,	colon → ; before nam
+2Tim.2.17	punct	high	\v 17 eōrumque sermō gangrænæ rītū corrōdet, quōrum est Hymenæus et Philētus,	colon → , before the relative clause
+2Tim.2.18	punct	high	\v 18 quī ā vēritāte aberrārunt, dīcentēs resurrēctiōnem jam fuisse, et nōnnūllōrum fidem ēvertunt.	no comma before acc. + inf.
+2Tim.2.19	punct	high	\v 19 Atquī firmum Deī fundāmentum stat, hoc habēns sigillum: \qt “Nōvit Dominus, quī sint suī”\qt*; itaque recēdat ab injūstitiā, quisquis nōminat Chrīstī nōmen.	comma before the indirect question quī sint; colon after the quotation → ; (consequence)
+2Tim.2.22	punct	high	\p \v 22 Juvenīlēs cupiditātēs fuge; jūstitiam, fidem, cāritātem, pācem ūnā cum iīs, quī Dominum sincērō animō invocant, persequere.	colon → ; (contrast fuge / persequere)
+2Tim.2.23	punct	edge	\v 23 Stultās et indoctās quæstiōnēs dēclīnā, quippe quæ, ut scīs, pugnās gignant,	paren flag: brackets → commas (edge); verse-final colon → , since the cum clause of 2:24 depends on dēclīnā (high)
+2Tim.2.24	punct	high	\v 24 cum Dominī servus nōn pugnāre dēbeat, sed ergā omnēs mītis esse, ad docendum accommodātus, injūriæ patiēns,	Cum → cum: causal clause depending on dēclīnā (2:23); the period ends at 2:26 with no main clause of its own
+2Tim.3.1	punct	edge	\p \v 1 Illud autem scītō: extrēmō ævō difficilia fore tempora.	no comma before acc. + inf.: colon, the explanation illud leads up to (edge: colon vs nothing); verse-final colon → . (3:2 Erunt enim begins a sentence)
+2Tim.3.4	note,punct	edge	\v 4 prōditōrēs, temerāriī, īnflātī, cæcī et voluptātis magis quam Deī amantēs,	brackets off cæcī: neither SBLGNT nor TR has a word for it (Castellio's double rendering of τετυφωμένοι, puffed up / blinded), so decision 52 does not apply
+2Tim.3.6	punct	high	\v 6 Ex hīs autem sunt, quī in domōs sēsē īnsinuant, captīvāsque reddunt mulierculās, quæ, peccātīs coopertæ et variīs cupiditātibus āctæ,	participle phrases marked off both sides; no comma before et joining the two participles
+2Tim.3.8	punct	edge	\v 8 Ac quōmodo Jannes et Jambres Mōsī restitērunt, ita hī vēritātī resistunt, hominēs mente corruptī, circā fidem improbātī.	colon → , before a detached apposition (no speech, list or explanation)
+2Tim.3.9	punct	high	\v 9 Vērum nōn prōcēdent longius; nam eōrum dēmentia erit omnibus perspicua, ut illōrum fuit.	colon → ; before nam
+2Tim.3.11	punct	edge	\v 11 vexātiōnēs, rēs adversās, quālia mihi contigērunt Antiochīæ, Īconiī, Lystrīs, quālēs vexātiōnēs sustinuī. Ex quibus omnibus mē vindicāvit Dominus.	colons → , before the relative clauses quālia, quālēs; → . before the relative connective Ex quibus (edge: . or ;)
+2Tim.3.12	punct	high	\v 12 Et vērō omnēs, quī volent in Chrīstō Jēsū piē vīvere, īnfestābuntur,	verse-final colon → , : 3:13's cum clause depends on īnfestābuntur
+2Tim.3.13	punct	high	\v 13 cum intereā malī hominēs et impostōrēs pergent in dēterius, et fallent, et fallentur.	Cum → cum: subordinate (cum + indicative, "while meanwhile") to 3:12
+2Tim.3.16	punct	high	\v 16 Omne scrīptum dīvīnitus īnspīrātum est et ūtile ad doctrīnam, ad reprehēnsiōnem, ad corrēctiōnem, ad jūstitiæ disciplīnam,	no comma before et joining predicates that share est
+2Tim.4.1	punct	edge	\p \v 1 Itaque obtestor ego in Deī cōnspectū et Dominī Jēsū Chrīstī, quī adventū rēgnōque suō et vīvōs et mortuōs jūdicātūrus est:	no comma before et joining genitives (high); verse-final comma → : before the charge's imperatives in 4:2 (edge)
+2Tim.4.2	punct	high	\v 2 pūblicā doctrīnam, īnstā opportūnē, importūnē; argue, increpā, cohortāre summā cum clēmentiā ac doctrīnā.	colon → ; between groups with commas of their own; no comma before ac joining words
+2Tim.4.4	punct	high	\v 4 auribusque prūrientibus et ā vērō āversīs, ad fābulās sē convertent.	no comma before et joining the two participles of the ablative absolute
+2Tim.4.5	punct	high	\v 5 Tū vērō in omnibus estō sōbrius, mala patere, euangelistæ officiō fungere, tuō mūnere perfungere.	colons → , in an asyndetic list of commands
+2Tim.4.7	form,punct	high	\v 7 Præclārum certāmen certāvī, cursum absolvī, fidem servāvī.	absoluī → absolvī (u for v, as servāvī); colons → , in the asyndetic list; verse-final → . (4:8 Quod superest begins a sentence)
+2Tim.4.8	punct	high	\v 8 Quod superest, reservātur mihi jūstitiæ corōna, quam mihi Dominus reddet in illā diē, jūstus jūdex; neque sōlum mihi, sed etiam omnibus, quī ejus adventum amāverint.	colon → ;
+2Tim.4.10	punct	high	\v 10 Dēmās enim mē, vītæ præsentis amōre, dērelīquit, et Thessalonīcam profectus est; Crēscēns in Galatiam; Titus in Dalmatiam.	colons → ; between the gapped clauses; verse-final colon → . (4:11 begins a sentence)
+2Tim.4.11	punct	high	\v 11 Lūcās sōlus est mēcum. Mārcum adsūmptum tēcum addūcitō; est enim mihi ūtilis ad ministerium.	colon → ; before est enim
+2Tim.4.13	punct	high	\v 13 Pænulam, quam in Trōade apud Carpum reliquī, cum veniēs, adfertō et librōs, maximē membrānās.	relative clause marked off both sides; no comma before et joining objects of adfertō
+2Tim.4.14	punct	high	\p \v 14 Alexander faber ferrārius multīs mē malīs adfēcit; reddat eī Dominus digna ejus factīs præmia\f + \fr 4:14 \ft Cōdicēs antīquiōrēs habent ἀποδώσει, ‘reddet’.\f*.	colon → ;
+2Tim.4.15	punct	high	\v 15 Eum tū quoque cavētō; nam magnopere restitit nostrīs verbīs.	colon → ; before nam
+2Tim.4.16	punct	high	\p \v 16 In prīmā meā causæ dictiōne nēmō mihi adfuit, sed omnēs mē dēseruērunt; id quod nē iīs imputētur, precor.	colon → ;
+2Tim.4.17	punct	high	\v 17 At Dominus mihi adfuit, mēque corrōborāvit, ut per mē peragātur præcōnium, audiantque gentēs omnēs; atque ita līberātus sum ex leōnis ōre.	colon → ;
+2Tim.4.18	punct	edge	\v 18 Mēque līberābit ab omnī malā rē, et ad cæleste suum rēgnum cōnservābit Dominus, cui glōria in perpetua sæcula. Āmēn.	colon before Āmēn → . (edge: follow the convention of the other letters)
+2Tim.4.19	punct	high	\p \v 19 Salūtā Prīscam et Aquilam et Onēsiphorī familiam.	no comma in an et … et list
+2Tim.4.21	punct	high	\v 21 Cūrā, ut ante hiemem veniās. Salūtat tē Eubūlus et Pudēns et Linus et Claudia, dēnique frātrēs omnēs.	no comma in an et … et list
+2Tim.4.22	para	edge	\p \v 22 Dominus [Jēsūs Chrīstus] adsit animō tuō. Adsit vōbīs grātia[: Āmēn]. \cls Scrīpta est Rōmæ ad Tīmotheum secunda, cum sē Paulus iterum stitisset Cæsarī Nerōnī.	break before the closing benediction (new section of the letter; NRSVue breaks at 22)

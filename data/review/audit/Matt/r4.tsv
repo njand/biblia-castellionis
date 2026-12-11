@@ -1,0 +1,49 @@
+id	kinds	confidence	usfm	reason
+Matt.10.2	punct	edge	\p \v 2 Duodecim autem apostolōrum nōmina sunt hæc: prīmus, Simōn cognōmine Petrus et Andrēās ejus frāter; Jācōbus Zebedæī fīlius et Jōhannēs ejus frāter;	list after colon lower case; no comma before et joining the pair (as Philippus et Bartholomæus)
+Matt.10.3	slip,punct	edge	\v 3 Philippus et Bartholomæus; Thōmās et Matthæus pūblicānus; Jācōbus Alphæī et [Lebbæus cognōminātus] Thaddæus;	S: stray soft hyphen (U+00AD) inside cognōminātus; no comma before et joining the pair (edge)
+Matt.10.4	punct	edge	\v 4 Simōn Cananīta et Jūdās Iscariōta, is quī eum prōdidit.	no comma before et joining the pair; apposition is quī… kept
+Matt.10.11	punct	high	\v 11 In quamcumque autem urbem aut vīcum intrāveritis, exquīrite, ecquis sit in eō ā dignitāte præditus, atque illīc manēte, dōnec discēdātis.	indirect question marked off
+Matt.10.14	punct	high	\v 14 Quod sī quis vōs nōn admīserit, neque vestra dicta audierit, vōs, exeuntēs ex eā domō aut urbe, excutite pedum vestrōrum pulverem.	participle phrase marked off; no comma before aut joining words
+Matt.10.15	punct	edge	\v 15 Hoc ā mē certō habēte: tolerābilius āctum īrī cum Sodomītānōrum Gomorrānōrumque gente in diē jūdiciī quam cum illā urbe.	colon before the statement hoc leads up to (edge); no comma before comparative quam
+Matt.10.16	punct	high	\p \v 16 “Ēn ego vōs dīmittō tamquam ovēs inter lupōs. Estōte ergō et astūtī ut serpentēs et sincērī ut columbæ.	et … et pair: no commas; ut without a verb is not a clause
+Matt.10.19	punct	high	\v 19 Cum autem sistent vōs, nōlīte cūrāre, quōmodo aut quid loquāminī; suggerētur enim vōbīs eādem hōrā, quid loquāminī.	indirect question marked off
+Matt.10.20	punct	high	\v 20 Nōn enim vōs eritis, quī loquēminī, sed Patris vestrī Spīritus in vōbīs loquēns.	relative clause marked off
+Matt.10.23	punct	edge	\v 23 Cum autem vōs īnsectābuntur in aliquā urbe, fugite in aliam. Hoc vōbīs cōnfirmō: nōn vōs ante perlūstrāveritis urbēs Isrāēlīticās, quam veniat Fīlius Hominis.	colon before the statement Hoc leads up to (edge, as 10:15)
+Matt.10.34	punct	high	\p \v 34 “Nōlīte arbitrārī mē vēnisse conciliātum pācem in terrīs. Nōn vēnī conciliātum pācem, sed bellum.	no comma before accusative and infinitive
+Matt.10.40	punct	high	\p \v 40 “Quī vōs accipit, mē accipit, et quī mē accipit, eum accipit, quī mē mīsit.	relative clause marked off
+Matt.11.2	note	edge	\p \v 2 Jōhannēs autem, cum audīsset in vinculīs opera Chrīstī, mīsit suōrum discipulōrum duōs,	note removed? TR δύο, older codices διὰ: a number, not the story (edge)
+Matt.11.3	punct	edge	\v 3 quī eī ita dīcerent: “Tūne is es, quī ventūrus est, an alius nōbīs est exspectandus?”	relative clause marked off (comma before an only as its close; edge)
+Matt.11.4	punct	high	\p \v 4 Quibus respondit Jēsūs in hunc modum: “Īte renūntiātum Jōhannī, quæ audītis et vidētis.	relative clause marked off
+Matt.11.6	punct	high	\v 6 Et fēlīx est, quī in mē nōn offenderit.”	relative clause marked off
+Matt.11.8	form	high	\v 8 Vērumtamen ad quid videndum exīstis? Hominem mollibus indūtum vestibus? At quī mollēs gestant, sunt in rēgum domibus.	Gaffiot vērumtamen, one word as 1573 Veruntamen and the text's 17 other cases
+Matt.11.10	punct	high	\v 10 Hic est enim, dē quō scrīptum est: \q1 \qt “‘Ego tibi meum nūntium præmissūrus sum,\qt* \q2 \qt quī tibi viam præparet.’\qt*	relative clause marked off
+Matt.11.19	punct	high	\v 19 Vēnit Fīlius Hominis, quī et comedit et bibit, et eum dīcunt hominem esse vorācem, vīnōsum, pūblicānōrum et improbōrum amīcum. Estque suīs aliēna sapientia\f + \fr 11:19 \ft Græcē ἐδικαιώθη ἡ σοφία, ‘jūstificāta est sapientia’; cōdicēs antīquiōrēs ἀπὸ τῶν ἔργων αὐτῆς, ‘ab operibus suīs’.\f*.”	no comma before et joining words
+Matt.11.20	punct	high	\p \v 20 Deinde cœpit in cīvitātēs invehī, quæ, cum in iīs tot fuissent ejus ēdita mīrācula, tamen nōn redīssent ad frūgem.	cum clause marked off both sides
+Matt.11.21	punct	high	\v 21 “Væ tibi, Chōrazim, væ tibi, Bēthsaidan! Nam sī Tyrī et Sīdōne ēdita forent, quæ in vōbīs ēdita sunt mīrācula, jam prīdem in centōnibus et pulvere vītam corrēxissent.	vocatives marked off
+Matt.11.22	punct	edge	\v 22 Itaque sīc habētōte: cum Tyrō et Sīdōne mītius āctum īrī in diē jūdiciī quam vōbīscum.	colon before what sīc leads up to (edge); no comma before comparative quam
+Matt.11.23	punct	high	\v 23 Et tū, Capharnaum, quæ ad cælum usque ēlāta es\f + \fr 11:23 \ft Cōdicēs antīquiōrēs habent μὴ ἕως οὐρανοῦ ὑψωθήσῃ; ‘num ad cælum usque efferēris?’\f*, ad īnferōs dēprimeris. Nam sī Sodomīs eadem, quæ in tē, ēdita fuissent mīrācula, mānsissent ad hodiernum diem.	vocative marked off
+Matt.11.24	punct	high	\v 24 Itaque scītōte tolerābiliōrem fore Sodomītānæ nātiōnis condiciōnem in diē jūdiciī quam tuam.”	no comma before comparative quam
+Matt.11.25	punct	high	\p \v 25 Aliquandō Jēsūs locūtus in hunc modum est: “Agō tibi grātiās, Pater, cælī terræque Domine, quī hæc sapientēs perītōsque cēlāverīs, et īnfantibus patefēcerīs,	no comma before -que joining words
+Matt.11.29	punct	high	\v 29 Subīte jugum meum, et ā mē discite, quī mītis sum et animō summissus, et inveniētis animīs vestrīs requiem.	no comma before et joining predicates of sum
+Matt.11.30	punct	high	\v 30 Meum enim et jugum commodum et onus leve est.”	et … et: no comma
+Matt.12.1	punct	high	\p \v 1 Quōdam tempore ībat Jēsūs Sabbatīs per sata. Ejus autem discipulī, cum ēsurīrent, cœpērunt spīcās vellere atque vēscī.	cum clause marked off
+Matt.12.3	punct	high	\p \v 3 Quibus ille: “Nōn lēgistis,” inquit, “quid fēcerit Dāvīd, cum aliquandō ēsurīret ipse et ejus comitēs?	cum clause marked off
+Matt.12.5	punct	high	\v 5 An nōn lēgistis in lēge Sabbatīs in fānō sacerdōtēs Sabbatum profānāre? Et tamen īnsontēs sunt.	no comma before accusative and infinitive
+Matt.12.6	punct,note	edge	\v 6 Atquī scītōte hīc majōrem\f + \fr 12:6 \ft Cōdicēs antīquiōrēs habent μεῖζον, ‘majus’.\f* esse fānō.	no comma before acc. and inf. (high); note edge: TR μείζων (masc., a greater one), SBLGNT μεῖζον (something greater), said of Christ
+Matt.12.7	punct	high	\v 7 Quod sī scīrētis, quid sit, \qt ‘Pietātem mālō quam sacrificium,’\qt* nōn damnārētis īnsontēs.	indirect question marked off; no comma before comparative quam
+Matt.12.10	punct,quote	edge	\v 10 ubi, cum homō esset manum habēns tābidam, illī ex eō, “An Sabbatīs sānāre licet?” quæsīvērunt, ut eum crīminārentur.	cum clause marked off (high); flag: direct question (indicative licet) in narrative takes “…”, capital An (edge)
+Matt.12.11	punct	high	\p \v 11 Quibus ille: “Quis homō vestrum est,” inquit, “quī, sī vel ūnam ovem habeat, quæ Sabbatīs in foveam dēcīderit, nōn eam prehendat, et attollat?	sī clause marked off
+Matt.12.14	punct	high	\v 14 Pharisæī vērō ēgressī cōnsilium dē eō perimendō cēpērunt.	no comma between subject and verb (bare participle)
+Matt.12.22	punct	high	\p \v 22 Tunc adlātus est eī furiōsus cæcus et mūtus, quem ille sānāvit, ita ut cæcus et mūtus loquerētur, ac vidēret.	relative clause marked off
+Matt.12.24	punct	high	\p \v 24 Et Pharisæī, iīs audītīs, dīcere eum nōn nisi per Beelzebūlem dæmoniōrum prīncipem ējicere dæmonia.	ablative absolute marked off; no comma before acc. and inf.
+Matt.12.25	punct	edge	\p \v 25 Quōrum cōgitātiōnēs intellegēns, Jēsūs dīxit iīs: “Omne rēgnum, ab sēsē dissidēns, dēsōlātur, et omnis cīvitās aut familia, sēcum ipsa dissidēns, nōn stat.	participle phrases marked off both sides, no lone comma between subject and verb (edge: or none, as attributive)
+Matt.12.28	punct	high	\v 28 Sīn ego per Deī Spīritum ējiciō dæmonia, sequitur vōbīs advēnisse dīvīnum rēgnum.	no comma before accusative and infinitive
+Matt.12.31	punct	high	\v 31 Itaque sīc habētōte: omne peccātum ac maledictum ignōscētur hominibus, at maledictum adversus Spīritum nōn ignōscētur.	no capital after a colon that is not speech
+Matt.12.33	punct	high	\p \v 33 “Aut facite arborem bonam et ejus frūctum bonum, aut facite arborem tætram et ejus frūctum tætrum. Ex frūctū enim arbor cognōscitur.	no comma before et joining objects of one verb
+Matt.12.35	slip	high	\v 35 Bonus homō ex bonō animī prōmptuāriō bona dēprōmit, item malus homō ex malō prōmptuāriō mala dēprōmit.	S: stray soft hyphen (U+00AD) inside prōmptuāriō
+Matt.12.36	punct	high	\v 36 Scītōte autem, quodcumque malum verbum locūtī fuerint hominēs, redditūrōs esse ejus ratiōnem in diē jūdiciī.	relative clause marked off
+Matt.12.38	punct	high	\p \v 38 Tum scrībārum et Pharisæōrum quīdam sīc locūtī sunt: “Magister, vellēmus ā tē signum vidēre.”	vocative marked off
+Matt.12.40	punct	high	\v 40 Ut enim fuit Jōnās in ventre cētī trēs diēs et totidem noctēs, sīc erit Fīlius Hominis in terræ meditulliō trēs diēs et totidem noctēs.	no comma before et joining words
+Matt.12.44	punct	edge	\v 44 statuit domum suam, unde migrāverat, repetere. Postquam eō venit, ubi eam vacantem, versam ōrnātamque nancīscitur,	Postquam … ubi … has no main clause; it runs into 12:45 vādit (edge)
+Matt.12.45	punct	edge	\v 45 vādit adscītum sibi septem aliōs spīritūs pejōrēs sē, eōque ingressī ibi dēgunt, fitque posterior illīus hominis condiciō priōre dēterior. Sīc erit et malæ huic nātiōnī.”	main clause of 12:44's Postquam (edge, with 12:44)
+Matt.12.50	punct	high	\v 50 Quisquis enim voluntātem exsequitur meī Patris, quī est in cælīs, is meus frāter et soror et māter est.”	et … et list: no commas

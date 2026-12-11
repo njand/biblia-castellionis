@@ -1,0 +1,43 @@
+id	kinds	confidence	usfm	reason
+Eph.4.9	note	edge	\m \v 9 Quid est autem “ascendit,” nisi quod [prius] in īmās terræ partēs dēscenderat?	decision 52: prius = TR πρῶτον, absent from SBLGNT (NRSVue note: others add "first"); bracket a single adverb?
+Eph.4.13	punct	edge	\v 13 dōnec perveniāmus omnēs ad ūnitātem fideī cognitiōnisque Fīliī Deī, in virum adultum, ad modum plēnæ ætātis chrīstiānæ.	no comma before -que joining two genitives; edge: verse-final colon → . taking 14 Nē sīmus as hortatory (let us no longer be)
+Eph.4.14	punct	edge	\v 14 Nē sīmus amplius puerī, quī omnī doctrīnæ ventō flūctuēmus ac circumferāmur hominum versūtiā, quā nōs malitiōsē ad fallendum adgrediantur,	edge: colon → , before sed (15) in the nē … sed construction
+Eph.4.15	punct	edge	\v 15 sed vērum tenentēs cum cāritāte, omnīnō in eum adolēscāmus, quī caput est, vidēlicet Chrīstus,	edge: Sed → sed, continuing 14's sentence after a comma
+Eph.4.17	note	edge	\p \v 17 Hoc igitur per Dominum dīcō, moneōque, nē deinceps vōs gerātis, quōmodo [cēterī] aliēnigenæ sē gerunt, in suæ mentis vānitāte,	decision 52: cēterī = TR λοιπὰ, absent from SBLGNT (NRSVue note: others add "other"); bracket?
+Eph.4.18	punct	high	\v 18 animō cālīgantēs, ā dīvīnā vītā aliēnī, propter eam, quā præditī sunt, ignōrantiam, propter eōrum animī dūritiem,	relative clause quā præditī sunt marked off both sides
+Eph.4.25	punct	high	\p \v 25 Quamobrem dēpositā falsitāte, loquiminī vēra alius cum aliō, quandoquidem aliī aliōrum membra sumus.	colon → , before the dependent quandoquidem clause
+Eph.4.26	punct	high	\v 26 Ita īrāsciminī, ut nē peccētis; nēve sōl occīdat īrātīs vōbīs,	colon → ; between coordinated commands
+Eph.4.31	punct	high	\v 31 Omnis acerbitās et odium et īra et clāmōsitās et maledīcentia, dēnique omne vitium tollātur ex vōbīs.	no commas in an et … et list; colon → . (32 Ac este begins a sentence)
+Eph.5.1	punct	high	\p \v 1 Quāpropter este imitātōrēs Deī, ut cārī fīliī.	verse-final colon → . (2 Et … agite begins a sentence)
+Eph.5.3	para,punct	edge	\p \v 3 Stuprum vērō aut ūlla obscēnitās aut avāritia nē quidem nōminētur apud vōs, ut sānctōs decet;	edge: \p at the turn to vices (NRSVue section); no comma before aut joining subjects of one verb; colon → ; (4 continues the list)
+Eph.5.4	punct	edge	\v 4 aut turpitūdō aut stulta ōrātiō aut facētia, quæ dēdecent, sed potius grātiārum āctiō.	edge: Aut → aut continuing 3; no comma before aut; colon → , before sed
+Eph.5.5	punct	edge	\v 5 Hoc enim scītōte: nūllum scortātōrem aut impūrum aut avārum (quī est deastricola) habitūrum esse hērēditātem in Chrīstī Deīque rēgnō.	no comma before aut joining objects; edge: comma before the acc. + inf. → colon explaining hoc
+Eph.5.6	punct	high	\v 6 Nēmō vōs dēcipiat vānīs verbīs. Nam propter hās rēs invādit īra Deī contumācēs hominēs.	colon → . before nam (a reason, not an explanation led up to)
+Eph.5.8	punct	high	\p \v 8 Cum enim essētis aliquandō tenebricōsī, nunc lūcidī estis in Dominō; ut lūcis hominēs vōs gerite,	colon → ; (consequence)
+Eph.5.10	punct	high	\v 10 approbantēs, quæ sunt accepta Deō.	verse-final colon → . (11 Tantumque absit begins a sentence)
+Eph.5.15	punct	high	\p \v 15 Vidēte igitur, ut sōlerter gradiāminī, nōn ut īnsipientēs, sed ut sapientēs,	; → , before the participle ementēs (16)
+Eph.5.17	punct	edge	\v 17 Quōcircā nē este socordēs, sed intellegite, quæ sit Dominī voluntās;	edge: colon → ; with 18 nēve continuing (or . and Nēve)
+Eph.5.18	punct	edge	\v 18 nēve inēbriāminī vīnō, in quō inest luxuria, sed Spīritū plēnī este,	edge: Nēve → nēve after 17's ;; colon → , before sed (high)
+Eph.5.19	punct	high	\v 19 conloquentēs inter vōs carminibus Deīque laudātiōnibus et dīvīnīs cantiōnibus, Dominum ex animō canentēs ac cantantēs,	no comma before -que, et joining words sharing a verb
+Eph.5.20	punct	high	\v 20 Deō et Patrī semper prō omnibus grātiās agentēs in nōmine Dominī nostrī Jēsū Chrīstī,	verse-final colon → , : 21 obœdientēs is another participle of the same sentence
+Eph.5.21	punct	high	\v 21 alius aliī obœdientēs cum Deī metū\f + \fr 5:21 \ft Cōdicēs antīquiōrēs habent ἐν φόβῳ Χριστοῦ, ‘cum Chrīstī metū’.\f*.	Alius → alius, continuing 20's sentence; note kept
+Eph.5.26	punct	high	\v 26 quō eam sānctam redderet, aquæ lōtiōne pūrgātam dīvīnīs verbīs,	verse-final colon → , before the purpose clause ut (27)
+Eph.5.27	punct	high	\v 27 ut eam sibi præstāret glōriōsam ecclēsiam, nūllā maculā aut rūgā aut ūllā tālī rē præditam, sed quæ sāncta inculpātaque foret.	Ut → ut (dependent on 26); no comma before aut
+Eph.5.29	punct	high	\v 29 Nam nēmō umquam suum corpus ōdit, sed id alit fovetque, ut Chrīstus ecclēsiam.	verse-final colon → . (30 Cujus, a connecting relative, begins a sentence)
+Eph.6.1	punct	high	\p \v 1 Vōs līberī, obœdīte vestrīs parentibus in Dominō. Id enim æquum est.	colon → . before the reason (enim)
+Eph.6.5	punct	high	\p \v 5 Vōs servī, obœdīte vestrīs, quod ad carnem attinet, dominīs, timidē ac trepidē, cum animī simplicitāte, tamquam ipsī Dominō,	verse-final colon → , : 6 continues the sentence
+Eph.6.6	punct	high	\v 6 nōn ad oculum serviendō, ut hominibus placēre cōnantēs, sed ut Chrīstī servī, Deī voluntātem obeuntēs ex animō,	Nōn → nōn, continuing 5
+Eph.6.7	punct	high	\v 7 cum benevolentiā, servientēs Dominō, nōn hominibus,	verse-final colon → , : 8 scientēs is a participle of the same sentence
+Eph.6.8	punct	high	\v 8 scientēs fore, ut, quod quisque bonī fēcerit, ejus ā Dominō præmium reportet, sīve servus, sīve līber.	Scientēs → scientēs; relative clause quod … fēcerit marked off both sides
+Eph.6.9	punct	high	\p \v 9 Item vōs dominī, vicēs iīs reddite, remissīs minīs, scientēs eōrum et vestrum Dominum in cælīs esse, quī nihil persōnīs tribuat.	no comma before the acc. + inf. after scientēs
+Eph.6.10	note	high	\p \v 10 Cēterum[, meī frātrēs,] convalēscite in Dominō, ejusque virtūtis rōbore	decision 52: meī frātrēs = TR ἀδελφοί μου only
+Eph.6.11	punct	high	\v 11 induite dīvīnam armātūram, ut possītis adgressiōnēs sustinēre diabolī.	verse-final colon → . (12 Nec enim begins a sentence)
+Eph.6.12	note	edge	\v 12 Nec enim nōbīs lucta est adversus sanguinem et carnem, sed adversus prīncipātūs, adversus potestātēs, adversus mundipotentēs tenebrārum [hujus sæculī], adversus spīritūs malitiæ, quī sunt in rēbus cælestibus.	edge: hujus sæculī = TR τοῦ αἰῶνος; SBLGNT τοῦ σκότους τούτου (hujus cannot stay alone with tenebrārum)
+Eph.6.13	punct	high	\v 13 Quamobrem sūmite dīvīnam armātūram, ut adversō tempore resistere et cōnfectīs omnibus stāre possītis.	no comma before et joining infinitives of possītis
+Eph.6.14	punct	high	\v 14 Stāte igitur accīnctī latera vēritāte, et jūstitiæ lōrīcam indūtī,	verse-final . → , : 15–16 are ablative absolutes of this sentence
+Eph.6.15	punct	high	\v 15 pedibus calceātīs alacritāte euangeliī pācis,	Pedibus → pedibus; ; → , before the ablative absolute adsūmptō (16)
+Eph.6.17	punct	high	\v 17 Item salūtis galeam sūmite et gladium Spīritūs, hoc est, dīvīna dicta,	no comma before et joining objects of sūmite
+Eph.6.20	punct	edge	\v 20 prō quō lēgātiōnem obeō in catēnā, ut id tam ingenuē ēloquar quam dēbeō.	edge: no comma before comparative quam (though quam dēbeō has its own verb)
+Eph.6.21	punct	high	\p \v 21 Ut autem vōs quoque dē mē sciātis, quid agam, omnia vōbīs expōnet Tychicus, frāter cārissimus fīdusque minister in Dominī negōtiō.	detached apposition marked off, no comma before -que; colon → . (22 Quem begins a sentence)
+Eph.6.23	para,punct	high	\p \v 23 Pācem frātribus et cāritātem cum fīdūciā optō ā Deō Patre et Dominō Jēsū Chrīstō.	\p at the benediction (NRSVue); no comma before et joining ā Deō … Dominō
+Eph.6.24	note	high	\v 24 Adsit [Deī] grātia immortālis omnibus, Dominum nostrum Jēsum Chrīstum amantibus[: Āmēn]. \cls Ad Ephesiōs missa est Rōmā per Tychicum.	decision 52: Āmēn TR only (NRSVue: others add), bracketed as in 1–2 Thess, 1–2 Tim

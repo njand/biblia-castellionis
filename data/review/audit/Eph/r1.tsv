@@ -1,0 +1,26 @@
+id	kinds	confidence	usfm	reason
+Eph.1.2	punct	high	\v 2 Grātiam et pācem ā Deō Patre nostrō et Dominō Jēsū Chrīstō.	no comma before et joining words that share ā
+Eph.1.3	punct	edge	\p \v 3 Concelebrandus Deus et Pater Dominī nostrī Jēsū Chrīstī, quī nōs fēlīcitāvit omnī ūbertāte dīvīnā in rēbus Chrīstī cælestibus,	verse-final colon → , : v4 quemadmodum-clause depends on fēlīcitāvit (edge: colon as explanation?)
+Eph.1.4	punct	edge	\v 4 quemadmodum nōs in eō ēlēgerat ante orbem conditum, ut essēmus in suō cōnspectū sānctī ac inculpātī, cāritāte præditī.	lower-case quemadmodum, continuing v3's sentence (edge, with 1.3)
+Eph.1.12	punct	high	\v 12 ut eī laudī sīmus ac glōriæ, nōs, quī spem in Chrīstō conlocāvimus.	verse-final colon → . : v13 In quō eōdem begins a sentence
+Eph.1.15	punct	high	\p \v 15 Proptereā ego, vestram fīdūciam in Dominō Jēsū conlocātam et amōrem ergā omnēs sānctōs audiēns,	participle phrase marked off both sides
+Eph.1.16	punct	high	\v 16 nōn intermittō grātiās dē vōbīs agere, vestrī mentiōnem faciēns in meīs precibus,	comma before the ut-clause of v17
+Eph.1.17	punct	edge	\v 17 ut Dominī nostrī Jēsū Chrīstī Deus, glōriæ Pater, vōs sapientiæ et patefactiōnis auctōre Spīritū dōnet, quō eum cognōscātis,	. → , : v18's ablative absolute and ut sciātis still depend on dōnet; v18 has no main verb (edge)
+Eph.1.18	punct	edge	\v 18 inlūstrātīs vestræ mentis\f + \fr 1:18 \ft Cōdicēs antīquiōrēs habent τῆς καρδίας, ‘cordis’.\f* oculīs, ut sciātis, quid spērandum sit vocātīs ab eō, et quam locuplēs glōriōsaque sit ejus hērēditās dēstināta sānctīs,	lower-case inlūstrātīs, continuing v17's sentence (edge, with 1.17)
+Eph.1.21	punct	high	\v 21 Atque is Chrīstus illī dexter adsēdit, in cælestibus, suprā omnem prīncipātum et potestātem et potentiam et dominātum, suprāque omne nōmen, quod nōminātur, nōn sōlum in hōc sæculō, vērum etiam in futūrō.	no commas in an et … et list sharing suprā
+Eph.1.23	punct	edge	\v 23 quæ ejus corpus est, dedit caput complēmentum omnia complentis in omnibus.	paren flag: relative clause marked off by commas, not ( ) (edge: Castellio's parentheses kept?)
+Eph.2.3	punct	high	\v 3 In iīsdem peccātīs nōs quoque omnēs versātī sumus aliquandō, in nostræ carnis cupiditātibus facientēs, quæ vellet carō atque cōgitātiōnēs; fuimusque nātūrā dignī suppliciō, sīcut et cēterī.	colon → ; (no speech, explanation or list)
+Eph.2.5	punct	high	\v 5 ut, cum dēlictīs essēmus mortuī, revocāverit nōs in vītam ūnā cum Chrīstō (estis beneficiō servātī)	cum-clause marked off both sides; paren flag: a true parenthesis (Greek dashes), kept
+Eph.2.10	punct	high	\v 10 Ejus enim sumus opus, conditī in Chrīstō Jēsū ad rēctē facta, quæ præparāvit Deus, ut in iīs versārēmur.	participle phrase conditī … facta marked off
+Eph.2.11	punct	edge	\p \v 11 Quamobrem mementōte vōs aliquandō carne aliēnigenās, quī præpūtium vocāminī ab eā, quæ circumcīsiō dīcitur, in corpore manū facta,	no comma before the acc. and inf. (high); paren flag: relative clause in commas, not ( ) (edge)
+Eph.2.17	punct	high	\v 17 Vēnit autem pācem nūntiātum et vōbīs, quī aberātis, et iīs, quī aderant.	no comma before the first et of an et … et list
+Eph.2.19	punct	high	\p \v 19 Ergō nōn jam peregrīnī estis et inquilīnī, sed sānctōrum cīvēs Deīque domesticī,	no comma before et/-que joining words that share a verb
+Eph.2.21	punct	high	\v 21 per quod tōtum ædificium compāctum crēscit in sānctum templum in Dominō.	verse-final colon → . : v22 In quō begins a sentence
+Eph.3.6	punct	high	\v 6 Vidēlicet aliēnigenās esse cohērēdēs et ejusdem corporis et participēs dīvīnī prōmissī in Chrīstō per euangelium.	no commas in an et … et list sharing esse
+Eph.3.7	para	edge	\p \v 7 Cujus ego factus sum minister, dōnō dīvīnī beneficiī, quod beneficium mihi dīvīnæ potentiæ vī conlātum est.	NRSVue break; the Latin turns from the mystery to Paul's own ministry (edge)
+Eph.3.9	punct	edge	\v 9 et omnibus perspicuum faciam, quæ sit mystēriī commūniō\f + \fr 3:9 \ft Cōdicēs antīquiōrēs habent ἡ οἰκονομία, ‘dispēnsātiō’.\f*, quod ab omnī æternitāte apud Deum, quī omnia [per Jēsum Chrīstum] condidit, fuit cēlātum,	paren flag: relative clause in commas, not ( ) (edge, as 1:23, 2:11)
+Eph.3.10	punct	edge	\v 10 ut nunc dēclārētur prīncipātibus et potestātibus, in cælestibus, per ecclēsiam, tam varia Deī sapientia,	verse-final colon → , : v11 quemadmodum-clause is dependent (edge, as 1:3)
+Eph.3.11	punct	edge	\v 11 quemadmodum et ab omnī ævō dēcrēverat, et in Chrīstō Jēsū Dominō nostrō præstitit,	lower-case quemadmodum, continuing v10's sentence (edge, with 3.10)
+Eph.3.12	punct	high	\v 12 in quō habēmus audāciam atque aditum, cōnfīsiōne, quæ est in fidē, eī habendā.	no comma before atque joining objects of one verb
+Eph.3.20	punct	high	\p \v 20 Eī vērō, quī eā vī, quæ viget in nōbīs, potest omnia longē longēque cōpiōsius facere quam nōs poscere aut cōgitāre,	no comma before comparative quam
+Eph.3.21	punct	edge	\v 21 eī, inquam, glōria in ecclēsiā per Chrīstum Jēsum, in omnem omnium sæculōrum perpetuitātem. Āmēn.	colon before Āmēn → . (no explanation or speech); edge: the edition's convention for Āmēn

@@ -1,0 +1,34 @@
+id	kinds	confidence	usfm	reason
+Rom.7.3	slip	edge	\v 3 Itaque vīvente virō, appellābitur adultera, sī fīat alterīus virī. Vērum sī vir moriātur, lībera est ā lēge, ita ut adultera nōn sit, sī fīat alterīus virī.	S?: consecutive ita ut needs subjunctive; fit (1573 and Wikisource fit) looks like long-ſ sit; Greek μὴ εἶναι
+Rom.7.8	punct	high	\v 8 Peccātum autem, occāsiōnem nactum per præceptum, effēcit in mē omnem cupiditātem. Sīquidem absque lēge peccātum est mortuum.	2.4 participle phrase marked off both sides
+Rom.7.9	punct	high	\v 9 Ego vērō aliquandō sine lēge vīvēbam; sed adventū præceptī, peccātum revīxit.	colon → ; (contrast)
+Rom.7.10	punct	high	\v 10 Ego mortuus sum; atque ita præceptum, vītæ causā comparātum, compertum est mihi mortiferum.	colon → ; (consequence); participle phrase marked off both sides
+Rom.7.11	punct	high	\v 11 Peccātum enim, occāsiōnem nactum per præceptum, dēcēpit mē, et per præceptum interfēcit.	2.4 participle phrase marked off (as 7:8)
+Rom.7.13	punct	high	\p \v 13 Ergō quod bonum est, id mihi mors fuit? Nēquāquam. Sed peccātum, quod, ut appārēret peccātum, per bonum mihi mortem peperit, ut esset quam peccantissimum peccātum per præceptum.	colon after Nēquāquam → . (as Minimē. Sed 7:7)
+Rom.7.14	punct	high	\p \v 14 Scīmus enim lēgem esse spīrituālem; ego vērō carnālis sum, peccātō ēmancipātus.	no comma before acc.+inf.; colon → ; (contrast)
+Rom.7.15	punct	high	\v 15 Quod enim agō, nōn agnōscō. Nōn enim quod volō, id agō; sed quod ōdī, id faciō.	colon → ; before sed (contrast)
+Rom.7.18	punct	high	\v 18 Sciō enim nōn habitāre in mē, hoc est, in meā carne, bonum. Nam velle inest mihi; sed quōmodo bonum faciam, nōn inveniō.	no comma before acc.+inf.; colon → ; (contrast)
+Rom.7.22	punct	high	\v 22 Dēlector enim Deī lēge, quod ad interiōrem hominem attinet.	verse-final colon → . (7:23 begins Sed)
+Rom.8.2	punct	high	\v 2 Nam lēx Spīritūs vītālis in Jēsū Chrīstō līberāvit mē\f + \fr 8:2 \ft Cōdicēs antīquiōrēs habent σε, ‘tē’.\f* ā lēge peccātī atque mortis.	no comma between subject and verb
+Rom.8.5	punct	high	\v 5 Nam quī ad carnis arbitrium vīvunt, secundum carnem adfectī sunt; quī ad Spīritūs, secundum Spīritum.	colon → ; (contrast)
+Rom.8.6	punct	high	\v 6 Carnis autem adfectiō est mors; at Spīritūs studium vīta est atque pāx.	colon → ; (contrast); no comma before atque joining words that share a verb; verse-final colon → . (8:7 begins Sīquidem)
+Rom.8.7	punct	high	\v 7 Sīquidem carnis adfectiō inimīcitiæ sunt adversus Deum, quippe quæ lēgī Deī nōn pāreat; nec enim potest.	colon → ;
+Rom.8.15	punct	high	\v 15 Nōn enim servitūtis spīritum accēpistis rūrsus ad metum; sed Spīritum accēpistis adoptiōnis, per quem clāmāmus, “Abba, Pater.”	colon → ; before sed (contrast)
+Rom.8.16	punct	high	\v 16 Is Spīritus animīs nostrīs testātur nōs esse Deī līberōs.	no comma before acc.+inf.
+Rom.8.17	punct	high	\v 17 Quod sī līberōs, etiam hērēdēs, hērēdēs, inquam, Deī, Chrīstī autem cohērēdēs, sī modo simul patiāmur, ut simul etiam glōriōsī fīāmus.	colon before the dependent sī-clause → ,
+Rom.8.18	punct	high	\p \v 18 Cēnseō autem ea, quæ hōc tempore patienda sunt, nēquāquam esse paria glōriæ, quā sumus adficiendī.	no comma before acc.+inf.
+Rom.8.22	punct	high	\v 22 Scīmus enim omnem rērum nātūram hāctenus congemīscere atque condolēre.	no comma before acc.+inf.
+Rom.8.26	punct	high	\p \v 26 Adde, quod Spīritus quoque nostrīs succurrit īnfirmitātibus. Nam quid ōrēmus, ut fierī dēbet, nescīmus; sed ipse Spīritus [prō nōbīs] supplicat gemitibus ineffābilibus.	colon → ; before sed (contrast)
+Rom.8.28	punct	high	\p \v 28 Scīmus autem Deī amantibus omnia ad bonum cōnferre, quī dīvīnō dēcrētō sunt vocātī.	no comma before acc.+inf.
+Rom.8.30	punct	high	\v 30 Item quōs dēstināvit, hōs etiam vocat; et quōs vocat, hōs etiam jūstificat; et quōs jūstificat, hōs etiam glōriōsōs efficit.	colons → ; (chain of joined main clauses)
+Rom.9.3	punct	high	\v 3 Optārem enim mē ipsum ā Chrīstō īnfēlīciter aliēnātum esse prō meīs frātribus, meīs, quod ad carnem attinet, cognātīs,	no comma before acc.+inf.
+Rom.9.4	punct	edge	\v 4 quī sunt Isrāēlītæ, quōrum est adoptiō et glōria et fœdera et lēgislātiō et cultus et prōmissiōnēs.	edge: no comma before et joining subjects of one est (polysyndeton); verse-final colon → . (9:5 begins Quōrum)
+Rom.9.6	punct	high	\p \v 6 Neque id eō dīcō, quod Deī dictum exciderit. Nōn enim omnēs ab Isrāēle ortī sunt Isrāēlītæ.	no comma between subject and verb; verse-final colon → . (9:7 begins Neque)
+Rom.9.19	punct	high	\p \v 19 Dīcēs mihi: “Quid jam quæritur? Nam ejus voluntātī quis resistat?”	capital after ? (nam is not an alternative or tag)
+Rom.9.21	punct	high	\v 21 Quasi vērō nōn liceat figulō ex eādem lutī massā aliud facere vās ad honesta, aliud ad inhonesta.	no comma before the infinitive
+Rom.9.22	punct	high	\v 22 Quid Deus? Sī volēns suam īram exercēre potentiamque dēclārāre, tulit multā cum patientiā īræ vāsa ad exitium composita,	no comma before -que joining infinitives of one participle
+Rom.9.25	punct	edge	\v 25 Quemadmodum et in Ōsēā dīcit: \q1 \qt “Vocābō nōn populum meum, populum meum;\qt* \q2 \qt et nōn amātam, amātam.\qt*	edge: colons inside the quotation → ; (items with commas of their own) and . (9:26 begins Ac)
+Rom.9.30	punct	high	\p \v 30 Quid ergō dīcēmus? Cēterās nātiōnēs, jūstitiam nōn persequentēs, jūstitiam cōnsecūtās esse: jūstitiam, inquam, quæ ā fidē mānat.	capital after ?
+Rom.9.31	punct	high	\v 31 Isrāēlītās autem, jūstitiæ lēgem persequentēs, ad jūstitiæ lēgem nōn pervēnisse.	2.4 participle phrase marked off both sides
+Rom.9.32	punct	high	\v 32 Cūr? Quoniam nōn per fidem, sed per lēgis opera. Impēgērunt enim in lapidem impāctōrium.	verse-final colon → . (9:33 begins Quemadmodum scrīptum est)
+Rom.9.33	punct	high	\v 33 Quemadmodum scrīptum est: \q1 \qt “Positūrus sum in Sīōne lapidem impāctōrium,\qt* \q2 \qt et petram illīsōriam,\qt* \q1 \qt cui quīcumque cōnfīdet,\qt* \q2 \qt nōn frūstrā erit.”\qt*	comma before the relative cui

@@ -1,0 +1,46 @@
+id	kinds	confidence	usfm	reason
+1Cor.7.1	punct	high	\p \v 1 Dē quibus autem mihi scrīpsistis, bonum esset hominī mulierem nōn tangere.	no comma before the infinitive; verse-final colon → . (7:2 begins a sentence)
+1Cor.7.2	punct	high	\v 2 Sed propter stupra, suam quisque uxōrem et suum quæque virum habeat.	no comma before et joining words sharing a verb
+1Cor.7.3	punct	high	\v 3 Uxōrī vir dēbitam benevolentiam solvat; itidemque uxor virō.	colon → ; (no speech or explanation)
+1Cor.7.4	punct	high	\v 4 Uxor suī corporis domina nōn est, sed vir; itemque vir suī corporis dominus nōn est, sed uxor.	colon → ;
+1Cor.7.5	punct	high	\v 5 Nōlīte alter alterum dēfraudāre, nisi forte ex mūtuō cōnsēnsū, ad tempus, ut [jejūniō et] precibus vacētis; deinde congrediāminī, nē vōs temptet Satanās propter vestram intemperantiam.	colon → ;
+1Cor.7.7	punct	high	\v 7 Vellem enim omnēs hominēs sīc esse, ut ego sum. Sed suā quisque dōte præditus est ā Deō, alius aliter.	no comma before the accusative and infinitive
+1Cor.7.8	punct	high	\p \v 8 Cælibibus autem et viduīs dīcō bonum iīs esse, sī sīc maneant, ut ego.	no comma before the accusative and infinitive
+1Cor.7.9	punct	high	\v 9 Tamen sī sē nōn continent, contrahant mātrimōnium; satius est enim mātrimōnium contrahere quam ārdēre.	colon → ; (reason with enim); no comma before comparative quam
+1Cor.7.14	punct	high	\v 14 Sānctus enim fit vir īnfīdēns per uxōrem; itemque sāncta fit uxor īnfīdēns per virum. Aliōquin vestrī līberī impūrī essent, cum nunc sint sānctī.	colon → ;
+1Cor.7.15	punct	high	\v 15 Sīn īnfīdēns dīvortium facit, faciat; nōn est in hujusmodī rē servus, frāter aut soror; quīn nōs ad pācem vocāvit Deus.	colon → ;
+1Cor.7.17	punct	high	\p \v 17 Cēterum ut cuique largītus Deus est, ut quemque Dominus vocāvit, ita sē gerat; atque ita in omnibus ecclēsiīs faciendum præcipiō.	colon → ;
+1Cor.7.18	punct	high	\v 18 Circumcīsus vocātus est aliquis, nē præpūtiētur; præpūtiātus vocātus est, nē circumcīdātur.	colon → ;
+1Cor.7.21	punct	high	\v 21 Servus vocātus es, nē cūrātō; quamquam sī līber fierī potes, eō potius ūtere.	colon → ;
+1Cor.7.25	punct	high	\p \v 25 Dē virginibus autem, Dominī præceptum nōn habeō; sed cōnsilium dō, ut quī is sim, cui Dominī clēmentiā fīdentem esse datum sit.	colon → ; before sed (contrast)
+1Cor.7.26	punct	high	\v 26 Arbitror igitur id bonum esse, propter īnstantēs rēs adversās, quod hominī bonum est sīc esse.	no comma before the accusative and infinitive
+1Cor.7.27	punct	high	\v 27 Dēvīnctus ex uxōre, nē quære solūtiōnem; solūtus ex uxōre, nē quære uxōrem.	colon → ;
+1Cor.7.28	punct	high	\v 28 Quod sī dūxistī, nōn peccāstī; et sī nūpsit virgō, nōn peccāvit; sed iīs hūmānæ calamitātēs ferendæ sunt, et ego vōbīs parcō.	colons → ;
+1Cor.7.29	punct	high	\v 29 Cēterum hoc ajō, frātrēs: tempus angustum est; restat, ut et quī uxōrēs habent, perinde sint, ac sī nōn habeant;	second colon → ;; verse-final colon → ; (the list of et quī … items runs on to 7:31)
+1Cor.7.30	punct	high	\v 30 et quī plōrant, ac sī nōn plōrent; et quī gaudent, ac sī nōn gaudeant; et quī emunt, ac sī nōn teneant;	sentence continues from 7:29: lower-case et; list items with commas of their own take ;
+1Cor.7.31	punct	high	\v 31 et quī ūtuntur hōc mundō, ita ut nōn abūtantur. Abit enim speciēs hujus mundī.	lower-case et (sentence continues); verse-final colon → . (7:32 begins a sentence)
+1Cor.7.34	punct	high	\v 34 Item mulier cælebs aut virgō Dominī rēs cūrat, ut et corpore sāncta sit et spīritū; at nupta cūrat mundāna, virō ut placeat.	no commas round aut joining subjects of one verb; none in the et … et list; colon → ; before at
+1Cor.7.35	punct	high	\v 35 Hoc autem ad vestram ipsōrum ūtilitātem dīcō, nōn utī laqueum vōbīs injiciam, sed ut honestē ac indīvīsā cum Dominō conjūnctiōne vīvātur.	no comma before ac joining two adverbials of one verb
+1Cor.7.37	punct	high	\v 37 Sed quī animō cōnstāns est, neque cōgitur, sed līber et suī jūris est, atque hoc animō suō statuit suam servandam esse virginem, rēctē facit.	no comma before the accusative and infinitive
+1Cor.7.38	punct	high	\v 38 Itaque et quī nuptum ēlocat, rēctē facit; et quī nōn ēlocat, rēctius facit.	colon → ;
+1Cor.7.39	punct	high	\p \v 39 Mulier lēge obstricta est, quamdiū vīvit ejus vir; sīn obdormierit vir ejus, līberum est eī, cui velit, nūbere, dummodo in Dominō.	colon → ;; relative cui velit marked off both sides; verse-final colon → . (7:40 begins a sentence)
+1Cor.8.1	punct	edge	\p \v 1 Dē iīs autem, quæ sunt sacrificāta deastrīs, scīmus omnēs nōs ejus reī cognitiōnem habēre. Cognitiō īnflat, cāritās aliīs prōdest.	edge: the fragment Dē iīs … deastrīs. joined to scīmus (ejus reī resumes it), . → ,; high: no comma before the accusative and infinitive
+1Cor.8.4	punct	high	\p \v 4 Ergō dē ēsū immolātōrum deastrīs scīmus nūllum esse in mundō deastrum, nūllumque alium esse Deum, exceptō ūnō.	no comma before the accusative and infinitive; colon → , between the two accusative-and-infinitive clauses of scīmus
+1Cor.8.5	punct	edge	\v 5 Quamvīs enim sint, quī dīcantur diī, tum in cælō, tum in terrā, ut sunt multī et quī diī et quī dominī dīcantur,	edge (paren flag): round brackets → commas round the ut clause; no comma in the et … et list; sentence runs on into 8:6
+1Cor.8.6	punct	high	\v 6 at nōbīs quidem ūnus est Deus, Pater ille, ā quō omnia, et in quem nōs; item, ūnus est Dominus Jēsūs Chrīstus, per quem omnia, et per quem nōs.	colon → ;
+1Cor.8.7	punct,para	edge	\p \v 7 Sed nōn est in omnibus hujus reī cognitiō. Quīn nōnnūllī, hodiē opīnantēs esse deastrōs\f + \fr 8:7 \ft Cōdicēs antīquiōrēs habent τῇ συνηθείᾳ, ‘cōnsuētūdine’.\f*, tamen quasi deastrīs immolāta comedunt; itaque eōrum cōnscientia, quæ īnfirma est, labefactātur.	edge: \p (the Latin turns from knowledge to the weak; NRSVue breaks here); high: participle phrase marked off both sides, colon → ;
+1Cor.8.8	punct	high	\v 8 Atquī cibus nōn commendat nōs Deō; nam neque, sī vēscimur, præstantiōrēs sumus, neque, sī nōn vēscimur, sumus dēteriōrēs.	colon → ; before nam; colon inside neque … neque → ,
+1Cor.9.1	punct	high	\p \v 1 An scīlicet nōn sum apostolus? Scīlicet nōn sum līber? Scīlicet Jēsum Chrīstum Dominum nostrum nōn vīdī? Scīlicet opus meum nōn estis vōs in Dominō?	capital after ? (a new question, neither an alternative nor a tag)
+1Cor.9.5	punct	high	\v 5 Scīlicet nōn liceat nōbīs sorōrem uxōrem circumdūcere, ut et cēterīs apostolīs et Dominī frātribus et Cēphæ?	no commas in the et … et … list
+1Cor.9.7	punct	high	\v 7 Quis umquam suīs stīpendiīs mīlitat? Quis vīneam pangit, nec ejus frūctū vēscitur? aut quis ovīle pāscit, quīn ovīlis lacte vēscātur?	capital after ? (a new question); aut stays lower-case (alternative)
+1Cor.9.13	punct	edge	\v 13 An nescītis eōs, quī sacra prōcūrant, sacrīs vēscī; quī āræ operam dant, āræ participēs esse?	edge: the second accusative and infinitive still hangs on nescītis (one question in the Greek), so ? → ; rather than a capital; high: no comma before the accusative and infinitive
+1Cor.9.15	punct	high	\p \v 15 Et tamen ego nihil hōrum ūsūrpāvī. Neque vērō hæc eō scrīpsī, ut in mē sīc fīat. Nam mihi morī satius est quam ut meam glōriātiōnem quisquam aboleat.	no comma before comparative quam
+1Cor.9.16	punct	high	\v 16 Etenim sī euangelium doceō, nōn est, quod glōrier, quippe cum necessitāte cōgar, ac pœnās datūrus sim, nisi doceam.	colon → , (ac joins the two verbs of the quippe cum clause)
+1Cor.9.17	punct	high	\v 17 Quod sī volēns hoc faciō, mercēdem adsequar; sīn invītus, hæc mihi prōcūrātiō crēdita est.	colon → ;
+1Cor.9.18	punct	high	\v 18 In quō igitur mihi posita mercēs est? Sī ita doceam, ut nūllus in [Chrīstī] euangelium sūmptus fīat, nōn abūtendō meā in euangeliō potestāte.	capital after ? (the answer begins a new sentence)
+1Cor.9.19	punct	high	\p \v 19 Cum enim ab omnibus līber essem, omnibus mē mancipāvī, quō plūrēs lucrārer.	verse-final colon → . (9:20 Fuīque can begin a sentence)
+1Cor.9.20	punct	high	\v 20 Fuīque Jūdæīs, ut Jūdæus, quō Jūdæōs lucrifacerem; lēgī subditīs, ut lēgī subditus\f + \fr 9:20 \ft Cōdicēs antīquiōrēs addunt μὴ ὢν αὐτὸς ὑπὸ νόμον, ‘cum ipse nōn sim lēgī subditus’.\f*, quō lēgī subditōs lucrifacerem.	colon → ; between parallel members
+1Cor.9.22	punct	high	\v 22 Fuī īnfirmīs perinde ac īnfirmus, quō īnfirmōs lucrifacerem; dēnique quibusvīs quidvīs fuī, ut omnīnō aliquōs servārem.	colon → ;
+1Cor.9.24	punct	high	\p \v 24 An nescītis, ut quī currunt in curriculō, omnēs quidem currant, sed ūnus certāminis pretium obtineat? Sīc currite, ut adsequāminī.	capital after ? (a new sentence, a command)
+1Cor.9.25	punct	high	\v 25 Enimvērō omnēs, quī certant, omnia perferunt, illī quidem, ut interitūram adsequantur corōnam; at nōs immortālem.	colon → ; before at
+1Cor.9.26	punct	high	\v 26 Equidem sīc currō, ut nōn incertō; sīc luctor, ut quī nōn āerem verberem.	colon → ;; verse-final colon → . (9:27 Quīn begins a sentence)

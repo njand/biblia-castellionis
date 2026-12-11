@@ -125,7 +125,7 @@ and 1738's footnotes, seen in stage 2, were collected again for the notes. Numbe
 every Old Testament book still to do, Wikisource or not.
 
 **Scope.** Phases 1–3 apply to the Old Testament books still to do and the Apocrypha (base 1738 for the Old
-Testament; the Apocrypha's base to be decided with M7). The New Testament is finished; its route (Wikisource as the
+Testament and, decision 90, the Apocrypha, in 1738's own verse numbering). The New Testament is finished; its route (Wikisource as the
 working text, collated against 1573, which numbers its verses and has good OCR) is the one its review files record (e.g.
 `data/review/mark6-16-stage2.md`) and is not repeated here. Joshua, begun on the other workstation before this,
 was read line by line the same way (decision 68's route).

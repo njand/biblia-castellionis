@@ -1180,6 +1180,171 @@ From the three readers of 1738's leaves 742–751 (`data/review/eccl1-12-transcr
   (*insinuet*), 8:17 *inueniat* (*inuenit*), 10:8 1738 *angui.* (1750 *anguis.*). 1573 has 1738's words at 1:6, 1:9,
   2:21, 7:2 and 8:17, and *anguis* at 10:8 (`data/review/eccl1-12-draft-fixes.md`, hOCR).
 
+### 3 Esdras in 1738 (phase 1, 2026-12-10)
+
+From the nine readers of 1738's leaves 554–570 (`data/review/1esd1-9-transcription.md`, `1esd1-9-readers/`), the reading
+sheets seen by Claude where that file says so. 1554 and 1573 not yet examined for 3 Esdras.
+
+- **Place and title**: Nehemiah ends in the top half of leaf 554 (not 554 entire, as the Tobit entry below said); then an ornament,
+  *ESDRAE LIBER III.*, *CAPVT I.* and an italic summary. The running heads read *ESDRAE* / *LIBER III.*. The book ends on 570 at
+  9:56 *didicerant.* with no *FINIS*, and the catchword *TOBIAS.* leads to 571.
+- **What it is**: the Greek 1 Esdras (the Vulgate's 3 Esdras), translated in nine chapters, 451 verses as 1738 numbers them
+  (Brenton's Greek: 448). The numbering is 1738's own, near the Greek's, and **1750's margin repeats it line for line**: a sign
+  the two Leipzig printings share it (whether it goes back to Castellio's editions is unverified).
+- **The mark *G. L.***: an italic line by itself between chapter 1's summary and 1:1, with no *H.*, as before Daniel 13
+  (Susanna) in the same volume.
+- **Two footnotes**, both signed by an editor's *a)*:
+  - *Hoc ( ) ex 1.Esd.7,9. adieci.*, to the parenthesis *(primo die mensis quinti)* at 8:5, taken from Ezra 7:9.
+  - *hoc correximus ex 2, Esdr. 8, 9.*, to the name *Attharates* at 9:50, corrected from Nehemiah 8:9.
+
+  The first person (*adieci*, *correximus*) may be Castellio's or the Leipzig editors'. Unverified until 1554 or 1573 is seen.
+  (Answered below: both are Castellio's margins in 1554 and 1573.)
+- **No Wikisource text and no 1726 text** (`TXT/1`) for this book.
+
+### 3 Esdras in 1554 and 1573 (phase 2 notes search, 2026-12-10)
+
+From the notes reader (`data/review/1esd1-9-phase2/notes.md`). 1554 = MDZ bsb10196330, hOCR of canvases 273, 274, 282 (the book's
+start, chapters 1–2, its end) and 835 (the annotations); 1573 = MDZ bsb10141277, hOCR of canvases 320, 321, 324, 326, 328, 329, and the
+search API's hits (canvas 322). **No page image seen**: everything below is from the hOCR, unverified on the page.
+
+- **Place**: in both, *ESDRAE LIB. III.* follows directly on the end of Nehemiah (*… Memento mei, mi Deus, ad meam vtilitatem.*; 1554
+  canvas 273, 1573 canvas 320) and ends where Tobit begins (1554 canvas 282, 1573 canvas 329): the order Nehemiah, 3 Esdras, Tobit is
+  theirs, as 1738's.
+- **1573 prints an *ARGVMENTVM IN TERTIVM librum Esdræ*** (canvas 320: *… Iosia pascha celeberrimum. Aegypti rex in Charcamim …*) before
+  chapter 1's summary; 1738 does not print it. 1554 not checked for it.
+- **The mark *G. L.*** stands at 1:1 in both (1554 canvas 273 *G. L.* beside *CAPVT I.*; 1573 canvas 320 *G.* and *L.* above *GIT autem
+  Iosias*), with no *H.*: Castellio's mark for the whole book, as 1738 prints it.
+- **One annotation**, on 3:7 *Darii familiaris diceretur*: 1573 under chapter 3 (canvas 322, search API), 1554 among the annotations as *IN
+  ESDRAE LIB. III.*, *EX CAP. III.* (canvas 835, its lemma not legible in the OCR): the Greek *συγγενής* means kinsman, *sed videtur ex*
+  [a Hebrew word, garbled in the OCR] *translatum (nam hunc librum ex Hebræo Græcum factum iudico, tametsi Hebræus interciderit) quod verbum
+  etiam familiarem notat, & amicum*; a king's *familiaris* is the better sense, since wisdom cannot make a man a kinsman. So Castellio judged
+  the Greek 3 Esdras a translation from a lost Hebrew. 1738 keeps the call as an asterisk after *familiaris diceretur.* (leaf 558) without
+  the note.
+- **1738's two footnotes are Castellio's margins**: 8:5 *Hoc ( ) ex 1. Esd. 7. adieci* (1573 canvas 326, beside *( primo die mensis quinti
+  )*); 9:50 *a hoc correximus ex 2. Esdr. 8* (1554 canvas 282, beside *Deinde Attharates & Esdras*; 1573 canvas 329, the call after
+  *Attharates*).
+- **His harmonizing with Chronicles at 1:38**: *vinctosque primates & eius fratrem Ioachazum abduxit in Ægyptum* in 1554 (canvas 274) and
+  1573 (canvas 321) as in 1738, against the Greek (Joakim brings his brother Zarakes *out of* Egypt); 1554's margin at 1:1 cites
+  *4.Reg.23*, *2.Par.35* (canvas 273).
+- **Names**: 1554 prints *Abaſſaro* at 2:12 and *Sannabaſſaro* at 2:15 (canvas 274), as 1738 and 1750: Sasbasar's first form is not a
+  Leipzig misprint. 1573's 2:12 not looked at.
+- **Numerals and verse numbers**: 1573 prints the lists in figures as 1738 (canvas 324: *Ab Hierichone 345. Ab Annaa 3330.*, *A Merutho
+  1502. A Phassarone 1047. A Carme mille septemdecim.*, *cameli 435. equi 736. muli 245. asini 5525.*), whereas Ezra 2 and Nehemiah 7 are in
+  words; and numbers the verses as 1738 does where looked at (4:58–63, 5:23–38, 8:5–9, 9:13–52). So 1738's numbering of 3 Esdras is at
+  least 1573's. 1554's hOCR of canvases 273–274 shows no verse numbers (as in Tobit), only marginal line numbers.
+- **Margins 1738 drops**: summaries (1554 *Iosias agit Pascha*) and cross-references (1573 *1. Esdr.2.61* at 5:38, canvas 324).
+
+### Tobit in 1738 (phase 1, 2026-12-09)
+
+From the eight readers of 1738's leaves 571–586 (`data/review/tob1-14-transcription.md`, `tob1-14-readers/`), the reading
+sheets seen by Claude where that file says so. 1554 and 1573 not yet examined for Tobit.
+
+- **Place in the volume**: after Nehemiah (ends on leaf 554) 1738 prints *ESDRAE LIBER III.* (leaves 554–570), then *TOBIAS.*
+  (571–586), then *IVDITHA.* (586–605), then *ESTERA.* (606). So 3 Esdras stands between Nehemiah and Tobit in 1738, where the
+  1573 order recorded in decision 55 (from MDZ search, not checked page by page) has 3–4 Esdras after Malachi. Whose arrangement
+  1738's is (Castellio's, or the Leipzig editors') is unverified.
+- **Title** (leaf 571, seen by reader 01): *TOBIAS.*, then *CAPVT I.* and an italic summary, as the OT books.
+- **An unnumbered opening paragraph** in smaller roman with a hanging indent, before the drop capital of 1:1 *MEMENTO*: *Tobæi
+  liber, ex Nanathiele … Is igitur Tobæus in hunc modum loquitur.*, the Greek's 1:1–2 turned into a heading in the third
+  person. Wikisource omits it.
+- **Castellio's statement of his source, inside 13:6**: *(Hactenus ex hebræo. Quæ sequuntur præterea, habentur in Græca lingua
+  et partim in Latina.)* (leaf 585, read by reader 08): up to here he translated "from the Hebrew"; what follows exists in Greek
+  and partly in Latin. Which Hebrew Tobit he meant (Münster's 1542 or Fagius's text, presumably) is unverified. Wikisource and,
+  by reader 08's account, 1750 omit the remark.
+- **Verse numbering his own**: 329 verses, chapters 33, 22, 22, 25, 34, 22, 21, 24, 12, 19, 28, 24, 23, 20, matching neither the
+  Vulgate (298) nor the Greek (245); Wikisource follows 1738's numbers exactly. Whether 1573 or 1551 number it the same is
+  unverified.
+- **Notes and marks**: two lettered footnotes (*b)* on Sara's name, *c)* an alternative reading at 5:5–6), many *G.*/*L.* … *H.*
+  passages (Greek and Latin additions, as in Esther and Proverbs), two asterisks with no note.
+- **Wikisource's other omission**: 7:3 *ex captiuis, qui sunt Niniuæ*, which 1738 and 1750 print.
+
+### Tobit in 1554 and 1573 (phase 2 notes search, 2026-12-09)
+
+From the notes reader (`data/review/tob1-14-phase2/notes.md`). 1554 = MDZ bsb10196330, hOCR of canvases 282–290 (the book) and 835
+(the annotations); 1573 = MDZ bsb10141277, hOCR of canvases 329–338; canvases found by the MDZ search API. **No page image seen**:
+everything below is from the hOCR, unverified on the page.
+
+- **Castellio's preface, which 1738 omits.** Both print *IN TOBIAM PRAEFATIO interpretis* before the *ARGVMENTVM* and chapter 1 (1554
+  canvas 282, 1573 canvas 329): the book exists in Hebrew, Greek and Latin; the Hebrew *nuper editus est*; Jerome says he translated the
+  Latin from Chaldee; the story agrees in the three, *sed multis in locis varietas est*; *Nos ex Hebræo sermone, qui nobis visus est verior,
+  sumus interpretati*; sentences found in the Greek or Latin *ad rem pertinentes, quæ in Hebræo non extarent*, are marked *G* and *L*;
+  where they cohered less (*propter personarum mutationem, aut aliquam aliam causam*), *eas his notis ( ) clausimus*. So the *G.*/*L.* … *H.*
+  marks and the long parentheses of 6:19–20, 7:10–14, 8:4–6, 11:16–19 and 12:7–8 are his apparatus, already in 1554. Which Hebrew text
+  (the Constantinople Tobit of 1516 as printed by Münster in 1542, or Fagius's of 1542) remains unverified; neither was seen.
+- **The marks** stand in 1554 and 1573 as in 1738 where looked at (1573: 1:6 *L. eumque à pueris … docui.H.*, 5:6 *L. iuuenem elegantem … H.*,
+  5:7 *G.aut loca illa tenes?*, 4:19 *G.neue im-*, 11:27 *G.L. Tum Achior*; 1554: 1:6 *L.*, 11:27 *G.L.*).
+- **The 13:6 remark** in both, as a line of its own after *Amen, Amen.*: 1573 *Hactenus ex Hebræo. Quæ sequuntur præterea, habentur in Græca
+  lingua, & partim in Latina.* (canvas 337), 1554 *Hactenus ex Hebreo. Quæ sequuntur preterea,* (canvas 289). 1738 prints it in parentheses
+  inside the verse.
+- **Verse numbers.** 1573 numbers Tobit's verses, and where looked at as 1738 does (3:6 *Veruntamen*, 3:7 *Eodem die*, 3:8 *Quin*, 3:9 *Hoc
+  audito*, 5:6–11, 13:6 *Laudetur*, 13:7 *Is nos*, 14:14 *Vide nate*; canvases 331–338). So 1738's own numbering (decision 90) is at least
+  1573's. 1554 prints no verse numbers in Tobit's text (only line numbers in the margin, as its other books).
+- **Two annotations** (1554 canvas 835, *IN TOBIAM*, after *IN ESDRAE LIB. III.*; 1573 under the chapters, canvases 331 and 332): *Ex cap. II*
+  (1573 lemma 11) *Ubi discessi cubitum apud parietem.) In Hebræo est, Apud trabem. Sed malui Græcum & Latinum sequi, qui non קוב sed קיב
+  legerunt.*; *Ex cap. IIII* (1573 lemma 19, margin *Liberalitas in mortuos*) *Atque ita iustorum sepulchra pane uinoque tuo perfundito.)*:
+  the true pouring on graves is liberality to the living, *quæ mortuis gratior est, quam si ipsorum sepulchra uino perfunderes*, with Psalm
+  51 and eight lines of the *Sibylline Oracles* book 8. **1738 keeps their calls as two asterisks with no note** (2:11, 4:19; taken out in
+  phase 1). On 3 Esdras (canvas 835) Castellio adds that he judges that book translated into Greek from a lost Hebrew.
+- **1738's two footnotes are Castellio's margins**: 3:7 *a Sara, princeps: Zara, aduersaria.* (call *a* at *Saram*; 1573 canvas 331, 1554
+  canvas 284) and 5:7 *a L. & vnde nobis ades, bone iuuenis? inquit: Cui ille: ex Israelitis.* (call before *Et angelus*; 1573 canvas 333,
+  1554 canvas 285), the Vulgate's wording of the greeting. 1573's margins also carry cross-references (1:3 *3.Reg.12.25*, 1:4 *Exod. 22.29*,
+  *Deut. 12.6*) and summary words (3:7 *Sara Raguelis filia, cuius septem viri sunt ab Asmodeo necati*), which 1738 drops.
+- **Achiacharus's three names** are in both: *Aquicar* in the Hebrew part (1:31–32, 2:13; 1554 canvas 283, 1573 canvas 330), *Achior* at 11:27
+  (the Vulgate's; 1554 canvas 289, 1573 canvas 336), *Achiacharus* at 14:14 (the Greek's; 1554 canvas 290, 1573 canvas 338).
+- **Place in the volume: after 3 Esdras, in 1554 and 1573 as in 1738.** In both the preface follows directly on the end of a book whose
+  running head is *LIBER III.* (1573 canvas 329, verses numbered to 56: *Ita discesserunt omnes ad epulandum & lætandum … quam conuocati
+  didicerant*, the last verse of 3 Esdras 9; 1554 canvases 281–282, head *LIBER III.*, the same words). 1554's annotations have *IN ESDRAE
+  LIB. III.* then *IN TOBIAM* (canvas 835). So the order Nehemiah, 3 Esdras, Tobit, Judith is 1554's and 1573's, not the Leipzig editors';
+  the 1573 order in the "What the 1573 edition says about itself" section below (3–4 Esdras after Malachi, from the search API) is wrong at
+  least for 3 Esdras (what stands at canvases 645–660 not looked at). 1573 Tobit fills canvases 329–338, then Judith (*Achioris consilium*
+  in its summary, canvas 338); 1554 Tobit canvases 282–290.
+
+### Judith in 1738 (phase 1, 2026-12-11)
+
+Read on the page by ten readers (`data/review/jdt1-16-transcription.md`, `jdt1-16-readers/`).
+
+- **Place and title.** Leaves 586–605, after Tobit (which ends on 586) and before Esther's Greek additions (*ESTERA*, from 606).
+  Title *IVDITHA.*; *CAPVT I.*–*XVI.* (*IIII.* and *XIIII.* so printed), each with an italic summary; signatures *Kk 2*–*Ll 3*.
+  1573 puts Judith after Tobit too (from canvas 338, per the Tobit section above; not read).
+- **Numbering.** 1738's own, 344 verses (15, 16, 13, 16, 24, 24, 30, 35, 16, 23, 20, 20, 21, 23, 21, 27), neither the Vulgate's
+  (346) nor the Greek's (339); Wikisource's Judith numbers as 1738 does. No numeral is printed at 8:8 or 9:4. 1750's and 1573's
+  numbering not checked.
+- **Castellio's marks.** *L.* … *G.* throughout (240 marks, no *H.*): his text follows the Greek, with passages from the Latin
+  (the Vulgate) marked *L.* and the return to the Greek *G.*; 16:27 opens with *L.* and is not closed. Whether 1554/1573 print the
+  same marks: not checked (phase 2).
+- **Footnotes.** Six lettered notes (*a*–*d* on 593–595, *a*–*b* on 603–605): the Vulgate's and the Greek's numbers at 7:2
+  (*L. viginti. G. viginti duo.*), a remark on *Ammonitæ* at 7:17, the Vulgate's genealogy at 8:1, the Vulgate's *mures* at 14:15
+  (printed *muros*), *scilicet propter cædem* at 16:19. Whether they are Castellio's margins (as 3 Esdras's two were) or the
+  Leipzig editors': not checked.
+- **The song** of chapter 16 is printed as prose.
+
+### Judith in 1554 and 1573 (phase 2 notes search, 2026-12-11)
+
+From the notes reader (`data/review/jdt1-16-phase2/notes.md` §D). 1554 = MDZ bsb10196330, hOCR of canvases 7, 290–300, 835–836; 1573 =
+MDZ bsb10141277, hOCR of canvases 16, 338–348; canvases found by the search API (*Iuditha*, *Olofernes*, *Achior*). **No page image
+seen**: everything below is from the OCR.
+
+- **Castellio's word on Judith.** The *Ad lectores admonitio* (1554 canvas 7, 1573 canvas 16) names Judith first among the books not
+  extant in Hebrew and so translated from the Greek (*exceptis Iuditha, Sapientia, Ecclesiastico, tertio Esdræ …*), and after the rule
+  for the *G.*/*L.*/*H.* marks adds *Atque idem fecimus in libris de Græco translatis, si quid in Latino amplius inuenimus*: the rule for
+  Judith's *L.* … *G.* (the Latin's additions inside the Greek). Judith has no preface of its own in either edition.
+- **The same marks.** 1573 prints *L.* … *G.* at 1:4, 1:6, 1:8, 1:9, 7:2, 14:13, 16:12 and opens 16:27 with *L.*, as 1738; 1554 at 1:6,
+  7:2, 8:4 (where looked at). Not compared mark by mark.
+- **1738's six footnotes are Castellio's margins**: 7:2 *a L. viginti.* / *b G. viginti duo.* (1573 canvas 341, the calls at
+  *quinquaginta* and *duodecim*; 1554 canvas 294), 7:17 *Ammonitæ legitur, sed ij in valle castra posuisse dicuntur* (1573 canvas 342,
+  1554 canvas 294: so *Moabitæ* in his 7:17, against the Greek's sons of Ammon, is his own change), 8:1 *L. Achitobum …* (1573 canvas
+  342, 1554 canvas 295), 14:15 *L. mures ex suis cauernis egressos* (1573 canvas 347, 1554 canvas 299: *mures*; 1738's *muros* is a
+  Leipzig misprint), 16:19 *scilicet propter cædem* (1573 canvas 348, 1554 canvas 300). This answers the 1738 section's "not checked".
+  The 7:2 margin's *G. viginti duo* (22,000 horse) matches the Vulgate, not Brenton's Greek (12,000); his 150,000 foot is in neither
+  (the Vulgate 120,000, Brenton 170,000). Which Greek he used: not identified.
+- **No annotations on Judith.** 1554's annotations run *IN TOBIAM*, then *IN IOBVM* (canvas 835); 1573 prints no *ANNOTATIO* in Judith.
+- **Place and apparatus.** 1554: *IVDITHA.* and *CAPVT I.* follow Tobit's last words in the same column (canvas 290), with no argument and
+  no chapter summary at chapter 1. 1573: Judith follows Tobit on canvas 338 (as 1738), with an *ARGVMENTVM IN IVDITHAM* (which 1738 does
+  not print), a summary under each *CAPVT* (1738's italic summaries), and margin summaries (*Nabuchodonosor Arphaxadum vincit*) that 1738
+  drops; Esther (*ESTERA*) follows on canvas 348.
+- **Verse numbers.** 1573's are 1738's where looked at (1:2–15, 2:3–5, 7:2–3, 7:15–17, 8:2–4, 14:14–16, 16:7–19, 16:27).
+- **Names.** *Chabris Gothonielis* (6:17) is in 1573 (canvas 341) and 1554 (canvas 293): Castellio's form of the Greek *Γοθονιήλ*.
+
 ### Proverbs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-02)
 
 From the notes readers (`data/review/prov1-31-phase2/notes-a.md` §H, chapters 1–15; reader B adds 16–31 below), the

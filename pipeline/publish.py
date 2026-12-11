@@ -384,7 +384,7 @@ CITATION = {
     "Neh": "Neh", "Esth": "Est", "Job": "Job", "Ps": "Ps", "Prov": "Prv", "Eccl": "Eccle", "Song": "Ct", "Isa": "Is",
     "Jer": "Jer", "Lam": "Lam", "Ezek": "Ez", "Dan": "Dn", "Hos": "Os", "Joel": "Joel", "Amos": "Am", "Obad": "Abd",
     "Jonah": "Jon", "Mic": "Mi", "Nah": "Na", "Hab": "Hab", "Zeph": "So", "Hag": "Agg", "Zech": "Zac", "Mal": "Mal",
-    "Tob": "Tob", "Jdt": "Jdt", "Wis": "Sap", "Sir": "Sir", "Bar": "Bar", "1Macc": "1Mac", "2Macc": "2Mac",
+    "1Esd": "3Esd", "Tob": "Tob", "Jdt": "Jdt", "Wis": "Sap", "Sir": "Sir", "Bar": "Bar", "1Macc": "1Mac", "2Macc": "2Mac",
     "Matt": "Mt", "Mark": "Mc", "Luke": "Lc", "John": "Jo", "Acts": "Act", "Rom": "Rom", "1Cor": "1Cor",
     "2Cor": "2Cor", "Gal": "Gal", "Eph": "Eph", "Phil": "Phil", "Col": "Col", "1Thess": "1Thess",
     "2Thess": "2Thess", "1Tim": "1Tim", "2Tim": "2Tim", "Titus": "Tit", "Phlm": "Philm", "Heb": "Hebr",

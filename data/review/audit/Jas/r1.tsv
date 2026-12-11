@@ -1,0 +1,41 @@
+id	kinds	confidence	usfm	reason
+Jas.1.3	punct	high	\v 3 intellegentēs fideī vestræ explōrātiōne patientiam gignī.	no comma before the accusative and infinitive
+Jas.1.5	punct	high	\v 5 Quod sī quis vestrum sapientiā caret, postulet ā Deō, quī omnibus plānē dōnat, nec exprobrat; et eī dōnābitur.	colon → ; (consequence, no explanation)
+Jas.1.10	punct	high	\v 10 et dīves in humilitāte suā; nam ut herbæ flōs, sīc perībit.	colon → ; before nam (reason)
+Jas.1.11	punct	high	\v 11 Ut enim exortus cum ārdōre sōl herbam ārefacit, ejusque et flōs dēcidit, et decōra speciēs interit, ita dīves cum suīs cōpiīs marcēscet.	colon → , closing the ut-clause before ita
+Jas.1.12	punct	high	\v 12 Fēlīx homō, quī temptātiōnem sustinet; approbātus enim, vītæ corōnam accipiet, quam prōmīsit Dominus suīs amātōribus.	colon → ; before enim (reason)
+Jas.1.13	punct	high	\v 13 Nēmō, dum temptātur, dīcat ā Deō temptārī sē; Deus enim nec malīs umquam temptātur, nec temptat ipse quemquam.	dum-clause marked off both sides; no comma before acc.+inf.; colon → ;
+Jas.1.15	punct	edge	\v 15 Deinde cupiditās conceptum parit peccātum; peccātum porrō perpetrātum gignit mortem.	colon → ;; (edge) comma off between subject with bare participle and verb
+Jas.1.17	punct	high	\v 17 Omne bonum dōnum, omneque perfectum mūnus supernē est, dēscendēns ā Patre lūminum, apud quem nūlla est mūtātiō aut ūlla conversiōnis umbra.	no comma before aut joining words that share a verb
+Jas.1.22	punct	high	\v 22 Este autem iī, quī sermōnī pāreātis, nōn eum dumtaxat audiātis; aliōquin vōs ipsōs dēcipitis.	colon → ; (consequence)
+Jas.1.25	punct	high	\v 25 Quī vērō in perfectam lībertātis lēgem penitus intrōspexerit, et in eā mānserit, is, quī nōn sit oblīviōsus audītor, sed operis effector, suō factō beātus erit.	relative clause after is marked off both sides
+Jas.2.2	punct	high	\v 2 Nam sī quis, aureōs gestāns ānulōs, in veste splendidā, in vestrum conventum ingrediātur, eōdemque intret etiam pauper in obsolētā veste,	participle phrase marked off both sides; verse-final colon → , (the sī-clause runs on into v3)
+Jas.2.3	punct	high	\v 3 et vōs in eum, quī vestem gestat splendidam, intueāminī, eīque dīcātis: “Tū sedē hīc pulchrē”; pauperī autem dīcātis: “Tū istīc stā, aut hīc sub meō subselliō sedē”,	Et → et (protasis continues); colon after the first speech → ;; verse-final colon → , before the apodosis nōnne (v4)
+Jas.2.8	para	edge	\p \v 8 Sīquidem lēgī pārētis rēgiæ, quæ sīc litterīs est prōdita: \qt “Alterum ut tē ipsum dīligitō,”\qt* rēctē facitis.	(edge) para: the argument turns from the scene to the law; NRSVue breaks here
+Jas.2.13	punct	high	\v 13 Nam jūdicium erit inclēmēns in eum, quī pietātem nōn exercuerit; at pietās jūdiciō īnsultat.	colon → ; before at (contrast)
+Jas.2.19	punct	high	\v 19 Tū Deum ūnum esse crēdis; rēctē facis; et dæmonēs crēdunt atque horrent.	colons → ; (clauses joined in sense, no explanation)
+Jas.2.24	punct	high	\v 24 Vidētis ergō operibus jūstum reddī hominem, nōn sōlum fidē.	no comma before the accusative and infinitive
+Jas.3.1	punct	high	\p \v 1 Nōlīte multī esse magistrī, frātrēs meī, scientēs nōs graviōrēs esse pœnās datūrōs.	no comma before the accusative and infinitive
+Jas.3.5	punct	high	\v 5 Sīc et lingua, quæ parvum membrum est, magnās vīrēs habet. Ēn quantulus ignis quantam māteriam incendit!	? → ! (ēn … quantam exclaims; Greek ἰδοὺ ἡλίκον, not a question)
+Jas.3.7	punct	high	\v 7 Omnis enim et ferārum nātūra et volucrum serpentumque et aquātilium hūmānō ingeniō domātur, domitaque est.	no commas in the et … et list nor between subject and verb; verse-final colon → . (v8 At begins a sentence)
+Jas.3.9	punct	high	\v 9 Eā Deum et Patrem conlaudāmus; eādem hominēs exsecrāmur, ad Deī similitūdinem factōs,	colon → ;; verse-final colon → , (v10's ablative absolute belongs to this sentence)
+Jas.3.10	punct	high	\v 10 prōdeunte ex eōdem ōre laudātiōne et exsecrātiōne. Nōn decet, meī frātrēs, hæc ita fierī.	Prōdeunte → prōdeunte: the ablative absolute cannot stand as a sentence; it ends v9's
+Jas.3.12	slip	edge	\v 12 Potestne, meī frātrēs, aut fīcus oleās, aut vītis fīcūs ēdere? Sīc nūllus fōns et salsam et dulcem aquam ēmittere.	S (edge): falsam → salsam, long ſ read as f? Greek ἁλυκόν, set against dulcem; Wikisource and text/orig read falsam; 1573 page to check
+Jas.3.14	punct	high	\v 14 Quod sī amāram invidiam et simultātem habētis in animō, nōlīte contrā vērum jactāre vōs atque mentīrī.	no comma before atque joining infinitives that share nōlīte
+Jas.3.15	punct	high	\v 15 Nōn ea est ista sapientia, quæ supernē proficīscātur, sed terrestris, hūmāna, dæmoniaca.	colon → , closing the relative clause before sed
+Jas.3.16	punct	high	\v 16 Ubi enim invidia est et simultās, ibi est incōnstantia omnisque vitiōsa rēs.	no comma before -que joining subjects that share est
+Jas.3.17	punct	high	\v 17 At supernē oriēns sapientia prīmum casta est, deinde pācifica, æqua, obsequiōsa, pietāte bonīsque referta frūctibus, sevēra et minimē simulātrīx.	no comma between subject and verb; none before the list's closing et
+Jas.4.1	punct	high	\p \v 1 Unde apud vōs bella et pugnæ? Nōnne hinc, ex vestrīs libīdinibus, quæ mīlitant in vestrīs membrīs?	capital after ? (nōnne is a new question, not an alternative)
+Jas.4.2	punct	high	\v 2 Concupīscitis, nec obtinētis; invidētis\f + \fr 4:2 \ft Græcē φονεύετε, ‘occīditis’.\f* et æmulāminī, nec adsequī potestis; pugnātis et belligerātis. Nōn obtinētis, quoniam nōn postulātis.	colons → ; (clauses joined in sense) and . before the new statement (Greek stop after πολεμεῖτε)
+Jas.4.4	punct	high	\p \v 4 Ō dēgenerēs et virī et fēminæ, nescītis mundī amīcitiam Deī esse inimīcitiās? Quī vult amīcus esse mundī, inimīcus efficitur Deī.	colon after the vocative → ,; no comma before the accusative and infinitive
+Jas.4.5	punct	high	\v 5 An putātis illud ināniter esse litterīs prōditum? Scīlicet ad invidiam prōpēnsus est is, quī in vōbīs habitat, Spīritus?	no comma before the accusative and infinitive
+Jas.4.7	punct	high	\p \v 7 Quamobrem pārēte Deō, resistite diabolō, et is vōs fugiet.	verse-final colon → . (v8 Accēdite begins a sentence)
+Jas.4.8	punct	high	\v 8 Accēdite Deum, et accēdet vōs. Pūrgāte manūs, ō improbī, et animōs lūstrāte.	verse-final colon → . (v9 Quī estis begins a sentence)
+Jas.4.12	punct	high	\v 12 Ūnus est lēgislātor (atque jūdex), quī et servāre potest et perdere. Tū vērō quis es, quī alterum damnās?	relative clause marked off; no comma in et … et
+Jas.5.2	punct	high	\v 2 Dīvitiæ vestræ putruērunt; vestīmenta vestra ā tineīs ērōsa sunt.	colon → ; (clauses joined in sense)
+Jas.5.5	punct	high	\v 5 Luxuriāstis ac lascīvīstis in terrīs; geniō indulsistis, tamquam ad laniēnæ diem.	colon → ;
+Jas.5.8	punct	high	\v 8 Dūrāte vōs quoque, rōborāte vestrōs animōs; nam Dominī adventus īnstat.	colon → ; before nam (reason)
+Jas.5.12	punct	high	\p \v 12 In prīmīs autem, meī frātrēs, nē jūrātōte neque cælum, neque terram, nec aliud ūllum jūsjūrandum; sed estō ejusmodī sermō vester, ut “etiam” sit etiam, et “nōn” nōn, nē in simulātiōnem\f + \fr 5:12 \ft Cōdicēs antīquiōrēs habent ὑπὸ κρίσιν, ‘sub jūdicium’.\f* cadātis.	colon → ; before sed
+Jas.5.14	punct	high	\v 14 Ægrōtat vestrum aliquis, advocet ecclēsiæ seniōrēs, quī eum in Dominī nōmine ungant oleō, prō eōque supplicent.	verse-final colon → . (v15 Et fideī begins a sentence)
+Jas.5.17	punct	high	\v 17 Ēlīās homō erat iīsdem, quibus nōs, obnoxius; et tamen, cum precibus petiisset, nē plueret, nōn pluit in terram per annōs trēs et sex mēnsēs.	colon → ;
+Jas.5.20	punct	high	\v 20 intellegat eum, quī sontem ab errōris suī viā revocāverit, animam ex morte vindicāsse, multitūdinemque tēxisse peccātōrum.	no comma before the accusative and infinitive

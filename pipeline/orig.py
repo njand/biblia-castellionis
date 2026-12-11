@@ -942,6 +942,9 @@ def from_read_lines(book, chapters, source, edits=()):
                 leaf = int(m.group(1))
             text = re.sub(r"\\[a-z]+\d*\s*", " ", LEAF_MARK.sub("", piece))     # \p from versify: not 1738's
             verses_out[-1] = ("v", verses_out[-1][1], re.sub(r"\s+", " ", text).strip())
+        else:                                    # before the first verse (3 Esdras: its first leaf mark precedes \c 1)
+            for m in LEAF_MARK.finditer(piece):
+                leaf = int(m.group(1))
     # Paragraphs: one at each chapter's start, and where 1738 indents (inside a verse: \p in the verse's line).
     result = []
     for item in verses_out:

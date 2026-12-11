@@ -1,0 +1,46 @@
+id	kinds	confidence	usfm	reason
+Matt.7.8	punct	high	\v 8 Quisquis enim petit, obtinet, et quisquis quærit, invenit, et pulsantī aperītur.	2.4 second quisquis clause marked off like the first
+Matt.7.9	para,quote	edge	\v 9 Jam quis est vestrum homō, quī petentī fīliō suō pānem, det lapidem?	para: 9–11 argue 7–8 (one unit, NRSVue no break); “ goes with the \p
+Matt.7.12	para,quote,punct	edge	\p \v 12 “Quidquid igitur vultis, ut vōbīs faciant aliī, idem vōs quoque iīs facite, nam ea lēx est atque vātēs.	para: igitur sums up the teaching (NRSVue breaks here); 2.4 ut-clause completing vultis marked off
+Matt.7.13	punct	high	\p \v 13 “Intrāte per angustam portam, nam lāta est porta et ampla via, quæ dūcit ad interitum, multīque sunt, quī per eam ingrediuntur,	no comma before et sharing est; relative clauses marked off (as 7:14)
+Matt.7.14	punct	high	\v 14 sed angusta porta et arta via est, quæ dūcit ad vītam, paucīque sunt, quī eam inveniant.	no comma before et sharing est
+Matt.7.17	punct	high	\v 17 Ita omnis arbor bona frūctūs bonōs ēdit, tætra autem arbor frūctūs malōs ēdit.	no comma between subject and object
+Matt.7.21	punct	high	\p \v 21 “Nōn quisquis mihi dīcet, ‘Domine, Domine,’ intrābit in cæleste rēgnum, sed quī fēcerit, quod vult Pater meus, quī est in cælīs.	2.4 relative quod clause marked off
+Matt.7.23	punct	high	\v 23 Quibus ego tum apertē dīcam: ‘Numquam cognōvī vōs. \qt Facessite ā mē, maleficī.’\qt*	vocative marked off
+Matt.7.25	punct	high	\v 25 quæ domus, dēlāpsō imbre, venientibus fluviīs, spīrantibus ventīs, et in eam inruentibus, nōn tamen cadit, quippe fundāta in rūpe.	ablative absolutes marked off both sides (as 7:27)
+Matt.8.3	para	high	\v 3 Et Jēsūs illum porrēctā manū tetigit dīcēns: “Volō; mundus estō.” Ac statim mundāta est illīus lepra.	para: answer in a running exchange (NRSVue 1–4 one paragraph)
+Matt.8.7	para	high	\v 7 Cui Jēsūs: “Ego eum sānātum ībō,” inquit.	para: answer in a running exchange (NRSVue 5–13 one)
+Matt.8.8	para	high	\v 8 At centuriō respondēns: “Domine, nōn sum dignus,” inquit, “cujus tū tēctum subeās, sed tantum jubē verbō, et sānābitur puer meus.	para: answer in a running exchange
+Matt.8.9	punct	edge	\v 9 Nam ego quoque, quī sub alterīus sum potestāte, sī quem eōrum, quibus præsum, mīlitum īre jubeō, it; sī alium venīre, venit; sī servum meum aliquid facere, facit.”	2.4 relative quibus præsum marked off (inside eōrum … mīlitum); ; between list items with commas of their own
+Matt.8.10	punct	edge	\p \v 10 Hōc audītō, mīrātus Jēsūs ita dīxit sequentibus: “Hoc vōbīs cōnfirmō: mē nē in Isrāēlītīs quidem tantam invēnisse fidem.	no comma between subject and verb (mīrātus alone); edge: no comma before acc.+inf., colon after proleptic hoc
+Matt.8.11	punct	edge	\v 11 Et sānē sīc habētōte: multōs ab oriente et occidente ventūrōs, quī cum Abrāhāmō, Isaacō et Jācōbō accumbant in rēgnō cælestī,	edge: no comma before acc.+inf.; colon after sīc, which leads up to it
+Matt.8.14	punct	high	\p \v 14 Ingressus autem Jēsūs domum Petrī, vidēns ejus socrum jacentem ac febrīcitantem,	no comma before ac joining two participles
+Matt.8.19	punct	high	\v 19 Et adgressus eum quīdam scrība inquit eī: “Magister, sequar tē quōcumque ībis.”	no comma between subject and verb
+Matt.8.20	para,punct	high	\v 20 Cui Jēsūs: “Vulpēs latebrās habent et āeriæ volucrēs nīdōs, at Fīlius Hominis nōn habet ubi caput reclīnet.”	para: answer in a running exchange; no comma before et sharing habent
+Matt.8.22	para	high	\v 22 At Jēsūs: “Sequere mē,” inquit eī, “et mortuōs sine sepelīre mortuōs.”	para: answer in a running exchange
+Matt.8.25	punct	high	\v 25 Igitur eum adgressī ejus discipulī excitant: “Domine,” inquiunt, “servā nōs; perīmus.”	no ! after a command or a statement
+Matt.8.26	para	high	\v 26 At ille: “Cūr timidī estis,” inquit iīs, “ō parum fīdentēs?” Deinde surrēxit, et ventōs ac lacum increpuit, unde tanta tranquillitās exstitit,	para: answer in the exchange; no \p inside a verse (NRSVue 23–27 one)
+Matt.8.28	punct	high	\p \v 28 Deinde, ubi in Gergesēnōrum agrum trājēcit, occurrērunt eī duo furiōsī ex monumentīs prōdeuntēs, adeō ferī, ut illāc trānsīre nēmō posset.	2.4 ubi-clause marked off both sides
+Matt.8.32	para,punct	high	\v 32 Quibus ille: “Īte,” inquit. Atque illī ēgressī in porcōrum gregem immigrārunt, et ecce ruit ūniversus porcōrum grex per præceps in lacum, suntque in aquā mortuī.	para: answer in the exchange; no comma between subject and verb
+Matt.8.34	punct	high	\v 34 Tum tōta cīvitās exiit obviam Jēsū, eōque vīsō, rogārunt, ut ā suīs fīnibus discēderet.	ablative absolute and ut-clause marked off
+Matt.9.2	para,punct	high	\p \v 2 Tum eī adlātus est jacēns in lectō sīderātus. Et Jēsūs, vidēns illōrum fidem, dīxit sīderātō: “Cōnfīde, nāte; remittuntur tibi peccāta tua.”	para: new episode (NRSVue breaks at 2); vocative marked off
+Matt.9.3	para,punct	high	\v 3 Hīc scrībārum quīdam sēcum cōgitāre eum impiē loquī.	para: same episode (NRSVue 2–8 one); no comma before acc.+inf.
+Matt.9.4	para	high	\v 4 Quōrum cōgitātiōnēs vidēns Jēsūs, ita dīxit: “Cūr vōs prāvē cōgitātis cum vestrīs animīs?	para: answer within the exchange
+Matt.9.8	punct	high	\v 8 Id quod vidēns hominum turba mīrāta Deum conlaudāvit, quī tantam hominibus potestātem dedisset.	no comma between subject and verb
+Matt.9.11	punct	high	\v 11 Pharisæī, id videntēs, quæsīvērunt ex ejus discipulīs, cūr cum pūblicānīs et improbīs cibum caperet eōrum magister.	participle phrase marked off both sides
+Matt.9.12	para,punct	high	\v 12 Quō audītō, Jēsūs dīxit iīs: “Nōn egent valentēs medicō, sed male adfectī.	para: answer in the exchange (NRSVue 10–13 one); ablative absolute marked off
+Matt.9.13	punct	high	\v 13 Īte nunc, et discite, quid sit: \qt ‘Pietātem mālō quam sacrificium.’\qt* Nōn enim vēnī vocātum īnsontēs, sed sontēs [ad bonam frūgem].”	indirect question marked off
+Matt.9.14	punct	high	\p \v 14 Tunc Jōhannis discipulī eum hujusmodī verbīs adgressī sunt: “Cūr, cum nōs et Pharisæī multum jejūnēmus, discipulī tuī nōn jejūnant?”	cum-clause marked off both sides
+Matt.9.15	para,punct	high	\v 15 Quibus Jēsūs: “Possuntne mærēre, quī celebrant nūptiās, quamdiū cum iīs spōnsus adest? Sed veniet tempus, cum iīs spōnsus auferētur, tum dēmum jejūnābunt.	para: answer in the exchange (NRSVue 14–17 one); relative clause marked off
+Matt.9.16	para,quote	edge	\v 16 Neque vērō quisquam adhibet rudis pannī pittacium veterī vestīmentō, auferret enim id supplēmentum partem vestis, atque ita dēterior ruptūra fieret.	para: the same answer goes on (NRSVue no break); “ goes with the \p
+Matt.9.22	para,punct	high	\v 22 Jēsūs autem conversus, eā vīsā, dīxit: “Cōnfīde, fīlia; tua tē fīdūcia servāvit.” Itaque sānāta est mulier, eādem illā hōrā.	para: same episode, his response (NRSVue 18–26 one); ablative absolute and vocative marked off
+Matt.9.23	punct	high	\p \v 23 Ut vēnit autem Jēsūs in ædēs illīus, quī magistrātum gerēbat, vīditque tībīcinēs et turbam tumultuantem,	relative clause marked off; no comma before et joining objects
+Matt.9.25	punct	high	\v 25 Deinde, ējectā turbā, prehendit puellæ manum, atque illa surrēxit.	ablative absolute marked off both sides
+Matt.9.27	punct	high	\p \v 27 Inde dīgredientem Jēsum, secūtī sunt duo cæcī, clāmantēs in hunc modum: “Miserēre nostrī, Dāvīdide.”	vocative marked off
+Matt.9.28	para,punct	high	\p \v 28 Deinde ingressum in ædēs adiēre cæcī. Et Jēsūs: “Crēditis,” inquit iīs, “posse mē istud facere?” “Etiam, Domine,” inquiunt.	para: no \p inside a verse (answer in the exchange); vocative marked off
+Matt.9.29	para	high	\v 29 Tunc ille eōrum tetigit oculōs, dīcēns: “Ut vestra est fīdūcia, ita vōbīs accidat.”	para: answer in the exchange (NRSVue 27–31 one)
+Matt.9.30	punct	high	\v 30 Itaque apertī sunt eōrum oculī. Comminātus est autem iīs Jēsūs in hunc modum: “Vidēte, nē quis hoc rescīscat.”	nē-clause marked off
+Matt.9.31	punct	high	\v 31 At illī dīgressī eum per tōtam illam regiōnem dīvul­gārunt.	no comma between subject and verb (dīgressī alone)
+Matt.9.33	punct	high	\v 33 unde ējectō dæmoniō, locūtus est mūtus, id quod hominēs vulgō mīrātī sunt, negantēs umquam tālia apud Isrāēlītās fuisse vīsa.	ablative absolute marked off (none after unde)
+Matt.9.34	para,punct	high	\v 34 At Pharisæī dīcēbant eum per dæmoniōrum prīncipem ējicere dæmonia.	para: the episode's last word (NRSVue 32–34 one); no comma before acc.+inf.
+Matt.9.35	punct	high	\p \v 35 Obībat autem Jēsūs urbēs omnēs atque vīcōs, docēns in eōrum conventibus, et rēgium euangelium pūblicāns, omnemque morbum et languōrem sānāns vulgō.	no comma before atque joining objects
