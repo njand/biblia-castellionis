@@ -1,0 +1,54 @@
+id	kinds	confidence	usfm	reason
+Exod.17.1	punct	high	\p \v 1 Igitur ā Sīne profectī, ad Jōvæ præscrīptum iter facientēs, castra habuērunt in Raphīdīmō. Ibi, cum ad bibendum aqua nōn esset,	colon → comma: participle phrases marked off (no colon outside speech/explanation)
+Exod.17.4	para	edge	\p \v 4 Tum Mōsēs Jōvam appellāns: “Quid faciam huic,” inquit, “populō, ā quō parum abest, quīn lapider?”	new speech opening the exchange with Jova (the people's speech before is reported)
+Exod.17.5	para,punct	high	\p \v 5 Cui Jōva: “Antecēde populum,” inquit, “adhibitīsque nōnnūllīs senātōrum, et virgam tuam, quā flūmen percussistī, manū ferēns, perge.	new speaker; colon before perge → comma (participle phrase closed)
+Exod.17.7	punct	edge	\v 7 eumque locum Massam et Merībam, hoc ab Isrāēlītārum jūrgiō, illud ā temptandō, nōmināvit, quod ibi Isrāēlītæ temptāssent, versārēturne inter eōs Jōva an nōn.	colon → comma before the quod clause (edge: could be read as explanation); no comma before an
+Exod.17.8	punct	high	\p \v 8 Amālēchus autem ad Raphīdīmum prœliō cum Isrāēlītīs dīmicātūrus vēnit.	verse-final colon → . (17.9 Et Mōsēs begins a sentence)
+Exod.17.10	punct	high	\v 10 Igitur Jōsua, sīcut erat jussus, prœlium cum Amālēchō commīsit; Mōsēs, Aharōn et Hūr jugum collis cōnscendērunt,	colon → ; (two clauses, contrast); no comma before et in a list sharing a verb
+Exod.17.11	punct	high	\v 11 ubi Mōse manum attollente, vincēbant Isrāēlītæ; remittente, Amālēchus.	colon → ; (contrast)
+Exod.17.14	para,punct	high	\p \v 14 Tum Jōva Mōsī mandāvit, ut id in monumenta litterārum referret, et Jōsuæ auribus inculcāret; sēsē enim Amālēchī memoriam esse dē rērum nātūrā dēlētūrum.	¶ 1738 and NRSVue break here; colon before enim → ;
+Exod.18.1	punct	high	\p \v 1 Jethrō autem, Madiānītārum pontifex, Mōsis socer, ubi intellēxit, quantīs Jōva Deus beneficiīs Mōsem et suōs Isrāēlītās adfēcisset, quī Isrāēlītās ex Ægyptō ēdūxisset,	detached apposition marked off; comma before the indirect question
+Exod.18.7	punct	high	\v 7 Eī Mōsēs exiit obviam, eumque honōrificē deōsculātus est; cumque alter alterum dē valētūdine percontātī essent, in tabernāculum ingressī sunt.	colon → ; (no speech or explanation)
+Exod.18.9	para	edge	\p \v 9 Hīs tot Jōvæ in Isrāēlītās beneficiīs dēlectātus Jethrō, quod eōs ēripuisset Ægyptiīs:	Jethro's speech (NRSVue breaks at 10) opens a paragraph at the words introducing him; Moses' account before is reported
+Exod.18.11	punct	high	\v 11 Nunc dēnique intellegō Jōvam omnium esse deōrum maximum, et illīs propter eōrum in vōs superbiam meritō accidisse.”	no comma before the accusative and infinitive
+Exod.18.12	punct	high	\v 12 Simulque rem dīvīnam Deō et sacrificium cōnfēcit, cumque eō Aharōn et cūnctī senātōrēs Isrāēlītæ epulās apud Deum inīvērunt.	no comma before et joining subjects of one verb
+Exod.18.15	para	high	\p \v 15 Cui Mōsēs: “Convenit ad mē ad scīscitandum ōrāculum,” inquit.	new speaker
+Exod.18.16	punct	high	\v 16 “Sī quod est iīs negōtium, ad mē venītur; ego eōrum lītēs dījūdicō, dīvīnaque īnstitūta et lēgēs aperiō.”	colon → ;
+Exod.18.17	para,punct	high	\p \v 17 Et socer: “Nōn rēctē facis,” inquit, “stultumque tuum et istōrum īnstitūtum est.	new speaker; verse-final colon before Nam (long reason, capital) → .
+Exod.18.19	punct	high	\v 19 Sed audī, quid meī cōnsiliī sit, bene juvante Deō. Tū populī rem apud Deum refertō,	comma before the indirect question
+Exod.18.22	punct	high	\v 22 quī populō jūs dīcant omnī tempore; ac sī quæ rēs paulō major existat, ad tē dēferant; dē minōribus omnibus jūdicent ipsī, tēque sublevent et mūnus tēcum ūnā sustineant.	colons → ; (no speech or explanation)
+Exod.18.24	para,punct	edge	\p \v 24 Hoc socerī cōnsilium secūtus, Mōsēs sīc plānē fēcit,	NRSVue break, narrative resumes after the speech; comma moved off subject–verb to close the participle phrase
+Exod.18.26	punct	high	\v 26 quī populō jūs adsiduē redderent; sī quid esset difficilius, ad Mōsem dēferrent, omnia minōra negōtia dījūdicārent ipsī.	colon → ;
+Exod.18.27	punct	edge	\v 27 Tum dīmissus ā Mōse socer in patriam rediit.	no comma between subject and verb
+Exod.19.2	punct	high	\v 2 et ibi castra contrā montem fēcērunt. Castrīs conlocātīs,	colon → . (new action and subject); ablative absolute marked off
+Exod.19.6	punct	high	\v 6 (nam meus est ūniversus orbis terrārum) prōque rēgnō sacerdōtum et gente sānctā. Hæc sunt, quæ Isrāēlītīs referēs.”	relative clause marked off
+Exod.19.7	punct	high	\p \v 7 Hæc omnia Jōvæ præcepta Mōsēs, convocātīs populī senātōribus, exposuit.	ablative absolute marked off
+Exod.19.8	punct	high	\v 8 Cui populus ūniversus ūnō ōre respondit factūrum sē, quidquid Jōva jussisset. Quæ populī verba cum Mōsēs ad Jōvam retulisset,	no comma before the accusative and infinitive
+Exod.19.9	para	edge	\v 9 sīc Jōva subjēcit: “Ego jam ad tē veniam in dēnsitāte nūbis, ut populus mē tēcum loquentem audiat, tibique fidem habeant in perpetuum.” \p Respōnsō populī ad Jōvam per Mōsem relātō,	NRSVue begins the consecration paragraph with this clause; new section of the instructions
+Exod.19.12	punct	high	\v 12 Tū iīs terminum circumscrībitō, et ēdīcitō, ut caveant, nē in montem ascendant, nēve montis extrēmum attingant. Sī quis montem attinget, capitis pœna erit.	nē clause marked off; colon → . (new law)
+Exod.19.13	punct	high	\v 13 Proinde nē quis omnīnō attingat, aut vel lapidibus obruātur vel sagittīs cōnfīgātur; sīve pecus sit, sīve homō, vīta prīvētur. Cum tractim clangētur, tum ascendent ipsī in montem.”	no comma in a short vel … vel pair; colon → ;
+Exod.19.14	para	high	\p \v 14 Tum Mōsēs ad populum dē monte dēscendit, eumque lūstrāvit, et ut indūmenta sua lavārent, cūrāvit,	¶ 1738; the narrative turns after Jova's speech
+Exod.19.16	punct	high	\p \v 16 Diē tertiō, ubi māne fuit, extitērunt fragōrēs et fulgura et dēnsa nūbēs in monte, tum tubæ sonitus vehementissimus, quō cūnctus in castrīs populus tremefactus est,	ubi clause marked off both sides; no commas in an et … et list sharing a verb
+Exod.19.20	punct	high	\v 20 Cum enim in montis Sīnæ cacūmen Jōva dēscendisset, Mōsem eōdem ēvocāvit; quī Mōsēs ubi eō ascendit,	colon → ;
+Exod.19.21	punct	edge	\v 21 Jōva eum jussit dēscendere, et populum commonefacere, nē ad Jōvam vīsendī grātiā ēnīterentur, nē frequentēs caderent;	verse-final colon → ; (19:22 Utque still depends on jussit)
+Exod.19.22	punct	edge	\v 22 utque etiam sacerdōtēs ad Jōvam accessūrī lūstrārentur, nē eōs Jōva prōflīgāret.	lower case: continues the sentence of 19:21
+Exod.19.23	para	high	\p \v 23 Cui Mōsēs: “Nōn licēbit populō,” inquit, “montem Sīnam cōnscendere, proptereā quod, ut nōbīs tū præcēpistī, certōs eī terminōs statuī, eumque pūrificāvī.”	new speaker
+Exod.19.24	para	high	\p \v 24 At Jōva: “Dēscende modo,” inquit, “ascēnsūrus ūnā cum Aharōne. Sacerdōtēs autem et populum prohibē ad Jōvam ascendere cōnārī, nē ā mē prōflīgentur.”	new speaker
+Exod.20.4	para,quote,punct	high	\p \v 4 “Simulācrum ūllīus reī, quæ exstet aut suprā in cælō aut īnfrā in terrā aut in aquīs sub terrā, nē facitō,	new section of the law (images; NRSVue break), speech reopens; no comma before aut joining phrases that share exstet
+Exod.20.5	punct	high	\v 5 nēve ea venerātor, nēve colitō. Nam ego sum Jōva Deus tuus, Deus impatiēns sociī, quī parentum culpam etiam in līberōs persequor, vel ad tertiam usque quārtamque stirpem ōsōrum meī.	verse-final colon → . (20:6 Clēmentiāque begins a sentence)
+Exod.20.6	punct	high	\v 6 Clēmentiāque ūtor ad mīllēsimam usque stirpem ergā meī amantēs meaque præcepta cōnservantēs.	no comma before -que joining two objects of ergā
+Exod.20.7	para,quote,punct	high	\p \v 7 “Jōvæ Deī tuī nōmen ināniter nē adhibētō; neque enim sinet impūnītum Jōva, quī ejus nōmen ināniter adhibuerit.	new commandment (NRSVue break), speech reopens; colon before enim → ;
+Exod.20.8	para,quote	high	\p \v 8 “Diem sabbatī sānctē agere mementō.	new commandment (NRSVue break), speech reopens
+Exod.20.10	punct	high	\v 10 Septimō autem diē, quod Jōvæ Deī tuī sabbatum est, nūllum opus facitō, nēve tū, neu tuus fīlius aut fīlia, neu tuus servus aut ancilla, neu tuum jūmentum, neu apud tē dēgēns peregrīnus.	no comma before aut joining words that share the verb
+Exod.20.11	punct	high	\v 11 Nam cum sex diēbus fēcisset Jōva cælum, terram, mare, quæque in iīs sunt omnia, fēriātus est diē septimō; quā dē causā diem sabbatī faustum sacrumque fēcit.	colon → ; (consequence)
+Exod.20.12	para,quote	high	\p \v 12 “Parentem utrumque honōrātō, ut diū ætātem prōdūcās in terrā, quam tibi Jōva Deus tuus dōnat.	new commandment (NRSVue break), speech reopens
+Exod.20.13	para,quote	edge	\p \v 13 “Nē hominem occīditō.	new commandment (NRSVue break; edge: one-line commandments 13–16 could stay one paragraph), speech reopens
+Exod.20.14	para,quote	edge	\p \v 14 “Nē adulterātō.	as 20:13
+Exod.20.15	para,quote	edge	\p \v 15 “Nē fūrātor.	as 20:13
+Exod.20.16	para,quote	edge	\p \v 16 “Falsum testimōnium contrā alterum nē dīcitō.	as 20:13
+Exod.20.17	para,quote,punct	high	\p \v 17 “Alterīus domum nē concupīscitō; alterīus uxōrem nē concupīscitō, nēve servum aut ancillam, nēve bovem aut asinum, nihil dēnique, quod sit alterīus.”	new commandment (NRSVue break), speech reopens; colon → ;; no comma before aut; relative clause marked off
+Exod.20.18	punct	high	\p \v 18 Hīc ūniversus populus, vīsīs fragōribus, fulgetrīs, tubæ sonitū et montis fūmō, perterritī abscēdere, et procul stantēs ā Mōse petere,	ablative absolute marked off both sides
+Exod.20.21	para	edge	\p \v 21 Igitur procul stante populō, accessit ad illam cālīginem, ubi Deus erat.	¶ 1738; Moses' approach is a new action (NRSVue no break)
+Exod.20.23	punct	high	\v 23 nē præter mē deōs sibi argenteōs aut aureōs fabricentur.	verse-final colon → . (20:24 Sed begins a sentence)
+Exod.20.24	punct	high	\v 24 Sed mihi cæspitium altāre fīat, in quō solida sacrificia et prō salūte bālantibus būbusve faciātis. Quōcumque in locō meī nōminis monimentum posuerō, ibi vōs aditūrus, vōbīsque prosperātūrus.	no comma before -ve joining words; colon → . (new statement, the promise)
+Exod.20.25	punct	high	\v 25 Quod sī mihi altāre lapideum fīet, nē ex quadrātō lapide excitātōte; nam id ferrāmenta admovendō profānārētis.	colon before nam → ;

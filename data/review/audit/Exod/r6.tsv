@@ -1,0 +1,65 @@
+id	kinds	confidence	usfm	reason
+Exod.21.2	para	edge	\p \v 2 “Sī ēmeris servum Hebræum, sex annōs servītō, septimō autem annō manūmittitor grātuītō.	new paragraph: the laws begin after the heading's colon (NRSVue); edge, 1738 none
+Exod.21.3	punct	high	\v 3 Sī cælebs vēnit, cælebs manūmittitor; sīn marītus, uxor cum eō manūmittitor.	colon → ; (contrast); no comma between subject and verb
+Exod.21.4	punct	high	\v 4 Sī dominus eī uxōrem dederit, ex quā fīliōs aut fīliās prōcreāverit, fēmina et nātī dominī suntō; ipse sōlus manūmittitor.	colon → ; (contrast)
+Exod.21.5	punct	high	\v 5 Quod sī servus, captus amōre suī dominī et uxōris et fīliōrum, nōluerit manūmittī,	participle phrase with words of its own marked off
+Exod.21.8	punct	high	\v 8 Sī ea dominō displicēbit, nec is eam dēsponderit, redhibētō; in extrāneam gentem ēmancipandī potestās nē estō, quia eam adfēcit ignōminiā.	colon → ; (two main clauses joined in sense)
+Exod.21.13	note	edge	\v 13 At quī nōn captāverit, sed in eum forte fortūnā incurrerit\f + \fr 21:13 \ft Hebraicē וְהָאֱלֹהִים אִנָּה לְיָדוֹ, ‘sed Deus in manum ejus obtulerit’.\f*, statuam vōbīs locum, quō cōnfugiat.	R: Castellio "by chance" where the Hebrew (and LXX, NRSVue) say God delivered him into his hand: said of God; edge whether it matters enough
+Exod.21.16	para	edge	\p \v 16 “Quī hominem clepserit, eumque vēndiderit, aut is apud eum inventus fuerit, capitāle estō.	new law (kidnapping): NRSVue breaks; edge, 15–17 a series of capital laws, 1738 none
+Exod.21.17	para	edge	\p \v 17 “Quī patrī aut mātrī male dīxerit, capitis pœna estō.	new law (cursing parents): NRSVue breaks; edge, as 21:16
+Exod.21.18	punct	edge	\v 18 Sī quis alterum, ortā contentiōne, percusserit lapide aut pugnō, sī ille nōn fuerit mortuus, sed in lectum dēcubuerit,	ablative absolute marked off; no comma before aut joining words; verse-final colon → , (the sentence runs on into 19's apodosis; edge: comma vs keeping a stop)
+Exod.21.20	punct	high	\p \v 20 “Sī quis servum suum aut ancillam baculō percusserit, sī præsēns mors secūta fuerit, tenētor.	no comma before aut joining words sharing a verb
+Exod.21.22	para	high	\p \v 22 “Sī quī dīmicandō mulierem gravidam vulnerāverint, et abortum intulerint, sī perniciēs nōn fuerit, ad æstimātiōnem marītī mulieris multa estō, et ad eam rem arbitrī suntō.	new law (men fighting strike a pregnant woman) after the slave laws; NRSVue breaks
+Exod.21.26	punct	high	\p \v 26 “Sī quis servī suī aut ancillæ oculum percusserit, eumque corrūperit, eum manūmittitō prō oculō.	no comma before aut joining words
+Exod.21.27	punct	high	\v 27 Et sī servī suī aut ancillæ dentem dēcusserit, eum manūmittitō prō dente.	no comma before aut joining words
+Exod.21.28	para,punct	high	\p \v 28 “Sī quem bōs virum aut fēminam cornū petierit, et is mortuus fuerit, bōs lapidātor, ejus carō nē comēstor; dominus bovis impūnītus estō.	new section (the goring ox; NRSVue heading); colon → ;
+Exod.21.30	punct	high	\v 30 Sīn eī multa impōnētur, tantum vītæ suæ pretium datō, quantumcumque eī fuerit impositum.	verse-final colon → . (31 begins a sentence)
+Exod.21.32	punct	high	\v 32 Sī servum petierit bōs aut ancillam, argentī trīgintā siclī dominō solvuntor; bōs lapidātor.	colon → ;
+Exod.21.33	punct	high	\p \v 33 “Sī quis fossam vel aperuerit vel dēmīserit, nec obdūxerit, et eō dēciderit bōs aut asinus,	no comma in a vel … vel pair of single words
+Exod.21.34	punct	high	\v 34 auctor fossæ præstātō, argentum dominō illīus solvitō; ipse mortuum habētō.	colon → ;
+Exod.21.35	para	high	\p \v 35 “Sī cujus bōs alterīus bovem vulnerāverit, et ille mortuus fuerit, bovem vīvum vēnduntō, et ejus pretium dīviduntō, et mortuum etiam dīviduntō.	new law (ox gores ox) after the pit law; NRSVue breaks
+Exod.21.36	punct	high	\v 36 Aut sī nōtum fuerit bovem anteā esse petulcum, neque eum dominus ejus custōdierit, bovem bove pēnsātō, ipse mortuum habētō.	no comma before the accusative and infinitive
+Exod.22.1	punct	high	\p \v 1 “Sī quis bovem pecusve clepserit, mactāveritque, aut vēndiderit, quīnque bovēs prō ūnō redditō et quattuor bālantēs prō ūnā.	no comma before et joining phrases that share redditō
+Exod.22.2	punct	high	\v 2 Sī fūr, in subripiendō dēprehēnsus, ictus fuerit, et inde mortuus, homicīdiī pœna nē estō,	participle phrase with words of its own marked off
+Exod.22.3	punct	high	\v 3 nisi ortō sōle; tum homicīdiī pœna estō. Sī habet unde reddat, redditō; sīn nōn habet, vēnditor prō suō fūrtō.	two colons → ; (clauses joined in sense: consequence, contrast)
+Exod.22.5	punct	high	\p \v 5 “Sī quis, ēmissō pecore, dēpāverit fundum aut vīneam alterīus, damnum sarcītō dē optimā parte fundī suī aut vīneæ.	ablative absolute marked off
+Exod.22.6	para,punct	high	\p \v 6 “Sī in spīnās immissus ignis mētam aut segetem aut messem corrūperit, auctor ignis dētrīmentum præstātō.	new law (fire), NRSVue breaks; no comma between subject and object, none in an aut list of single words
+Exod.22.7	para,punct	high	\p \v 7 “Sī quis apud alterum argentum supellectilemve dēposuerit, idque dē illīus domō subreptum fuerit, sī fūr dēprehēnsus fuerit, duplum redditō.	new law (goods deposited), NRSVue breaks; no comma before -ve joining words; verse-final colon → . (8 begins a sentence)
+Exod.22.9	punct	high	\v 9 Quācumque in rē crīmen statuētur, in bove, in asinō, in ove, in caprā, in veste, quæcumque rēs erit āmissa, quæ cuja dīcātur, causa ambōrum ad recuperātōrēs dēfertor; utrum condemnāverint recuperātōrēs, alterī duplum redditō.	colon → ; (consequence)
+Exod.22.10	punct	high	\p \v 10 “Sī quis alterīus fideī asinum, bovem, ovem, capram, aut quodvīs pecus commīserit, sī id nūllō vidente fuerit mortuum aut frāctum aut abāctum,	no commas in an aut … aut list of single words
+Exod.22.11	punct	high	\v 11 jūsjūrandum Jōvæ interpōnitor illum rem alterīus ad sē nōn āvertisse, eamque satisfactiōnem dominus reī accipitō, neque fīdūciārius rem redditō.	no comma before the accusative and infinitive
+Exod.22.14	para	high	\p \v 14 “Sī quis quid ab alterō ūtendum accēperit, et id frāctum aut mortuum fuerit, dominō reī absente, damnum præstātō.	new law (borrowing), NRSVue breaks
+Exod.22.18	para	high	\p \v 18 “Sāgās vīvere nē sinitōte.	new section (apodictic laws after the seduction law), NRSVue breaks
+Exod.22.21	para,punct	high	\p \v 21 “Peregrīnum nē premitō, nēve angitō; nam peregrīnī fuistis in Ægyptō.	new section (stranger, widow, orphan, 21–24), NRSVue breaks; colon before nam → ;
+Exod.22.25	para,punct	high	\p \v 25 “Sī cui meōrum pauperī tēcum versantī pecūniam mūtuāveris, nē tē eī fēnerātōrem præbētō; nē eī ūsūram impōnitō.	new law (lending, 25–27), NRSVue breaks; colon → ;
+Exod.22.26	punct	high	\v 26 Sī alterīus vestem in pignus accēperis, ante sōlis occāsum redditō.	verse-final colon → . (27's long reason begins with Nam)
+Exod.22.27	punct	high	\v 27 Nam id ūnum habet operīmentum, eum cutīculæ amictum, in quō recubet. Quī sī apud mē questus fuerit, exaudiam, ut sum misericors.	colon → . (new sentence, relative connective)
+Exod.22.28	para,note	edge	\p \v 28 “Magistrātuī\f + \fr 22:28 \ft Hebraicē אֱלֹהִים, ‘Deō’.\f* nē maledīcitō. Nē eum exsecrātor, quī est in tuā nātiōne prīnceps.	R: Castellio "magistrate" where the Hebrew (NRSVue) has God, LXX gods: what the law forbids and of God; edge note; new law, NRSVue breaks (edge)
+Exod.23.4	para	edge	\p \v 4 “Sī adversāriī tuī bovem asinumve offenderis errantem, eī redūcitō.	new law (the enemy's animal, 4–5) inside the court laws; NRSVue breaks; edge, 1738 none
+Exod.23.6	para	edge	\p \v 6 “Inimīcī tuī\f + \fr 23:6 \ft Hebraicē אֶבְיֹנְךָ, ‘pauperis tuī’.\f* jūs in līte nē dēprāvātō.	back to the court laws (6–9); NRSVue breaks; edge, as 23:4
+Exod.23.7	punct	high	\v 7 Ā rē falsā abestō. Īnsontem et jūstum nē interficitō; nam ego inīquum nōn absolvam.	colon before nam → ;
+Exod.23.8	punct	high	\v 8 Nēve dōnum accipitō; nam dōnum cæcat etiam perspicācēs, bonōrumque virōrum ōrātiōnem pervertit.	colon before nam → ;
+Exod.23.9	punct	high	\v 9 Peregrīnum nē vexātō; scītis enim vōs, quæ sit mēns peregrīnōrum, ut quī peregrīnī fuerītis in Ægyptō.	colon before enim → ;; second colon → , (causal ut quī clause)
+Exod.23.11	punct	edge	\v 11 At septimō intermittitō, remittitōque ad cibātum egēnōrum populārium tuōrum, et sī quid illīs superfuerit, bēstiārum terrestrium. Idem in vīneā et olīvētō facitō.	paren flag: brackets → commas, none after et before the nested sī clause; edge, whether Castellio's brackets stay
+Exod.23.12	para,punct	high	\p \v 12 “Sex diēbus opus tuum patrātō; at septimō fēriātor, ut requiēscat bōs tuus asinusque, utque respīret nātus ancillæ tuæ peregrīnusque.	new law (weekly rest after the seventh year), NRSVue breaks; colon before at → ;, colon before ut → ,
+Exod.23.13	punct	high	\v 13 Omnia, quæcumque dīxī vōbīs, servātōte. Nōminis aliēnōrum deōrum memoriam nē ūsurpātō, nēve in ōre habētō.	relative clause marked off both sides
+Exod.23.15	punct	edge	\v 15 Azȳmālia\f + \fr 23:15 \ft ‘Azȳmālia’, et 23:16 ‘messālia’ et ‘conditālia’, Castelliō fīnxit ad exemplum Flōrālium et Līberālium.\f* servātō, perque septem diēs azȳmīs vēscēris, ut præcēpī tibi, statūtō tempore mēnsis vernī, quia in eō ēmigrāstī ex Ægyptō; ergō cōram mē vacuī nē appārentō.	paren flag: brackets → commas (edge, as 23:11); colon → ; (consequence, ergō)
+Exod.23.21	punct	high	\v 21 Ab hōc tibi cavētō, huic pārētō, hunc nē inrītātō; neque enim ignōscet peccātīs vestrīs, quoniam meō nōmine præditus erit.	asyndetic commands: colons → commas; before enim → ;
+Exod.23.22	punct	high	\v 22 Sī ejus dictīs obœdīveris, et omnia exsecūtus fueris, quæ jusserō, tuīs perduellibus perduellis erō, et tuōs īnfestōs īnfestābō.	relative clause marked off
+Exod.23.23	punct	high	\v 23 Nam meus tibi angelus viam præībit; tēque ductābit in Amorræōs, Hettæōs, Pherezæōs, Chananæōs, Hevæōs et Jebūsæōs, quōs ego prōflīgābō.	colon → ;
+Exod.23.24	punct	high	\v 24 Eōrum deōs nē venerātor, nēve colitō, nēve eōrum mōrēs imitātor; at contrā ēvertitō, eōrumque statuās perfringitō,	colon → ; (contrast, at)
+Exod.23.26	punct	high	\v 26 Nūlla, quæ abortum faciat, nūlla sterilis erit in tuīs fīnibus. Ævī tuī numerum complēbō,	relative clause marked off both sides (completes nūlla)
+Exod.23.27	punct	high	\v 27 meī formīdinem tibi præmittam, et exanimābō omnēs, ad quōs adībis, populōs, omniumque perduellium cervīcēs tibi subdam.	verse-final colon → . (28 begins a sentence)
+Exod.23.28	punct	high	\v 28 Præmittamque tibi crābrōnēs, quī Hevæōs et Chananæōs et Hettæōs in adventum tuum expellant.	verse-final colon → . (29 begins a sentence)
+Exod.23.29	punct	high	\v 29 Illōs tibi nōn expellam ūnō annō, nē dēsertā terrā, frequentēs existant tuō perīculō agrestēs bēstiæ.	ablative absolute after nē closed by a comma
+Exod.23.30	punct	high	\v 30 Paulātim eōs tibi expellam, dum tū fētificēs et regiōnem occupēs.	verse-final colon → . (31 begins a sentence, Cujus)
+Exod.24.2	punct	high	\v 2 Ipse igitur, ut sōlus ad Jōvam accesserat (nam illī nōn accesserant, et populus cum eō nōn ascenderat),	ut clause marked off both sides (its sentence ends in 3); brackets kept
+Exod.24.3	punct	high	\v 3 ad populum vēnit, eīque omnia Jōvæ verba omniaque jūra exposuit. Et populus ūniversus ūnā vōce respondit factūrum sē omnia, quæcumque Jōva jussisset.	no comma before -que joining objects; none before the accusative and infinitive
+Exod.24.4	punct	high	\v 4 Ergō Mōsēs omnia Jōvæ dicta perscrīpsit. Et postrīdiē, ubi surrēxit, āram sub monte exstrūxit et cippōs duodecim prō numerō tribuum Isrāēlītārum.	colon → . (new action); no comma before et joining objects; verse-final colon → . (5 begins a sentence)
+Exod.24.6	punct	high	\v 6 Ipse dīmidium sanguinis in crātēribus excēpit, alterō dīmidiō āram perfūdit.	verse-final colon → . (7 begins a sentence)
+Exod.24.9	para	high	\p \v 9 Et Mōsēs quidem, et Aharōn, et Nādābus, et Abīus, et septuāgintā dē senātōribus Isrāēlītīs, quī in montem ascenderant,	new scene (the ascent and the vision of God), NRSVue breaks and heads it
+Exod.24.10	punct	edge	\v 10 Deum Isrāēlītārum vīdērunt, cujus pedibus suberat similitūdō operis sapphīrīnī coctilis, speciēsque cælī serēnī,	paren flag: brackets → commas round the relative clause; edge, whether Castellio's brackets stay
+Exod.24.11	punct	high	\v 11 neque quidquam ab eō gravius passī sunt hī Isrāēlītārum prīmātēs, vīsōque Deō, cibum cēpērunt.	ablative absolute closed by a comma
+Exod.24.12	punct	edge	\p \v 12 Tum Mōsēs, ā Jōvā jussus ad eum in montem ascendere, et illīc esse, ab illōque accipere tabulās lapideās,	participle phrase opened after Mōsēs (it runs to 13's end); no comma before the infinitive; edge, the long phrase's commas
+Exod.24.14	punct	high	\v 14 senātōribus præcēpit, ut ibi suum reditum præstōlārentur; dēmōnstrāvitque eōs Aharōnem et Hūrem habēre, ad quōs sī quis causam habēret, sē reciperet.	colon → ;
+Exod.24.15	para,punct	edge	\p \v 15 Deinde, adsūmptō Jōsuā famulō suō, sēsē in montem dīvīnum subdūxit. Quō postquam ascendit, montem Sīnam nūbēs obdūxit,	new paragraph at the ascent into the cloud (NRSVue; edge, 1738 none); ablative absolute marked off

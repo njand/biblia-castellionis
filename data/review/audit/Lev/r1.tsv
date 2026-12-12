@@ -1,0 +1,33 @@
+id	kinds	confidence	usfm	reason
+Lev.1.2	punct	high	\v 2 “Ēdissere apud Isrāēlītās hīs verbīs: sī quis vestrum Jōvæ mūnus adferet (hoc autem cum ex pecore faciētis, ex bove et bālante facitōte),	2.4 comma closes the sī clause after the parenthesis (the aside stays in brackets; sentence goes on in v3)
+Lev.1.3	punct	high	\v 3 sī solidum sacrificium erit, mūnus ex bove, marem integrum addūcitō, eum ad ōstium ōrāculāris tabernāculī sistitō, ad Jōvæ favōrem sibi conciliandum;	verse-final colon → ; (no speech; v4 victimæque continues)
+Lev.1.7	punct	high	\v 7 Tum Aharōnis pontificis fīliī ignem super ārā statuuntō, lignī struem in ignem excitantō.	verse-final colon → . (v8 can begin a sentence)
+Lev.1.8	punct	high	\v 8 Ex frustīs caput et sēbum super ligna ignī imposita congeruntō.	capital after v7's new full stop
+Lev.1.10	punct	high	\p \v 10 “Sīn ex bālantibus erit mūnus, ex ovibus aut caprīs, marem integrum ad solidum sacrificium adfertō.	no comma before aut joining two words
+Lev.1.11	punct	high	\v 11 Isque ad latus altāris aquilōnāre ante Jōvam immolātor. Sanguinem Aharōnis fīliī sacerdōtēs super āram circumsperguntō.	colon (not speech) → . new subject
+Lev.1.15	punct	high	\v 15 Id sacerdōs ad āram sistitō, ejusque caput extorquētō, et in ārā adolētō. Sanguis in costam altāris exprimitor.	colons (not speech) → . new subject; verse-final colon → . (v16 can begin a sentence)
+Lev.1.16	punct	high	\v 16 Ingluviem cum ipsīs plūmīs eximitō et apud āram ad orientem in cinerārium abjicitō.	capital after v15's new full stop
+Lev.2.1	punct	edge	\p \v 1 “Sī quis autem Jōvæ fertī mūnus offeret, ex similā lībāmen estō; eam oleō cōnspergitō, et tūs superimpōnitō,	colon (no speech, no explanation) → ; (edge: could be read as explanation of how the offering is made)
+Lev.2.4	para	high	\p \v 4 Sī fertī mūnus clībanārium faciēs, similāgineæ placentæ sine fermentō in oleō subāctæ et crusta nōn fermentāta oleō inlita suntō.	para: 1738 ¶ and NRSVue; baked offerings begin
+Lev.2.11	para,punct	high	\p \v 11 Omne fertum, quod Jōvæ lībābitis, sine fermentō fīat; nihil enim vōbīs fās est aut ex fermentō aut ex melle Jōvæ in rē dīvīnā adolēre.	para: 1738 ¶ and NRSVue; relative clause marked off; ; before enim
+Lev.2.12	punct	high	\v 12 Prīmigeniōrum lībāmen Jōvæ lībātōte tantum; super ārā quidem ad odōris suāvitātem nē pōnātur.	colon (not speech) → ; contrast
+Lev.2.13	punct	high	\v 13 Omne tuī fertī lībāmentum sale condītō; tuum fertum sale fœderis Deī tuī nē dēfraudātō, quīn in omnī tuō lībāmine salem lībēs.	colon (not speech) → ;
+Lev.2.14	para,punct	high	\p \v 14 Sī vērō dē prīmitiīs fertum Jōvæ obmovēbis, dē prīmōre frūctū igne tostō, dē polentā contūsā fertum prīmitiārum tuārum obmovētō.	para: 1738 ¶ and NRSVue; verse-final colon → . (v15 can begin a sentence)
+Lev.2.15	punct	high	\v 15 Oleum adhibētō, tūs impōnitō; hujusmodī fertum estō.	capital; asyndetic commands , ; colons (not speech) → ; and verse-final . (v16 can begin a sentence)
+Lev.2.16	punct	high	\v 16 Ejus monumentum pontifex dē illā polentā et oleō ūnā cum tōtō tūre combūritō. Hujusmodī Jōvæ rēs dīvīna erit.	capital after v15's full stop
+Lev.3.6	para	high	\p \v 6 Quod sī ovīnō caprīnōve mūnere Jōvæ sacra prō salūte faciet, marem fēminamve integrum adfertō.	para: 1738 ¶ and NRSVue; flock offering begins
+Lev.3.12	para	high	\p \v 12 Sī caprīnum mūnus erit, id ante Jōvam sistitō.	para: NRSVue; the Latin turns to the goat (parallel to 3:6)
+Lev.4.6	punct	high	\v 6 et digitō suō illō sanguine intīnctō, septiēs ante Jōvam contrā sīparium sānctuāriī spargitō;	verse-final colon (not speech) → ; (partim … partim continues in v7)
+Lev.4.7	punct	high	\v 7 partim imbuitō cornua āræ suffītūs odōrātī cōram Jōvā, quæ est in ōrāculārī tabernāculō; reliquum omnem taurī sanguinem effunditō ad rādīcem āræ victimāriæ, quæ est in introitū ōrāculāris tabernāculī.	colon (not speech) → ;
+Lev.4.17	punct	high	\v 17 et digitō suō illō sanguine intīnctō, septiēs cōram Jōvā ante sīparium irrōrātō;	comma closes the ablative absolute (as 4:6); verse-final colon → ; (partim continues in v18)
+Lev.4.25	punct	high	\v 25 Tum dē sanguine piāculī pontifex digitō sūmitō, et āræ victimāriæ cornua imbuitō; reliquum ad rādīcem ejusdem āræ effunditō.	colon (not speech) → ;
+Lev.3.3	slip	edge	\v 3 Ipse ex hostiā salūtārī Jōvæ in rē dīvīnā obmovētō ōmentum et tōtōs lactēs	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.3.4	slip	edge	\v 4 et ambōs rēnēs ūnā cum eōrum adipe lumbīs adhærente, fibramque jecoris cum rēnibus exēmptam.	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.3.5	slip	edge	\v 5 Hoc Aharōnis fīliī in ārā adolentō, super victimam rogālī struī impositam, cujus flagrantiæ odōre Jōva dēlīniātur.	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.3.9	slip	edge	\v 9 Ipse ex hostiā prō salūte Jōvæ lībātō adipem, caudam tōtam ā spīnā penitus revulsam, ōmentum et tōtōs lactēs,	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.3.10	slip	edge	\v 10 ambōs rēnēs cum eōrum adipe lumbīs adhærente, fibramque jecoris cum rēnibus exēmptam.	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.3.14	slip,punct	edge	\v 14 Ipse ex eō Jōvæ lībātō ōmentum et lactēs tōtōs,	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report); no comma before et joining two objects (r1, high)
+Lev.3.15	slip	edge	\v 15 ambōs rēnēs cum eōrum adipe, quī est super lumbīs, fibramque jecoris cum rēnibus exēmptam.	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.3.16	slip	edge	\v 16 Hæc pontifex in ārā adolētō, Jōvæ dapem reī dīvīnæ jūcundī odōris, ut omnis adeps Jōvæ sit.	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.4.8	slip	edge	\v 8 Omnem autem piāculāris taurī adipem ex eō dētrahitō: ōmentum et tōtōs lactēs,	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)
+Lev.4.9	slip	edge	\v 9 et ambōs rēnēs cum eōrum adipe lumbīs adhærente, fibramque jecoris cum rēnibus dēmptam,	verse division: moved to the KJV/Hebrew boundary, no word or order changed (Claude, from r1 report)

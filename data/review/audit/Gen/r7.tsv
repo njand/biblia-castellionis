@@ -1,0 +1,44 @@
+id	kinds	confidence	usfm	reason
+Gen.25.7	punct	high	\p \v 7 Ac postquam centum septuāgintā quīnque complēvisset annōs,	no comma after the conjunction a nested clause follows
+Gen.25.20	punct	high	\v 20 Isaacus, quadrāgintā annōs nātus, Rebeccam Bathūēlis et Lābānis Syrōrum, illīus fīliam, hujus sorōrem, ex Mesopotamiā in mātrimōnium accēpit,	participle phrase marked off both sides
+Gen.25.21	punct	edge	\v 21 posteāque, ut conciperet (erat enim sterilis), Jōvam precibus exōrāvit.	paren flag: the comma closing the ut clause after the parenthesis, not before it
+Gen.25.22	punct	high	\v 22 Sed cum fētūs in ejus uterō cōnflīctārentur, illa dīxit: “Sī ita fit, quōrsum tandem vīvō?” \p Deinde ad Jōvæ ōrāculum percontandum adit,	no comma after the conjunction a nested clause follows
+Gen.25.30	quote,punct	high	\v 30 “Impertī mihi, quæsō, dē rūfō, dē rūfō istō; nam dēfessus sum.” (Ex quō etiam ā rūfī vocābulō Idūmī nōmen invenit.)	Esau's speech closed before the narrator's aside (quote flag 25.34); ; before nam; the aside a sentence of its own
+Gen.25.31	punct	high	\p \v 31 Cui Jācōbus: “Vēnde mihi,” inquit, “in præsentiā tuæ ætātis prærogātīvam.”	a command, not a question: ? → .; no comma between verb and object
+Gen.26.5	quote	high	\v 5 quoniam mihi dictō audiēns fuit Abrāhāmus, meaque īnstitūta, præcepta, dēcrēta, lēgēsque cōnservāvit.”	quote flag 26.35: Jova's speech from 26.2 closes here
+Gen.26.7	punct	high	\v 7 et interrogātus ab ejus locī incolīs dē uxōre suā, respondit sorōrem esse, veritus vidēlicet, nē sī uxōrem esse dīxisset, cum esset Rebecca fōrmōsa, ipse propter eam ab illīs interficerētur.	no comma before acc. and inf.; none after nē, which a nested clause follows
+Gen.26.8	punct	high	\p \v 8 Sed iīs ibi diēs aliquot commorātīs, Abimelechus Palæstīnōrum rēx, per fenestram aspiciēns, animadvertit eum cum Rebeccā uxōre suā lūdentem.	participle phrase marked off both sides
+Gen.26.11	punct	high	\p \v 11 Deinde omnī populō ēdīxit, nē quis hominem aut ejus conjugem tangeret, et id sub pœnā capitis.	no comma before aut joining two objects of one verb
+Gen.26.17	punct	high	\p \v 17 Igitur Isaacus, inde profectus, ad torrentem Gerarēnsem cōnstitit, et ibi locum domiciliō cēpit,	participle phrase marked off both sides
+Gen.26.20	punct	high	\v 20 Gerarēnsēs pāstōrēs, cum Isaacīnīs rixantēs, contendēbant suam esse aquam, ex quō puteus Essecus, quod illī cum eō jūrgātī essent, nōmen habuit.	participle phrase marked off both sides
+Gen.26.24	punct	high	\v 24 Illā nocte Jōva eī appāruit, eumque hīs verbīs est adlocūtus: “Ego sum Deus Abrāhāmī patris tuī. Bonō es animō; nam tibi secundus aderō, tuamque stirpem Abrāhāmī meī causā multiplicābō.”	, nam → ; nam
+Gen.26.27	punct	high	\v 27 et quærentī, cūr ad sē accēderent, quem præ odiō ex suō cōnsortiō expulissent, sīc respondent:	indirect question and relative clause marked off; colon before the speech of 26.28
+Gen.26.28	punct	high	\v 28 “Vidēmus adesse tibi Jōvam, itaque cōnstituimus tēcum sacrāmentō agere, et fœdus percutere,	no comma before the infinitive
+Gen.26.29	form	high	\v 29 ut tū nihil nōbīs noceās, quemadmodum nōs tē nōn tetigimus, nec ūllā rē nisi bonā adfēcimus, incolumemque dīmīsimus. Quārē age, bene fortūnante Jōvā.”	bonā ablative, agreeing with ūllā rē (adficere + abl.); print bona unmarked
+Gen.26.32	punct	high	\p \v 32 Eōdem diē ad Isaacum servī veniunt, eumque dē puteō, quem fodiēbant, certiōrem faciunt, et sēsē aquam invēnisse docent,	no comma between acc. and inf. and its verb
+Gen.26.34	punct	high	\p \v 34 Ēsāus autem, quadrāgintā annōs nātus, Jūditham Beeris et Basematham Elōnis, Hettæōrum fīliās, in mātrimōnium dūxit,	detached apposition marked off both sides
+Gen.27.1	punct	high	\p \v 1 Isaacus autem, cum jam præ seniō cæcūtīret, Ēsāum nātōrum grandiōrem ad sē vocātum sīc adloquitur: “Nāte.” \p “Quid vīs?” inquit ille.	cum clause marked off both sides
+Gen.27.5	punct	high	\p \v 5 Hæc Isaacī ad Ēsāum verba audiēbat Rebecca. Itaque illō ad vēnātiōnem profectō,	no comma after the conjunction an ablative absolute follows
+Gen.27.21	punct	edge	\p \v 21 Atque Isaacus: “Accēde hūc,” inquit, “ut tē contrectandō nōscitem, fīlī, utrum sīs ipse fīlius meus Ēsāus necne.”	no comma before necne (as before an); edge: necne treated as an
+Gen.27.22	punct	high	\p \v 22 Cumque ille accessisset, Isaacus, eum contrectāns, dīcēbat vōcem quidem Jācōbī esse, sed manūs Ēsāī.	participle phrase marked off; no comma before the acc. and inf.
+Gen.27.31	punct	high	\v 31 parātumque pulpāmentum patrī ipse quoque obtulit, et patrem appellāns, hortābātur, ut adsurgeret et fīliī ferīnā vēscerētur, ut eī bene precārētur.	participle phrase closed by a comma (not opened after et)
+Gen.27.37	punct	edge	\p \v 37 Cui Isaacus: “Profectō illī et prīncipātum in tē dedī, et omnēs frātrēs servōs redēgī, eumque frūmentō mūnīvī atque vīnō. Quid tibi jam faciam, fīlī?”	no comma before atque joining two nouns of one verb; edge: Castellio's afterthought comma
+Gen.27.38	para	high	\p \v 38 Et Ēsāus: “Ūnamnē fēlīcitātem habēbās?” inquit patrī. “Bene precāre etiam mihi, pater.” \p Hæc cum dīcēns ejulāre cœpisset,	new speaker: \p before the sentence that introduces Isaac's answer (NRSVue 39)
+Gen.27.43	punct	edge	\v 43 Quārē, fīlī, auscultā mihi: aufuge ad meum frātrem Lābānem in Charram,	no capital after a colon that is not opening speech; edge: or a full stop
+Gen.27.44	form	high	\v 44 āctūrus cum eō aliquamdiū, dum frātris tuī īra dēferveat.	S: īrā → īra, nominative subject of dēferveat
+Gen.28.4	punct	high	\v 4 eōdemque, quō Abrāhāmum, studiō tam tē quam tuam stirpem prōsequātur, ut in tuæ peregrīnātiōnis terræ possessiōnem veniās, quam Deus Abrāhāmō dedit.”	no comma before comparative quam (tam … quam)
+Gen.28.5	punct	edge	\v 5 Ita dīmissus ab Isaacō Jācōbus, in Mesopotamiam ad Lābānem, Bathūēlis Syrī fīlium, Rebeccæ, suæ et Ēsāī mātris, frātrem, īre contendit.	detached apposition suæ et Ēsāī mātris marked off; edge: otherwise reads "his Rebecca"
+Gen.28.6	punct	edge	\p \v 6 At Ēsāus, ubi animadvertit Isaacum Jācōbō fausta precātum esse, et postquam eī fausta precātus est, in Mesopotamiam ad dūcendam illinc uxōrem mīsisse, et nē dē Chananæīs dūceret, vetuisse;	no comma before acc. and inf.; none after et before a nested clause; edge: the verse-final colon inside the ubi clause (6–8) → ; between its long members
+Gen.28.7	punct	edge	\v 7 illum autem, parentī utrīque obsequentem, profectum esse,	lower case after 28.6's colon → ; (the same ubi clause goes on)
+Gen.28.8	punct	high	\v 8 vīditque Chananæās patrī suō nōn placēre,	no comma before the acc. and inf.
+Gen.28.10	punct	high	\p \v 10 Jācōbus autem, ā Bersabā Charram contendēns,	participle phrase marked off both sides
+Gen.28.11	punct	high	\v 11 in locum quendam pervēnit, et ibi, quod sōl occiderat, pernoctāvit; et saxīs, quæ in eō locō erant, prō pulvīnō ūsus, cubuit.	colon → ; (a new action, no explanation); participle phrase closed by a comma
+Gen.28.12	punct	edge	\v 12 Eī in somniīs vīsa est scāla, quæ, terræ innīxa, capite cælum pertingeret, per quam dīvīnī angelī ascendentēs et dēscendentēs cōnspiciēbantur.	participle phrase marked off; colon → , before the relative clause; edge: the relative per quam with a comma, not ; or .
+Gen.28.13	punct	high	\v 13 Atque illī imminēns, Jōva sīc loquēbātur: “Ego sum Jōva Deus Abrāhāmī patris tuī et Isaacī. Cui tū incubās terræ, eam tibi tuæque stirpī dabō,	participle phrase closed by a comma (not opened after atque); colon → . (a new statement, no explanation)
+Gen.28.14	punct	high	\v 14 quā stirpe pulveris in modum auctā, ad mare, ad orientem, ad septentriōnēs et ad merīdiem prōpāgāberis, et in tē inque tuā prōgeniē omnēs orbis terrārum gentēs fortūnābuntur.	ablative absolute marked off
+Gen.28.15	punct	high	\v 15 Atque ego (ut tū sciās) tibi aderō, tēque, quōcumque concesseris, tuēbor, et in hanc terram redūcam; nec enim umquam tē dēseram, quīn tibi prōmissa præstem.”	quōcumque clause marked off; colon → ; before nec enim
+Gen.28.16	para	high	\p \v 16 Tum Jācōbus ā somnō expergēfactus: “Certē hōc,” inquit, “in locō Jōva est, id quod ego nesciēbam.	change of speaker (Jova → Jacob): new paragraph
+Gen.28.17	punct	high	\v 17 At quam terribilis est hic locus!” inquit territus. “Nihil aliud est quam Deī domus et porta cælī.”	quam = how!: ? → !; the tag ends that sentence, the next opens with a capital; no comma before comparative quam
+Gen.28.20	punct	high	\v 20 Vōtum quoque nuncupāvit in hæc verba: “Sī mihi adfuerit Deus, mēque in hōc meō itinere cōnservāverit, vīctumque mihi ad vēscendum et vestītum ad induendum dederit,	no comma before et joining two objects of one verb
+Gen.28.21	punct	high	\v 21 sīque domum paternam salvus redierō, erit mihi Jōva Deus,	colon → , closing the sī clauses before the apodosis
+Gen.28.22	punct	high	\v 22 atque hoc, ex quō cippum ērēxī, saxum domus Deī erit; omniumque, quæ tū mihi dederis, decumās tibi dabō.”	colon → ; (two joined main clauses)

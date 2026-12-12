@@ -1,0 +1,98 @@
+id	kinds	confidence	usfm	reason
+Gen.41.5	punct	high	\v 5 Iterumque dormiēns somniāvit septem spīcās ēnāscī in ūnō calamō, pinguēs et ēlegantēs;	no comma before the accusative and infinitive; verse-final colon → ; (relative goes on)
+Gen.41.7	punct	high	\v 7 quæ exīlēs generōsās et plēnās cōnsūmēbant. Tum experrēctus Pharaō somnium esse vīdit.	no comma between subject and verb / before accusative and infinitive
+Gen.41.8	punct	high	\v 8 Māne animō commōtus, jubet convocārī omnēs Ægyptī hariolōs et sapientēs, iīsque somnium narrat. Quod cum illōrum nēmō interpretārī posset,	colon before a new action and subject → . (Quod … prægustātor locūtus est)
+Gen.41.12	form,punct	high	\v 12 Erat autem ibi nōbīscum juvenis quīdam Hebræus, magistrī equitum servus, cui cum narrāvissēmus suum uterque somnium, interpretātus est utrīque;	Hebræus as 39:17 and the text elsewhere (Claude); verse-final colon → ; (ejusque … comprobāvit goes on)
+Gen.41.14	punct	high	\p \v 14 Tum Pharaō Jōsēphum ēvocārī jubet. Quī, continuō ex carcere expedītus, tōnsā comā mūtātīsque vestīmentīs, ad eum venit.	colon before a new action → .; participle phrase and ablative absolute marked off
+Gen.41.16	para	high	\p \v 16 Cui Jōsēphus: “Sine mē, Deus tibi, Pharaō, salūtāria respondēbit.”	new speaker (Joseph answers)
+Gen.41.17	para	high	\p \v 17 Et Pharaō: “Vidēbar mihi adstāre rīpæ flūminis,” inquit,	new speaker (Pharaoh)
+Gen.41.18	punct	high	\v 18 “cum dē eō exībant septem vaccæ bene habitæ et aspectū pulchræ, quæ cārectum dēpāscēbant.	no comma before et joining two adjectives
+Gen.41.19	punct	high	\v 19 Tum, ecce, septem alteræ post eās exorientēs, tantā corporum maciē et tenuitāte dēfōrmēs, ut nihil umquam fœdius in Ægyptō vīderim;	verse-final colon → ; (relative goes on)
+Gen.41.20	punct	high	\v 20 quæ absūmēbant strigōsæ et turpēs septem illās priōrēs obēsās;	verse-final colon → ; (relative goes on)
+Gen.41.23	punct	high	\v 23 secundum quās sēsē subjiciēbant parī numerō alteræ gracilēs et minūtæ et ārdōribus perustæ,	no comma in an et … et list of short phrases
+Gen.41.26	punct	edge	\v 26 Septem vaccæ generōsæ septem annī sunt; itemque septem spīcæ generōsæ idem volunt. Ūnum idemque somnium est.	colons → ; and . (neither leads to an explanation); edge: the last could stay a colon as summary
+Gen.41.28	punct	edge	\v 28 Deus tibi, quemadmodum dīxī, quid factūrus sit, dēmōnstrat.	paren flag: no comma before a parenthesis; the short clause marked off by commas (edge: or keep the parentheses without the comma)
+Gen.41.29	punct	high	\v 29 Igitur septem proximīs annīs maxima erit in ūniversā Ægyptō frūgum ferācitās;	verse-final colon → ; (relative goes on)
+Gen.41.30	punct	high	\v 30 quōs sequentur totidem alterī tantā famē īnfestī, ut illīus tantæ ūbertātis in Ægyptō nihil superfutūrum sit;	verse-final colon → ; (tantā, inquam resumes)
+Gen.41.37	punct	high	\p \v 37 Eam rem Pharaō cum suīs omnibus probāvit;	verse-final colon → ; (iīsque cōnfessus est goes on)
+Gen.41.38	punct	high	\v 38 iīsque cōnfessus est nēminem exstāre Jōsēphō mentis dīvīnitāte parem.	no comma before the accusative and infinitive
+Gen.41.42	punct	high	\v 42 Simulque dētractum dē suā manū ānulum Jōsēphī manuī induit; eumque byssinā veste ōrnātum, collō aureā torque īnsignītō,	colon between main clauses → ;
+Gen.41.45	punct	high	\v 45 Tum eum Sāphnathopanēam appellāvit, eīque Āsenatham Pōtīpheræ pontificis Hēliopolītānī fīliam in mātrimōnium dedit. \p Ita Jōsēphus, ā Pharaōne dīgressus, annōs nātus trīgintā	participle phrase marked off
+Gen.41.48	punct	high	\v 48 tōtum Ægyptī commeātum coēgit, et fīnitimī singulōrum oppidōrum agrī cibāria in ipsa oppida contulit;	verse-final colon → ; (tantumque … comportāvit goes on)
+Gen.41.49	punct	high	\v 49 tantumque frūmentī numerum comportāvit, ut quia arēnæ īnstar erat innumerābile, jam numerārī dēsineret.	no comma after ut before the nested quia clause
+Gen.41.50	para	high	\p \v 50 Sustulit autem ex Āsenathā fīliōs duōs, antequam orta annōnæ pēnūria est,	1738 ¶ and NRSVue both begin a paragraph (Joseph's sons)
+Gen.41.51	punct	high	\v 51 quōrum grandiōrem vocāvit Manassem, quod eī Deus omnium dolōrum ipsīusque patriæ domūs oblīviōnem attulisset.	colon before a causal quod clause → comma
+Gen.41.54	punct	high	\v 54 cœpit famēlicum orīrī septennium, quemadmodum prædīxerat Jōsēphus; quō cum omnibus in terrīs famēs esset, tōtī Ægyptō cibus suppetēbat.	colon between main clauses → ;
+Gen.41.55	punct	high	\v 55 Tum Ægyptiī, ingravēscente per ūniversam Ægyptum annōnā, Pharaōnem ob cibum interpellant; quōs omnēs ille ad Jōsēphum remīsit, jubēns illīus dictō obtemperārī.	colon → ;; no comma before the infinitive; verse-final colon before a capital (Jōsēphus) → .
+Gen.42.1	punct	high	\p \v 1 Jamque omnibus ex terrīs (urgente ubīque famē) ad Jōsēphum in Ægyptum, emendī ab eō commeātūs grātiā, conveniēbātur, cum Jācōbus, intellegēns cibum esse in Ægyptō vēnālem, fīliōs admonet,	colon before a cum clause → comma; no comma before the accusative and infinitive
+Gen.42.2	punct	high	\v 2 accēpisse sē in Ægyptō vēnālia esse cibāria; proinde, abjectā omnī dubitātiōne, eō dēscendant, et sibi comparent, quō vīctum tolerent mortemque dēclīnent.	no comma before the accusative and infinitive; colon → ;
+Gen.42.3	punct	high	\v 3 Itaque dēscendērunt Jōsēphī frātrēs decem ad frūmentum ab Ægyptiīs cœmendum;	before nam giving a reason: ;
+Gen.42.7	punct	high	\v 7 Jōsēphus, ubi frātrēs cōnspexit, agnōvit; sed aliēnum sē esse simulāns, dūrē cum iīs loquitur, et quærit, unde adsint. Illī respondent sēsē ex Chananæā venīre ad vīctum comparandum.	ubi clause marked off both sides; colon before sed → ;; no comma before the accusative and infinitive
+Gen.42.10	para	high	\p \v 10 Cui illī: “Pāce tuā,” inquiunt, “domine: ad emendum commeātum vēnimus.	new speaker (the brothers)
+Gen.42.12	para	high	\p \v 12 Atque ille: “Immō ad immūnīta regiōnis speculanda vēnistis.”	new speaker (Joseph)
+Gen.42.13	para,punct	high	\p \v 13 Et illī: “Nōs duodecim frātrēs sumus, ex ūnō homine nātī in Chananæā; quōrum minimus hodiē cum patre nostrō est, ūnus autem jam nusquam est.”	new speaker (the brothers); colon → ;
+Gen.42.14	para	high	\p \v 14 Tum Jōsēphus: “Id ipsum est, quod ego vōbīs dīxī, vōs esse explōrātōrēs.	new speaker (Joseph)
+Gen.42.15	punct	high	\v 15 Sed ita vīvat Pharaō (sīc enim probābiminī), ut vōs hinc nōn abībitis, quīn frāter vester nātū minimus hūc vēnerit.	paren flag: no comma before the parenthesis; the comma before ut after it
+Gen.42.16	punct	high	\v 16 Mittite ex vōbīs ūnum, quī frātrem vestrum arcessat; vōs intereā eritis in vinculīs, ut vestra ōrātiō probētur, sciāturque, an sit ā vōbīs vēritās. Quod sī nōn facitis, nē vīvat Pharaō, nī vōs explōrātōrēs estis.”	colon between main clauses → ;
+Gen.42.18	punct	edge	\v 18 Deinde tertiō diē cum iīs hujusmodī ōrātiōne ūsus est: “Ut cōnservēminī, sīc faciētis (nam ego Deum revereor).	paren flag: no colon before the parenthesis; edge: or move the colon after it to lead into 42:19
+Gen.42.19	punct	high	\v 19 Sī vērācēs estis, ūnus ex vōbīs frātribus in vinculīs erit, in eā custōdiā, in quā fuistis; vōs autem commeātum domum exportābitis, ad prōpellendam famem,	colon before a contrast → ;
+Gen.42.20	punct	high	\v 20 frātremque vestrum nātū minimum ad mē addūcētis. Ita fidem faciet ōrātiō vestra, mortemque effugiētis.” Hanc illī condiciōnem accēpērunt;	verse-final colon → ; (cœpēruntque goes on)
+Gen.42.21	punct	high	\v 21 cœpēruntque inter sēsē dīcere sē certē in frātrem suum fuisse scelerātōs, cujus cum animī angōrem vidērent, cum ab eō obsecrārentur, tamen nōn audīssent, proptereā in eās angustiās esse redāctōs.	no comma before the accusative and infinitive
+Gen.42.22	punct	high	\v 22 Rūbēn vērō testārī eōs, ā sē monitōs, nē id scelus in puerum committerent, sibi nōn obtemperāsse; nunc sanguinis illīus pœnās expetī.	colon → ;
+Gen.42.23	punct	high	\v 23 Hæc Jōsēphus intellegēns, iīs nescientibus (nam intercēdēbat interpres),	paren flag: ablative absolute closed by a comma after the parenthesis
+Gen.42.24	punct	high	\v 24 dīgressus ab illīs, flēvit. Deinde rediit ad eōs, et cum iīs locūtus, comprehēnsum ex iīs Simeōnem in eōrum cōnspectū colligāvit.	participle phrase marked off
+Gen.42.27	punct	high	\v 27 Sed in dēversōriō, cum ūnus ex iīs saccum aperuisset, ut pābulum asinō suō daret, animadvertit argentum in ōre saccī,	verse-final colon → comma (et frātrēs admonet, same subject)
+Gen.42.28	punct,form	high	\v 28 et frātrēs admonet suam sibi pecūniam reportātam esse in suō saccō. Hīc illī, terrōre exanimātī, inter sēsē dubitāre, cūrnam sibi Deus id fēcisset.	no comma before the accusative and infinitive; participle phrase marked off; cūr nam → cūrnam as the text has it elsewhere (2 Sam, 1 Kgs, Jer)
+Gen.42.29	para	edge	\p \v 29 Atque ubi in Chananæam ad patrem suum Jācōbum pervēnērunt, omnem eī fortūnam suam exposuērunt:	new place (home in Canaan); NRSVue paragraph; edge: no ¶ in 1738
+Gen.42.30	punct	high	\v 30 ut cum iīs dominus regiōnis asperē ēgisset, et eōs numerō explōrātōrum habuisset;	colon between items of the list → ;
+Gen.42.31	punct	high	\v 31 utque cum vērācēs sē esse respondissent, nōn explōrātōrēs,	no comma after utque before the nested cum clause; no comma between the accusative and infinitive and its verb
+Gen.42.32	punct	high	\v 32 sēsē duodecim frātrēs esse ex eōdem patre, ūnum jam nūllum esse, minimum autem hodiē cum patre esse in Chananæā,	verse-final colon → comma: closes the cum clause before ille dīxisset
+Gen.42.33	punct	high	\v 33 ille dīxisset sēsē ita scītūrum eōs vērācēs esse, sī ūnō ex ipsīs apud eum relictō, commeātum exportantēs domum repeterent,	no commas before the accusatives and infinitives; no comma after sī before the ablative absolute
+Gen.42.34	punct	high	\v 34 frātremque suum nātū minimum ad sē dūcerent; hōc pactō sēsē cognitūrum nōn esse explōrātōrēs, sed integrōs, frātremque iīs redditūrum, et regiōnis ūsum concessūrum.	colon → ;; no comma before the accusative and infinitive
+Gen.42.37	para,punct	high	\p \v 37 Cui Rūbēn: “Duōs fīliōs meōs interficitō, nisi eum ad tē addūxerō; committe eum in meam fidem, ego ad tē redūcam.”	new speaker (Reuben); ; between the two sentences of his offer
+Gen.42.38	para,punct	high	\p \v 38 At ille: “Nōn dēscendet fīlius meus vōbīscum; nam germānō ejus mortuō, ipse ūnus superstes est; cui sī quod īnfortūnium in istō itinere occurreret, vōs ad īnferōs miserē dēmitterētis cānōs meōs.”	new speaker (Jacob); colon before nam → ;; colon → ;
+Gen.43.3	para,punct	high	\p \v 3 Cui Jūdās: “Adfirmāvit homō nōs in suum cōnspectum nōn esse ventūrōs, nisi frāter adesset nōbīscum.	new speaker (Judah); no comma before the accusative and infinitive
+Gen.43.5	punct	high	\v 5 Sīn autem nōn dīmittis, nōn dēscendēmus, quia negāvit ille nōs suum cōnspectum esse vīsūrōs, nisi frātrem nōbīscum habērēmus.”	colon before a quia clause → comma; no comma before the accusative and infinitive
+Gen.43.6	para,punct	high	\p \v 6 At Isrāēl: “Cūr mē in hoc,” inquit, “malum conjēcistis, ut eī dīcerētis vōs alium īnsuper habēre frātrem?”	new speaker (Israel); no comma before the accusative and infinitive
+Gen.43.7	para,punct	high	\p \v 7 Cui illī: “Homō nōs,” inquiunt, “dē nōbīs dēque nostrō genere interrogāvit, vīveretne adhūc parēns noster an frātrem prætereā habērēmus. Nōs vērō eī omnem rem exposuimus. Numquid scīre poterāmus eum jussūrum esse frātrem nostrum addūcī?”	new speaker (the brothers); no comma before an; no commas before the accusatives and infinitives
+Gen.43.8	punct	high	\p \v 8 Atque hīc Jūdās: “Dīmitte,” inquit, “puerum mēcum, ut proficīscāmur, vītæque nostræ cōnsulāmus, et mortem tum ā nōbīs tum ā tē et parvulīs nostrīs dēpellāmus.	no comma in a tum … tum list of short phrases
+Gen.43.9	punct	high	\v 9 Ego prō eō fidē jubeō, ā mē tū eum repetitō; nisi eum ad tē redūxerō, et in tuō cōnspectū cōnstituerō, tibi per omnem vītam obnoxius erō.	colon between main clauses → ;
+Gen.43.11	para	high	\p \v 11 Et Isrāēl: “Sī quidem ita est,” inquit, “sīc agite: ex iīs, quæ in hāc ōrā habentur rārissima, mūnus hominī cōnficite, eīque in vestrīs vāsīs rēsīnæ aliquantum et mellis ferte, arōmata et stactēn, et terebinthum, atque amygdala.	new speaker (Israel); NRSVue paragraph
+Gen.43.12	punct	high	\v 12 Argentum autem duplum vōbīscum auferte, et quod in ōre saccōrum vestrōrum relātum est, reportāte, sī forte imprūdentiā peccātum est;	verse-final colon → ; (the commands go on)
+Gen.43.13	punct	high	\v 13 adsūmptōque frātre vestrō, proficīsciminī, et ad hominem revertiminī;	verse-final colon → ; (quem … mītiget Deus goes on)
+Gen.43.15	para	edge	\p \v 15 Tum hominēs mūnus et duplex argentum capiunt, adsūmptōque Benjāmīne in Ægyptum dēscendunt.	1738 ¶: the departure; edge: the present break at 43:16 (NRSVue) kept too
+Gen.43.16	punct	high	\p \v 16 Postquam in cōnspectū Jōsēphī cōnstitērunt, Jōsēphus, vīsō cum iīs Benjāmīne, dispēnsātōrī suō mandat, ut hominēs in domum dūcat, et laniēnam cūret atque præparet; eōs enim sēcum cibum merīdiānum esse captūrōs.	before enim giving a reason: ;
+Gen.43.18	punct	high	\v 18 Illī, cum vidērent sē dūcī in Jōsēphī domum, arbitrātī sēsē eō dūcī propter argentum prīmō itinere in saccīs reportātum, ut ita per calumniam circumventī, ūnā cum asinīs suīs in servitūtem retinērentur,	cum clause marked off both sides; no comma before the accusative and infinitive; no comma after ut before the participle phrase; verse-final colon → comma (main verb accēdunt follows in 43:19)
+Gen.43.20	punct	high	\v 20 dēmōnstrant sēsē anteā ad comparanda cibāria profectōs,	no comma before the accusative and infinitive
+Gen.43.21	punct	high	\v 21 cum in dēversōrium advēnissent, et saccōs suōs aperuissent, reperisse suō quemque in saccō argentum suum ad lībram; id autem sēcum nunc retulisse,	colon → ;
+Gen.43.22	punct	high	\v 22 et aliud argentum ad commeātum emendum attulisse; nescīre, quis illud in saccōs reposuisset.	colon → ;
+Gen.43.23	punct	high	\p \v 23 Ille, hominēs cōnsōlātus, metuere vetat: Deum eōrum patrium pecūniam in saccōs eōrum immīsisse, argentum quidem ad sē pervēnisse. Tum ad eōs Simeōnem ēdūcit,	participle phrase marked off both sides
+Gen.43.24	punct	high	\v 24 hominēsque domum Jōsēphī intrōdūcit; et aquam pedibus lavandīs pābulumque ad asinōs dat.	colon between main clauses → ;
+Gen.43.25	punct	high	\v 25 Illī autem mūnus adōrnant ad adventum Jōsēphī in merīdiem (audierant enim sēsē ibi cibum captūrōs)	paren flag: no comma before the accusative and infinitive; parenthesis kept
+Gen.43.27	punct	high	\v 27 Tum ille ex iīs dē valētūdine quærit, et “Ut valet pater vester senex, quem dīxerātis?” inquit. “Vīvitne adhūc?”	no colon before a speech that inquit follows
+Gen.43.28	punct	high	\v 28 Illī, suppliciter et dēmissō ad terram vultū, valēre respondent et adhūc esse in vītā.	ablative absolute marked off; no comma between the infinitive object and its verb
+Gen.43.30	punct	high	\v 30 simulque miserātiōne ergā frātrem commōtus, locum statim, ubi flēret, quæsīvit, et penetrāle ingressus, ibi plōrāvit.	participle phrase closed by a comma
+Gen.43.31	punct	high	\v 31 Deinde, lōtā faciē ēgressus, sēsē continuit, jussitque cibum appōnī;	no comma before the accusative and infinitive; verse-final colon → ; (relative goes on)
+Gen.43.33	punct	high	\v 33 Ut autem quisque ætāte antecellēbat, ita prīmō ante eum locō conlocātus est; id quod illī inter sēsē admīrābantur.	colon (no explanation follows) → ;
+Gen.43.34	punct	high	\v 34 Tum ille ex sibi appositīs suam cuique portiōnem dēcīdit, ita, ut Benjāmīnis esset quīntuplō major quam ūllīus cēterōrum.	no comma before comparative quam
+Gen.44.1	punct	high	\p \v 1 Deinde, postquam līberāliter cum eō pōtāvērunt, dispēnsātōrī negōtium dat, ut illōrum saccōs frūmentō compleat, quantum possent capere plūrimum, et in ūniuscujusque saccī ōre argentum ejus pōnat;	verse-final colon → ; (tum autem … continues the order)
+Gen.44.3	para	high	\p \v 3 Māne dīlūculō, cum dīmissī hominēs cum suīs asinīs	1738 ¶: new time (next morning)
+Gen.44.5	punct	high	\v 5 ut eōs persequātur; et quid fierī velit, ostendit.	colon → ;; no comma after et before the nested indirect question
+Gen.44.6	punct	high	\p \v 6 Ille, eōs adsecūtus, quærit ex iīs, cūr bonum malō pēnsārint, cūr sibi scyphum argenteum fūrātī sint, eum esse, quō suus erus pōtāre, quoque ūtī in dīvīnātiōnibus solēret; eōs improbē fēcisse.	participle phrase marked off; colon → ;
+Gen.44.7	para	edge	\p \v 7 Tum illī: “Bona verba, domine,” inquiunt. “Absit ā nōbīs istud facinus.	the brothers' direct reply to the steward; edge: his charge in 44:6 is reported speech
+Gen.44.8	punct	high	\v 8 Nōs etiam argentum, in ōre saccōrum nostrōrum repertum, ad tē usque ē fīnibus Chananæōrum retulimus, nēdum ut ex tuī dominī domō argentum aut aurum subripuerīmus;	verse-final colon → ;
+Gen.44.10	para	high	\p \v 10 At ille: “Istud agēmus,” inquit. “Quem penes fūrtum dēprehendētur, mihi servus erit, vōs extrā pœnam eritis.”	new speaker (the steward)
+Gen.44.11	punct	high	\v 11 Hīc illī cōnfestim suum quisque saccum ad terram dēpōnunt et aperiunt;	verse-final colon → ;
+Gen.44.12	punct	high	\v 12 atque ille, ā maximō ad minimum conquīrere exōrsus, scyphum in saccō Benjāmīnis invenit.	participle phrase marked off both sides
+Gen.44.13	para,punct	high	\p \v 13 Tum vērō illī, dīlacerātis vestīmentīs, suum quisque asinum dēnuō onerant, et in urbem revertuntur;	1738 ¶ (the return; 44:13–14 one sentence, so not at 44:14 with NRSVue); ablative absolute marked off; colon → ;
+Gen.44.15	para,punct	high	\p \v 15 Et Jōsēphus: “Quod facinus admīsistis? An nesciēbātis mē ūnum ex iīs esse, quī dīvīnant?”	new speaker (Joseph); no comma before the accusative and infinitive
+Gen.44.16	para,punct	high	\p \v 16 Cui Jūdās: “Quid dīcēmus, domine,” inquit, “quid adferēmus? Quōmodo nōs tibi pūrgābimus? Dēprehendit nostrum crīmen Deus; ecce tibi servōs tam nōs quam eum, apud quem inventus scyphus est.”	new speaker (Judah); colon → ;; no comma in tam … quam
+Gen.44.17	para,punct	high	\p \v 17 At ille: “Ego vērō nōn faciam,” inquit. “Immō ipse, quem penes inventus est scyphus, mihi servus erit; vōs ābīte salvī ad patrem vestrum.”	new speaker (Joseph); immō begins a new sentence; ; before the contrasting command
+Gen.44.19	punct	high	\v 19 Cum tū ex nōbīs quæsīvissēs, essetne nōbīs pater aut frāter,	no comma before aut joining words; verse-final colon → comma closing the cum clause (respondimus follows)
+Gen.44.20	punct	high	\v 20 respondimus tibi, domine, patrem esse jam senem et juvenem puerum in ejus senectā nātum, quī (mortuō ejus frātre) sōlus ex mātre superesset, quemque pater amāret.	no comma before et joining two subjects of esse
+Gen.44.22	punct	high	\v 22 Nōs respondimus patrem ab eō dēserī nōn posse, quīn morerētur.	no comma before the accusative and infinitive
+Gen.44.26	punct	high	\v 26 respondimus nōn licēre, nisi frātre nostrō minimō comitante; aliter enim in tuum cōnspectum admittī nōn licēre.	no comma before the accusative and infinitive; before enim giving a reason: ;
+Gen.44.30	punct	high	\v 30 Nunc sī veniam ad patrem meum, servum tuum, nec puer nōbīscum adsit, cujus amōre dēvīnctum animum habet,	detached apposition marked off (as 44:24, 44:27)
+Gen.44.31	punct	high	\v 31 simulatque nōn adesse puerum vīderit, moriētur; ita nōs tuī in orcum dēdūxerimus mærōre cōnfectum et senem patrem.	colon (consequence) → ;
+Gen.44.33	punct	high	\v 33 Quārē ōrō tē, ut ego tibi prō puerō servus remaneam, ipse cum frātribus discēdat;	before enim (neque enim) giving a reason: ;
+Gen.44.28	slip	high	\v 28 alterum (ut nōs sciēbāmus) ab sē dīgressum, ā ferīs dēvorātum dēplōrāsset, nec eum umquam posteā vīdisset,	S: 1738 prints nec (leaf 107, read on the page, crop 1738-gen44-28.jpg); nē was misread (Claude)

@@ -1,0 +1,52 @@
+id	kinds	confidence	usfm	reason
+Exod.1.4	punct	high	\v 4 Dan, Nephthālis, Gadus et Āsēr.	verse-final colon → . (1:5 can begin a sentence)
+Exod.1.5	punct	high	\v 5 Fuitque omnium Jācōbī femore prōcreātōrum numerus capitum septuāgintā, quōrum Jōsēphus jam erat in Ægyptō.	capital after 1:4's new stop
+Exod.1.6	punct	edge	\v 6 Mortuō Jōsēphō ejusque frātribus et tōtō illō genere,	no comma before -que/et joining the nouns of one ablative absolute
+Exod.1.10	punct	high	\v 10 nē sī amplius crēvisset, et bellum aliquod ortum fuisset, hostibus sēsē conjungeret, et sibi ex eā terrā exitum bellō quæreret.	no comma after nē before the nested sī clause
+Exod.1.11	punct	high	\v 11 Ita impositī sunt populō Isrāēlīticō quæstōrēs tribūtī, quī eum oneribus opprimerent; coāctusque est urbēs ad armāria ædificāre Pharaōnī, Pitōmam et Ramesem.	colon → ; (no speech, explanation or list)
+Exod.1.15	para	high	\p \v 15 Tum autem rēx Ægyptī Hebræōrum obstetrīcibus (quārum ūnī Siphra, alterī Phūa nōmen erat)	¶ 1738 and NRSVue: the midwives' episode begins
+Exod.1.16	punct	high	\v 16 mandāvit, ut Hebræīs mulieribus obstetrīcandō, in ipsō ēnīxū, sī animadverterent marēs esse, necārent; sīn fēminās, cōnservārent.	no comma after ut before the nested phrase
+Exod.1.19	punct	high	\v 19 respondērunt multum differre inter Hebræās mulierēs et Ægyptiās; illās enim vīvidās esse, et antequam adsit obstetrīx, parere.	no comma before the acc.+inf.; colon before enim → ;
+Exod.2.5	para	edge	\p \v 5 Tum Pharaōnis fīlia, quæ in fluvium ad lavandum dēscenderat, pedisequīs ejus secundum flūmen ambulantibus, cōnspicāta cistam inter papȳrum, mittit ancillam, quæ eam petat.	new scene (Pharaoh's daughter), NRSVue 2:5; no ¶ in 1738
+Exod.2.6	punct	high	\v 6 Apertā cistā, videt īnfantem vāgientem; ejusque miserita, dīcit eum ex puerīs Hebræōrum esse.	colon → ;
+Exod.2.9	punct	high	\v 9 cui illa puerum sibi ēducandum et ēnūtriendum trādidit, pollicita mercēdem. Mulier puerum accēpit, eumque nūtrīvit.	verse-final colon → . (2:10 can begin a sentence)
+Exod.2.10	punct	high	\v 10 Jamque factum grandiusculum, ad fīliam Pharaōnis addūxit, quæ eum habuit prō fīliō, et Mōsem nōmināvit, quod eum extrāxisset ex aquā.	capital after 2:9's new stop
+Exod.2.11	punct	high	\p \v 11 Quōdam autem tempore Mōsēs, ut ex puerīs excessit, agnātōs suōs invīserat; eōrumque cognitīs oneribus, cum vīdisset Ægyptium quendam, quī Hebræum ūnum dē agnātīs suīs cædēbat,	colon → ;
+Exod.2.15	para	edge	\v 15 Hīc Mōsēs territus, ubi rem cognitam esse intellēxit, cum Pharaō audītā rē eum ad supplicium quæreret, sibi fugā cōnsuluit, et in Madiānītīs cōnsēdit. \p Ibi eō ad puteum sedente,	new scene at the well; NRSVue breaks earlier in the verse, inside Castellio's sentence
+Exod.2.19	punct	high	\v 19 respondent sē ab Ægyptiō quōdam ab injūriā pāstōrum esse dēfēnsās, quī etiam ipsīs aquam hauserit, et pecus adaquāverit.	no comma before the acc.+inf.; comma before relative quī
+Exod.2.20	punct	high	\v 20 Ille quærit ex fīliābus, ubi sit, cūr hominem relīquerint; jubetque, ut eum accersant, quō cibum capiat.	commas off the indirect questions and the ut clause
+Exod.2.21	punct	high	\v 21 Cum illō homine Mōsī habitāre placuit, eīque ille Sephōram fīliam suam ēlocāvit.	verse-final colon → . (2:22 can begin a sentence)
+Exod.2.22	punct,note	edge	\v 22 Ex quā fīlium sustulit, quem Gērsōmum appellāvit, quia peregrīnus esset in terrā extrāneā. Item alterum, quem Eliezerem nōmināvit, quod Deus patrius eī subvēnisset, eumque ā Pharaōnis injūriā līberāsset\f + \fr 2:22 \ft ‘Item alterum … līberāsset’ Castelliō ex Græcō addit; Eliezer Hebraicē prīmum 18:4 nōminātur.\f*.	capital after 2:21's stop; note: the LXX (Brenton) lacks the words, the Vulgate has them — note wording kept (Claude): ex Græcō is Castellio's own G.…H. mark (1738, 1750), as Gen 32:29
+Exod.2.23	form	high	\p \v 23 Per id longī temporis spatium Ægyptī rēge mortuō, Isrāēlītæ sub servitūte gementēs conquerēbantur. Hōrum querimōniæ, quās servitūs exprimēbat, ad Deum pervēnērunt,	spacium → spatium, Gaffiot's form as the text has it elsewhere (spatium 5×)
+Exod.2.24	punct	high	\v 24 et Deus eōrum suspīria exaudīvit; recordātusque fœderis, quod eī cum Abrāhāmō, Isaacō et Jācōbō intercēdēbat,	colon → ;
+Exod.3.2	punct	high	\v 2 appāruit eī Jōvæ angelus in flammā ignis dē mediō rubō. Quem rubum igne ārdēre Mōsēs, neque tamen cōnsūmī, vidēns,	colon → . (new subject, relative connective)
+Exod.3.3	form,punct	high	\v 3 temptābat accēdere et tantum ostentum vidēre, quānam ratiōne nōn exūrerētur rubus.	quā nam → quānam as the text has it elsewhere (5×); no comma before et joining infinitives of one verb
+Exod.3.4	para	high	\v 4 Sed ubi vīdit Jōva eum ad spectandum accēdere, clāmāvit ad eum Deus dē mediō rubō, “Mōsēs, Mōsēs.” \p “Quid est?” inquit ille.	change of speaker inside the verse
+Exod.3.5	para	high	\p \v 5 “Nē hūc appropinquā,” inquit, “dētrahe tibi calceōs dē pedibus; nam locus, in quō tū adstās, sacra terra est.”	change of speaker (God answers)
+Exod.3.11	para	high	\p \v 11 At Mōsēs: “Nam quis ego sum,” inquit, Deum adloquēns, “ut Pharaōnem adeam, utque Isrāēlītās ex Ægyptō ēdūcam?”	change of speaker; ¶ 1738
+Exod.3.12	para,punct	high	\p \v 12 Et ille, “At aderō ego tibi; atque hoc erit signī ā mē tē esse missum, quod posteāquam populum ex Ægyptō ēdūxeris, Deum hōc ipsō in monte colētis.”	change of speaker; no comma before the acc.+inf.; none after quod before the nested clause
+Exod.3.13	punct	high	\p \v 13 Hīc Mōsēs, “Estō,” inquit Deō, “vēnerō ad Isrāēlītās, dīxerō mē ab eōrum Deō patriō ad eōs mittī; quærent, quod sit ejus nōmen. Hīc ego quid illīs respondeam?”	colon → ; (no speech or explanation)
+Exod.3.14	para	high	\p \v 14 Cui Deus, “Erō quī erō,” inquit. “Dīcēs Isrāēlītīs, ‘Erō mittit mē ad vōs.’”	change of speaker
+Exod.3.16	punct	high	\v 16 Ī modo, convocātīsque Isrāēlītārum senātōribus, dīcitō Jōvam Deum eōrum patrium appāruisse tibi, Deum Abrāhāmī, Isaacī et Jācōbī; et dēmōnstrāvisse sēsē dē iīs et eōrum condiciōne, quam in Ægyptō perpetiantur,	no comma before the acc.+inf. (twice)
+Exod.3.19	punct	high	\v 19 Sciō ego nōn permissūrum Ægyptī rēgem, ut abeātis, nisi vī coāctum.	no comma before the acc.+inf.
+Exod.4.2	para	high	\p \v 2 Et Jōva, “Quid habēs in manū?” \p “Virgam,” inquit.	change of speaker at the verse and inside it
+Exod.4.3	para	high	\p \v 3 “Abjice eam ad terram.” Cumque abjēcisset, mūtāta est in serpentem: quem, fugientī Mōsī,	change of speaker (God)
+Exod.4.4	punct	high	\v 4 Deus inquit, “Prehende manū caudam ejus.” Quod cum fēcisset, facta virga est in ejus manū.	the sentence ends with the speech; new action → . and capital
+Exod.4.5	punct	high	\p \v 5 “Ut crēdant,” inquit Deus, “Jōvam tibi Deum patrum eōrum Abrāhāmī, Isaacī, Jācōbī appāruisse.	verse-final colon → . (4:6 begins a sentence with a capital)
+Exod.4.7	punct	edge	\v 7 Iterumque Deī jussū relāta in sinum et ēducta, erat reliquō corporī similis reddita.	no comma before et joining participles of one verb
+Exod.4.10	punct	high	\p \v 10 Et Mōsēs, “At disertus neque anteā fuī, Domine,” inquit, “neque nunc sum, postquam tū mēcum locūtus es; nam ōris et linguæ tarditāte labōrō.”	vocative marked off; colon before nam → ;
+Exod.4.11	para,punct	high	\p \v 11 Cui Jōva, “Ecquis dedit ōs hominī?” inquit, “aut quis facit mūtum aut surdum? Quis perspicācem aut cæcum? annōn is ego Jōva sum?	change of speaker; capital after ? before a new question (aut, annōn alternatives stay lower case)
+Exod.4.12	punct	high	\v 12 Ī modo; ego tuō ōrī moderābor, tibique suggeram, quid sīs dictūrus.”	colon → ;
+Exod.4.13	para,punct	high	\p \v 13 At ille, “Quæsō tē, Domine, mitte idōneum aliquem.”	change of speaker; vocative marked off
+Exod.4.14	para,punct	high	\p \v 14 Tum Jōva Mōsī īrātus, “Habēs,” inquit, “frātrem Aharōnem Lēvītam, quem ego hominem sciō esse dīcendī perītum; quī tibi etiam prōcessūrus est obviam, tēque libentī animō vīsūrus.	change of speaker; colon → ;
+Exod.4.15	punct	high	\v 15 Cum eō tū conloquēris, eumque verbīs īnstruēs; ego vērō et tuæ et ejus ōrātiōnī moderābor, et quid vōs facere oporteat, docēbō.	colon → ;
+Exod.4.18	punct	high	\p \v 18 Tum Mōsēs inde dīgressus, ad Jethrōnem socerum suum reversus est, et ab eō petīvit, ut sibi ad cōnsanguineōs suōs, quī essent in Ægyptō, redīre licēret, et prōvīsere, utrum adhūc vīverent. Quem Jethrō cum bonā pāce dīmīsit.	colon → . (new subject, relative connective)
+Exod.4.19	punct	high	\v 19 Mōsēs igitur ā Jōvā in Madiāniā admonitus, ut Ægyptum repeteret (mortuōs enim esse omnēs illōs, quī ejus vītam petēbant),	comma closes the participle phrase before the main verb in 4:20
+Exod.4.20	punct	high	\v 20 uxōrem suam adhibet et fīliōs, iīsque in asinum inlātīs, in Ægyptum redīre contendit, dīvīnam illam virgam sēcum ferēns,	no comma before et joining objects of one verb
+Exod.4.21	punct	high	\v 21 et ā Jōvā hujusmodī verbīs admonitus, “Cum redieris in Ægyptum, vidētō, ut omnia ostenta, quæ tibi ego in manū posuī, apud Pharaōnem ēdās; ego ejus animum offirmābō, ut populum nōn dīmittat.	colon → ;
+Exod.4.22	punct	edge	\v 22 Tū vērō hoc eī ā mē Jōvā referēs: fīlium meum prīmōgenitum esse Isrāēlem.	no comma before the acc.+inf.; colon as it explains hoc (or no stop at all?)
+Exod.4.24	para,punct	high	\p \v 24 In itinere autem in dēversōriō, Jōva eum petēbat ad necem.	¶ 1738 and NRSVue: new episode; verse-final colon → . (4:25 begins Sed)
+Exod.4.25	punct	high	\v 25 Sed corripuit Sephōra silicem, et fīliī suī præpūtium circumcīdit; eōque præpūtiō illīus pedibus admōtō, inquit, “At tū mihi marītus es sanguinārius.”	colon → ;
+Exod.4.27	punct	high	\p \v 27 Aharōn autem Jōvæ monitū Mōsī obviam prōcessit in dēserta, et eī in monte dīvīnō occurrit, eumque deōsculātus est.	no comma between subject and verb
+Exod.4.29	punct	high	\v 29 īvērunt ambō, congregātīsque omnibus senātōribus Isrāēlītīs,	comma before the second main clause (own subject, 4:30) opening with the ablative absolute
+Exod.4.31	punct	high	\v 31 quæ rēs illīs fidem fēcit Deum Isrāēlītīs auxiliātum venīre, eōrumque miseriās respexisse. Itaque honōrem vultū dēmissō præbuērunt.	no comma before the acc.+inf.

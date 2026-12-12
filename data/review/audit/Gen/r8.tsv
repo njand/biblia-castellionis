@@ -1,0 +1,92 @@
+id	kinds	confidence	usfm	reason
+Gen.29.2	punct	high	\v 2 videt in agrō trēs pecorum gregēs ad puteum quendam cubantēs; nam ex eō puteō gregēs adaquārī solēbant. Cum enim puteī ōs ingentī saxō obstrūctum esset,	colon before nam → ;
+Gen.29.4	para	high	\p \v 4 Et Jācōbus: “Frātrēs,” inquit, “unde estis?” \p “Ex Charrā,” inquiunt.	new speech after narrative (NRSVue 4); \p at the shepherds' answer (change of speaker; inner \p on its own line)
+Gen.29.5	para	high	\p \v 5 “Ecquid nōstis Lābānem, Nachōris fīlium?” \p “Nōvimus.”	dialogue: \p at each change of speaker
+Gen.29.6	para	high	\p \v 6 “Valetne?” \p “Valet, atque ecce tibi ejus fīliam Rāchēlem cum pecudibus venientem.”	dialogue: \p at each change of speaker
+Gen.29.7	para,punct	high	\p \v 7 Tum ille: “Hem,” inquit, “diēī multum adhūc est, ut nōn sit tempus cōgendī pecoris. Adaquāte, et pāstum īte.”	change of speaker; colon before a new command → .
+Gen.29.8	para,punct	high	\p \v 8 Ad quem illī: “Nōn possumus,” inquiunt, “nisi coāctīs omnibus gregibus, āmoveātur saxum ex ōre puteī, ut ita adaquēmus.”	change of speaker; no comma after nisi before the ablative absolute
+Gen.29.9	para,punct	high	\p \v 9 Adhūc eō cum illīs conloquente, ecce aderat cum pecore paternō Rāchēl; pāscēbat enim.	narrative resumes, Rachel arrives (NRSVue 9); colon before enim → ;
+Gen.29.10	punct	high	\v 10 Eā cum pecore Lābānis avunculī suī vīsā, Jācōbus ad puteum accēdit; et āvolūtō ab ōre puteī saxō, avunculī pecus adaquat.	colon → ;; no comma after et before the ablative absolute
+Gen.29.12	punct	high	\v 12 indicat sē patris ejus cōnsanguineum et Rebeccæ fīlium esse. Quod cum illa patrī renūntiātum cucurrisset,	no comma before et inside one acc. + inf.
+Gen.29.13	punct	high	\v 13 Lābān, audītō Jācōbī nōmine, sorōris suæ fīliī, eī obviam cucurrit, eumque complexus et ōsculātus domum suam dēdūcit. Ille Lābānī rem omnem exposuit.	verse-final colon, 14 begins a sentence (\p) → .
+Gen.29.15	punct	high	\v 15 Lābān cum eō loquitur: negat eum, quia sit cognātus, proptereā dēbēre servīre grātīs; hortāturque, ut quam sibi velit ab eō mercēdem darī, statuat.	no comma before acc. + inf.; colon → ;; no comma after ut before the nested clause
+Gen.29.19	punct	high	\v 19 Lābān, præfātus præstāre eam sē illī quam alterī dare, hominem sēcum retinet.	participle phrase marked off both sides; no comma before inf./acc. + inf. or comparative quam
+Gen.29.20	punct	high	\v 20 Ita servīvit Jācōbus prō Rāchēle septem annōs; quod spatium eī perinde vīsum est, ac sī paucī diēs fuissent: tantopere eam amābat.	first colon (no lead-up) → ;; second kept (explanation)
+Gen.29.21	para,punct	edge	\p \v 21 Deinde ā Lābāne postulāvit, ut quoniam perāctum spatium esset, suam sibi conjugem in conjūnctiōnem trāderet.	edge para: seven years on, a turn (NRSVue 21); no comma after ut before the nested clause
+Gen.29.26	punct	high	\v 26 Cui Lābān respondit nōn esse mōris apud eōs, ut jūniōrēs ante conlocāret quam grandiōrēs.	no comma before acc. + inf. or before quam; verse-final colon, 27 begins a sentence → .
+Gen.29.28	punct	high	\v 28 Id quod fēcit Jācōbus; complētīsque alterīs septem annīs, Rāchēlem ā patre in mātrimōnium accēpit,	colon → ;
+Gen.29.29	punct	high	\v 29 cui Rāchēlī pater Balam, quam famulam habēbat, in ancillam adjūnxit.	paren flag: relative clause in commas
+Gen.29.30	punct	high	\v 30 Ille cum Rāchēle etiam congressus, eam plūs amāvit quam Līam, ut prō quā alterum Lābānī septennium servīsset.	no comma before comparative quam; none after ut before the nested clause
+Gen.29.31	punct	high	\p \v 31 Sed Jōva, Līam invīsam esse vidēns, eī, Rāchēle sterilī, uterum aperuit.	participle phrase closed; paren flag: ablative absolute in commas
+Gen.29.33	punct	high	\v 33 Deinde alium habuit, et, “Audīvit Jōva mē esse invīsam,” inquit, “mihique hunc quoque dedit,” eōque Simeōnem vocāvit.	no comma before acc. + inf.
+Gen.29.34	punct	high	\v 34 Alium item genuit, et dīxit: “Nunc tandem meus sē mihi vir marītābit, cui trēs pepererim fīliōs”; eamque ob causam Lēvim nuncupāvit.	colon after the speech → ;
+Gen.29.35	punct	high	\v 35 Īnsuper alium peperit, et: “Nunc tandem,” inquit, “Jōvæ grātiās agam”; quā dē causā eī Jūdæ nōmen dedit, deinde parere dēstitit.	new main clause after the speech → ; (as 29:34)
+Gen.30.1	punct	high	\p \v 1 Rāchēl, cum sē nūllōs ex Jācōbō līberōs habēre vidēret, invidiā in sorōrem permōta, ā Jācōbō petīvit, ut sibi līberōs conciliāret; aliōquin sē ēmoritūram.	cum clause marked off both sides; colon → ;
+Gen.30.3	para	high	\p \v 3 At illa: “Est,” inquit, “Bala ancilla mea, cum eā congredere, ego partum gremiō excipiam prōlemque per eam ipsa quoque cōnsequar.”	dialogue: change of speaker (Rachel answers Jacob)
+Gen.30.4	punct	high	\v 4 Itaque eam illī in mātrimōnium trādidit.	verse-final colon, 5 begins a sentence → .
+Gen.30.6	punct	high	\v 6 Tum Rāchēl: “Vindicāvit mē Deus,” inquit, “meamque vōcem exaudīvit, et fīlium mihi dedit”; quāpropter Danem eum nōmināvit.	new main clause after the speech → ;
+Gen.30.8	punct	high	\v 8 Tum Rāchēl: “Dīvīnīs certāminibus,” inquit, “certāvī cum sorōre meā, atque etiam vīcī”; proptereā Nephthālim vocāvit.	colon after the speech → ;
+Gen.30.9	punct	high	\p \v 9 At Līa, vidēns sē gignere dēsiisse, Zilpam ancillam suam Jācōbō in conjugium dedit.	participle phrase marked off both sides
+Gen.30.13	punct	high	\v 13 Tum Līa: “Ad meam beātitūdinem,” inquit, “quoniam beātam mē ferent mulierēs”; eōque Āsērem nōmināvit.	colon after the speech → ;
+Gen.30.14	para	high	\p \v 14 Cum autem trīticeæ messis tempore rūs profectus Rūbēn mandragorās invēnisset, et eās Līæ mātrī attulisset, Rāchēl ab eā petēbat, ut sibi daret dē mandragorīs fīliī.	new episode, wheat harvest (NRSVue 14)
+Gen.30.15	para	high	\v 15 Cui illa: “Parumne est,” inquit, “ut virō meō potiāris, nisi potiāris etiam mandragorīs fīliī meī?” \p “Ergō prō fīliī tuī,” inquit Rāchēl, “mandragorīs ille tēcum nocte hāc cubātō.”	change of speaker inside the verse (inner \p on its own line)
+Gen.30.16	para,punct	high	\p \v 16 Igitur vespere Jācōbō rūre venientī Līa obviam ēgressa, ita dīcit: “Ad mē veniēs; tē enim fīliī meī mandragorīs ēmī.” Eāque nocte ille cum eā cubuit.	change of speaker and scene (evening); colon before enim → ;
+Gen.30.17	punct	high	\p \v 17 Līa, ā Deō exaudīta, quīntum ex Jācōbō fīlium peperit,	participle phrase marked off both sides
+Gen.30.18	punct	high	\v 18 et: “Dedit mihi Deus mercēdem,” inquit, “prō trāditā virō ancillā”; eam ob rem Issācharem nōmināvit.	colon after the speech → ;
+Gen.30.22	punct	high	\p \v 22 Tum Rāchēlis memor Deus eam exaudīvit, eīque uterum aperuit,	no comma between subject and verb
+Gen.30.27	para,punct	high	\p \v 27 Cui Lābān: “Atquī pergrātum mihi fēceris,” inquit, “sī quoniam tuā causā Jōvam expertus sum certē secundiōrem,	change of speaker; paren flag: nested quoniam clause after sī, closed by a comma, not opened
+Gen.30.29	para	high	\p \v 29 Et Jācōbus: “Tūte scīs,” inquit, “ut tibi servīverim, et quanta tuæ reī per mē facta sit accessiō.	change of speaker
+Gen.30.31	para,punct	high	\p \v 31 Et Lābān: “Quid tibi dabō?” inquit. \p “Nihil,” inquit Jācōbus, “sī modo sīc mēcum agere volēs. Ego tuum pecus iterum pāscam atque cūrābō.	change of speaker at 31 and inside it (inner \p on its own line); verse-final colon, 32 begins a sentence → .
+Gen.30.32	punct	high	\v 32 Sed tōtum hodiē perlūstrābō, et omnēs pecudēs ex ovibus pullō notātās, ex caprīs autem versicolōrēs et maculōsās, ab aliīs removēbō, atque hanc mercēdem habēbō.	verse-final colon, 33 begins a sentence → .
+Gen.30.34	punct	high	\p \v 34 Tum Lābān id sibi perplacēre dīxit,	no commas round the acc. + inf.
+Gen.30.35	punct	high	\v 35 et eō ipsō diē cīnctōs notīs et maculīs variantēs caprōs, omnēsque versicolōrēs et maculōsās et omnīnō albō caprās, et fuscō notātās ovēs sēcrēvit, et suīs līberīs trādidit,	no commas in et … et lists of short phrases (the three groups keep theirs)
+Gen.30.37	para,punct	high	\p \v 37 At Jācōbus ex pōpuleīs et colurnīs et castanīnīs virgīs virentibus partem corticis dētrahēbat, et eārum album nūdābat,	new section, Jacob's device (NRSVue 37); no comma in an et … et list of single words
+Gen.30.38	punct	high	\v 38 deinde eās pōnēbat in canālibus aquāriōrum, ē regiōne pecorum, ut cum eō pōtum vēnissent, in aspectū virgārum inīrentur.	no comma after ut before the nested clause; verse-final colon, 39 begins a sentence → .
+Gen.30.39	punct	high	\v 39 Quod cum fīēbat, variōs et maculōsōs et versicolōrēs fētūs ēdēbant.	no commas in an et … et list; verse-final colon, 40 begins a sentence → .
+Gen.30.40	punct	high	\v 40 Quōs deinde sēgregābat, et quidquid maculīs et fuscō in Lābānis pecore distīnctum erat, id in pecoris aspectū conlocābat; sibi autem sēparātim laciniās cōnstituēbat, quās ā Lābānis pecore sēpōnēbat.	no comma after et before the nested clause; colon → ; (contrast)
+Gen.30.43	punct	high	\v 43 Hōc pactō homō rem suam plūrimum auxit, et numerōsum pecus ovillum et caprīnum, servitiaque et camēlōs atque asinōs comparāvit.	no comma before et joining objects of one verb
+Gen.31.1	punct	high	\p \v 1 Sed dictitābant Lābānis fīliī Jācōbum omnēs patris ipsōrum facultātēs abstulisse, et ex iīs omnem illum splendōrem comparāsse.	no comma before acc. + inf.
+Gen.31.5	punct	high	\v 5 et cum iīs hujusmodī verbīs agit: “Videō ego nōn esse eundem vestrī patris in mē vultum, quī erat antehāc.	no comma before acc. + inf.; verse-final colon, 6 (Cui …) begins a sentence → .
+Gen.31.6	punct	high	\v 6 Cui ego, ut vōs scītis, Deō mē patriō juvante, summā ope servīvī,	paren flag: parenthesis in commas, stray comma before the bracket gone
+Gen.31.8	punct	high	\v 8 Sī mihi versicolōrēs præmiō dēstinābat, pariēbat omne pecus versicolōrēs; sīn autem notīs cīnctōs, pariēbat omne pecus notīs cīnctōs.	colon → ; (contrast)
+Gen.31.10	punct	high	\v 10 Jam vērō tempore admissūræ vidēbar mihi in somnīs vidēre pecoris admissāriōs notīs cīnctōs et colōris varietāte maculīsque distīnctōs albicantibus.	no comma before et joining two phrases of one object (as 31:12)
+Gen.31.16	punct	high	\v 16 Nam quāscumque ā patre nostrō facultātēs Deus abstulit, nostræ sunt et nostrōrum līberōrum. Quōcircā, sīcut ā Deō jussus es, plānē facitō.”	no comma after Nam before the nested clause
+Gen.31.17	para	high	\p \v 17 Tum Jācōbus līberōs suōs et conjugēs in camēlōs tollit,	narrative resumes after the speeches, the departure (NRSVue 17)
+Gen.31.19	para	edge	\p \v 19 Rāchēl autem, patre suō Lābāne ad tōnsūram ovium profectō, ejus subripuerat penātēs.	edge para: Rachel's theft, a new thread (NRSVue 19)
+Gen.31.24	para,punct	edge	\p \v 24 Sed Deus, Lābānem Syrum adgressus, noctū per somnium monet, ut caveat, nē Jācōbum ūllā minimā rē offendat.	edge para: God's warning (NRSVue 24); participle phrase marked off both sides
+Gen.31.25	punct	high	\v 25 Tetenderat autem Jācōbus in monte, cum eum Lābān adsecūtus cum suīs propinquīs in eōdem monte Galaādō tetendit.	verse-final colon, 26 begins a sentence → .
+Gen.31.26	para	edge	\p \v 26 Et illum tālī ōrātiōne adgressus est: “Quænam tē ratiō indūxit, ut īnsciō mē, meās fīliās, tamquam ferrō partās, abdūcerēs?	edge para: Laban's speech begins (new speech, not an answer)
+Gen.31.27	form	high	\v 27 Cūr clam et nesciente mē aufūgistī, neque mē certiōrem fēcistī, ut tē carminum, tympanōrum, citharārum voluptāte prōsequerer?	Gaffiot cithara (the text's form 50 times, cy- 3)
+Gen.31.29	punct	high	\v 29 Et mihi quidem erat in manū nocēre vōbīs; sed mē Deus vester patrius herī monuit, ut cavērem, nē Jācōbum ūllā minimā rē offenderem.	colon before sed → ;
+Gen.31.31	para	high	\p \v 31 Ad hæc Jācōbus hujusmodī verbīs respondet: “Illud metū adductus fēcī, veritus, nē tū mihi tuās fīliās ēriperēs.	change of speaker
+Gen.31.33	punct	high	\p \v 33 Tum Lābān in Jācōbī et Līæ et duārum ancillārum tabernācula ingressus est; in quibus cum illōs nōn invēnisset, ex Līæ in Rāchēlis tabernāculum trānsiit.	colon → ;
+Gen.31.35	punct	high	\v 35 Illa patrem sīc adloquitur: “Nōlī, domine, ægrē ferre, sī tibi adsurgere nōn possum; sum enim in mēnstruīs.” Igitur cum Lābān dīligenter rīmātus larēs nōn invēnisset,	colon before enim → ;
+Gen.31.37	punct	high	\v 37 Omnia mea ūtēnsilia scrūtātus es; sī quid dē ūllā tuæ domūs supellectile invēnistī, hūc prōme cōram nostrīs utrīusque propinquīs, ut ipsī lītem inter nōs dirimant.	colon (no lead-up) → ;
+Gen.31.38	punct	high	\v 38 Jam vīgintī annōs apud tē ēgī: tuæ ovēs et capræ numquam fuērunt īnfēcundæ; tuæ oviāriæ arietēs nōn comēdī.	first colon kept (leads up to the list); then ;; verse-final colon, 39 begins a sentence → .
+Gen.31.39	punct	high	\v 39 Ferīs ēreptum ad tē nihil retulī; meō perīculō dētrīmenta facta sunt, tū mihi imputābās; ego diēī, ego noctis damna præstitī.	colons → ;
+Gen.31.40	punct	high	\v 40 Dēnique eā fuī condiciōne, ut et dē diē æstū et dē nocte cōnficerer gelū, oculīs intereā somnō carentibus.	no comma in an et … et pair of short phrases
+Gen.31.41	punct	high	\v 41 Hic mihi jam vīcēsimus annus agitur, cum sum domī tuæ: annōs quattuordecim tibi prō tuīs duābus fīliābus servīvī et sex prō pecore, cum tū mihi intereā mercēdem vel deciēs mūtāvistī.	no comma before et joining words of one verb
+Gen.31.43	punct	high	\p \v 43 Et Lābān respondēns: “Meæ sunt hæ fīliæ,” inquit, “meī fīliī, meum pecus, dēnique, quidquid vidēs, meum est. Quārē age; nam hāc rē meīs hīs fīliābus et eārum nātīs optimē cōnsultūrus hodiē videor,	colon before nam → ;
+Gen.31.45	para,punct	high	\p \v 45 Hīc Jācōbus saxum in cippum ērēxit.	narrative resumes after Laban's speech (NRSVue 45); verse-final colon, 46 begins a sentence → .
+Gen.31.51	para,quote	edge	\p \v 51 “Vidēs hunc tumulum,” inquit, “vidēs et hunc, quem ego inter mē et tē cippum exstrūxī.	edge: Laban's covenant words (Hebrew a new 'Laban said', NRSVue 51); speech reopens with “ in the new paragraph, 50 left open
+Gen.31.53	punct	high	\v 53 Deus Abrāhāmī et Deus Nachōris, utrīusque patrius, vindicēs nostrī suntō.” Jācōbus autem per Isaacī patris suī Terrōrem jūrāvit.	no comma before et joining two subjects of one verb
+Gen.31.55	para	high	\p \v 55 Māne Lābān cum surrēxisset, nepōtēs et fīliās suās deōsculātus, et iīs fausta precātus, domum reversus est.	next morning, Laban leaves (NRSVue 55)
+Gen.32.3	para	high	\p \v 3 Deinde nūntiōs ad Ēsāum frātrem suum in terram Seiriam, in agrum Idūmææ præmīsit,	new episode, the messengers to Esau (NRSVue 3)
+Gen.32.4	punct	high	\v 4 iīsque mandāvit, ut Ēsāō, dominī eum nōmine appellantēs, nūntiārent servum ipsīus Jācōbum apud Lābānem peregrīnandō hāctenus commorātum,	no comma before acc. + inf.
+Gen.32.6	para,punct	high	\p \v 6 Nūntiī, ad Jācōbum reversī, retulērunt sēsē ad ejus frātrem Ēsāum vēnisse, illum eī obviam cum quadringentīs hominibus venīre.	the messengers return (NRSVue 6); no comma before acc. + inf.
+Gen.32.7	punct	high	\v 7 Quārē nōn mediocrī metū perturbātus Jācōbus, in tantā angustiā hominēs, quōs sēcum habēbat, et pecora et bovēs et camēlōs in duo agmina distribuit,	no commas in an et … et list of single words
+Gen.32.8	punct	high	\v 8 eō cōnsiliō, ut sī Ēsāus alterum agmen adortus occīdisset, reliquum saltem ēvāderet.	no comma after ut before the nested clause
+Gen.32.9	para,punct	high	\p \v 9 Deinde inquit: “Deus avī meī Abrāhāmī, Deus meī patris Isaacī, Jōva, quī mē in terram meam patriam redīre jussistī, tē mihi benignum fore pollicēns,	Jacob's prayer (NRSVue 9); no comma before pollicēns inside its phrase (acc. + inf. object)
+Gen.32.10	punct	high	\v 10 equidem impār sum tantīs beneficiīs et officiīs, quibus tū mē tuum adfēcistī, quippe cum quī Jordānem hunc cum baculō trānsieram, nunc duo agmina habeam.	no comma after cum before the nested clause
+Gen.32.13	punct	high	\p \v 13 Hæc ille; eamque ibi noctem ēgit, et ex hīs, quæ in præsentiā suppetēbant, Ēsāō frātrī mūnus adōrnāvit,	colon (no lead-up) → ;
+Gen.32.17	punct	edge	\v 17 Tum prīmō servō præcipit, ut sī incurrerit in Ēsāum frātrem, quærentī, cujus sit, quō contendat, et cujus sint ea, quæ ante sē agat,	no comma after ut; edge: verse-final colon → , since 18's respondeat completes the ut clause
+Gen.32.18	punct	edge	\v 18 respondeat sē esse Jācōbī, illīus servī, ā quō id mūnus Ēsāō dominō mittātur; ipsum autem Jācōbum subsequī.	edge: respondeat is the verb of 17's ut clause → lower case; no comma before acc. + inf.; colon → ;
+Gen.32.19	punct	high	\v 19 Idem alterī etiam et tertiō præcipit et omnibus laciniās sequentibus, ut eōdem modō cum Ēsāō, ubi eī occurrerint, loquantur,	no comma before et joining datives of one verb
+Gen.32.20	punct	high	\v 20 ipsumque Jācōbum post sē venīre dīcant. Idque eō cōnsiliō faciēbat, ut illīus in sē animum, præmissō mūnere, pācāret, et ita dēmum receptum ad ejus cōnspectum habēret.	no comma between the acc. + inf. object and its verb; colon before a new statement → .
+Gen.32.22	punct	high	\p \v 22 Et dē nocte surrēxit, adhibitīsque duābus conjugibus suīs et duābus ancillīs et ūndecim nātīs, vadum Jabbōcī trānsiit.	no commas in an et … et list of short phrases
+Gen.32.24	punct	high	\v 24 cum ipse sōlus restāret, conluctātus est cum eō vir quīdam usque ad ortum aurōræ.	verse-final colon, 25 begins a sentence → .
+Gen.32.25	punct	high	\v 25 Quī vir, cum vidēret eum ā sē nōn posse superārī, ejus cavum femoris perstrīnxit, ex quō contractum est Jācōbī cavum femoris in conluctandō.	no comma before acc. + inf.
+Gen.32.26	para,punct	high	\p \v 26 Atque ille: “Omitte mē,” inquit; “nam oritur aurōra.” \p Et Jācōbus: “Nōn omittam, quīn tū mē fēlīcitāverīs.”	dialogue: \p at the man's speech and at Jacob's answer (inner \p on its own line); never , before nam → ;
+Gen.32.27	para	high	\p \v 27 At ille: “Quod est tibi nōmen?” \p “Jācōbī,” inquit.	dialogue: \p at each change of speaker
+Gen.32.28	para	high	\p \v 28 Tum ille: “Jam nōn Jācōbus vocāberis, sed Isrāēl, quod et in Deum et in hominēs tē prīncipāliter gesserīs, ac vīcerīs.”	dialogue: change of speaker
+Gen.32.29	punct	high	\v 29 Hīc Jācōbus vicissim ab illō petīvit, ut nōmen indicāret suum. Sed ille, nōmen suum exquīrere vetāns, quippe quod esset mīrābile\f + \fr 32:29 \ft Hebraicē לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי, ‘quid quæris nōmen meum?’; ‘quippe quod esset mīrābile’ Castelliō ex Græcō addit.\f*, eum ibi fēlīcitāvit.	participle phrase marked off both sides

@@ -1,0 +1,37 @@
+id	kinds	confidence	usfm	reason
+Exod.37.14	punct	edge	\v 14 ita ut essent secundum marginem, quī vectēs ad gestandam mēnsam acciperent.	verse-final colon → . (next verse opens with connective relative Quōs vectēs, a sentence start)
+Exod.37.15	punct	edge	\v 15 Quōs vectēs etiam cedrinōs faciēbat, aurōque incrustābat.	capital after the new full stop in 37:14
+Exod.37.18	punct	edge	\v 18 sex scāpīs ex ejus lateribus prōdeuntibus, ex utrōque trīnīs.	verse-final colon → . (next verse opens with connective relative Quī sex scāpī)
+Exod.37.19	punct	edge	\v 19 Quī sex scāpī trīnās habēbant scutulās in modum putāminis amygdalī concavās, singulōsque globōs atque līlia.	capital after the new full stop in 37:18
+Exod.37.20	punct	high	\v 20 In ipsō autem candēlābrō quattuor erant scutulæ, globī et līlia;	colon → ; (no speech, list or explanation; next main clause joined by et)
+Exod.37.25	punct	high	\p \v 25 Item āram suffītōriam, cedrinam, longitūdine et lātitūdine cubitālī quadrātam, altitūdine bicubitālī, ita ut ex eādem ejus essent cornua,	colon → , (eamque … incrustābat follows, as at 37:10)
+Exod.37.26	punct	high	\v 26 eamque aurō pūrō incrustābat, vidēlicet superficiem, costās undique et cornua; aureāque corōnā circumdabat,	colon → ; (clauses joined, the first with a comma list)
+Exod.37.29	para	edge	\p \v 29 Item unguentum ūnctōrium sacrum, suffīmenque odōrātum pūrum, opere unguentāriī.	new item (oil and incense, not furniture); NRSVue section starts here; 1738 none
+Exod.38.3	punct	high	\v 3 Item omne āræ īnstrūmentum, caccabōs, scōpulās, pollūbra, fuscinās et batilla, eaque omnia ærea.	no comma before et closing the list
+Exod.38.13	punct	edge	\v 13 Itemque in orientālī parte quīnquāgintā cubitōrum vēla in utrōque portæ ātriī latere hinc inde quīndēnum cubitōrum trīnīs utrimque columnīs, totidem basibus.	verse-final colon → . (next verse opens with connective relative Quæ omnia)
+Exod.38.14	punct	edge	\v 14 Quæ omnia per ātriī circuitum vēla erant ex byssō bilīce.	capital after the new full stop in 38:13
+Exod.38.15	punct	high	\v 15 Columnārum autem basēs aēneæ, capitella et præcīnctiōnēs argenteæ, eārum capitibus argentō inductīs;	colon → ; (erantque … follows)
+Exod.38.19	punct	high	\v 19 Columnæ eōrum quattuor, totidem basibus æreīs, capitulīs autem argenteīs, capitibus et præcīnctiōnibus argentō incrustātīs.	ablatives marked off as at 38:10; colon → ,
+Exod.38.21	punct	high	\p \v 21 Hæc est summa impēnsōrum in ōrāculōrum tabernāculum, ratiōne subductā jussū Mōsis, ministeriō Lēvītārum, operā Īthāmārī, Aharōnis fīliī sacerdōtis,	detached apposition Aharōnis fīliī sacerdōtis marked off
+Exod.38.22	punct	high	\v 22 cum quidem Beselēl, fīlius Ūris, fīliī Hūris, dē tribū Jūdæ, omnia fēcisset, quæ Mōsī Jōva præcēperat,	detached appositions after Beselēl marked off both sides
+Exod.38.23	punct,form	edge	\v 23 ūnā cum Oholīābō, Achīsāmāchī fīliō, ex tribū Daniā, fabrō et plūmāriō et phrygiōne, in hyacinthō, in purpurā, in coccō iterātō et byssō.	et … et list of single words: no commas; daniā → Daniā as the text has it elsewhere (Num 1:12, Judg 18:11, 1 Kgs 7:14); edge: the capital
+Exod.38.24	para,punct	high	\p \v 24 Aurī oblātī in ūniversum sacrum opus impēnsa sunt omnīnō talenta ūndētrīgintā et siclī sacrī septingentī trīgintā.	¶ 1738 and NRSVue: the account of metals begins; no comma before et joining subjects of one verb
+Exod.38.25	punct	high	\v 25 Argentī autem, quod cīvium cēnsū habitō redāctum est, talenta centum et siclī sacrī mīlle septingentī septuāgintā quīnque,	no comma before et joining two amounts
+Exod.38.29	punct	high	\v 29 Æris oblātī fuēre talenta septuāgintā et siclōrum duo mīllia quadringentī,	no comma before et joining two subjects of fuēre
+Exod.38.30	punct	high	\v 30 ex quō fēcit basēs columnārum portæ ōrāculāris tabernāculī, et āram æream, ejusque focum æreum, et omne āræ īnstrūmentum;	verse-final colon → ; (the list of fēcit goes on in 38:31, items with commas)
+Exod.38.31	punct	high	\v 31 prætereā basēs columnārum ātriī tam ambientium quam ōstiāriārum, omnēsque ædis paxillōs, et quī undique per ātrium sunt adhibitī.	no comma in tam … quam
+Exod.39.1	punct	high	\p \v 1 Ex hyacinthō autem et purpurā et coccō iterātō fēcēre supervacāneās vestēs ad ministrandum in fānō et sacrās vestēs Aharōnis, quemadmodum Mōsī Jōva præcēperat.	et … et list of single words: no commas
+Exod.39.2	punct	high	\v 2 Igitur ēphōdum ex aurō, hyacinthō, purpurā, coccō iterātō et byssō bilīce faciēbant;	verse-final colon → ; (ductaque … intertexēbant follows, a second main clause)
+Exod.39.8	punct	high	\p \v 8 Faciēbant et monīle opere quoque phrygiōnis, sīcut ēphōdum ex aurō, hyacinthō, purpurā, coccō iterātō et byssō bilīce;	verse-final colon → ; (idque … follows)
+Exod.39.13	punct	high	\v 13 In quārtō chrȳsolithus, onyx et jaspis. Hæ gemmæ suīs in valvulīs inclūdēbantur aureīs circulīs;	verse-final colon → ; (et … erant follows)
+Exod.39.14	punct	edge	\v 14 et prō numerō Isrāēlis fīliōrum, id est duodecim, erant duodecim nōminibus ad ratiōnem duodecim tribuum, singulæ singulīs cælātæ, cælātūrā sigillārī.	the parenthesis id est duodecim closed by a comma; erant goes with cælātæ (were engraved with twelve names); edge: the construal
+Exod.39.15	para	edge	\p \v 15 Deinde monīlī faciēbant habēnās duās, fīnītās, opere catēnātō, ex aurō pūrō.	¶ 1738: the chains and fastenings begin (Deinde); NRSVue none
+Exod.39.20	punct	high	\v 20 Tum duōs alterōs aureōs, quōs subter duo ēphōdī humerālia ā fronte, quā ejus erat commissūra, subjiciēbant super ipsīus ēphōdī textūrā;	verse-final colon → ; (et monīle … adligābant follows)
+Exod.39.24	punct	high	\v 24 In hujus laciniā faciēbant māla pūnica ex hyacinthō, purpurā, coccō iterātō et byssō bilīce;	verse-final colon → ; (deinde … tintinnābula follows)
+Exod.39.28	punct	high	\v 28 et īnfulam byssinam et capitālia ad redimiendum et līnea subligācula ex byssō bilīce.	et … et list of short phrases: no commas
+Exod.39.32	punct	high	\p \v 32 Ita perfectum est omne opus tabernāculī tentōriī ōrāculāris; fēcēruntque Isrāēlītæ plānē, quemadmodum Mōsī Jōva præcēperat,	colon → ; (two main clauses, no explanation)
+Exod.40.12	para,quote	edge	\p \v 12 “Tum Aharōnem et ejus fīliōs ad ōstium tabernāculī ōrāculāris adductōs aquā perluitō.	¶ 1738: a new section of the command (the priests after the furnishings); the speech reopens with “; edge: one speaker's speech split
+Exod.40.15	punct	high	\v 15 et sīcut patrem inungitō, ut mihi sacerdōtēs sint, ut eā ūnctiōne in sacerdōtium inaugurentur æternum et posterīs eōrum cessūrum.”	no comma before et joining two attributes of sacerdōtium
+Exod.40.17	para	high	\p \v 17 Igitur prīmō diē mēnsis prīmī annō secundō ērēctum est tabernāculum.	¶ 1738: new time, the command carried out
+Exod.40.34	punct	high	\v 34 nūbēs tabernāculum ōrāculōrum obdūxit; et tantus Jōvæ splendor tabernāculum replēvit, ut propter eum splendōrem et propter nūbem, quæ tabernāculō īnsēderat,	colon → ; (two main clauses)
+Exod.40.37	punct	high	\v 37 Eā autem nōn ascendente, nōn movēbant, sed diem, quō diē attollerētur, exspectābant.	colon → , before sed
