@@ -46,7 +46,9 @@ there too, in the same turn.
 Kept where it announces what follows:
 
 - **before direct speech** or a quotation: Mark 1:7 *pūblicē docēbat: “Venit quīdam…”*; also at a verse's end when the
-  speech opens the next verse (Mark 1:23 *sīc exclāmāvit:*);
+  speech opens the next verse (Mark 1:23 *sīc exclāmāvit:*). A speech that no *inquit*/*ait* introduces always takes
+  the colon, never a comma (*Et ille: “…”*, Exod 3:7 *Jōva sīc loquitur: “…”*, where 1738 prints it; Nathan's ruling,
+  2026-12-12, decision 101); the comma stays only around an *inquit* phrase (*inquit ille, “…”*);
 - **before an explanation, a reason or a result** that the clause before leads up to: Mark 2:9 *Utrum facilius est:
   dīcere sīderātō…*; Mark 6:16 *eum esse: ex mortuīs surrēxisse* (the second clause says what the first meant).
   Not before a reason given by *nam* or *enim*, where the conjunction carries the logic: a semicolon, or a full stop
@@ -163,8 +165,13 @@ is close, the existing break stays.
 - **Dialogue**: a new paragraph at each change of speaker (Nathan's ruling 1, 2026-12-11), inside a verse too. The
   paragraph begins with the words that introduce the new speaker (*Et Jēsūs: “…”*, *Cui ille respondit: “…”*), or
   with the speech when *inquit* follows it. Speech by one speaker stays in one paragraph; narrative after a speech
-  stays with it unless the text turns. Reported speech (no quotation marks) is not dialogue. A break inside a verse
+  stays with it unless the text turns. Reported speech (no quotation marks) is not dialogue, but a direct reply to it
+  is a change of speaker (Exod 5:17 *Quibus Pharaō, “Estis, estis,” inquit…*; decision 101). A break inside a verse
   is a `\p` on its own line in the verse's text (`\v 50 Et Jēsūs: “…”` ⏎ `\p Tum illī…`).
+- **Laws**: a run of one-line laws is grouped as the NRSVue groups it (a new subject, or after a refrain such as
+  *Ego Jōva*, Lev 19:9–18), not one paragraph per law; the Ten Commandments one paragraph each (decision 101).
+- **Parentheses**: Castellio's brackets stay round an aside the sentence could lose; where they hold a clause the
+  sentence needs (a relative or *sī* clause, Exod 23:11, 24:10), commas replace them (decision 101).
 - **Length**: no paragraph over about 250 words; none of one short sentence unless the text sets it apart (a
   heading, a summary verse, a refrain).
 

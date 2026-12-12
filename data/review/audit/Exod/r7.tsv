@@ -1,0 +1,46 @@
+id	kinds	confidence	usfm	reason
+Exod.25.1	punct	edge	\p \v 1 Tum Jōva cum Mōse sīc locūtus est:	colon before speech (comma → :); if the book keeps Castellio's comma in this formula, no change
+Exod.25.7	punct	high	\v 7 gemmās onychas et gemmās cælātūræ idōneās ad ēphōdum et ad monīle.	verse-final colon, v8 begins a new sentence (Mihique): → .
+Exod.25.8	punct	high	\v 8 Mihique sānctuārium faciant, quō inter eōs habitem.	verse-final colon, v9 begins a sentence (Ac sīcut): → .
+Exod.25.12	punct	high	\v 12 Tum quattuor ānulōs aureōs cōnflātō, quōs quattuor ejus angulīs utrōque in latere bīnōs applicābis.	verse-final colon, v13 a new command (Vectēsque): → .
+Exod.25.34	punct	high	\v 34 In ipsō autem candēlābrō, quattuor concavæ scutulæ sint, totidemque globī et līlia.	verse-final colon, v35 begins Et with capital, no explanation: → .
+Exod.25.39	punct	high	\v 39 Hæc omnia vāsa ūnā cum ipsō candēlābrō ex ūnō talentō aurī pūrī fīant.	verse-final colon, v40 begins Ac vidētō: → .
+Exod.26.1	punct	high	\p \v 1 “Ad tabernāculum autem decem lintea facitō ex byssō bilīce, hyacinthō, purpurā et coccō iterātō, cherūbīs pictūrāta, opere phrygiōnis.	no comma before et closing the list (as 26:31); verse-final colon, v2 Quōrum begins a sentence: → .
+Exod.26.8	punct	high	\v 8 in longitūdinem trīcēnum cubitōrum, in lātitūdinem quaternum, eadem omnium mēnsūra.	verse-final colon, v9 Quōrum begins a sentence: → .
+Exod.26.9	punct	high	\v 9 Quōrum quīnque seorsum et sex seorsum conjungēs, sextumque in frontem tabernāculī replicābis.	no comma before et joining phrases that share conjungēs
+Exod.26.13	punct	high	\v 13 At duo cubitī, alter alterā ex parte dē strāgulōrum longitūdine superfluentēs, redundābunt in tabernāculī latera, ut id hinc inde operiant.	participle phrase with words of its own marked off on both sides
+Exod.26.20	punct	high	\v 20 vidēlicet singulās duās prō numerō cardinum.	verse-final colon, v21 Totidemque begins a sentence: → .
+Exod.26.26	punct	edge	\v 26 Prætereā facitō cedrina repāgula quīna, ad duo tabernāculī latera	colon not before speech/list/explanation; v27 totidemque joins a short phrase sharing facitō: no stop (or a comma?)
+Exod.26.28	punct	high	\v 28 quōrum mediānum, per mediōs asserēs trājectum, ad utrumque fīnem pertineat.	participle phrase with words of its own marked off on both sides
+Exod.26.31	punct	high	\p \v 31 “Item sīparium facitō ex hyacinthō, purpurā, coccō iterātō et byssō bilīce, opere phrygiōnis, cherūbīs variegātum.	verse-final colon, v32 Quod begins a sentence: → .
+Exod.26.33	punct	high	\v 33 Idque uncīs suspenditō, et eō arcam ōrāculī intrā sīparium īnfertō, ut id sīparium vōbīs sānctuārium ā sānctiōre sānctuāriō dīvidat.	verse-final colon, v34 Impōnitō begins a sentence: → .
+Exod.26.35	punct	high	\v 35 Sed mēnsam extrā sīparium pōnitō, et candēlābrum ē regiōne mēnsæ ad merīdiānum tabernāculī latus; mēnsam autem ad aquilōnem.	contrast clause, not an explanation: colon → ;
+Exod.26.36	punct	high	\p \v 36 “Item facitō aulæum ad ōstium tabernāculī ex hyacinthō, purpurā, coccō iterātō et byssō bilīce, opere polymitō.	verse-final colon, v37 Et ad aulæum begins a sentence: → .
+Exod.27.1	punct	high	\p \v 1 “Item facitō āram cedrinam quīnque cubitōs longam et totidem lātam, ut sit quadrāta, trēs cubitōs altam,	colon inside the description, no speech/list/explanation: comma closes the ut clause
+Exod.27.3	punct	high	\v 3 Tum ejus caccabōs ad cinerēs et scōpulās et pollūbra et fuscinās et batilla, quæ omnia ejus vāsa ex ære facitō.	no commas in an et … et list of single words sharing facitō
+Exod.27.4	punct	high	\v 4 Ejus autem focum opere cancellātim rēticulātō ex ære facitō; tum cancellīs ad quattuor extrēma totidem æreōs ānulōs additō.	colon between two commands → ;; verse-final colon, v5 Eumque begins a sentence → .
+Exod.27.9	punct	high	\p \v 9 “Item ātrium tabernāculī, cujus ātriī ūnīus lateris, vidēlicet merīdiānī, vēla sint ex byssō bilīce, in longitūdinem centum cubitōrum.	verse-final colon, v10 Columnæ autem begins a sentence → .
+Exod.27.16	punct	high	\v 16 In ōstiō ātriī erit aulæum, cubitōrum vīgintī, ex hyacinthō, purpurā, coccō iterātō et byssō bilīce, opere polymitō; columnæ autem quattuor totidem basibus,	no comma before et closing the list (as 26:31); new clause columnæ autem: comma → ;
+Exod.27.17	punct	high	\v 17 ita, ut omnēs undique ātriī columnæ habeant præcīnctiōnēs et capitella argentea, basēs æreās.	ita, ut as at 25:15, 25:27; no comma before et joining objects of habeant
+Exod.28.1	punct	high	\p \v 1 “Tum tū mihi Aharōnem frātrem tuum et ejus fīliōs Nādābum, Abīum, Eleāzarum et Īthāmārum ex aliīs Isrāēlītīs sēcernitō, quī mihi sacerdōtiō fungantur.	verse-final colon, v2 Ipsīque begins a sentence → .
+Exod.28.2	punct	high	\v 2 Ipsīque Aharōnī frātrī tuō sacrās vestēs facitō, quibus splendidē exōrnētur.	verse-final colon, v3 Et cum begins a sentence → .
+Exod.28.4	punct	high	\v 4 Quæ vestēs erunt hæ: monīle, ēphōdus, prætexta, tunica circumtexta, īnfula et cīnctus. Hās sacrās Aharōnī frātrī tuō vestēs faciant ejusque fīliīs, ut mihi sacerdōtium obeant,	no capital after the colon introducing a list (Monīle → monīle)
+Exod.28.6	punct	high	\p \v 6 “Ēphōdum igitur ex aurō, hyacinthō, purpurā, coccō iterātō et byssō bilīce, opere phrygiōnis faciant.	verse-final colon, v7 Quod begins a sentence → .
+Exod.28.10	punct	high	\v 10 vidēlicet utramque sēnīs nōminibus prō ratiōne ætātis eōrum.	verse-final colon, v11 Eāsque begins a sentence → .
+Exod.28.16	punct	high	\v 16 quadrātum, duplum, longitūdine et lātitūdine palmī.	verse-final colon, v17 Idque begins a sentence → .
+Exod.28.17	punct	high	\v 17 Idque quattuor inligātārum gemmārum ōrdinibus complētō. In prīmō ōrdine sardonyx, topazius et smaragdus suntō;	list items (the four rows) with commas of their own: colon → ;
+Exod.28.18	punct	high	\v 18 in secundō carbunculus, sapphīrus et adamās;	list item after ; : lowercase in, colon → ;
+Exod.28.19	punct	high	\v 19 in tertiō ligyrius, achātēs et amethystus;	list item after ; : lowercase in, colon → ;
+Exod.28.20	punct	high	\v 20 in quārtō chrȳsolithus, onyx et jaspis. Hæ gemmæ suīs in valvulīs aurō inclūdantur,	last list item after ; : lowercase in
+Exod.28.21	punct	high	\v 21 et sint prō numerō Isrāēlis fīliōrum, id est, duodecim; et duodecim nōminibus, vidēlicet quot sunt tribūs, singulæ singulīs cælentur, ut fit in sigillīs.	colon between joined main clauses → ;
+Exod.28.27	punct	high	\v 27 Alterōsque item aureōs, quōs duōbus humerālibus ēphōdī per anteriōrem partem subjiciās, quā est commissūra super ipsīus ēphōdī textūram.	verse-final colon, v28 Et monīle begins a sentence → .
+Exod.28.28	punct	high	\v 28 Et monīle ā suīs ānulīs ad ānulōs ēphōdī vittā hyacinthinā adligētur, ita, ut super textum ēphōdī sit, neque ab eō dīmoveātur.	ita, ut as at 25:15, 25:27
+Exod.28.30	punct	high	\v 30 Atque in eō monīlī jūdiciālī pōnitō, CLĀRITĀS ET INTEGRITĀS, quæ Aharōn ad pectus habeat, quandōcumque in Jōvæ cōnspectum veniet; feratque jūdicium Isrāēlītārum ad pectus suum in cōnspectū Jōvæ perpetuō.	colon between joined main clauses → ;
+Exod.28.31	punct	high	\p \v 31 “Item facitō prætextam, in quā erit ēphōdus, tōtam hyacinthinam.	verse-final colon, v32 Cujus begins a sentence → .
+Exod.28.34	punct	high	\v 34 ex hyacinthō, purpurā et coccō iterātō et byssō bilīce, et iīs tintinnābula aurea alterna interpōnitō.	no comma before et joining the materials (shared facitō); the comma before et iīs … interpōnitō stays
+Exod.28.35	punct	high	\v 35 Eā Aharōn in ministeriō ūtētur; audītōque ejus sonitū, sīve in sacrum ante Jōvam intrantis, sīve exeuntis, ā morte vindicābitur.	colon between joined main clauses (consequence) → ;
+Exod.28.36	para	high	\p \v 36 “Item facitō lāminam ex aurō pūrō, et in eā cælātūrā sigillārī īnsculpitō, JŌVÆ SACRUM.	new item (the gold plate): Castellio's ¶ and the NRSVue break here; speech reopens with “
+Exod.28.39	punct	high	\v 39 Tunicam autem byssō circumtexitō, et īnfulam byssinam et cīnctūram opere polymitō facitō.	no comma in an et … et pair of objects sharing facitō
+Exod.28.40	punct	high	\v 40 Aharōnis quoque fīliīs tunicās facitō cīnctūrāsque et galērōs, quibus decenter exōrnentur.	no comma before -que joining objects that share facitō
+Exod.28.41	punct	high	\v 41 Hīs vestīmentīs Aharōnem frātrem tuum ejusque fīliōs induitō, eōsque ungitō; et initiātīs eōrum manibus, mihi in sacerdōtium cōnsecrātō.	colon between main clauses, no speech/list/explanation → ;
+Exod.28.43	punct	high	\v 43 quibus tam Aharōn quam ejus fīliī ūtantur, quandō vel in tabernāculum ōrāculī ingredientur, vel ad āram prōcūrandōrum sacrōrum grātiā accēdent, nē capite dent pœnās. Atque hunc rītum ipsī eōrumque posterī sempiternum tenentō.	no comma in tam … quam (as 27:19)

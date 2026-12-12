@@ -1,0 +1,64 @@
+id	kinds	confidence	usfm	reason
+Lev.21.6	punct	high	\v 6 Sacrī Deō suō suntō; nēve Deī suī nōmen profānantō. Cum enim Jōvæ rem dīvīnam, cum Deō suō dapem faciant, dēbent esse sacrī.	colon → ; (no speech, list or explanation)
+Lev.21.7	punct	high	\v 7 Uxōrem meretrīcem et profānam nē dūcuntō, nēve ā virō repudiātam; sunt enim suō Deō cōnsecrātī.	colon → ; before enim
+Lev.21.8	punct	high	\v 8 Quārē eōs sacrōs habēre dēbētis, quippe quī Deō vestrō dapem faciant. Sacrī vōbīs suntō; nam sacer ego Jōva sum, quī vōs sacrōs faciō.	colon → , before the relative quippe quī; colon → ; before nam
+Lev.21.9	punct	high	\v 9 Sī quæ hominis sacerdōtis fīlia scortārī ausa fuerit, patrem suum profānāvit; ignī cremātor.	colon → ; (consequence)
+Lev.21.10	para	high	\p \v 10 “Pontifex autem frātrum suōrum maximus, cujus caput ūnctōriō oleō cōnspersum fuerit, et manūs initiātæ ad vestīmenta induenda, caput nē tondētō, neu vestīmenta dissolūta habētō,	new section, the high priest (autem); NRSVue breaks here; speech reopens
+Lev.21.12	punct	high	\v 12 nēve dē sacrāriō exītō; nē Deī suī sacrārium profānet, quippe quī ūnctōriō Deī suī oleō corōnātus sit. Jōva sum.	colon → , before the relative quippe quī
+Lev.21.14	punct	edge	\v 14 Viduam aut repudiātam aut impudīcitiā pollūtam nē dūcitō, sed tantum virginem suam populārem dūcitō,	no comma before aut joining objects of one verb; colon → , before sed; verse-final ; → , since 15 nē … profānet is purpose (Hebrew, NRSVue 'so that'): edge
+Lev.21.20	punct	high	\v 20 aut gibbus aut lusciōsus aut argemam habēns aut scabiōsus aut impetīginōsus aut herniōsus,	no comma before aut joining words of one list
+Lev.21.22	punct	high	\v 22 Ac Deī quidem suī dapibus tum dē sānctiōre sacrāriō tum dē sacrāriō vēscitor;	no comma in a tum … tum pair of short phrases; verse-final colon → ; (23 begins sed)
+Lev.21.23	punct	high	\v 23 sed ad sīparium nē ītō, nēve ad āram propinquātō, nē cum sit vitiōsus, sacrārium meum profānet, quī Jōva sum, quī eōs sacrōs faciō.”	; → , before the purpose clause nē; no comma after nē before the nested cum clause
+Lev.21.24	punct	high	\v 24 Tum Mōsēs cum Aharōne ejusque nātīs et omnibus Isrāēlītīs verba fēcit.	no comma before et joining words
+Lev.22.2	punct	high	\v 2 “Dīcitō Aharōnī et ejus nātīs, ut ā rēbus sacrīs, quæ mihi Isrāēlītæ cōnsecrāverint, sē contineant, nē meum sacrum nōmen profānent, quī Jōva sum.	colon → , before the purpose clause nē
+Lev.22.4	punct	high	\p \v 4 “Quisquis dē sēmine Aharōnis aut leprōsus erit, aut genitūræ substīllō labōrābit, is sacrīs nē vēscitor, dōnec pūrificātus fuerit. Quīve ūllum fūnebre inquināmentum attigerit, aut ex quō genitūra dēflūxerit,	; → , closing the relative clause before its main clause
+Lev.22.5	punct	high	\v 5 aut quī cujusvīs vel bēstiæ vel hominis tāctū quōcumque inquināmentō pollūtus fuerit,	no comma in a vel … vel pair of single words
+Lev.22.8	slip,punct	edge	\v 8 Morticīnī aut ferīs ēreptī ēsū nē sē inquinantō. Jōva sum.	S: Jōva sum moved from 9 to 8 (Hebrew and LXX end v. 8 with it); no word or order changed; 1738's ¶ and colon link it to 9: edge
+Lev.22.9	slip,punct	edge	\v 9 Ergō meīs præceptīs pārentō, nē hinc peccātum luant, et in eō ob profānātiōnem moriantur. Jōva sum, quī eōs sacrōs faciō.	S: Jōva sum moved to 8 (see 8); Ergō capitalized: edge
+Lev.22.10	punct	high	\p \v 10 “Aliēnus nēmō sacrum gustātō: sacerdōtis inquilīnus aut mercēnārius sacrum nē gustantō.	no comma before aut joining two subjects
+Lev.22.12	punct	high	\v 12 Sacerdōtis fīlia, hominī peregrīnō nupta, sacra dōnāria nē gustātō.	participle phrase marked off both sides
+Lev.22.13	punct	high	\v 13 Sacerdōtis fīlia vidua aut repudiāta, et līberōrum expers, quæ in domum paternam remigrāverit, sīcut ibi ā tenerīs fuerat, hæc patris vīctū ūtitor; aliēnus autem nūllus ūtitor.	no comma before aut joining words; colon → ; (contrast)
+Lev.22.14	punct	high	\v 14 Quī sacrum īnscienter gustāverit, is, additā quīntā, sacrum sacerdōtī redditō.	ablative absolute marked off both sides
+Lev.22.15	punct	edge	\v 15 Ita fīet, ut Isrāēlītārum dēdicāta Jōvæ ab illīs excepta nōn polluant.	verse-final colon → . since 16 can begin a sentence (relative connective Quibus): edge
+Lev.22.16	punct	edge	\v 16 Quibus dēdicātīs sī vēscerentur, in causā essent, ut illī noxæ pœnās luerent. Nam Jōva sum, quī eōs cōnsecrō.”	capital after the new full stop at 15: edge
+Lev.22.18	punct	high	\v 18 Aharōnī ejusque nātīs et omnibus Isrāēlītīs hīs verbīs expōnitō: quī vel Isrāēlīta vel apud Isrāēlītās peregrīnus rem dīvīnam faciet, sīve id vōtīvum erit, sīve voluntārium,	no comma before -que/et joining datives; none in a vel … vel pair nor between subject and verb
+Lev.22.19	punct	high	\v 19 quālecumque Jōvæ solidum sacrificium fīet, ad favōrem vōbīs conciliandum, mās estō, integer bovillus aut ovillus aut caprīnus.	no comma before aut joining words
+Lev.22.20	punct	high	\v 20 Vitiōsum nihil ad rem dīvīnam adhibētōte; aliōquin nōn litābitis.	colon → ; (consequence)
+Lev.22.21	para,punct	high	\p \v 21 “Sī quis Jōvæ sacra faciet prō salūte, sīve nuncupātō vōtō sīve suā sponte, seu bove seu bālante fīet, integrum estō ad propitiātiōnem, sine ūllō vitiō.	new law (peace offerings), NRSVue breaks, speech reopens; no comma in sīve/seu pairs of short phrases; ; → , inside the conditional
+Lev.22.22	punct	high	\v 22 Cæcum aut frāctum aut mutilātum aut verrūcōsum aut scabiōsum aut mentīginōsum, hæc, inquam, Jōvæ nē obmovētōte, nēve ex hīs Jōvæ rem dīvīnam in ārā facitōte.	no comma before aut joining words (Castellio already lacks it before the last)
+Lev.22.23	punct	high	\v 23 Bovem ovemve aut capram, cui aliquid vel supererit vel dēerit, voluntārium faciātis licet; nam in vōtō quidem nōn litābit.	no comma before -ve/aut joining words, none in a vel … vel pair; colon → ; before nam
+Lev.22.24	punct	high	\v 24 Suppressīs aut contūsīs aut abruptīs aut effossīs testibus pecus Jōvæ nē obmovētōte, nēve in fīnibus vestrīs facitōte,	no comma before aut joining words
+Lev.22.25	punct	high	\v 25 nēve ex ūllō hōrum nōmine aliēnigenārum Deō vestrō dapem facitōte; hīs enim, utpote corruptīs et vitiōsīs, vōbīs nōn litābitur.”	colon → ; before enim
+Lev.22.27	punct	high	\v 27 et ovis et capra, cum nāta fuerit, septem diēbus mātrī subrūmētur; at octāvō diē deinceps ad Jōvæ rem dīvīnam adhibita litābit.	no comma in the et … et list; cum clause marked off; colon → ; before at
+Lev.22.28	punct	high	\v 28 Vaccam autem ovemve aut capram et ejus pullum eōdem diē nē immolātōte.	no comma before -ve/aut/et joining objects of one verb
+Lev.22.29	punct	edge	\v 29 Quod sī Jōvæ grātiās agendī ergō sacrificābitis (id quod ad favōrem vōbīs conciliandum faciētis),	brackets kept (an aside the sentence can lose); the comma closing the sī clause moved after the bracket: edge
+Lev.22.31	para,punct	edge	\p \v 31 “Igitur præcepta mea servātōte, eaque obītōte (Jōva sum),	closing exhortation (Igitur), NRSVue breaks, speech reopens; comma before the ut clause of 32 moved after the bracket: edge
+Lev.22.32	punct	high	\v 32 ut vōbīs sacrum nōmen meum nōn profānantibus, sānctus habear inter Isrāēlītās. Jōva vestræ sānctitātis auctor,	ablative absolute after ut closed by a comma
+Lev.23.3	para,punct	high	\p \v 3 “Sex diēbus fīet opus; septimō autem diē, quæ sabbatī fēriæ erunt, sacer conventus fīet, nūllum opus facitōte. Sabbatum estō Jōvæ, ubicumque dēgētis.	the Sabbath, after the heading verse 2; NRSVue breaks; speech reopens; colon → ; (contrast)
+Lev.23.8	punct	high	\v 8 Jōvæ rem dīvīnam septem diēs facitōte; septimō diē, quō sacer erit conventus, nūllum operārium opus facitōte.”	colon → ;
+Lev.23.10	punct	high	\v 10 “Hæc ita Isrāēlītīs expōnitō. Cum in terram, quam ego vōbīs datūrus sum, intrōductī, ejus messem fēceritis, vestræ messis prīmitiārum manipulum ad sacerdōtem adfertōte,	colon → , closing the cum clause before its main clause
+Lev.23.14	punct	high	\v 14 Nēve pānem nēve tostās frūgēs nēve polentam gustātōte ad hunc ipsum diem, hoc est, dōnec Deō vestrō lībāveritis; quī mōs perpetuus estō vōbīs in posterum, ubicumque dēgētis.	no comma in a nēve list of short phrases; colon → ;
+Lev.23.18	punct	high	\v 18 Tum lībātōte præter pānem agnōs septem integrōs hōrnōs ūnumque taurum et arietēs duōs, quibus Jōvæ solidē sacrificētur; eōrumque fertum et vīnī lībāmina, quibus Jōvæ suāvis odōris sacrum fīat.	no comma before -que/et joining objects of one verb
+Lev.23.19	punct	high	\v 19 Item facitōte caprum ūnum ad expiātiōnem et agnōs duōs hōrnōs ad sacrificium prō salūte,	no comma before et joining objects; verse-final ; → , before the relative clause of 20
+Lev.23.21	punct	high	\v 21 Eōdem diē sacrum conventum indīcitōte; nūllum operārium opus facitōte; quod īnstitūtum vōbīs, ubicumque dēgētis, in posterōs æternum prōdātur.	two colons → ;
+Lev.23.22	para	high	\p \v 22 “Cum autem terræ vestræ messem faciētis, fundī tuī crepīdinem nē prōrsus metitō, nēve spīcilegium facitō, sed ea pauperī et peregrīnō relinquitō. Jōva sum Deus vester.”	new law (gleanings): 1738 ¶ and NRSVue; speech reopens
+Lev.23.27	punct	high	\v 27 diēs erit propitiātōrius; conventum sacrum habētōte, et jejūnātōte, Jōvæque rem dīvīnam facitōte.	colon → ;
+Lev.23.28	punct	high	\v 28 Eō diē nūllum opus facitōte; nam diēs propitiātōrius est, ad Jōvam Deum vestrum vōbīs propitiandum.	colon → ; before nam
+Lev.23.29	punct	high	\v 29 Nam quisquis eō diē nōn jejūnābit, is dē suōrum numerō tollētur;	verse-final colon → ; (30 begins quīque)
+Lev.23.36	punct	high	\v 36 Septem diēbus Jōvæ rem dīvīnam facitōte, octāvō diē sacrum conventum habētōte, et Jōvæ rem dīvīnam facitōte; fēriæ erunt, et nūllum operārium opus facitōte.	colon → ;
+Lev.23.37	para,punct	high	\p \v 37 “Hæ sunt Jōvæ sollemnitātēs, quibus sacrōs conventūs cōgētis ad sacrum Jōvæ faciendum solidō sacrificiō, fertō sacrificiō et prōlībandō vīnō prō cujusque diēī ratiōne,	summary of the feasts, NRSVue breaks; speech reopens; no comma before et in the list
+Lev.23.38	punct	high	\v 38 præter Jōvæ sabbata, et præter dōnāria vestra, et præter omnia, quæ vel ex vōtō vel sponte Jōvæ dabitis.	no comma in a vel … vel pair
+Lev.23.39	para	high	\p \v 39 “Igitur decimō quīntō diē mēnsis septimī, terræ frūgibus perceptīs, id fēstum Jōvæ septemdiāle agitōte: prīmō diē sabbatum, itemque octāvō diē sabbatum.	Booths resumed (Igitur): 1738 ¶ and NRSVue; speech reopens
+Lev.23.40	punct	high	\v 40 Prīmō autem diē sūmitōte perseæ frūctum, palmārum spādīcēs et myrtī rāmōs salicumque fluviālium, et apud Jōvam Deum vestrum per septem diēs lætitiam agitōte,	no comma before et/-que joining objects; comma before the second main clause kept
+Lev.23.42	punct	high	\v 42 In umbrāculīs dēgitōte, septem diēs omnēs Isrāēlītæ indigenæ in umbrāculīs dēguntō,	verse-final colon → , before the ut clause of 43
+Lev.23.43	punct	high	\v 43 ut sciant posterī vestrī mē Isrāēlītās in umbrāculīs conlocāsse, ubi eōs ex Ægyptō ēdūxī. Jōva sum Deus vester.”	no comma before an accusative and infinitive
+Lev.23.44	para	high	\p \v 44 Hās igitur Jōvæ sollemnitātēs Mōsēs Isrāēlītīs ēlocūtus est.	narrative closing after the speech; NRSVue breaks
+Lev.24.2	punct	high	\v 2 “Præcipitō Isrāēlītīs, ut tibi adferant olīvum pūrissimum, expressum ad illūcendum, quō perpetuō lucernæ ārdēscant,	; → , before the relative (purpose) clause
+Lev.24.5	punct	high	\p \v 5 “Tum sūmitō silīginem, et ex eā duodecim placentās, singulās ex bīnīs decimīs, coquitō,	detached apposition closed by a comma
+Lev.24.6	punct	high	\v 6 eāsque versū duplicī sēnās Jōvæ in ārā pūrā appōnitō,	verse-final colon → , (7 goes on with et, same subject)
+Lev.24.10	punct	high	\p \v 10 Intereā accidit, ut exortā inter quendam Isrāēlītide mātre et Ægyptiō patre nātum, inter Isrāēlītās dēgentem, et Isrāēlītam, contentiōne in castrīs,	no comma after ut before the ablative absolute; none before et joining mātre/patre
+Lev.24.11	punct	edge	\v 11 is, quī erat Isrāēlītide nātus, in Jōvæ nōmen convīcia jaceret, eīque maledīceret. Hic, cum esset ad Mōsem perductus (erat autem ejus māter nōmine Solōmītha, Dibris fīlia, ex tribū Danis),	relative clause marked off; cum clause marked off, its closing comma moved after the bracket (brackets kept, an aside): edge
+Lev.24.13	para	high	\p \v 13 Quod Mōsī datum est hujusmodī:	God's answer begins; NRSVue breaks
+Lev.24.16	punct	high	\v 16 quīque Jōvæ nōminī contumēliam dīxerit, capitāle estō; eum ūniversa multitūdō lapidātō, tam peregrīnum quam indigenam; convīciīs prōscissī nōminis pœnās capite datō.	no comma in tam … quam
+Lev.24.22	punct	high	\v 22 Idem vōbīs peregrīnī et indigenæ jūs estō; nam Jōva sum Deus vester.”	colon → ; before nam
+Lev.24.23	punct	high	\v 23 Hæc Mōse ad Isrāēlītās ēlocūtō, ēdūxērunt maledicum illum ex castrīs, eumque lapidibus obruērunt, et Jōvæ ad Mōsem præceptō pāruērunt.	; → , after the ablative absolute

@@ -1,0 +1,62 @@
+id	kinds	confidence	usfm	reason
+Gen.37.2	punct	high	\v 2 Jōsēphus, annōs septemdecim nātus, pecuāriam cum frātribus suīs exercēbat. Et dum puer adhūc inter Balæ et Zilpæ, uxōrum patris suī, fīliōs versātur, eōrum fœdam turpitūdinem ad patrem dēferēbat.	participle phrase and detached apposition marked off both sides
+Gen.37.5	para	edge	\p \v 5 Auxit odium, quod somnium quoddam frātribus suīs ēnarrāvit ad hunc modum:	new episode (first dream); NRSVue breaks here
+Gen.37.7	para	high	\v 7 Vidēbāmur mihi in mediō agrō manipulōs facere, et ecce meus manipulus surgēbat, et rēctus adstābat, eumque vestrī circumdantēs venerābantur.” \p Et frātrēs: “Tūne ergō rēgnum in nōs et prīncipātum obtentūrus es?”	change of speaker (the brothers)
+Gen.37.8	punct	high	\v 8 Eōque majōre in eum odiō exārsērunt, propter ejus somnia atque verba.	capital after ? ending v7
+Gen.37.9	para	edge	\p \v 9 Item ūsus est aliō somniō, quod etiam frātribus exposuit hīs verbīs: “Iterum somniāvī, et mihi vīsus sum ā sōle et lūnā et ūndecim stēllīs adōrārī.”	second dream; NRSVue breaks here
+Gen.37.10	para,punct	edge	\p \v 10 Id cum patrī et frātribus retulisset, objūrgāvit eum pater dīcēns: “Quōrsum spectat istud somnium? an ego et māter tua atque frātrēs tē summissē venerātum veniēmus?”	change of speaker (the father); edge: an lowercase as an alternative question after ?
+Gen.37.11	punct	high	\v 11 Itaque eī invidēbant frātrēs; sed pater eam rem observābat.	colon before sed (contrast) → ;
+Gen.37.13	punct	high	\v 13 Isrāēl Jōsēphō ostendit velle sēsē eum mittere ad ejus frātrēs, quī essent apud Sichemam. Ille parātum sē esse dīcit;	no comma before acc.+inf. (twice) nor between subject and object; verse-final colon before et → ;
+Gen.37.14	punct	edge	\v 14 et pater eī mandat, ut vīsat, quōmodo sēsē habeant tam ipsī quam pecus, et rem ad sē referat. Ita dīmissus ex valle Hebrōnis, Jōsēphus ad Sichemam pervēnit.	no comma in tam … quam of single words; edge: participle phrase closed by a comma
+Gen.37.16	punct	high	\v 16 “Frātrēs meōs quærō,” inquit ille, “indicā mihi, quæsō, ubinam pāscant.”	quæsō parenthesis marked off
+Gen.37.17	para,punct	edge	\p \v 17 Tum ille: “Discessērunt hinc,” inquit; “nam audīvī eōs dīcere: ‘Eāmus ad Dōthain.’” Igitur Jōsēphus, frātrēs subsecūtus, eōs apud Dōthain invēnit.	change of speaker (the man answers); no comma before acc.+inf.; participle phrase marked off; edge: ; before nam after inquit
+Gen.37.19	punct	edge	\v 19 dīcentēs adventāre somniātōrem illum;	no comma before acc.+inf.; edge: colon in running reported speech → ;
+Gen.37.20	punct	edge	\v 20 interficiendum esse et in aliquam vorāginem dējiciendum, dīcendumque ab aliquā ferā esse dēvorātum; ita vīsūrōs esse, quōrsum ēvāderent ejus somnia.	no comma before et joining gerundives sharing esse, nor before acc.+inf.; colon before a consequence → ;
+Gen.37.21	punct	edge	\p \v 21 Quod audiēns Rūbēn, eum dē manibus eōrum ēripere cōnābātur, et eōs ab ejus nece dēterrēbat,	verse-final colon before hortābāturque (same subject, -que) → ,
+Gen.37.25	slip,para,punct	high	\p \v 25 Ibi, sedentēs ad cibum capiendum, animadvertunt cœtum Ismaēlītārum ā Galaādō venientium, quōrum camēlī arōmata portābant et rēsīnam atque stactēn, quī in Ægyptum dēscendēbant.	S: 1738 cætum, Gaffiot cœtus; ¶ in 1738 and NRSVue; no commas in a list of single words joined by et/atque
+Gen.37.27	punct	high	\v 27 Agite, vēndāmus eum Ismaēlītīs, et ab eō manūs abstineāmus; nam frāter noster est et cōnsanguineus.”	colon before nam → ;
+Gen.37.29	para,punct	high	\p \v 29 Posteā Rūbēn, ad puteum reversus, cum in eō Jōsēphus nōn adesset, scissīs vestīmentīs, ad frātrēs revertitur,	¶ in 1738 and NRSVue; participle phrase marked off
+Gen.37.30	punct	high	\v 30 dīcit puerum nusquam adesse, sēsē, quō sē vertat, nescīre.	no comma before acc.+inf.
+Gen.37.32	punct	high	\v 32 eamque ad patrem mittunt, et eī significant sēsē eam reperisse: recognōscat, sitne fīliī tunica necne.	no comma before acc.+inf. nor before necne
+Gen.37.36	punct	high	\v 36 Illum autem Madiānītæ in Ægyptō Pōtīpharī, Pharaōnis eunūchō, magistrō equitum, vēndidērunt.	detached appositions marked off both sides
+Gen.38.1	punct	high	\p \v 1 Jūdās autem, aliquandō ā frātribus suīs dīgressus, recēpit sē ad quendam Adulāmītam nōmine Hīram;	participle phrase marked off; verse-final colon before relative ubi → ;
+Gen.38.6	para	edge	\p \v 6 Ērī autem, quī erat nātū maximus, Thāmārem quandam nōmine in mātrimōnium trādidit.	¶ in 1738; Tamar's story begins (NRSVue no break)
+Gen.38.7	punct	high	\v 7 Sed Ēr Jōvæ displicuit; itaque Jōva eum interfēcit.	, before itaque (consequence) → ;
+Gen.38.9	punct	high	\v 9 Sed Ōnān, quī scīret nōn suam futūram esse prōlem, cum frātris uxōre rem habitūrus, sēmen in terram effundēbat, nē frātrem prōgeniē dōnāret.	no comma before acc.+inf.
+Gen.38.10	punct	edge	\v 10 Quō factō offēnsus, Jōva eum quoque necāvit.	no comma between subject and verb; participle phrase closed instead
+Gen.38.12	punct	high	\p \v 12 Multō post tempore moritur Suæ fīlia, Jūdæ uxor; et Jūdās, sē cōnsōlātus, ad tōnsōrēs ovium suārum ascendēbat ad Thamnam, ūnā cum familiārī suō Hīrā.	colon before et → ;; participle phrase marked off
+Gen.38.14	punct	high	\v 14 vestīmenta sibi viduitātis dētrahit, peplōque sē vēlat, et simulātō vestītū in prōpatulō propter viam, quā ītur Thamnam, prōstitit. Vidēbat enim Sēlam adolēvisse, neque tamen sēsē eī nuptum conlocātam esse.	no comma before acc.+inf.
+Gen.38.15	punct	high	\v 15 Eā vīsā, Jūdās, scortum esse ratus, quod erat involūta faciē,	participle phrase marked off
+Gen.38.16	para,punct	high	\v 16 ad eam dē viā dēflectit, et ut admittātur, petit, nesciēns esse nurum. \p Et illa: “Quid dabis mihi,” inquit, “ut ad mē admittāre?”	no comma after et before a nested ut clause, nor before acc.+inf.; change of speaker (Tamar)
+Gen.38.17	para	high	\p \v 17 “Hædum tibi mittam dē pecore,” inquit ille. \p At illa: “Modo dēs arrabōnem, dōnec mīseris.”	change of speaker twice
+Gen.38.18	para,punct	edge	\p \v 18 “Quemnam,” inquit ille, “dem arrabōnem?” \p “Ānulum tuum et vittam et, quem manū geris, baculum.” Tum ille dat; et cum eā congressus, gravidam facit.	change of speaker twice; colon before et → ;; edge: et … et list of short members without commas, the relative kept marked off
+Gen.38.19	punct	high	\v 19 Ipsa, illinc dīgressa, vēlum exuit, et indūmenta viduitātis resūmit.	participle phrase marked off
+Gen.38.20	para	edge	\p \v 20 Jūdās autem hædum per familiārem suum Adulāmītam mīsit, ut arrabōnem ā muliere repignorāret. Eā ille nōn inventā,	new scene (the pledge sought); NRSVue breaks here
+Gen.38.21	punct	high	\v 21 quærit ex locī illīus hominibus, ubinam sit meretrīx illa, quæ ad viam prōstābat. Cumque illī negāssent ibi fuisse meretrīcem,	no comma before acc.+inf.
+Gen.38.22	punct	high	\v 22 ad Jūdam revertitur, eam ā sē nōn inventam renūntiat, locī etiam hominēs negāre ibi fuisse meretrīcem.	no comma before acc.+inf.
+Gen.38.24	punct	high	\p \v 24 Tribus ferē mēnsibus post Jūdæ nūntiātur Thāmārem ejus nurum esse stuprātam, atque inde esse gravidam. Tum Jūdās eam jubet dūcī, ut ignī cremārētur.	no comma before acc.+inf.
+Gen.38.25	punct	high	\v 25 Illa cum jam dūcerētur, ānulum socerō suō cum vittīs et baculō mittit, jubetque, ut recognōscat, cujus illa sint; ex eō enim sē esse gravidam.	colon before enim → ;
+Gen.38.26	punct	high	\v 26 Quæ ubi Jūdās agnōvit, sēsē illī injūriam facere cōnfessus est, quod eam cum Sēlā fīliō suō nōn locāsset; ejusque posteā nōtitiam nōn habuit.	no comma between acc.+inf. object and verb; colon before -que (new action) → ;
+Gen.39.2	punct	high	\v 2 Ūsus est autem Jōsēphus secundō Jōva, fuitque fortūnātus;	verse-final colon before the relative quod-clause → ;
+Gen.39.3	punct	high	\v 3 quod cum animadverteret erus, in cujus domō erat, eum ita propitium habēre Jōvam, ut quidquid tractāret, id eī prosperē caderet,	no comma after ut before the nested clause; verse-final colon before the main clause → ,
+Gen.39.6	para,punct	edge	\v 6 Itaque ille omnia sua Jōsēphō permīsit, nihil ut jam cūrāret ipse, nisi ut vīctum habēret. \p Erat autem Jōsēphus fōrmæ venustāte singulārī.	no comma after nisi before ut; edge: break at Joseph's beauty, which sets up the next episode (NRSVue)
+Gen.39.7	punct	high	\v 7 Eamque ob rem, hīs rēbus ita cōnstitūtīs, ejus dominī uxor, adjectīs in eum oculīs, eum ad concubitum sollicitāvit.	ablative absolute marked off
+Gen.39.9	punct	edge	\v 9 nec sit ipse in hāc domō major quam ego sum, nec mihi ūllā rē interdīxerit, nisi tē ūnā, quæ quidem sīs ejus uxor; et mē tantō flāgitiō obstringam? Tantumque in Deum scelus admittam?”	no comma before comparative quam; edge: colon before the indignant question → ;
+Gen.39.10	punct	high	\v 10 Dum illa ad hunc modum Jōsēphō in diēs īnstat, et ille in ejus concubitum et congressum nōn cōnsentit,	verse-final colon closing the dum-clause before its main clause → ,
+Gen.39.13	punct	high	\p \v 13 Tum vērō mulier, ubi vīdit relictum sibi in manū pallium et illum forās profūgisse,	no comma before acc.+inf., nor before et joining two that share vīdit
+Gen.39.17	form,punct	edge	\v 17 Cui reversō narrat eādem: servum illum Hebræum iīs ab illō adductum vēnisse ad sē illūdendam, eāque clāmōrem tollente,	form: Hebræum as at 39:14 and 40:15 (1738 ebræum); edge: no comma before acc.+inf., colon as it explains eādem
+Gen.39.19	para	edge	\p \v 19 Jōsēphī erus, audītā uxōris ōrātiōne, servī illīus contrā sē injūriam accūsantis, facinore servī īrātus,	the master's response begins (NRSVue breaks here)
+Gen.39.21	para,punct	edge	\p \v 21 Ibi quoque Jōva præsēns eī et benignus adfuit; tantumque ergā eum studium magistrī carceris conciliāvit,	¶ in 1738 (prison phase); colon before -que → ;
+Gen.39.22	punct	high	\v 22 ut ille omnēs ejus domūs vīnctōs in Jōsēphī potestātem committeret, eīque rērum omnium, quæ ibi fierent, administrātiōnem mandāret,	verse-final colon inside the ut-clause before nec → ,
+Gen.40.3	slip	high	\v 3 Quæ custōdia carcer erat in domō magistrī equitum, quō in locō Jōsēphus conclūsus erat.	S: 1738 custodia, the subject of erat; ablative macron makes no sense
+Gen.40.5	para,punct	edge	\p \v 5 Illī, postquam aliquot diēs in eā custōdiā fuēre, somniārunt eādem nocte suum uterque somnium, dīversæ sententiæ.	¶ in 1738 (the dreams); postquam-clause marked off both sides
+Gen.40.8	punct	high	\v 8 Illī respondent somniāvisse sē et carēre conjectōre. Et Jōsēphus: “At habet Deus interpretātiōnēs,” inquit. “Ēnarrāte modo mihi.”	no comma before acc.+inf. nor before et joining two infinitives
+Gen.40.9	para	high	\p \v 9 Tum prægustātōrum magister somnium suum expōnit ad hunc modum: “Vidēbātur mihi in somnīs ob oculōs esse vītis,	change of speaker (the cupbearer); NRSVue breaks here
+Gen.40.10	punct	high	\v 10 et in vīte trēs palmitēs; ea quasi germināns ēliciēbat flōrem, unde ūvārum racēmī mātūrēscēbant.	colon before a new clause (not an explanation) → ;
+Gen.40.14	punct	high	\v 14 Quamobrem facitō, ut cum erit tibi bene, meī meminerīs, mihique hanc grātiam referās, ut meī mentiōnem apud Pharaōnem injiciās, mēque ex hāc domō ēripiās.	no comma after ut before the nested cum-clause
+Gen.40.15	punct	high	\v 15 Nam ex Hebræōrum fīnibus fūrtō subreptus sum; neque hīc etiam quidquam fēcī, quamobrem in carcerem conpingerer.”	colon before neque → ;
+Gen.40.16	para,punct	high	\p \v 16 Hīc pistōrum magister, quī vidēret bene esse interpretātum: “Ego quoque,” inquit, “somniāvī tria candida canistra esse super capite meō,	¶ in 1738 and NRSVue; change of speaker; no comma before acc.+inf. (twice)
+Gen.40.18	para	high	\p \v 18 Tum Jōsēphus: “Hæc est,” inquit, “ejus significātiō: tria canistra trēs diēs sunt.	change of speaker (Joseph)
+Gen.40.20	para	high	\p \v 20 Igitur tertiō post diē Pharaō, cui is diēs nātālis erat, cum suīs omnibus convīvium daret, jussit prægustātōrum pistōrumque magistrōs in medium suōrum prōdūcī,	¶ in 1738 and NRSVue
+Gen.40.21	punct	high	\v 21 et illum in locum mūneris prīstinum reposuit, ut sibi esset ā cyathīs;	verse-final colon before the contrast hunc autem → ;
+Gen.37.35	slip	edge	\v 35 Cumque ad eum cōnsōlandum vēnissent omnēs ejus fīliī atque fīliæ, cōnsōlātiōnem respuit, ad īnferōs sē, ad fīlium suum lūgendō dēscēnsūrum esse, dīcēns, eumque pater dēplōrāns.	S? 1738 prints cumque (leaf 99, read on the page): no sense, no verb; eumque (Hebrew אֹתוֹ אָבִיו, his father wept for him) as the c/e misprint at 15:7 cum/eum, but no printing has it: a conjecture, for Nathan (Claude recommends eumque, edited text only)

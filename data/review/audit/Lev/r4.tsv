@@ -1,0 +1,89 @@
+id	kinds	confidence	usfm	reason
+Lev.13.2	punct	high	\v 2 “Homō, cujus in corporis cute erit tumor aut papula aut lābēs, ita ut in ejus corporis cute lepræ morbus inesse videātur, is ad Aharōnem pontificem addūcitor, aut ad aliquem ejus fīliōrum sacerdōtum.	no comma before aut joining single words
+Lev.13.4	punct	high	\v 4 Sīn lābēs alba erit in cute corporis, nōn dēpressiōre superficiē quam cutis est, neque ūllā in album factā mūtātiōne, morbidum sacerdōs conclūditō in septem diēs.	no comma before comparative quam
+Lev.13.5	punct	high	\v 5 Septimō diē eum aspicitō. Quod sī eadem morbī speciēs mānserit, neque per cutem crēverit, eum in septem alterōs diēs conclūditō.	colon before quod sī (no speech/explanation) → .
+Lev.13.6	punct	high	\v 6 Septimō diē iterum aspicitō. Quod sī obscūrior adfectus erit, neque per cutem incrēverit, pūrum prōnūntiātō: scabiēs est; lōtīs vestīmentīs pūrus estō.	colon before quod sī → .; second colon (new instruction) → ;
+Lev.13.7	punct	high	\v 7 Sīn autem per cutem scabiēs excrēverit, postquam ille sacerdōtī ostēnsus ad pūrgandum fuerit, iterum sacerdōtī ostenditor.	verse-final colon → . (13:8 begins a sentence)
+Lev.13.8	punct	high	\v 8 Quod sī sacerdōs vīderit scabiem crēvisse per cutem, immundum prōnūntiātō, lepra est.	capital after 13:7's new full stop
+Lev.13.9	punct	high	\p \v 9 “Lepræ adfectus sī quō in homine erit, is ad sacerdōtem addūcitor.	verse-final colon → . (13:10 Quī sī begins a sentence)
+Lev.13.10	punct	high	\v 10 Quī sī animadverterit tumōrem album in cute, factamque pilōrum in album mūtātiōnem, carnemque vīvam inesse in tumōre,	capital after 13:9's full stop
+Lev.13.11	punct	high	\v 11 lepra est in corporis cute inveterāta; impūrum jūdicātō, neque conclūditō: impūrus est.	first colon (consequence, not explanation) → ;
+Lev.13.14	punct	high	\v 14 Sed cum in eō appārēbit carō vīva, impūrus erit.	verse-final colon → . (13:15 can begin a sentence)
+Lev.13.15	punct	high	\v 15 Vīsāque sacerdōs carne vīvā, impūrum prōnūntiātō: carō vīva impūra est, lepra est.	capital after 13:14's full stop
+Lev.13.16	punct	high	\v 16 Aut sī redierit carō vīva, et in album mūtāta fuerit, ad sacerdōtem adītō.	verse-final colon → . (13:17 begins a sentence)
+Lev.13.17	punct	high	\v 17 Sacerdōs eum aspicitō. Quī sī animadverterit adfectum in album ēmūtāsse, morbidum pūrum prōnūntiātō: pūrus est.	capital after 13:16's stop; colon before quī sī → .
+Lev.13.19	punct	high	\v 19 in ejus locō tumor albus exstiterit, aut albō rubicāns macula, sacerdōtī ostenditor.	verse-final colon → . (13:20 Quī sī begins a sentence)
+Lev.13.20	punct	high	\v 20 Quī sī animadverterit ejus superficiem īnfrā cutem subsēdisse, pilōsque in album mūtātōs, pollūtum prōnūntiātō, lepræ morbus est in ulcere efflōrēscēns.	capital after 13:19's full stop
+Lev.13.23	punct	high	\v 23 Sīn eadem permānserit macula, neque crēverit, cicātrīx ulceris est; mundum jūdicātō.	colon before a command (consequence) → ;
+Lev.13.28	punct	high	\v 28 Sīn macula eadem mānserit, neque per cutem crēverit, sed obscūrior facta fuerit, adustiōnis tumor est, mundum jūdicātō; nam ambustī cicātrīx est.	colon before nam → ;
+Lev.13.30	punct	high	\v 30 sī animadverterit sacerdōs ejus adfectus superficiem īnfrā cutem esse, pilōsque flāvōs et exīlēs habēre, pollūtum jūdicātō, porrīgō est: lepra capitis aut mentī est.	no comma before aut joining two genitives
+Lev.13.31	punct	high	\v 31 Quod sī vīderit sacerdōs illum porrīginis adfectum nōn esse dēpressiōre superficiē quam cutis est, neque tamen pilōs inesse nigrōs, porrīginōsum in diēs septem conclūditō.	no comma before comparative quam
+Lev.13.33	punct	high	\v 33 tondeātur, intōnsā tamen porrīgine; eumque sacerdōs iterum in septem diēs conclūditō.	colon (new action, no explanation) → ;
+Lev.13.34	punct	high	\v 34 Diē septimō sī compererit porrīginem per cutem nōn excrēvisse, neque esse cute profundiōrem, pūrum jūdicātō; ille vestīmenta lavātō, pūrusque estō.	colon before a new command → ;
+Lev.13.37	punct	high	\v 37 Sīn autem manente eādem porrīginis speciē, pilī nigrī innātī fuerint, sānāta porrīgō est, pūrus est, pūrumque sacerdōs jūdicātō.	no comma after the conjunction an ablative absolute follows
+Lev.13.40	para	high	\p \v 40 “Sī cujus virī caput glabrum factum fuerit, calvus est, pūrus est.	¶ 1738 and NRSVue: baldness, a new case; speech reopens
+Lev.13.44	punct	high	\v 44 leprōsus homō est et pollūtus; eum sacerdōs pollūtum prōnūntiātō, in capite morbum habentem.	colon before a command (consequence) → ;
+Lev.13.45	para	high	\p \v 45 “Leprōsus autem et eō morbō adfectus vestīmentīs dissolūtīs estō, capite tōnsō, ōre vēlātō, et pollūtum etiam atque etiam clāmātō.	¶ 1738 and NRSVue: the leper's conduct, a new section; speech reopens
+Lev.13.50	punct	high	\v 50 Sacerdōs, vīsō morbō, morbidum conclūditō in septem diēs.	ablative absolute between subject and object marked off both sides
+Lev.13.52	punct	high	\v 52 ignī cremātor id quodcumque est; nam rōdēns lepra est.	colon before nam → ;
+Lev.13.55	punct	high	\v 55 Quod sī post lōtiōnem vīderit nōn esse mūtātum morbī colōrem, neque crēvisse morbum, pollūtum est, ignī cremātor: jam penitus īnsēdit in interiōre aut exteriōre glabrētō.	colon closing the sī clause → comma; the explanation jam penitus īnsēdit takes the colon
+Lev.13.59	para	edge	\p \v 59 “Et hæc quidem lēx est morbī lepræ vestis lāneæ aut līneæ, aut exteriōris aut interiōris partis, aut cujuscumque ūtēnsilis pelliceī, ut vel pūrum vel pollūtum jūdicētur.”	NRSVue break: the closing summary of the law; 1738 none
+Lev.14.2	punct	high	\v 2 “Hæc erit leprōsī lēx, cum erit pūrificandus. Is ad sacerdōtem addūcitor.	verse-final colon → . (14:3 begins a sentence)
+Lev.14.3	punct	high	\v 3 Sacerdōs extrā castra exītō, ac sī animadverterit leprōsum morbō lepræ esse sānātum,	capital after 14:2's full stop
+Lev.14.4	punct	high	\v 4 jubētō sūmī prō eō pūrificandō duās aviculās vīvās, mundās, lignumque cedrinum et coccum iterātum atque hyssōpum.	verse-final colon → . (14:5 can begin a sentence)
+Lev.14.5	punct	high	\v 5 Jubētōque alteram aviculam mactārī in vās fictile super aquam vīvam.	capital after 14:4's full stop
+Lev.14.7	punct	high	\v 7 et pūrificandum ā leprā septiēs cōnspergitō atque pūrificātō; at vīvam aviculam līberam sub dīō dīmittitō.	colon before at (contrast, no explanation) → ;
+Lev.14.8	punct	high	\p \v 8 “Pūrificandus autem vestīmenta sua lavātō, omnēsque pilōs suōs rāditō, et aquā lavātor et pūrificātor; atque ita dēmum in castra ingressus, extrā suum tabernāculum septem diēs manētō.	colon (new action) → ;
+Lev.14.9	punct	high	\v 9 Diē septimō omnēs pilōs suōs rāditō: caput, mentum, supercilia, omnēs dēnique pilōs rāditō; vestīmenta lavātō, corpus aquā abluitō atque pūrificātor.	list colon kept; second colon (new instructions) → ;
+Lev.14.11	punct	high	\v 11 Sacerdōs autem pūrificāns statuitō hominem pūrificandum et hās rēs ante Jōvam ad portam ōrāculāris tabernāculī.	no comma before et joining two objects of one verb
+Lev.14.13	punct	high	\v 13 et agnum immolātō, quō locō immolātur piāculum et solidī sacrificiī victima, in locō sacrō; nam ut piāculum, sīc noxa sacerdōtis est, et est sacrōsāncta.	colon before nam → ;
+Lev.14.14	punct	high	\v 14 Deinde sūmitō sacerdōs dē sanguine noxæ, et eō auriculam īnfimam dextram, pollicemque dextrum tum manūs tum pedis pūrificandī notātō.	verse-final colon → . (14:15 Tum begins a sentence)
+Lev.14.15	punct	high	\v 15 Tum dē sextāriō oleī in suam volam sinistram īnfunditō,	capital after 14:14's full stop
+Lev.14.18	punct	high	\v 18 Reliquum oleum volæ suæ impōnitō capitī pūrificandī, et prō eō cōram Jōvā supplicātō.	verse-final colon → . (14:19 Tum begins a sentence)
+Lev.14.19	punct	high	\v 19 Tum piāculum facitō, et prō pūrificandō ā suā impūritāte supplicātō, atque ita dēmum victimam immolātō, solidumque sacrificium facitō,	capital after 14:18's full stop
+Lev.14.22	punct	high	\v 22 duōsque turturēs aut duōs columbā nātōs prō suā facultāte, quōrum ūnus piāculāris, alter solidō sacrificiō fīat.	no comma before aut joining objects of one verb; colon before the relative clause → comma
+Lev.14.23	para	edge	\v 23 Hæc diē octāvō ad suī pūrificātiōnem sacerdōtī adfertō ad portam tabernāculī ōrāculāris ante Jōvam.	the poor man's offering continues from 14:21 (no turn); no ¶ in 1738, no NRSVue break: \p and reopening “ removed
+Lev.14.35	punct	high	\v 35 is, cuja domus erit, ītō indicātum sacerdōtī quiddam in domō suā lepræ simile cōnspicī,	relative clause marked off both sides; no comma before the accusative and infinitive
+Lev.14.36	punct	high	\v 36 tum sacerdōs jubētō domum expedīrī, antequam intret ipse ad īnspiciendum morbum, nē omnia, quæ erunt in illā domō, polluantur; atque ita dēmum ad īnspectiōnem domūs intrātō.	relative clause marked off; colon (new action) → ;
+Lev.14.38	punct	high	\v 38 exītō ad portam domūs, domumque in septem diēs clauditō.	verse-final colon → . (14:39 begins a sentence)
+Lev.14.39	punct	high	\v 39 Diē septimō redītō, ac sī cōnspexerit morbum in parietibus domūs crēvisse,	capital after 14:38's full stop
+Lev.14.44	punct	high	\v 44 ītō sacerdōs et īnspicitō. Quī sī vīderit morbum in domō crēvisse, pertināx domūs lepra est, pollūta est,	colon before quī sī → .
+Lev.14.47	punct	high	\v 47 Quī in domō illā cubuerit, vestīmenta lavātō; quīve ibi cibum cēperit, vestīmenta lavātō.	colon between two parallel laws → ;
+Lev.14.48	punct	high	\p \v 48 “Sīn autem eam vīsēns sacerdōs dēprehenderit nōn crēvisse morbum domūs illīus, post eam trullissātam, mundam jūdicātō; nam sānātus est morbus.	no comma before the accusative and infinitive; colon before nam → ;
+Lev.14.49	punct	high	\v 49 Tum sūmitō ad eam expiandam duās aviculās lignumque cedrinum et coccum iterātum atque hyssōpum,	no comma before et in a list of objects of one verb (as 14:4)
+Lev.14.51	punct	high	\v 51 lignumque cedrinum et hyssōpum et coccum iterātum aviculamque vīvam sūmitō, et in sanguinem aviculæ mactātæ immergitō et in aquam vīvam; domumque septiēs cōnspergitō,	no commas in a list of objects joined by conjunctions, nor before et in aquam (same verb); colon → ;
+Lev.14.52	punct	high	\v 52 eamque expiātō sanguine aviculæ et aquā vīvā et aviculā vīvā et lignō cedrinō et hyssōpō et coccō iterātō.	et … et list of short phrases: no commas
+Lev.14.54	para	high	\p \v 54 “Hæc lēx est dē omnī leprā atque porrīgine,	¶ 1738 and NRSVue: the closing summary; speech reopens
+Lev.14.56	slip	edge	\v 56 dē tumōre et papulā et maculā,	Hebrew/KJV 14:57 begins with "to teach when unclean and when clean": ad docendum … sit moved to 14:57
+Lev.14.57	slip	edge	\v 57 ad docendum, cum quid pollūtum aut mundum sit. Et hæc quidem lepræ lēx estō.”	receives ad docendum … sit from 14:56 (Hebrew 14:57a)
+Lev.15.4	punct	high	\v 4 Quōcumque in lectō cubuerit, is lectus pollūtus estō; quōcumque in ūtēnsilī sēderit, pollūtum estō.	colon between two parallel laws → ;
+Lev.15.14	punct	high	\v 14 Octāvō diē sūmitō duōs turturēs aut duōs columbā nātōs, et in Jōvæ cōnspectum venītō ad portam ōrāculāris tabernāculī, eōsque sacerdōtī datō,	verse-final colon before 15:15's relative (purpose) clause → comma
+Lev.15.15	punct	high	\v 15 quōs faciat sacerdōs, ūnum piāculārem, alterum solidō sacrificiō, et prō eō supplicet apud Jōvam, ob ejus genitūræ flūxum.	colon inside the relative clause (et … supplicet continues it) → comma
+Lev.15.16	para	high	\p \v 16 “Vir, ex quō genitāle sēmen efflūxerit, tōtum corpus suum aquā perluitō, et ad vesperum pollūtus estō.	NRSVue break: a new law (emission of semen); speech reopens
+Lev.15.19	punct	high	\p \v 19 “Mulier, quæ patiētur mēnstrua, fluente ex ejus corpore cruōre, septem diēs seorsum dēgitō; eam quisquis tetigerit, pollūtus estō ad vesperum.	colon (new law, no explanation) → ;
+Lev.15.20	punct	high	\v 20 Quācumque in rē dēcubuerit, dōnec in mēnstruīs erit, ea rēs pollūta estō; cuicumque reī īnsēderit, ea rēs pollūta estō.	colon between two parallel laws → ;
+Lev.15.21	punct	high	\v 21 Quisquis ejus lectum tetigerit, vestīmenta sua lavātō, aquāque perluitor, et ad vesperum pollūtus estō.	colon inside a series of commands → comma (as 15:22)
+Lev.15.23	punct	high	\v 23 Aut sī super lectō aut super ūtēnsilī fuerit, in quō illa sēderit, ex ejus attāctū pollūtus estō ad vesperum.	no comma before aut joining two phrases of one verb
+Lev.15.24	punct	high	\v 24 Sī vir cum mēnstruālī cubuerit, et ejus mēnstruīs contāctus fuerit, septem diēs pollūtus erit; omnisque lectus, in quō is cubuerit, pollūtus erit.	colon (no explanation) → ;
+Lev.15.25	para	high	\p \v 25 “Mulier, cui cruor dēfluet complūrēs diēs aliēnō ā mēnstruīs tempore, aut cui ultrā mēnstrua dēfluet, tōtō illīus immundī flūxūs spatiō, perinde ac mēnstruōrum tempore, pollūta estō.	¶ 1738 and NRSVue: a new law (a discharge outside the period); speech reopens
+Lev.15.26	punct	high	\v 26 Omne cubīle, super quō dēcubuerit, quamdiū flūxum patiētur, eādem condiciōne habētor ac cubīle mēnsium. Omne ūtēnsile, super quō sēderit, pollūtum estō, perinde atque in mēnsibus.	no comma before comparative ac after eādem
+Lev.15.27	para	edge	\v 27 Quisquis ea attigerit, polluētur, vestīmenta lavātō, aquāque perfunditor, et ad vesperum pollūtus estō.	touching her bed and seat runs on from 15:26 (no ¶ in 1738, no NRSVue break): \p and “ removed; the break goes to 15:28
+Lev.15.28	para	edge	\p \v 28 “Quod sī flūxū pūrgāta fuerit, agat diēs numerō septem, et ita dēmum pūra estō.	¶ 1738: her purification, as 15:13 (which has its break); speech reopens
+Lev.15.29	punct	high	\v 29 Diē octāvō sūmitō duōs turturēs aut duōs columbā nātōs, eōsque ad sacerdōtem adfertō ad portam ōrāculāris tabernāculī,	no comma before aut joining objects of one verb
+Lev.15.31	para,punct	edge	\p \v 31 “Atque ita Isrāēlītās ā suīs inquināmentīs vindicātōte, nē in suīs sordibus intereant, meum tabernāculum, quod apud eōs est, polluendō.	para (edge): NRSVue break, the closing charge; speech reopens. Verse-final colon → . (15:32 Et begins a sentence)
+Lev.15.32	punct	high	\v 32 Et hæc quidem lēx est tum virī dēfluentis, quī genitūram nōn continet, quīve ēmissō genitālī sēmine polluitur, aut quī cum pollūtā cubuerit,	capital after 15:31's full stop; verse-final colon inside the tum … tum list → comma
+Lev.16.2	punct	high	\v 2 locūtus est Jōva cum Mōse ad hunc modum: “Admonē Aharōnem frātrem tuum, nē quōvīs tempore in sacrum intrā sīparium ante āræ propitiātōrium introeat, nē mē in nūbe suprā operculum appārente, moriātur,	no comma after the conjunction an ablative absolute follows
+Lev.16.4	punct	high	\v 4 Līneam sacram tunicam induat, līneīsque feminālibus vestītum corpus habeat, et līneō cingulō cingātur, īnfulaque līnea redimiātur. Quās sacrās vestēs indūtūrus, suum corpus aquā abluat.	colon before the connecting relative (new action, no explanation) → .
+Lev.16.5	punct	high	\v 5 Tum ab Isrāēlītārum rē pūblicā duōs caprōs ad piāculum, et ūnum arietem ad solidum sacrificium sūmat.	verse-final colon → . (16:6 Deinde begins a sentence)
+Lev.16.6	punct	high	\v 6 Deinde suum piāculārem taurum obmoveat, et prō sē prōque domō suā supplicet.	capital after 16:5's full stop
+Lev.16.12	punct	high	\v 12 Deinde candentēs carbōnēs ex ārā, quæ est ante Jōvam, acerrā plēnā sūmat, pugillumque suffīmentī odōrātī friātī; eaque intrā sīparium īnferat,	colon (new action, no explanation) → ;
+Lev.16.13	punct	high	\v 13 et suffīmentum in ignem ante Jōvam ingerat, ut operiente suffīminis nūbe ōrāculī propitiātōrium, ā morte vindicētur.	no comma after the conjunction an ablative absolute follows
+Lev.16.16	punct	high	\v 16 ac sānctuārium ab Isrāēlītārum inquināmentīs et omnium peccātōrum noxīs expiet; idemque faciat ōrāculārī tabernāculō, quod apud eōs habitat, in mediīs eōrum inquināmentīs.	colon (no explanation) → ;
+Lev.16.17	punct	high	\v 17 Atque in ōrāculārī quidem tabernāculō nēmō hominum estō, ex quō in sacrārium ad supplicandum introībit, dōnec exeat. Ubi autem prō sē prōque domō suā et ūniversā Isrāēlītārum rē pūblicā supplicāverit,	verse-final colon after the ubi clause (16:18 is its main clause) → comma
+Lev.16.18	punct	high	\v 18 exītō ad āram ante Jōvam positam, et eam expiātō; ejusque cornua sanguine taurī et caprī circum intingitō,	colon (no explanation) → ;
+Lev.16.20	punct	high	\p \v 20 “Postquam sacrārium et ōrāculāre tabernāculum et āram expiandī fīnem fēcerit, caprum vīventem addūcitō.	verse-final colon → . (16:21 can begin a sentence)
+Lev.16.21	punct	high	\v 21 Applicātīsque ejus capitī ambābus manibus, omnēs Isrāēlītārum culpās, omnēsque peccātōrum noxās super eō cōnfessus, in ejus caput congeritō, eumque per certum quempiam in dēserta dīmittitō,	capital after 16:20's full stop; ablative absolute closed by a comma before the participle phrase
+Lev.16.27	punct	high	\v 27 Taurum autem caprumque piāculārēs, quōrum sanguis ad supplicandum inlātus fuerit in sacrārium, extrā castra exportantō, eōrumque corium et carnem et excrēmentum ignī cremantō.	verse-final colon → . (16:28 can begin a sentence)
+Lev.16.28	punct	high	\v 28 Quīque cremāverit, indūmenta sua perluitō, corpusque suum aquā abluitō, et ita dēmum in castra intrātō.	capital after 16:27's full stop
+Lev.16.32	punct	high	\v 32 Pontifex autem, quī ungētur, et cujus manūs ad sacerdōtium obeundum prō ejus patre inaugurābuntur, vestīmenta līnea sacra induitō.	relative clauses marked off both sides; verse-final colon → . (16:33 can begin a sentence)
+Lev.16.33	punct	high	\v 33 Sānctius sānctuārium et ōrāculāre tabernāculum et āram expiātō, et prō sacerdōtibus prōque ūniversā rē pūblicā supplicātō.	capital after 16:32's full stop

@@ -1,0 +1,24 @@
+id	kinds	confidence	usfm	reason
+Gen.9.2	punct	high	\v 2 Timōrī etiam et terrōrī este omnibus, tum terrestribus bēstiīs tum āeriīs volucribus. Omnia moventia, quæcumque terra ēdit, omnēsque piscēs aquātilēs in vestram potestātem permittuntur.	no comma in a tum … tum pair of short phrases
+Gen.9.4	para,quote	high	\v 4 Tantum nē carnem cum suæ animæ sanguine comedātis.	no break inside God's one speech: Tantum continues, no ¶, NRSVue none; “ goes with the \p
+Gen.9.6	quote,punct	high	\v 6 ut \q1 quoniam ad dīvīnam imāginem \q2 factus homō est, \q1 quī hominis sanguinem fūderit, \q2 ipsīus invicem sanguis per hominem fundātur.	not a quotation: ut … fundātur (subj.) continues 9.5's sentence; stray “ (never closed) out, capital off, no comma after ut before the nested clause
+Gen.9.9	punct	high	\v 9 “Atque ego jam fœdus stabiliō nōn modo vōbīscum et cum vestrō in posterum sēmine,	no comma before et joining two phrases with one verb
+Gen.9.10	punct	high	\v 10 vērum etiam cum omnibus animālibus, quæ vōbīscum sunt—cum volucribus, cum quadrupedibus, cum ūniversīs dēnique animālibus terrestribus, tum mānsuētīs tum ferīs, ūnā vōbīscum, dēnique cum omnibus ex arcā ēgressīs, hoc est, cum omnibus animālibus terrestribus,	no comma in a tum … tum pair of single words
+Gen.9.11	punct	high	\v 11 quō fœdere vōbīs satisdō numquam amplius orbem terrārum dīluviō aquārum ita corruptum īrī, ut animālia cūncta perdantur.	no comma before the accusative and infinitive (object of satisdō)
+Gen.9.15	punct	high	\v 15 in memoriam redībō fœderis inter mē et vōs omneque animantium genus factī.	no comma before -que joining the objects of inter
+Gen.9.20	punct	high	\v 20 Nōa autem, agricultūram ingressus, vīneam cōnsēvit,	participle phrase marked off both sides
+Gen.9.25	punct	high	\q1 \v 25 “Īnfēlīx Chanaān, \q2 servus servōrum \q2 frātrum suōrum estō.	! never after a command (estō)
+Gen.9.27	quote	high	\q1 \v 27 Japhētum quoque amplificet Deus, \q2 efficiatque, ut in Semeis tabernāculīs habitet, \q2 et Chanaānem vectīgālem habeat.”	Noah's speech closes at its end (flag: “ open at chapter's end)
+Gen.10.11	punct	edge	\v 11 ex quā terrā ortus, Assur Nīnivem condidit et Robōthir et Chalam,	participle phrase closed by a comma; no commas in the et … et list of single names (the long last member, 10:12 et Resem …, keeps the verse-final comma)
+Gen.10.19	punct	edge	\v 19 quī hīs fīnibus continentur: ā Sīdōne, quā vergunt ad Gerara, attingunt Gazam; quā spectant ad Sodomam et Gomorram et Adamam et Saboim, pertinent ad Lasam.	no capital after an explanatory colon (printed a); no commas in the et … et list of single names
+Gen.10.29	punct	high	\v 29 Ophīrem, Hevilam et Jōbābum. Hī omnīnō fuērunt fīliī Joctānis,	no comma before et ending the list (as 10:2, 10:22)
+Gen.10.31	punct	high	\p \v 31 Hī quidem, ā Sēmō nātī, variās familiās et linguās dīversīs gentium regiōnibus effēcērunt.	participle phrase marked off both sides
+Gen.11.3	punct	high	\v 3 cœpērunt invicem cohortārī, ut laterēs facerent coquerentque, quibus prō lapidibus et bitūmine prō harēnātō ūsī,	no comma before et joining two phrases sharing ūsī
+Gen.11.4	punct	high	\v 4 īnstituērunt urbem ædificāre et turrim, quæ fastīgiō cælum attingeret, ut sibi fāmam parārent, antequam per omnēs terrārum tractūs dispergerentur.	no comma before et joining two objects of ædificāre
+Gen.11.29	punct	edge	\v 29 Abrāmus autem et Nachor dūxērunt uxōrēs: Abrāmus Sarāim nōmine, Nachor Melcam, Harānis fīliam (habuit enim ille Melcam et Iscam).	colon before the explanation (the verbless clause cannot stand as a sentence); the stop goes outside the parenthesis
+Gen.11.31	punct	high	\p \v 31 Thara autem, adhibitīs Abrāmō fīliō, et Lōtō suō ex Harāne nepōte, et Sarāī suā nurū, Abrāmī conjuge, Ūre Chaldæōrum profectus, in terram Chananæam īre contendit. Et ad Charram pervēnērunt, ibique commorātī sunt.	ablative absolute opened by a comma after autem (its members with appositions keep theirs)
+Gen.12.5	punct	high	\v 5 sēcum dūcēns Sarāim uxōrem, et Lōtum frātris fīlium, cum omnibus, quās pepererant, facultātibus atque animantibus, quās apud Charram comparāverant, et in Chananæam īre contendit. Postquam in Chananæam pervēnērunt,	no comma before atque joining two nouns governed by cum
+Gen.12.6	punct	high	\v 6 ubi Abrāmus, in eam terram prōgressus, pervēnit ad Sichemam, locum quendam ad plānitiem Mōræ, cum essent tum in terrā illā Chananæī,	participle phrase marked off both sides
+Gen.12.12	punct	high	\v 12 Quod sī tē vīderint Ægyptiī, et intellēctum fuerit meam esse conjugem, mē interficient, tē incolumī.	no comma before the accusative and infinitive
+Gen.12.13	punct	high	\v 13 Quamobrem dīcitō tē meam esse sorōrem, ut tuā causā atque operā meæ ūtilitātī salūtīque cōnsulātur.”	no comma before the accusative and infinitive
+Gen.12.15	punct	high	\v 15 vīsamque etiam Pharaōnis procerēs apud Pharaōnem laudāvērunt, arcessīta mulier est domum Pharaōnis,	no comma between subject and verb

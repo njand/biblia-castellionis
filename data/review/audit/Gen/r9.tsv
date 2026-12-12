@@ -1,0 +1,53 @@
+id	kinds	confidence	usfm	reason
+Gen.33.1	punct	high	\p \v 1 Cum autem Ēsāum, ad sē cum quadringentīs hominibus venientem, vīdisset, puerōs Līæ et Rāchēlī et duābus ancillīs distribuit,	2.4 participle phrase closed (1738 venientem, vidisset)
+Gen.33.5	para	high	\v 5 Deinde fēminās et puerōs cōnspicātus, ita dīxit: “Quī sunt istī?” \p Cui ille: “Puerī sunt, quōs mihi tuō Deus largītus est.”	new speaker (Jacob) gets a paragraph
+Gen.33.8	para	high	\p \v 8 Tum Ēsāus: “Quōrsum autem tibi tōtus ille grex, cui ego occurrī?” \p “Ad tuam, domine, benevolentiam conciliandam,” inquit ille.	new speaker (Jacob), \p before the speech since inquit follows
+Gen.33.9	para	high	\p \v 9 Et Ēsāus: “Satis multa habeō,” inquit, “frāter, habē tibi tua.”	new speaker (Esau)
+Gen.33.10	para	high	\p \v 10 Cui Jācōbus: “At, sī quid apud tē auctōritātis habeō, faciēs mihi hanc grātiam, ut id ā mē mūnusculum accipiās. Nam tuum vīdisse vultum perinde habeō, ac sī Deī vultum vīdissem.	new speaker (Jacob)
+Gen.33.11	punct,para	edge	\v 11 Quamobrem patere hoc ā tē impetrārī, ut meum, quod tibi oblātum est, dōnum accipiās, postquam prō Deī mūnificentiā omnia habeō.” \p Sīc ille coāctus est accipere,	no comma before acc.+inf. (high); \p before Sīc, the sentence that brings in Esau's next speech (edge: NRSVue breaks at 12)
+Gen.33.12	para	high	\v 12 et: “Pergāmus,” inquit, “ego tē comitābor.” \p Cui Jācōbus:	new speaker (Jacob) before Cui Jācōbus
+Gen.33.14	punct	high	\v 14 Quamobrem rogō tē, domine, ut mē tuum anteeās; ego placidē incēdam, ad eōrum, quæ præ mē dūcō, et ad puerōrum gressum, dōnec ad tē in Seir perveniam.”	colon → ; (no speech, list or explanation; contrast)
+Gen.33.15	para	high	\p \v 15 At Ēsāus: “Saltem dē meīs tibi comitibus aliquōs relinquam.” \p “Quid opus,” inquit ille, “domine, ut tū cōnferās in mē hoc beneficiī?”	new speaker (Jacob)
+Gen.33.18	punct	high	\p \v 18 Posteā ad Solymam vēnit, urbem Sichemī, sitam in Chananæā, ex Mesopotamiā reversus, et ante urbem cōnsēdit.	verse-final colon → . (19 begins a sentence)
+Gen.33.19	punct	high	\v 19 Agrīque fundum, in quō tetenderat, ab Hemōris Sichemī patris fīliīs centum quessitis\f + \fr 33:19 \ft Hebraicē קְשִׂיטָה, nummus incertī pretiī; Castelliō vōcem retinet.\f* ēmit.	verse-final colon → . (20 Ubi begins a sentence)
+Gen.34.3	punct	high	\v 3 et puellæ intimō amōre correptus, verbīs eam blandīs appellat,	2.4 no comma after the conjunction a participle phrase follows
+Gen.34.7	punct	edge	\v 7 Et jam Jācōbī fīliī, rē audītā, redierant rūre, et magnō dolōre exārserant tantum in Isrāēlītās commissum esse flāgitium, ut Jācōbī fīlia contrā fās esset cōnstuprāta.	no comma before the acc.+inf. after exārserant (edge: long, causal)
+Gen.34.8	para,punct	high	\p \v 8 Apud eōs Hemōr hāc ōrātiōne ūsus est: “Sichemus fīlius meus puellæ vestræ amōre captus est; huic eam in mātrimōnium date,	¶ 1738, NRSVue, Hamor's speech begins; asyndetic main clauses , → ;
+Gen.34.9	punct	high	\v 9 et nōbīscum adfīnitātem contrahite, fīliās vestrās nōbīs dandō, et nostrās vicissim accipiendō.	verse-final colon → . (10 Tum begins a sentence)
+Gen.34.11	para	high	\p \v 11 Sichemus quoque patrem et frātrēs puellæ adloquēns: “Hanc mihi,” inquit, “grātiam facite, et quidquid mihi imposueritis, dabō.	new speaker (Shechem)
+Gen.34.12	punct	high	\v 12 Quamvīs grandem ā mē dōtem et dōnum postulāte; dabō vestrō arbitriō, modo puellam mihi dētis in conjugium.”	colon → ; (consequence, not explanation)
+Gen.34.13	punct	high	\p \v 13 Ad hæc Jācōbī fīliī ōrātiōne īnsidiōsā, quoniam Dīna soror eōrum stuprāta fuerat, Sichemō et Hemōrī ejus patrī respondērunt	parentheses → commas round the quoniam clause (flag); no comma before the acc.+inf. of 14
+Gen.34.14	punct	high	\v 14 nōn posse sē eōrum postulāta facere, ut suam sorōrem hominī præpūtium habentī darent; id enim sibi turpe fore.	colon before enim → ;
+Gen.34.19	punct	high	\v 19 nec reī cōnfectiōnem distulit adulēscēns; adamābat enim Jācōbī fīliam, tum autem tōtīus paternæ domūs plūrimum poterat.	colon before enim → ;
+Gen.34.20	para,punct	high	\p \v 20 Igitur in cūriam oppidī veniunt Hemōr et Sichemus ejus fīlius, et cīvēs suōs docent	¶ 1738, new scene (the town's council); no comma before the acc.+inf. of 21
+Gen.34.21	punct	high	\v 21 illōs hominēs esse pācātō ergā sē animō, posse eam terram incolere eāque ūtī; satis enim sē lātōs habēre fīnēs prō illīs; quārē illōrum fīliās adscīscant sibi conjugēs, et suās illīs invicem trādant.	no comma before -que joining infinitives; , before enim → ;; colon → ; (consequence)
+Gen.34.24	punct	high	\p \v 24 Hāc eōrum ōrātiōne inductī, omnēs Hemōris et ejus fīliī cīvēs cūnctōs ex suīs marēs circumcīdērunt.	participle phrase closed; no comma between subject and object
+Gen.34.25	para	high	\p \v 25 Tertiō diē post, cum illī in dolōre essent, duo ex Jācōbī fīliīs Simeōn et Lēvis, Dīnæ germānī, gladiōs capiunt, oppidum audācter invādunt, marēs omnēs perimunt,	new time and episode (NRSVue breaks)
+Gen.34.30	punct	high	\v 30 At Jācōbus, Simeōnem et Lēvim incūsāns, ostendit sēsē ab iīs in magnās difficultātēs conjectum, atque in capitāle odium Chananæōrum et Pherezæōrum incolārum esse vocātum; perpaucōs enim sē habēre numerō, illōs contrā sē coitūrōs, et sē suamque familiam perditūrōs.	participle phrase marked off both sides; colon before enim → ;
+Gen.34.31	punct	high	\v 31 Cui illī respondērunt nōn esse æquum, ut prō meretrīce habita esset soror ipsōrum.	no comma before the acc.+inf.
+Gen.35.1	punct	high	\p \v 1 Posteā admonitus ā Deō Jācōbus, ut Bēthēl sē cōnferret ad habitandum, et illīc āram faceret Deō, quī eī Ēsāum frātrem suum fugientī appāruisset,	verse-final colon → , (the main verb imperāvit follows in 2)
+Gen.35.2	punct	high	\v 2 domesticīs et suīs omnibus imperāvit, ut remōtīs, quōs habēbant, diīs peregrīnīs, lūstrārentur, et vestīmenta mūtārent.	sentence runs on from 1: lower case
+Gen.35.4	punct	high	\v 4 Illī omnēs, quōs habēbant, deōs peregrīnōs, nec nōn inaurēs, quās in auriculīs habēbant, Jācōbō trādunt. Quibus ab illō sub quercū ad Sichemam occultātis,	colon → . before a new action (relative connection Quibus)
+Gen.35.7	form	high	\v 7 Ibique āram exstrūxit, et locum El Bēthēl appellāvit, quod illīc eī frātrem fugientī Deus sēsē ostendisset.	Gaffiot exstruō (extruō a variant); the text has exstrūx- four times in Genesis (33:20), extrūx- only here
+Gen.35.8	punct	high	\v 8 Īnfrā Bēthēl Rebeccæ nūtrīx Dēbora, vītā dēfūncta, sepulta est sub rōbore, quod Jācōbus flētus rōbur nōmināvit.	2.4 participle phrase marked off both sides
+Gen.35.9	para,punct	high	\p \v 9 Et Deus Jācōbō ex Mesopotamiā venientī iterum appāruit, eumque fēlīcitāvit.	new episode (God appears again; NRSVue breaks); verse-final colon → . (10 begins a sentence)
+Gen.35.10	punct	high	\v 10 Et deinceps nōn Jācōbum, quō nōmine anteā dīcerētur, sed Isrāēlem vocārī īnstituit.	parentheses → commas round the relative clause (flag)
+Gen.35.17	punct	high	\v 17 In quō partū cum ægrē ēnitentem obstetrīx sine metū esse jubēret, quod is quoque mās esset,	verse-final colon → , (the main clause follows in 18)
+Gen.35.18	punct	edge	\v 18 illa, animam agēns, nam in eō nīxū mortua est, nātum Benonim vocāvit, pater autem Benjāmīnem.	sentence runs on from 17: lower case (high); parentheses → commas (flag; edge: the nam aside inside the sentence)
+Gen.35.19	punct	high	\v 19 Ita mortua Rāchēl sepulta est in viā Ephrātæ, quæ eādem Bēthlehema est.	verse-final colon → . (20 Cujus begins a sentence)
+Gen.35.22	para	edge	\v 22 Isrāēle in illīs fīnibus habitante, Rūbēn in Balæ patris suī concubīnæ concubitum vēnit, quæ rēs audīta Isrāēlī displicuit. \p Habuit igitur Jācōbus fīliōs duodecim.	new section (the list of sons; H's petucha and NRSVue break there)
+Gen.36.4	slip,punct	high	\v 4 Ex Adā sustulit Elīphazum; ex Basemathā Ragūēlem.	S: ablative Adā (as 36:10, 36:12); colon → ; (parallel clauses)
+Gen.36.6	para	high	\p \v 6 Deinde, adhibitīs conjugibus suīs, et līberīs, et omnī dēnique familiā suā, omnīque pecūliō et jūmentīs, et omnibus facultātibus, quās in Chananæā comparāverat, aliō sē contulit, ubi ā frātre suō Jācōbō longius abesset.	new action (Esau leaves Canaan; NRSVue breaks)
+Gen.36.7	punct	edge	\v 7 Tantæ enim erant eōrum facultātēs, ut simul habitāre et eādem suæ peregrīnātiōnis terrā capī nōn possent; tantæ erant eōrum cōpiæ.	no comma before et joining infinitives that share possent (high); colon → ; (edge: restatement, not explanation)
+Gen.36.8	punct	high	\v 8 Habitāvit autem Ēsāus, quī īdem est Idūmus, Idūmæōrum auctor, in monte Seire,	parentheses → commas round the relative clause (flag)
+Gen.36.15	punct	edge	\p \v 15 Hī fuērunt igitur Ēsāī fīliōrum ducēs: Elīphazī Ēsāī prīmōgenitī fīliī fuērunt ducēs Thēmān, Ōmār, Saphō, Cenazus,	asyndetic main clauses: , → colon (the second clause sets out the list; edge: or ;)
+Gen.36.19	punct	high	\v 19 Atque hī quidem fuērunt Ēsāī, quī et Idūmus, fīliī, eōrumque ducēs.	parentheses → commas round the relative clause (flag)
+Gen.36.22	punct	high	\v 22 Lōtān fīliōs habuit Hōrium et Hēmārem; et sorōrem Thamnam.	colon → ; (no list, speech or explanation)
+Gen.36.24	punct	edge	\v 24 Sibeōn habuit Ajam et Anam, eum, quī mūlōs invēnit in silvīs, cum asinōs patris suī Sibeōnis pāsceret;	verse-final colon → ; (25 goes on with -que and Ana as subject; edge: or .)
+Gen.36.25	punct	high	\v 25 fīliumque habuit Dīsōnem et fīliam Oolībāmam.	no comma before et joining objects that share habuit
+Gen.36.33	punct	high	\v 33 Mortuō Belā, rēgnāvit prō eō Jōbābus Zaræ fīlius, ex Bosrā.	no comma between the verb and prō eō
+Gen.36.34	punct	high	\v 34 Huic successit Husāmus, ex terrā thēmāniā.	verse-final colon → . (35 Cui begins a sentence)
+Gen.36.35	punct	high	\v 35 Cui īdem Hadadus Badadī fīlius, is quī Madiānītās superāvit in agrō Mōabītārum, cujus oppidum fuit nōmine Avīta.	new sentence after 34: capital
+Gen.36.36	punct	high	\v 36 Mortuō Hadadō, successit in rēgnō Samla ex Masrēcā.	verse-final colon → . (37 Quō begins a sentence)
+Gen.36.37	punct	high	\v 37 Quō mortuō, rēgnāvit in ejus locō Saūlus, ā Robōthō flūmine profectus.	new sentence after 36: capital
+Gen.36.40	para,punct	high	\p \v 40 Ex Ēsāō autem nātī ducēs et gentīlitātum capita, sēdibus locōrum suīsque nōminibus distīnctī, sunt hī: Thamna, Alva, Jethētus,	new list (NRSVue breaks); no comma before et/-que joining words that share a verb, so the participle phrase is marked off alone

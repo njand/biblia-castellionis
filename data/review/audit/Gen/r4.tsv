@@ -1,0 +1,32 @@
+id	kinds	confidence	usfm	reason
+Gen.13.5	punct	high	\p \v 5 Lōtus quoque, Abrāmī itineris comes, ovibus et caprīs et būbus et tentōriīs ita abundābat,	detached apposition marked off; no commas in the et … et list of single words
+Gen.13.9	quote	high	\v 9 Jam ūniversa tibi regiō patet. Līberum tibi faciō ā mē quam vēlīs in partem discēdere, ipse in dīversam abitūrus.”	Abram's speech (opened 13:8) closed; the chapter-end flag
+Gen.13.10	punct	high	\p \v 10 Tum Lōtus, animadvertēns omnem Jordānis plānitiem esse inriguam (nam Sodomam et Gomorram Jōva nōndum ēverterat) et Jōvānī pōmāriī similem aut Ægyptiī solī, vergentem ad Sigōrim,	participle phrase marked off (closed at 13:10's end before 13:11 eam); no comma before aut joining what shares similem
+Gen.13.13	punct	high	\v 13 cujus Sodomæ hominēs erant improbissimī et in Jōvam flāgitiōsissimī.	no comma before et joining predicates sharing erant
+Gen.13.17	punct	high	\v 17 Quārē age, terram longē lātēque peragrā; nam eam quidem tibi dabō.”	, → ; before nam giving a reason
+Gen.14.2	punct	high	\v 2 et Baram Sodomæ, Bersam Gomorræ, Saneabum Admæ, Semebrem Seboimōrum rēgulōs, et Balæ (quæ eadem Sigōris) rēgulum,	no comma before the parenthesis (paren flag)
+Gen.14.5	punct	high	\v 5 Codralomor annō decimō quārtō et ejus comitēs rēgulī, domō ēgressī, fūdērunt Raphænsēs apud Astarōtha in Carnanibus, et Zuzēnsēs apud Hāmum, et Emēnsēs apud Savem in Cariathēnsibus,	no comma inside the compound subject (et joining subjects of one verb); participle phrase domō ēgressī marked off
+Gen.14.8	punct	high	\p \v 8 Tum illī quīnque rēgulī posteriōrēs, domō ēgressī,	participle phrase marked off (as 14:5)
+Gen.14.11	punct	high	\v 11 Victōrēs autem, omnibus Sodomæ et Gomorræ fortūnīs et commeātū dīreptō, abībant,	no comma before et inside the ablative absolute
+Gen.14.12	punct	high	\v 12 sēcum etiam Lōtum, frātris Abrāmī fīlium, Sodomæ incolam, cum suīs facultātibus abigentēs.	detached apposition marked off on both sides
+Gen.14.14	punct	high	\v 14 et intellēxit captum esse cognātum suum, vernās, quōs domī nātōs habēbat, trecentōs duodēvīgintī expedit, illōsque ad Danem usque cōnsequitur.	no comma before the accusative and infinitive
+Gen.14.15	punct	high	\v 15 Et suīs servīs in aciem īnstrūctīs, eōs noctū adgressus, superat, quōs deinde persecūtus ad Chobam, quæ ad sinistram Damascī posita est,	participle phrase eōs noctū adgressus marked off (cf. the brief's example)
+Gen.14.16	punct	high	\v 16 rediit cum omnī prædā, Lōtumque, cognātum suum, cum suīs fortūnīs, nec nōn mulierēs et reliquōs hominēs redūxit.	detached apposition marked off (as 14:12)
+Gen.14.18	punct	high	\p \v 18 Melchisedechus quoque, Solymæ rēx et suprēmī Deī sacerdōs, pānem prōtulit et vīnum,	detached apposition marked off; no comma before et inside it
+Gen.14.19	punct	high	\v 19 Abrāmumque faustīs ōminibus prōsequēns, inquit: \q1 “Grātulor Abrāmō ā suprēmō Deō, \q2 auctōre cælī atque terræ,	participle phrase closed before inquit (no opening comma after -que)
+Gen.14.23	punct	high	\v 23 mē ex tuīs omnibus nē pilum quidem ablātūrum, nē tū forte dīcās Abrāmum abs tē esse dītātum,	no comma before the accusative and infinitive
+Gen.14.24	punct	high	\v 24 præter vīctum dumtaxat juvenum, et partem eōrum, quī mēcum profectī sunt, Aneris, Escōlis et Mambræ; nam hī suam partem auferent.”	, → ; before nam giving a reason
+Gen.15.1	quote	high	\p \v 1 Hīs rēbus gestīs, Jōva cum Abrāmō per vīsum locūtus est ad hunc modum: \q1 “Bonō animō es, Abrāme. \q2 Ego tibi præsidium \q2 et abundē magnum præmium erō.”	God's oracle closed; 15:2 begins Abram's answer with its own “ (chapter-end flag)
+Gen.15.7	slip	high	\v 7 et eum sīc adfātus est: “Ego sum Jōva, quī tē Ūre Chaldæōrum ēdūxī, ut hujus tibi terræ possessiōnem trāderem.”	S: 1738 cum (it spells the conjunction quum, 15:2), no ablative, no main verb otherwise; Hebrew אֵלָיו ‘to him’ → eum
+Gen.15.8	punct	high	\p \v 8 Cui ille: “Domine Jōva,” inquit, “unde sciam eam esse mē possessūrum?”	no comma before the accusative and infinitive
+Gen.15.9	punct	high	\p \v 9 Tum Jōva eī præcēpit, ut sūmeret juvencam trīmulam et capram trīmulam et arietem trīmulum et turturem et pīpiōnem,	no commas in an et … et list of short phrases
+Gen.15.12	punct	high	\p \v 12 Sub occāsum autem sōlis, somnō oppressum et magnō tenebrārum terrōre correptum Abrāmum, ille sīc adlocūtus est:	no comma before et joining participles sharing Abrāmum
+Gen.15.13	punct	high	\v 13 “Scītō posterōs tuōs peregrīnōs futūrōs esse in terrā extrāneōrum, et eōrum servitūtem ac injūriās annīs quadringentīs perpessūrōs.	no comma before the accusative and infinitive
+Gen.15.18	punct	edge	\v 18 Eō diē feriit Jōva cum Abrāmō fœdus in hæc verba: “Hanc ego tuō sēminī terram dō ā flūmine Ægyptī, ad flūmen magnum, id est, Euphrātem:	edge: dash → colon before the list of peoples (1738 prints Euphratem:; the dash is not on the rule card)
+Gen.15.21	quote	high	\v 21 Amorræōs, Chananæōs, Gergesæōs et Jebūsæōs.”	covenant speech (opened 15:18) closed; chapter-end flag
+Gen.16.1	punct	high	\p \v 1 Sarāis autem, Abrāmī conjūnx, cum nihil ex eō peperisset, et ancillam habēret Ægyptiam, nōmine Hagārem,	detached apposition marked off
+Gen.16.2	para	edge	\v 2 Abrāmum summonuit, ut (quoniam sē Jōva gignere prohibēret) cum ancillā rem habēret, sī forte per eam posset ipsa līberōs cōnsequī. Ad quod, cōnsentiente Abrāmō,	edge: \p before Ad quod removed: reported proposal and consent, no turn; 1738 and NRSVue run on
+Gen.16.4	punct	high	\v 4 Ille cum Hagāre rem habuit, gravidamque fēcit. \p Atque illa, gravidam sē factam sentiēns, eram suam præ sē contemnēbat.	participle phrase marked off (as the brief's Atque ipse, eam adgressus,)
+Gen.16.5	slip	high	\v 5 Quā dē rē Sarāis apud Abrāmum questa est hīs verbīs: “Mihi per tē fit injūria. Ego tibi meam ancillam in complexum trādidī, et eī nunc gravidam sē esse sentientī in contemptum venī. Jōva sit inter mē et tē vindex.”	edge S: 1738 as read sit (f/long-s look alike); ‘may wrong be done me through you’ is no sense, fit = I am wronged through you (Hebrew ‘my wrong be on you’); check the page
+Gen.16.11	punct	high	\q1 \v 11 Jam vērō conceptum \q2 geris fīlium, \q1 quem ubi pepereris, \q2 Ismaēlem nōmine appellābis, \q1 quoniam exaudīvit Jōva tuam miseriam.	no opening comma after the relative that a nested ubi clause follows
+Gen.16.12	quote	high	\q2 \v 12 Is erit ferus homō, \q2 omnibus īnfestus, \q1 ab omnibus īnfestātus, \q2 et adversus omnēs frātrēs suōs cōnsistet.”	the angel's speech (16:9–12) closed; chapter-end flag

@@ -1,0 +1,38 @@
+id	kinds	confidence	usfm	reason
+Lev.5.1	punct	edge	\p \v 1 “Sī quis dēlīquerit, ut sī ad jūsjūrandum vocātus dē rē quāpiam, cujus cōnscius sit, seu vīderit ipse, seu aliunde didicerit, tamen nōn indicāverit, ita utī culpam commīserit;	verse-final colon between conditional members (vv.1–4, each with commas of its own) → ;
+Lev.5.2	punct	edge	\v 2 aut sī quis ūllam rem immundam tetigerit, ut cadāver animālis immundī, ut cadāver pecoris immundī, ut cadāver serpentis immundī, et id īnscienter, in quō inquinātus et in noxā sit;	colon between conditional members → ; (as 5:1)
+Lev.5.3	punct	edge	\v 3 aut dēnique sī tetigerit quodvīs hominis inquināmentum, quō inquinārī possit, et id per īnscītiam, quod cum rescierit, in noxā sit;	colon between conditional members → ; (as 5:1)
+Lev.5.4	punct	edge	\v 4 aut sī quis incōnsīderātīs verbīs jūrāverit, sīve ad malum, sīve ad bonum, ad quidvīs, in quō temere jūrant hominēs, et id per īnscītiam, quod ubi rescierit, in noxā sit ob aliquod illōrum;	colon before the resumptive sī …, inquam → ; (as 5:1)
+Lev.5.6	punct	high	\v 6 dūcitō prō illāce culpā ad Jōvam piāculum, prō dēlictō, quod commīserit, ovem aut caprum fēminam piāculārem, et pontifex prō ejus peccātō supplicet.	no comma before aut joining words that share a verb
+Lev.5.9	punct	high	\v 9 et dē sanguine piāculārī ad āræ latus irrōret; reliquum sanguinis ad īmam āram effundat. Hæc expiātiō erit;	colon between two main clauses → ;
+Lev.5.13	punct	high	\v 13 et prō illīus commissō in aliquō illōrum dēlictō supplicātō, ut eī remittātur; lībāmen autem pontificī prō fertō erit.”	colon between main clauses (contrast, autem) → ;
+Lev.6.4	punct	edge	\v 4 sī dēlīquerit, inquam, et noxam contrāxerit, redditō ēreptum aut fraudātum, commissum aut repertum;	no comma before aut joining words that share a verb; verse-final colon (v.5 dēnique continues the list) → ;
+Lev.6.10	punct	high	\v 10 Pontifex, līneum indūsium līneaque subligācula corpus indūtus, cinerem redāctum ex incēnsiōne victimæ ex ārā tollitō, et apud āram pōnitō.	participle phrase with words of its own marked off
+Lev.6.16	punct	high	\v 16 Reliquum ex eā Aharōn et ejus fīliī comeduntō, idque cum pānibus sine fermentō, in locō sacrō, vidēlicet in ātriō ōrāculāris tabernāculī;	verse-final colon, v.17 nēve continues → ;
+Lev.6.19	punct	high	\p \v 19 “Dē lībāmine autem Aharōnis aut ejus fīliōrum,” inquit, “	no comma before aut joining words
+Lev.6.20	punct	edge	\v 20 quod Jōvæ lībābunt, quō diē ungentur, sīc accipe. Decima pars ēphī similāginis perpetuum fertum estō, cujus dīmidium māne, dīmidium vespere lībētur,	relative quō diē clause marked off both sides (high); verse-final colon before v.21 ita ut (result clause) → , (edge)
+Lev.6.22	punct	high	\v 22 Hoc pontifex, in ejus locum ūnctus dē fīliīs ejus, facitō, ita ut æternō rītū Jōvæ tōtum adoleātur.	participle phrase with words of its own marked off
+Lev.6.28	punct	high	\v 28 Vās autem, in quō coctum fuerit, sī erit fictile, frangitor; sī æreum, dētergitor et aquā abluitor.	colon between contrasted main clauses → ;
+Lev.7.14	punct	high	\v 14 Ex eō ūnum lībātō, ex tōtā lībātiōne, exceptum Jōvæ; idque sacerdōs, quī sanguinem victimæ prō salūte fundet, sibi habētō.	colon between main clauses → ;
+Lev.7.18	punct	high	\v 18 Quod sī comēsum fuerit dē carne hostiæ prō salūte diē tertiō, quī id lībāverit, nōn litābit, neque id eī dūcētur, sed erit tætrum; quīque id gustāverit, pœnās dabit.	colon between main clauses → ;
+Lev.7.19	punct	high	\v 19 Carne quoque, quæ quid immundum attigerit, nē vēscuntor, ignī cremātor; illā carne nōn nisi mundī vēscuntor.	colon between main clauses → ;
+Lev.7.23	punct	high	\v 23 adipe bovis aut ovis aut capræ nūllō vēsciminī.	no comma before aut joining words that share a verb
+Lev.7.25	punct	high	\v 25 Nam quisquis vēscitur adipe pecoris, quō Jōvæ sacra facta fuerint, is, quī vēscētur, dē numerō suōrum tollitor.	relative clause quī vēscētur marked off both sides
+Lev.7.26	punct	high	\v 26 Sanguine nūllō usquam vēsciminī, neu volucris neu pecoris.	no comma inside a neu … neu pair of single words
+Lev.7.30	punct	high	\v 30 et datō suīs manibus Jōvæ rem dīvīnam: vidēlicet adipem cum pectore, pectus ut Jōvæ porriciātur;	verse-final colon, v.31 a new main clause → ;
+Lev.7.37	para	high	\p \v 37 Hæc lēx est solidī sacrificiī, fertī, expiātiōnis, noxæ, initiātiōnis et sacrificiī prō salūte,	paragraph: 1738 ¶ and NRSVue break at the closing summary
+Lev.8.4	punct	high	\v 4 Id quod fēcit Mōsēs, sīcut ā Jōvā jussus est; convocātāque cōntiōne prō ōrāculārī tabernāculō,	colon between main clauses (no speech follows) → ;
+Lev.8.6	punct	high	\v 6 Deinde Aharōnem et ejus fīliōs prōdūxit, eōsque aquā abluit;	verse-final colon, v.7 tum continues the actions → ;
+Lev.8.10	para	high	\p \v 10 Deinde sūmptō oleō ūnctōriō tabernāculum et omnia, quæ in eō tabernāculō continēbantur, inūnxit atque cōnsecrāvit.	paragraph: 1738 ¶ and NRSVue (the anointing begins)
+Lev.8.11	punct	high	\v 11 Tum dē eō in āram septiēs effūdit, āramque cum omnī suā supellectile et lābrum cum suō scāpō ad ea cōnsecranda ūnxit.	no comma before et joining objects of one verb
+Lev.8.14	punct	high	\p \v 14 Deinde taurum piāculārem admōvit; eum, cum ejus capitī Aharōn et ejus fīliī manūs imposuissent,	colon between main clauses → ;
+Lev.8.15	punct	high	\v 15 immolāvit, sanguinem sūmpsit, et eō cornua āræ undique suō digitō intīnxit, atque eam expiāvit; reliquum sanguinem ad āræ rādīcem effūdit, eamque lūstrāvit, ut in eā supplicārī posset.	colon between main clauses → ;
+Lev.8.19	punct	high	\v 19 mactāvit; sanguinem in āram circumfūdit,	colon between main clauses → ;
+Lev.8.20	punct	high	\v 20 arietem frustātim lacerāvit; caput, frusta, sēvum adolēvit,	colon between main clauses → ;
+Lev.8.21	punct	high	\v 21 intestīna et crūra aquā abluit, tōtumque arietem in ārā adolēvit. Hoc est solidum suāvis odōris sacrificium; hæc est Jōvæ rēs dīvīna, quālem fierī Jōva Mōsī præcēpit.	colon between parallel main clauses → ;
+Lev.8.25	punct	high	\v 25 Deinde sūmpsit adipem et caudam tōtōsque lactēs, et fibram jecoris, et rēnēs ambōs cum suō pinguī, et armum dextrum;	verse-final colon, v.26 tum a new main clause → ;
+Lev.8.28	punct	high	\v 28 Deinde ex illōrum manibus dēsūmpta in ārā adolēvit super solidī sacrificiī victimā. Hæc est initiātiō ad odōris suāvitātem; hæc est Jōvæ rēs dīvīna.	colon between parallel main clauses → ;
+Lev.8.30	para	high	\p \v 30 Deinde sūmpsit Mōsēs dē oleō ūnctōriō, et dē sanguine, quī erat super ārā, eōque Aharōnem cum suīs vestīmentīs ūnā cum ejus fīliīs eōrumque vestīmentīs cōnspersit, et cum suīs utrōsque vestīmentīs cōnsecrāvit. Tum iīs ad hunc modum præcēpit:	paragraph: 1738 ¶ and NRSVue
+Lev.8.33	punct	high	\v 33 Nēve ex introitū ōrāculāris tabernāculī discēditōte per septem diēs, dōnec perāctum sit vestræ initiātiōnis spatium; nam vōbīs septem diēbus manūs initiābuntur.	colon before nam → ;; verse-final colon → . (v.34 can begin a sentence)
+Lev.8.34	punct	high	\v 34 Quod ut hodiē fit, jussit Jōva fierī, ad supplicandum prō vōbīs.	capital after 8:33's new full stop
+Lev.8.35	punct	high	\v 35 Manēte autem in introitū tabernāculāris ōrāculī interdiū noctūque per septem diēs, et Jōvæ mandāta cōnservāte, nē morte plectāminī; nam mihi ita præceptum est.”	colon before nam → ;

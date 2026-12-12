@@ -100,3 +100,72 @@ save after each chapter; three-line reply).
 - 2026-12-11: Nathan's rulings 4B, 7C, 8, 9, 10 applied (decision 96): printed-text fixes (8), nt-audit-ruling9 (3), verse moves (12 places, word order checked on scratch copies), notes (8), list commas (8 edge items + Heb 10:22 split). Ruling 6 held (1573 does print the subscriptions). Rulings 1, 2, 3, 5, 11 open. Tests OK.
 - 2026-12-11: rulings 1, 2C (verbs, adjectives, adverbs count), 3, 5A (decision 97). Brackets: nt-audit-brackets (9). Speaker breaks: Matt 114, Mark 89, Luke 76, John 197 applied; Acts 69 (9:6 added by Claude), Rev 9 applied; the letters none (Rom 11:4 dropped: Scripture inside Paul's argument). Edge cases sorted (edge-calls.tsv): nt-audit-edge-rulings.md 314 items / 477 lines applied; 532 open (paragraph 128, colon/; 98, comma 80, capital 71, verse-final 69, parentheses 40, ?/! 28, other 18). Tests OK.
 - 2026-12-11: decision 11 accepted (decision 98): nt-audit-edge-open.md, 531 items / 660 lines applied; no speaker break removed. Every NT edge case settled; THE NT AUDIT IS COMPLETE. Speaker breaks total 554. Tests OK, all formats build. Next: the OT from Genesis (packets built; reader brief has rulings 1–5).
+
+## 22:05 UTC 2026-12-11: the OT audit begins
+- Nathan: "Start the Old Testament audit from Genesis". Window at 89% (resets 22:30); Gen r1 (1–4) launched alone. From the reset: pairs every 30 min (~18%/h): Gen 5–8, 9–12, … 49–50 (13 blocks). Then process Gen by the recipe above (speaker breaks now come from the readers, rule card §Dialogue).
+- Gen r1 (1–4) done: 30 rows; slips 1:14 exsisterent, 3:18 ipsa (1738 Quum ipsa), 3:19 ortus; 2:19–20 one sentence (1738). Edge: 2:11–12 parenthesis, 4:11–12, 4:2/4:19 Hic, 1:20. Claude: 3:14, 3:17 reopen “ in mid-sentence at the poetry line; no other book does (a scan of text/: only Mark 13:24 has a mid-sentence turn into \q1, without reopening): take the stray “ out (add as items on processing).
+- Nathan: "Continue now" (~22:25). Gen r2 (5–8), r3 (9–12) launched. reader-brief: a speech running from prose into poetry lines within one sentence does not reopen “.
+- Gen r2 (5–8) done: 24 rows. 5:27 ūndēseptuāgintā → sexāgintā novem: Claude makes it high (no printing, Wikisource or Nathan's 2019 WordPress text has it; all read sexaginta novem). 6:17 exstinguantur. Edges: 6:2, 7:17, 8:3 commas; 6:7 dashes; 8:14 \p; 8:21 parenthesis; 8:9 Quæ cum, ubi.
+- CORRECTION: 5:27 ūndēseptuāgintā is decision 70 (classical subtractive numbers in the edited text; Gen.orig.tsv records it): reject r2 5:27 and r3 11:25 (novemdecim). Name forms differing from the print (r3: 10:13, 10:14, 10:18, 10:29) are edited choices: no change. reader-brief: both added.
+- Gen r3 (9–12) done: 24 rows, no slips. 9:4 \p and “ dropped, 9:6 stray “ dropped, 9:27 closing ”. Edge: 11:25 (reject, decision 70), 11:29, 10:11, 10:19.
+
+## 22:31 UTC 2026-12-11: new window
+- Previous window ended 98%. Gen r4 (13–16), r5 (17–20) launched at the reset. Pairs every 30 min (~18%/h).
+- Gen r4 (13–16): 31 rows; quotes closed 13:9, 15:1, 15:21, 16:12. Page checks (1738 leaves 73, 74; crops sources/archive/crops/1738-gen15-7.jpg, 1738-gen16-5.jpg): 15:7 prints *eum* (not cum), 16:5 prints *fit* (crossbar f, not ſ): both high, edited text AND text/orig misread (gen-orig-fixes.md on processing). Edge: 15:18 dash → colon, 16:2 \p before Ad quod.
+- Gen r5 (17–20): 37 rows; slip 20:14 dēdit → dedit (high). 17:19–21 speech closed at 17:21; 17:17/18 two speeches. Edge: 17:22, 18:13, 19:23–24 (1738 one sentence; drop \p at 24?), 20:18.
+- ~23:00 Gen r6 (21–24), r7 (25–28) launched.
+- Gen r6 (21–24): 47 rows; 24:42 vēnī, 24:12/42 prosper- (Gaffiot prospĕr); quotes closed 21:7, 22:18, 23:9, 24:47. Edge: 21:4, 23:11, 24:42, 24:47, 24:62–63; 24:55–57, 24:65 breaks on reported speech (look).
+- Gen r7 (25–28): 43 rows; 26:29 bonā, 27:44 īra; quotes closed 25:30, 26:5; speaker breaks 27:38, 28:16. 27:31, 28:13 lone closing comma = ruling 5A (fine). Edge: 25:21, 27:21, 27:37, 27:43, 28:5, 28:6–7, 28:12.
+- ~23:30 Gen r8 (29–32), r9 (33–36) launched.
+- Gen r9 (33–36): 52 rows; 36:4 Adā; ¶ 34:8, 34:20 restored; speaker breaks in 33; parens → commas 34:13, 35:10, 35:18, 36:8, 36:19. 35:7 exstrūxit: Claude high (as 1:14 exsisterent, 6:17 exstinguantur). Edge: 33:11, 34:7, 35:18, 35:22, 36:7, 36:15, 36:24.
+- Gen r8 (29–32): 91 rows (14 edge); 31:27 citharārum. Notes kept as approved (gen-notes.md): 29:27 *ut Jōsēphus*, 32:29 *ex Græcō* rests on Castellio's G.L.…H. mark (1738 leaf 94), not on Brenton. 32:28 Isrāēl etymology: no note (a name). Edge: \p 29:21, 31:19, 31:24, 31:26, 31:51; 32:17–18.
+- ~00:00 Gen r10 (37–40), r11 (41–44) launched.
+- Gen r10 (37–40): 60 rows; 37:25 cœtum, 40:3 custōdia, 39:17 ebræum → Hebræum (also 41:12: add if r11 misses). 37:35 page (1738 leaf 99, crop 1738-gen37-35.jpg): prints *cumque pater deplorans*: no verb, no sense; likely c/e misprint for *eumque* (Hebrew אֹתוֹ אָבִיו, as 15:7 cum/eum) but no printing has it: EDGE for Nathan (recommend eumque, edited text only). Other edges: paragraphs 37:5/9, 38:6/20, 39:6, 39:19/21, 40:5; 37:10; 38:18.
+- Gen r11 (41–44): 96 rows; 42:28 cūrnam. 41:12 ebræus → Hebræus added by Claude to its row. 44:28 page (leaf 107, crop 1738-gen44-28.jpg): prints *nec eum vnquam*: edited nē AND text/orig ne are misreadings → nec (high; add item + gen-orig-fixes). 44:2 aureum already noted (approved). Edge: 41:22, parens, 41:26, 41:28, 42:18, 42:29, 43:15, 44:7.
+- ~00:30 Gen r12 (45–48), r13 (49–50) launched: the last of Genesis.
+- Prepared r*.tsv for processing (Claude's calls): r2 5:27 and r3 11:25 rows removed (decision 70); r4 16:5, r9 35:7 → high; rows added: r1 3:14, 3:17 (stray “), r11 44:28 nec, r10 37:35 eumque (edge). data/review/gen-orig-fixes.md: printed text 15:7 eum, 16:5 fit, 44:28 nec (checked, waits for Nathan as ruling 10 did).
+- Gen r13 (49–50): 28 rows, no slips; ¶ 49:33, 50:4, 50:24. Edge: connective relatives 49:22–23, 50:3–4; 50:7; ¶ 49:33, 50:4.
+- Gen processed: gen-audit.md 623 items / 900 lines; items 1–535 applied (standing order), gold rebuilt, tests OK. Edge 536–623 (88) wait: Claude recommends all but 592 (37:35 eumque, a conjecture: Nathan's); 611–614 the 46:31–34 verse move, word order checked SAME (7C). gen-orig-fixes.md (3 printed-text items) waits.
+- 2026-12-12: Nathan "Accept them" (decision 99): gen-audit edge 536–623 applied (592 eumque included), gen-orig-fixes 1–3 applied to text/orig/GEN. GENESIS AUDITED. Tests OK. Next: Exodus.
+- ~01:07 window 86% (resets 03:30): Exod r1 (1–4) launched alone; next reader only if usage allows (~one per hour).
+- Exod r1 (1–4): 51 rows, no slips; 2:23 spatium, 3:3 quānam. 2:22 note reworded by the reader (ex Græcō → ut Vulgāta): rejected, ex Græcō is Castellio's G.…H. mark (approved note); row reset. Edge: 1:6, 2:5, 2:15, 4:7, 4:22.
+- 01:13 window 91%: one more reader (Exod 5–8) at ~02:15, then pairs from the 03:30 reset.
+- 02:14 window 93%: Exod r2 (5–8) launched. Next pair at the 03:30 reset.
+- Exod r2 (5–8): 56 rows, no slips; 6:12 nēdum, 8:18 Magī; 6:20 note kept. 7:8–12 verse move (edge; check word order on processing, ruling 7C). Edge: 5:17, 8:9, 8:28 replies to reported speech; 6:13/14, 8:25/26 breaks; ¶ 5:12, 8:15; 6:6.
+
+## 03:30 UTC 2026-12-12: new window
+- Exod r3 (9–12), r4 (13–16) launched at the reset. Pairs every 30 min.
+- Exod r4 (13–16): 59 rows (13 edge), no slips, no notes. 1738 commas restored 15:25, 16:9, 16:31. Edge: paragraphs 13:8, 14:10, 14:19, 14:30, 15:25b, 15:27, 16:4, 16:27; 13:20–21, 14:28–29 joins; 13:17; 14:20.
+- Exod r3 (9–12): 72 rows (13 edge), no slips; 10:9, 10:24 majōr-. 12:5 *annulus* (yearling?): 1738 (leaf 125, crop 1738-exod12-5.jpg) and 1573 (MDZ canvas 66 search) both print annulus: Castellio's own word, no change. Edge: 9:26, 11:7 Cum-clauses joined; colons 9:17, 11:4, 12:43; ¶ 9:22/23, 10:3, 12:34, 12:50; 10:19.
+- ~04:00 Exod r5 (17–20), r6 (21–24) launched.
+- Exod r5 (17–20): 53 rows (13 edge), no slips/notes; ¶ 17:14, 19:14, 20:21; the Decalogue one paragraph per commandment, the speech reopened “ (rule card: new section of a law). Edge: 20:13–16 one-liners, 20:21, 19:9, 19:22, 17:7, 18:24, 18:27; replies to reported speech 17:4, 18:9, 20:20.
+- Exod r6 (21–24): 65 rows, no slips. Notes proposed (edge): 21:13 forte fortūnā (Hebrew: God put him in his hand), 22:28 Magistrātuī (Hebrew אֱלֹהִים). Edge: parens → commas 23:11, 23:15, 24:10; one-line law paragraphs 21:2, 21:16–17, 23:4, 23:6, 24:15; ¶ 24:8 left out; 24:12.
+- ~04:30 Exod r7 (25–28), r8 (29–32) launched.
+- Exod r7 (25–28): 45 rows, no slips/notes; 28:36 \p. 28:24 argenteas catenulas (Hebrew and v14 gold): 1573 too (MDZ search), Castellio's own; a material, no note by the brief (Gen 44:2 aureum has one, approved earlier: mention to Nathan). Edge: 25:1 sīc locūtus est, comma vs colon (book-wide); 26:26; NRSVue breaks 26:26, 28:39, 28:40 not taken.
+- Exod r8 (29–32): 63 rows, no slips; capitals mid-sentence (vs 1738) fixed 29:22–23, 29:43–46, 30:20–21, 30:23–24. Notes proposed (edge): 32:25 spoliātum ōrnāmentīs (Hebrew let loose; Vulgate nudatus), 32:29 Expiāte (Hebrew fill your hands). Edge: parens 29:22, 30:33 (32:25 kept); 29:43, 31:11 verse-final; 32:1, 32:23 quid.
+- ~05:00 Exod r9 (33–36), r10 (37–40) launched: the last of Exodus.
+- Exod r10 (37–40): 36 rows, no slips; 38:23 Daniā (also 31:6, 35:34: add on processing). 40:20 aræ: 1573 prints *are* too (MDZ search): shared reading, the approved note (Hebraicē הָאָרֹן, ‘arcæ’) stays. Edge: verse-final colons before connective relatives 37:14, 37:18, 38:13; 38:18; 39:14; 39:15 (1738 ¶ only); 40:12 break in God's speech.
+- Exod processed: exod-audit.md 572 items / 780 lines (36:26 deletion line added by hand, after 36:25's range); items 1–453 applied, tests OK. Moves 7:8–12, 36:3–6, 36:25–34 word order SAME; 36 tried on scratch. Edge 454–572 (119) wait, Claude recommends all. exod-orig-fixes.md: 33:1 lactc → lacte (page leaf 147 reads lacte; the read lines had miscorrected it), waits.
+- 2026-12-12: Nathan "Accept them" (decision 100): exod-audit edge 454–572 applied, exod-orig-fixes applied to text/orig/EXO. EXODUS AUDITED. Tests OK; gold has Exod.36.25-26. Next: Leviticus.
+- 2026-12-12: decision 101 (Nathan's rulings on the Gen/Exod edge questions): gen-exod-audit-rulings.md (19 items) and gen-orig-eumque.md applied; brief and style-rules updated (speech colon, replies to reported speech, laws grouped, parentheses, material notes). Tests OK.
+
+## 2026-12-12 ~09:20 UTC: Leviticus (Nathan: "Start Leviticus, pacing yourself to not use more than 19% quota per hour")
+- Window 26% (resets 13:50). Lev r1 (1–4) launched. Blocks: 1–4, 5–8, 9–12, 13–16, 17–20, 21–24, 25–27. One reader at a time, usage checked before each launch (≤19%/h).
+- Lev r1 (1–4): 23 rows, no slips/notes; ¶ 2:4, 2:11, 2:14, 3:6 (1738+NRSVue), 3:12 (NRSVue). 4:28 caprum fēminam integrum: Castellio's (caper fēmina), reads: no change. TODO: verse boundaries a clause off the Hebrew/KJV at 3:3–5, 3:9–10, 3:14–16, 4:8–9 (no rows written): moves under 7C, to do on processing (check KJV + word order). Edge: 2:1.
+- ~09:46 window 47% (+21% in 25 min, over budget; other processes may be running too): holding. Next check ~10:40; launch Lev r2 (5–8) only if usage ≤ 26% + 19%/h × elapsed.
+- ~10:36 window 59% with no reader of mine running (others use ~14%/h): still over the 19%/h line (budget ~50%); holding. Next check ~11:30.
+- ~11:26 window 64% (budget ~66%): Lev r2 (5–8) launched (told to write verse-move rows itself).
+- Lev r2 (5–8): 37 rows, no slips/notes; ¶ 7:37, 8:10, 8:30. Six formula verses (5:14, 6:8, 6:19, 6:24, 7:22, 7:28) folded into the next verse around an inquit: no moves possible (the speech and its inquit cannot split). Edge: 5:1–4 ; between sī members, 6:4, 6:20, 7:35 break.
+- ~11:57 window 69% (budget ~75%): Lev r3 (9–12) launched.
+- Lev r3 (9–12): 58 rows, no word slips; verse moves 10:7–9, 11:23–24, 12:1–2 (edge, check word order). 10:15 receptitium: 1573 prints it too (and elsewhere, beside exceptitium): Castellio's own word, no change. Edge: 10:6 nē tondēte note?, 9:24/10:2 commas, 10:9–10, 11:32, 12:5, capital after a new . before et/-que (9:22, 11:11).
+- ~12:27 window 73% (budget ~85%): Lev r4 (13–16) launched. Next at the 13:50 reset: r5 (17–20), then r6, r7.
+- Lev r4 (13–16) done: 88 rows, one edge move 14:56/57 (check word order), four edge paragraphs (13:59, 14:23, 15:27→28, 15:31). Open question for processing: a note on Azazel (16:8, 10, 26; Castellio *ēmissītiī* / *caprum līberum*). 13:19 *rubricans*, 13:32 *neqne* are 1738 misprints already corrected in the edited text.
+- ~12:57 window 76% (budget ~94%): Lev r5 (17–20) launched. Next: r6 (21–24) after a usage check.
+- Lev r5 (17–20) done: 41 rows; edge move 20:24/25 (check word order); proposed note 19:20 *verberibus* (Hebrew בִּקֹּרֶת obscure; edge); edge paragraph 19:30. 17:15 print repeats *aqua lauator*; edited *ita pūrgātor* already settled, no change.
+- ~13:28 window 78%: Lev r6 (21–24) launched. Next: r7 (25–27) after a usage check.
+- Lev r6 (21–24) done: 63 rows; edge move 22:8–9 *Jōva sum* (1738 ¶ and colon tie it to 9; check); edge 22:15–16, 21:14–15, brackets 22:29, 22:31, 24:11. To check: 24:6 *in ārā pūrā* for the table (Exodus *mēnsam*); maybe a note under ruling 101 (material/furnishing contradiction close by?).
+- ~13:58 window reset, 4% (new window to 18:50): Lev r7 (25–27) launched, the last block. Then process Leviticus.
+- Verse moves checked, all SAME ORDER: 10:7–9, 11:23–24, 12:1–2, 14:56–57, 20:24–25, 22:8–9. Added to r1 (edge, slip): 3:3–5, 3:9–10, 3:14–16 (with r1 3:14 comma), 4:8–9, all SAME ORDER. 24:6 *in ara pura*: 1573 the same (MDZ search *senas*), Castellio's own; no note (ruling 101: no contradiction close by).
+- Lev r7 (25–27) done: 65 rows. 25:22 *feretis* → *serētis*: 1738 leaf 183 line 14 prints ſeretis (crop 1738-lev25-22), 1573 ſeretis; raised to high; printed-text fix in lev-orig-fixes.md (waits for Nathan). 11:28: reader's *cadāver* restored to *cadāvera* (print *cadauera*).
+- lev-audit.md built: 384 items, 533 Apply lines ok. Items 1–330 applied (449 lines; gold rebuilt; tests OK). Edge 331–384 with Claude's recommendation (accept all except 374–375; 19:20 note line dropped) for Nathan.
+- Nathan "Accept them": lev-audit items 331–373, 376–384 applied (81 lines); 374–375 rejected (22:8–9 keeps *Jōva sum* in 9); lev-orig-fixes applied (25:22 *seretis*). Tests OK. Leviticus audited (decision 102).

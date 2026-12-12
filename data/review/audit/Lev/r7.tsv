@@ -1,0 +1,66 @@
+id	kinds	confidence	usfm	reason
+Lev.25.8	punct	high	\p \v 8 “Porrō ubi annōrum sabbata septem numerō cōnfēceritis, id est annōs septiēs septem, quī annī efficiuntur novem et quadrāgintā,	ubi-clause closed by a comma before the main clause (tum … cōnsecrātōte, v10); colon → ,
+Lev.25.14	punct	high	\v 14 Quod sī quid aut aliīs vēndētis, aut ipsī ab aliīs emētis, nē alius aliī damnum datōte.	colon after the sī clause → ,
+Lev.25.15	punct	high	\v 15 Prō numerō annōrum Jūbile sequentium emitō ab alterō; prō numerō annōrum prōventūs alter tibi vēnditō.	two main clauses joined in sense: colon → ;
+Lev.25.16	punct	high	\v 16 Pretium prō annōrum vel multitūdine augētō, vel paucitāte minuitō; nam prōventuum numerum tibi vēndit.	before nam: colon → ;
+Lev.25.17	punct	high	\v 17 Igitur nē inter vōs damnum datōte, sed Deum vestrum timētōte; nam Jōva sum Deus vester.	comma before sed; before nam ;
+Lev.25.18	punct	high	\p \v 18 “Quod sī meīs īnstitūtīs pārēbitis, meaque jūra cōnservābitis et obībitis, terram tūtī incolētis,	sī clauses closed by a comma, not ; before the main clause
+Lev.25.20	punct	high	\v 20 Quod sī quæritis, quid sītis ēsūrī annō septimō, sī neque sēmentim faciētis, neque frūgēs vestrās percipiētis,	colon after the sī clause before the main clause (v21 ego …) → ,
+Lev.25.22	slip	high	\v 22 Ita annō octāvō serētis, et interim veteribus frūgibus ūtēminī ad annum nōnum, dōnec terræ prōventus vēnerit.	S: 1726 seretis, Hebrew וּזְרַעְתֶּם 'you shall sow'; 1738 read feretis (long ſ read as f?), 1750 OCR feretis; page to check; 1738 leaf 183 line 14 prints ſeretis (crop 1738-lev25-22), 1573 ſeretis: OCR misreading (Claude)
+Lev.25.23	punct	high	\p \v 23 “Terra autem nē vēnditor in perpetuum; nam mea terra est, et vōs mihi peregrīnī estis et convenæ.	before nam: colon → ;
+Lev.25.25	punct	high	\v 25 Sī cōnsanguineus tuus præ egestāte dē possessiōnibus suīs vēndiderit, sī quis exsistet ejus vindex propinquus, huic rem ā cōnsanguineō suō vēnditam redimendī jūs estō.	no ; before a dependent clause: → ,
+Lev.25.26	punct	high	\v 26 Quod sī cui vindicem nōn habentī tantum facultātis suppetet, ut sit redimendō,	sī clause closed by a comma before the main clause (v27 is … redditō): ; → ,
+Lev.25.28	punct	high	\v 28 Sīn autem solvendō nōn sit, estō vēndita possessiō in potestāte ēmptōris ad annum jūbilēum, quō annō ille, trānsāctō spatiō, in suam possessiōnem redeat.	sīn clause closed by a comma: ; → ,
+Lev.25.29	punct	high	\v 29 Sī quis domum habitātiōnis oppidī mūrātī vēndiderit, redimendæ jūs estō ad exitum annī vēnditiōnis, id est, ad annuam diem.	colon after the sī clause → ,
+Lev.25.30	punct	high	\v 30 Quod sī nōn redimētur ante ēlāpsum tōtum annum, ea domus, quæ in oppidō mūrātō erit, in perpetuum jūs ēmptōris trānsītō, ad ejus posterōs dūrātūrum, ita ut nē in Jūbilī quidem fīnem habeat.	sī clause closed by a comma: ; → ,
+Lev.25.32	punct	high	\v 32 Sed quod ad Lēvītica oppida attinet, Lēvītæ oppidānārum suæ possessiōnis domōrum redimendī sempiternum jūs habentō;	verse-final colon, next verse goes on with quīque (no explanation): → ;
+Lev.25.34	punct	high	\v 34 Eōrum autem suburbānus ager nē vēnditor; hanc enim possessiōnem habent æternam.	before enim: colon → ;
+Lev.25.35	punct	high	\p \v 35 “Sī quis vestrī generis, urgente egestāte, ad vōs sē recēperit, eum vōs peregrīnum et inquilīnum juvātōte, et ad convīvendum admittitōte;	sī clause closed by a comma: ; → ,
+Lev.25.36	punct	high	\v 36 ab eō fēnus aut ūsūram nē capitō, sed Deum tuum metuitō, et sinitō, ut apud tē vīvat tuus cōnsanguineus;	verse-final colon, v37 nēve goes on with another command: → ;
+Lev.25.39	punct	high	\p \v 39 “Sī quis tuōrum cōnsanguineōrum præ tenuitāte tibi vēnierit, nē eī servīlem in mōrem imperātō,	sī clause closed by a comma: ; → ,
+Lev.25.40	punct	high	\v 40 sed eum perinde ac mercēnārium advenamque habētō. Cumque apud tē servīverit ad annum jūbilēum,	cum clause closed by a comma before the main clause (v41): ; → ,
+Lev.25.42	punct	high	\v 42 Cum enim servī meī sint, ut quōs ex Ægyptō ēdūxerim, nōn licet eōs servīlī mōre vēndī.	cum clause closed by a comma: colon → ,
+Lev.25.45	punct	edge	\v 45 tum ex advenīs apud vōs peregrīnantibus; ex hīs, inquam, et ex conterrāneōrum vestrōrum nātiōne, quī in fīnibus vestrīs prōgenuerint, comparātōte, eōsque mancipī habētōte, et possidētōte,	colon before the resumptive 'ex hīs, inquam' (no explanation or list) → ;
+Lev.25.47	punct	high	\p \v 47 “Quod sī, auctīs facultātibus alicujus peregrīnī et incolæ vestrātis, quispiam vestrī generis, præ rērum inopiā, illī aut omnīnō peregrīnæ nātiōnis stirpī vēnierit,	sī clause closed by a comma before the main clause (v48): ; → ,
+Lev.25.49	punct	high	\v 49 patruus, patruēlis, aut aliquis ejusdem cum eō propinquitātis et gentīlitātis; aut ipse dēnique facultātem nactus sē ipsum redimat,	colon before the alternative aut ipse → ;
+Lev.25.50	punct	high	\v 50 cumque suō ēmptōre ratiōnem subdūcat ab annō vēnditiōnis ad jūbilēum, ut ejus pretiī pecūnia numerō conveniat annōrum, perinde ac sī mercēnārius apud eum per id tempus fuisset.	no ; before the dependent perinde ac sī clause: → ,
+Lev.25.52	punct	high	\v 52 Sīn paucī ad jūbilēum annī superābunt, habitā annōrum ratiōne, pretium reddet suæ redēmptiōnis.	sīn clause closed by a comma (; → ,); ablative absolute marked off
+Lev.25.54	punct	high	\v 54 Quod sī hīs rēbus redēmptus nōn fuerit, exītō annō jūbilēō, ūnā cum suīs līberīs.	sī clause closed by a comma: ; → ,
+Lev.25.55	punct	high	\v 55 Nam mihi servī sunt Isrāēlītæ, servī meī sunt, inquam, utpote quōs ex Ægyptō ēdūxerim. Jōva sum Deus vester.	no ; before the dependent utpote quōs clause: → ,
+Lev.26.1	punct	high	\p \v 1 “Deastrōs vōbīs nē facitōte, nēve signa aut statuās ērigitōte, nēve saxa figūrāta in fīnibus vestrīs pōnitōte ad venerātiōnem; nam ego Jōva sum Deus vester.	before nam: colon → ;
+Lev.26.3	para,punct	high	\p \v 3 “Sī ex īnstitūtīs meīs vīvētis, meaque præcepta cōnservābitis et exsequēminī,	new section (the blessings) after the laws of 1–2, NRSVue para; speech reopens; colon after the sī clause → ,
+Lev.26.14	punct	high	\p \v 14 “Quod sī mihi nōn obtemperantēs nōn exsequēminī omnia hæc jussa,	sī clauses run on into v15, closed by commas: ; → ,
+Lev.26.15	punct	high	\v 15 sī meīs īnstitūtīs repudiātīs, sī mea jūra dēspicātī, violātō fœdere, quod mihi vōbīscum intercēdit, præceptīs meīs omnibus nōn pārueritis,	sī clause closed by a comma before the main clause (v16 ego …): colon → ,
+Lev.26.21	para,punct	edge	\p \v 21 “Quod sī tum quoque mihi contrāvenientēs pārēre renuētis, ego septuplā clāde vestra scelera persequar;	new stage of the threats, NRSVue para (edge: 1738 none); colon after the sī clause → ,
+Lev.26.23	para,punct	edge	\p \v 23 “Quod sī nē sīc quidem ā mē ad sānitātem revocātī, mihi adversārī pergētis,	new stage of the threats, NRSVue para (edge: 1738 none); colon after the sī clause → ,
+Lev.26.24	punct	high	\v 24 ego quoque, vōbīs adversāns, scelera vestra in vōs septuplā clāde vindicābō;	participle phrase marked off both sides
+Lev.26.25	punct	high	\v 25 cōnflātōque in vōs bellō, violātum fœdus ulcīscar. Quod sī vōs in oppida vestra recēperitis, ego, immissā in vōs peste, efficiam, ut in hostis potestātem veniātis,	colon after the sī clause → ,
+Lev.26.27	punct	high	\p \v 27 “Quod sī neque tum mihi mōrigerantēs, mihi contrāveniētis,	sī clause closed by a comma before the main clause (v28): colon → ,
+Lev.26.28	punct	high	\v 28 ego, vōbīs vicissim contrā īrācundē veniēns, supplicium ob scelera vestra septuplum inrogābō, eō usque,	participle phrase marked off both sides
+Lev.26.34	para,punct	edge	\p \v 34 “Tunc fruētur terra sabbatīs suīs, quamdiū et ipsa inculta, et vōs in hostium vestrōrum fīnibus eritis; tunc fēriābitur terra, et sabbatīs suīs fruētur.	Tunc turns to the land's rest, NRSVue para (edge: 1738 none); verse-final colon → . (v35 can begin a sentence)
+Lev.26.35	punct	high	\v 35 Fēriābitur, inquam, tōtō vāstitātis tempore, prō eō quod vōbīs incolīs, in vestrīs sabbatīs nōn fuerit fēriāta.	capital after the new full stop (v34); no comma between the conjunction and the nested ablative absolute
+Lev.26.37	punct	high	\v 37 ac sē inter sē præpediant, quasi urgente gladiō, nūllō tamen prōsequente; neque poteritis adversus hostēs vestrōs cōnsistere,	colon between main clauses (no explanation) → ;
+Lev.26.40	punct	high	\p \v 40 “Ita fīet, ut tum suam tum majōrum suōrum culpam cōnfiteantur, quōrum scelere, dum mihi repugnant, factum fuerit,	no commas in a tum … tum pair of short phrases; no ; before the dependent quōrum clause
+Lev.26.41	punct	high	\v 41 ut ego, vicissim iīs adversāns, eōs in hostīlem terram dēportāverim. Tum dēmum, perdomitīs eōrum impūrīs animīs, iīsque culpæ veniam petentibus,	participle phrase marked off both sides
+Lev.26.43	punct	high	\v 43 Nam et terra ipsa ab iīs dērelicta et inculta sabbatīs suīs erit dēfūncta, et ipsī culpæ suæ veniam petent, quī jūra mea repudiāverint et īnstitūta rejēcerint;	verse-final colon before the contrast ipsī tamen (v44) → ;
+Lev.26.45	punct	high	\v 45 Recordāborque fœderis, quod mihi cum eōrum majōribus intercēdit, ut quī eōs ex Ægyptiīs in oculīs gentium ēdūxerim, ut iīs essem Deus: ego Jōva.”	no ; before the dependent ut quī clause: → ,
+Lev.27.5	punct	high	\v 5 Sīn ætās erit ā quīnque annīs ad vīgintī, pretium estō maris vīgintī siclōrum, fēminæ decem.	colon after the sīn clause → ,
+Lev.27.8	punct	high	\v 8 Quod sī tenuior erit, quī vōverit, quam prō pretiō, sistitor ad sacerdōtem, quī eum prō ejus facultāte cēnseat.	colon after the sī clause → ,
+Lev.27.9	para,punct	high	\p \v 9 “Quod sī pecus erit, ex eōrum genere, ex quibus Jōvæ mūnera lībantur, quidquid ejusmodī Jōvæ dabitur, idipsum sacrum estō,	new law (animals), 1738 ¶ and NRSVue para; colon after the sī clause → ,
+Lev.27.10	punct	high	\v 10 nē aliud summittitor, nēve malum bonō, nēve bonum malō commūtātor. Sīn pecus pecore mūtātum fuerit, et id, quod mūtātum erit, et id, cum quō permūtātum erit, sacrātum estō.	colon after the sīn clause → ,
+Lev.27.11	punct	high	\v 11 Sīn autem quodpiam immundum pecus erit, ex quō Jōvæ rem dīvīnam fierī nōn liceat, id pecus ad sacerdōtem sistitō,	colon after the sīn clause → ,
+Lev.27.13	punct	high	\v 13 Quod sī ille redimet, additō quīntam partem ad æstimātiōnem.	colon after the sī clause → ,
+Lev.27.14	punct	high	\p \v 14 “Sī quis domum suam Jōvæ cōnsecrāverit, eam sacerdōs bonā fidē æstimātō; ejusque æstimātiōne stātor.	colon after the sī clause → ,; colon between main clauses → ;
+Lev.27.15	punct	high	\v 15 Quod sī cōnsecrātor domum suam redimet, æstimātiōnis argentī quīntam additō, et ita domum habētō.	colon after the sī clause → ,
+Lev.27.16	para,punct	high	\p \v 16 “Sīn dē fundō suæ possessiōnis cōnsecrāverit aliquis Jōvæ, æstimātiō prō ratiōne sēminis fīat, ita ut corī hordeī sēmen efficiat quīnquāgintā siclōs argentī.	new law (land), 1738 ¶ and NRSVue para; colon after the sīn clause → ,
+Lev.27.17	punct	high	\v 17 Sī statim ab annō jūbilēō fundum suum cōnsecrāverit, istā æstimātiōne stātor.	colon after the sī clause → ,
+Lev.27.19	punct	high	\v 19 Et sī quidem fundum īdem, quī cōnsecrāverit, redimet, adjectā ad istam æstimātiōnem parte quīntā, habētō.	colon after the sī clause → ,; ablative absolute marked off
+Lev.27.20	punct	high	\v 20 Sīn nōn redēmerit, isque fundus alterī vēnditus fuerit, nē jam redimī licētō,	colon after the sīn clause → ,
+Lev.27.21	punct	high	\v 21 estōque fundus, fīnītā ejus diē in Jūbilī, Jōvæ sacer; et in jūs sacerdōtis, ut dēvōtus ager, trānsītō.	ablative absolute with words of its own marked off
+Lev.27.22	punct	high	\p \v 22 “Sīn autem nōn suī patrimōniī, sed ēmptum fundum Jōvæ cōnsecrāverit,	sīn clause closed by a comma before the main clause (v23): colon → ,
+Lev.27.23	punct	high	\v 23 putātō eī sacerdōs æstimātiōnis summam ad annum jūbilēum; atque ille tum, quod erit æstimātum, sacrum Jōvæ datō.	colon between main clauses → ;
+Lev.27.26	para	high	\p \v 26 “Cēterum prīmōgenita, quæ Jōvæ ex pecore nāta erunt, nē quis sacrātō, sīve bovilla, sīve ovilla aut caprīna: Jōvæ sunt.	new law (firstborn), 1738 ¶ and NRSVue para; speech reopens
+Lev.27.27	punct	high	\v 27 Quæ sī dē pecore immundō erunt, redimuntor ad æstimātiōnem, additā ad eam parte quīntā. Sīn autem nōn redimentur, vēnduntor prō ratā æstimātiōne.	colon after the sīn clause → ,
+Lev.27.28	para	high	\p \v 28 “Vērum nihil dēvōtum, quod quis Jōvæ dēvōverit ex omnibus suīs facultātibus, sīve homō, sīve bēstia, sīve prædātōrius ager sit, vēnditor, redimitorve: omne dēvōtum est Jōvæ sacrōsānctum.	new law (devoted things), 1738 ¶ and NRSVue para; speech reopens
+Lev.27.31	punct	high	\v 31 Quod sī quis dē decumīs suīs redimet, eārum quīntam additō.	colon after the sī clause → ,
+Lev.27.33	punct	high	\v 33 Bonum malumve sit, nē cūrētur, nēve permūtētur; sī permūtātum fuerit, et id, quod erit permūtātum, et id, cum quō erit permūtātum, sacrum estō, nōn redimendum.”	colon before a new condition (no explanation) → ;
