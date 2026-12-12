@@ -2,13 +2,24 @@
 
 ## Now
 
+- **Wisdom settled** (2026-12-12, your "Yes, as recommended"; decision 103): `text/WIS.usfm`, `\mt1 Solomōnis Sapientia`,
+  434 verses in 1738's own numbering (decision 90), verse throughout on the WEB's lines (the BSB has no Wisdom), three speeches
+  quoted (2:1–19, 5:4–13, 9:1–19); two notes (1:1 the head note on his *L.*…*G.* marks, dropped from the edited text; 17:6 his
+  *nōn* from the Latin against the Vulgate and the Greek); idols lower case (14:8, 14:15, 15:8, 15:16); eight spelling rules under
+  the *ad-* ruling and decision 37; maps for the Vulgate, the Greek and the WEB; 1573's *Argumentum* left to the front matter;
+  `text/orig/WIS.usfm` corrected at 9:17–18 *dederis*, 19:12 *sontes*, 19:15 *vero* (`wis-orig-fixes.md`). Summary
+  `data/review/wis1-19-edition.md`. Read on 1738's leaves 756–772 by eight readers; phase 2 by four verse readers, a maps reader,
+  a notes reader and a proofreader (`wis1-19-phase2/STATUS.md`). Open for your later reading: which Latin text Castellio used
+  (1:15's *L.* clause is in neither the Clementine Vulgate nor the Greek). Next in the Apocrypha: Sirach (772–819), the Letter of
+  Jeremiah and Baruch (939–945), 4 Esdras (~1068–1095; scope to decide), 1–2 Maccabees (1096–1154). Not committed.
 - **Judith settled** (2026-12-11, your "Yes, as recommended"; decision 95): `text/JDT.usfm`, `\mt1 Jūditha`, 344 verses in
   1738's own numbering (decision 90), prose with the song (16:1–18) as verse, two notes (1:1 the head note on his *L.*…*G.* marks,
   dropped from the edited text as Tobit's; 7:17 *Mōabītæ*, his own change); 1573's *Argumentum* left to the front matter; four slips
   in settled books corrected (2 Kgs 25:30, Jer 52:34 *penū*; Isa 5:24 *contempserint*; Ezek 16:31 *neglegendō*). Summary
   `data/review/jdt1-16-edition.md`. Read on 1738's leaves 586–605 by ten readers; phase 2 by four verse readers, a notes reader and a
-  proofreader (`jdt1-16-phase2/STATUS.md`). Next in the Apocrypha: Esther's Greek additions follow on 1738's leaf 606 (check how
-  Castellio's order and the settled Esther treat them), then the books after. Not committed.
+  proofreader (`jdt1-16-phase2/STATUS.md`). Next in the Apocrypha: ~~Esther's Greek additions on leaf 606~~ (leaf 606 is where
+  1738's whole Esther begins, settled with its additions; corrected 2026-12-12): Wisdom (756–772), Sirach (772–819), the Letter
+  of Jeremiah and Baruch (939–945), 4 Esdras (~1068–1095; scope to decide), 1–2 Maccabees (1096–1154). Not committed.
 - **3 Esdras settled** (2026-12-11, your "Yes, as recommended"; decision 94): `text/1ES.usfm`, `\mt1 Esdræ` / `\mt2 Liber
   Tertius`, 451 verses in 1738's own numbering (decision 90), prose, six notes (the head note on his *G. L.* and his judgment of a
   lost Hebrew; 1:38; 2:12 Sasbasar; 5:9; his margins at 8:5 and 9:50); Sasbasar's three forms and the lists' Arabic numerals kept
@@ -1434,6 +1445,7 @@
 | 100 | 2026-12-12 | **Exodus audited** (Nathan: "Accept them", on Claude's recommendations): 10 readers, 572 verses changed (`data/review/exod-audit.md`): 453 under the standing order, the 119 edge cases as Claude recommended: new notes at 21:13, 22:28, 32:25 and 32:29; words moved to the Hebrew/KJV verses at 7:8–12, 36:3–6 and 36:25–34, word order unchanged (ruling 7C), 36:25–26 now the range `\v 25-26`; one paragraph per commandment in chapter 20. 12:5 *annulus*, 28:24 *argenteas* and 40:20 *aræ* kept (1573 reads them too). Printed text: 33:1 *lactc* → *lacte*, as leaf 147 prints it (`exod-orig-fixes.md`). |
 | 101 | 2026-12-12 | **Rulings on the Genesis and Exodus edge questions** (Nathan: "5. The printing shows a faded e. Use eumque for both print and edited. Accept the recommendations."; `data/review/gen-exod-audit-rulings.md`, `gen-orig-eumque.md`): Gen 37:35 *eumque* in the printed text too; a speech no *inquit*/*ait* introduces takes a colon (16 places in Exodus, 15 where 1738 prints one); a direct reply to reported speech is a change of speaker; one-line laws grouped as the NRSVue groups them, the commandments one each (Exod 21:16–17 keep their breaks, where the NRSVue has them); Castellio's parentheses stay round an aside, commas where they hold a clause the sentence needs; notes on a material only where Castellio contradicts his own text close by (new note at Exod 28:24, as Gen 44:2); Exod 22:28's note gives *‘Deō’ sīve ‘jūdicibus’*; Gen 19:22 a paragraph at *Atque hanc ob causam* (1738's sentence runs to 19:24); Gen 4:2 and 4:19 keep *Hic*, the pronoun, against the 2019 *Hīc*. Rules in `docs/style-rules.md` and the readers' brief. |
 | 102 | 2026-12-12 | **Leviticus audited** (Nathan: "Accept them", on Claude's recommendations): 7 readers, 384 verses changed (`data/review/lev-audit.md`): 330 under the standing order, the 54 edge cases as Claude recommended except 374–375 (22:8–9 keeps *Jōva sum* at the head of 9, where 1738's ¶ and colon put it); words moved to the Hebrew/KJV verses at 3:3–5, 3:9–10, 3:14–16, 4:8–9, 10:7–9, 11:23–24, 12:1–2, 14:56–57 and 20:24–25, word order unchanged (ruling 7C). No notes added: 19:20 *verberibus* and Azazel (16:8, 10, 26) follow the Vulgate and Septuagint; 24:6 *in ārā pūrā* is Castellio's own (1573 the same). 25:22 *feretis* → *serētis*, and in the printed text *seretis*, as leaf 183 prints it (`lev-orig-fixes.md`). |
+| 103 | 2026-12-12 | **Wisdom settled** (Nathan, "Yes, as recommended", on `data/review/wis1-19-edition.md`): Castellio's eleven *L.* … *G.* marks dropped from the edited text with one head note (as decisions 92, 95); two notes accepted (1:1 head note; 17:6 his *nōn* from the Latin); three printed-text fixes applied (9:17–18 *dederis*, 19:12 *sontes*, 19:15 *vero*; `wis-orig-fixes.md`); 1573's *Argumentum* left to the front matter; verse on the WEB's lines (the BSB lacks the book); title `\mt1 Solomōnis Sapientia`. |
 
 ## How to run
 
