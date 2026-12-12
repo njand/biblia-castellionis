@@ -1346,6 +1346,38 @@ seen**: everything below is from the OCR.
 - **Verse numbers.** 1573's are 1738's where looked at (1:2–15, 2:3–5, 7:2–3, 7:15–17, 8:2–4, 14:14–16, 16:7–19, 16:27).
 - **Names.** *Chabris Gothonielis* (6:17) is in 1573 (canvas 341) and 1554 (canvas 293): Castellio's form of the Greek *Γοθονιήλ*.
 
+### Wisdom in 1554 and 1573 (phase 2 notes search, 2026-12-12)
+
+From the notes reader (`data/review/wis1-19-phase2/notes.md` §A, §D). 1554 = MDZ bsb10196330, hOCR of canvases 385–397 and 833–848
+(the annotations); 1573 = MDZ bsb10141277, hOCR of canvases 446–457 and 948; canvases found by the search API (*conciliatio*,
+*calycibus*, *Cainus*). **No page image seen**: everything below is from the OCR.
+
+- **Castellio's word on Wisdom.** The *Ad lectores admonitio* (1554 canvas 7, 1573 canvas 16; quoted in the Judith section above)
+  names *Sapientia* among the books not extant in Hebrew and so translated from the Greek, with the Latin's additions marked *L.* …
+  *G.* Wisdom has no preface of its own in either edition.
+- **Place.** 1554: *SOLOMONIS SAPIENTIA.* and *CAPVT I.* follow the Song of Songs (canvas 388; Wisdom to 396), Ecclesiasticus after it
+  (396). 1573: the same order (Song of Songs to 447, Wisdom 448–457, Ecclesiasticus from 457), as 1738.
+- **The same marks.** Both print *L.* … *G.* in all eleven places 1738 has them (1:15, 2:8, 5:14, 5:17, 5:24–6:1, 8:13, 11:4, 11:6,
+  17:1 twice, 17:6; 1554 canvases 388–395, 1573 canvases 448–455). Two of the marked readings are not in the Clementine Vulgate: 1:15
+  *iniustitia autem, mortis est conciliatio* and 17:6 *quæ L. non G. cernebantur* (the Greek and the Clementine: *what was seen* was
+  worse). Which Latin text he read for Wisdom: not identified (no pre-Clementine Vulgate read; two web searches found nothing).
+- **1738's 44 footnotes are Castellio's margins**: found in 1573's margins in the same words (*a Deus potens*, *a vide Ecclesiastici 16.*,
+  *Impiorum conditio*, *a quoniam metuit Adamus Deum …*, *b Cainus*, *a Leuius peccant qui Dei opera …*, *a artem nauigandi*, *d Manna
+  …*, *a magi qui se prudentes iactabant*, *a pascales agnos*, *b Sodomi[tæ]*, *Loti* …; canvases 448–457), and the first five in 1554
+  (canvas 388). 1738 letters some of 1573's unlettered margin summaries and reletters at least one (*Vide Ecclésiastici 16,4*, *a* in
+  1573, *b* in 1738). Not compared note by note.
+- **No annotations on Wisdom.** 1554's annotations pass from *IN ECCLESIASTEM* to *IN ECCLESIASTICVM* and *IN ESAIAM* (canvas 842), with
+  nothing on the Song of Songs or Wisdom; 1573 prints no *ANNOTATIO* in Wisdom.
+- **Apparatus.** 1554: no argument and no chapter summary at chapter 1 (canvas 388). 1573: *IN SOLOMONIS SAPIENTIAM Argumentum.* (canvas
+  448; 1738 does not print it), a summary under each *CAPVT* (*Iouæ iustitia quærenda. Obtrectatio vitanda, & mors.*), and margin
+  cross-references (*3. Reg. 3.3*, *Esa. 56.1*, *Eccles. 17.3*, *Heb. 1. 3.* at 7:26) and summary words (*Noa*, *Iosephus*, *Nauigatio*,
+  *Simulacrorum origo*) that 1738 drops. 1554 has cross-references too (*Mat. 27* at 2:17, canvas 388).
+- **Errata.** 1573's list (canvas 948) has one Wisdom entry: *Sap. XVII. 18. murmur aquæ, pro murmura, que*; 1554 (canvas 395) and 1738
+  read *murmur aquæ*.
+- **Verse numbers and the chapter seam.** 1573's are 1738's where looked at (1:9–16, 2:5–9, 2:23, 4:3–4, 5:14–15, 6:2, 6:10, 7:24–30,
+  8:13–17, 11:4, 17:6–7); 1573 too ends chapter 7 with the Vulgate's and the Greek's 8:1 (*quin ea ab extremo ad extremum valentior
+  pertingat*, its 7:30; canvas 451).
+
 ### Proverbs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-02)
 
 From the notes readers (`data/review/prov1-31-phase2/notes-a.md` §H, chapters 1–15; reader B adds 16–31 below), the

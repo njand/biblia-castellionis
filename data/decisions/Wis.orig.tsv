@@ -1,0 +1,4 @@
+id	settled	printed	reason
+Wis.13.9	Sed	¶-	1738 leaf 766, left column, line 15: #9 Sed infelices sunt starts flush like the lines around it; the hOCR took it for an indent (reader 06: no paragraph indents besides the chapter openings; Claude, 2026-12-12)
+Wis.15.13	Is	¶-	1738 leaf 768, left column, line 20: #13 Is enim omnium optime starts flush; the hOCR took it for an indent (reader 07: no paragraph indents besides the chapter openings; Claude, 2026-12-12)
+Wis.19.1	Praevidebat	¶-	1738 leaf 771, right column, line 58: the first line below the drop capital A of 19:1 (AT impiis), not a paragraph (reader 08: no indents besides 18:1 and 19:1; Claude, 2026-12-12)
