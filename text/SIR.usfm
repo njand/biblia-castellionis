@@ -1,0 +1,3801 @@
+\id SIR Biblia Sacra ex Sebastiani Castellionis interpretatione
+\usfm 3.0
+\ide UTF-8
+\h Ecclēsiasticus
+\toc1 Ecclēsiasticus, sīve Sapientia Jōsuæ Sīrachī fīliī
+\toc2 Ecclēsiasticus
+\mt1 Ecclēsiasticus
+\mt2 sīve Sapientia Jōsuæ Sīrachī fīliī
+
+\ms Interpretis Græcī Præfātiō
+\c 0
+\p
+\v 1 Cum multa nōbīs et magna per lēgem atque vātēs aliōsque, quī illōs secūtī sunt, trādita sint, propter quæ laudandī sunt Isrāēlītæ, ērudītiōnis ac sapientiæ nōmine,
+\v 2 cumque nōn sōlum lēctōrēs ipsōs oporteat doctōs ēvādere, sed etiam externīs posse studiōsōs et dīcendō et scrībendō ūtilēs esse,
+\v 3 avus meus Jōsua, cum sē lēgis et vātum aliōrumque patriōrum librōrum lēctiōnī multum addīxisset, et in hīs magnum prōgressum fēcisset, adductus est et ipse, ut aliquid eōrum, quæ ad ērudītiōnem ac sapientiam pertinērent, cōnscrīberet,
+\v 4 ut studiōsī et quī sē hīs dēdidissent, multō plūs ad lēgitimē vīvendum prōficerent.
+\p
+\v 5 Vōs igitur exhortor, ut cum benevolentiā et attentiōne legātis, ac veniam dētis, sīcubi vidēbimur circā interpretātiōnem ēlabōrandō, vim quōrumdam verbōrum nōn adsecūtī.
+\v 6 Nōn enim eandem vim habent eadem, quæ suō modō Hebraicē dīcuntur, cum in aliēnam linguam trānslāta fuerint.
+\v 7 Neque vērō sōlum hæc, sed alia quoque, ut ipsa lēx et ōrācula cēterīque librī, nōn parum interest, utrum suā linguā dīcantur.
+\p
+\v 8 Igitur annō rēgis Ptolemæī Euergetæ duodēquadrāgēsimō cum vēnissem in Ægyptum, ibique commorātus, nōn mediocris ērudītiōnis exemplar reperissem, in prīmīs operæ pretium dūxī studium aliquod et labōrem ad interpretandum hunc librum adhibēre.
+\v 9 Multum autem et vigilantiæ adhibuī et industriæ eō temporis spatiō, ut ad fīnem perductus liber ēderētur, utque quī vellent in exsiliō studiīs operam dare, iī compōnendīs mōribus ex lēge vīverent.
+\c 1
+\q1 \v 1 Omnis sapientia ā Dominō est\f + \fr 1:1 \ft Castelliō in admonitiōne ad lēctōrēs hunc librum, quī Hebraicē nōn exstat, ex Græcō sē trānstulisse dīcit; quæ autem amplius in Latīnō invēnit, ea interseruit et litterā L notāvit, ūsque ad G, quā ad Græcum redītur. Notæ in ducentīs trīgintā quattuor versibus stant, ā 1:2 ad 51:27; hīc omittuntur, in textū, ut impressus est, servantur. Librō autem ipsī præmīsit: ‘Quæ sunt inclūsa hīs duābus notīs ( ), nōn in omnibus exstant Græcīs exemplāribus. Neque tamen id ubīque notāvimus, præsertim ubi eadem Latīnē exstant.’ Capita 30–36 ōrdine Latīnō sunt; Græcī aliter collocant.\f*,
+\q2 et penes eundem est perpetuō.
+\q1 \v 2 Arēnam maris et pluviæ guttās
+\q2 et sæculī diēs quis ēnumeret?
+\q1 Altitūdinem cælī et terræ lātitūdinem
+\q2 et pelagī profundum quis dēmētiātur?
+\q2 \v 3 Et sapientiam Deī omnia excellentem quis pervestīget?
+\q1 \v 4 Prīma omnium creāta est sapientia,
+\q2 et prūdēns intellegentia ab æternitāte.
+\q1 \v 5 Sapientiæ fōns est suprēmus Deī sermō,
+\q2 et aditus ejusdem æterna præcepta.
+\q1 \v 6 Sapientiæ rādīx cui dētēcta est?
+\q2 Ejus calliditātem quis nōvit?
+\q1 \v 7 Sapientiæ disciplīna cui dētēcta patefactaque est?
+\q2 aut quis ejus tam multiplicem viam nōvit?
+\q1 \v 8 Ūnus est sapiēns, creātor omnium suprēmus,
+\q2 omnipotēns, et rēx potēns,
+\q2 \v 9 valdē terribilis, sedēns in soliō suō Dominus,
+\q2 et domināns Deus.
+\q1 \v 10 Is eam sānctō spīritū creāvit,
+\q2 vīdit, ēnumerāvit et mēnsus est.
+\q1 \v 11 Hāc omnia opera sua mortālēsque omnēs prō suā mūnificentiā perfūdit,
+\q2 eamque suī amantibus suggessit.
+\b
+\q1 \v 12 Dominī metus glōria est
+\q2 et glōriātiō et voluptās et corōna lætitiæ.
+\q1 \v 13 Dominī metus mentem dēlectat,
+\q2 voluptātemque et gaudium et longum ævum præbet.
+\q1 \v 14 Metuentī Dominum bene erit ad extrēmum,
+\q2 isque tum, cum obībit, inveniet grātiam.
+\q1 \v 15 Amor Deī præclāra est sapientia,
+\q2 quam quī intuentēs vīdērunt, iī vīsam et ex ipsīus amplitūdine agnitam dīligunt.
+\b
+\q1 \v 16 Sapientiæ caput est Deum metuere,
+\q2 eaque cum fidēlibus ūnā in uterō creātur,
+\q2 et cum lēctīs fēminīs graditur,
+\q2 et cum jūstīs et fidēlibus agnōscitur.
+\q1 \v 17 Dominī metus scīta est religiō.
+\q1 \v 18 Religiō mentem custōdit, jūstamque reddit,
+\q2 et voluptātem gaudiumque præbet.
+\q1 \v 19 Ea apud hominēs sempiternum jēcit fundāmentum,
+\q2 eōrumque subolī concrēditur.
+\q1 \v 20 Sapientiæ plēnitūdō est metuere Dominum,
+\q2 eaque hominēs frūctibus suīs exsaturat;
+\q1 \v 21 suam domum omnem suīs dēliciīs et cellās prōventibus replet,
+\q2 quod utrumque Deī mūneris est, ad fēlīcitātem pertinēns.
+\q1 \v 22 Sapientiæ corōna est Dominī metus,
+\q2 pācem germināns et salūtārem incolumitātem,
+\q2 cujus amātōrēs glōria abundē exhilarat.
+\q1 \v 23 Scientiam et prūdentiæ cognitiōnem dēpluit sapientia,
+\q2 et capessentēs sē glōria extollit.
+\q1 \v 24 Sapientiæ rādīx est metuere Dominum;
+\q2 rāmī autem grandævitās.
+\q1 \v 25 Sapientiæ cellīs inest intellegentia scītaque religiō;
+\q2 sed sontibus invīsa est sapientia.
+\q1 \v 26 (Dominī metus peccāta dēpellit,
+\q2 et quamdiū præsēns est, īram arcet.)
+\b
+\q1 \v 27 Nōn potest homō īrācundus absolvī,
+\q2 utpote cum ejus ad furōrem prōclīvitās sit eī ruīnæ causa.
+\q1 \v 28 Ad tempus tolerat, quī patiēns est,
+\q2 et posteā exoritur eī lætitia.
+\q1 \v 29 Ad tempus sua verba supprimit,
+\q2 et ejus prūdentia multōrum ōrātiōne prædicātur.
+\b
+\q1 \v 30 In sapientiæ cellīs reposita est intellegentia;
+\q2 sed sontī invīsa est pietās.
+\q1 \v 31 Sapientiam sī cupis, exsequere præcepta,
+\q2 et Dominus eam tibi suggeret.
+\q1 \v 32 Sapientia enim et ērudītiō Dominī metus est,
+\q2 eīque accepta fidēs est et mānsuētūdō.
+\q1 \v 33 Nē estō in Dominī metum contumāx,
+\q2 \v 34 nēve eum, sī quā rē egēs, adītō corde duplicī.
+\q1 \v 35 Nē simulātor estō apud ōra hominum,
+\q2 \v 36 et dā operam, nē tē ipsum tuīs labrīs extollās,
+\q2 nē cadās, et tibi ipsī dēdecus cōnflēs,
+\q1 \v 37 dētegatque arcāna tua Dominus,
+\q2 et tē palam vulgō dējiciat,
+\q2 \v 38 quod Dominī metum vērē nōn suscēperīs,
+\q2 sed animum fraudis plēnum habuerīs.
+
+\c 2
+\q1 \v 1 Fīlī, sī Dominō Deō servīre adgrederis,
+\q2 retinē jūstitiam ac religiōnem,
+\q2 et animum tuum ad rēs adversās parā.
+\q1 \v 2 Habē rēctam mentem, et dūrā.
+\q2 Præbē aurem, scītaque verba percipe.
+\q2 \v 3 Et nē incursiōnis tempore trepidātō.
+\q1 Sustinē patienter Deum, eī adhærētō,
+\q2 nēve dēscīscitō, ut ad extrēmum amplificēris.
+\q1 \v 4 Quidquid tibi contigerit, libenter accipe.
+\q2 Dolōrem tolerā, et in adflīctiōnis tuæ vicissitūdine patiēns estō.
+\q1 \v 5 Nam et aurum igne,
+\q2 et hominēs acceptī adflīctiōnis fornāce probantur.
+\q1 \v 6 Fidem habē Deō, et tibi subveniet;
+\q2 rēctīs īnsiste viīs, et in illō spem habētō.
+\q1 \v 7 Ejus metum retinē,
+\q2 et in eō cōnsenēsce.
+\b
+\q1 \v 8 Quī Dominum reverēminī, exspectāte ejus misericordiam,
+\q2 et nē dēflectite, nē cadātis.
+\q1 \v 9 Quī Dominum reverēminī, eī fidem habēte,
+\q2 et mercēs vestra nōn intercidet.
+\q1 \v 10 Quī Dominum reverēminī, spērāte bona
+\q2 et æternam voluptātem ac misericordiam.
+\q1 \v 11 Quī Dominum reverēminī, eum dīligite,
+\q2 et vōbīs inlūstrābuntur animī.
+\q1 \v 12 Contemplāminī prīsca sæcula, et cōnsīderāte,
+\q2 ecquis Dominō fidem habuerit, et fuerit frūstrātus,
+\q2 aut quis in ejus metū perstiterit, et dēsertus fuerit,
+\q2 aut quis eum invocāverit, quem ille dēspexerit.
+\q1 \v 13 Nam clēmēns et misericors Dominus peccāta condōnat,
+\q2 et adversō tempore dēfendit,
+\q2 omniumque tūtātor est, quī eī vērē student.
+\b
+\q1 \v 14 Væ mentibus ignāvīs scelestīsque labrīs et manibus remissīs
+\q2 et improbō, duābus in terrā viīs gradientī!
+\q1 \v 15 Væ dissolūtæ mentī,
+\q2 quæ, quia fidem nōn habet, ideō nōn prōtegētur!
+\q1 \v 16 Væ vōbīs, quī āmīsistis patientiam, relictīsque rēctīs viīs, in prāvās dīvertistis!
+\q2 \v 17 Ecquid faciētis, cum Dominus in hominēs inquīret?
+\b
+\q1 \v 18 Quī Dominum reverentur, nōn sunt in ejus dicta contumācēs;
+\q2 et quī eum amant, ejus viās tenent.
+\q1 \v 19 Quī Dominum reverentur, ejus favōrem quærunt;
+\q2 et quī eum amant, ejus lēge complentur.
+\q1 \v 20 Quī Dominum reverentur, mentēs suās compōnunt,
+\q2 et animōs illī summittunt.
+\q1 \v 21 Quī Dominum reverentur, ejus præcepta exsequuntur,
+\q2 et dōnec ipsōrum ille ratiōnem habeat, tolerant,
+\q1 \v 22 dīcentēs: “Nisi resipuerimus, incidēmus in manūs Dominī,
+\q2 nōn in manūs hominum.
+\q1 \v 23 Quanta enim ejus est majestās,
+\q2 tanta est et misericordia.”
+
+\c 3
+\q1 \v 1 Sapientiæ fīliī cœtus jūstōrum est,
+\q2 et eōrum genus obœdientia et cāritās.
+\b
+\q1 \v 2 Sententiam patris audīte, nātī,
+\q2 et sīc agite, ut servēminī.
+\q1 \v 3 Dominus enim patrem līberīs decorāvit,
+\q2 et mātris sententiam in līberīs sānxit.
+\q1 \v 4 Quī patrem observābit, peccāta expiābit,
+\q2 et ab iīs sēsē continēbit,
+\q2 ac interim ōrāns exaudiētur.
+\q2 \v 5 Et quī mātrem suam honōrat, perinde est, ac sī thēsaurum comparet.
+\q1 \v 6 Quī patrem observābit, līberīs dēlectābitur,
+\q2 cumque supplicābit, exaudiētur.
+\q1 \v 7 Quī patrem honōrābit, vīvet diū;
+\q2 \v 8 et quī Dominum audiet, mātrem suam recreābit,
+\q2 et parentibus suīs, tamquam dominīs, serviet.
+\q1 \v 9 Et rē et verbīs cum omnī patientiā honōrā patrem tuum,
+\q2 ut ipse tibi bene precētur,
+\q2 \v 10 ejusque fausta precātiō perpetuō maneat.
+\q1 \v 11 Patris enim fausta precātiō stabilit līberōrum domōs;
+\q2 mātris vērō imprecātiō funditus eās dīruit.
+\b
+\q1 \v 12 Nōlī ex tuī patris dēdecore tibi glōriam quærere;
+\q2 nec enim tibi glōriæ est patris dēdecus.
+\q1 \v 13 Nam hominis glōria ex ejus honōre patris est,
+\q2 et probrōsa līberīs est māter īnfāmis.
+\q1 \v 14 Fīlī, subvenī tuō patrī in ejus senectūte,
+\q2 nēve eī acerbam vītam redditō,
+\q1 \v 15 et sī sēnsibus fuerit aliēnātus, ignōsce,
+\q2 et nē eum nōn honōrēs, summā ope cavētō.
+\q1 \v 16 Nam adhibita in patrem beneficentia nōn trādētur oblīviōnī,
+\q2 quīn tibi adversum peccāta cōnstruētur.
+\q1 \v 17 In tuīs rēbus adversīs recordābitur tuī,
+\q2 ut per serēnitātem gelū,
+\q2 sīc resolventur tua peccāta.
+\q1 \v 18 Ō quam impius est, quī patrem dēserit,
+\q2 et Dominō exsecrātus, quī mātrem suam inrītat!
+\b
+\q1 \v 19 Fīlī, rēs tuās cōmiter trānsige,
+\q2 et hominibus probīs cārus eris.
+\q1 \v 20 Quantō major es, tantō tē magis summitte,
+\q2 et ā Dominō grātiam inībis.
+\q1 Multī quidem præstantēs sunt et inlūstrēs;
+\q2 sed modestīs patefīunt arcāna.
+\q1 \v 21 Nam magna est Dominī potentia,
+\q2 et ā modestīs honōrātur.
+\q1 \v 22 Majōra ac difficiliōra tuīs vīribus
+\q2 nē quære aut scrūtāre.
+\q1 \v 23 Quæ tibi ā Deō præcepta sunt, ea sānctē meditāre,
+\q2 nec in multīs ejus operibus estō cūriōsus.
+\q2 Nōn enim tibi opus est, ut oculīs tuīs arcāna spectēs.
+\q1 \v 24 Quæ ad tua negōtia nōn pertinent, supervacuō cūrāre nōlī.
+\q2 \v 25 Nam plūra tibi quam prō hūmānō captū mōnstrāta sunt.
+\q1 \v 26 Multōs enim sua dēcēpit vāna persuāsiō,
+\q2 eōrumque mentēs labefactāvit opīniō prāva.
+\q1 (Pūpulīs orbus lūmine carēbis;
+\q2 itaque scientiam, cujus expers es, nē profitēre.)
+\b
+\q1 \v 27 Dūrus animus tandem malō multābitur,
+\q2 et quī perīculum amat, in eō perībit.
+\q1 \v 28 Animus duābus viīs ingrediēns successibus carēbit,
+\q2 et mala mēns in iīs offendet.
+\q1 \v 29 Dūrus animus labōribus gravābitur,
+\q2 et improbus peccāta peccātīs adjicit.
+\q1 \v 30 Persuāsiōnis superbōrum nūllum est remedium (eōrumque gressūs convellentur).
+\q2 Nam in iīs rādīcēs ēgit stirps nēquitiæ.
+\q1 \v 31 Prūdentum animus sententiās excōgitat,
+\q2 et audītōrum auris cupiditās est sapientum.
+\q1 \v 32 Sapiēns et intellegēns animus ā peccātīs sē abstinet
+\q2 et in jūstē factīs fēlīciter versātur.
+\b
+\q1 \v 33 Ut ārdentem ignem restinguit aqua,
+\q2 ita peccāta expiat beneficentia.
+\q1 \v 34 Quī grātiam refert, memor est futūrī,
+\q2 ita ut sī quandō lābātur, adminiculum inveniat.
+
+\c 4
+\q1 \v 1 Fīlī, pauperem vīctū nē dēfraudātō,
+\q2 nēve oculōs egēnōs differtō.
+\q1 \v 2 Ēsurientem hominem nē contrīstātō,
+\q2 nēve quemquam in ejus inopiā inrītāverīs.
+\q1 \v 3 Inrītātum animum nē īnsuper turbātō,
+\q2 nēve indigentī dōnāre differtō.
+\q1 \v 4 Supplicem adflīctum nē repudiātō,
+\q2 nēve ā paupere vultum āverterīs.
+\q1 \v 5 Ab egente oculōs nē āverterīs,
+\q2 nēve locum hominī dederīs dētestandī tē.
+\q1 \v 6 Nam sī tē ille exacerbātō animō dētestātus fuerit,
+\q2 exaudiet ejus precēs ejus creātor.
+\b
+\q1 \v 7 Præbē tē pauperum cœtuī amābilem,
+\q2 animumque tuum seniōrī et optimātī caput summitte.
+\q1 \v 8 Præbē aurem pauperī nōn gravātē,
+\q2 fungere officiō tuō, eīque amīcē et cōmiter respondē.
+\q1 \v 9 Līberā eum, cui fit injūria ab eō, quī īnfert injūriam;
+\q2 nēve parvum animum habeās in jūdicandō.
+\q1 \v 10 Estō pūpillīs ut pater,
+\q2 et eōrum mātrī prō virō;
+\q1 \v 11 et eris Suprēmō prō fīliō,
+\q2 quī tē plūs amābit quam tua ipsīus māter.
+\b
+\q1 \v 12 Sapientia fīliōs suōs extollit,
+\q2 suīque studiōsīs subvenit,
+\q2 et jūstitiæ viam præit.
+\q1 \v 13 Eam quī amat, vītam amat;
+\q2 et quī eī invigilant, voluptāte refercientur.
+\q1 \v 14 Ea potītus, glōriam cōnsequētur;
+\q2 et quōcumque īverit, fortūnābit Dominus.
+\q1 \v 15 Hanc quī colent, fānō ministrābunt,
+\q2 et ejus amātōrēs amat Dominus.
+\q1 \v 16 Sapientiæ quī obœdiet, gentēs jūdicābit;
+\q2 quīque eī operam dederit, tūtō habitābit.
+\q1 \v 17 Sī sē fīdum præstiterit, eam possidēbit,
+\q2 suīsque posterīs hērēditāriam relinquet.
+\q1 \v 18 Ea quidem prīmum cum eō aget oblīquē,
+\q2 \v 19 eīque metum ac formīdinem incutiet,
+\q2 et eum suā disciplīnā torquēbit,
+\q2 dōnec ejus animō fidem habeat.
+\q1 \v 20 Deinde ubi eum suō jūre temptāverit,
+\q2 rūrsus rēctā adgrediētur viā, exhilarābitque,
+\q2 \v 21 et eī arcāna sua dēteget,
+\q2 eumque scientiā et jūstitiæ prūdentiā locuplētābit.
+\q1 \v 22 Quod sī aberrāverit, eum dēseret,
+\q2 et in cāsum permittet.
+\b
+\q1 Fīlī, observā tempus, et cavē malum,
+\q2 \v 23 nēve tē dē tēmetipsō vērum dīcere pudeat.
+\q1 \v 24 Nam alius pudor peccātum adfert,
+\q2 alius glōriam grātiamque conciliat.
+\q1 \v 25 Nē persōnārum habētō ratiōnem, sī tuam salūtem amās;
+\q2 \v 26 nēve alterum ita vereāris, ut ea rēs tibi dētrīmentum adferat.
+\q1 \v 27 Cum est aliquis dēfendendus, ōrātiōnem nē cohibuerīs
+\q2 (nēve tuam cēlāverīs sapientiam, cum sit inlūstranda).
+\q1 \v 28 Nam ex sermōne verbīsque linguæ cognōscitur sapientia ac ērudītiō,
+\q2 et prūdentia et scientia et doctrīna ex ōrātiōne prūdentis,
+\q2 et ex jūstīs operibus firmitās.
+\q1 \v 29 Nōlī ūllō modō contrādīcere vēritātī,
+\q2 quīn tē, sī quid per imprūdentiam falsum dīxeris, pudeat.
+\q1 \v 30 Nē verēcundāre tuum peccātum cōnfitērī.
+\q2 \v 31 Nē obnītere contrā flūminis agmen;
+\q1 nēve tē hominī stultō substrāverīs.
+\q2 \v 32 Potentis persōnæ ratiōnem nē habētō;
+\q1 ad mortem usque dēcertā prō vēritāte,
+\q2 et vel cum vītæ perīculō contende prō jūstitiā,
+\q2 et Dominus Deus prō tē contrā tuōs inimīcōs prōpugnābit.
+\b
+\q1 \v 33 Nē linguā audāx,
+\q2 factīs autem ignāvus et remissus estō.
+\q1 \v 34 Nē estō domī tuæ quasi quīdam leō,
+\q2 nēve cerebrōsus domesticōs contunde, aut subditōs opprime.
+\q1 \v 35 Nē manum habētō ad accipiendum porrēctam,
+\q2 ad reddendum contractam.
+
+\c 5
+\q1 \v 1 Nōlī tuās spectāre facultātēs,
+\q2 nēve tibi ad vītam satis esse cōgitāverīs;
+\q2 nihil enim prōderunt tum, cum ad supplicium dēposcēris.
+\q1 \v 2 Nōlī tuæ libīdinī aut vīribus obsequī,
+\q2 animī tuī cupiditātibus obsequendō,
+\q1 nēve tē ita potentem esse cōgitēs, ut sīs īnsuperābilis.
+\q2 Nam tē vindex Dominus ulcīscētur.
+\b
+\q1 \v 3 Nē dīxerīs nihil tibi, quamvīs peccāverīs, accidisse;
+\q2 \v 4 Dominum enim esse lentum atque plācābilem;
+\q2 is vērō tē nōn sinet impūnītum.
+\q1 \v 5 Nē sēcūrus estō, peccāta peccātīs addendō;
+\q2 \v 6 nēve sīc cōgitēs: eum prō suā singulārī clēmentiā tuīs tot peccātīs esse veniam datūrum.
+\q1 \v 7 Cum enim ab eō et misericordia proficīscātur et īra,
+\q2 in nocentēs incumbit sævitia.
+\q1 \v 8 Nē cūnctāre ad Dominum redīre,
+\q2 nēve diem ex diē dūcās;
+\q2 \v 9 nam ex imprōvīsō prōdībit īra Dominī,
+\q2 ita ut negligendō perdāris, et ultiōnis tempore pereās.
+\b
+\q1 \v 10 Nē spectā facultātēs injūstās;
+\q2 nihil enim tibi prōderunt tum, cum ad pœnās petēris.
+\q1 \v 11 Neque quōlibet ventō ventilā,
+\q2 neque quālibet sēmitā gradere,
+\q2 tamquam bilinguis improbus.
+\q1 \v 12 In tuā certā sententiā viāque Dominī et scientiā firmus estō,
+\q2 et ūnus estō sermō tuus,
+\q2 verbaque pācāta atque jūsta sint tibi familiāria.
+\b
+\q1 \v 13 Estō et ad audiendum celer
+\q2 et ad respōnsum reddendum tardus.
+\q1 \v 14 Sī rem tenēs, alterī respondētō;
+\q2 sīn minus, ōs tuum manū comprimitō,
+\q2 nē indoctō sermōne turpiter capiāris.
+\q1 \v 15 In sermōne et decus inest et dēdecus,
+\q2 suaque hominī lingua ruīnæ est.
+\q1 \v 16 Cavē, sī tuam vītam amās, nē calumniātor vocēre,
+\q2 nēve tuā linguā īnsidiēris.
+\q1 \v 17 Nam cum fūrem comitētur pudor,
+\q2 bilinguem sequitur pænitentia et gravissima vituperātiō;
+\q2 et calumniātōrem odium, inimīcitiæ atque īnfāmia.
+\q1 \v 18 Nihil tantum tantillumve imprūdenter age.
+
+\c 6
+\q1 \v 1 Nōlī ex amīcō inimīcus fierī.
+\q2 Nōmen enim malum, probrum et dēdecus feret tālis improbus bilinguis.
+\b
+\q1 \v 2 Nē tē ipsum extollitō in animī tuī cōnsiliō,
+\q2 nē tē tuus animus quasi taurus quīdam discerpat,
+\q1 \v 3 tuaque folia dēpāscat, et frūctūs perdat,
+\q2 tēque tamquam āridam in silvīs arborem relinquat.
+\q1 \v 4 Nam improbus animus eum perdit, ā quō habētur,
+\q2 et inimīcōrum lūdibriō expōnit,
+\q2 ac in impiōrum sortem dēdūcit.
+\b
+\q1 \v 5 Suāve guttur multōs sibi conciliat amīcōs, et mītigat inimīcōs,
+\q2 linguaque diserta multum parat adfābilitātis.
+\q1 \v 6 Pācātōs habētō multōs,
+\q2 cōnsiliāriōs vērō ūnum dē mīlle.
+\q1 \v 7 Sī amīcum parās, perīclitātiōne parātō,
+\q2 et nē eī citō crēdiderīs.
+\q1 \v 8 Est enim aliquis amīcus, dum ipsī opportūnum est,
+\q2 quī in tuīs rēbus adversīs nōn persevēret.
+\q1 \v 9 Est amīcus, quī ad inimīcitiās et bellum trānsferātur,
+\q2 tuumque probrum dētegat.
+\q1 \v 10 Est et amīcus mēnsārum socius,
+\q2 quī in tuīs difficultātibus nōn maneat.
+\q1 \v 11 Rēbus quidem tuīs secundīs erit alter tū,
+\q2 et in tuōs domesticōs ūtētur lībertāte.
+\q1 \v 12 Quod sī fueris dējectus, erit tibi contrārius,
+\q2 sēque tuō cōnspectuī subtrahet.
+\q1 \v 13 Ab inimīcīs tuīs tē ipsum sēparā,
+\q2 et ab amīcīs cavē.
+\b
+\q1 \v 14 Fīdus amīcus, firmum præsidium;
+\q2 eum quī invenit, thēsaurum invenit.
+\q1 \v 15 Amīcum fidēlem nūlla rēs exæquat,
+\q2 nec ūllum aurī argentive pondus ejus fideī dignitātem æquiparat.
+\q1 \v 16 Fīdus amīcus salūtāris medicīna est et immortālitās;
+\q2 quem quidem inveniunt, quī Dominum reverentur.
+\q1 \v 17 Quī Dominum reverētur, rēctā ūtitur amīcitiā,
+\q2 adeō ut sit ille tamquam alter īdem.
+\b
+\q1 \v 18 Fīlī, ab ineunte ætāte expete disciplīnam,
+\q2 et usque ad cānōs sapientiam inveniēs.
+\q1 \v 19 Eam quasi arāns aut serēns adītō,
+\q2 et ejus bonōs frūctūs exspectātō.
+\q1 \v 20 Nam in ejus opere paululum labōrābis,
+\q2 et brevī ejus vēscēre prōventibus.
+\q1 \v 21 Ea est indocilibus perquam aspera,
+\q2 nec in eā manent excordēs,
+\q1 quippe quæ tam rigida sit iīs, quam est probātor lapis,
+\q2 ita ut eam abjicere nōn cūnctentur.
+\q1 \v 22 Iīs enim sapientia nōmine est,
+\q2 neque multīs est perspicua.
+\b
+\q1 \v 23 Audī, fīlī, et sententiam meam admitte,
+\q2 nec cōnsilium meum repudia.
+\q1 \v 24 Īnsere tuōs pedēs in ejus compedēs
+\q2 et collum in numellam.
+\q1 \v 25 Eam subjectō umerō tuō porta,
+\q2 nēve ejus gravāre vincula.
+\q1 \v 26 Ad eam tōtō animō accēde,
+\q2 tōtīsque vīribus viās ejus tenē.
+\q1 \v 27 Vestīgā et quære, et tibi cognōscētur;
+\q2 quā tū potītus, nē eam relīquerīs.
+\q1 \v 28 Ad extrēmum enim requiētem ejus inveniēs,
+\q2 tibique ea vertētur in voluptātem,
+\q1 \v 29 et erunt tibi ejus compedēs prō validō præsidiō solidōque fundāmentō,
+\q2 et numellæ prō amictū honōrificō.
+\q1 \v 30 Est enim aureō cōmpta mundō,
+\q2 ejusque vincula sunt textum hyacinthinum.
+\q1 \v 31 Eā prō amictū honestō vestiēris,
+\q2 et fēstæ corōnæ locō induēris.
+\b
+\q1 \v 32 Sī volueris, fīlī, ērudiēris;
+\q2 et sī animum adhibueris, cautus fīēs.
+\q1 \v 33 Sī libenter audieris, adipīscēre prūdentiam;
+\q2 et sī aurem præbueris, fīēs sapiēns.
+\q1 \v 34 In seniōrum cœtū versāre,
+\q2 et sī quis sapiēns est, huic tē adjunge.
+\q1 \v 35 Omnem dīvīnum sermōnem audīre velīs,
+\q2 nec tē scīta dicta fugiant.
+\q1 \v 36 Sī quem vīderis intellegentem, eī invigilātō,
+\q2 ejusque forium gradūs tuō pede teritō.
+\q1 \v 37 Dē Dominī præceptīs prōrsus cōgitā,
+\q2 ejusque mandāta adsiduē meditāre.
+\q1 \v 38 Is tibi mentem cōnfirmābit,
+\q2 cupientīque tibi sapientia dabitur.
+
+\c 7
+\q1 \v 1 Mala nē facitō,
+\q2 nē tē malum invādat;
+\q1 \v 2 abstinē ab injūstitiā,
+\q2 et recēdent ā tē mala.
+\q1 \v 3 Fīlī, nē sere in sulcōs injūstitiæ,
+\q2 nē septuplum inde metās.
+\b
+\q1 \v 4 Nec ā Dominō prīncipātum pete,
+\q2 nec ā rēge sēdem honōrificam.
+\q1 \v 5 Neque tē apud Dominum excūsā,
+\q2 utpote quī mentēs nōrit,
+\q2 neque apud rēgem sapientiam ostentā.
+\q1 \v 6 Nē studē jūdex fierī,
+\q2 nē injūriās ferre nōn possīs,
+\q2 nē forte potentis persōnam veritus,
+\q2 integritātī tuæ lābem inūrās.
+\b
+\q1 \v 7 Nē peccā in cīvitātis multitūdinem,
+\q2 nēve tē in turbam præcipitā.
+\b
+\q1 \v 8 Peccātum nē iterandō concatēnātō,
+\q2 nē ūnum quidem impūne lātūrus.
+\q1 \v 9 Nē cōgitāverīs suprēmum Deum tua quamlibet multa mūnera respectūrum
+\q2 et lībāmina acceptūrum.
+\q1 \v 10 Nē sīs animī pusillī in tuīs precibus,
+\q2 nēve benignē facere omīserīs.
+\b
+\q1 \v 11 Hominem animī ægritūdine labōrantem nē dērīdētō;
+\q2 est enim, quī et dēprimat et ēvehat, Deus animadversor.
+\q1 \v 12 Nē quid falsum māchināre contrā frātrem tuum,
+\q2 nēve quid tāle facitō in amīcum.
+\q1 \v 13 Nōlī ūllō modō mentīrī;
+\q2 nam mendāciī frequentātiō nihil adfert bonī.
+\q1 \v 14 In seniōrum cœtū nē garrītō,
+\q2 nec eandem rem in tuīs precibus iterātō.
+\b
+\q1 \v 15 Labōriōsum opus
+\q2 et conditam ā Suprēmō agricultūram nē ōderīs.
+\q1 \v 16 Nē tē ipsum ad improbōrum cœtum adgregā;
+\q2 animum tuum multum summitte;
+\q1 \v 17 mementō pœnam nōn abfutūram diū;
+\q2 nam impiōrum supplicium ignis est atque vermēs.
+\b
+\q1 \v 18 Amīcum reī quamvīs excellentis causā nē permūtātō,
+\q2 nec germānum frātrem vel aurō Ophīriō.
+\q1 \v 19 Sapiente bonāque uxōre nē excide,
+\q2 quam Dominī metuentem sortītus sīs;
+\q2 nam ejus pudīcitiæ grātia plūris est quam aurum.
+\q1 \v 20 Nē male tractāverīs famulum fidēliter operantem
+\q2 aut sē ipsum impendentem mercēnārium.
+\q1 \v 21 Bonum famulum animō cārum habētō,
+\q2 nē eum lībertāte dēfraudāverīs.
+\b
+\q1 \v 22 Sunt tibi pecora, ea cūrātō;
+\q2 et sī tibi sunt ūtilia, maneant tibi.
+\q1 \v 23 Sunt tibi nātī, eōs docētō,
+\q2 eōrumque cervīcem ā puerīs flectitō.
+\q1 \v 24 Sunt tibi fīliæ, eārum corpus observātō,
+\q2 nec iīs hilarem vultum præbētō.
+\q1 \v 25 Ēlocā fīliam, et magnum opus perēgeris,
+\q2 et eam virō prūdentī trāditō.
+\q1 \v 26 Uxōrem habēs ex animī tuī sententiā, nē eam repudiāverīs,
+\q2 neque tē invīsæ crēdiderīs.
+\b
+\q1 \v 27 Tōtō corde patrem tuum honōrātō,
+\q2 nēve mātris dolōrēs oblīvīscere.
+\q1 \v 28 Mementō tē per eōs nātum,
+\q2 nōn posse iīs parem grātiam referre.
+\b
+\q1 \v 29 Tōtō animō reverēre Dominum,
+\q2 et sacerdōtēs ejus suspice.
+\q1 \v 30 Tōtīs vīribus dīlige creātōrem tuum,
+\q2 nēve sacrōs ejus ministrōs dēseruerīs.
+\q1 \v 31 Dominum verēre, et sacerdōtēs honōrā,
+\q2 iīsque suam portiōnem tribue, ut tibi præceptum est:
+\q2 \v 32 prīmitiās, piāculāria, porrectītiōs armōs,
+\q2 lūstrālēs victimās sacrōrumque prīmitiās.
+\b
+\q1 \v 33 Tum pauperibus manum porrige,
+\q2 ut perfecta sit tua līberālitās ac mūnificentia.
+\q1 \v 34 Grāta est apud mortālēs omnēs largītiō;
+\q2 nē mortuō quidem līberālitātem dēnegāverīs.
+\q1 \v 35 Nē dēestō plōrantibus, quō minus eōs cōnsōlēre,
+\q2 et cum lūgentibus lūgētō.
+\q1 \v 36 Ægrōtum vīsere nē pigrēre;
+\q2 nam ob tālia cārus eris.
+\q1 \v 37 In omnibus tuīs negōtiīs mementō exitūs tuī,
+\q2 et numquam peccābis.
+
+\c 8
+\q1 \v 1 Nē pugnā cum homine potente,
+\q2 nē in ejus manūs incidās.
+\q1 \v 2 Nē contende cum locuplēte homine,
+\q2 nē tē præponderet.
+\q2 \v 3 Multōs enim perdidit aurum et argentum,
+\q2 etiamque rēgum mentēs distrāxit ac dēprāvāvit.
+\q1 \v 4 Nē pugnā cum homine linguācī,
+\q2 nēve ejus ignem linguīs cōnfercītō.
+\b
+\q1 \v 5 Nē collūde cum indoctō,
+\q2 nē dēdecorentur majōrēs tuī.
+\q1 \v 6 Nē convīcium dīcitō hominī ab improbitāte recēdentī;
+\q2 mementō nōs omnēs esse in crīmine.
+\q1 \v 7 Hominem in ejus senectūte nē spernitō;
+\q2 etenim ex nōbīs sunt, quī cōnsenēscunt.
+\q1 \v 8 Ob inimīcum tuum mortuum nē gaudētō,
+\q2 memor omnēs obīre nōs.
+\b
+\q1 \v 9 Nē omittitō senum sapientum sermōnēs,
+\q2 et in eōrum versāre sententiīs.
+\q2 \v 10 Nam ab iīs discēs sapientiam scītamque doctrīnam
+\q2 et commodē ministrāre magnātibus.
+\q1 \v 11 Senum sermōnēs nē prætermitte;
+\q2 didicērunt enim ipsī ā patribus suīs.
+\q2 \v 12 Itaque ab iīs prūdentiam discēs
+\q2 et tempestīvē respōnsum dare.
+\b
+\q1 \v 13 Nē incende carbōnēs improbī, eum arguēns,
+\q2 nē ejus peccātōrum igneā flammā cōnflagrēs.
+\q1 \v 14 Nōlī contumēliōsō nōn adsurgere,
+\q2 nē quasi īnsidiātōrem corporī tuō conlocēs.
+\q1 \v 15 Nē mūtuātō hominī tē potentiōrī;
+\q2 quod sī mūtuāveris, prō āmissō habētō.
+\q1 \v 16 Nē fidejubētō suprā vīrēs tuās;
+\q2 quod sī fidejusseris, estō sollicitus perinde ac solūtūrus.
+\q1 \v 17 Cum jūdice nē lītigā;
+\q2 nam secundum eum fīet jūdicium.
+\q1 \v 18 Cum audāce iter nē facitō,
+\q2 nē tibi sit gravis;
+\q2 nam ipse arbitrātū suō aget,
+\q2 et tū simul per ejus āmentiam perībis.
+\q1 \v 19 Cum īrācundō pugnam nē commīserīs,
+\q2 nēve cum eō dēserta peragrāverīs;
+\q2 nam sanguinem prō nihilō dūcit,
+\q2 et ubi aberit auxilium, prōsternet tē.
+\b
+\q1 \v 20 Cum stultō cōnsilium nē initō;
+\q2 nec enim rem continēre poterit.
+\q1 \v 21 Cōram aliēnō nihil arcānī fēcerīs;
+\q2 nescīs enim, quid dēsignātūrus sit.
+\q1 \v 22 Ūllī hominī mentem tuam nē aperī,
+\q2 nē tibi falsam referat grātiam, convīciumque faciat.
+
+\c 9
+\q1 \v 1 Conjugī, quam complectēris, nē obtrectātō,
+\q2 nēve contrā tē ipsum malam disciplīnam docētō.
+\q1 \v 2 Uxōrī animum tuum nē addīcitō,
+\q2 ita ut potestātem tuam superscandat ad tuum dēdecus.
+\q1 \v 3 Meretrīcantī mulierī nē occurritō,
+\q2 nē forte in ejus laqueōs incidās.
+\q1 \v 4 Fidicinam nē frequentātō, nēve audītō,
+\q2 nē ejus capiāris artibus.
+\q1 \v 5 Virginem nē contemplāre,
+\q2 nē ea tibi crīminī sit et dētrīmentō.
+\q1 \v 6 Scortīs animum tuum nē addīcitō,
+\q2 nē et tē et tuam perdās hērēditātem.
+\q1 \v 7 Nē circumspice per urbis vīcōs,
+\q2 nec per ejus īnfrequentia loca vagāre;
+\q1 \v 8 āverte ā muliere fōrmōsā oculōs,
+\q2 nec aliēnam contemplāre pulchritūdinem.
+\q1 \v 9 Mulieris pulchritūdine multī dēceptī sunt,
+\q2 atque ex eā amor ut ignis exārdēscit.
+\q1 \v 10 Omnis impudīca mulier, quasi stercus in viā,
+\q2 ab omnibus prætereuntibus conculcābitur.
+\q1 \v 11 Multī, mulieris aliēnæ faciem admīrātī, nēquam factī sunt;
+\q2 conloquium enim illīus quasi ignis exārdēscit.
+\q1 \v 12 Cum marīta muliere omnīnō nē sedētō,
+\q2 \v 13 nēve cum eā in convīviō accumbitō,
+\q2 nēve vīnō commercium cum eā habētō,
+\q2 nē forte ad eam tuus inclīnet animus,
+\q2 atque ita adfectū tuō prōlābāris in perniciem.
+\b
+\q1 \v 14 Amīcum veterem nē dēseritō;
+\q2 nam recēns eī pār nōn est.
+\q1 \v 15 Vīnum novum, amīcus novus:
+\q2 sī inveterāverit, id cum voluptāte bibēs.
+\b
+\q1 \v 16 Improbī glōriæ et opibus nē invidētō;
+\q2 nescīs enim, quis sit futūrus ejus exitus.
+\q1 \v 17 Improbōrum prosperitās tibi nē placeat;
+\q2 mementō eōs nōn esse ad orcum usque pœnās ēvāsūrōs.
+\b
+\q1 \v 18 Procul abestō ab homine, quī potestātem habet interficiendī,
+\q2 et nōn eris mortis timōre dubius.
+\q1 \v 19 Quod sī ad eum accesseris, nē dēlinquitō,
+\q2 nē tibi vītam adimat.
+\q1 \v 20 Cognōsce tē per mediās meāre pedicās
+\q2 et per urbium pinnās ingredī.
+\b
+\q1 \v 21 Prō virīlī aliōs explōrātō,
+\q2 et cum sapientibus cōnsultātō,
+\q1 cumque prūdentibus conloquia cōnfertō,
+\q2 et dē Suprēmī lēge tuus sit omnis sermō.
+\q1 \v 22 Virī bonī sint tibi convīvæ,
+\q2 et in Dominī metū sit tua glōriātiō.
+\b
+\q1 \v 23 Dē manū artificum laudātur opus,
+\q2 et dē ōrātiōne suā populī gubernātor,
+\q2 et dē prūdentiā senīlis ōrātiō.
+\q1 \v 24 Formīdolōsus est in cīvitāte linguāx homō,
+\q2 et temerārius ōrātiōne suā invīsus est.
+
+\c 10
+\q1 \v 1 Rēctor sapiēns populum suum docet,
+\q2 et prūdentis prīncipātus est ōrdinātus.
+\q1 \v 2 Quālis populī rēctor est, tālēs et ejus ministrī;
+\q2 et quālis est urbis gubernātor, tālēs sunt omnēs ejus incolæ.
+\q1 \v 3 Rēx imperītus perdit suum populum,
+\q2 et potentum prūdentiā frequentātur urbs.
+\q1 \v 4 In Dominī manū terræ potestās est,
+\q2 quī eī, quem expedit, opportūnē præficit.
+\q1 \v 5 In Dominī manū est hominis prosperitās,
+\q2 īdemque suam litterātōrum persōnīs glōriam tribuit.
+\b
+\q1 \v 6 Ūllam ob inīquitātem alterī nē īrāscere,
+\q2 nēve quidquam per injūriam facitō.
+\q1 \v 7 Invīsa et Dominō et hominibus est superbia,
+\q2 et utrīque injūsta facinora āversantur.
+\q1 \v 8 Propter injūriās enim et contumēliās et fraude partās opēs
+\q2 rēgnum ab aliā ad aliam gentem trānsfertur.
+\q1 \v 9 Nam avārō nihil est scelestius,
+\q2 nihil est inīquius quam amāre pecūniam;
+\q1 \v 10 is enim etiam animam vēnālem habet,
+\q2 quippe quī in vītā omnem hūmānitātis adfectum abjēcerit.
+\q1 \v 11 Omnis potentātus brevis vīta est;
+\q2 languor prōlixior gravat medicum.
+\q1 \v 12 Longum morbum præcīdit medicus,
+\q2 et hodiē rēx, crās moriētur.
+\q1 \v 13 Quid terra superbit et cinis,
+\q2 cum mortuī hominis hērēditās serpentēs sint et bēstiæ et vermēs?
+\q1 \v 14 Superbiæ caput est hominem ā Dominō dēficere
+\q2 et animum ā creātōre suō āvocāre;
+\q1 \v 15 nam peccātī caput est superbia,
+\q2 et quī eā præditus est, nefāria dēsignat,
+\q2 dōnec tandem ēvertātur.
+\q1 \v 16 Proptereā dēturpat Dominus fastus malōrum,
+\q2 eōsque ēvertit ad extrēmum.
+\q1 \v 17 Solia superbōrum prīncipum dēturbat Dominus,
+\q2 eōrumque locō mānsuētōs conlocat.
+\q1 \v 18 Superbārum gentium stirpem exstirpat Dominus,
+\q2 et prō iīs humilēs glōriōsē plantat.
+\q1 \v 19 Gentium regiōnēs ēvertit Dominus,
+\q2 et eās ex terrā funditus abolet.
+\q1 \v 20 Eōs tollit atque perdit,
+\q2 et eōrum memoriam ex terrīs aufert.
+\q1 \v 21 Superbōrum memoriam Deus abolet,
+\q2 et memoriam relinquit eōrum, quī sunt animō modestī.
+\q1 \v 22 Nec hominibus superbia,
+\q2 nec furiōsa īra generī mulierum creāta est.
+\b
+\q1 \v 23 Honesta prōgeniēs est, scīlicet hominis prōgeniēs;
+\q2 honesta prōgeniēs est, scīlicet Dominum reverentēs.
+\q1 Turpis prōgeniēs est, scīlicet hominis prōgeniēs;
+\q2 turpis prōgeniēs est, scīlicet quī præcepta violant.
+\q1 Certa prōgeniēs sunt, quī reverentur Dominum,
+\q2 et honesta planta, quī eum amant.
+\q1 (Turpis prōgeniēs sunt, quī lēgem negligunt;
+\q2 vāna prōgeniēs, quī præcepta violant.)
+\q1 \v 24 Inter frātrēs, quī iīs præest, honōrābilis est;
+\q2 et quī Dominum reverētur, apud ipsum.
+\q1 Nē dēficiat imperium, obstat Dominī metus;
+\q2 dūritiā vērō et superbiā imperium āmittitur.
+\q1 \v 25 Et dīvitis et inlūstris et pauperis glōriātiō
+\q2 esse dēbet Dominī metus.
+\q1 \v 26 Nec prūdentem pauperem nōn honōrārī,
+\q2 nec dīvitem improbum honōrārī æquum est.
+\q1 \v 27 Summātēs et gubernātōrēs et potentēs honōrantur;
+\q2 sed eōrum nūllus major est reverente Dominum.
+\q1 \v 28 Sapientī servō līberī serviunt,
+\q2 et vir prūdēns ac docilis, cum docētur, nōn fremit;
+\q2 et imperītus nōn honōrābitur.
+\b
+\q1 \v 29 Nē verēcundāre opus tuum facere,
+\q2 nēve ita glōriōsus estō difficilī tempore.
+\q1 \v 30 Præstat, quī operātur, et omnibus abundat,
+\q2 quam quī glōriōsus eget vīctū.
+\q1 \v 31 Fīlī, mānsuētūdine persōnam tuam honestātō,
+\q2 et eī prō ejus dignitāte honōrem conciliātō.
+\q1 \v 32 Peccantem contrā suam ipsīus persōnam quis excūset?
+\q2 aut quis suam ipsīus vītam īnfāmantem honōret?
+\b
+\q1 \v 33 Pauper ob scientiam religiōnemque suam,
+\q2 dīves ob suās dīvitiās honōrātur.
+\q1 \v 34 Quī vērō honōrātur in paupertāte, quantō magis, sī esset in dīvitiīs?
+\q2 Et quī īnfāmis est in dīvitiīs, quantō foret in paupertāte magis?
+
+\c 11
+\q1 \v 1 Sapientia humilium caput extollit,
+\q2 et eōs inter optimātēs conlocat.
+\b
+\q1 \v 2 Nē virum ob ejus pulchritūdinem laudāverīs;
+\q2 nē hominem ob ejus fōrmam abhorruerīs.
+\q1 \v 3 Cum volucrum minima sit apis,
+\q2 ejus frūctus dulcēdinis prīmās tenet.
+\q1 \v 4 In amictū vestium nē glōriāre,
+\q2 nec cum in honōre es, efferāris;
+\q1 nam sōlīus Suprēmī Dominī opera mīrābilia sunt et glōriōsa et occulta,
+\q2 ignōtāque ejus facta apud hominēs.
+\q1 \v 5 Multī tyrannī sēdērunt humī,
+\q2 et nōn nēmō præter opīniōnem diadēma gestāvit.
+\q1 \v 6 Multī potentēs magnam subiērunt īnfāmiam,
+\q2 et honōrātī in aliōrum manūs trāditī sunt.
+\b
+\q1 \v 7 Priusquam explōrāveris, nē reprehende;
+\q2 cognōsce prius, deinde jūre objūrgātō.
+\q1 \v 8 Antequam audieris, nē respondē,
+\q2 nēve mediōs sermōnēs interpellā.
+\q1 \v 9 Dē rē, quæ tua nihil interest, nē contende,
+\q2 nēve in improbōrum jūdiciō cōnsīde.
+\b
+\q1 \v 10 Fīlī, nē labōrēs multa congerere;
+\q2 sī enim abundāveris, nōn eris innocēns;
+\q1 et sī persecūtus fueris, nōn adsequēris,
+\q2 neque sī aufūgeris, effugiēs.
+\q1 \v 11 Est, quī labōrat et mōliātur et satagat,
+\q2 quī tamen tantō magis indiget.
+\q1 \v 12 Est tardus et opis indigus vīribusque dēstitūtus,
+\q2 quī tamen in paupertāte abundat,
+\q1 \v 13 eumque Dominus benignīs respicit oculīs,
+\q2 et ex humilitāte attollit
+\q1 et ejus caput ex calamitāte ēvehit,
+\q2 ita ut eum spectantēs admīrentur multī, Deumque prædicent.
+\b
+\q1 \v 14 Bona et mala, vīta et mors,
+\q2 paupertās et dīvitiæ ā Dominō proficīscuntur.
+\q1 \v 15 Ā Dominō item sapientia ac scientia lēgisque perītia,
+\q2 tum cāritās et bene morāta vīta.
+\q1 \v 16 (Scelerōsīs cognāta sunt error et tenebræ;
+\q2 et quī sibi placent in vitiīs, in prāvitāte cōnsenēscunt.)
+\q1 \v 17 Dominī līberālitās permanet piīs,
+\q2 ejusque favor fēlīciter perpetuātur.
+\b
+\q1 \v 18 Est, quī dīligentiā et tenācitāte dītēscat,
+\q2 cujus mercēdis condiciō ea est,
+\q1 \v 19 quod dum sē nactum esse quiētem dīcet
+\q2 et nunc suīs epulātūrum bonīs,
+\q1 \v 20 nescius quod tempus ventūrum sit,
+\q2 relinquet aliīs ea, et moriētur.
+\q1 \v 21 Māne in condiciōne tuā, et in eā versāre,
+\q2 ac in opere tuō cōnsenēsce.
+\b
+\q1 \v 22 Improbōrum facta nē mīrāre;
+\q2 fidem habē Dominō, et in labōre tuō persevērā;
+\q1 \v 23 nam Dominō facile est
+\q2 citō repente dītāre pauperem.
+\q1 \v 24 Dominus favōre suō ad piōrum mercēdem festīnat,
+\q2 brevīque tempore favōrem suum germinat.
+\b
+\q1 \v 25 Nē dīxerīs: “Quis est ūsus meī,
+\q2 aut quænam mihi deinceps erunt bona?”
+\q1 \v 26 Nēve dīxerīs: “Satis habeō, multaque possideō,
+\q2 et quid deinceps in vītā malī patiar?”
+\q1 \v 27 Bonōrum tempore nē immemor estō malōrum,
+\q2 et malōrum tempore mementō bonōrum.
+\q1 \v 28 Facile est enim Dominō obitūs tempore
+\q2 hominī digna factīs præmia solvere.
+\q1 \v 29 Temporis difficultās oblīviōnem adfert dēliciārum,
+\q2 et in hominis interitū est ejus operum patefactiō.
+\q1 \v 30 Ante obitum nēminem beātum dīxerīs,
+\q2 atque ex suīs nātīs cognōscitur vir.
+\b
+\q1 \v 31 Nē quemvīs hominem domum tuam intrōdūcitō;
+\q2 nam multæ sunt malitiōsōrum īnsidiæ.
+\q1 \v 32 Ut enim ērūctant præcordia fœtidōrum,
+\q2 utque capta perdīx conjicitur in caveam,
+\q2 et ut caprea in laqueum,
+\q1 ita superbī animus, tamquam speculātor, cāsum observat.
+\q1 \v 33 Nam bona in mala convertēns īnsidiātur
+\q2 et laudābilibus lābem īnfert.
+\q1 \v 34 Ut ex ūnā ignis scintillā fit multa prūna,
+\q2 ita ab ūnō malitiōsō fit multus sanguis,
+\q2 et improbus homō sanguinī īnsidiātur.
+\q1 \v 35 Ā maleficō (fabricātur enim mala) cavētō,
+\q2 nē tibi notam inūrat æternam.
+\q1 \v 36 Aliēnum in contubernium admitte,
+\q2 et tē turbīs ēvertet,
+\q2 ac tuīs ipsīus bonīs prīvābit.
+
+\c 12
+\q1 \v 1 Sī benefacis, cognōsce, cui faciās,
+\q2 et multam inībis tuīs benefactīs grātiam.
+\q1 \v 2 Piīs benefacitō, et magnum cōnsequēre præmium,
+\q2 sī nōn ab ipsīs, at ā Suprēmō.
+\q1 \v 3 Nōn sunt bona persevērantī in malīs
+\q2 et egentibus nōn largientī;
+\q1 cum Suprēmus improbōs odiō habeat, et resipīscentium misereātur,
+\q2 \v 4 largīre piō, et nē subvenī improbō;
+\q1 benefac inopī, et nē impiō largīre;
+\q2 quīn eum vīctū prohibē, nēve eī largīre,
+\q2 nē tē per ea opprimat.
+\q1 \v 5 Nam bis tantum malōrum cōnsequēre,
+\q2 quantumcumque bonōrum in eum contuleris,
+\q1 \v 6 sīquidem Suprēmus improbōs ōdit,
+\q2 et impiīs pœnās inrogābit,
+\q2 quōs in gravissimī suppliciī diem reservat.
+\q1 \v 7 Largīre bonīs,
+\q2 nēve improbīs succurre.
+\b
+\q1 \v 8 Nec secundīs rēbus dīgnōscitur amīcus,
+\q2 nec adversīs latet inimīcus.
+\q1 \v 9 Secundā hominis fortūnā ejus inimīcī dolent;
+\q2 adversā etiam amīcus abscēdit.
+\q1 \v 10 Inimīcō tuō numquam crēdiderīs;
+\q2 nam quāle ærūginōsum æs, tālis est ejus malitia.
+\q1 \v 11 Et quamvīs sēsē dējiciat, ac summissē gerat,
+\q2 adverte animum, et ab illō cavē,
+\q1 et eris eī perinde, ac quī speculum exterseris,
+\q2 cognōscēsque eum tandem nōn ærūginōsum.
+\q1 \v 12 Eum apud tē ipsum nē statuerīs,
+\q2 nē tē ēversō, in locum tuum subeat.
+\q1 Eum tibi ad dextram nē conlocāverīs,
+\q2 nē tuam cōnētur occupāre sēdem,
+\q1 tandemque dicta mea recognōscās,
+\q2 et tē mea verba remordeant.
+\b
+\q1 \v 13 Quis misereātur incantātōris ā serpente ictī?
+\q2 aut ūllīus, quī ad bēstiās accesserit?
+\q1 itidem etiam ejus, quī hominem improbum adierit,
+\q2 sēque ejus peccātīs admiscuerit?
+\q1 \v 14 Ūnam hōram tēcum in statū jūstō permanēbit;
+\q2 quod sī nūtāveris, nōn dūrābit.
+\q1 \v 15 Labrīs quidem suāvibus ūtētur inimīcus,
+\q2 et multum garriet, et tēcum bellā ōrātiōne aget,
+\q2 \v 16 et oculīs illacrimābit;
+\q1 sed mente dēlīberābit dē tē in foveam præcipitandō;
+\q2 quod sī tempus fuerit nactus, nōn explēbitur sanguine.
+\q1 \v 17 Mala sī tibi acciderint, eum ibi priōrem tē reperiēs,
+\q2 \v 18 atque is, opitulārī sē simulāns, tibi calcem supplantābit.
+\q1 \v 19 Caput suum quassābit, et manibus plaudet,
+\q2 et multa garriet, et persōnam suam mūtābit.
+
+\c 13
+\q1 \v 1 Quī picem tangit, contāminātur eā;
+\q2 et quī cum superbō commūnicat, fit ejus similis.
+\q1 \v 2 Gravius quam prō tē onus nē subīverīs,
+\q2 nēve cum potentiōrī tē aut dītiōrī commūnicā.
+\q1 \v 3 Quid commūnicet olla cum ahēnō?
+\q2 In quod sī offenderit ea, cōnfringētur.
+\q1 \v 4 Dīves etiam, cum fēcit injūriam, minātur;
+\q2 pauper etiam, cum passus est injūriam, supplicet oportet.
+\q1 \v 5 Sī ūtilis eris, īnserviet tibi;
+\q2 sīn egēbis, dēseret tē.
+\q1 \v 6 Sī habēbis, vīvet tēcum,
+\q2 tēque exināniet, nec ipse labōrābit.
+\q1 \v 7 Egēns tuī tē dēcipiet,
+\q2 tibi adrīdēbit, spemque dabit,
+\q2 et pulchrē adloquētur.
+\q1 \v 8 “Ecquā tibi rē opus est?” inquiet;
+\q2 sed tē parasītandō turpiter illūdet,
+\q2 dōnec tē bisque terque exināniat,
+\q2 et ad extrēmum etiam irrīdeat.
+\q1 Posteā tē spectābit, et dēseret,
+\q2 et caput suum adversum tē quassābit.
+\q1 \v 9 Summitte tē Deō,
+\q2 et ejus manūs exspectā.
+\b
+\q1 \v 10 Cavē, nē mente fallāris,
+\q2 aut āmentiā tuā adflīgāris.
+\q1 \v 11 Nōlī humilis esse in sapientiā tuā,
+\q2 nē dēpressus in stultitiam, sēdūcāris.
+\q1 \v 12 Advocātus ā potente, fac, ut refugiās,
+\q2 et tantō tē magis advocābit.
+\q1 \v 13 Nē ingere tē, nē repellāris;
+\q2 nēve procul absiste, nē trādāris oblīviōnī.
+\q1 \v 14 Nē studē cum eō conloquī,
+\q2 nēve plūribus ejus verbīs crēde;
+\q1 multō enim sermōne temptābit tē,
+\q2 et quasi adrīdēns arcāna tua rīmābitur.
+\q1 \v 15 Immisericors observābit tua verba,
+\q2 nec ā lædendō et vinculīs abstinēbit.
+\q1 \v 16 Observā, et dīligenter operam dā, ut audiās;
+\q2 nam in perīculō versāris.
+\q1 \v 17 Atque illīs audītis verbīs, simulā somnum,
+\q2 et tamen vidē et vigilā.
+\q1 \v 18 Per omnem vītam tuam amā Deum,
+\q2 et ad salūtem tuam invocā.
+\b
+\q1 \v 19 Omne animal suī simile dīligit,
+\q2 \v 20 et omnis homō alterum;
+\q1 dēnique omnia animālia cum suō genere congregantur,
+\q2 et suī similibus conjunguntur hominēs.
+\q1 \v 21 Quid commūne lupō cum agnō?
+\q2 Sīc improbō cum piō.
+\q1 \v 22 Quæ pāx hyænæ cum cane?
+\q2 Quæ pāx dīvitī cum paupere?
+\q1 \v 23 Ut præda leōnum silvestrēs asinī sunt in saltibus,
+\q2 sīc dīvitum pābula pauperēs.
+\q1 \v 24 Ut invīsa superbō humilitās,
+\q2 ita invīsus est dīvitī pauper.
+\b
+\q1 \v 25 Dīves nūtāns cōnfirmātur ab amīcīs;
+\q2 at humilis lāpsus īnsuper ab amīcīs repellitur.
+\q1 \v 26 Dīvitis, sī dēlīquerit, multī sunt adjūtōrēs,
+\q2 quī etiam nefāria locūtum dēfendant.
+\q1 \v 27 Humilis, sī dēlīquit, etiam objūrgātur;
+\q2 sī doctē verba facit, nōn datur eī locus.
+\q1 \v 28 Dīvite loquente, silent omnēs,
+\q2 et ejus ōrātiōnem ad nūbila extollunt;
+\q1 \v 29 pauper sī loquitur, dīcunt: “Quis iste est?”
+\q2 Quod sī offenderit, eum etiam ēvertunt.
+\b
+\q1 \v 30 Bonæ sunt dīvitiæ, quibus cōnscia nōn inest improbitās;
+\q2 et mala paupertās in impiōrum domibus.
+\b
+\q1 \v 31 Hominis cor ejus vultum mūtat,
+\q2 modō ad lætitiam, modō ad mærōrem.
+\q1 \v 32 Cordis indicium in rēbus prosperīs est vultus hilaris,
+\q2 et labōriōsæ cōgitātiōnēs sententiārum commentātiō est.
+
+\c 14
+\q1 \v 1 Fēlīx homō, quī nec ōre dēlinquit,
+\q2 nec peccātī dolōre angitur.
+\q1 \v 2 Fēlīx, quem suus nōn damnat animus,
+\q2 quīque suā spē nōn excidit.
+\b
+\q1 \v 3 Hominem sordidum nōn decent dīvitiæ,
+\q2 et hominī invidō quōrsum pecūniæ?
+\q1 \v 4 Quī dēfraudandō suō geniō injūstē congerit, aliīs congerit,
+\q2 ejusque bonīs luxuriābuntur aliī.
+\q1 \v 5 Quī ipse sibi malus est, cui bonus erit,
+\q2 cum ipse suīs rēbus nōn oblectētur?
+\q1 \v 6 Quī sibimet invidet, eō nēmō nēquior est;
+\q2 atque hoc est ejus malignitātis præmium.
+\q1 \v 7 Quod sī bene facit, dolēns nōlēnsque facit,
+\q2 et tandem malignitātem suam patefacit.
+\q1 \v 8 Nēquam est, oculīs quī invidet,
+\q2 vultum āvertit, et hominēs dēspicit.
+\q1 \v 9 Avārī oculus nūlla condiciōne explētur,
+\q2 et malignī inīquitās ejus animum tābefacit.
+\q1 \v 10 Malignus oculus in pāne invidus,
+\q2 et in suā mēnsā indigēns.
+\b
+\q1 \v 11 Fīlī, prō eō, quod habēs, benefac tibi ipsī,
+\q2 et Dominō mūnera dignē lībātō,
+\q1 \v 12 memor nōn tardātūram mortem
+\q2 nec tibi statum fātī tempus esse dēclārātum.
+\q1 \v 13 Antequam obeās, amīcō benefac,
+\q2 eīque prō tuīs facultātibus subministrā atque largīre.
+\q1 \v 14 Nē carētō suāvī tempore,
+\q2 neu tē bonæ cupiditātis sors præterfugiat.
+\q1 \v 15 Nempe tuōs labōrēs aliīs
+\q2 et ægrē quæsīta sortis dīvīsiōnī relinquēs.
+\q1 \v 16 Dā et accipe, animumque sānctum habē.
+\q1 Ante obitum tuum exercē līberālitātem;
+\q2 \v 17 nec enim est apud īnferōs alimentum quærendum.
+\q1 \v 18 Omne animal vestis mōre veterāscit;
+\q2 est enim ab omnī æternitāte fātāle mortem obīre.
+\q1 \v 19 Ut virentia in frondōsā arbore folia
+\q2 alia dēcidunt, alia nāscuntur,
+\q1 ita carnis et sanguinis genus
+\q2 aliud obit, aliud gignitur.
+\q1 \v 20 Omne opus putrēscēns dēficit,
+\q2 et ejus auctor post id discēdit.
+\q1 \v 21 Omne vērō ēgregium opus ēvādet,
+\q2 et ejus auctor per id decorābitur.
+\b
+\q1 \v 22 Beātus homō, quī sapienter honesta meditātur,
+\q2 quī prūdenter et sānctē disputat,
+\q1 \v 23 quī sapientiæ viās mente cōgitat,
+\q2 et arcāna perpendit.
+\q1 Īnsequere eam ā tergō tamquam explōrātor,
+\q2 et in ejus īnsidiāre dīverticulīs.
+\q1 \v 24 Quī per ejus fenestrās īnspicit,
+\q2 et prō foribus ejus auscultat,
+\q1 \v 25 quī juxtā ejus domum dīversātur,
+\q2 et (fīxō in ejus parietibus pālō) propter eam tabernāculum suum conlocat,
+\q2 \v 26 is perpetuō versābitur in dēversōriō bonōrum;
+\q1 suōs nātōs illīus tūtēlæ committet,
+\q2 sub ejusque rāmīs dēget;
+\q1 \v 27 per eam ab ārdōre prōtegētur,
+\q2 et in ejus glōriā versābitur.
+
+\c 15
+\q1 \v 1 Quī Dominum metuit, rēctē facit;
+\q2 et quī lēgem tenet, sapientiam comprehendit,
+\q1 \v 2 eaque illī tamquam honesta māter occurrit,
+\q2 et eum quasi uxor virgō ducta excipit.
+\q1 \v 3 Hæc eum vītæ ac prūdentiæ pābulō pāscit,
+\q2 et eī salūtāris sapientiæ pōtiōnem bibere dat.
+\q1 \v 4 Eā firmātus atque nīxus
+\q2 haudquāquam labefactātur ac frūstrātur.
+\q1 \v 5 Hæc eum suprā aliōs extollit,
+\q2 et in mediā cōntiōne ōs ejus aperit,
+\q1 eumque sapientiæ et prūdentiæ spīritū replet,
+\q2 et glōriæ amictū vestit.
+\q1 \v 6 Eī voluptātem et lætitiæ corōnam comparat,
+\q2 et nōmen æternum conciliat.
+\q1 \v 7 Nōn eam comprehendunt indocilēs hominēs;
+\q2 nōn improbī vident:
+\q1 \v 8 abest ā superbiā dolōque procul,
+\q2 nec ejus meminērunt hominēs mendācēs.
+\q1 At vērācēs per eam tantum cōnsequuntur,
+\q2 ut usque ad Deī cognitiōnem prōficiant.
+\b
+\q1 \v 9 Nōn est honesta laus in ōre improbī,
+\q2 quippe quæ ā Dominō nōn proficīscātur.
+\q1 \v 10 Nam et ā Deō proficīscitur sapientia,
+\q2 et per sapientiam prōnūncianda laus est;
+\q1 quæ laus ubi in ōre fidēlī multa est,
+\q2 Dominus eī aspīrat.
+\b
+\q1 \v 11 Nē tē dīxerīs auctōre Dominō dēlīquisse;
+\q2 quæ enim ōdit, facere nōn dēbēs.
+\q1 \v 12 Nē dīxerīs tē ab eō dēceptum esse;
+\q2 nec enim homine eget improbō.
+\q1 \v 13 Omne nefās ōdit Dominus,
+\q2 idque eum reverentibus cārum nōn est.
+\q1 \v 14 Ipse Deus, prīncipiō cum creāsset hominem,
+\q2 eum arbitriō suī cōnsiliī permīsit.
+\q2 \v 15 Adjēcit mandāta et præcepta sua.
+\q1 \v 16 Sī præcepta exsequī volueris
+\q2 et fidēliter ac libenter agere,
+\q2 ipsa tē cōnservābunt.
+\q1 \v 17 Prōpositus est tibi ignis et aqua;
+\q2 ad utrum volēs, manum tuam porrigēs.
+\q1 \v 18 Hominī prōposita est vīta et mors, bonum et malum;
+\q2 utrum eī placuerit, id eī dabitur.
+\q1 \v 19 Est enim multā sapientiā Dominus,
+\q2 et potentiā pollet, et omnia videt sine intermissiōne,
+\q1 \v 20 et conjectōs habet oculōs in suī metuentēs,
+\q2 et omne opus hominis cognōscit,
+\q1 \v 21 neque cuiquam impiē agere præcēpit,
+\q2 neque cuiquam peccandī licentiam dedit.
+\q2 \v 22 Nōn enim ūllō omnīnō īnfidēlī et nēquam fīliō dēlectātur.
+
+\c 16
+\q1 \v 1 Nē optā cōpiam inūtilium līberōrum,
+\q2 nēve impiīs lætāre fīliīs;
+\q1 sī multī sunt, nē iīs dēlectāre,
+\q2 nisi Dominī metū præditī sunt.
+\q1 \v 2 Nōlī eōrum aut vītæ cōnfīdere,
+\q2 aut multitūdinem spectāre.
+\q2 \v 3 Præstat enim ūnus bonus quam mīlle improbī;
+\q2 \v 4 et sine līberīs morī quam līberōs habēre impiōs.
+\q1 \v 5 Per ūnum enim prūdentem frequentātur urbs;
+\q2 improbōrum vērō genus brevī vāstātur.
+\q1 \v 6 Multa tālia et oculīs vīdī,
+\q2 et auribus etiam hīs graviōra audīvī.
+\b
+\q1 \v 7 In improbōrum cœtum incenditur ignis,
+\q2 et in contumācem gentem exārsit īra.
+\q1 \v 8 Implācābilis fuit Deus in prīscōs gigantēs,
+\q2 quī suīs īnsānīs vīribus dēprāvātī essent.
+\q1 \v 9 Nōn iīs pepercit, apud quōs commorābātur Lōtus,
+\q2 quōs ob eōrum superbiam abōminārētur.
+\q1 \v 10 Nōn est miseritus gentis perditōrum,
+\q2 quī suīs peccātīs sublātī sunt,
+\q1 \v 11 atque ita sescenta mīllia peditum,
+\q2 quī animī pertināciā cōnspīrāverant,
+\q1 flagellandō, miserandō, cædendō sānandōque
+\q2 Dominus misericordiā castīgātiōneque cōnservāvit.
+\q1 \v 12 Quod sī vel ūnus in populō contumāx fuerit,
+\q2 mīrum hoc erit, sī impūne feret.
+\q1 Est enim ejus et clēmentia et īra;
+\q2 et veniam dare et īram effundere potest.
+\q1 Ut magnæ clēmentiæ, ita et magnæ sevēritātis est;
+\q2 prō suīs quemque factīs jūdicat.
+\q1 \v 13 Nec rapīnīs effugiet improbus,
+\q2 nec piī frūstrā erit patientia.
+\q1 \v 14 Omnī beneficentiæ locum dabit.
+\q2 Suīs quisque digna factīs et anteāctæ vītæ prūdentiā cōnsequētur.
+\q1 (Dominus Pharaōnem ita indūrāvit, ut Pharaō eum nōn cognōsceret,
+\q2 ut ipsīus fortia facta subjectæ cælō terræ innōtēscerent.
+\q1 Omnī rērum nātūræ ejus clēmentia nōta est;
+\q2 adamante discrēvit lūcem suam et tenebrās.)
+\b
+\q1 \v 15 Nōlī ita cōgitāre: “Latēbō Dominum;
+\q2 quis meī suprā meminerit?
+\q1 \v 16 Inter tot hominēs nūlla erit meī recordātiō;
+\q2 nam quantula est mea persōna in immēnsitāte rērum?”
+\q1 \v 17 Ipsum etiam cælum, cælīque cælum Deī, profundum et tellūs,
+\q2 et quæcumque in iīs īnsunt, ejus aspectū commoventur,
+\q1 \v 18 simulque montēs et terræ fundāmenta, eō intuente,
+\q2 tremōre concutiuntur,
+\q1 \v 19 quæ omnia nūllā mente dignē perspicī queunt,
+\q2 cum illī perspicuæ sint mentēs omnium.
+\q1 \v 20 Ejus quidem ratiōnēs et impetūs nē animō quidem comprehendī possunt,
+\q2 nēdum oculīs cernī hūmānīs,
+\q2 \v 21 et major ejus operum pars occulta est.
+\q1 Jūstitiæ opera quis ēnūntiet?
+\q2 aut quis sustineat?
+\q2 Nam ita remōtum est fātum, ut omnium inquīsītiō fatīscat.
+\q1 \v 22 Hæc summissa mēns cōgitat;
+\q2 at īnsānus homō et errāns stulta cōgitat.
+\b
+\q1 \v 23 Audī mē, nāte, et scientiam disce,
+\q2 et mea dicta animadverte:
+\q1 \v 24 explicābō perpēnsam doctrīnam,
+\q2 exāctēque scientiam indicābō.
+\b
+\q1 \v 25 Cum ratiōne fēcit Dominus prīncipiō opera sua,
+\q2 et iīs conditīs, eōrum partēs distribuit.
+\q1 \v 26 Ōrnāvit in perpetuum opera sua,
+\q2 et iīs suā manū ejusmodī prīncipia dedit,
+\q2 in aliās atque aliās ætātēs dūrātūra
+\q1 (ut nōn ēsuriant, nec in suīs operibus dēfatīgentur,
+\q2 aut ab officiīs cessent).
+\q1 \v 27 Nōn īnfesta sunt aliīs alia,
+\q2 nec umquam ejus imperium dētrectant.
+\q1 \v 28 Deinde intuitus Dominus terram,
+\q2 eam suīs implēvit bonīs,
+\q1 \v 29 ita ut ejus solum omnī animālium genere operiātur,
+\q2 quōrum fīat in eandem reversiō.
+
+\c 17
+\q1 \v 1 Dominus ex terrā creāvit hominem,
+\q2 rūrsumque redēgit in eandem.
+\q1 \v 2 Numerātōs diēs et tempus iīs dedit,
+\q2 eōs ad imāginem suī conditōs suīs vīribus induit,
+\q1 \v 3 et eōrum metum omnibus incussit animantibus,
+\q2 ita ut bēstiīs ac volucribus imperārent,
+\q2 creātō ex ipsīs adjūmentō eōrum similī.
+\q1 \v 4 Iīs jūdicium et linguam et oculōs
+\q2 et aurēs et cor dedit ad cōgitandum.
+\q1 \v 5 (Sextō locō mentem quoque impertīvit,
+\q2 et septimō sermōnem operibus suīs explicandīs.)
+\q1 \v 6 Eōs prūdentī scientiā replēvit,
+\q2 et iīs bona malaque dēmōnstrāvit.
+\q1 \v 7 Adjēcit ad eōrum corda suōs oculōs,
+\q2 iīs operum suōrum magnificentiam ostendēns.
+\q1 \v 8 (Iīs dedit mīrāculīs suīs glōriārī perpetuō,
+\q2 ut prūdenter ēnarrent ejus opera,
+\q2 et ēlēctī nōmen ejus sānctum conlaudent.)
+\q1 \v 9 Addidit scientiam,
+\q2 lēgemque vītæ possidendam dedit
+\q2 (ut sē mortālēs esse cognōscerent).
+\q1 \v 10 Cum iīs fœdus iniit æternum,
+\q2 et iīs sua jūra mōnstrāvit.
+\q1 \v 11 Ejus et glōriæ magnificentiam suīs vīdērunt oculīs,
+\q2 et vōcis glōriam audiērunt auribus,
+\q1 \v 12 jussitque, ut omne nefās cavērent,
+\q2 et dē cujusque ergā aliōs officiō præcēpit.
+\b
+\q1 \v 13 Eī semper patent eōrum mōrēs,
+\q2 nec ejus oculōs latent.
+\q1 (Sed omnēs hominēs ab ineunte ætāte malīs dēditī sunt,
+\q2 nec potest eōrum cor ex lapideō fierī carneum.
+\q1 \v 14 Igitur in distribuendīs tōtīus terræ gentibus) suum cuique gentī ducem præfēcit;
+\q2 \v 15 sed Isrāēlītam sibi pecūliāriter dēsūmpsit
+\q2 (quem ut prīmōgenitum disciplīnā ēducat,
+\q2 et lūmen cāritātis impertiēns nōn dēserit).
+\q1 \v 16 Ergō omnia eōrum facta tam eī perspicua sunt quam sōl;
+\q2 in eōrumque mōrēs oculōs habet adsiduōs.
+\q1 \v 17 Nōn eum prætereunt eōrum injūstē facta,
+\q2 suntque omnia eōrum peccāta Dominō perspicua.
+\q1 (Vērum ipse, cum benignus sit, et opificium suum habeat cognitum,
+\q2 nec abjicit hominēs, nec dēserit, ut quī parcat iīs.)
+\q1 \v 18 Apud eum hominis beneficentia quasi cōnsignāta est,
+\q2 cōnservatque cujusque benignē factum tamquam pūpillam
+\q2 (ejus fīliīs ac fīliābus dāns locum pænitentiæ).
+\q1 \v 19 Posteā exsurget, iīsque præmia solvet,
+\q2 et in suum cujusque caput meritum rependet.
+\q1 \v 20 Cēterum pænitentibus concēdit regressum,
+\q2 et dēfetīscentēs hortātur ad patientiam,
+\q2 iīsque sortem vēritātis dēstināvit.
+\b
+\q1 \v 21 Redī ad Dominum, et peccāta relinque;
+\q2 \v 22 eī cōram supplicā, et offēnsam minue;
+\q1 \v 23 properā ad Suprēmum (is enim tē ex tenebrīs in lūcem pācis addūcet),
+\q2 et ab injūstitiā recēde,
+\q2 et nefās odiō summō prōsequere,
+\q1 \v 24 et Deī virtūtēs ac jūra cognōsce,
+\q1 et in sorte prōpositā et suprēmī Deī implōrātiōne manēns,
+\q2 \v 25 in partēs concēde sæculī sānctī.
+\q1 \v 26 Suprēmum quis laudābit apud īnferōs,
+\q2 ut vīvī et grātiās agentēs?
+\q1 Nē persiste in impiōrum errōre;
+\q2 ante mortem laudā Deum.
+\q1 \v 27 Ā mortuō, perinde ac sī nūllus esset, abest grātiārum āctiō;
+\q2 \v 28 vīvus et sānus Dominum laudat, et in ejus misericordiā glōriātur;
+\q1 quæ sānē Dominī misericordia
+\q2 et ergā redeuntēs ad ipsum plācābilitās permagna est.
+\q1 \v 29 Nōn enim in hominibus esse possunt omnia,
+\q2 quippe cum nōn sit immortāle genus hūmānum,
+\q2 quod vitiōrum vānitāte dēlectātur.
+\q1 \v 30 Quid sōlis lūce splendidius?
+\q2 Atquī hæc quoque dēficit, nēdum ut nēquiter cōgitāns carō et sanguis nōn refellātur,
+\q1 \v 31 cum ille sublīmitātis cælī virtūtem perlūstret,
+\q2 et hominēs omnēs terra sint atque cinis.
+
+\c 18
+\q1 \v 1 Quī sempiternus vīvit, omnia pariter condidit Dominus,
+\q2 sōlus jūstus habendus, et manēns invictus rēx in perpetuum.
+\q1 (Is mundum suæ manūs palmō condidit,
+\q2 cūnctaque pārent ejus voluntātī,
+\q1 quippe quī suā potentiā regat omnia, quæ in iīs sunt,
+\q2 sacra disjungēns ā profānīs.)
+\q1 \v 2 Cui hoc dedit, ut ejus opera expōnat?
+\q2 \v 3 aut quis ejus magnificentiam pervestīget?
+\q1 Ejus magnitūdinis imperium quis dēclāret?
+\q2 \v 4 aut quis ejus clēmentiam expōnere adgrediātur?
+\q1 \v 5 Nōn est minuere aut augēre,
+\q2 sed neque pervestīgāre Dominī mīrācula.
+\q1 \v 6 Cum absolverit homō, tum incipiendum erit;
+\q2 et cum dēstiterit, tum dubitābit.
+\q1 \v 7 Quid homō, aut quis ejus ūsus est?
+\q2 Quod bonum, quodve ejus malum est?
+\q1 \v 8 Ætātis hominis numerus est, ut multum, centum annōrum
+\q2 (nec ūllīus ex omnibus certus est obeundī modus).
+\q1 Quantula est aquæ gutta ē marī aut ex arēnā calculus,
+\q2 tantīllum sunt annī mīlle in īnfīnitāte temporis.
+\q1 \v 9 Proptereā tolerat eōs Dominus,
+\q2 et misericordiā suā perfundit.
+\q1 \v 10 Videt et intellegit eōrum animī arrogantiam ac perversitātem esse malam;
+\q2 \v 11 ideō multā ūtitur plācābilitāte,
+\q2 et iīs viam æquitātis ostendit.
+\q1 \v 12 Hominum misericordia est aliōrum in aliōs;
+\q2 \v 13 Dominī vērō misericordia est in omne corporeum genus:
+\q2 \v 14 arguit, castīgat, docet et revocat ut pāstor gregem suum.
+\q1 Eōrum, quī disciplīnam admittunt, miserētur,
+\q2 et quī ejus sententiīs student.
+\b
+\q1 \v 15 Fīlī, beneficiīs aut vīlī largītiōnī reprehēnsiōnem
+\q2 aut verbōrum molestiam nē additō.
+\q1 \v 16 Nīmīrum ut ārdōrem mītigat rōs,
+\q2 ita ipsō dōnō potior est ōrātiō;
+\q1 \v 17 cumque sit ipsō mūnere melior ōrātiō,
+\q2 utrumque est in homine mūnificō.
+\q1 \v 18 Stultus ingrātē exprobrat,
+\q2 invidīque dōnum tābefacit oculōs.
+\b
+\q1 \v 19 Antequam loquāris, disce;
+\q2 et ante morbum sānāre.
+\q1 \v 20 Ante jūdicium explōrā tē ipsum,
+\q2 et animadversiōnis hōrā veniam cōnsequēre.
+\q1 \v 21 Antequam ægrōtēs, tē ipsum continentiā domātō,
+\q2 et tempore peccātōrum ostende vītæ corrēctiōnem.
+\q1 \v 22 Nōlī impedīrī, quō minus vōtum tempestīvē exsolvās,
+\q2 nēve tuī absolūtiōnem ad mortem usque differtō,
+\q2 quoniam dīvīna mercēs æterna manet.
+\q1 \v 23 Priusquam vōta faciās, præparā tē ipsum,
+\q2 et nē estō, quasi quī homō temptet Deum.
+\q1 \v 24 Mementō īræ extrēmō tempore futūræ
+\q2 et temporis suppliciī, quod āversō vultū inrogābitur.
+\q1 \v 25 Recordāre tempus famis tempore ūbertātis;
+\q2 pauperiem ac pēnūriam tempore dīvitiārum.
+\q1 \v 26 Ā māne ad vesperam mūtātur tempus,
+\q2 et apud Dominum subita sunt omnia.
+\q1 \v 27 Vir sapiēns semper metuit,
+\q2 et peccātōrum tempore dēlicta cavet
+\q2 (at īnsipiēns nōn explōrat tempora).
+\q1 \v 28 Omnis prūdēns sapientiam agnōscit (et doctrīnam),
+\q2 et eam adeptō laudem tribuit.
+\q1 \v 29 Prūdentēs et verbīs sapiunt,
+\q2 et vērum æquumque sciunt,
+\q2 et animī moderātiōne exāctās fundunt sententiās.
+\q1 (Optima loquendī auctōritās sōlīus est Dominī;
+\q2 sīquidem mortālī cor inhæret mortuum.
+\b
+\q1 \v 30 Cupiditātēs tuās nē sequere,
+\q2 et appetītūs tuōs cohibē.
+\q1 \v 31 Sī animō tuō cupiditātis libīdinem indulseris,
+\q2 expōnet tē hostium lūdibriō, quī tibi invident.
+\q1 \v 32 Nē dēlectāre nimis dēliciīs,
+\q2 nē eārum cōnsortiō cōnstringāris.
+\q1 \v 33 Nōlī pauper fierī convīvandō dē mūtuō,
+\q2 cum nihil sit tibi in marsūpiō;
+\q2 aliōquin īnsidiātor vītæ tuæ fāmōsus eris.)
+
+\c 19
+\q1 \v 1 Ēbriōsus operārius nōn dītēscit;
+\q2 quī spernit exigua, paulātim cadit.
+\q1 \v 2 Vīnum et mulierēs dēprāvant prūdentēs,
+\q2 cōnfūtantque cordātōs,
+\q2 \v 3 et quī meretrīcibus hæret, nēquior est.
+\q1 Eum cariēs et vermēs obtinēbunt,
+\q2 et homō temerārius tollētur
+\q2 (gravīque suppliciō contābēscet).
+\b
+\q1 \v 4 Quī citō crēdit, levis animī est,
+\q2 et peccandō dēlinquit in sē ipsum.
+\q1 \v 5 Quī nēquitiā gaudet, damnandus est;
+\q2 (quī vērō voluptātibus resistit, vītam suam corōnat;
+\q2 \v 6 quī linguæ temperat, is potest etiam cum homine difficillimō vīvere);
+\q2 et quī loquācitātem ōdit, minus est vitiōsus.
+\q1 \v 7 Numquam nēquiter et dūrē dicta retulerīs,
+\q2 et nihil tibi incommodābitur.
+\q1 \v 8 Cujus tibi cōnscius es, id nec apud amīcum nec apud inimīcum ēnūntiātō;
+\q2 et sī quidem inest in tē peccātum, nē patefacitō.
+\q1 \v 9 Nam ille, audītō tē, observābit,
+\q2 et aliquandō ōderit tē.
+\q1 \v 10 Sīquid adversus alterum audīstī, id ūnā tēcum moriātur,
+\q2 neu metue, nē tē rumpat.
+\q1 \v 11 Ōrātiōnem ēnītitur stultus,
+\q2 ut fētum, quæ parit.
+\q1 \v 12 Quāle est corporis femorī adfīxum tēlum,
+\q2 tālis est in stultī pectore ōrātiō.
+\b
+\q1 \v 13 Amīcum reprehende, nē forte faciat;
+\q2 et sī quid fēcit, nē amplius faciat.
+\q1 \v 14 Amīcum reprehende, nē forte dīcat;
+\q2 et sī semel dīxit, nē iteret.
+\q1 \v 15 Amīcum reprehende, sed nē cuivīs ōrātiōnī crēde;
+\q2 sæpe enim exsistit calumnia.
+\q1 \v 16 Est, quī verbīs, nōn animō dēlinquat;
+\q2 et quis linguā nōn peccat?
+\q1 \v 17 Alterum reprehende, priusquam minēris,
+\q2 et (expers īræ) dā locum lēgī Suprēmī.
+\b
+\q1 \v 18 (Dominī metus prīmus, quō ad eum recipiāre, gradus est;
+\q2 amōrem autem ejus dēmerētur sapientia.
+\q1 \v 19 Cognitiō præceptōrum Dominī vītālis doctrīna est;
+\q2 et quī eī obœdiunt, frūctum percipient immortālitātis.)
+\q1 \v 20 Dominī metus summa sapientia est,
+\q2 et summæ sapientiæ est lēgis exsecūtiō
+\q2 (ac summæ ejus potentiæ cognitiō.
+\q1 \v 21 Sī servus neget dominō factūrum sē, quod illī placet,
+\q2 et tamen idem posteā faciat, offendit altōrem suum.)
+\q1 \v 22 Nōn est sapientia nēquitiæ scientia;
+\q2 nec est cōnsilium improbōrum prūdentia;
+\q1 sed est nēquitia, eaque nefāria,
+\q2 estque homō dēmēns expers sapientiæ.
+\q1 \v 23 Præstat expers ingeniī religiōsus
+\q2 abundantī prūdentiā et eīdem contrā lēgem facientī.
+\q1 \v 24 Est interdum exācta calliditās, eaque injūsta est;
+\q2 et quī sententiæ prōnūntiandæ grātiam ēvertat
+\q2 (rūrsumque alius, quī jūstē jūdicet, sapiēns).
+\q1 \v 25 Est improbitāte præditus dēmissus ac trīstis,
+\q2 cujus pectus fraude refertum est,
+\q2 faciem tegēns, et surdum sē simulāns;
+\q2 \v 26 is tē nec opīnantem opprimet,
+\q1 et sī dēfectū vīrium peccāre prohibeātur,
+\q2 sī occāsiōnem nactus fuerit, malum dabit.
+\q1 \v 27 Ex aspectū cognōscitur homō,
+\q2 et ex vultūs occursū cognōscitur cordātus.
+\q1 \v 28 Suus quemque vestītus et dentium rīsus
+\q2 et incessus indicant.
+
+\c 20
+\q1 \v 1 Est quædam indecōra reprehēnsiō in īrā contumēliōsī;
+\q2 est et jūdicium, quod improbum arguitur;
+\q2 est et, quī prūdenter taceat.
+\q1 \v 2 Longē honestius est reprehendere quam clam īrāscī;
+\q2 et quī culpam fatētur, ab incommodō dēfenditur.
+\q1 \v 3 Quālis est spadōnis virginem stuprandī libīdō,
+\q2 tālis est, quī per vim exercet jūdicia.
+\q1 \v 4 (Est, quī tacendō sē sapientem ostendat;
+\q2 est et, quī crēbra loquācitāte sit odiōsus.)
+\q1 \v 5 Est, quī taceat, quia nōn habet, quod respondeat;
+\q2 est et, quī taceat, temporī serviēns.
+\q1 \v 6 Homō sapiēns silet ad tempus;
+\q2 at nūgātor et āmēns tempus omittit.
+\q1 \v 7 Quī verbīs multīs ūtitur, invīsus est;
+\q2 et quī sibi potestātem vindicat, odiō est.
+\q1 \v 8 (Perpulchrum est reprehēnsum agere pænitentiam;
+\q2 sīc enim voluntārium peccātum effugiās.)
+\b
+\q1 \v 9 Est interdum hominī damnōsa prosperitās,
+\q2 et est, cum reperisse aliquid sit incommodum.
+\q1 \v 10 Est largītiō, quæ tibi nihil prōsit;
+\q2 est et largītiō, cujus dupla sit remūnerātiō.
+\q1 \v 11 Est interdum incommodī causa glōria;
+\q2 est et, quī ex humilitāte caput attollat.
+\q1 \v 12 Est, quī multa parvō emat,
+\q2 et eadem septuplō rependat.
+\q1 \v 13 Sapiēns ōrātiōne sē ipsum reddit amābilem;
+\q2 stultōrum vērō grātiæ fluxæ sunt.
+\q1 \v 14 Mūnus īnsipientis tibi nihil prōderit
+\q2 (acceptum, nec item invidī propter importūnitātem);
+\q2 nam oculōs habet (ad accipiendum) prō ūnō multōs;
+\q1 pauca dabit, et multa exprobrābit,
+\q2 atque ōs suum mōre præcōnis aperiet.
+\q1 \v 15 Hodiē commodābit, et crās repetet;
+\q2 invīsus (et Deō et hominibus) est tālis homō.
+\q1 \v 16 Dīcit stultus: “Amīcum nōn habeō,
+\q2 nec est meīs bonīs grātia;
+\q2 quī meō vīctū vēscuntur, sunt linguā fūtilēs.”
+\q1 \v 17 Quotiēns et quot eum dērīdent?
+\q1 Quippe quī, quod habet, nōn rēctā ratiōne distribuat,
+\q2 id quod perinde est, ac sī nōn habēret.
+\b
+\q1 \v 18 Prōnior est ā linguā cāsus quam ā lacūnārī;
+\q2 adeō vēlōciter malōrum ruīna venit.
+\q1 \v 19 Homō illepidus, intempestīva fābula,
+\q2 ōre indoctō continuāta.
+\q1 \v 20 In ōre stultī displicet sententia,
+\q2 quod eam parum tempestīvē prōnūntiat.
+\b
+\q1 \v 21 Est, quī inopiā peccāre prohibeātur,
+\q2 quī in quiētē suā nōn stimulātur.
+\q1 \v 22 Est, quī animam suam verēcundiā perdat,
+\q2 et ob dēmentem persōnam pereat,
+\q2 ac persōnæ alicui indulgendō, perdat sē ipsum.
+\q1 \v 23 Est, quī præ verēcundiā prōmittat amīcō,
+\q2 et eum sibi nēquidquam inimīcum faciat.
+\b
+\q1 \v 24 Malum vitium est in homine mendācium,
+\q2 in indoctō ōre adsiduum.
+\q1 \v 25 Tolerābilior est fūr quam mendāciīs adsuētus,
+\q2 tametsī in perniciem uterque incurret.
+\q1 \v 26 Familiāris est hominī mendācī ignōminia,
+\q2 suumque dēdecus eum comitātur adsiduē.
+\b
+\q1 \v 27 Sapiēns sē ipsum dictīs prōvehit,
+\q2 placetque prīmōribus vir prūdēns.
+\q1 \v 28 Quī terram colit, altum sibi facit acervum,
+\q2 et quī jūstitiam colit, sē ipsum ēvehit;
+\q2 et quī prīmātibus placet, ēvītat injūriam.
+\q1 \v 29 Largītiōnēs dōnaque excæcant oculōs sapientum,
+\q2 et tamquam ōris obstrūctiō reprehēnsiōnēs impediunt.
+\q1 \v 30 Sapientiā occultā et thēsaurō abditō,
+\q2 quid est in utrōvīs ūtilitātis?
+\q1 \v 31 Potior est homō, quī stultitiam,
+\q2 quam quī sapientiam suam cēlat.
+\q1 \v 32 (Potior est necessāria sequentī Dominum patientia
+\q2 quam suæ vītæ gubernātor absque Dominō.)
+
+\c 21
+\q1 \v 1 Fīlī, sī peccāstī, nē deinceps facitō,
+\q2 et præteritōrum veniam petitō.
+\q1 \v 2 Tamquam anguem fuge peccātum;
+\q2 nam sī accesseris, mordēbit tē.
+\q1 \v 3 Peccātī dentēs leōnīnī sunt,
+\q2 hominum animās perimentēs.
+\q1 \v 4 Perinde ac anceps gladius est omne nefās,
+\q2 cujus inremediābile vulnus est.
+\b
+\q1 \v 5 Concertātiōnēs et injūriæ dīvitiās dēpopulantur,
+\q2 et domus, quæ nimis locuplēs est, abolētur superbiā;
+\q2 ita superbī domus dēvāstātur.
+\q1 \v 6 Pauperis petītiō est ab ōre ad ejus aurēs;
+\q2 ejusque respōnsum festīnanter venit.
+\q1 \v 7 Quī reprehēnsiōnem ōdit, in improbī vestīgiō est;
+\q2 at quī Dominum reverētur, is ex animō sē corrigit.
+\q1 \v 8 Potēns procul ex linguā cognōscitur;
+\q2 sed cordātus nōvit, quandō ille dēlinquat.
+\b
+\q1 \v 9 Quī domum suam ære cōnstruit aliēnō,
+\q2 perinde facit, ac sī quis sibi lapidēs ad sepulcrī suī tumulum congerat.
+\q1 \v 10 Stuppa congesta est scelerātōrum cœtus,
+\q2 quōrum exitiālis exitus est flamma ignis.
+\q1 \v 11 Improbōrum via lapidibus est complānāta,
+\q2 cujus in extrēmō est orcī barathrum
+\q2 et tenebræ atque pœnæ.
+\b
+\q1 \v 12 Quī servat lēgem Dominī, is suīs cōgitātiōnibus imperat,
+\q2 et perfectus Dominī metus est sapientia.
+\q1 \v 13 Docilis nōn est, quī nōn est astūtus;
+\q2 sed est quædam astūtia, quæ multum habet acerbitātis.
+\q1 \v 14 Sapientis scientia ēluviōnis in modum redundat,
+\q2 ejusque cōnsilium est quīdam quasi limpidus vītæ fōns.
+\q1 \v 15 Stultī pectus, perinde ac cōnfrāctum vās,
+\q2 nūllīus scientiæ capāx est.
+\b
+\q1 \v 16 Sapienter dictum, sī quandō audit, intellegēns laudat,
+\q2 idque exaggerat;
+\q1 idem, sī audīvit aliquis imperītus, improbat,
+\q2 et post tergum suum abjicit.
+\q1 \v 17 Stultī sermō est quasi in itinere sarcina;
+\q2 at in labrīs intellegentis invenītur lepōs.
+\q1 \v 18 Prūdentis ōs in conventū requīritur;
+\q2 ejusque dicta animō perpenduntur.
+\b
+\q1 \v 19 Stultō sapientia perinde est ac dēlēta domus,
+\q2 imprūdentisque scientia sunt incōnsīderāta dicta.
+\q1 \v 20 Compedēs sunt īnsānōrum pedibus doctrīna
+\q2 et quasi manicæ in manū dextrā.
+\q1 \v 21 Stultus sublātā vōce rīdet;
+\q2 at cautus homō vix et tacitē subrīdet.
+\q1 \v 22 Prō ōrnātū aureō est prūdentī doctrīna
+\q2 prōque armillā in bracchiō dextrō.
+\b
+\q1 \v 23 Stultī pēs in alterīus domum vēlōx est;
+\q2 at perītus homō etiam ad aspectum potentis ērubēscit.
+\q1 \v 24 Īnsipiēns per jānuam domum intrōspicit;
+\q2 at doctus homō stat forīs.
+\q1 \v 25 Ad jānuam auscultāre hominis īnscītia est;
+\q2 prūdēns vērō dēdecus ægrē fert.
+\q1 \v 26 Labra loquācium dīcunt absurda;
+\q2 at prūdentium dicta statērā ponderantur.
+\b
+\q1 \v 27 Stultī cor in ōre,
+\q2 sapientēs ōs in corde habent.
+\q1 \v 28 Dum impius Satanam exsecrātur,
+\q2 ipse sē ipsum exsecrātur.
+\q1 \v 29 Polluit sēmet ipsum calumniātor,
+\q2 et ubicumque dēgit, invīsus est;
+\q2 at tacitus et cordātus honōrātur.
+
+\c 22
+\q1 \v 1 Lapidī cōnspurcātō similis est piger
+\q2 (quem omnēs contumēliōsē dērīdeant.
+\q1 \v 2 Sterquilīniī stercorī similis est piger,
+\q2 quod quisquis tollit, manum excutit.)
+\b
+\q1 \v 3 Probrōsa patrī est indocta prōlēs,
+\q2 et fatua fīlia damnōsa est.
+\q1 \v 4 Fīlia prūdēns est suī virī patrimōnium;
+\q2 at turpis genitōrī dolōrem parit.
+\q1 \v 5 Et patrem et virum dēdecorat temerāria,
+\q2 \v 6 nec ab impietāte abest,
+\q2 et utrīque dēspicātuī est.
+\q1 \v 7 Carmen in lūctū est intempestīvus sermō;
+\q2 at flagra et doctrīna quōvīs tempore sunt sapientiæ.
+\q1 \v 8 Līberī, sī cum probā vītā vīctum habent,
+\q2 ignōbilitātem parentum oblitterant.
+\q1 \v 9 (Līberī, sī cum contumāciā imperītiāque fastuōsī sunt,
+\q2 fœdant suæ cognātiōnis nōbilitātem.)
+\b
+\q1 \v 10 Testam conglūtinat, quī stultum docet,
+\q2 et veternō sōpītum expergēfacere cōnātur.
+\q1 \v 11 Ōscitantem adloquitur, quī stultum adloquitur,
+\q2 quī fīnītō sermōne quærat, quidnam id sit.
+\q1 \v 12 Mortuum dēplōrā, quī lūce careat;
+\q2 et stultum dēplōrā, quī prūdentiā careat.
+\q1 \v 13 Mītius dēplōrā mortuum, quī requiēscat;
+\q2 at stultī vīta morte dēterior est.
+\q1 \v 14 Mortuī lūctus septem diērum est;
+\q2 at stultī et impiī tōtīus ævī ejus vītæ.
+\b
+\q1 \v 15 Cum īnsipiente nē verba multa facitō,
+\q2 nēve imprūdentem adītō.
+\q1 \v 16 Eum cavē, nē tibi negōtium exhibeātur,
+\q2 aut eō excussō, contāminēris.
+\q1 \v 17 Eum dēclīnā, et adipīscēris requiem,
+\q2 nec ejus āmentiā torquēberis.
+\q1 \v 18 Plumbō quod gravius sit, nihil est,
+\q2 nisi is, cui nōmen est stultus.
+\q1 \v 19 Arēnam et salem et ferrī massam ferre facilius est
+\q2 quam hominem stupidum.
+\b
+\q1 \v 20 Ut lignea compāgēs in ædificiō connexa concussū nōn dissolvitur,
+\q2 sīc animus meditātō cōnsiliō firmātus nūllō tempore pertimēscit.
+\q1 \v 21 Animus, prūdentī sēnsū nīxus,
+\q2 perinde est ac polītus pariēs arēnāceō tēctōriō.
+\q1 \v 22 Ut positī sublīmiter vallī
+\q2 et cæmenta sine impēnsā posita ventum nōn sustinent,
+\q2 ita timidus animus in cōgitātiōne stultā nūllum metum subsistere potest.
+\b
+\q1 \v 23 Quī pungit oculum, lacrimās ēlicit;
+\q2 quī pungit animum, patefacit adfectum.
+\q1 \v 24 Quī volucrēs lapide petit, eās abigit;
+\q2 et quī amīcō facit convīcium, dissolvit amīcitiam.
+\q1 \v 25 In amīcum sī gladium strīnxeris, nē dēspērā;
+\q2 est enim regressus.
+\q1 \v 26 In amīcum sī verbīs invectus fueris, bonō es animō;
+\q2 est enim reconciliātiō.
+\q1 \v 27 Cēterum convīciō et superbiā et arcānī ēnūntiātiōne et ictū fallācī,
+\q2 hīs, inquam, fugātur amīcus omnis.
+\b
+\q1 \v 28 Fidem retinē in paupertāte ergā aliōs,
+\q2 ut eōrum bonīs pariter fruāre.
+\q1 \v 29 Adversō tempore perge in eōs fidēlis esse,
+\q2 ut eōrum facultātum sīs particeps.
+\q1 \v 30 (Nec enim spernenda semper angusta rēs est,
+\q2 nec dīves mentis inops admīrandus.)
+\q1 \v 31 Ut ignem camīnī vapor fūmusque,
+\q2 sīc sanguinem convīcia, contumēliæ, minæque præcēdunt.
+\q1 \v 32 Amīcum tuērī nōn mē pudēbit,
+\q2 nec mē ejus cōnspectuī subripiam;
+\q1 quod sī malum mihi propter eum acciderit,
+\q2 quisquis audierit, ab eō sibi cavēbit.
+\b
+\q1 \v 33 Utinam habeam præfectam ōrī meō custōdiam
+\q2 et labrīs cautum sigillum,
+\q2 nē hīs dēlinquam, et mē mea lingua perdat.
+
+\c 23
+\q1 \v 1 Domine, vītæ meæ pater et domine,
+\q2 nē mē in eōrum arbitriō dēsere,
+\q2 nē mē sine apud eōs lābī.
+\q1 \v 2 Utinam præficiantur mentī meæ stimulī
+\q2 et cordī meō sapientiæ disciplīna,
+\q2 quæ neque meīs parcant errōribus,
+\q2 neque peccāta prætereant,
+\q1 \v 3 nē errōribus et peccātīs abundāns atque scatēns,
+\q2 lābar cōram meīs adversāriīs,
+\q2 quod sit hostī meō voluptātī
+\q2 (cujus spēs procul abest ā tuā misericordiā).
+\q1 \v 4 Domine, vītæ meæ pater atque Deus,
+\q2 nē mihi supercilium dederīs
+\q2 (sed giganteum animum ā tuīs semper prohibē).
+\q2 \v 5 Āverte ā mē (spēs vānās et) cupiditātēs
+\q2 (tibique perpetuō servīre cupientem, in officiō retinē).
+\q1 \v 6 Nē mē ventris et coitūs invādat appetentia,
+\q2 nēve mē tuum impudentibus et vēsānīs addīxerīs hominibus.
+\b
+\q1 \v 7 Vērācis ōris disciplīnam audīte, nātī,
+\q2 quam quī servāverit, nōn capiātur suīs ipse labrīs,
+\q2 nec nēquiter factīs lædātur.
+\q1 \v 8 Hīs capientur improbī;
+\q2 hīs maledicī et superbī lædentur.
+\q1 \v 9 Jūrijūrandō tuum ōs nē adsuēfacitō;
+\q2 nam multī cāsus in eō sunt;
+\q2 \v 10 nēve sānctum nōmināre cōnsuēsce
+\q2 aut sacrīs ūtī nōminibus;
+\q2 nam ea impūne nōn ferēs.
+\q1 \v 11 Ut enim vāpulāns adsiduē servus nōn caret vībīcibus,
+\q2 ita quī semper dejerat, et Deum nōminat, nōn est ā peccātō pūrus.
+\q1 \v 12 Jūrātor homō nēquitiæ plēnus est,
+\q2 nec facesset ab ejus domō calamitās.
+\q1 \v 13 Sī dēlīquerit, dabit pœnās;
+\q2 sī contemptim fēcit, dupliciter peccāvit.
+\q1 \v 14 Quod sī ināniter jūrāvit, nōn ēvādet,
+\q2 quīn ejus domus calamitātibus impleātur.
+\b
+\q1 \v 15 Est quædam vestīta morte locūtiō;
+\q2 ea nē inveniātur in Jācōbidārum patrimōniō;
+\q2 \v 16 nam ā piīs hæc omnia facessunt,
+\q2 nec iī in peccātīs volūtantur.
+\q1 \v 17 Imperītæ temeritātī ōs tuum nē adsuēfacitō;
+\q2 est enim in eā peccātī meditātiō.
+\q1 \v 18 Mementō tuī patris atque mātris,
+\q2 dum inter optimātēs sedēs,
+\q2 \v 19 nē Deō apud eōs veniās in oblīviōnem,
+\q2 et tuā cōnsuētūdine īnfatuēris,
+\q1 ita ut cupiās tē numquam fuisse nātum,
+\q2 et nātālem tuum exsecrēre diem.
+\q1 \v 20 Homō, verbīs probrōsīs adsuēscēns,
+\q2 numquam per omnem vītam suam docēbitur.
+\b
+\q1 \v 21 Duo sunt, quæ multa peccāta committunt,
+\q2 et tertium addūcit pœnās:
+\q2 \v 22 animus in modum ārdentis ignis æstuāns,
+\q2 nōn ante exstinguendus, quam cōnsūmātur;
+\q2 \v 23 libīdinōsus homō, quī suī corporis membrō nōn nisi incēnsō igne conquiēscit.
+\q1 \v 24 Hominī libīdinōsō pānis omnis suāvis est;
+\q2 numquam cessat, dōnec intereat.
+\q1 \v 25 Homō migrat ex suō lectō,
+\q2 ita sēcum cōgitāns:
+\q2 \v 26 “Quis mē videt?
+\q1 Tenebrīs circumsæptus sum et parietibus tēctus,
+\q2 neque mē videt quisquam.
+\q2 \v 27 Quid metuam?
+\q2 Peccāta mea nōn meminit Suprēmus.”
+\q1 \v 28 Hūmānōs metuit oculōs,
+\q2 nec intellegit oculōs Dominī mīlliēs sōle splendidiōrēs
+\q2 intuērī mōrēs hominum omnēs et īma profundī et hominum corda
+\q2 et abstrūsās contemplārī partēs.
+\q1 \v 29 Omnia eī cognita sunt
+\q2 et antequam condita et postquam perfecta.
+\q1 \v 30 Is per urbis fora pūniētur,
+\q2 et quasi pullus equīnus fugābitur,
+\q2 ac dē imprōvīsō comprehendētur;
+\q1 eritque turpis omnibus,
+\q2 quod Dominī metum nescierit.
+\b
+\q1 \v 31 Itidem et mulier, quæ virum suum relinquit,
+\q2 et hērēdēs summittit ex aliēnō.
+\q1 \v 32 Etenim prīmum est in Suprēmī lēgem contumāx;
+\q2 deinde in virum suum dēlinquit;
+\q2 tertiō stuprātur adulteriō,
+\q2 et nātōs ex aliēnō virō suppōnit.
+\q1 \v 33 Hæc in cōntiōnem prōdūcētur,
+\q2 et in ejus nātōs animadvertētur.
+\q1 \v 34 Nōn agent ejus nātī rādīcēs,
+\q2 nec rāmī frūctum ferent;
+\q1 suīque memoriam relinquet īnfāmem,
+\q2 nec umquam abolēbitur ejus probrum,
+\q1 scientque minōrēs
+\q2 \v 35 nihil esse religiōne melius,
+\q2 nihil suāvius quam Dominī præceptīs operam dare.
+\q1 \v 36 (Deum sequī ingēns est glōria;
+\q2 et eī acceptum esse, vītæ longinquitās.)
+
+\c 24
+\d Sapientiæ laudātiō.
+\q1 \v 1 Sapientia seipsam commendat,
+\q2 et inter suōs glōriātur.
+\q1 \v 2 In Suprēmī rēpūblicā verba facit,
+\q2 et apud ejus potentiam glōriātur,
+\q1 \v 3 atque inter suōs sēsē extollit,
+\q2 estque in sānctā cīvitāte admīrātiōnī,
+\q1 \v 4 et in ēlēctōrum multitūdine laudem obtinet,
+\q2 sēque beātam inter beātōs prædicat, ita dīcēns:
+\q1 \v 5 “Ego ex ōre Suprēmī prōdiī,
+\q2 ante omnem rērum nātūram genita.
+\q1 \v 6 Ego fēcī in cælīs, ut orīrētur perenne lūmen,
+\q2 et quasi nebula terram omnem operuī.
+\q1 \v 7 Ego in sublīmī cōnsēdī,
+\q2 solium habēns in nūbis columnā.
+\q1 \v 8 Cælī orbem sōla circumīvī,
+\q2 et īma perambulāvī profunda.
+\q1 \v 9 Flūctūs marīnōs tōtamque terram
+\q2 et omnēs populōs ac gentēs obtinuī,
+\q1 \v 10 et omnium tum excellentium tum humilium corda virtūte calcāvī,
+\q1 \v 11 cum hīs omnibus quiētem quæsīvī,
+\q2 et cujus in possessiōne dēgerem.
+\q1 \v 12 Tum omnium conditor, quī mē creāvit,
+\q2 meum fīxit tabernāculum,
+\q2 \v 13 mihi præcipiēns, ut in Jācōbēīs dēgerem,
+\q2 in Isrāēlītīs possessiōnem habērem,
+\q2 ac inter ejus ēlēctōs rādīcēs agerem.
+\q1 \v 14 Is mē ante ævum prīncipiō creāvit,
+\q2 numquam dēfectūram.
+\q1 In sacrō tabernāculō apud eum ministerium iniī,
+\q2 \v 15 atque ita in Sīōne firmāta sum.
+\q1 Et in urbe dīlēctā per eum quiētem adepta sum,
+\q2 estque mea potestās Hierosolymīs.
+\b
+\q1 \v 16 “Et in glōriōsō rādīcāta populō,
+\q2 in sorte possessiōnis Dominī,
+\q1 \v 17 excrēvī in altum ut cedrus in Libanō
+\q2 et ut in montibus Hermōniīs cupressus.
+\q1 \v 18 Quasi palma in littoribus in sublīme crēvī
+\q2 et ut rosārum stirpēs apud Hierichūntem,
+\q2 \v 19 ut ēlegāns olea in amœnō campō,
+\q2 et ut hūmōre platanus ēvecta sum.
+\q1 \v 20 Ut cinamōmum et aspalathus arōmaticum odōrem dedī,
+\q2 et ut eximia myrrha suāvī odōre fragrāvī,
+\q2 \v 21 ut galbanus et onyx et stactē,
+\q2 utque tūris nīdor in tabernāculō.
+\q1 \v 22 Ego ut terebinthus expandī meōs rāmōs,
+\q2 quī meī rāmī glōriæ sunt et grātiæ rāmī.
+\q1 \v 23 Ego sum quasi vītis, quæ ēleganter ēgermināvit,
+\q2 meīque flōrēs sunt glōriæ frūctus et dīvitiārum.
+\q1 \v 24 (Ego pulchræ cāritātis,
+\q2 ego religiōnis sānctæque speī māter,
+\q2 \v 25 meīs nātīs, quibus jussit Deus,
+\q2 ūniversīs æterna præmia dō.)
+\q1 \v 26 In mē omnis est viæ vēritātisque grātia,
+\q2 in mē omnis vītæ spēs est et virtūtis.
+\b
+\q1 \v 27 “Accēdite ad mē, omnēs meī cupidī,
+\q2 meīsque frūctibus explēte vōs.
+\q1 \v 28 Nam meī memoria atque possessiō melle est mellisque favō dulcior,
+\q1 \v 29 adeō ut quī mē comedunt, adhūc ēsuriant,
+\q2 et quī bibunt, sitiant.
+\q1 \v 30 Quī mihi obœdit, numquam frūstrātur;
+\q2 et quī mihi nāvant operam, nōn peccant;
+\q2 \v 31 quīque mē dēclārant, vītam cōnsequentur æternam.”
+\b
+\q1 \v 32 Hæc omnia vītālis est liber fœderis suprēmī Deī
+\q2 et vēritātis cognitiō,
+\q2 \v 33 lēx, quam Mōsēs trādendīs virtūtum præceptīs tulit,
+\q2 reīpūblicæ Jācōbēōrum possidendam.
+\q1 \v 34 (Nē ēlassēscite, quō minus ergā Dominum fortiter vōs gerātis,
+\q2 ut ipse quoque cōnfirmet vōs.)
+\q1 \v 35 Eī adhærēte, quandoquidem Dominus omnipotēns Deus ūnus est,
+\q2 nūllō præter eum servātōre.
+\q1 \v 36 Is suō Dāvīdī pollicitus est fore, ut ex ipsō rēgem excitet potentissimum,
+\q2 quī in majestātis soliō sedeat in sempiternum.
+\q1 \v 37 Ea lēx sapientiā abundat ut Gangēs
+\q2 et ut Tigris vernō tempore.
+\q1 \v 38 Exūberat prūdentiā ut Euphrātēs
+\q2 aut ut Jordānis tempore messis.
+\q1 \v 39 Disciplīnam ostendit ut lūmen,
+\q2 quasi Nīlus vīndēmiæ tempore,
+\q1 quam neque prīmus perfectē nōvit,
+\q2 \v 40 nec ultimus item pervestīgāvit,
+\q1 quippe cujus mēns et cōnsilium marī sit et Ōceanō abundantius.
+\b
+\q1 \v 41 “Ego vērō (sapientia) quasi immēnsæ aquæ corrūgus ā flūmine,
+\q2 \v 42 quasique aquæ ductus in pōmārium exīvī,
+\q1 statuēns meum præstantissimum hortum inrigāre,
+\q2 meumque jūstum pulvīnum perfundere;
+\q1 \v 43 et ecce meus corrūgus factus est fluvius,
+\q2 meusque fluvius ēvāsit in mare.
+\q1 \v 44 Nam disciplīnam ceu dīlūculum inlūstrō
+\q2 ac procul ostendō.
+\q1 \v 45 Omnēs īmās terræ partēs penetrō,
+\q2 omnēs dormientēs īnspiciō,
+\q2 et omnēs Dominum spērantēs conlūstrō.
+\q1 \v 46 Item doctrīnam ut ōrāculum effundō,
+\q2 ac in omnem sæculōrum perpetuitātem relinquō quærentibus sapientiam,
+\q2 neque per eōrum ætātēs dēsinam usque in ævum sānctum.
+\q1 \v 47 Vidēte nōn sōlī mihi labōrāsse mē,
+\q2 sed omnibus ipsam quærentibus vēritātem.”
+
+\c 25
+\q1 \v 1 Tribus rēbus exōrnor,
+\q2 et apud Dominum et apud hominēs venusta efficior:
+\q2 \v 2 eæ sunt frātrum concordia,
+\q2 propinquōrum amīcitia
+\q2 et uxor atque vir inter sē cōnsentientēs.
+\q1 \v 3 Tria item sunt, quæ ōdī,
+\q2 eōrumque vītæ īnfēnsissima sum:
+\q2 pauperem superbum,
+\q2 mendācem dīvitem
+\q2 et senem adulterum, mente captum.
+\b
+\q1 \v 4 Nisi in juventūte congesseris,
+\q2 quō pactō in senectūte rem faciēs?
+\q1 \v 5 Quam decet cānōs jūrisdictiō,
+\q2 et seniōrēs cōnsiliī perītia!
+\q1 \v 6 Quam honesta senibus est sapientia,
+\q2 et honōrātīs prūdentia atque cōnsilium!
+\q1 \v 7 Senum corōna et glōria est multa experientia
+\q2 Dominīque metus.
+\b
+\q1 \v 8 Novem decemve sunt, quæ et animō beāta jūdicō,
+\q2 et linguā hominibus ēloquar:
+\q2 \v 9 homō, quī et līberīs vīvēns fruitur,
+\q2 et inimīcōrum suōrum ruīnam videt.
+\q1 \v 10 Beātus, quī cum prūdentī uxōre dēgit,
+\q2 quīque nec linguā dēlinquit,
+\q2 nec indignō sē servit.
+\q1 \v 11 Beātus, quī, prūdentiam adsecūtus,
+\q2 dē virtūte disserit in auribus audientium.
+\q1 \v 12 Permagnus est, quī sapientiam est adeptus;
+\q2 sed Dominī metuentem nūllus antecellit.
+\q1 \v 13 Dominī metus clāritāte superat omnia.
+\q1 \v 14 Beātus homō, cui datum est, ut Dominum revereātur,
+\q2 \v 15 quā reverentiā quī præditus est, incomparābilis est.
+\q1 \v 16 (Dominī metus est ejus amōris initium,
+\q2 et fidēs orīgō conjūnctiōnis cum ipsō.)
+\b
+\q1 \v 17 Summum vulnus est animī trīstitia,
+\q2 summāque malitia est mulieris nēquitia.
+\q1 \v 18 Quodvīs estō vulnus, dum nē sit vulnus animī;
+\q2 quævīs nēquitia, dum nē fēminæ nēquitia;
+\q1 \v 19 quævīs invectiō, dum nē malevolōrum invectiō;
+\q2 \v 20 quævīs pœna, dum nē ab inimīcīs inrogāta pœna.
+\q1 \v 21 Nūllum caput serpentis capite nocentius est;
+\q2 nūlla īra mulieris īram superat.
+\b
+\q1 \v 22 Cum leōne mālim et dracōne dēgere
+\q2 quam cum malā muliere habitāre.
+\q1 \v 23 Mulieris nēquitia ejus aspectum immūtat,
+\q2 et vultum tamquam saccum īnfuscat.
+\q1 \v 24 Ea efficit, ut vir ejus cōgātur inter aliōs sedēre
+\q2 et acerbē gemere.
+\q1 \v 25 Parva est quævīs prāvitās præ mulieris prāvitāte,
+\q2 in quam, precor, improbī sorte cadant.
+\q1 \v 26 Quod scrūpulōsus ascēnsus est pedibus senis,
+\q2 id est linguāx mulier quiētō virō.
+\q1 \v 27 In fēminæ pulchritūdinem nē offenditō,
+\q2 nēve mulierem voluptātis causā concupīscitō.
+\q1 \v 28 Ingēns pœna et impudentia et turpitūdō est mulier,
+\q2 sī suō virō imperat.
+\q1 \v 29 Adflīcta mēns et mæsta faciēs et animī vulnus est
+\q2 et remissæ manūs resolūtaque genua,
+\q2 ubi mala mulier est,
+\q2 quæ virum suum nēquāquam beat.
+\q1 \v 30 Ā fēminā initium peccātī,
+\q2 per eamque morimur omnēs.
+\q1 \v 31 Nec aquæ vel tantīllum exitum dederīs,
+\q2 nec malæ mulierī potestātem.
+\q1 \v 32 Nisi tibi sub manū obsequitur,
+\q2 tē in inimīcōrum cōnspectū pudōre adficiet;
+\q1 \v 33 abscinde eam ā tuō corpore,
+\q2 āmandā ac repudia,
+\q2 nē tē semper abūtātur.
+
+\c 26
+\q1 \v 1 Bonæ fēminæ vir beātus est,
+\q2 et duplicem vīvit ætātem.
+\q1 \v 2 Strēnua mulier virum suum exhilarat;
+\q2 et ejus annōs cum pāce complet.
+\q1 \v 3 Mulier bona sors bona est,
+\q2 quæ Dominum metuentibus sorte datur ob rēctē facta.
+\q1 \v 4 Tam dīvitēs quam pauperēs, sī bonæ mentis sunt,
+\q2 iī semper in Dominō, vultum habentēs hilarem, exsultant.
+\b
+\q1 \v 5 Tria sunt, atque adeō quattuor, quæ et animō reformīdō,
+\q2 et vultū pertimēscō:
+\q2 \v 6 cīvitātis prōditiōnem et vulgī sēditiōnem et calumniam,
+\q2 \v 7 quæ omnia morte dēteriōra sunt.
+\q1 \v 8 Animī dolor et lūctus est obtrectāns fēmina fēminæ,
+\q2 \v 9 et linguæ flagellum, quæ cum omnibus commūnicat.
+\q1 \v 10 Jugum boum, quod agitātur, est uxor mala;
+\q2 eam quī tenet, perinde est, ac quī scorpiōnem prehendit.
+\q1 \v 11 Magnum supplicium est ēbriōsa (et indomita) mulier,
+\q2 neque suam turpitūdinem tegit.
+\q1 \v 12 Mulieris impudīcitia in ejus superciliō
+\q2 ac palpebrīs agnōscitur.
+\q1 \v 13 Fīliæ sevērissimam adhibē custōdiam,
+\q2 nē nacta licentiam, ūtātur suā libīdine.
+\q1 \v 14 Oculum impudentem observā,
+\q2 et nōlī mīrārī, sī in tē dēlīquerit.
+\q1 \v 15 Tamquam viātor sitiēns, repertō fonte, hiābit,
+\q2 et ex proximā quāque aquā bibet;
+\q1 apud omnem pālum sedēbit,
+\q2 et contrā omne tēlum pharetram aperiet, dōnec dēficiat.
+\b
+\q1 \v 16 Uxōris sēdulæ grātia ejus virum dēlectat,
+\q2 virīque pinguefacit artūs ejus perītia.
+\q1 \v 17 Dominī dōnum est taciturna cordātaque conjūnx,
+\q2 \v 18 neque quidquam est, quod doctum animum æquiparet.
+\q1 \v 19 Multiplex grātia est mulier pudīca et fidēlis,
+\q2 nec ullā rē dignē rependī potest ejus animī continentia.
+\q1 \v 20 Quod est in sublīmī sōl oriēns Dominī,
+\q2 hoc est bonæ fēminæ pulchritūdō in ejus domūs ōrnāmentō.
+\q1 \v 21 Lucerna splendēns in sacrō candēlābrō
+\q2 est fōrmæ venustās in ætāte cōnstantī.
+\q1 \v 22 Aureæ columnæ in basibus argenteīs
+\q2 sunt fōrmōsī pedēs cum pectore stabilī.
+\b
+\q1 \v 23 (Fīlī, ætātis tuæ vigōrem incolumem cōnservā,
+\q2 nēve rōbur tuum aliēnīs impertīre.)
+\q1 \v 24 Ubi per omnēs campōs fœcundam possessiōnem quæsieris,
+\q2 fac, generōsitāte tuā frētus, propria sēmina jaciās.
+\q1 \v 25 Ita fīet, ut subolēs tua superstes,
+\q2 līberā ingenuitātis professiōne cōnfīsa, adolēscat.
+\b
+\q1 \v 26 Meretrīcem fēminam scrōfæ similem putātō;
+\q2 nuptās autem marītīs prōpugnāculum contrā mortem exīstimātō.
+\q1 \v 27 Mulier impia sorte datur injūstō;
+\q2 pia vērō contingit reverentī Dominum.
+\q1 \v 28 Inhonesta mulier contemnit ignōminiam;
+\q2 at honesta puella virum reverētur.
+\q1 \v 29 Impudīca fēmina cum cane cōnferenda est;
+\q2 at pudīca Dominum metuit.
+\q1 \v 30 Mulier, virum suum honōrāns, sapiēns ab omnibus jūdicātur;
+\q2 at eum spernēns, nōbilitātur superbiā.
+\q1 \v 31 (Clāmōsa mulier et linguāx ad hostēs fugandōs exquīrātur:
+\q2 cum ejusmodī mōribus quisquis homō vīvit,
+\q2 ejus animus versātur inter tumultus bellicōs.)
+\q1 \v 32 Ut æterna sunt in solidō saxō fundāmenta,
+\q2 sīc Deī præcepta in animō sānctæ mulieris.
+\b
+\q1 \v 33 Duo, vel potius tria sunt, quæ animō meō dolōrem faciunt,
+\q2 et mihi stomachum movent:
+\q2 \v 34 vir bellicōsus labōrāns egestāte;
+\q2 virī prūdentēs, sī contāminantur;
+\q2 et quī ā virtūte redit ad vitia,
+\q2 quem quidem Dominus gladiō dēstinat.
+\b
+\q1 \v 35 Duo sunt, quæ mihi difficilia videntur et perīculōsa:
+\q2 vix dēlictum ēvītat mercātor;
+\q2 et caupō peccātō nōn caret.
+
+\c 27
+\q1 \v 1 Propter opēs multī peccārunt,
+\q2 et quī studet abundāre, perversō est oculō.
+\q1 \v 2 Inter coagmenta lapidum fīgitur pālus;
+\q2 itidem inter vēnditiōnem et ēmptiōnem pangitur peccātum,
+\q2 \v 3 et dēlictum cum dēlinquente conterētur.
+\q1 \v 4 Nisi quis Dominī metum studiōsē tenuerit,
+\q2 brevī ēvertētur ejus domus.
+\b
+\q1 \v 5 Ut excutiendō crībrō remanent sordēs,
+\q2 ita in hominis ōrātiōne sunt ipsīus spurcitiæ.
+\q1 \v 6 Ut fictilia vāsa explōrat fornāx,
+\q2 ita hominis explōrātiō in ipsīus ōrātiōne posita est.
+\q1 \v 7 Ut suus cultam arborem frūctus dēclārat,
+\q2 sīc hominem sermō ab ejus mente dictātus.
+\q1 \v 8 Ante locūtiōnem nē quemquam laudāverīs;
+\q2 nam ea est hominum explōrātiō.
+\b
+\q1 \v 9 Sī sectābere jūstitiam, adsequēris,
+\q2 et eam quasi honōrificam togam induēs,
+\q1 et cum eā habitābis, eaque tē perpetuō prōteget;
+\q2 et cum animadvertētur, inveniēs præsidium.
+\q1 \v 10 Ut volucrēs ad suī similēs dīvertunt,
+\q2 ita vēritās ad eōs, quī eī dant operam, sē cōnfert.
+\q1 \v 11 Ut leō ferīs,
+\q2 ita maleficīs īnsidiātur peccātum.
+\b
+\q1 \v 12 Piī sermō, ut sōl, semper est cum sapientiā conjūnctus;
+\q2 at īnsipiēns mōre lūnæ mūtātur.
+\q1 \v 13 Inter imprūdentēs observā loquendī occāsiōnem;
+\q2 at inter cordātōs continuātō.
+\q1 \v 14 Stultōrum sermō odiōsus est,
+\q2 eōrumque rīsus peccātī sunt dēliciæ.
+\q1 \v 15 Jūrātōris verba horrōrem incutiunt,
+\q2 taliumque concertātiōnēs aurēs obtundunt.
+\q1 \v 16 Superbōrum concertātiō sanguinis effūsiō est,
+\q2 eōrumque convīcia audītū gravia.
+\b
+\q1 \v 17 Quī arcāna ēnūntiat, fidem āmittit,
+\q2 nec sibi amīcum inveniet.
+\q1 \v 18 Amīcum dīlige, et eī fidēlis estō;
+\q2 quod sī ejus arcāna dētexeris,
+\q2 nōlītō eum īnsequī.
+\q1 \v 19 Ut enim perdit aliquis hostem suum,
+\q2 sīc tū alterīus amīcitiam perdidistī;
+\q1 \v 20 et perinde ac sī avem dē manū tuā ēmīsissēs,
+\q2 sīc alterum āmīsistī, nōn receptūrus.
+\q1 \v 21 Nōlī eum persequī; nam procul abscessit,
+\q2 et effugit ceu caprea laqueum.
+\q1 \v 22 Etenim vulnerī medērī licet,
+\q2 et ā maledictīs est reconciliātiōnī locus;
+\q2 \v 23 sed quī arcāna patefēcit, huic īnfēlīcī animæ dēspērandum est.
+\b
+\q1 \v 24 Quī oculō innuit, māchinātur mala;
+\q2 et eum quī nōvit, ab eō abstinēbit.
+\q1 \v 25 In tuā præsentiā ūtētur ōre suāvī,
+\q2 et tua dicta admīrābitur;
+\q2 sed posteā ōs suum invertet,
+\q2 et tua dicta in dēteriōrem partem trahet.
+\q1 \v 26 Multa ōdī, sed nihil æquē ac eum,
+\q2 quem etiam Dominus ōdit.
+\b
+\q1 \v 27 Quī lapidem in sublīme jacit, in suum ipsīus caput jacit,
+\q2 et fraudulentus ictus vulnus īnflīgit.
+\q1 \v 28 Quī foveam cavat, in eam cadet;
+\q2 et quī laqueum pōnit, eōdem capiētur.
+\q1 \v 29 Quī mala facit, ea in eum revolventur,
+\q2 neque sciet, unde ea sibi veniant.
+\q1 \v 30 Inlūsiō et ignōminia superbōrum est,
+\q2 iīsque pœna mōre leōnis īnsidiātur.
+\q1 \v 31 Laqueō capientur, quī piōrum cāsū dēlectantur,
+\q2 et ante mortem dolōre cōnficientur.
+\b
+\q1 \v 32 Sævitia et pœna ejusmodī sunt, ut ab iīs abhorreātur;
+\q2 sed iīs obnoxiī sunt improbī.
+
+\c 28
+\q1 \v 1 Vindictæ cupidum manet ā Dominō supplicium,
+\q2 isque ācriter in ejus peccāta animadvertet.
+\q1 \v 2 Remitte alterī injūriam;
+\q2 ita fīet, ut ōrantī tibi peccāta condōnentur.
+\q1 \v 3 Homōne in hominem īram retineat,
+\q2 et ā Dominō remedium petat?
+\q1 \v 4 Hominī suī similī misericordiam nōn tribuat,
+\q2 et peccāta sua dēprecētur?
+\q1 \v 5 Ipse mortālis foveat īram, et Deum veniam ōret?
+\q2 Quis eī peccāta condōnet?
+\q1 \v 6 Mementō extrēma, et dēpōne inimīcitiās,
+\q2 \v 7 nēve alterī exitium et necem per īram mōlīre,
+\q2 sed in præceptīs persiste.
+\q1 \v 8 Mementō præceptōrum, et alterī nē īrāscere;
+\q2 \v 9 mementō Suprēmī fœdus, et alterīus imprūdentiæ ignōsce.
+\b
+\q1 \v 10 Abstinē ā jūrgiīs, peccāta minuēs;
+\q2 \v 11 nam īrācundus homō pugnam accendit.
+\q1 \v 12 Improbus homō turbat amīcōs,
+\q2 inter pācātōs calumniam injiciēns.
+\q1 \v 13 Prout est māteria, ita incenditur ignis;
+\q1 prō cujusque vīribus est ejus furor,
+\q2 et prō cujusque dīvitiīs intumēscit īra;
+\q2 et prō rixæ vehementiā glīscit ārdor.
+\q1 \v 14 Festīnāta līs incendit ignem,
+\q2 et festīnāta pugna effundit sanguinem.
+\b
+\q1 \v 15 Scintillam sī adflēs, exārdēscit;
+\q2 sīn cōnspuās, exstinguitur;
+\q2 et tamen utrumque ex ōre tuō proficīscitur.
+\b
+\q1 \v 16 Sȳcophanta et bilinguis exsecrandī sunt;
+\q2 multōs enim aliōquī pācātōs perdunt.
+\q1 \v 17 Lingua duplex multōs exagitāvit,
+\q2 et ex aliā in aliam gentem trānstulit,
+\q1 et validās urbēs dīruit,
+\q2 et potentum domōs ēvertit,
+\q2 \v 18 et populōrum vīrēs excīdit,
+\q2 et potentēs dēlēvit gentēs.
+\q1 \v 19 Lingua duplex strēnuās mulierēs ējēcit,
+\q2 suīsque labōribus dēfraudāvit.
+\q1 \v 20 Quī eī dēditus est, tranquillitātem nōn inveniet,
+\q2 nec quiētē dēget.
+\q1 \v 21 Scuticæ ictus vībicēs facit;
+\q2 at linguæ ictus cōnfringit ossa.
+\q1 \v 22 Multī aciē gladiī occubuērunt,
+\q2 sed nōn tot, quot per linguam.
+\q1 \v 23 Fēlīx, quī contrā eam dēfēnsus est,
+\q2 quī in ejus furōrem nōn incurrit,
+\q2 quī ejus nec jugum subiit,
+\q2 nec vinculīs cōnstrictus est.
+\q1 \v 24 Ejus enim jugum ferreum jugum est;
+\q2 et vincula ærea vincula.
+\q1 \v 25 Mors mala mors ejus est;
+\q2 et orcus est eā condūcibilior.
+\q1 \v 26 Ea nōn perdūrat æternum,
+\q2 sed injūstōrum mōrēs tenet.
+\q1 Piōs quidem nēquāquam tenet,
+\q2 nec iī ejus flammā cōnflagrant.
+\q1 \v 27 Quī Dominum dēserunt, in eam incidunt,
+\q2 eaque in eōs exārdet inexstīncta.
+\q1 In eōs mōre leōnis immittitur,
+\q2 eōsque tamquam pardus vāstat.
+\q1 \v 28 Spīnīs aurēs tuās circumsēpītō,
+\q2 et linguam nēquam audīre nōlī,
+\q2 et ōrī tuō forēs et auribus serās facitō.
+\q1 \v 29 Argentum aurumque tuum cōnflātō,
+\q2 unde verbīs tuīs trutinam statēramque faciās
+\q2 et ōrī tuō portam atque claustrum;
+\q1 \v 30 dā operam, nēquid eā dēlinquās,
+\q2 et cōram īnsidiātōribus inimīcīs lābāre,
+\q2 quī tuus cāsus lētālis sit et īnsānābilis.
+
+\c 29
+\q1 \v 1 Quī benignē facit, fēnerātur alterī;
+\q2 et quī manuī suæ imperat, is præcepta exsequitur.
+\q1 \v 2 Alterī commodātō, dum eget;
+\q2 et rūrsum alterī redditō suō tempore.
+\q1 \v 3 Dictīs statō, et alterī tē fīdum præstātō,
+\q2 et omnī tempore tibi necessāria inveniēs.
+\b
+\q1 \v 4 Plērīque, quod mūtuō accēpērunt, prō rē inventā habent,
+\q2 et iīs, ā quibus adjūtī sunt, negōtium facessunt.
+\q1 \v 5 Dum accipiat, ōsculābitur alterīus manum,
+\q2 et propter ejus pecūniās ūtētur vōce humilī.
+\q1 \v 6 Īdem dum solvendum erit, diem extrahet,
+\q2 et ægrō sermōne fremēns respondēbit, tempusque causābitur.
+\q1 \v 7 Quod sī solvendō sit, tergiversābitur sēdulō;
+\q2 dīmidium vix adferet, idque prō repertitio dūcet.
+\q1 \v 8 Aut etiam crēditōrem suā pecūniā fraudābit,
+\q2 eumque sibi inimīcum sine causā faciet;
+\q1 \v 9 eī maledicta convīciaque reddet,
+\q2 et prō honōre ac beneficiō contumēliam rependet.
+\q1 \v 10 Multī hominēs āversantur,
+\q2 nōn nēquitiā illī quidem, sed per injūriam fraudārī metuentēs.
+\b
+\q1 \v 11 Vērumtamen inopī facilis estō,
+\q2 nec eī beneficium differtō.
+\q1 \v 12 Ob præceptum subvenī pauperī,
+\q2 nec in ejus egestāte eum remitte vacuum.
+\q1 \v 13 Impende argentum propter frātrem et amīcum,
+\q2 nēve id sub saxō ad perniciem obdūcātur rūbīgine.
+\q1 \v 14 Thēsaurum tuum ex Suprēmī præceptīs conlocā,
+\q2 et tibi magis prōderit quam aurum.
+\q1 \v 15 In cellās tuās conclūde beneficentiam,
+\q2 et ea tē ab omnī malō adseret.
+\q1 \v 16 Hominis beneficentia ipsī prō loculīs est,
+\q2 quæ hominis grātiam quasi pūpillam cōnservet,
+\q2 \v 17 et posteā resurgat,
+\q2 et in suum cujusque caput meritum rependat.
+\q1 \v 18 Ea magis quam prævalidus clipeus rōbustaque hasta
+\q2 adversus hostem prō tē prōpugnābit.
+\b
+\q1 \v 19 Vir bonus prō alterō fidejubet;
+\q2 quī vērō verēcundiam āmīsit, eum dēserit.
+\q1 \v 20 Fidejussōris beneficium nē oblīvīscere,
+\q2 quī vītam suam prō tē impenderit.
+\q1 \v 21 Fidejussōris beneficium ēvertit improbus
+\q2 \v 22 (improbus fidejubēre nōn vult),
+\q2 et ingrāta mente līberātōrem suum dēserit.
+\q1 \v 23 Fidejussiō multōs bene aliōquin agentēs perdidit,
+\q2 et in modum marīnī flūctūs exagitāvit.
+\q1 \v 24 Virōs potentēs versāns domō exēgit,
+\q2 ita ut apud extrāneās gentēs vagārentur.
+\q1 \v 25 Improbus contrā Dominī præcepta faciēns, ad malās fidejussiōnēs dēlābitur,
+\q2 \v 26 et quī redēmptiōnēs sectātur, incidit in lītem.
+\q1 \v 27 Succurre alterī prō virīlī,
+\q2 sīc tamen, ut operam dēs, nē offendās.
+\b
+\q1 \v 28 Vītæ hominis caput est aqua, cibus,
+\q2 vestītus et domus, quæ dēfōrmitātem tegat.
+\q1 \v 29 Potior est pauperis vīta sub tēctō trabum
+\q2 quam epulæ lautæ in aliēnō.
+\q1 \v 30 Vel paulum vel multum bonī cōnsule,
+\q2 et peregrīnitātis probrum nōn audiēs.
+\q1 \v 31 Vīta misera est ex aliā domō in aliam migrāre;
+\q2 ubi eris inquilīnus, nōn audēbis hīscere.
+\q1 \v 32 Hospitiō, cibō et pōtiōne accipiēs nūllam ad grātiam,
+\q2 et īnsuper acerba audiēs:
+\q1 \v 33 “Ades, inquilīne, mēnsam exstrue,
+\q2 et sī quid tibi ad manum est, præbē mihi cibum.
+\q1 \v 34 Migrā, inquilīne, ad adventum honōrātiōrum amīcōrum meōrum:
+\q2 hospes mihi frāter est; opus est domō.”
+\q1 \v 35 Gravia sunt hæc hominī cordātō:
+\q2 objectātiō domus et crēditōris convīcium.
+
+\c 30
+\q1 \v 1 Quī fīlium suum amat, eī verbera continuat,
+\q2 ut eō lætētur ad extrēmum,
+\q2 neque palpet ōstia proximōrum.
+\q1 \v 2 Quī fīlium suum castīgat, juvābitur eō,
+\q2 et inter nōtōs dē eō glōriābitur.
+\q1 \v 3 Quī fīlium suum docet, lacesset inimīcum,
+\q2 et apud amīcōs dē eō renīdēbit.
+\q1 \v 4 Sī obiit ejus pater, perinde est, ac sī mortuus nōn esset,
+\q2 quippe quī suī similem relīquerit superstitem.
+\q1 \v 5 Et in vītā suā eum vidēns, lætātus est,
+\q2 nec in obitū doluit,
+\q2 nec eum apud inimīcōs puduit.
+\q1 \v 6 Relīquit et adversus inimīcōs vindicem,
+\q2 et quī amīcīs grātiam referat.
+\b
+\q1 \v 7 Quī fīliō indulget, ejus vulnera obligābit,
+\q2 eīque ad omnem clāmōrem turbābitur pectus.
+\q1 \v 8 Equus indomitus fit dūrus,
+\q2 et fīlius remissus fit temerārius.
+\q1 \v 9 Lacta fīlium, tē stupefaciet;
+\q2 collūde cum eō, tē torquēbit.
+\q1 \v 10 Nē cum eō rīdētō, nē etiam ūnā doleās,
+\q2 et aliquandō dentibus īnfrendeās.
+\q1 \v 11 Nē dederīs eī in pueritiā licentiam;
+\q2 \v 12 tunde ejus latera, dum puer est,
+\q2 nē dūrātus tibi nōn pāreat,
+\q2 animōque tuō dolōrem faciat.
+\q1 \v 13 Castīgā tuum fīlium et in eō ēlabōrā,
+\q2 nē in ejus turpitūdinem offendās.
+\b
+\q1 \v 14 Præstat pauperem esse sānum et firmā valētūdine
+\q2 quam dīvitem male adfectō corpore.
+\q1 \v 15 Sānitās et bona habitūdō est omnī aurō præstantior,
+\q2 et valēns corpus immēnsīs opibus.
+\q1 \v 16 Nūllæ meliōrēs sunt dīvitiæ quam sānitās corporis;
+\q2 nec ulla voluptās major quam animī lætitia.
+\q1 \v 17 Potior est mors quam acerba vīta;
+\q2 et æterna requiēs quam longus morbus.
+\b
+\q1 \v 18 Bonī cibī ōrī clausō offūsī
+\q2 sunt epulārum fercula in sepulcrō apposita.
+\q1 \v 19 Quid prōdest simulācrō lībāmentum,
+\q2 cum nec comedat nec odōrētur?
+\q1 \v 20 Ita sē habet, quī ā Dominō īnfestātur,
+\q2 et crīminis pœnās luit,
+\q2 \v 21 aspiciēns oculīs et gemīscēns
+\q2 quasi spadō virginem complectēns et suspīrāns.
+\b
+\q1 \v 22 Nōlī animum tuum dēdere dolōrī
+\q2 aut tē ipsum dēlīberātiōnibus angere.
+\q1 \v 23 Animī voluptās hominī vīta est
+\q2 thēsaurusque sānctitātis inexhaustus,
+\q2 et hominis lætitia est longævitās.
+\q1 \v 24 Ama tuam ipsīus animam, acceptus Deō,
+\q2 ejusque sānctimōniā sōlāre tuum animum,
+\q2 et mærōrem ā tē procul āmovē.
+\q2 \v 25 Multōs enim mæror interēmit,
+\q2 nec ulla in eō ūtilitās est.
+\q1 \v 26 Invidia et īrācundia ætātem minuunt,
+\q2 et ante tempus senectam adfert sollicitūdō.
+\q1 \v 27 Lautus ac bonus animus
+\q2 cibōs sibi prōcūrat ad vēscendum.
+
+\c 31
+\q1 \v 1 Dīvitiīs invigilāre corpus tābefacit;
+\q2 eārumque sollicitūdō somnum abigit.
+\q1 \v 2 Sollicitūdō vigil sopōrem arcet,
+\q2 et gravis ægritūdō somnum excutit.
+\b
+\q1 \v 3 Sīve labōrat dīves, congerit opēs;
+\q2 sīve cessat, explētur voluptātibus.
+\q1 \v 4 Sīve labōrat pauper, vīctū caret;
+\q2 sīve cessat, fit indigēns.
+\q1 \v 5 Quī aurum amat, pœnās nōn ēvādet;
+\q2 et quī corruptēlam sectātur, explēbitur.
+\q1 \v 6 Multī propter aurum pessundatī sunt,
+\q2 idque iīs palam fuit exitiō.
+\q1 \v 7 Est aurum quasi stīpes quīdam, in quem offendātur, iīs, quī ipsī sacrificant,
+\q2 eōque capitur omnis āmēns.
+\q1 \v 8 Beātus dīves, quī reperītur īnsōns,
+\q2 quīque aurum nōn sequitur,
+\q2 nec spem in pecūniā thēsaurīsque pōnit.
+\q1 \v 9 Quis est, ut eum prædicēmus,
+\q2 quī tam mīra inter suī generis hominēs faciat?
+\q1 \v 10 Quis aurō explōrātus est, quī sē præstiterit integrum,
+\q2 ut sit is glōriōsus?
+\q1 \v 11 Quis peccāre potest, quī nōn peccet?
+\q2 Et malefacere, quī nōn faciat?
+\q1 Sanciantur ejus rēctē facta,
+\q2 ejusque beneficia omnis sānctōrum cœtus prædicet.
+\b
+\q1 \v 12 Magnæ mēnsæ accubāns, nōlī eī faucibus inhiāre
+\q2 aut multa ibi apposita esse cōgitāre.
+\q1 \v 13 Mementō malam rem esse oculum sordidum.
+\q2 \v 14 Improbius oculō quid creātum est?
+\q2 Ideō quācumque dē causā lacrimātur.
+\q1 \v 15 Quōcumque aspexerit, nē manum extenditō,
+\q2 nec in catīnum ūnā cum eō inculcātō.
+\q1 \v 16 Alterīus ingenium ex tē ipsō conjice,
+\q2 et rem omnem cōnsīderā.
+\q1 \v 17 Appositīs tibi ut sōbrius homō vēscere,
+\q2 nēve tē ingurgitā, nē veniās in odium.
+\q1 \v 18 Dēsine prīmus cīvīlitātis grātiā;
+\q2 nēve sīs īnsatiābilis, nē offendās.
+\q1 \v 19 Quod sī inter complūrēs discumbēs,
+\q2 nōlī prīmus omnium manum porrigere prīmusve pōtum petere.
+\q1 \v 20 Nam paululum hominī bene morātō satis est,
+\q2 isque in cubīlī suō nōn anhēlat, neque dolōrem sentit.
+\q1 \v 21 Somnus salūbris est temperātō ventrī;
+\q2 māne surgit, estque suī compos,
+\q1 \v 22 cum īnsatiābilem hominem comitētur
+\q2 pervigiliæ choleræque labor et tormina.
+\q1 \v 23 Quod sī fueris ad cibōs coāctus,
+\q2 surge, obambulā et vome, ut conquiēscās,
+\q2 nec morbum corporī tuō contrahās.
+\q1 \v 24 Audī mē, fīlī, nēve mē sperne,
+\q2 et tandem mea dicta inveniēs.
+\q1 \v 25 In omnibus tuīs negōtiīs estō strēnuus,
+\q2 et tibi nūllus morbus accidet.
+\b
+\q1 \v 26 Quī vīctū lautus est, eī vulgō bene precantur,
+\q2 estque ejus honestātis dūrābile testimōnium.
+\q1 \v 27 At dē vīctū sordidō fremit cīvitās,
+\q2 estque ejus sordium certum testimōnium.
+\b
+\q1 \v 28 In vīnō virum tē præbēre nōlī;
+\q2 multōs enim perdidit vīnum.
+\q1 \v 29 Ut fornāx aciem in tīnctū ostendit,
+\q2 sīc vīnum animōs in superbōrum certāmine.
+\q1 \v 30 Vītāle est hominī vīnum,
+\q2 sī id temperātē bibās.
+\q1 \v 31 Quæ vīta est eī, quī vīnō vincitur?
+\q2 Quod ad voluptātem hominibus, nōn ad ēbrietātem prīncipiō creātum est.
+\q1 \v 32 Lætitiam animī parit et hilaritātem
+\q2 vīnum tempestīvē modicēque pōtum.
+\q1 \v 33 Animō corporīque salūbris est pōtus sōbrius.
+\q1 \v 34 Animō acerbitātī est vīnum adfatim pōtum
+\q2 cum rixīs ac dissidiīs.
+\q1 \v 35 Īnsānīs ēbrietās furōrem et multum parit et perniciōsum,
+\q2 vīrēs ēnervāns et item vulnera faciēns.
+\b
+\q1 \v 36 In vīnōsō convīviō alterum nē reprehende,
+\q2 nēve in ejus voluptāte vituperā.
+\q1 \v 37 Eum probrōsō dictō nē pete,
+\q2 nēve adversandō preme.
+
+\c 32
+\q1 \v 1 Sī magister factus es,
+\q2 nōlī efferrī;
+\q2 estō inter aliōs quasi ūnus eōrum.
+\q2 \v 2 Cūrā eōs, deinde sedētō,
+\q1 et tuō mūnere rīte perfūnctus, accumbe,
+\q2 \v 3 ut per eōs voluptātem capiās,
+\q2 et ōrnātus grātiā corōnam accipiās.
+\b
+\q1 \v 4 Loquere, senex (decet enim tē), sed ēleganter atque doctē,
+\q2 et nē impedītō mūsica.
+\q1 \v 5 Ubi nōn est audientia, nōlī verba effūtīre
+\q2 aut intempestīvē sapere.
+\q1 \v 6 Sigillum carbunculī in ōrnāmentō aureō est
+\q2 concentus mūsicus in vīnōsō convīviō,
+\q1 \v 7 et smaragdī sigillum in aureō vāse est
+\q2 mūsicum carmen ad suāve vīnum.
+\q1 \v 8 Audī tacitus, et verēcundiā cōnsequere benevolentiam.
+\b
+\q1 \v 9 Loquere, adulēscēns, sī tuī ūsus est,
+\q2 vix, etiam bis rogātus,
+\q1 in pauca cōnfer ōrātiōnem et paucīs multa;
+\q2 \v 10 estō perinde ac sciēns et tamen tacēns;
+\q1 inter procerēs nōlī tē iīs æquāre,
+\q2 et aliō loquente, nōlī multum garrīre.
+\b
+\q1 \v 11 Ut tonitrū fulgētra præcurrit,
+\q2 ita pudentem anteit grātia;
+\q2 \v 12 ita fīet, ut istō pudōre benevolentiam cōnsequāris.
+\q1 \v 13 Mātūrē surge, et nōlī ultimōrum esse;
+\q2 \v 14 fuge domum impigrē,
+\q1 ibi lūditō, et animō tuō indulgētō,
+\q2 dummodo absint peccāta superbusque sermō.
+\q1 \v 15 Et simul agitō creātōrī tuō grātiās,
+\q2 quī tē suīs bonīs exūberet.
+\b
+\q1 \v 16 Quī Dominum reverētur, ejus disciplīnam admittit;
+\q2 et quī eī invigilant, ejus favōrem inveniunt.
+\q1 \v 17 Quī lēgī studet, explēbitur eā;
+\q2 sed quī simulātē agit, per eam lædētur.
+\q1 \v 18 Quī Dominum reverentur, jūs obtinēbunt,
+\q2 et virtūtum quasi lūmine lūcēbunt.
+\q1 \v 19 Improbus homō reprehēnsiōnem dēclīnat,
+\q2 et arbitrātū suō dēfēnsiōnem comminīscitur.
+\b
+\q1 \v 20 Cōnsultus homō dēlīberātiōnem nōn spernit;
+\q2 \v 21 at ineptus et superbus metū nōn adficitur,
+\q2 etiamsī agat incōnsultē.
+\q1 \v 22 Incōnsultē nihil facitō,
+\q2 sed ita facitō, ut tē nōn pæniteat.
+\q1 \v 23 Neque per impedītam viam ingredere,
+\q2 nē in petricosis offendās;
+\q1 neque plānæ viæ cōnfīde,
+\q2 et ā tuīs līberīs cavē,
+\q2 et tuōs famulōs observā.
+\q1 \v 24 In omnī opere tuō animum fidēlem habētō;
+\q2 hoc est enim exsecūtiōnis præceptōrum.
+\b
+\q1 \v 25 Quī lēgī fīdus est, præceptīs dat operam;
+\q2 et quī Dominō cōnfīdit, nōn lædētur.
+
+\c 33
+\q1 \v 1 Dominum reverentī nōn accidet malum;
+\q2 quīn contrā dēfendētur ā perīculīs.
+\q1 \v 2 Vir sapiēns lēgem nōn ōdit;
+\q2 sed quī fictē versātur in eā, perinde est ac nāvis in procellā.
+\q1 \v 3 Prūdēns homō et ipse in lēge fidēliter versātur,
+\q2 et lēx ipsī fidēlis est.
+\b
+\q1 \v 4 Tamquam præclāra quæstiō sit, præmeditāre, quod dīcās;
+\q2 ita tibi audientiam faciēs;
+\q2 comparā doctrīnam, atque ita respondētō.
+\q1 \v 5 Dum stultus ēloquitur, quæ habet in pectore,
+\q2 est perinde ac versāta circum axem rota plaustrī.
+\q1 \v 6 Ut equus admissārius hinniēns sub omnī īnsidente,
+\q2 sīc est amīcus scurra.
+\b
+\q1 \v 7 Cūr diēs diem præcellit,
+\q2 cum tōtīus annī diērum lūx sit ā sōle?
+\q1 \v 8 Dominī prōvidentiā distīnctī sunt,
+\q2 quī temporum fēstōrumque vicēs disposuit,
+\q2 dīvīnāque sapientiā dīvīsit, factō sōle, quī jussa exsequātur.
+\q1 \v 9 Igitur aliōs diēs extulit et cōnsecrāvit;
+\q2 aliōs in reliquōrum numerō diērum posuit.
+\q1 \v 10 Item hominēs omnēs ab humō,
+\q2 et Ādamus ex terrā creātus est;
+\q1 \v 11 tamen eōs singulārī prūdentiā distīnxit Dominus,
+\q2 eōrumque vītæ viās dīversās fēcit.
+\q1 \v 12 Eōrum partim fortūnāvit ēvexitque,
+\q2 partim cōnsecrāvit, ac sibi cooptāvit.
+\q1 Aliōs dētestātus dēpressit,
+\q2 et dē suō statū ēvertit.
+\q1 \v 13 Ut figulō crēta in manū est,
+\q2 isque eā arbitrātū suō in quemcumque modum ūtitur,
+\q1 \v 14 ita hominēs creātōrī suō in manū sunt,
+\q2 quī eōs, ut eī vīsum fuerit, remūnerētur.
+\b
+\q1 \v 15 Contrārium est malō bonum,
+\q2 et contrāria mortī vīta est
+\q2 (itidem piō contrārius est improbus, et improbō pius).
+\q1 Ita in omnibus Suprēmī operibus bīna quæque videās,
+\q2 quōrum alterum repugnet alterī.
+\b
+\q1 \v 16 Equidem ultimus expergēfactus sum,
+\q2 quī racēmōs post vīndēmiātōrēs, favente Dominō, colligere īnsisterem,
+\q2 et quasi vīndēmiā torcular implērem.
+\q1 \v 17 Cōnsīderāte nōn solī mihi labōrāsse mē,
+\q2 sed omnibus discendī cupidīs.
+\q1 \v 18 Audīte mē, populī procerēs,
+\q2 et, reīpūblicæ gubernātōrēs, auscultāte.
+\b
+\q1 \v 19 Fīliō uxōrīve, frātrī amīcōve
+\q2 nē dederīs in tē potestātem, dum vīvēs;
+\q2 \v 20 nēve facultātēs tuās dederīs alterī,
+\q2 nē tibi pænitentī sit propter eās supplicandum.
+\q1 \v 21 Dum vīvīs adhūc, et tibi superest spīritus,
+\q2 nōlī tē ūllī mortālium ēmancipāre;
+\q1 \v 22 satius est enim tuōs līberōs supplicāre tibi
+\q2 quam tē in nātōrum tuōrum manūs spectāre.
+\q1 \v 23 In omnibus rēbus tuīs tenē prīncipātum,
+\q2 nē exīstimātiōnī tuæ lābem īnserās.
+\q1 \v 24 Cum tibi ultimus vītæ diēs claudendus et ex vītā migrandum erit,
+\q2 tum tū hērēditātem distribuitō.
+\b
+\q1 \v 25 Asinō pābula et baculus et onera;
+\q2 servō vīctus et castīgātiō et opus.
+\q1 \v 26 Servō ūtere, inveniēs requiem;
+\q2 eīdem manūs remitte, quæret lībertātem.
+\q1 \v 27 Jugum et lōrum cervīcem dūram subigunt;
+\q2 item malum servum nervus et tormenta.
+\q1 \v 28 Adhibē eum ad opus, nē ōtiētur;
+\q2 nam multa vitia docet ōtium.
+\q1 \v 29 Operī eum admovē, ut eī convenit;
+\q2 quod sī nōn pāret, eī gravēs adhibē compedēs,
+\q1 \v 30 sīc tamen, ut nē sīs nimius in ūllum corpus,
+\q2 nēve quid sine jūdiciō faciās.
+\b
+\q1 \v 31 Sī tibi fidēlis servus est, sit eādem condiciōne, quā es tū,
+\q2 quoniam cōnsanguineum eum comparāstī.
+\q1 \v 32 Sī tibi servus est, tractā eum ut tē ipsum;
+\q2 nam eō perinde ac tē ipsō indiges.
+\q1 \v 33 Quod sī eum injūriā læseris, ita ut fugā sibi cōnsulat,
+\q2 quā viā eum quærēs?
+
+\c 34
+\q1 \v 1 Inānēs falsāsque spēs habet imperītus homō,
+\q2 et somnia ālātōs faciunt dēmentēs.
+\q1 \v 2 Tamquam quī umbram comprehendit, ventumque persequitur,
+\q2 sīc est, quī pendet ā falsīs somniīs.
+\q1 \v 3 Aliquid alicujus simile est somniōrum vīsiō,
+\q2 contrā fōrmam effigiēs fōrmæ.
+\q1 \v 4 Ab impūrō quid pūrgētur?
+\q2 Et ā falsō quid vērī exsistat?
+\q1 \v 5 Dīvīnātiōnēs, auguria somniaque maleficōrum vāna sunt
+\q2 et quasi animī dēlīria parturientis fēminæ.
+\q1 \v 6 Nisi ā Suprēmō tuī cūram gerente missa fuerint,
+\q2 nōlī ad ea animum adjicere.
+\q1 \v 7 Multōs enim dēcēpērunt īnsomnia,
+\q2 quī in iīs spem habentēs lāpsī sunt.
+\q1 \v 8 Citrā mendācium lēge perfungendum est,
+\q2 et perfecta sapientia in ōre fidēlī sita est.
+\b
+\q1 \v 9 Vir ēdoctus multa nōvit;
+\q2 et quī multa expertus est, ejus est prūdenter disserere.
+\q1 \v 10 Quī perīclitātus nōn est, pauca nōvit;
+\q2 sed quī dēceptus fuit, est multō cautior.
+\q1 \v 11 Multa vīdī intereā, dum dēceptus sum,
+\q2 plūraque, quam mea dicta ferunt, intellegō.
+\q1 \v 12 Sæpe dē vītā perīclitātus,
+\q2 per hæc ēvāsī Deī beneficiō.
+\b
+\q1 \v 13 Reverentium Dominum spīritus vīvet,
+\q2 quandoquidem eōrum spēs in ipsōrum servātōre sita est.
+\q1 \v 14 Quī Dominum reverētur, nihil timet aut formīdat,
+\q2 quippe cujus spēs ille sit.
+\q1 \v 15 Metuentis Dominum beāta est anima,
+\q2 quī ab illō pendeat, eōque nītātur.
+\q1 \v 16 Oculīs observat amātōrēs suōs Dominus,
+\q2 \v 17 potēns præsidium firmāmentumque validum,
+\q2 tegumentum adversus æstum, umbrāculum contrā merīdiem,
+\q2 contrā offēnsiōnem custōdia auxiliumque contrā cāsum.
+\q1 \v 18 Is animum adlevat, conlūstrat oculōs,
+\q2 medicīnam dat vītamque et prosperitātem.
+\b
+\q1 \v 19 Sacrificium ex injūstē partīs nūgātōria est lībātiō,
+\q2 nec accepta sunt scelerātōrum dōnāria,
+\q2 \v 20 sed sōlis integritātis jūstitiæque viam tenentibus adest Dominus.
+\q1 \v 21 Nōn mactus fit Suprēmus impiōrum lībāminibus,
+\q2 nec injūstōrum dōnāria respicit,
+\q2 nec ob sacrificiōrum multitūdinem peccātīs dat veniam.
+\q1 \v 22 Fīlium præsente patre mactat,
+\q2 quī sacra facit ex bonīs pauperum.
+\q1 \v 23 Vīctus tenuis est vīta pauperum;
+\q2 eam quī dēfraudat, sanguinārius est.
+\q1 \v 24 Hominem interficit, quī vīctum aufert;
+\q2 et sanguinem fundit, quī mercēnārium mercēde fraudat.
+\b
+\q1 \v 25 Sī quod ūnus exstruit, alter dēstruit,
+\q2 quid præter labōrem cōnsequuntur?
+\q1 \v 26 Ūnō bene precante et alterō imprecante,
+\q2 utrīus vōcem exaudiet Dominus?
+\q1 \v 27 Quī, tāctō mortuō, lavat, rūrsumque tangit,
+\q2 quid lōtiōne prōfēcit?
+\q1 \v 28 Similiter homō, quī propter peccāta sua jejūnat,
+\q2 deinde rūrsus eadem commissum it,
+\q2 ejus precēs quis exaudiet?
+\q2 aut quid is sē ipsum adflīgendō prōficit?
+
+\c 35
+\q1 \v 1 Quī lēgem exsequitur, multum lībat;
+\q2 \v 2 salūtāriter sacrificat, quī studet præceptīs.
+\q1 \v 3 Quī grātiam refert, similāgine supplicat;
+\q2 \v 4 et quī benignē facit, sacrificium facit grātiārum āctiōnis.
+\q1 \v 5 Ā nēquitiā recēdere Dominō acceptum est;
+\q2 et ab injūstitiā dēsistere litātiō est.
+\q1 \v 6 Cōram Dominō vacuus comparēre nōlī;
+\q2 \v 7 hæc enim omnia præceptī grātiā facienda sunt.
+\q1 \v 8 Āram pinguefacit jūstōrum lībātiō,
+\q2 eaque Suprēmō suāve olet.
+\q1 \v 9 Virī bonī sacrificium acceptum est
+\q2 et memoriæ numquam oblīvīscendæ.
+\q1 \v 10 Bonō oculō Dominum honōrā,
+\q2 et manuum tuārum prīmitiās nē minue.
+\q1 \v 11 In omnī mūnere hilarī vultū estō,
+\q2 et cum lætitiā decumās cōnsecrātō.
+\q1 \v 12 Dā Suprēmō prō ejus mūnificentiā, idque bonō oculō,
+\q2 prō eō, quod tibi suppetet;
+\q1 \v 13 nam Dominus is est, quī remūnerētur,
+\q2 quī tibi reddet septuplum.
+\b
+\q1 \v 14 Nōlī injūstum aliquid dōnāre; nōn enim accipiet;
+\q2 \v 15 nēve inīquō fungere sacrificiō;
+\q2 nam Dominus is jūdex est,
+\q2 apud quem nūlla sit persōnārum dignitās.
+\q1 \v 16 Nūllam habēbit persōnæ ratiōnem adversus pauperem,
+\q2 quīn ejus precēs exaudiat, cui facta erit injūria.
+\q1 \v 17 Pūpillī supplicātiōnem
+\q2 aut verba cum gemitū fundentem viduam nōn contemnet.
+\q1 \v 18 Nīmīrum dēscendentēs per viduæ genās lacrimæ dē eō expostulant,
+\q2 quī eās excutit.
+\q1 \v 19 Ā genīs enim ad cælum usque ascendunt,
+\q2 iīsque favet is, quī exaudit, Dominus.
+\q1 \v 20 Quī Deum colit, is favōrābiliter admittitur,
+\q2 ejusque supplicātiō ad usque nūbila pertingit.
+\q1 \v 21 Humilium precātiō nūbila penetrat;
+\q2 \v 22 nec prius fīnem facit aut dēsistit,
+\q1 quam ad Suprēmum pervēnerit, quī animadvertat,
+\q2 jūstēque jūdicet, et æquum faciat.
+\q1 \v 23 Dominus vērō in eā rē nōn ita lentus erit, ut committat,
+\q2 ut immītēs nōn dēlumbet,
+\q1 et dē gentibus pœnās sūmat;
+\q2 \v 24 ut nōn tot injūriōsōs tollat,
+\q2 et injūstōrum scēptra cōnfringat;
+\q2 \v 25 ut nōn suīs cuique digna factīs rependat,
+\q2 et hominum facta, ut dignī sunt eōrum cōnātus, remūnerētur;
+\q2 \v 26 ut nōn suōrum causam jūdicet,
+\q2 eōsque prō suā misericordiā lætōs reddat,
+\q1 \v 27 quæ ejus misericordia tam est calamitātis opportūna tempore,
+\q2 quam sunt nūbēs tempore siccitātis.
+
+\c 36
+\q1 \v 1 Miserēre nostrī, Domine Deus omnium, et respice nōs,
+\q2 nōbīsque tuæ clēmentiæ lūmen ostende,
+\q2 \v 2 metumque tuī cūnctīs gentibus, quæ tuī studiōsæ nōn sunt, incute,
+\q1 ut intellegant nūllum præter tē Deum esse,
+\q2 atque ita tua prædicētur amplitūdō.
+\q1 \v 3 Intentā manum istam gentibus aliēnīs,
+\q2 quō tuam videant potentiam.
+\q1 \v 4 Ut spectantibus illīs nūmen tuum in nōbīs dēclārāstī,
+\q2 ita spectantibus nōbīs magnitūdinem tuam exsere in illīs,
+\q1 \v 5 ut agnōscant, quemadmodum et nōs agnōscimus, nūllum esse Deum præter tē, Domine.
+\q1 \v 6 Īnstaurā ostenta, iterā mīrācula,
+\q2 decorā manum istam bracchiumque dextrum.
+\q1 \v 7 Excitā et effunde sævās īrās,
+\q2 aufer adversāriōs, et prōflīgā hostēs.
+\q1 \v 8 Urgē tempus, memor jūrisjūrandī,
+\q2 ut tua prædicentur præclāra facinora.
+\q1 \v 9 Īrā ārdentī cōnficiantur, quī supersunt;
+\q2 et iīs perniciēs accidat, quī tuīs faciunt injūriam.
+\q1 \v 10 Contere prīncipum capita hostium,
+\q2 quī sē sōlōs esse jactant.
+\q1 \v 11 Congregā Jācōbidārum tribus omnēs,
+\q2 ut intellegant nūllum, exceptō tē, Deum esse,
+\q2 tuaque præclāra facta prædicent,
+\q2 eāsque ut ōlim possidē.
+\q1 \v 12 Miserēre populī, Domine, ex tuō nōmine appellātī,
+\q2 et Isrāēlītæ, quem prīmōgenitī locō habuistī.
+\q1 \v 13 Miserēre urbis tuī sacrāriī,
+\q2 Hierosolymæ, urbis tuæ quiētis.
+\q1 \v 14 Replē Sīōnem tuīs excellentibus prōmissīs
+\q2 tuāque populum tuum glōriā.
+\q1 \v 15 Dā ōrāculum tuæ prīscæ possessiōnī,
+\q2 et excitā nōmine tuō vāticinātiōnēs.
+\q1 \v 16 Dā præmium pendentibus ā tē,
+\q2 et effice, ut tuīs vātibus habeātur fidēs.
+\q1 \v 17 Exaudī, Domine, supplicum tuōrum precēs,
+\q2 ut habet Aharōnis ad populum tuum fausta precātiō;
+\q2 \v 18 et nōs in virtūtis viam dīrige,
+\q2 ut intellegant, quīcumque usquam terrārum sunt,
+\q2 tē Dominum esse Deum sempiternum.
+\b
+\q1 \v 19 Omnī cibō vēscitur venter;
+\q2 est tamen cibus cibō melior.
+\q1 \v 20 Ut palātum ferīnam gustū dēprehendit,
+\q2 ita sagāx animus verba falsa.
+\q1 \v 21 Prāva mēns dolōrem facit;
+\q2 sed perītus homō resistit eī.
+\b
+\q1 \v 22 Omnem marem admittit fēmina,
+\q2 sed puella puellam antecellit.
+\q1 \v 23 Fēminæ pulchritūdō vultum exhilarat,
+\q2 et omnem hominis cupiditātem excēdit.
+\q1 \v 24 Sī linguæ ejus inest pietās, comitās et sānitās,
+\q2 nōn est vir ejus hūmānæ condiciōnis.
+\q1 \v 25 Quī bonam uxōrem nactus est, prīncipium habet facultātum,
+\q2 adjūtōrem sibi accommodātum et columnam, in quā conquiēscat.
+\q1 \v 26 Ubi nōn est sæpēs, dīripitur possessiō;
+\q2 item cui nōn est uxor, is gemit vagus.
+\q1 \v 27 Quis enim fīdat accīnctō latrōnī, ex aliā in aliam urbem trānssilientī?
+\q2 \v 28 Quis item hominī nōn habentī nīdum et ubicumque advesperāverit, cōnfīdentī?
+
+\c 37
+\q1 \v 1 Quīvīs amīcus dīcit: “Huic ego quoque sum amīcus”;
+\q2 sed sunt quīdam amīcī solō nōmine amīcī.
+\q1 \v 2 Ergō permanet ad mortem dolor,
+\q2 sodālī aut amīcō in inimīcum versō.
+\q1 \v 3 Ō mala mēns, unde prōrēpsistī,
+\q2 quæ dolō terram operīrēs?
+\q1 \v 4 Sodālis rēbus amīcī lætīs dēlectātur,
+\q2 īdem calamitōsō tempore futūrus adversārius.
+\q1 \v 5 Sodālis amīcum adjuvat ventris causā
+\q2 et adversus hostem sūmit clipeum.
+\q1 \v 6 Amīcum animō oblīvīscī nōlī,
+\q2 nēve sīs ejus immemor, cum locuplēs eris.
+\b
+\q1 \v 7 Omnis cōnsiliārius extollit cōnsilium suum;
+\q2 sed sunt, quī in rem suam cōnsulant.
+\q1 \v 8 Ā cōnsiliāriō tibi cavētō,
+\q2 et prius, quā rē indigeat, cognōscitō
+\q2 \v 9 (nam ipse sibi cōnsulet),
+\q2 nē tē in fortūnæ perīculum conjiciat,
+\q2 et tuum quidem īnstitūtum rēctum esse dīcat,
+\q2 \v 10 sed interim stet ex adversō,
+\q2 ut quid tibi sit ēventūrum, videat.
+\q1 \v 11 Cui suspectus es, cum eō nē cōnsultātō,
+\q2 \v 12 et invidentēs tibi dē tuō cōnsiliō cēlātō.
+\q1 \v 13 Dē sānctitāte cum irreligiōsō,
+\q2 dē jūstitiā cum injūstō,
+\q2 cum fēminā dē ejus pellice,
+\q2 cum timidō dē bellō,
+\q2 cum mercātōre dē permūtātiōne,
+\q2 cum ēmptōre dē vēnditiōne,
+\q2 cum sordidō dē referendā grātiā,
+\q2 \v 14 cum inclēmentī dē hūmānitāte,
+\q2 cum pigrō dē ūllō opere,
+\q2 cum annuō mercēnāriō dē operis perfectiōne,
+\q2 cum ignāvō servō dē multō opere,
+\q2 cum hīs, inquam, nūllum cōnsilium cōnsociātō,
+\q1 \v 15 sed virum pium frequentātō,
+\q2 quem Dominī præceptīs obœdientem cognōveris,
+\q2 \v 16 cujus ingenium tuō conveniat ingeniō,
+\q2 quīque sī lāpsus fueris, tuam vicem doleat.
+\q1 \v 17 Animī cōnsilium tēcum īnstitue;
+\q2 nam eō nēmō tibi fidēlior
+\q1 \v 18 (solet enim interdum septiēs plūra monēre suus cujusque animus
+\q2 quam in celsā speculā sedentēs speculātōrēs);
+\q1 \v 19 et tamen Suprēmum ōrā,
+\q2 ut īnstitūtum tuum fidēliter dīrigat.
+\b
+\q1 \v 20 Omnis operis initium sit ratiō,
+\q2 et āctiōnem omnem præcēdat cōnsilium.
+\q1 \v 21 Mūtātiōnis animī indicium est vultus.
+\q1 \v 22 Quattuor exsistunt rēs:
+\q2 bonum et malum, vīta et mors,
+\q2 quārum perpetuō dominātrīx est lingua.
+\q1 \v 23 Est, quī cautus sit multōrumque doctor,
+\q2 et īdem sibimet inūtilis.
+\q1 \v 24 Est, quī sibi verbīs sapientiam adroget, quī sit invīsus.
+\q2 \v 25 Is omnī alimentō carēre dēbet,
+\q1 quippe cui nōn ea sit ā Dominō concessa grātia,
+\q2 cum careat omnī sapientiā.
+\q1 \v 26 Est, quī sibi sit ipsī sapiēns,
+\q2 cujus in ōre certī sint frūctus prūdentiæ.
+\q1 \v 27 Vir sapiēns docet suōs,
+\q2 ejusque prūdentiæ certī sunt frūctus.
+\q1 \v 28 Vir sapiēns faustīs cumulātur omnibus,
+\q2 eumque beātum prædicant, quīcumque vident.
+\q1 \v 29 Hominis vīta fīnītī est ævī;
+\q2 at Isrāēlītārum ævum est īnfīnītum.
+\q1 \v 30 Sapiēns apud suōs glōriam obtinēbit;
+\q2 ejusque nōmen vīvet in perpetuum.
+\b
+\q1 \v 31 Fīlī, dum vīvīs, fac animī tuī perīculum,
+\q2 et vidē, ecquid īnsit in eō vitiī, nēve eī indulgētō;
+\q1 \v 32 ut enim nōn omnia condūcunt omnibus,
+\q2 ita nōn omnis animus in omnī rē probātur.
+\q1 \v 33 Nōlī tē ūllīs ingurgitāre dēliciīs,
+\q2 nēve cibīs profūsus estō;
+\q1 nam nimiās epulās comitātur morbus,
+\q2 et in bīlem abit edācitās.
+\q1 \v 34 Per edācitātem multī interiērunt,
+\q2 cum temperantēs diūtius vīvant.
+
+\c 38
+\q1 \v 1 Medicum suīs præmiīs adfice, ut habeat ea, quibus opus est;
+\q2 nam eum creāvit Dominus.
+\q1 \v 2 Est enim ā Suprēmō medicīna,
+\q2 et ā rēge stīpendium accipit.
+\q1 \v 3 Medicī scientia ejus caput extollit,
+\q2 ita ut proceribus sit admīrātiōnī.
+\q1 \v 4 Dominus creāvit ex terrā medicāmenta,
+\q2 quæ prūdēns homō nōn fastīdit.
+\q1 \v 5 Nōnne lignō dulcuit aqua amāra,
+\q2 ut ejus vīs ab hominibus cognōscerētur?
+\q1 \v 6 Ipse scientiā hāc dōnāvit hominēs,
+\q2 ut suīs mīrāculīs glōriam cōnsequerētur.
+\q1 \v 7 Per hæc medētur,
+\q2 eōrumque dolōrēs tollit.
+\q1 \v 8 Ex hīs et compositiōnēs facit sēplasiārius ad suāvitātem
+\q2 et malagmata ad valētūdinem;
+\q2 nec ūllus est ejus operum modus;
+\q2 ea est ab illō per orbem prosperitās.
+\b
+\q1 \v 9 Fīlī, in morbō tuō Dominum ōrāre nē neglege,
+\q2 et ipse tē sānābit.
+\q1 \v 10 Āmovē culpam, rēctās habē manūs,
+\q2 et ab omnī peccātō cor tuum expūrgā;
+\q1 \v 11 obmovē suāvēs odōrēs et similāginis monumentum
+\q2 opīmumque lībāmen, ut quī nōn cōnferās;
+\q1 \v 12 et dā medicō locum, utpote cujus auctor sit Dominus;
+\q2 nēve ā tē discēdat, cum eō sit opus.
+\q1 \v 13 Est etiam, cum iīs prosperē succēdit opus;
+\q2 \v 14 nam et ipsī Dominum ōrant,
+\q2 ut sibi lēnīmentum secundet et vītæ causā sānātiōnem.
+\q1 \v 15 Quī in creātōrem suum peccat,
+\q2 incidet in medicī manūs.
+\b
+\q1 \v 16 Fīlī, super mortuō dēmitte lacrimās,
+\q2 et ut acerba patiēns, fungere lūctū,
+\q2 illīusque corpus prō ejus condiciōne vēlātō,
+\q2 nēve sepultūram neglegitō.
+\q1 \v 17 Acerbum plōrātum ārdentemque plānctum adhibē,
+\q2 et lūctū fungere, ut decet,
+\q2 ūnum atque alterum diem calumniæ vītandæ grātiā;
+\q2 \v 18 deinde cōnsōlāre tē propter dolōrem;
+\q1 nam ex dolōre mors oritur,
+\q2 animīque ægritūdō vīrēs īnfringit.
+\q1 \v 19 Animī inductiōne dolor abit,
+\q2 et calamitōsī vīta animō cōnstat.
+\q1 \v 20 Animum tuum angōrī nē dēditō;
+\q2 sed eum ā tē repellitō, memor exitūs.
+\q1 \v 21 Nōlī oblīvīscī nūllam esse reditiōnem;
+\q2 et illī nihil prōderis, et tibi ipsī officiēs.
+\q1 \v 22 Mementō eandem ejus esse ac tuam condiciōnem:
+\q2 herī mihi, tibi hodiē.
+\q1 \v 23 Requiēscente mortuō, dēpōne ejus memoriam,
+\q2 et tē dē eō cōnsōlāre, ēgressō ejus spīritū.
+\b
+\q1 \v 24 Litterātōrum sapientia in ōtiī opportūnitāte est;
+\q2 et quō quisque minus habet negōtiī, eō facilius fit sapiēns.
+\q1 \v 25 Quī fīat sapiēns, quī tenet arātrum,
+\q2 quī in stimulī hastīlī sibi placet,
+\q2 bovēs agēns et in eōrum operibus versāns,
+\q2 cujusque circā taurōrum genus versātur ōrātiō?
+\q1 \v 26 Dūcendīs sulcīs intendit animum,
+\q2 vaccārumque pābulīs invigilat.
+\q1 \v 27 Itidem fabrī omnēs et fabrōrum magistrī,
+\q2 seu quis noctū seu agit interdiū.
+\q1 \v 28 Quī sigillōrum sculpunt cælātūrās,
+\q2 et quōrum adsiduitātis est multam adhibēre varietātem,
+\q1 iī animum ad exprimendam pictūram adplicant,
+\q2 et operī perficiundō invigilant.
+\b
+\q1 \v 29 Itidem faber ferrārius, ad incūdem manēns
+\q2 opusque ferreum cōnsīderāns,
+\q1 ignis vapōre ejus corpus exsiccante,
+\q2 fornācis æstū cōnflīctātur;
+\q1 \v 30 et malleī sonitū ejus aurēs obtundente,
+\q2 \v 31 oculīs in prōpositum operis exemplum intentīs,
+\q1 animum operis absolūtiōnī adjicit,
+\q2 et eī exāctē poliendō invigilat.
+\b
+\q1 \v 32 Similiter manēns in opere suō figulus,
+\q2 rotamque suīs convertēns pedibus,
+\q2 in opus suum sollicitē adsiduus incumbit,
+\q2 \v 33 et omnia ad numerum agēns,
+\q1 nunc lutum bracchiō figūrat,
+\q2 nunc pedibus vim ejus prōsubigit,
+\q1 \v 34 nunc animō ad perliniendum opus incumbit,
+\q2 et fornācem vigilanter expūrgat.
+\b
+\q1 \v 35 Omnēs hī, suīs frētī manibus,
+\q2 in suā quisque arte industriam exserunt,
+\q1 \v 36 nec sine hīs frequentātur urbs,
+\q2 nec habitātur, nec perambulātur;
+\q1 \v 37 vērum nec sententiam rogantur in cōnsultātiōne populī,
+\q2 \v 38 nec in cōntiōne ēmicant,
+\q2 nec prō tribūnālibus sedent,
+\q2 nec jūdiciōrum ratiōnem tenent;
+\q2 \v 39 sed neque dē jūre et æquō prōnūntiant,
+\q2 nec in sententiīs locum habent;
+\q1 sed opificium mundī tuentur,
+\q2 versanturque eōrum vōta circā artis exercitātiōnem.
+
+\c 39
+\q1 \v 1 Quī vērō ad meditandam Suprēmī lēgem animum adjēcit,
+\q1 is antīquōrum omnium sapientiam exquīrit,
+\q2 vātibusque vacat;
+\q1 \v 2 inlūstrium virōrum disputātiōnēs observat,
+\q2 et in sententiārum subtīlitātēs penetrat;
+\q1 \v 3 arcāna prōverbiōrum exquīrit,
+\q2 et in sententiārum ambāgibus versātur.
+\q1 \v 4 Inter procerēs obit mūnia,
+\q2 et prīncipibus appāret.
+\q1 \v 5 Aliēnārum gentium terrās peragrat,
+\q2 nempe bona simul et mala inter hominēs experītur.
+\q1 \v 6 Animum ad invigilandum Dominō creātōrī suō cōnfert,
+\q2 \v 7 et Suprēmum ōrāns,
+\q2 ōs suum reserat in precēs,
+\q2 dēque peccātīs suīs obsecrat.
+\b
+\q1 \v 8 Sī Dominus ille magnus voluerit,
+\q2 is prūdentiæ spīritū replēbitur,
+\q2 et sapientiæ verba profundet,
+\q2 \v 9 interque precēs Dominum celebrābit,
+\q1 ac per eum rēctō cōnsiliō scientiāque ūtētur,
+\q2 et ejus meditābitur arcāna.
+\q1 \v 10 Īdem illīus doctrīnæ disciplīnam dēclārābit,
+\q2 et in lēge fœderis dominicī sē jactābit.
+\q1 \v 11 Ejus prūdentiam laudābunt multī,
+\q2 nec umquam dēlēbitur aut dēficiet ejus memoria,
+\q2 quīn ejus nōmen in perpetua vīvat sæcula.
+\q1 \v 12 Ejus sapientiam prædicābunt gentēs,
+\q2 ejusque laus celebrābitur in circulīs.
+\q1 \v 13 Sīve vītā dēfungātur, mīlliēs celebrius nōmen relinquet quam aliī;
+\q2 sīve permaneat in vītā, adquīret.
+\b
+\q1 \v 14 Plūra commentātus ēdisseram,
+\q2 quandoquidem ut plēna lūna plēnus sum.
+\q1 \v 15 Audīte mē, piī fīliī,
+\q2 et tamquam ad undōsum nāta fluvium rosa pullulāte,
+\q2 utque tūs odōre suāvī fragrāte,
+\q2 et līliī mōre flōrēs ēmittite.
+\q1 \v 16 Spīrāte odōrem, et cantāte laudēs,
+\q2 Dominum dē tot ejus operibus celebrantēs.
+\q1 \v 17 Tribuite ejus nōminī magnitūdinem,
+\q2 et suīs eum laudibus celebrāte,
+\q2 tum labrōrum carminibus tum citharīs.
+\q1 \v 18 Sīc autem in laudātiōne dīcētis:
+\b
+\q1 \v 19 “Opera Dominī omnia sunt optima,
+\q2 et omnia jussa fīent suō tempore;
+\q1 nec licet dīcere:
+\q2 \v 20 ‘Quid hoc? Quōrsum hoc?’
+\q2 Omnia enim suō tempore exāminābuntur.
+\q1 \v 21 Ad ejus dictum stetit aqua quasi acervus;
+\q2 et ad ejus ōris verbum concrētæ sunt undæ.
+\q1 \v 22 In ejus jussū inest omnis favor,
+\q2 nec est, quī ejus præsidium minuat.
+\q1 \v 23 Eī mortālium omnium facta patent,
+\q2 neque licet ejus oculōs latere.
+\q1 \v 24 Ab omnī æternitāte in omnem æternitātem pervidet,
+\q2 nec eī quidquam est arduum.
+\q1 \v 25 Nihil est, quod dīcātur: ‘Quid hoc? Quōrsum hoc?’
+\q2 Omnia enim in ūsus suōs creāta sunt.
+\b
+\q1 \v 26 “Ejus favor ut amnis exūberat.
+\q2 \v 27 Utque dīluvium terram mersit,
+\q1 sīc ejus īram sentient gentēs, quæ eum nōn cūrant,
+\q2 sīcut ōlim aquās convertit in salsūginem.
+\q1 \v 28 Ejus viæ ut piīs rēctæ,
+\q2 ita scelerātīs scrūpulōsæ sunt.
+\q1 \v 29 Ut bona bonīs prīncipiō creāta sunt,
+\q2 ita improbīs mala.
+\q1 \v 30 Summa omnium ad hominis vītam necessāriōrum est
+\q2 aqua, ignis, ferrum, sāl,
+\q2 simila trīticī, mel, lac,
+\q2 sanguis ūvārum, oleum et vestītus.
+\q1 \v 31 Hæc omnia ut piīs bona sunt,
+\q2 sīc improbīs vertuntur in mala.
+\b
+\q1 \v 32 “Sunt quīdam ad inrogandās pœnās conditī spīritus,
+\q2 quī sæviter verbera incutiunt.
+\q1 \v 33 Et interneciōnis tempore vīrēs effundunt,
+\q2 creātōrisque suī sævitiam explent.
+\q1 \v 34 Ignis, grandō, famēs, lētum,
+\q2 hæc omnia ad pœnās condita sunt.
+\q1 \v 35 Ferārum dentēs et scorpiī et serpentēs et gladiī,
+\q2 impiōs capitālī pœnā plectentēs,
+\q1 illīus præceptō gaudent,
+\q2 \v 36 et in terrīs, ubi opus est, præstō sunt,
+\q2 neque contrā jussa temporibus suīs faciunt.”
+\b
+\q1 \v 37 Hanc ob rem prīncipiō explōrātā meditātāque rē,
+\q2 litterīs mandāvī opera Dominī omnia esse bona,
+\q2 \v 38 et eum omnia necessāria suō tempore subministrāre,
+\q1 nec dīcī posse aliud aliō dēterius esse;
+\q2 omnia enim tempore comprobātum īrī.
+\q1 \v 39 Quārē tōtō corde atque ōre nōmen Dominī
+\q2 cantāte atque conlaudāte.
+
+\c 40
+\q1 \v 1 Ingēns negōtium et grave jugum omnibus Ādamō prōgnātīs hominibus impositum est
+\q2 ā diē eōrum ēgressiōnis ex suæ cujusque mātris uterō
+\q2 ad diem reversiōnis in omnium mātrem:
+\q1 \v 2 cōgitātiōnēs, timōrēs animī, exspectandārum rērum imāginātiōnēs et diēs obitūs.
+\q1 \v 3 Tam eum, quī in soliō glōriōsē sedet,
+\q2 quam quī humī et in pædōre est,
+\q1 \v 4 tam quī hyacinthum corōnamque gestat,
+\q2 quam quī crūdō līnō indūtus est,
+\q1 \v 5 hōs, inquam, furor, æmulātiō, perturbātiō, commōtiō,
+\q2 mortis timor, īrācundia, lītēs
+\q1 et tempore quiētis nocturnus in cubīlī somnus dēmentant.
+\q1 \v 6 Parum ac pæne nihil datur quiētī;
+\q2 deinde in somnīs, perinde ac sī sint excubiæ,
+\q2 animōrum suōrum vīsiōnibus perturbātī,
+\q2 \v 7 quasi ex prœliō ēvāserint
+\q1 (cum sint extrā perīculum) expergēfīunt,
+\q2 et terrōrem, quī nūllus est, mīrantur.
+\b
+\q1 \v 8 Hæc cum omnibus animantibus,
+\q2 tam hominibus quam bēstiīs, īnsunt,
+\q2 \v 9 tum improbīs prætereā septuplō plūra,
+\q1 necēs, cædēs, lītēs, gladiī,
+\q2 impressiōnēs, famēs, calamitātēs, clādēs,
+\q1 quæ omnia in scelerātōs creāta sunt,
+\q2 propter quōs etiam fuit dīluvium.
+\q1 \v 10 Quæcumque ex terrā orta sunt, in terram redeunt;
+\q2 et quæ ex aquā, in mare revertuntur.
+\b
+\q1 \v 11 Omnis largītiō et injūstitia abolēbitur;
+\q2 at fidēs semper manēbit.
+\q1 \v 12 Injūstōrum facultātēs in modum flūminis exārēscent,
+\q2 et ut ingēns strepit in pluviā tonitrū.
+\q1 \v 13 Dum manūs aperiunt, lætantur.
+\q1 \v 14 Nōn multōs ēdet rāmōs subolēs impiōrum,
+\q2 et impūræ in summā rūpe rādīcēs.
+\q1 \v 15 Caricēs in quantōvīs hūmōre et rīpā flūminis
+\q2 prīmæ omnium herbārum ēvelluntur;
+\q2 ita dēlinquentēs prōrsus dēficient.
+\q1 \v 16 Benignitās est fēlīcium hortōrum similis,
+\q2 dūratque in perpetuum beneficentia.
+\b
+\q1 \v 17 Dulcis est vīta contentī suīs et operāriī,
+\q2 sed utrumque superat, quī thēsaurum invenit.
+\q1 \v 18 Līberī et urbis exstrūctiō nōmen stabile reddunt;
+\q2 sed utrōque potior cēnsenda est uxor inculpāta.
+\q1 \v 19 Vīnum et mūsica dēlectant animum;
+\q2 sed utrīque præstat amor sapientiæ.
+\q1 \v 20 Tībia et psaltērium suāvēs cantus ēdunt;
+\q2 sed utrumque suāvis lingua vincit.
+\q1 \v 21 Venustātem licet et pulchritūdinem expetant oculī tuī,
+\q2 tamen utrumque excellit segetis viriditās.
+\q1 \v 22 Amīcus et socius commodē conveniunt;
+\q2 sed utrumque antecellit uxor jūncta virō.
+\q1 \v 23 Frātrēs et auxilium in calamitōsum tempus;
+\q2 sed utrōque magis tuētur beneficentia.
+\q1 \v 24 Aurum et argentum pedem stabiliunt;
+\q2 sed utrōque commendābilius est cōnsilium.
+\q1 \v 25 Opēs et potentia animum ērigunt;
+\q2 sed utrōque magis Dominī metus.
+\q1 \v 26 Dominī metuī nihil deest,
+\q2 nec opem in eō dēsidērēs.
+\q1 \v 27 Dominī metus similis est fēlīcis pōmāriī,
+\q2 cujus ōrnātus omnem magnificentiam exsuperat.
+\b
+\q1 \v 28 Fīlī, mendīcam vītam nē dēgitō:
+\q2 morī satius est quam mendīcāre.
+\q1 \v 29 Hominis ab aliēnā mēnsā pendentis
+\q2 vīta nōn est habenda vīta,
+\q1 quī sē ipsum cibīs contāminet aliēnīs,
+\q2 id quod perītus vir et doctus cavēbit.
+\q1 \v 30 Impudentis ōrī dulcis est mendīcātiō;
+\q2 sed in ejus ventre ārdet ignis.
+
+\c 41
+\q1 \v 1 Ō Mors, quam amāra tuī recordātiō est hominī in bonīs suīs quiētō,
+\q2 \v 2 hominī ōtiōsō, omniaque prospera habentī,
+\q2 et adhūc cibum capere valentī!
+\q1 \v 3 Ō mors, quam convenit tuum fātum hominī egentī,
+\q2 effētīs vīribus dēcrepitō, undique districtō,
+\q2 dēspērantī, patientiāque dēstitūtō!
+\q1 \v 4 Nē formīdā mortis fātum;
+\q2 mementō et majōrēs et minōrēs tuōs.
+\q1 \v 5 Quod cum sit ā Dominō omnibus animantibus fātāle,
+\q2 cūr, quod Suprēmō placet, recūsēs?
+\q1 \v 6 Sīve decem, sīve centum, sīve mīlle sint annī,
+\q2 nūlla est apud Dītem vītæ dēfēnsiō.
+\b
+\q1 \v 7 Nefāriī nātī sunt improbōrum nātī,
+\q2 et quī in impiōrum habitātiōnibus versantur.
+\q1 \v 8 Improbōrum nātōrum perit hērēditās,
+\q2 eōrumque posteritātem æterna comitātur īnfāmia.
+\q1 \v 9 Patrem impium est, quod accūsent nātī,
+\q2 quī per eum sint īnfāmēs.
+\q1 \v 10 Heu vōbīs, hominēs impiī,
+\q2 quī suprēmī Deī lēgem relīquistis!
+\q1 Nam sīve nāsciminī, in miseriam nāsciminī;
+\q2 sīve moriminī, misera est vestra condiciō.
+\q1 \v 11 Quæcumque ex terrā orta sunt, in terram abībunt;
+\q2 itemque impiī ex miseriā in exitium.
+\b
+\q1 \v 12 Hominum corpora lūgentur;
+\q2 sed improbōrum nōmen sinistrum dēlēbitur.
+\q1 \v 13 Habē cūram nōminis;
+\q2 id enim tibi magis manēbit quam aurī mīlle ingentēs thēsaurī.
+\q1 \v 14 Bonæ vītæ ætās fīnīta est;
+\q2 at bonum nōmen dūrat in perpetuum.
+\b
+\q1 \v 15 Doctrīnam placidē cōnservāte, nātī:
+\q2 occulta sapientia et thēsaurus abditus
+\q2 quid prōdest utrumvīs?
+\q1 \v 16 Præstat homō suam cēlāns stultitiam
+\q2 quam homō suam cēlāns sapientiam.
+\q1 \v 17 Ergō in iīs, quæ dīcam, ērubēscite;
+\q2 nam quōvīs quidem pudōre tenērī nōn est honestum,
+\q2 nec ubīque probātur fidēs.
+\b
+\q1 \v 18 Pudeat vōs luxuriæ propter patrem et mātrem;
+\q2 \v 19 mendāciī propter prīncipem et potentātum;
+\q2 \v 20 dēlictī propter præsidem et magistrātum;
+\q2 \v 21 sceleris propter cīvitātem et populum;
+\q2 \v 22 injūriæ propter socium et amīcum;
+\q2 \v 23 fūrtī propter quem incolīs locum
+\q1 et propter dīvīnam fœderis vēritātem;
+\q2 \v 24 pudeat et pānibus innītī cubitō,
+\q2 et crīminis acceptī datīve mūneris,
+\q2 \v 25 et salūtātum silere,
+\q2 et meretrīcem fēminam aspicere,
+\q2 \v 26 et ā cognātō vultum āvertere,
+\q2 et hērēditāriam dōnātamve rem alicui ēripere,
+\q2 \v 27 et marītam mulierem contemplārī,
+\q2 et ejus ancillam sollicitāre aut ad ejus lēctum accēdere,
+\q2 \v 28 et amīcīs convīcium facere,
+\q2 et postquam dōnāveris, exprobrāre,
+\q2 et quam rem audīveris, ēnūntiāre,
+\q2 et arcāna dicta patefacere.
+\q1 \v 29 Ita vērē prūdēns eris,
+\q2 et tibi omnium hominum conciliābis benevolentiam.
+
+\c 42
+\q1 \v 1 At in hīs verēcundus nē estō,
+\q2 nēve indulgendō persōnæ
+\q2 \v 2 peccāverīs: in Suprēmī lēge ac fœdere,
+\q2 in jūdiciō, secundum eum, ā quō injūria est, jūdicandō;
+\q2 \v 3 in sociōrum viātōrumque ratiōne;
+\q2 in sociōrum hērēditāte partiendā;
+\q2 \v 4 in lībræ et ponderum æquitāte;
+\q2 \v 5 in multīs paucīsve possidendīs;
+\q2 in æquābilī vēnditiōne mercium;
+\q2 in multā līberum castīgātiōne
+\q2 et malī servī latere cruentandō.
+\q1 \v 6 Sī uxor mala est, convenit claustrum;
+\q2 et ubi multæ manūs, conclūde;
+\q1 \v 7 quidquid committēs, id ad numerum pondusque facitō;
+\q2 \v 8 et quidquid vel dabis vel accipiēs, in cōdicem refertō.
+\q1 \v 9 Īnsipientem et fatuum castīgātō,
+\q2 et sī quis ætāte dēcrepitā cum juvenibus lītiget;
+\q1 et eris vērē doctus,
+\q2 omnibusque mortālibus acceptus.
+\b
+\q1 \v 10 Fīlia patrī clam cūræ est
+\q2 et sollicitūdinī tantæ, ut ea somnum abigat:
+\q2 in juventūte, nē exolēscat;
+\q2 in conjugiō, nē sit invīsa;
+\q1 in virginitāte, nē stuprētur, et in patriā domō fīat gravida;
+\q2 virō jūncta, nē dēlinquat,
+\q2 aut nē ēlocāta sit sterilis.
+\q1 \v 11 Fīliæ rigidissimam adhibē custōdiam,
+\q2 nē tē faciat inimīcōrum lūdibrium,
+\q2 cīvium fābulam in populōque fāmōsum,
+\q2 et in vulgus dēdecoret.
+\b
+\q1 \v 12 In nūllīus hominis pulchritūdinem intuēre,
+\q2 nēve inter fēminās sedētō;
+\q1 \v 13 nam et ā vestibus tinea
+\q2 et ā fēminīs proficīscitur nēquitia.
+\q1 \v 14 Satius est cum improbō virō contrahere
+\q2 quam cum muliere probā quidem,
+\q2 sed quæ causa sit turpis īnfāmiæ.
+\b
+\q1 \v 15 Commemorābō equidem opera Dominī,
+\q2 et quæ ejus facta in ejus dictīs didicī, expōnam.
+\q1 \v 16 Sōl lūcidus intuētur omnia,
+\q2 estque ejus splendōre plēnum illīus opus.
+\q1 \v 17 Neque vērō dedit hoc sānctīs Dominus, ut ejus omnia expōnerent mīrācula,
+\q2 quæ condidit Dominus omnipotēns,
+\q2 ūniversitāte glōriōsē stabiliendā,
+\q1 \v 18 quī profunda mentēsque perscrūtātur,
+\q2 eārumque calliditātēs pervidet.
+\q1 \v 19 Nōvit enim Dominus, quidquid scīrī potest,
+\q2 et ævī penetrāle aspicit;
+\q1 præterita futūraque dēclārat,
+\q2 et arcānōrum vestīgia dētegit.
+\q1 \v 20 Eum nūlla præterit cōgitātiō,
+\q2 nūllum verbum latet.
+\q1 \v 21 Sapientiā præditus est ita magnificā atque ōrnātā,
+\q2 ut cum sit et ante ævum et in omne ævum,
+\q1 nec augeātur, nec dīminuātur,
+\q2 nec ūllīus egeat cōnsiliō.
+\q1 \v 22 Ō ēlegantia ejus omnia opera,
+\q2 quōrum tantum quasi scintillam spectāre licet!
+\q1 \v 23 Vīvunt hæc omnia, et dūrant per ævum,
+\q2 omniaque ad omnēs ūsus obœdiunt.
+\q1 \v 24 Omnia bīna, alterum alterī contrārium,
+\q2 neque quidquam fēcit mancum.
+\q1 \v 25 Alterum alterīus bona cōnfirmat.
+\q2 Et quis Deī spectandā glōriā satiētur?
+
+\c 43
+\q1 \v 1 Sublīmitātis ōrnāmentum, pūritās ætheris,
+\q2 speciēs cælī, glōriōsa vīsū.
+\q1 \v 2 Sōl in exortū suō cōnspicuus exsistēns,
+\q2 īnstrūmentum mīrābile, opus Suprēmī,
+\q1 \v 3 quī merīdiānus agrōs ārdōre torret,
+\q2 vel iīs intolerābilī, quī fornācem adflant in ārdōris operibus.
+\q1 \v 4 Sōl triplō magis montēs exūrit,
+\q2 vapōrēs exhālāns igneōs,
+\q2 radiīsque coruscāns præstringit oculōs.
+\q1 \v 5 Magnus est Dominus, quī eum fēcit,
+\q2 cujusque jussū accelerat iter.
+\b
+\q1 \v 6 Fēcit et lūnam, ut suō tempore exsistat
+\q2 indicium temporis et sæculī signum.
+\q1 \v 7 Ā lūnā fēsta dēsignantur,
+\q2 lūmine eō usque dēcrēscente, ut dēficiat.
+\q1 \v 8 Ab eādem dēnōminātur mēnsis,
+\q2 eaque adcrētiōne mīrābilī mūtātur.
+\q1 \v 9 In sublīmī apparātus est castrēnsis,
+\q2 \v 10 in æthere cælestī refulgēns cælī pulchritūdō,
+\q2 sīderum splendor, lūcēns ōrnātus in suprēmīs Dominī locīs,
+\q1 \v 11 ad cujus sacra jussa stant illa continuō,
+\q2 nec in suīs statiōnibus fatīscunt.
+\q1 \v 12 Vidē īridem, et ejus auctōrem prædicā,
+\q2 quæ, fulgōre venustissima,
+\q1 splendidō cælum ambit circulō,
+\q2 Suprēmī manibus exporrēcta.
+\b
+\q1 \v 13 Īdem imperiō suō nivem urget,
+\q2 et fulgura suō concitat arbitrātū.
+\q1 \v 14 Ergō, reclūsīs cellīs,
+\q2 prōvolant volucrum mōre nūbēs,
+\q1 quās eō prō suā magnitūdine cohibente,
+\q2 ēlīduntur grandinis lapidēs.
+\q1 \v 15 Ad ejus aspectum concutiuntur montēs;
+\q2 ad arbitrium flat auster.
+\q1 \v 16 Ejus tonitruī fragor terram tremefacit,
+\q2 et aquilōnis procella,
+\q2 \v 17 et ventī turbō nivem quasi dēvolantēs spargit avēs,
+\q2 cujus lāpsus similis est lōcustārum sīdentium,
+\q1 \v 18 cujus et candōris pulchritūdinem mīrentur oculī,
+\q2 et imbrem stupeat animus.
+\q1 \v 19 Īdem pruīnam quasi salem fundit humī,
+\q2 quæ concrēta pālōs īnspīcat.
+\b
+\q1 \v 20 Tum frīgidus ventus boreās spīrāns
+\q2 cōgit aquam in glaciem,
+\q1 et in omnem aquæ adfluentiam sīdēns,
+\q2 quam quasi lōrīcā induit,
+\q1 \v 21 montēs dēpopulātur, silvās adūrit,
+\q2 et herbās, ut ignis, exstinguit.
+\q1 \v 22 Omnium præsēns remedium est nebula,
+\q2 et rōs occurrēns post ārdōrem exhilarat.
+\b
+\q1 \v 23 Ille æquor mente suā pācat,
+\q2 et in eō plantāvit īnsulās.
+\q1 \v 24 Quī mare nāvigant, narrant ejus perīcula,
+\q2 quæ nōs auribus audientēs mīrāmur.
+\q1 \v 25 Atque illīc incrēdibilēs sunt et mīræ rēs,
+\q2 tanta varietās animālium et nātūra cētōrum.
+\q1 \v 26 Dēnique per eum succēdit ejus opificium,
+\q2 ejusque mandātō cōnstant omnia.
+\b
+\q1 \v 27 Multa licet dīcāmus, nōn tamen rem expediēmus.
+\q2 \v 28 Summa autem dictōrum hæc est: ipse est omnia.
+\q1 \v 29 Laudandō quidem quantulum valēmus,
+\q2 cum sit ipse major cūnctīs suīs operibus?
+\q1 \v 30 Terribilis est Dominus et permagnus
+\q2 et mīrābilī potestāte.
+\q1 \v 31 Conlaudantēs Dominum, quantum potestis, extollite;
+\q2 tamen adhūc exsuperābit.
+\q1 In eō extollendō summās vīrēs indēfessī impendite,
+\q2 \v 32 nē sīc quidem satisfactūrī.
+\q1 Quis eum vīdit, ut expōnat?
+\q2 \v 33 aut quis eum prō ejus nātūrā magnificet?
+\q1 \v 34 Multa occulta sunt hīs majōra;
+\q2 pauca enim ejus operum didicimus.
+\q1 \v 35 Nam fēcit omnia Dominus,
+\q2 deditque piīs sapientiam.
+
+\c 44
+\q1 \v 1 Laudēmus sānē nōbilēs virōs
+\q2 et nostrī generis parentēs,
+\q1 \v 2 per quōs multam sibi glōriam peperit Dominus,
+\q2 quæ est ejus ab omnī æternitāte magnitūdō.
+\q1 \v 3 Quī in rēgnīs suīs dominātī sunt,
+\q2 virī potentiā celebrēs;
+\q2 quī ingeniī cōnsiliō valuērunt;
+\q1 quī prōdidērunt ōrācula;
+\q2 \v 4 quī cōnsiliīs et pūblicārum litterārum perītiā populō præfuērunt,
+\q2 quōrum in doctrīnā sapienter dicta sunt;
+\q1 \v 5 quī concentus mūsicōs excōgitārunt;
+\q2 quī scrīptōrum carmina explānārunt;
+\q2 \v 6 hominēs dīvitēs, potestāte excellentēs,
+\q2 quī domī pācem habuērunt:
+\q1 \v 7 omnēs hī suīs sæculīs in glōriā fuērunt
+\q2 suōrumque temporum decus.
+\q1 \v 8 Eōrum sunt,
+\q2 quī explicandīs laudātiōnibus nōmen relīquērunt;
+\q1 \v 9 sunt et, quōrum nūlla est memoria,
+\q2 quī periērunt,
+\q2 et factī sunt perinde, ac sī numquam vīxissent, aut nātī fuissent,
+\q2 tum ipsī tum eōrum nātī post eōs.
+\q1 \v 10 Hī vērō piī sunt hominēs,
+\q2 quōrum virtūtēs nōn sunt oblīviōnī trāditæ;
+\q1 quōrum stirpī permanet bona hērēditās;
+\q2 \v 11 quōrum prōgeniēs pactō stat;
+\q2 quōrum posterī dūrant æternum.
+\q1 \v 12 Quōrum neque prōgeniēs neque glōria abolētur umquam;
+\q1 \v 13 quōrum et corpus cum pāce sepultum est,
+\q2 et nōmen vīvit vel ad perpetuitātem;
+\q1 \v 14 quōrum sapientiam prædicant populī,
+\q2 quōrumque laudēs celebrantur in vulgus.
+\b
+\q1 \v 15 Henōchus Deō placuit, et in paradīsum trānslātus est,
+\q2 exemplum ēmendandæ vītæ sæculīs.
+\b
+\q1 \v 16 Nōē, perfectē jūstus inventus,
+\q2 tantī est habitus,
+\q2 ut cum exstitit dīluvium, fuerit orbis reliquiæ,
+\q1 \v 17 et cum eō factum sit fœdus æternum,
+\q2 numquam omnēs animantēs dīluviō abolendās esse.
+\b
+\q1 \v 18 Abrāhāmus ille magnus, tot gentium pater,
+\q2 glōriā fuit incomparābilis,
+\q2 \v 19 quī Suprēmī lēgem exsecūtus,
+\q2 cum eō venit in fœdus,
+\q1 \v 20 idque fœdus in suō corpore sānxit,
+\q2 et in perīclitātiōne fidēlis est inventus.
+\q1 \v 21 Ideōque ille eī jūrejūrandō cōnfirmāvit
+\q2 fēlīcitātum īrī gentēs per ejus sēmen,
+\q2 \v 22 et sē eum ad īnstar pulveris terræ multiplicātūrum,
+\q2 ejusque posterōs ad astra ēvectūrum,
+\q2 \v 23 iīsque possessiōnem datūrum ab alterō marī ad alterum
+\q2 et ā flūmine usque ad regiōnis extrēmum.
+\b
+\q1 \v 24 Idem in Isaacō quoque propter ejus patrem Abrāhāmum sancīvit;
+\q2 \v 25 et omnium hominum fēlīcitātem et fœdus in Jācōbī caput perēgit;
+\q1 \v 26 eum favōre suō cūrāvit,
+\q2 et hērēditāte dōnāvit,
+\q2 eamque partītus in duodecim tribus dīvīsit.
+
+\c 45
+\q1 \v 1 Ex eō virum ēdūxit pium,
+\q2 cūnctīs mortālibus acceptum,
+\q2 et Deō et hominibus cārum Mōsem,
+\q2 cujus fēlīx est memoria.
+\q1 \v 2 Hunc sānctīs glōriā æquāvit,
+\q2 et hostium terrōre magnum fēcit;
+\q1 \v 3 ad hujus dicta perēgit portenta;
+\q2 hunc apud rēgēs honōrāvit;
+\q1 huic ad populum suum mandāta dedit,
+\q2 et splendōrem suum ostendit;
+\q1 \v 4 hunc fidē sacrāvit et lēnitāte,
+\q2 et ex omnibus dēlēgit mortālibus;
+\q1 \v 5 huic suam vōcem ēdidit audiendam,
+\q2 et in cālīginem inductō, præcepta cōram trādidit,
+\q2 \v 6 vītālis scientiæ lēgem,
+\q2 ut Jācōbēōs fœdus,
+\q2 ut Isrāēlītās jūra sua docēret.
+\b
+\q1 \v 7 Huic similem Aharōnem sānctum ēvēxit,
+\q2 ejus frātrem ex tribū Lēvīticā,
+\q1 \v 8 cum quō fœdus iniit æternum,
+\q2 cui populī sacerdōtium dedit,
+\q1 \v 9 quem ōrnātū beāvit,
+\q2 et vestītū nōbilī amicīvit;
+\q1 \v 10 quem perfectō decōre vestīvit,
+\q2 et ēgregiō īnstrūxit apparātū,
+\q2 tībiālibus, togā et epomide,
+\q1 \v 11 et globulīs succīnxit aureīs
+\q2 crēbrīsque per circuitum tintinnābulīs,
+\q2 quæ, eō incēdente, tinnīrent,
+\q2 et in æde sonitum redderent,
+\q2 quod esset generis ejus populārium monumentum.
+\q1 \v 12 Vestis sacra aurō, hyacinthō, purpurā, opere variegāta,
+\q2 cum ōrāculō jūdiciī, CLĀRITĀS ET INTEGRITĀS,
+\q2 \v 13 opere coccinīs fīlīs artificiōsō,
+\q2 pretiōsīs lapidibus cælātūrā sigillārī aurō inligātīs, opere gemmāriī,
+\q2 quod monumentum esset, īnscrīptiōne prō Isrāēlīticārum tribuum numerō incīsā.
+\q1 \v 14 Item aurea imposita cidarī corōna,
+\q2 sigillī sacrī figūra,
+\q2 honōrificum ōrnāmentum, opus eximium,
+\q2 ēlegāns et oculōrum aspectū ōrnātissimum,
+\q2 \v 15 quāle ante id nūllum umquam factum est.
+\q1 \v 16 Nec ūllus extrāneus induit,
+\q2 sed solī ejus nātī et nepōtēs in perpetuum,
+\q2 hostiīs bis cotīdiē cōnsūmendīs perpetuō.
+\q1 \v 17 Ejus manūs initiāvit Mōsēs,
+\q2 eumque sacrō inūnxit oleō.
+\q1 \v 18 Eī sempiternō fœdere adsignātum est
+\q2 ejusque posteritātī, quamdiū cælum dūrābit,
+\q2 \v 19 ut Deō administrent simul et sacra faciant,
+\q2 ejusque populō fausta precentur per ejus nōmen.
+\q1 \v 20 Eum ex omnibus ēlēgit mortālibus,
+\q2 quī Dominō lībāmen, suffītum et suāvēs odōrēs obmovēret
+\q2 monumentī ergō,
+\q2 ut suō populō propitiārētur.
+\q1 \v 21 Eī suīs præceptīs potestātem dedit
+\q2 in jūdiciōrum cōnstitūtiōnibus,
+\q2 docendī Jācōbēōs ōrācula
+\q2 et suam lēgem Isrāēlītīs dēclārandī.
+\q1 \v 22 Adversus eum cum cōnspirāssent aliī,
+\q2 et eī furiōsē ac īrācundē invidērent in silvīs
+\q2 gregālēs Dāthānis et Abīrāmī
+\q2 Cōrānaque factiō,
+\q1 \v 23 Dominus, id animadvertēns, adeō improbāvit,
+\q2 ut illī atrōcī suppliciō cōnfectī sint,
+\q1 eōsque mōnstrificē ignis suī flammā cōnsūmpsit;
+\q1 \v 24 Aharōnīque glōriam adjēcit,
+\q2 et hērēditātem dedit,
+\q1 iīs frūgum prīmitiās dīvidendō,
+\q2 \v 25 et prīmīs vīctum abundē parandō,
+\q1 scīlicet ut Dominī victimīs vēscerentur,
+\q2 \v 26 quās ipse tum eī tum ejus stirpī dedit,
+\q1 eā condiciōne, ut in populī terrā patrimōnium nōn habērent,
+\q2 \v 27 neque possessiōnem inter populārēs suōs sortīrentur,
+\q2 quippe quibus prō hērēditātis sorte Dominus esset.
+\b
+\q1 \v 28 Tum Phīnees Eleāzarī fīlius glōriā tertius est,
+\q2 \v 29 quī religiōnis studiō impulsus,
+\q2 in populī dēfectiōne strēnuā animī bonitāte cōnstiterit,
+\q2 et Isrāēlītīs veniam impetrārit.
+\q1 \v 30 Quāpropter ille eī pācificātōriā pactiōne sānxit
+\q2 antistitem fore sacrōrum populīque suī,
+\q2 ita ut tum ipse tum ejus prōgeniēs sacerdōtiī amplitūdinem obtinēret in sempiternum.
+\b
+\q1 \v 31 Cēterum\f + \fr 45:31 \ft Castelliō in margine: ‘hanc tōtam verbōrum complexiōnem ex Græcō simul et Latīnō concinnāvī, ut potuī: est enim valdē dēprāvāta’ (45:31–32).\f* quī et Dāvīdī Īsæī fīliō tribus Jūdaicæ rēgnī,
+\q2 et Aharōnī ejusque sēminī sacerdōtiī possessiōnem pactus est,
+\q2 quæ ad sōlōs sōlīus posterōs pervenīret,
+\q1 \v 32 is nōbīs eam det animī sapientiam,
+\q2 ut ejus populus jūstē regātur,
+\q2 nē illōrum bona aboleantur,
+\q2 sed eōrum glōria dūret apud ipsōrum minōrēs.
+
+\c 46
+\q1 \v 1 Potēns bellīs Jōsua, Nūnis fīlius,
+\q2 et Mōsis in dīvīnātiōne successor,
+\q1 fuit magnī nōminis
+\q2 \v 2 ad ēlēctōrum Deī salūtem,
+\q2 dum īnfestōs hostēs ulcīscitur,
+\q2 ut Isrāēlītās indūceret in possessiōnem.
+\q1 \v 3 Quantam est adeptus glōriam vel manibus suīs extollendīs
+\q2 vel gladiō in cīvitātēs vibrandō!
+\q1 \v 4 Quis ante eum tālis exstitit,
+\q2 utpote cum Dominī bella gesserit?
+\q1 \v 5 Nōnne per eum restitit sōl,
+\q2 et diēs ūnus excrēvit ad duōs?
+\q1 \v 6 Cum Suprēmum rērum præpotentem,
+\q2 hostibus undique urgentibus, invocāsset,
+\q2 \v 7 ille, eō exaudītō, magnus Dominus,
+\q1 vehementis violentæque grandinis lapidibus
+\q2 ruit in prœlium adversus gentem illam,
+\q2 et in clīvō perdidit adversāriōs,
+\q2 \v 8 ut gentēs illīus arma et id bellum contrā Dominum gerī cognōscerent.
+\q1 \v 9 Nam rērum potentem secūtus erat,
+\q2 et Mōsis temporibus piē sē gesserat
+\q2 ūnā cum Cālēbō Jephonis fīliō,
+\q2 hostī resistendō,
+\q2 populum ā peccandō prohibendō
+\q2 et improbitātis fremitum cohibendō.
+\q1 \v 10 Atque hī duo ex sescentīs peditum mīllibus ēvāsērunt,
+\q2 dūcendī in possessiōnem,
+\q2 in terram lacte melleque mānantem.
+\q1 \v 11 Dedit autem Cālēbō Dominus eam fortitūdinem,
+\q2 quæ eī usque ad senectūtem permānsit,
+\q2 ita ut regiōnis fastīgium scanderit,
+\q2 ejusque prōgeniēs hērēditātem obtinuerit,
+\q2 \v 12 ut intellegerent omnēs Isrāēlītæ, quam Dominum sequī sit bonum.
+\b
+\q1 \v 13 Præsidum quoque nōminātim omnium,
+\q2 \v 14 quotquot animō nōn fuērunt impudīcō,
+\q2 nec ā Dominō dēfēcērunt,
+\q2 \v 15 fausta fuerit memoria;
+\q1 eōrum et ossa suīs locīs revirēscant,
+\q2 et nōmen per successiōnēs ad celeberrimōs quōsque posterōrum trādātur.
+\b
+\q1 \v 16 Cārus Dominō suō Dominī vātēs Samuēl rēgēs cōnstituit,
+\q2 et in ejus populum prīncipēs inūnxit;
+\q1 \v 17 ex Dominī lēge rempūblicam administrāvit,
+\q2 per ejusque fidem subvenit Dominus Jācōbēīs.
+\q1 \v 18 Compertus est vātēs,
+\q2 et ex fidē suā fīdus ōrāculōrum interpres agnitus.
+\q1 \v 19 Cumque Dominō potentī, hostibus undique prementibus,
+\q2 agnō lactante supplicāsset,
+\q1 \v 20 intonuit dē cælō Dominus,
+\q2 et ingentī cum strepitū vōce suā personuit,
+\q1 \v 21 et Tyriōrum ducēs
+\q2 et omnēs Palæstīnōrum prīncipēs obtrīvit.
+\q1 \v 22 Tum antequam in perpetuum obdormīret,
+\q2 testātus est cōram Dominō atque ejus ūnctō
+\q2 sē nihil reī ab ūllō mortālium, nē calceōs quidem, abstulisse,
+\q2 nec dē eō quisquam hominum conquestus est.
+\q1 \v 23 Itemque postquam obdormīvit, vāticinātus est,
+\q2 et rēgī ipsīus interitum ostendit,
+\q2 ac ex terrā ōrāculum ēdēns, verba fēcit
+\q2 populī scelus dēlētum īrī.
+
+\c 47
+\q1 \v 1 Post hunc exstitit, quī vāticinārētur,
+\q2 Nāthan tempore Dāvīdis.
+\q1 \v 2 Dāvīd, tamquam adeps ex hostiā prō salūte,
+\q2 sīc ex Isrāēlītīs sēcrētus fuit.
+\q1 \v 3 Cum leōnibus quasi cum hædīs lūsit
+\q2 cumque ursīs quasi cum ovīllīs agnīs.
+\q1 \v 4 An nōn juvenis adhūc gigantem interēmit?
+\q2 \v 5 Et populī dēdecus abolēvit,
+\q2 admōta ad fundæ silicem manū,
+\q2 et Goliathī fastū dējectō?
+\q1 \v 6 Invocāverat enim Dominum suprēmum,
+\q2 quī eī id dextræ rōbur dedit,
+\q2 ut potentem bellō virum tolleret,
+\q2 suōrumque populārium cornū extolleret,
+\q1 \v 7 atque ita eum inter tot legiōnēs cohonestāvit,
+\q2 et dīvīnīs laudibus celebrāvit,
+\q2 dēlātō ad eum glōriæ diadēmate.
+\q1 \v 8 Nam hostēs undique obtrīvit,
+\q2 et adversāriōs Palæstīnōs prōflīgāvit,
+\q2 frāctō ad hunc diem eōrum cornū.
+\q1 \v 9 In omnī opere suō grātiās suprēmō nūminī honōrificā ōrātiōne ēgit;
+\q2 \v 10 creātōrem suum Deum,
+\q2 quī sibi adversus hostēs potestātem dedisset,
+\q2 tōtō pectore celebrāvit amāvitque,
+\q1 \v 11 et cantōrēs ante āram, suāvibus ad eōrum modōs carminibus compositīs, īnstituit
+\q2 (quī suīs cantibus laudēs cotīdiē dīcerent).
+\q1 \v 12 Fēstīs addidit decorem,
+\q2 et ad summum exōrnāvit sollemnia,
+\q2 quibus sānctum Deī nōmen conlaudārent,
+\q2 et usque ā māne sacrārium personārent.
+\q1 \v 13 (Ejus peccāta dēlēvit Dominus,
+\q2 ejusque cornū in perpetuum ērēxit,
+\q1 et eī rēgnum et majestātis in Isrāēlītīs solium pactus est.)
+\b
+\q1 \v 14 Huic successit prūdēns fīlius Solomō,
+\q2 quī per eum lātē viguit,
+\q1 et pācātō tempore, idque glōriōsē, rēgnāvit,
+\q2 \v 15 cum Deus eī omnia undique pācāsset,
+\q2 ut ipsīus nōminī ædem statueret,
+\q2 et sacrārium parāret in perpetuum.
+\b
+\q1 \v 16 Quam sapiēns in juventūte tuā fuistī
+\q2 et flūminis in mōrem prūdentiā refertus!
+\q1 \v 17 Tōtum orbem operuit animus tuus,
+\q2 et sententiārum ambāgibus implēvit.
+\q1 \v 18 Ad īnsulās procul tuum nōmen pervēnit,
+\q2 et pāce tuā cārus fuistī.
+\q1 \v 19 Tē in carminibus et prōverbiīs et sententiīs et interpretātiōnibus
+\q2 admīrātæ sunt nātiōnēs in Dominī Deī nōmine,
+\q2 quī Isrāēlītārum Deus vocātur.
+\q1 \v 20 Tū aurum quasi stannum congessistī,
+\q2 et argentī quantum sī plumbum esset, comparāstī.
+\q1 \v 21 Vērum dum latera ista mulieribus adclīnās,
+\q2 et istō corpore subigeris,
+\q1 \v 22 inussistī glōriæ tuæ maculam,
+\q2 sēmenque tuum profānāstī,
+\q2 quō supplicium tuīs nātīs cōnflāstī,
+\q2 āmentiāque tuā causa fuistī,
+\q2 \v 23 ut angerentur, dīvīsō imperiō
+\q2 et ex Ephrāimītīs exōrsō rēgnō contumācī.
+\q1 \v 24 Sed Dominus suam ergā opera sua clēmentiam numquam omīserit, aut perdiderit;
+\q2 numquam ēlēctī suī nepōtēs dēlēverit,
+\q2 aut amātōris suī prōgeniem sustulerit.
+\q1 \v 25 Itaque Jācōbō reliquiās
+\q2 et Dāvīdī ex ipsō stirpem dedit.
+\b
+\q1 \v 26 Igitur Solomō, ubi cum majōribus requiēvit,
+\q2 \v 27 relīquit post sē ex sēmine suō populī dēmentiam
+\q2 expertemque prūdentiæ Roboāmum,
+\q2 quī cōnsiliō suō populum abaliēnāvit,
+\q1 \v 28 et Jeroboāmum Nabātī fīlium,
+\q2 quī Isrāēlītīs peccandī causa fuit,
+\q2 et Ephrāimītīs flāgitiī viam trādidit,
+\q1 \v 29 quōrum tot peccāta exstitērunt,
+\q2 ut eōs patriā suā expellerent,
+\q1 adeōque omne flāgitiōrum genus exquīsīvērunt,
+\q2 \v 30 ut eōs sævum invāserit supplicium,
+\q2 quō tot peccāta luerent.
+
+\c 48
+\q1 \v 1 Igitur exstitit Ēlīās, vātēs igneus,
+\q2 ōrātiōne facis in mōrem ārdente,
+\q1 \v 2 quī iīs gravem invēxit famem,
+\q2 eōsque sevēritāte suā redēgit ad paucōs,
+\q2 quod Dominī præcepta sustinēre nōn possent.
+\q1 \v 3 Is Dominī jussū cælum continuit,
+\q2 ignemque ter dē cælō dēdūxit.
+\q1 \v 4 Quantam glōriam adeptus es, Ēlīā, tuīs mīrāculīs!
+\q2 Ecquis sē tibi parem glōriārī potest,
+\q1 \v 5 quī Suprēmī jussū mortuum ex lētō atque orcō excitāstī;
+\q1 \v 6 quī rēgēs in exitium et nōbilēs ex sedē suā dēturbāstī,
+\q2 eōrumque potentiam facile frēgistī;
+\q1 \v 7 quī in Sīnā Dominī objūrgātiōnem
+\q2 et in Hōrēbō ultrīcēs sententiās audīstī;
+\q1 \v 8 quī rēgēs ad vicem rependendam
+\q2 et successūrōs tibi vātēs ūnxistī;
+\q1 \v 9 quī sublātus es igneā procellā,
+\q2 in currū igneōrum equōrum;
+\q1 \v 10 quī reprehēnsiōnibus in certa tempora dēstinātus es
+\q2 ad sēdandam īram jūdiciī Dominī, antequam sæviātur,
+\q2 et ad reconciliandum patris animum fīliō
+\q2 Jācōbēāsque tribus cōnstabiliendās?
+\q1 \v 11 Beātī, quī tē vīderint,
+\q2 et cum cāritāte obdormierint;
+\q2 \v 12 etenim nōs revīvīscēmus.
+\b
+\q1 \v 13 Hujus Ēlīæ, procellā circumfūsī, spīritū replētus est Elisæus,
+\q2 quī suō tempore ā nūllō prīncipe perculsus,
+\q2 neque cujusquam potestāte subjectus est,
+\q2 omnī ratiōne invictus;
+\q2 \v 14 quīn vītā dēfūnctī corpus vātem ēgit.
+\q1 Cumque ēdidisset ille in vītā prōdigia,
+\q2 etiam in obitū mīra sunt ejus opera.
+\b
+\q1 \v 15 Sed nē sīc quidem ad sānitātem rediit populus,
+\q2 nec ā suīs peccātīs dēstitērunt,
+\q2 eō usque ut ex patriō solō abāctī, tōtō orbe dispersī sint,
+\q1 \v 16 relictō exiguō popellō
+\q2 et prīncipe in domō Dāvīdis,
+\q1 quōrum tamen partim ad Deī voluntātem sē gessērunt,
+\q2 partim multa peccārunt.
+\b
+\q1 \v 17 Ezechīās mūnīvit urbem suam,
+\q2 et in eam indūxit aquam;
+\q1 \v 18 cavāvit ferrō scopulum,
+\q2 et fontēs aquæ grātiā cōnstrūxit.
+\q1 \v 19 Hujus tempore Senacheribus expedītiōnem fēcit,
+\q2 mīsitque Rabsācem,
+\q1 quī contrā Sīōnem et manum extulit,
+\q2 et superbē glōriātus est.
+\q1 \v 20 Tunc illī et animīs et manibus perculsī,
+\q2 parturientium rītū dolentēs,
+\q1 misericordem Dominum, passīs ad eum manibus, implōrārunt.
+\q1 \v 21 Et sānctus ille dē cælō prōtinus eōs exaudīvit,
+\q2 \v 22 nec eōrum memor peccātōrum hostibus eōs dēdidit,
+\q2 \v 23 sed interprete sānctō vāte līberāvit,
+\q1 concīsīs Assyriōrum castrīs
+\q2 et ā Dominī angelō prōflīgātīs.
+\q1 \v 24 Gessit enim sē Ezechīās ad Dominī arbitrium,
+\q2 tenuitque parentis suī Dāvīdis vīvendī viam,
+\q2 \v 25 quam præcēperat Ēsāiās,
+\q2 vātēs ille magnus et in dīvīnātiōne fidēlis,
+\q1 cujus tempore retrōcessit sōl,
+\q2 vītamque rēgis ampliāvit.
+\q1 \v 26 Is magnō spīritū vīdit ultima,
+\q2 et lūgentēs in Sīōne cōnsōlātus est;
+\q1 \v 27 ōlim futūra et abdita dēmōnstrāvit,
+\q2 priusquam ēvenīrent.
+
+\c 49
+\q1 \v 1 Jōsīæ memoria, quasi quædam suffīminis compositiō
+\q2 cōnfectī arte unguentāriī,
+\q1 \v 2 in omnium ōre dulcis est ut mel,
+\q2 aut ut mūsica in vīnōsō convīviō.
+\q1 \v 3 Is, in ēmendandō populō dexteritāte ūsus,
+\q2 sustulit nefāria flāgitia;
+\q1 \v 4 animō fuit bene ergā Dominum compositō,
+\q2 et scelerātōrum tempore pietātem composuit.
+\b
+\q1 \v 5 Præter Dāvīdem, Ezechīam et Jōsīam
+\q2 omnēs, relictā Suprēmī lēge, dēlīquērunt.
+\q1 \v 6 Dēgenerēs Jūdææ rēgēs suum cornū aliīs,
+\q2 suam glōriam extrāneæ gentī prōdidērunt,
+\q1 \v 7 quæ lēctam urbem sacrāriī cremāvit,
+\q2 ejusque sēmitās dēsōlāvit, ut fuerat ā Jēremīā prædictum.
+\q1 \v 8 Hunc enim læserant,
+\q2 cum ab uterō vātēs cōnsecrātus esset
+\q2 ad exstirpandum et adflīgendum et perdendum,
+\q2 \v 9 itemque ad exstruendum ac plantandum.
+\b
+\q1 \v 10 Est et Ezechiēl is, quī splendōris vīsum vīdit,
+\q2 quod eī in cherūbōrum currū ostēnsum est.
+\q1 \v 11 Is enim et in nimbō memorāvit hostēs,
+\q2 et rēctā incēdentēs viā ērēxit.
+\q1 \v 12 Duodecim quoque vātum ossa ex suō locō revirēscant
+\q2 (eōrum fausta sit et fēlīx memoria,
+\q1 quī Jācōbēōs cōnsōlātī sint,
+\q2 et spē fīdā dēfenderint).
+\b
+\q1 \v 13 Zorobabelem vērō quō pactō prædicem,
+\q2 quī fuerit quoddam quasi sigillum in Isrāēlis manū dextrā,
+\q1 \v 14 item Jōsuam Jōsedecī fīlium,
+\q2 quī tempore suō īnstaurāvēre templum,
+\q2 \v 15 ædemque sacram Dominō exstrūxērunt,
+\q2 sempiternæ glōriæ dēstinātam?
+\q1 \v 16 Inter eximiōs est et Nehemīās, diūturnæ memoriæ,
+\q2 quī nōbīs conlāpsōs ērēxit mūrōs,
+\q2 portāsque et claustra posuit,
+\q2 et complānātās domōs nostrās ērēxit.
+\b
+\q1 \v 17 Jam vērō Henōchō pār in terrīs exstitit nēmō,
+\q2 quippe quī sit sublātus ex terrīs;
+\q1 \v 18 nē Jōsēphō quidem,
+\q2 frātrum dūcī, populī præsidiō,
+\q2 cujus ossa reposita sunt.
+\q1 \v 19 Sēmus et Sēthus inter hominēs glōriā excelluērunt,
+\q2 sed omnium in rērum nātūrā animālium prīnceps exstitit Ādamus.
+
+\c 50
+\q1 \v 1 Simōn Oniæ fīlius, pontifex,
+\q2 ædem in vītā suā īnstaurāvit,
+\q2 et templum suō tempore firmāvit,
+\q1 \v 2 ab eōque duplex altitūdō fundāta est,
+\q2 celsum mūnīmen templō circumjectum.
+\q1 \v 3 Hujus tempore conceptāculum aquæ, hoc est lacus aēneus,
+\q2 tertiā circiter parte minūtum est.
+\q1 \v 4 Hic populārium suōrum cūram contrā cāsus adversōs gessit,
+\q2 urbemque adversus obsidiōnem firmāvit.
+\q1 \v 5 Quantō vērō erat in honōre,
+\q2 cum versārētur in populō,
+\q2 ēgressus extrā templī vēlum,
+\q1 \v 6 quasi stēlla mātūtīna per mediam nūbem,
+\q2 \v 7 sīcutī suīs plēna diēbus lūna lūcet,
+\q2 \v 8 ut sōl Suprēmī templum conlūstrāns,
+\q2 utque īris in splendidīs refulgēns nūbibus;
+\q2 \v 9 ut flōs rosārum vernō tempore,
+\q2 ut apud aquæ rīvōs līlia;
+\q2 \v 10 ut tūris surculus æstīvō tempore,
+\q2 ut ignis et tūs in foculō;
+\q2 \v 11 ut vās aurō solidum, omnī gemmārum genere exōrnātum,
+\q2 \v 12 ut ēlegāns ac frūctifera olea,
+\q2 utque cupressus, ad nūbēs usque prōcēra,
+\q1 \v 13 cum nōbilem illam vestem sūmēbat,
+\q2 perfectumque decus induēbat,
+\q2 et in sacrī altāris ascēnsū
+\q2 sacrāriī ambitum condecorābat!
+\b
+\q1 \v 14 Cum vērō ex sacerdōtum manibus frusta accipiēbat,
+\q2 et ad āræ focum frātrum corōnā cīnctus adstābat,
+\q2 similis erat nātæ in Libanō cedrī,
+\q2 \v 15 illīs quasi palmārum stirpibus,
+\q1 et omnibus Aharōniīs cum suō splendōre circumstantibus,
+\q2 et Dominī fertum manū tenentibus, cōram ūniversō cœtū Isrāēlītārum.
+\q1 \v 16 Igitur rem dīvīnam ad āram faciēns,
+\q2 Suprēmō omnipotentī mūnus obmovendō,
+\q2 admōtā pateræ manū, lībābat ūvæ sanguinem,
+\q2 \v 17 fundēns ad āræ rādīcēs suāvem odōrem summō omnium rēgī.
+\q1 \v 18 Tunc exclāmāre Aharōniī,
+\q2 et ductilibus strepentēs tubīs,
+\q1 magnā vōce personāre,
+\q2 quod esset apud Suprēmum monumentō.
+\q1 \v 19 Tunc ūniversus populus, commūniter properāns,
+\q2 prōnus humī prōcidere,
+\q2 Dominum suum adōrandō, omnipotentem Deum suprēmum,
+\q1 \v 20 cum quidem cantōrēs Deum cum multō dulcissimī carminis sonōre conlaudārent,
+\q2 \v 21 populō suprēmum clēmentem Dominum precibus interpellante,
+\q2 dōnec Dominī cultus perāctus esset,
+\q2 atque illī rem dīvīnam absolvissent.
+\q1 \v 22 Tunc ille dēscendēbat,
+\q2 manūsque suās in tōtum Isrāēlītārum conventum extollēbat,
+\q2 Dominō suīs ipse labrīs grātiās agēns
+\q2 et in ejus nōmine glōriāns.
+\q1 \v 23 Deinde precēs ad Suprēmī favōrem impetrandum iterābat.
+\b
+\q1 \v 24 Quamobrem agite cūnctī Deō grātiās,
+\q2 Deō prōrsus magnificō,
+\q2 quī nostrum ævum ab uterō mātris ēvehit,
+\q2 et ergā nōs ūtitur suā clēmentiā.
+\q1 \v 25 Det nōbīs animī lætitiam,
+\q2 faciatque, ut nostrīs temporibus pāx sit in Isrāēlītīs,
+\q2 ut prīscīs temporibus,
+\q2 \v 26 ut rata sit ejus ergā nōs clēmentia,
+\q2 et nōs nostrō tempore līberet.
+\b
+\q1 \v 27 Duābus tribusve gentibus īnfēnsus est animus meus,
+\q2 quæ gentēs nōn sunt:
+\q2 \v 28 incolīs montis Samarīæ, incolīs Palæstīnæ
+\q2 et stultō populō Sichimīs habitantī.
+\b
+\q1 \v 29 Doctrīnam prūdentiæ scientiæque exarāvit in hoc librō
+\q2 Jōsua Sīrachī fīlius, Eleāzarī nepōs, Hierosolymītānus,
+\q2 quī animī suī sapientiam effūdit.
+\q1 \v 30 Fēlīx, quī in hīs versābitur,
+\q2 et hīs memoriæ mandātīs, sapiēns erit.
+\q1 \v 31 Nam hæc sī fēcerit, ad omnia valēbit;
+\q2 pōnet enim in Dominī lūce vestīgia
+\q2 (quī sapientiā piōs imbuit.
+\q1 \v 32 Prædicētur Deus in perpetuum.)
+\q1 Etiam atque etiam.
+
+\c 51
+\d Jōsuæ Sīrachī fīliī precātiō.
+\q1 \v 1 Agō tibi grātiās, Domine rēx;
+\q2 tē laudō, Deum servātōrem meum.
+\q1 \v 2 Agō tuō nōminī grātiās,
+\q2 quī mihi dēfēnsor fueris et adjūtor,
+\q2 \v 3 meumque corpus ab interitū
+\q2 et calumniātrīcis linguæ dēcipulā līberāveris;
+\q2 \v 4 quī mihi adversus falsiloqua labra
+\q2 contrāque adversāriōs auxilium tuleris,
+\q2 \v 5 mēque prō tuā tantā clēmentiā tantōque nōmine līberāveris
+\q2 ā rictibus, ad vorandum parātis,
+\q2 ab eōrum manū, quī mihi vītam ēripere cōnābantur;
+\q2 \v 6 ā tot, in quibus eram, angustiīs;
+\q2 ab ignis circumjectī suffōcātiōne
+\q2 et ex mediō igne, ita ut eō nōn arserim;
+\q2 \v 7 ab īmō orcī barathrō,
+\q2 et impūrā linguā falsāque apud rēgem crīminātiōne,
+\q2 et injūstæ linguæ calumniā.
+\q1 \v 8 Ad mortem pæne vēnerat,
+\q2 et prope īmum orcum erat anima vītaque mea;
+\q1 \v 9 tenēbar undique,
+\q2 nec erat, quī succurreret,
+\q1 et intuentī mihi in hūmānum auxilium, nūllum erat.
+\q1 \v 10 Ergō tuæ clēmentiæ, Domine, prīscōrumque factōrum recordātus,
+\q2 quī tē frētōs līberēs,
+\q2 et ab hostium injūriā tueāre,
+\q1 supplex ā terrā sūrsum versus,
+\q2 ut ā morte dēfenderer, ōrāvī,
+\q1 \v 11 Dominum, Dominī meī patrem, invocāns,
+\q2 nē mē adversō tempore dēsereret,
+\q2 cum nūllum esset contrā superbōs auxilium.
+\q1 \v 12 Laudābō nōmen tuum adsiduē,
+\q2 agendīsque grātiīs cantābō.
+\q2 \v 13 Itaque audītæ sunt meæ precēs;
+\q1 cōnservāstī enim mē ab interitū,
+\q2 et perīculōsō tempore līberāstī.
+\q1 \v 14 Hanc ob rem tibi grātiās agō, tē laudō,
+\q2 tuumque nōmen, Domine, celebrō.
+\b
+\q1 \v 15 Juvenis adhūc, antequam errārem,
+\q2 sapientiam precibus apertē petiī;
+\q1 \v 16 eam et ante templum ōrāvī,
+\q2 et ad extrēmum conquīram,
+\q2 in modum mātūrēscentis ūvæ flōrentem.
+\q1 \v 17 Eā dēlectātus est meus animus,
+\q2 meusque pēs rēctā ingressus est.
+\q1 \v 18 Hanc ā puerīs vestīgāvī,
+\q2 et paulīsper, admōtā aure, admīsī,
+\q2 multamque doctrīnam comparāvī,
+\q2 \v 19 in quā prōgressus habēns,
+\q2 eī, quī mihi sapientiam dedit, honōrem tribuam.
+\q1 \v 20 Eam enim exsequī statuī,
+\q2 nec mē honestātem sequī pudēbit.
+\q1 \v 21 Ad eam animō contendī,
+\q2 perpēnsīsque meīs āctiōnibus, passīs sūrsum manibus,
+\q1 animī meī errōrēs agnōvī,
+\q2 eumque ad sapientiam composuī,
+\q1 \v 22 et bene ergā eam ab initiō animātus,
+\q2 eam expūrgātus invēnī,
+\q2 ideōque nōn dēserar.
+\q1 \v 23 Eam ferventī pectore quæsīvī;
+\q2 itaque rem bonam comparāvī.
+\q1 \v 24 Dedit mihi præmiō linguam Dominus,
+\q2 quā eum laudem.
+\b
+\q1 \v 25 Accēdite ad mē, imperītī,
+\q2 inque domō disciplīnæ versāminī.
+\q1 \v 26 Quid cūnctāminī, et quid ad hæc dīcitis,
+\q2 cum tantopere sitiant animī vestrī?
+\q1 \v 27 Apertō ōre verba fēcī:
+\q2 “Comparāte vōbīs sine pretiō sapientiam;
+\q1 \v 28 cervīcem jugō subdite,
+\q2 et animō doctrīnam admittite,
+\q2 quam invenīre in prōmptū est.”
+\b
+\q1 \v 29 Vidēte vestrīs oculīs
+\q2 mē et parum labōrāsse
+\q2 et multam comparāsse requiētem.
+\q1 \v 30 Comparāte magnā argentī cōpiā doctrīnam,
+\q2 et per eam multum aurī quærētis.
+\q1 \v 31 Lætentur animī vestrī in illīus clēmentiā,
+\q2 nec vōs ejus laudātiōnis pudeat.
+\q1 \v 32 Fungiminī officiō vestrō ante tempus,
+\q2 et ille vōbīs solvet suō tempore mercēdem.

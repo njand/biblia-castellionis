@@ -1,0 +1,1138 @@
+# Sir: candidates for light notes
+
+Built by `python -m pipeline notes Sir` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `sir-notes.md`.
+
+Latin: 1570 verses (settled and draft); already noted: 0. BSB notes naming a version: 0 verses (against MT 0, with MT 0, other 0); WEB notes besides: 0. Numerals differing from the Hebrew: 0. Latin far shorter than the Hebrew: 0. Castellio's G. … H. marks: 234. **The OSHB's Hebrew is not at hand or its numbering is unchecked: no numbers or lengths.**
+
+## Castellio's marks (234 verses)
+
+*G.* (*G.L.*, 1750 *Gr. lect.*) … *H.*: a reading he took from the Greek, found in the raw OCR of 1738 and 1750 and placed by the words around it (check the verse).
+
+- **1:3** 1750: dum quis demetiatur? .G. Etfapi- / entiam L.Dei omnia excellentem G. | 1750: entiam L.Dei omnia excellentem G. / 4 quis perueftiget? — Prima omni-
+   - Latin: Et sapientiam Dei omnia excellentem quis pervestiget?
+   - 1738: G. Et sapientiam L. Dei omnia excellentem G. quis peruestiget?
+   - Vulgate: sapientiam Dei præcedentem omnia, quis investigavit?
+- **1:6** 1738: gcepta.  G.  Sapientiae  radix  cuide- / te&a  eft  ?  eius  calliditatem  quis  no-
+   - Latin: Sapientiae radix cui detecta est? ejus calliditatem quis novit?
+   - 1738: G. Sapientiæ radix cui detecta est? eius calliditatem quis nouit?
+   - Vulgate: Radix sapientiæ cui revelata est? et astutias illius quis agnovit?
+- **1:8** 1738: g  G.  Vnus  eft  fapiens ,  L.  creator  o- / mnium  fupremus,  omnipotens,  et | 1750: 8 G. Vnus eft fapiens, L. creator o- / mnium fupremus, omnipotens, ct
+   - Latin: Unus est sapiens, creator omnium supremus, omnipotens, et rex potens,
+   - 1738: G. Vnus est sapiens, L. creator omnium supremus, omnipotens, et rex potens,
+   - Vulgate: Unus est altissimus, Creator omnipotens, et rex potens et metuendus nimis, sedens super thronum illius, et dominans Deus.
+- **1:9** 1738: j  rex  potens,  G.  valde  terribilis , / fedens  in  folio  fuo  Dominus,  L.  et | 1738: 10  dominans  Dens.  G.  Is  earn  L.  fan- / do  fpiritu  G.  creauit ,  vidit,  enu- | 1750: 9 rex potens, G. valde terribilis, / fedens in folio fuo Dominus, L. et | 1750: Iodominans Deus. G. Iseam L. fan- / &o fpiritu G. creauit, vidit, enu-
+   - Latin: valde terribilis, sedens in solio suo Dominus, et dominans Deus.
+   - 1738: G. valde terribilis, sedens in solio suo Dominus, L. et dominans Deus.
+   - LXX: Εἷς ἐστι σοφὸς φοβερὸς σφόδρα καθήμενος ἐπὶ τοῦ θρόνου αὐτοῦ·
+- **1:11** 1738: merauit ,  L.  et  menfus  eft.  G.    Hac  1 1 / omnia  opera  fua  mortalesque  o- | 1750: &o fpiritu G. creauit, vidit, enu- / zı merauit, L. et menfus eft. G. Hac | 1750: zı merauit, L. et menfus eft. G. Hac / omnia opera fua, mortalesque o-
+   - Latin: Hac omnia opera sua mortalesque omnes pro sua munificentia perfudit, eamque sui amantibus suggessit.
+   - 1738: Hac omnia opera sua mortalesque omnes pro sua munificentia perfudit, eamque sui amantibus suggessit.
+   - Vulgate: et effudit illam super omnia opera sua, et super omnem carnem, secundum datum suum, et præbuit illam diligentibus se.]
+   - LXX: Μετὰ πάσης σαρκὸς κατὰ τὴν δόσιν αὐτοῦ, καὶ ἐχορήγησεν αὐτὴν τοῖς ἀγαπῶσιν αὐτόν·
+- **1:16** 1750: 16 amplitudineagnitam diligunt. G. / Sapientiae caput eft Deum metuere,
+   - Latin: Sapientiae caput est Deum metuere, eaque cum fidelibus una in utero creatur, et cum lectis feminis graditur, et cum justis et fidelibus agnoscitur.
+   - 1738: G. Sapientiæ caput est Deum metuere, eaque cum fidelibus vna in vtero creatur, L. et cum lectis feminis graditur, et cum iustis et fidelibus agnoscitur.
+   - Vulgate: Initium sapientiæ timor Domini: et cum fidelibus in vulva concreatus est: cum electis feminis graditur, et cum justis et fidelibus agnoscitur.
+   - LXX: Αρχὴ σοφίας φοβεῖσθαι τὸν Θεὸν, καὶ μετὰ πιστῶν ἐν μήτρᾳ συνεκτίσθη αὐτοῖς.
+- **1:19** 1738: ptatem  gaudiumque  praebet.      G.  19 / Ea  apud  homines  fempiternum  ie- | 1750: 19 ptatem gaudiumque pracbet. — G. / Ea apud homines fempiternum ie-
+   - Latin: Ea apud homines sempiternum jecit fundamentum, eorumque soboli concreditur.
+   - 1738: G. Ea apud homines sempiternum iecit fundamentum, eorumque soboli concreditur.
+   - LXX: Καὶ μετὰ ἀνθρώπων θεμέλιον αἰῶνος ἐνόσσευσε, καὶ μετὰ τοῦ σπέρματος αὐτῶν ἐμπιστευθήσεται.
+- **1:26** 1738: fontibus  inuifa  eft  fapientia.      G.  26 / (  Domini  metus  peccata  depellit,  et
+   - Latin: (Domini metus peccata depellit, et quamdiu praesens est, iram arcet.)
+   - 1738: G. (Domini metus peccata depellit, et quamdiu præsens est, iram arcet.)
+   - Vulgate: Timor Domini expellit peccatum:
+- **2:3** 1750: G. Et ne incurfiónistempore trepi- / dato. L. Sufline patienter Deum, G»
+   - Latin: Et ne incursionis tempore trepidato. Sustine patienter Deum, ei adhaereto, neve desciscito, ut ad extremum amplificeris.
+   - 1738: G. Et ne incursionis tempore trepidato. L. Sustine patienter Deum, G. ei adhæreto, neue desciscito, vt ad extremum amplificeris.
+   - Vulgate: Sustine sustentationes Dei: conjungere Deo, et sustine, ut crescat in novissimo vita tua.
+   - LXX: Κολλήθητι αὐτῷ καὶ μὴ ἀποστῇς, ἵνα αὐξηθῇς ἐπʼ ἐσχάτων σου.
+- **2:4** 1750: Dolorem tolera : G.et in adflicitonts / 
+   - Latin: Quidquid tibi contigerit, libenter accipe. Dolorem tolera: et in adflictionis tuae vicissitudine patiens esto.
+   - 1738: Quidquid tibi contigerit, libenter accipe. L. Dolorem tolera: G. et in adflictionis tuæ vicissitudine patiens esto.
+   - Vulgate: Omne quod tibi applicitum fuerit accipe: et in dolore sustine, et in humilitate tua patientiam habe:
+   - LXX: Πᾶν ὃ ἐὰν ἐπαχθῇ σοι, δέξαι, καὶ ἐν ἀλλάγμασι ταπεινώσεώς σου μακροθύμησον.
+- **2:8** 1750: $ etineoconfenefce, . G. Qui Do- / minum reucremirni, exfpectate eius
+   - Latin: Qui Dominum reveremini, exspectate ejus misericordiam, et ne deflectite, ne cadatis.
+   - 1738: G. Qui Dominum reueremini, exspectate eius misericordiam, et ne deflectite, ne cadatis.
+   - Vulgate: [Metuentes Dominum, sustinete misericordiam ejus: et non deflectatis ab illo, ne cadatis.
+   - LXX: Οἱ φοβούμενοι τὸν Κύριον, ἀναμείνατε τὸ ἔλεος αὐτοῦ, καὶ μὴ ἐκκλίνητε ἵνα μὴ πέσητε.
+- **2:13** 1750: Y4 vere ftudent. G. Vac mentibus i- / gnauis, L. fceleftisque labris, G. et
+   - Latin: Nam clemens et misericors Dominus peccata condonat, et adverso tempore defendit, omniumque tutator est, qui ei vere student.
+   - 1738: Nam clemens et misericors Dominus peccata condonat, et aduerso tempore defendit, L. omniumque tutator est, qui ei vere student.
+   - Vulgate: Quoniam pius et misericors est Deus, et remittet in die tribulationis peccata, et protector est omnibus exquirentibus se in veritate.]
+   - LXX: Διότι οἰκτίρμων καὶ ἐλεήμων ὁ Κύριος, καὶ ἀφίησιν ἁμαρτίας, καὶ σώζει ἐν καιρῷ θλίψεως.
+- **2:14** 1750: gnauis, L. fceleftisque labris, G. et / mentibus remiffis, ectimprobo, du-
+   - Latin: Vae mentibus ignavis, scelestisque labris, et manibus remissis, et improbo, duabus in terra viis gradienti.
+   - 1738: G. Væ mentibus ignauis, L. scelestisque labris, G. et manibus remissis, et improbo, duabus L. in terra G. viis gradienti.
+   - Vulgate: [Væ duplici corde, et labiis scelestis, et manibus malefacientibus, et peccatori terram ingredienti duabus viis !
+   - LXX: Οὐαὶ καρδίαις δειλαῖς, καὶ χερσὶ παρειμέναις, καὶ ἁμαρτωλῷ ἐπιβαίνοντι ἐπὶ δύο τρίβους.
+- **2:15** 1750: abus L. in terra G. viis gradienti. / 15 Vae diffolutae menti, qnac, quia fi-
+   - Latin: Vae dissolutae menti, quae, quia fidem non habet, ideo non protegetur.
+   - 1738: Væ dissolutæ menti, quæ, quia fidem non habet, ideo non protegetur.
+   - Vulgate: Væ dissolutis corde, qui non credunt Deo, et ideo non protegentur ab eo !
+   - LXX: Οὐαὶ καρδίᾳ παρειμένῃ, ὅτι οὐ πιστεύει, διὰ τοῦτο οὐ σκεπασθήσεται.
+- **2:16** 1750: Y7in prauas diuertiftis : G. ecquid / facietis, quum Dominus in homi-
+   - Latin: Vae vobis, qui amisistis patientiam, relictisque rectis viis, in pravas divertistis:
+   - 1738: Væ vobis, qui amisistis patientiam, L. relictisque rectis viis, in prauas diuertistis:
+   - Vulgate: Væ his qui perdiderunt sustinentiam, et qui dereliquerunt vias rectas, et diverterunt in vias pravas !
+- **2:17** 1738: in  prauas  diuertiftis :      G.  ecquid  v / facietis,  quum  Dominus  in  homi-
+   - Latin: ecquid facietis, quum Dominus in homines inquiret?
+   - 1738: G. ecquid facietis, quum Dominus in homines inquiret?
+   - Vulgate: Et quid facient cum inspicere cœperit Dominus?
+   - LXX: Οὐαὶ ὑμῖν τοῖς ἀπολωλεκόσι τὴν ὑπομονὴν, καὶ τί ποιήσετε ὅταν ἐπισκέπτηται ὁ Κύριος;
+- **2:22** 1738: centes :  nifi  refipuerimus ,  G.  inci- / demus  in  maims  Domini ,  non  in
+   - Latin: Dicentes: nisi resipuerimus, incidemus in manus Domini, non in manus hominum.
+   - 1738: Dicentes: nisi resipuerimus, G. incidemus in manus Domini, non in manus hominum.
+   - Vulgate: dicentes: Si pœnitentiam non egerimus, incidemus in manus Domini, et non in manus hominum.
+   - LXX: Ἐμπεσούμεθα εἰς χεῖρας Κυρίου, καὶ οὐκ εἰς χεῖρας ἀνθρώπων· ὡς γὰρ ἡ μεγαλωσύνη αὐτοῦ, οὕτως καὶ τὸ ἔλεος αὐτοῦ.
+- **3:9** 1738: cumomnipatientia,  G.  honora  pa- / trem  tuum ,  vt  ipfe  tibi  bene  prece- | 1750: cum omni patientia, G. honora pa- / trem tuum, vt ipfe tibi bene prece-
+   - Latin: Et re et verbis cum omni patientia, honora patrem tuum, ut ipse tibi bene precetur,
+   - 1738: Et re et verbis L. cum omni patientia, G. honora patrem tuum, vt ipse tibi bene precetur,
+   - Vulgate: In opere, et sermone, et omni patientia, honora patrem tuum,
+   - LXX: Ἐν ἔργῳ καὶ λόγῳ τίμα τὸν πατέρα σου, ἵνα ἐπέλθῃ σοι εὐλογία παρʼ αὐτοῦ.
+- **3:11** 1738: 1 1  perpetuo  maneat.  G.  Patris  enim / faufta  precatio  ftabilit  liberorum | 1750: perpetuo mancat. G. Patris enim i1 / fauíta precatio ftabilit liberorum
+   - Latin: Patris enim fausta precatio stabilit liberorum domos: matris vero imprecatio funditus eas diruit.
+   - 1738: G. Patris enim fausta precatio stabilit liberorum domos: matris vero imprecatio funditus eas diruit.
+   - Vulgate: Benedictio patris firmat domos filiorum: maledictio autem matris eradicat fundamenta.
+   - LXX: Εὐλογία γὰρ πατρὸς στηρίζει οἴκους τέκνων, κατάρα δὲ μητρὸς ἐκριζοῖ θεμέλια.
+- **3:23** 1738: operibusefto  curiofus.G.  Non  enim / tibi  opus  eft,  vtoculis  tuis  arcana | 1750: bi L,a Deo G.praecepta funt, ca fan. / Ge meditare, L. nec in multis eius | 1750: Operibuseftocuriofus. G. None- / nim tibi opus eft, vt oculis tuis arca-
+   - Latin: Quae tibi a Deo praecepta sunt, ea sancte meditare, nec in multis ejus operibus esto curiosus.Non enim tibi opus est, ut oculis tuis arcana spectes.
+   - 1738: Quæ tibi L. a Deo G. præcepta sunt, ea sancte meditare, L. nec in multis eius operibus esto curiosus. G. Non enim tibi opus est, vt oculis tuis arcana spectes.
+   - Vulgate: Non est enim tibi necessarium ea, quæ abscondita sunt, videre oculis tuis.
+   - LXX: ἃ προσετάγη σοι, ταῦτα διανοοῦ· οὐ γάρ ἐστί σοι χρεία τῶν κρυπτῶν.
+- **3:29** 1738: mens  in  eis  ofFendet.  G.      Durus  aj / animus  laboribus  grauabitur,  et  im- | 1750: 29 mens in cis offendet. G. Durus / animus laboribus grauabitur,et im-
+   - Latin: Durus animus laboribus gravabitur, et improbus peccata peccatis adjicit.
+   - 1738: Durus animus laboribus grauabitur, et improbus peccata peccatis adiicit.
+   - Vulgate: Cor nequam gravabitur in doloribus, et peccator adjiciet ad peccandum.
+   - LXX: Καρδία σκληρὰ βαρυνθήσεται πόνοις, καὶ ὁ ἁμαρτωλὸς προσθήσει ἁμαρτίαν ἐφʼ ἁμαρτίαις.
+- **3:33** 1738: fte  factisfeliciter  verfatur.      G.  Vt  33 / ardentem  ignem  reftinguit  aqua, | 1750: 35 fle faĝis feliciter verfatur. G. Vt / ardentem ignem reftinguit aqua,
+   - Latin: Ut ardentem ignem restinguit aqua, ita peccata expiat beneficentia.
+   - 1738: G. Vt ardentem ignem restinguit aqua, ita peccata expiat beneficentia.
+   - Vulgate: [Ignem ardentem exstinguit aqua, et eleemosyna resistit peccatis:
+   - LXX: Πῦρ φλογιζόμενον ἀποσβέσει ὕδωρ, καὶ ἐλεημοσύνη ἐξιλάσεται ἁμαρτίας.
+- **4:7** 1750: rum G. coctui amabilem, L. ani- / mumuque tuum feniori ,. G. et opti- | 1750: mumuque tuum feniori ,. G. et opti- / mati caput fubmitte. Praebe au- $
+   - Latin: Praebe te pauperum coetui amabilem, animumque tuum seniori, et optimati caput submitte.
+   - 1738: Præbe te L. pauperum G. cœtui amabilem, L. animumque tuum seniori, G. et optimati caput submitte.
+   - Vulgate: Congregationi pauperum affabilem te facito: et presbytero humilia animam tuam, et magnato humilia caput tuum.
+   - LXX: Προσφιλῆ συναγωγῇ σεαυτὸν ποίει, καὶ μεγιστᾶνι ταπεινοῦ τὴν κεφαλήν σου.
+- **4:8** 1738: gere  officio  tuo,  G.eique  amice  et / 
+   - Latin: Praebe aurem pauperi non gravate Fungere officio tuo, eique amice et comiter responde.
+   - 1738: Præbe aurem pauperi non grauate L. Fungere officio tuo, G. eique amice et comiter responde.
+   - Vulgate: Declina pauperi sine tristitia aurem tuam, et redde debitum tuum, et responde illi pacifica in mansuetudine.
+   - LXX: Κλῖνον πτωχῷ τὸ οὖς σου, καὶ ἀποκρίθητι αὐτῷ εἰρηνικὰ ἐν πρᾳΰτητι.
+- **4:9** 1750: gere officio tuo, G. eique amice et / comiter refponde. Libera eum, 9
+   - Latin: Libera eum, cui fit injuria ab eo, qui infert injuriam: neve parvum animum habeas in judicando.
+   - 1738: Libera eum, cui fit iniuria ab eo, qui infert iniuriam: neue paruum animum habeas in iudicando.
+   - Vulgate: Libera eum qui injuriam patitur de manu superbi, et non acide feras in anima tua.
+   - LXX: Ἐξελοῦ ἀδικούμενον ἐκ χειρὸς ἀδικοῦντος, καὶ μὴ ὀλιγοψυχήσῃς ἐν τῷ κρίνειν σε.
+- **4:13** 1750: flitiae viam praeit, G. Eamquia- 13 / mat, vitam amat: et qui eiinuigi-
+   - Latin: Eam qui amat, vitam amat: et qui ei invigilant, voluptate refercientur.
+   - 1738: Eam qui amat, vitam amat: et qui ei inuigilant, voluptate refercientur.
+   - Vulgate: Et qui illam diligit, diligit vitam, et qui vigilaverint ad illam complectentur placorem ejus.
+   - LXX: ὁ ἀγαπῶν αὐτὴν ἀγαπᾷ ζωὴν, καὶ οἱ ὀρθρίζοντες πρὸς αὐτὴν ἐμπλησθήσονται εὐφροσύνης.
+- **4:22** 1738: cafum  perraittit,  L.  fili.     G.  Obfer- / 
+   - Latin: Quod si aberraverit, eum deseret, et in casum permittit, fili. Observa tempus, et cave malum,
+   - 1738: G. Quod si aberrauerit, eum deseret, et in casum permittit, L. fili. G. Obserua tempus, et caue malum,
+   - Vulgate: Si autem oberraverit, derelinquet eum, et tradet eum in manus inimici sui.] [Fili, conserva tempus, et devita a malo.
+   - LXX: Ἐὰν ἀποπλανηθῇ, ἐγκαταλείψει αὐτὸν, καὶ παραδώσει αὐτὸν εἰς χεῖρας πτώσεως αὐτοῦ. Συντήρησον καιρὸν καὶ φύλαξαι ἀπὸ πονηροῦ, καὶ περὶ τῆς ψυχῆς σου μὴ αἰσχυνθῇς.
+- **4:23** 1738: te  de  temetipfo  L.  verum  dicere  G. / 
+   - Latin: neve te de temetipso verum dicere pudeat.
+   - 1738: neue te de temetipso L. verum dicere G. pudeat.
+   - Vulgate: Pro anima tua ne confundaris dicere verum:
+- **4:25** 1750: 27 amas; neue G. L, alterum Ita ve- / rearis, vt ca res tibi detrimentum
+   - Latin: Ne personarum habeto rationem, si tuam salutem amas:
+   - 1738: Ne personarum habeto rationem, si tuam salutem amas:
+   - Vulgate: Ne accipias faciem adversus faciem tuam, nec adversus animam tuam mendacium.
+   - LXX: Μὴ λάβῃς πρόσωπον κατὰ τῆς ψυχῆς σου, καὶ μὴ ἐντραπῇς εἰς πτῶσίν σου.
+- **4:27** 1750: 2gadferat. G. Quum eft aliquis de- / fendendus , orationem ne cohi-
+   - Latin: Quum est aliquis defendendus, orationem ne cohibueris (neve tuam celaveris sapientiam, quum sit illustranda.)
+   - 1738: G. Quum est aliquis defendendus, orationem ne cohibueris (neue tuam celaueris sapientiam, quum sit illustranda.)
+   - Vulgate: nec retineas verbum in tempore salutis. Non abscondas sapientiam tuam in decore suo:
+   - LXX: Μὴ κωλύσῃς λόγον ἐν καιρῷ σωτηρίας,
+- **4:29** 1738: iuftis  operibus  firmitas.      G.  No-l$ / li  vllo  modo  contradicere  veritati, | 1750: zoiuftis operibus firmitas, G. No- / li vllo modo contradicere veritati,
+   - Latin: Noli ullo modo contradicere veritati, quin te, si quid per imprudentiam falsum dixeris, pudeat.
+   - 1738: G. Noli vllo modo contradicere veritati, quin te, si quid per imprudentiam falsum dixeris, pudeat.
+   - Vulgate: Non contradicas verbo veritatis ullo modo, et de mendacio ineruditionis tuæ confundere.
+   - LXX: Μὴ ἀντίλεγε τῇ ἀληθείᾳ, καὶ περὶ τῆς ἀπαιδευσίας σου ἐντράπηθι.
+- **4:32** 1738: iuftitia ,  G.  et  dominus  Deus  pro  te / L   contra  tuos  inimicos  G.  propu- | 1738: L   contra  tuos  inimicos  G.  propu- / gnabit.        Ne  lingua  audax,  facilis  33 | 1750: iuftitia, G. et dominus Deus pro te / L. contra tuos inimicos G. propu«
+   - Latin: Potentis personae rationem ne habeto, ad mortem usque decerta pro veritate, et vel cum vitae periculo contende pro justitia, et dominus Deus pro te contra tuos inimicos propugnabit.
+   - 1738: Potentis personæ rationem ne habeto, ad mortem vsque decerta pro veritate, L. et vel cum vitæ periculo contende pro iustitia, G. et dominus Deus pro te L. contra tuos inimicos G. propugnabit.
+   - Vulgate: Pro justitia agonizare pro anima tua, et usque ad mortem certa pro justitia: et Deus expugnabit pro te inimicos tuos.
+   - LXX: Ἕως τοῦ θανάτου ἀγώνισαι περὶ τῆς ἀληθείας, καὶ Κύριος ὁ Θεὸς πολεμήσει ὑπὲρ σοῦ.
+- **4:33** 1750: L. contra tuos inimicos G. propu« / s4gnabit. Ne lingua audax, factis
+   - Latin: Ne lingua audax, factis autem ignavus et remissus esto.
+   - 1738: Ne lingua audax, factis autem ignauus et remissus esto.
+   - Vulgate: Noli citatus esse in lingua tua, et inutilis, et remissus in operibus tuis.
+   - LXX: Μὴ γίνου τραχὺς ἐν γλώσσῃ σου, καὶ νωθρὸς καὶ παρειμένος ἐν τοῖς ἔργοις σου.
+- **4:34** 1738: G.  Nemanum  habeto  ad  accipien-3j / dum  porreclam,   ad    reddendum
+   - Latin: Ne esto domi tuae quasi quidam leo, neve cerebrosus domesticos contunde, aut subditos opprime.
+   - 1738: Ne esto domi tuæ quasi quidam leo, neue cerebrosus domesticos contunde, L. aut subditos opprime.
+   - Vulgate: Noli esse sicut leo in domo tua, evertens domesticos tuos, et opprimens subjectos tibi.
+   - LXX: Μὴ ἴσθι ὡς λέων ἐν τῷ οἴκῳ σου, καὶ φαντασιοκοπῶν ἐν τοῖς οἰκέταις σου.
+- **4:35** 1750: 36 G. Ne manum habeto ad accipien- / dum porrectam, ad reddendum
+   - Latin: Ne manum habeto ad accipiendum porrectam, ad reddendum contractam.
+   - 1738: G. Ne manum habeto ad accipiendum porrectam, ad reddendum contractam.
+   - Vulgate: Non sit porrecta manus tua ad accipiendum, et ad dandum collecta.]
+   - LXX: Μὴ ἔστω ἡ χείρ σου ἐκτεταμένη εἰς τὸ λαβεῖν, καὶ ἐν τῷ ἀποδιδόναι συνεσταλμένη.
+- **5:2** 1738: depofceris.      G.  Noli  tux  libidinig / aut  viribus  obfequi,  animi  tui  cupi- | 1738: potentem  esfe  G.  cogites ,  vt  fis  in- / fuperabilis.  Nam  te  vindex  Domi- | 1750: depofceris. G. Noli tuae libidini / aut viribus obfequi, animi tui cupi- | 1750: potentem cfle G. cogites , vt fis in- / fuperabilis. Nam te vindex Domt-
+   - Latin: Noli tuae libidini aut viribus obsequi, animi tui cupiditatibus obsequendo, neve te ita potentem esse cogites, ut sis insuperabilis. Nam te vindex Dominus ulciscetur.
+   - 1738: G. Noli tuæ libidini aut viribus obsequi, animi tui cupiditatibus obsequendo, neue te L. ita potentem esse G. cogites, vt sis insuperabilis. Nam te vindex Dominus vlciscetur.
+   - Vulgate: Ne sequaris in fortitudine tua concupiscentiam cordis tui, et ne dixeris: Quomodo potui? aut, Quis me subjiciet propter facta mea? Deus enim vindicans vindicabit.
+   - LXX: Μὴ ἐξακολούθει τῇ ψυχῇ σου καὶ τῇ ἰσχύϊ σου, τοῦ πορεύεσθαι ἐν ἐπιθυμίαις καρδίας σου. Καὶ μὴ εἴπῃς, τίς με δυναστεύσει; ὁ γὰρ Κύριος ἐκδικῶν ἐκδικήσει σε.
+- **5:12** 1738: entia  G.  firmus  esto,  etvnusesto / fermo  tuus ,  L.  verbaque  pacata  at- | 1738: S  que  iufta  fint  tibi  familiaria.  G.  Et. / to  et  ad  audiendum  celer ,  et  ad  re- | 1750: fcientia G. firmus efto , et vnus efto / fermo tuus, L. verbaque pacata at- | 1750: queiufta fint tibi familiaria. G. E. 13 / fto etad audiendum celer, et ad re-
+   - Latin: In tua certa sententia, viaque Domini, et scientia firmus esto, et unus esto sermo tuus, verbaque pacata atque justa sint tibi familiaria.
+   - 1738: In tua certa sententia, L. viaque Domini, et scientia G. firmus esto, et vnus esto sermo tuus, L. verbaque pacata atque iusta sint tibi familiaria.
+   - Vulgate: Esto firmus in via Domini, et in veritate sensus tui et scientia: et prosequatur te verbum pacis et justitiæ.
+   - LXX: Ἴσθι ἐστηριγμένος ἐν συνέσει σου, καὶ εἷς ἔστω σου ὁ λόγος.
+- **5:15** 1750: piaris. — G. In fermone et decus 15 / ineft et dedecus, fuaque homini lin.
+   - Latin: In sermone et decus inest et dedecus, suaque homini lingua ruinae est.
+   - 1738: G. In sermone et decus inest et dedecus, suaque homini lingua ruinæ est.
+   - Vulgate: Honor et gloria in sermone sensati: lingua vero imprudentis subversio est ipsius.
+   - LXX: Δόξα καὶ ἀτιμία ἐν λαλιᾷ, καὶ γλῶσσα ἀνθρώπου πτῶσις αὐτῷ.
+- **5:16** 1738: tamamas,  G.  ne  calumniator  vo- / cere,  neue  tua  lingua  infidieris. | 1750: tam amas, G. ne calumniator vo- / cere, neue tua lingua inf(idieris.
+   - Latin: Cave, si tuam vitam amas, ne calumniator vocere, neve tua lingua insidieris.
+   - 1738: Caue, L. si tuam vitam amas, G. ne calumniator vocere, neue tua lingua insidieris.
+   - Vulgate: Non appelleris susurro, et lingua tua ne capiaris et confundaris:
+   - LXX: Μὴ κληθῇς ψίθυρος, καὶ τῇ γλώσσῃ σου μὴ ἐνέδρευε· ἐπὶ γὰρ τῷ κλέπτῃ ἐστὶν αἰσχύνη, καὶ κατάγνωσις πονηρὰ ἐπὶ διγλώσσου.
+- **5:17** 1738: tentia,et  G.  grauisfima  vituperatio : / et  £.  calumniatorem  odium,  inimi- | 1750: tentia, et G. grauiífima vituperatio : / et L. calumniatorem odium, inimi-
+   - Latin: Nam quum furem comitetur pudor, bilinguem sequitur poenitentia, et gravissima vituperatio: et calumniatorem odium, inimicitiae, atque infamia.
+   - 1738: Nam quum furem comitetur pudor, bilinguem sequitur L. pœnitentia, et G. grauissima vituperatio: et L. calumniatorem odium, inimicitiæ, atque infamia. G.
+   - Vulgate: super furem enim est confusio et pœnitentia, et denotatio pessima super bilinguem: susurratori autem odium, et inimicitia, et contumelia.
+- **6:4** 1750: in impiorum fortem deducit. G. / Suaue guttur multos (ibi conciliata-
+   - Latin: Nam improbus animus eum perdit, a quo habetur, et inimicorum ludibrio exponit, ac in impiorum sortem deducit.
+   - 1738: Nam improbus animus eum perdit, a quo habetur, et inimicorum ludibrio exponit, L. ac in impiorum sortem deducit. G.
+   - Vulgate: Anima enim nequam disperdet qui se habet, et in gaudium inimicis dat illum, et deducet in sortem impiorum.]
+   - LXX: Ψυχὴ πονηρὰ ἀπολεῖ τὸν κτησάμενον αὐτήν, καὶ ἐπίχαρμα ἐχθρῶν ποιήσει αὐτόν.
+- **6:5** 1738: micos,  L.  et  mitigat  inimicos,  G. / linguaque  diferta  multum  parat  ad- | 1750: mcos, L. et mitigat inimicos, G. / linguaque diferta multum parat ad-
+   - Latin: Suave guttur multos sibi conciliat amicos, et mitigat inimicos, linguaque diserta multum parat adfabilitatis.
+   - 1738: Suaue guttur multos sibi conciliat amicos, L. et mitigat inimicos, G. linguaque diserta multum parat adfabilitatis.
+   - Vulgate: [Verbum dulce multiplicat amicos et mitigat inimicos, et lingua eucharis in bono homine abundat.
+   - LXX: Λάρυγξ γλυκὺς πληθυνεῖ φίλους αὐτοῦ, καὶ γλῶσσα εὔλαλος πληθυνεῖ εὐπροσήγορα.
+- **6:15** 1738: L.  auri  argentiue  G.  pondus  eius  fi- / dei  dignitatem  aequiparat.      Fidus  ,$
+   - Latin: Amicum fidelem nulla res exaequat, nec ullum auri argentive pondus ejus fidei dignitatem aequiparat.
+   - 1738: Amicum fidelem nulla res exæquat, nec vllum L. auri argentiue G. pondus eius fidei dignitatem æquiparat.
+   - Vulgate: Amico fideli nulla est comparatio, et non est digna ponderatio auri et argenti contra bonitatem fidei illius.
+   - LXX: Φίλου πιστοῦ οὐκ ἔστιν ἀντάλλαγμα, καὶ οὐκ ἔστι σταθμὸς τῆς καλλονῆς αὐτοῦ.
+- **6:16** 1738: immortal itas :  G.  quern  quidem  in- / ueniunt,  qui  Dominumreuerentur. | 1750: immortalitas: G. quem quidem in- / veniunt, qui Dominum reuerentur.
+   - Latin: Fidus amicus salutaris medicina est, et immortalitas: quem quidem inveniunt, qui Dominum reverentur.
+   - 1738: Fidus amicus salutaris medicina est, L. et immortalitas: G. quem quidem inueniunt, qui Dominum reuerentur.
+   - Vulgate: Amicus fidelis medicamentum vitæ et immortalitatis: et qui metuunt Dominum, invenient illum.
+   - LXX: Φίλος πιστὸς φάρμακον ζωῆς, καὶ οἱ φοβούμενοι Κύριον εὑρήσουσιν αὐτόν.
+- **6:29** 1738: L.  folidoquc  timdamento :  G.  et  nu- /  | 1750: L.folidoque fundamento: G. ct nu- / mcllae proamiétu honorifico. Eft
+   - Latin: et erunt tibi ejus compedes pro valido praesidio, solidoque fundamento: et numellae pro amictu honorifico.
+   - 1738: et erunt tibi eius compedes pro valido præsidio, L. solidoque fundamento: G. et numellæ pro amictu honorifico.
+   - Vulgate: Et erunt tibi compedes ejus in protectionem fortitudinis et bases virtutis, et torques illius in stolam gloriæ:
+   - LXX: Καὶ ἔσονταί σοι αἱ πέδαι εἰς σκέπην ἰσχύος, καὶ οἱ κλοιοὶ αὐτῆς εἰς στολὴν δόξης.
+- **7:3** 1738: 3  G.  Fili ,  ne  fere  in  fulcos  iniuftitiae, /  | 1750: G. Fili, ne fere in fulcos iniuftitiae, / ne feptuplum inde metas, Neca
+   - Latin: Fili, ne sere in sulcos injustitiae, ne septuplum inde metas.
+   - 1738: G. Fili, ne sere in sulcos iniustitiæ, ne septuplum inde metas.
+   - Vulgate: Fili, non semines mala in sulcis injustitiæ, et non metes ea in septuplum.
+   - LXX: Υἱὲ μὴ σπεῖρε ἐπʼ αὔλακας ἀδικίας, καὶ οὐ μὴ θερίσῃς αὐτὰς ἑπταπλασίως.
+- **7:5** 1738: qui  mentes  norit,  G.  neque  apud  re- / gem  fapientiam  ostenta.      Ne  flu-  <S | 1750: qui mentes norit. G. neque apud re- / gem fapientiam oflenta, Ne ftu: 6
+   - Latin: Neque te apud Dominum excusa, utpote qui mentes norit, neque apud regem sapientiam ostenta.
+   - 1738: Neque te apud Dominum excusa, L. vtpote qui mentes norit, G. neque apud regem sapientiam ostenta.
+   - Vulgate: Non te justifices ante Deum, quoniam agnitor cordis ipse est: et penes regem noli velle videri sapiens.
+   - LXX: Μὴ δικαιοῦ ἔναντι Κυρίου, καὶ παρὰ βασιλεῖ μὴ σοφίζου·
+- **7:11** 1750: cuehat , L. Deus animaduerfor. G. / 
+   - Latin: Hominem animi aegritudine laborantem ne derideto: est enim, qui et deprimat, et evehat, Deus animadversor.
+   - 1738: Hominem animi ægritudine laborantem ne derideto: est enim, qui et deprimat, et euehat, L. Deus animaduersor. G.
+   - Vulgate: Non irrideas hominem in amaritudine animæ: est enim qui humiliat et exaltat circumspector Deus.
+   - LXX: Μὴ καταγέλα ἄνθρωπον ὄντα ἐν πικρίᾳ ψυχῆς αὐτοῦ, ἔστι γὰρ ὁ ταπεινῶν καὶ ἀνυψῶν.
+- **7:19** 1738: tus  (is.  G.  nam  eius  L.  pudicitiae  G. / gratia  pluris  eft,  quam  aurum.    Ne  a< | 1750: tus fis. G. nam eius L. pudicitiae G. / 
+   - Latin: Sapiente bonaque uxore ne excide, quam Domini metuentem sortitus sis. nam ejus pudicitiae gratia pluris est, quam aurum.
+   - 1738: Sapiente bonaque vxore ne excide, L. quam Domini metuentem sortitus sis. G. nam eius L. pudicitiæ G. gratia pluris est, quam aurum.
+   - Vulgate: Noli discedere a muliere sensata et bona, quam sortitus es in timore Domini: gratia enim verecundiæ illius super aurum.
+   - LXX: Μὴ ἀστόχει γυναικὸς σοφῆς καὶ ἀγαθῆς, καὶ γὰρ χάρις αὐτῆς ὑπὲρ τὸ χρυσίον.
+- **7:26** 1750: neque te inuifae credideris. G. / 
+   - Latin: Uxorem habes ex animi tui sententia, ne eam repudiaveris, neque te invisae credideris.
+   - 1738: Vxorem habes ex animi tui sententia, ne eam repudiaueris, L. neque te inuisæ credideris. G.
+   - Vulgate: Mulier si est tibi secundum animam tuam, non projicias illam: et odibili non credas te. In toto corde tuo
+   - LXX: Γυνή σοι ἐστὶ κατὰ ψυχήν; μὴ ἐκβάλῃς αὐτήν.
+- **7:27** 1738: neque  te  inuife  credideris.  G. / Toto  corde  patrem  tuumhonora-
+   - Latin: Toto corde patrem tuum honorato, neve matris dolores obliviscere.
+   - 1738: Toto corde patrem tuum honorato, neue matris dolores obliuiscere.
+   - Vulgate: honora patrem tuum, et gemitus matris tuæ ne obliviscaris:
+   - LXX: Ἐν ὅλῃ καρδίᾳ δόξασον τὸν πατέρα σου, καὶ μητρὸς ὠδῖνας μὴ ἐπιλάθῃ.
+- **7:34** 1738: *ec~ia  fit  tua  L.  Itberalitas  ac  G.  mil- / lificentia.  Grata  eft  apud  mor- | 1750: fecta fittua L. liberalitas ac G. mu- / nificentia. ` Grata eft apud mor- 34
+   - Latin: Grata est apud mortales omnes largitio: ne mortuo quidem liberalitatem denegaveris.
+   - 1738: Grata est apud mortales omnes largitio: ne mortuo quidem liberalitatem denegaueris.
+   - Vulgate: Gratia dati in conspectu omnis viventis, et mortuo non prohibeas gratiam.
+   - LXX: Χάρις δόματος ἔναντι παντὸς ζῶντος, καὶ ἐπὶ νεκρῷ μὴ ἀποκωλύσῃς χάριν.
+- **7:35** 1738: ius  eos  confolere :  G.  et  cum  lugen- / ibus  lugeto.  Aegrotum  vifere  ne
+   - Latin: Ne deesto plorantibus, quo minus eos consolere: et cum lugentibus lugeto.
+   - 1738: Ne deesto plorantibus, L. quo minus eos consolere: G. et cum lugentibus lugeto.
+   - Vulgate: Non desis plorantibus in consolatione, et cum lugentibus ambula.
+   - LXX: Μὴ ὑστέρει ἀπὸ κλαιόντων, καὶ μετὰ πενθούντων πένθησον.
+- **7:36** 1750: nus eosconfolere : G. et cum lugen- / tibus lugeto. Aegrotum viferc ne 36
+   - Latin: Aegrotum visere ne pigrere: nam ob talia carus eris.
+   - 1738: Aegrotum visere ne pigrere: nam ob talia carus eris.
+   - Vulgate: Non te pigeat visitare infirmum: ex his enim in dilectione firmaberis.
+   - LXX: Μὴ ὄκνει ἐπισκέπτεσθαι ἄῤῥωστον, ἐκ γὰρ τῶν τοιούτων ἀγαπηθήσῃ.
+- **8:3** 1738: lm,  G.  etiamque  regum  inentes  L. / 
+   - Latin: Multos enim perdidit aurum, et argentum, etiamque regum mentes distraxit ac depravavit.
+   - 1738: Multos enim perdidit aurum, et argentum, G. etiamque regum mentes L. distraxit ac G. deprauauit.
+   - Vulgate: multos enim perdidit aurum et argentum, et usque ad cor regum extendit et convertit.
+- **8:4** 1738: distraxit  ac  G.  deprauauit.       Ne4 / pngnacumhomine  linguaci ,  neue | 1750: diflraxit ac G. deprauauit, Ne 4 / 
+   - Latin: Ne pugna cum homine linguaci, neve ejus ignem linguis confercito.
+   - 1738: Ne pugna cum homine linguaci, neue eius ignem linguis confercito.
+   - Vulgate: Non litiges cum homine linguato, et non strues in ignem illius ligna.
+   - LXX: Μὴ διαμάχου μετὰ ἀνθρώπου γλωσσώδους, καὶ μὴ ἐπιστοιβάσῃς ἐπὶ τὸ πῦρ αὐτοῦ ξύλα.
+- **8:9** 1750: omittito L. fenum G. fapientum 9 / 
+   - Latin: Ne omittito senum sapientum sermones, et in eorum versare sententiis.
+   - 1738: Ne omittito L. senum G. sapientum sermones, et in eorum versare sententiis.
+   - Vulgate: Ne despicias narrationem presbyterorum sapientium, et in proverbiis eorum conversare:
+   - LXX: Μὴ παρίδῃς διήγημα σοφῶν, καὶ ἐν ταῖς παροιμίαις αὐτῶν ἀναστρέφου, ὅτι παρʼ αὐτῶν μαθήσῃ παιδείαν, καὶ λειτουργῆσαι μεγιστᾶσι.
+- **8:10** 1750: entiam, fcitamque G. doctrinam, / 
+   - Latin: Nam ab eis disces sapientiam, scitamque doctrinam, et commode ministrare magnatibus.
+   - 1738: Nam ab eis disces L. sapientiam, scitamque G. doctrinam, et commode ministrare magnatibus.
+   - Vulgate: ab ipsis enim disces sapientiam et doctrinam intellectus, et servire magnatis sine querela.
+- **8:13** 1738: improbi ,  L.  eum  arguens,  G.  ne  e- / ius  L.  peccatorum  G.  ignea  flamma | 1738: ius  L.  peccatorum  G.  ignea  flamma / conflagres.        Noli  contumeliofo  .  -■ | 1750: improbi, L. eum arguens, G. ne / eius L. peccátorum G. ignea flamma | 1750: eius L. peccátorum G. ignea flamma / 
+   - Latin: Ne incende carbones improbi, eum arguens, ne ejus peccatorum ignea flamma conflagres.
+   - 1738: Ne incende carbones improbi, L. eum arguens, G. ne eius L. peccatorum G. ignea flamma conflagres.
+   - Vulgate: Non incendas carbones peccatorum arguens eos, et ne incendaris flamma ignis peccatorum illorum.
+   - LXX: Μὴ ἔκκαιε ἄνθρακας ἁμαρτωλοῦ, μὴ ἐμπυρισθῇς ἐν πυρὶ φλογὸς αὐτοῦ.
+- **8:22** 1750: L. conuiciumque faciat. G. / CAPVT IX.
+   - Latin: Ulli homini mentem tuam ne aperi, ne tibi falsam referat gratiam, conviciumque faciat.
+   - 1738: Vlli homini mentem tuam ne aperi, ne tibi falsam referat gratiam, L. conuiciumque faciat. G.
+   - Vulgate: Non omni homini cor tuum manifestes, ne forte inferat tibi gratiam falsam, et convicietur tibi.]
+   - LXX: Παντὶ ἀνθρώπῳ μὴ ἔκφαινε σὴν καρδίαν, καὶ μὴ ἀναφερέτω σοι χάριν.
+- **9:3** 1750: 3 , G. Meretricanti mulieri ne occur- / 
+   - Latin: Meretricanti mulieri ne occurrito, ne forte in ejus laqueos incidas.
+   - 1738: G. Meretricanti mulieri ne occurrito, ne forte in eius laqueos incidas.
+   - Vulgate: Ne respicias mulierem multivolam, ne forte incidas in laqueos illius.
+   - LXX: Μὴ ὑπάντα γυναικὶ ἑταιριζομένῃ, μήποτε ἐμπέσῃς εἰς τὰς παγίδας αὐτῆς.
+- **9:6** 1750: ne L. et te et G. tuam perdas here- / ditatem, Ne circumfpice per vr-
+   - Latin: Scortis animum tuum ne addicito, ne et te et tuam perdas hereditatem.
+   - 1738: Scortis animum tuum ne addicito, ne L. et te et G. tuam perdas hereditatem.
+   - Vulgate: Ne des fornicariis animam tuam in ullo, ne perdas te et hæreditatem tuam.
+   - LXX: Μὴ δῷς πόρναις τὴν ψυχήν σου, ἵνα μὴ ἀπολέσῃς τὴν κληρονομίαν σου.
+- **9:13** 1738: eainconuiuioadcumbito.  G.  neue / vino  comniercium  cum  ea  habeto, | 1750: fcit. G. Cum marita muliere o- 12, / mnino ne fedeto.. L, Neue cum 13 | 1750: ca in conuiuio adcumbito. G. neue / vino commercium cum ea habeto,
+   - Latin: Neve cum ea in convivio adcumbito. neve vino commercium cum ea habeto, ne forte ad eam tuus inclinet animus, atque ita adfectu tuo prolabaris in perniciem.
+   - 1738: L. Neue cum ea in conuiuio adcumbito. G. neue vino commercium cum ea habeto, ne forte ad eam tuus inclinet animus, atque ita adfectu tuo prolabaris in perniciem.
+   - Vulgate: et non alterceris cum illa in vino, ne forte declinet cor tuum in illam, et sanguine tuo labaris in perditionem.]
+- **9:16** 1750: et opibus G. neinuidceto: nefcis e- / nim, quis fit futurus eius exitus.
+   - Latin: Improbi gloriae et opibus ne invideto: nescis enim, quis sit futurus ejus exitus.
+   - 1738: Improbi gloriæ L. et opibus G. ne inuideto: nescis enim, quis sit futurus eius exitus.
+   - Vulgate: Non zeles gloriam et opes peccatoris: non enim scis quæ futura sit illius subversio.
+   - LXX: Μὴ ζηλώσῃς δόξαν ἁμαρτωλοῦ, οὐ γὰρ οἶδας τί ἔσται ἡ καταστροφὴ αὐτοῦ.
+- **9:24** 1738: tio.  G.      Formidolofus  eftinciui-2 / tate  linguax  homo,  et  temerarius | 1750: tio.G. . Formidolofus eft in ciui- 24 / tate linguax homo, et temerarius
+   - Latin: Formidolosus est in civitate linguax homo, et temerarius oratione sua invisus est.
+   - 1738: Formidolosus est in ciuitate linguax homo, et temerarius oratione sua inuisus est.
+   - Vulgate: Terribilis est in civitate sua homo linguosus: et temerarius in verbo suo odibilis erit.]
+   - LXX: Φοβερὸς ἐν πόλει αὐτοῦ ἀνὴρ γλωσσώδης, καὶ ὁ προπετὴς ἐν λόγῳ αὐτοῦ μισηθήσεται.
+- **10:9** 1738: gentemtransfertur.    G.  Namaua-j / ro  nihil  eft  fceleftius,  °  nihil  eft  ini- | 1750: 9 gentení transfertur. G. Nam aua- / ro nihil eft fceleftius, nihil eft ini-
+   - Latin: Nam avaro nihil est scelestius, nihil est iniquius, quam amare pecuniam:
+   - 1738: G. Nam auaro nihil est scelestius, nihil est iniquius, quam amare pecuniam:
+   - Vulgate: Avaro autem nihil est scelestius. Quid superbit terra et cinis? Nihil est iniquius quam amare pecuniam: hic enim et animam suam venalem habet, quoniam in vita sua projecit intima sua.
+- **10:11** 1750: 1 1 G. Omnis potentatus breuis vita eft : / languor prolixior grauat medicum,
+   - Latin: Omnis potentatus brevis vita est: languor prolixior gravat medicum.
+   - 1738: L. Omnis potentatus breuis vita est: languor prolixior grauat medicum.
+   - Vulgate: Omnis potentatus brevis vita; languor prolixior gravat medicum.
+- **10:16** 1750: 16dem evuertatur. G. Propterea de- / turbat Dominusfaftus L. malorum, | 1750: G. eosque euertit ad extremum. / 17 Solia L. fuperborum G, principum
+   - Latin: Propterea deturpat Dominus fastus malorum, eosque evertit ad extremum.
+   - 1738: Propterea deturpat Dominus fastus L. malorum, G. eosque euertit ad extremum.
+   - Vulgate: Propterea exhonoravit Dominus conventus malorum, et destruxit eos usque in finem.
+- **10:17** 1738: Solia  L.  fuperborum  G.  principum / deturbatDominus,  eorumque  lo-
+   - Latin: Solia superborum principum deturbat Dominus, eorumque loco mansuetos collocat.
+   - 1738: Solia L. superborum G. principum deturbat Dominus, eorumque loco mansuetos collocat.
+   - Vulgate: Sedes ducum superborum destruxit Deus, et sedere fecit mites pro eis.
+   - LXX: Θρόνους ἀρχόντων καθεῖλεν ὁ Κύριος, καὶ ἐκάθισε πρᾳεῖς ἀντʼ αὐτῶν.
+- **10:22** 1738: defti.      G.  <t  Nee  hominibus  fuper / bia ,  nee  furiofa  ira  generi  mulie-
+   - Latin: Nec hominibus superbia, nec furiosa ira generi mulierum creata est.
+   - 1738: Nec hominibus superbia, nec furiosa ira generi mulierum creata est.
+   - Vulgate: Non est creata hominibus superbia, neque iracundia nationi mulierum.]
+   - LXX: Οὐκ ἔκτισται ἀνθρώποις ὑπερηφανία, οὐδὲ ὀργὴ θυμοῦ γεννήμασιν γυναικῶν.
+- **10:26** 1738: norari ,  nee  L.  diuitem  G.  impro- / bum  honorari  aequum  eft,      Sum-  xj
+   - Latin: Nec prudentem pauperem non honorari, nec divitem improbum honorari aequum est.
+   - 1738: Nec prudentem pauperem non honorari, nec L. diuitem G. improbum honorari æquum est.
+   - Vulgate: Noli despicere hominem justum pauperem, et noli magnificare virum peccatorem divitem.
+   - LXX: Πλούσιος καὶ ἔνδοξος καὶ πτωχὸς, τὸ καύχημα αὐτῶν φόβος Κυρίου. Οὐ δίκαιον ἀτιμάσαι πτωχὸν συνετὸν, καὶ οὐ καθήκει δοξάσαι ἄνδρα ἁμαρτωλόν.
+- **10:29** 1738: non  honorabitur.      G.  Ne  vere-a9 / cundare  opus  tuum  facerc,    neue | 1750: non honorabitur. G. Ne verc.29 / cundare opus tuum facere, neue
+   - Latin: Ne verecundare opus tuum facere, neve ita gloriosus esto difficili tempore.
+   - 1738: Ne verecundare opus tuum facere, neue ita gloriosus esto difficili tempore.
+   - Vulgate: Noli extollere te in faciendo opere tuo, et noli cunctari in tempore angustiæ.
+   - LXX: Μὴ σοφίζου ποιῆσαι τὸ ἔργον σου, καὶ μὴ δοξάζου ἐν καιρῷ στενοχωρίας σου.
+- **10:33** 1750: que G.fuam: diues ob fuas divi- / tias honoratur: qui vero hono-34
+   - Latin: Pauper ob scientiam religionemque suam: dives ob suas divitias honoratur:
+   - 1738: Pauper ob scientiam L. religionemque G. suam: diues ob suas diuitias honoratur:
+   - Vulgate: Pauper gloriatur per disciplinam et timorem suum: et est homo qui honorificatur propter substantiam suam.
+   - LXX: Πτωχὸς δοξάζεται διʼ ἐπιστήμην αὐτοῦ, καὶ πλούσιος δοξάζεται διὰ τὸν πλοῦτον αὐτοῦ.
+- **11:4** 1750: fcraris; nam L. folius Supremi G. / Domini opera mirabilia funt, L, et | 1750: gloriofa, G. et occulta, L. ignota- / que G. eius facta apud homines.
+   - Latin: In amictu vestium ne gloriare, nec quum in honore es, efferaris: nam solius Supremi Domini opera mirabilia sunt, et gloriosa, et occulta, ignotaque ejus facta apud homines.
+   - 1738: In amictu vestium ne gloriare, nec quum in honore es, efferaris: nam L. solius Supremi G. Domini opera mirabilia sunt, L. et gloriosa, G. et occulta, L. ignotaque G. eius facta apud homines.
+   - Vulgate: In vestitu ne glorieris umquam, nec in die honoris tui extollaris: quoniam mirabilia opera Altissimi solius, et gloriosa, et absconsa, et invisa opera illius.
+   - LXX: Ἐν περιβολῇ ἱματίων μὴ καυχήσῃ, καὶ ἐν ἡμέρᾳ δόξης μὴ ἐπαίρου, ὅτι θαυμαστὰ τὰ ἔργα Κυρίου, καὶ κρυπτὰ τὰ ἔργα αὐτοῦ ἐν ἀνθρώποις.
+- **11:5** 1750: que G. eius facta apud homines. / 5 Multi tyranni federunt humi, et
+   - Latin: Multi tyranni sederunt humi, et non nemo praeter opinionem diadema gestavit.
+   - 1738: Multi tyranni sederunt humi, et non nemo præter opinionem diadema gestauit.
+   - Vulgate: Multi tyranni sederunt in throno: et insuspicabilis portavit diadema.
+   - LXX: Πολλοὶ τύραννοι ἐκάθισαν ἐπὶ ἐδάφους, ὁ δὲ ἀνυπονόητος ἐφόρεσε διάδημα.
+- **11:7** 1738: j  deinde  L.  iure  G.obiurgato.    Ante-    ceps  in  vita  mali.  pariari      Bono- / quamaudieris,  nerefpondc,  neue    rum   tempore   ne  immemor  csto
+   - Latin: Priusquam exploraveris, ne reprehende: cognosce prius, deinde jure objurgato.
+   - 1738: Priu quam exploraueris, ne reprehende: cognosce prius, deinde L. iure G. obiurgato.
+   - Vulgate: Priusquam interroges, ne vituperes quemquam: et cum interrogaveris, corripe juste.]
+   - LXX: Πρὶν ἐξετάσῃς μὴ μέμψῃ· νόησον πρῶτον καὶ τότε ἐπιτιμα.
+- **11:14** 1738: T^rrrdicenr.  G.  Bona  et  mala,  vita / et  mors,  paupertasctdiuiti*  a  Do-
+   - Latin: Bona et mala, vita et mors, paupertas et divitiae a Domino proficiscuntur.
+   - 1738: Bona et mala, vita et mors, paupertas et diuitiæ a Domino proficiscuntur.
+   - Vulgate: [Bona et mala, vita et mors, paupertas et honestas, a Deo sunt:
+- **11:23** 1738: gloriofa ,  G.  et  occulta ,  L.  ignota-  perfeuera :       nam  Domino  facile / 
+   - Latin: nam Domino facile est cito repente ditare pauperem.
+   - 1738: nam Domino facile est cito repente ditare pauperem.
+   - Vulgate: Facile est enim in oculis Dei subito honestare pauperem.
+- **11:24** 1750: mercedem. L, feftinat, G. breuique / tempore fauorem fuum germinat.
+   - Latin: Dominus favore suo ad piorum mercedem festinat, brevique tempore favorem suum germinat.
+   - 1738: Dominus fauore suo ad piorum mercedem L. festinat, G. breuique tempore fauorem suum germinat.
+   - Vulgate: Benedictio Dei in mercedem justi festinat, et in hora veloci processus illius fructificat.
+   - LXX: Εὐλογία Κυρίου ἐν μισθῷ εὐσεβοῦς, καὶ ἐν ὥρᾳ ταχινῇ ἀναθάλλει εὐλογίαν αὐτοῦ.
+- **11:32** 1738: cordiafcetidorum,  vtque  G.  capta / perdix  coniicitur  in  caueaui ,  L. | 1750: cordia foetidorum, vtque G. capta / perdix coniicitur in caueam, L.
+   - Latin: Ut enim eructant praecordia foetidorum, utque capta perdix conjicitur in caveam, et ut caprea in laqueum: ita superbi animus, tamquam speculator, casum observat.
+   - 1738: L. Vt enim eructant præcordia fœtidorum, vtque G. capta perdix coniicitur in caueam, L. et vt caprea in laqueum: ita superbi animus, tamquam speculator, casum obseruat.
+   - Vulgate: Sicut enim eructant præcordia fœtentium, et sicut perdix inducitur in caveam, et ut caprea in laqueum: sic et cor superborum, et sicut prospector videns casum proximi sui.
+   - LXX: Πέρδιξ θηρευτὴς ἐν καρτάλλῳ, οὕτως καρδία ὑπερηφάνου, καὶ ὡς ὁ κατάσκοπος ἐπιβλέπει πτῶσιν.
+- **11:34** 1738: tus  fangui-» ,  G.  et  improbus  homo / fanguini  infidiatur.      A  maleiico,  $ | 1750: laudabilibus labem infert, . Ve G. 34 / vna L. ignis fcintilla fit multa pru- | 1750: tus fanguis, G. et improbus homo / fanguini infidiatur. A malefico?$
+   - Latin: Ut ex una ignis scintilla fit multa pruna, ita ab uno malitioso fit multus sanguis, et improbus homo sanguini insidiatur.
+   - 1738: Vt ex vna G. ignis scintilla fit multa pruna, L. ita ab vno malitioso fit multus sanguis, G. et improbus homo sanguini insidiatur.
+   - Vulgate: A scintilla una augetur ignis, et ab uno doloso augetur sanguis: homo vero peccator sanguini insidiatur.
+   - LXX: Ἀπὸ σπινθῆρος πυρὸς πληθύνεται ἀνθρακία, καὶ ἄνθρωπος ἁμαρτωλὸς εἰς αἷμα ἐνεδρεύει.
+- **12:1** 1738: ,  et  L.  multam  G.  inibis  tuisbe- /  | 1750: et L. multam G. inibis tuis be- / nefaclis gratiam. Piis bene-
+   - Latin: Si benefacis, cognosce, cui facias, et multam inibis tuis benefactis gratiam.
+   - 1738: Si benefacis, cognosce, cui facias, et L. multam G. inibis tuis benefactis gratiam.
+   - Vulgate: [Si benefeceris, scito cui feceris, et erit gratia in bonis tuis multa.
+   - LXX: Ἐὰν εὖ ποιῇς, γνῶθι τίνι ποιεῖς, καὶ ἔσται χάρις τοῖς ἀγαθοῖς σου.
+- **12:4** 1738: \  mifereatur,     G.  largire  pio ,  et  ne /  | 1750: mifercatur, G. largire pio, etne / fubueni improbo : benefac inopi,
+   - Latin: largire pio, et ne subveni improbo: benefac inopi, et ne impio largire: quin eum victu prohibe, neve ei largire, ne te per ea opprimat.
+   - 1738: largire pio, et ne subueni improbo: benefac inopi, et ne impio largire: quin eum victu prohibe, neue ei largire, ne te per ea opprimat.
+   - Vulgate: Da misericordi, et ne suscipias peccatorem: et impiis et peccatoribus reddet vindictam, custodiens eos in diem vindictæ. Benefac humili, et non dederis impio: prohibe panes illi dari, ne in ipsis potentior te sit:
+   - LXX: Δὸς τῷ εὐσεβεῖ, καὶ μὴ ἀντιλάβῃ τοῦ ἁμαρτωλοῦ. Εὐποίησον τῷ ταπεινῷ, καὶ μὴ δῷς ἀσεβεῖ· ἐμπόδισον τοὺς ἄρτους αὐτοῦ, καὶ μὴ δῷς αὐτῷ ἵνα μὴ ἐν αὐτοῖς σε δυναστεύσῃ· διπλάσια γὰρ κακὰ εὑρήσεις ἐν πᾶσιν ἀγαθοῖς οἷς ἂν ποιήσῃς αὐτῷ.
+- **13:10** 1738: &a.      G.  Cai:e  ne  mente  fallaris,  t_ / aut  amentia  tua  adfligaris.    L.c  No- | 1750: 4a. G. Caue ne mente fallaris, / aut amentia tua adfligaris. L.No-
+   - Latin: Cave ne mente fallaris, aut amentia tua adfligaris.
+   - 1738: Caue ne mente fallaris, aut amentia tua adfligaris.
+   - Vulgate: Attende ne seductus in stultitiam humilieris.
+   - LXX: Πρόσεχε μὴ ἀποπλανηθῇς, καὶ μὴ ταπεινωθῇς ἐν εὐφροσύνῃ σου.
+- **13:12** 1750: G. Aduocatus a potente, fac, vt re- / fugias, et tanto te magis aduoca-
+   - Latin: Advocatus a potente, fac, ut refugias, et tanto te magis advocabit.
+   - 1738: Aduocatus a potente, fac, vt refugias, et tanto te magis aduocabit.
+   - Vulgate: Advocatus a potentiore, discede: ex hoc enim magis te advocabit.
+   - LXX: Προσκαλεσαμένου σε δυνάστου, ὑποχωρῶν γίνου, καὶ τόσῳ μᾶλλον προσκαλέσεταί σε.
+- **13:18** 1750: | M eius praecepta faciendo pecces: G. / | ac per omnem vitam tuam virtu-
+   - Latin: Per omnem vitam tuam ama Deum, et ad salutem tuam invoca.
+   - 1738: Per omnem vitam tuam ama Deum, et ad salutem tuam inuoca. G.
+   - Vulgate: Omni vita tua dilige Deum, et invoca illum in salute tua.
+- **13:20** 1750: 19 G. Omne animal fui fimile diligit, / 2oet omnis homo alterum : deni-
+   - Latin: et omnis homo alterum: denique omnia animalia cum suo genere congregantur, et sui similibus conjunguntur homines.
+   - 1738: et omnis homo alterum: denique omnia animalia cum suo genere congregantur, et sui similibus coniunguntur homines.
+   - Vulgate: Omnis caro ad similem sibi conjungetur, et omnis homo simili sui sociabitur.
+   - LXX: Πᾶν ζῶον ἀγαπᾷ τὸ ὅμοιον αὐτῷ, καὶ πᾶς ἄνθρωπος τὸν πλησίον αὐτοῦ. Πᾶσα σὰρξ κατὰ γένος συνάγεται, καὶ τῷ ὁμοίῳ αὐτοῦ προσκολληθήσεται ἀνήρ.
+- **13:30** 1738: funt  diuitix,  quibus  L.  confeia  G. / non  ineft  improbitas :  etniala  pau- | 1750: funt divitiae, quibus L. confcia G. / nonineft improbitas: et mala pau-
+   - Latin: Bonae sunt divitiae, quibus conscia non inest improbitas: et mala paupertas in impiorum domibus.
+   - 1738: Bonæ sunt diuitiæ, quibus L. conscia G. non inest improbitas: et mala paupertas in impiorum domibus.
+   - Vulgate: [Bona est substantia cui non est peccatum in conscientia: et nequissima paupertas in ore impii.
+   - LXX: Ἀγαθὸς ὁ πλοῦτος ᾧ μὴ ἔστιν ἁμαρτία, καὶ πονηρὰ ἡ πτωχεία ἐν στόμασιν ἀσεβοῦς.
+- **14:4** 1738: G.  congerit,  aliis  congerit, ciusque / bonis  luxuriabuntur  alii.      Quii-J | 1750: G. congerit, aliis congerit, eiusque / bonis luxuriabuntur alii; Qui ;
+   - Latin: Qui defraudando suo genio injuste congerit, aliis congerit, ejusque bonis luxuriabuntur alii.
+   - 1738: Qui defraudando suo genio L. iniuste G. congerit, aliis congerit, eiusque bonis luxuriabuntur alii.
+   - Vulgate: Qui acervat ex animo suo injuste, aliis congregat, et in bonis illius alius luxuriabitur.
+   - LXX: Ὁ συνάγων ἀπὸ τῆς ψυχῆς αὐτοῦ, συνάγει ἄλλοις, καὶ ἐν τοῖς ἀγαθοῖς αὐτοῦ τρυφήσουσιν ἕτεροι.
+- **14:7** 1738: bene  facit,  dolens  L.  nolenique  G. / facit.  et  tandem  malignitatem  fuam | 1750: bene facit, dolens L. nolensque G. / facit, ettandem malignitatem fuam
+   - Latin: Quod si bene facit, dolens nolensque facit, et tandem malignitatem suam patefacit.
+   - 1738: Quod si bene facit, dolens L. nolensque G. facit, et tandem malignitatem suam patefacit.
+   - Vulgate: Et si bene fecerit, ignoranter et non volens facit: et in novissimo manifestat malitiam suam.
+   - LXX: κᾂν εὐποιῇ, ἐν λήθῃ ποιεῖ, καὶ ἐπʼ ἐσχάτων ἐκφαίνει τὴν κακίαν αὐτοῦ.
+- **14:16** 1738: liberalitatem :    G.  nee  enim  eft  a- 17 / pud  inferos   alimentum  quaeren-
+   - Latin: Da et accipe, animumque sanctum habe Ante obitum tuum exerce liberalitatem:
+   - 1738: Da et accipe, animumque sanctum habe L. Ante obitum tuum exerce liberalitatem: G.
+   - Vulgate: Da et accipe, et justifica animam tuam. Ante obitum tuum operare justitiam, quoniam non est apud inferos invenire cibum.
+   - LXX: Δὸς καὶ λάβε, καὶ ἀπάτησον τὴν ψυχήν σου, ὅτι οὐκ ἔστιν ἐν ᾅδου ζητῆσαι τρυφήν.
+- **14:17** 1750: liberalitatéÉm : G. nec enim eft!7 / apud inferos alimentum quaeren-
+   - Latin: nec enim est apud inferos alimentum quaerendum.
+   - 1738: nec enim est apud inferos alimentum quærendum.
+- **14:19** 1738: aliud  gignitur.    Omne  opus  putre-    eft  a  fuperbia  L.  doloque  G.  procul, / 
+   - Latin: Ut virentia in frondosa arbore folia alia decidunt, alia nascuntur, ita carnis et sanguinis genus aliud obit, aliud gignitur.
+   - 1738: Vt virentia in frondosa arbore folia alia decidunt, alia nascuntur, ita carnis et sanguinis genus aliud obit, aliud gignitur.
+   - Vulgate: Alia generantur, et alia dejiciuntur: sic generatio carnis et sanguinis, alia finitur, et alia nascitur.
+   - LXX: Ὡς φύλλον θάλλον ἐπὶ δένδρου δασέος, τὰ μὲν καταβάλλει, ἀλλα δὲ φύει· οὕτως γενεὰ σαρκὸς καὶ αἵματος, ἡ μὲν τελευτᾷ, ἑτέρα δὲ γεννᾶται.
+- **14:22** 1738: decorabitur.  G.  Beatus  homo,  qui / fapienter  honefta  meditatur,  qui
+   - Latin: Beatus homo, qui sapienter honesta meditatur, qui prudenter et sancte disputat,
+   - 1738: Beatus homo, qui sapienter honesta meditatur, qui prudenter et sancte disputat,
+   - Vulgate: [Beatus vir qui in sapientia morabitur, et qui in justitia sua meditabitur, et in sensu cogitabit circumspectionem Dei:
+   - LXX: Μακάριος ἀνὴρ ὃς ἐν σοφίᾳ τελευτήσει, καὶ ὃς ἐν συνέσει αὐτοῦ διαλεχθήσεται·
+- **14:26** 1750: L. perpetuo G. verfabitur in diuer- / forio bonorum : fuos natos illius tu-
+   - Latin: is perpetuo G, versabitur in diversorio bonorum: suos natos illius tutelae committet sub ejusque ramis deget;
+   - 1738: is L. perpetuo G, versabitur in diuersorio bonorum: suos natos illius tutelæ committet sub eiusque ramis deget;
+   - Vulgate: Statuet filios suos sub tegmine illius, et sub ramis ejus morabitur.
+   - LXX: Στήσει τὴν σκηνὴν αὐτοῦ κατὰ χεῖρας αὐτῆς, καὶ καταλύσει ἐν καταλύματι ἀγαθῶν. Θήσει τὰ τέκνα αὐτοῦ ἐν τῇ σκέπῃ αὐτῆς, καὶ ὑπὸ τοὺς κλάδους αὐτῆς αὐλισθήσεται.
+- **15:2** 1738: que  illi,  tamquam  L,  honefta  G.  ma- / ter, occurrit,  et  eum  quafi  vxor  vir- | 1750: queilli, tamquam L honefta G. ma- / ter, occurrit, et eum quafi vxor vir-
+   - Latin: eaque illi, tamquam honesta G, mater, occurrit, et eum quasi uxor virgo ducta excipit.
+   - 1738: eaque illi, tamquam L. honesta G, mater, occurrit, et eum quasi vxor virgo ducta excipit.
+   - Vulgate: et obviabit illi quasi mater honorificata, et quasi mulier a virginitate suscipiet illum.
+   - LXX: καὶ ὑπαντήσεται αὐτῷ ὡς μήτηρ, καὶ ὡς γυνὴ παρθενίας προσδέξεται αὐτόν·
+- **15:3** 1738: tae  ac  G.  prudentiae  pabulo  pafcit, / etei  L.  falutaris  G,  fapientiae  potio- | 1750: tae ac G. prudentiae pabulo pafcit, / et ei L. falutaris G. fapientiae potio- | 1750: et ei L. falutaris G. fapientiae potio- / 
+   - Latin: Haec eum vitae ac prudentiae pabulo pascit, et ei salutaris G, sapientiae potionem bibere dat.
+   - 1738: Hæc eum L. vitæ ac G. prudentiæ pabulo pascit, et ei L. salutaris G, sapientiæ potionem bibere dat.
+   - Vulgate: Cibabit illum pane vitæ et intellectus, et aqua sapientiæ salutaris potabit illum: et firmabitur in illo, et non flectetur:
+   - LXX: ψωμιεῖ αὐτὸν ἄρτον συνέσεως, καὶ ὕδωρ σοφίας ποτίσει αὐτόν.
+- **15:8** 1750: efta fuperbia L. doloque G. procul, / nec eius meminerunt homines
+   - Latin: abest a superbia doloque procul, nec ejus meminerunt homines mendaces. At veraces per eam tantum consequuntur, ut usque ad Dei cognitionem proficiant.
+   - 1738: abest a superbia L. doloque G. procul, nec eius meminerunt homines mendaces. L. At veraces per eam tantum consequuntur, vt vsque ad Dei cognitionem proficiant. G.
+   - Vulgate: Viri mendaces non erunt illius memores: et viri veraces invenientur in illa, et successum habebunt usque ad inspectionem Dei.
+   - LXX: Μακράν ἐστιν ὑπερηφανίας, καὶ ἄνδρες ψεῦσται οὐ μὴ μνησθήσονται αὐτῆς.
+- **15:9** 1750: 9. Dei cognitionem proficiant. G. / 
+   - Latin: Non est honesta laus in ore improbi, quippe quae a Domino non proficiscatur.
+   - 1738: Non est honesta laus in ore improbi, quippe quæ a Domino non proficiscatur.
+   - Vulgate: Non est speciosa laus in ore peccatoris,
+   - LXX: Οὐχ ὡραῖος αἶνος ἐν στόματι ἁμαρτωλοῦ, ὅτι οὐ παρὰ Κυρίου ἀπεστάλη.
+- **15:10** 1738: canaperpendit.     Infequere  earn  a    cifcitur  fapientia,  et  G.  perfapien / tergo  tamqtiam  explorator,  et  in  e-    tiam  pronuncianda  laus  eft,  L.  quae | 1738: laus  vbi  in  ore  fideli  multa  eft,  G. / Dominuseiadfpiraf.    Netedixe-1* | 1750: ficifcitur fapientia, et G. per fapien- / tiam pronuncianda laus eft, L. qude | 1750: laus vbi in ore fideli multa eft, G. / uD
+   - Latin: Nam et a Deo proficiscitur sapientia, et per sapientiam pronuncianda laus est, quae laus ubi in ore fideli multa est, Dominus ei adspirat.
+   - 1738: Nam L. et a Deo proficiscitur sapientia, et G. per sapientiam pronuncianda laus est, L. quæ laus vbi in ore fideli multa est, G. Dominus ei adspirat.
+   - Vulgate: quoniam a Deo profecta est sapientia. Sapientiæ enim Dei astabit laus, et in ore fideli abundabit, et Dominator dabit eam illi.]
+   - LXX: Ἐν γὰρ σοφίᾳ ῥηθήσεται αἶνος, καὶ ὁ Κύριος εὐοδώσει αὐτόν.
+- **15:14** 1750: Ipfe L. Deus G. principio quum cre- I4 / affet hominem, eum arbitrio fui
+   - Latin: Ipse Deus principio quum creasset hominem, eum arbitrio sui consilii permisit.
+   - 1738: Ipse L. Deus G. principio quum creasset hominem, eum arbitrio sui consilii permisit.
+   - Vulgate: Deus ab initio constituit hominem, et reliquit illum in manu consilii sui:
+   - LXX: Αὐτὸς ἐξ ἀρχῆς ἐποίησεν ἄνθρωπον, καὶ ἀφῆκεν αὐτὸν ἐν χειρὶ διαβουλίου αὐτοῦ.
+- **15:16** 1750: data et praecepta fua, G. si praece- 16 / pta exfequi volueris, et lidcliter ac
+   - Latin: Si praecepta exsequi volueris, et fideliter ac libenter agere, ipsa te conservabunt.
+   - 1738: Si præcepta exsequi volueris, et fideliter ac libenter agere, L. ipsa te conseruabunt. G.
+   - Vulgate: Si volueris mandata servare, conservabunt te, et in perpetuum fidem placitam facere.
+   - LXX: Ἐὰν θέλῃς, συντηρήσεις ἐντολὰς, καὶ πίστιν ποιῆσαι εὐδοκίας.
+- **15:17** 1738: bunt,    G.  Propofitus  eft  tibi  ignis* 7 / et  aqua ;  ad  vtrum  voles ,  manum | 1750: bunt. G. Propofitus cft tibi ignis 17 / etaqua: ad vtrum voles, manum
+   - Latin: Propositus est tibi ignis et aqua; ad utrum voles, manum tuam porriges.
+   - 1738: Propositus est tibi ignis et aqua; ad vtrum voles, manum tuam porriges.
+   - Vulgate: Apposuit tibi aquam et ignem, ad quod volueris porrige manum tuam.
+   - LXX: Παρέθηκέ σοι πῦρ καὶ ὕδωρ, οὗ ἐὰν θέλῃς ἐκτενεῖς τὴν χεῖρά σου.
+- **15:18** 1750: malum, G. vtrum ei placuerit, id ei / dabitur. Eftenin multa fapientia 19
+   - Latin: Homini proposita est vita et mors, bonum et malum, utrum ei placuerit, id ei dabitur.
+   - 1738: Homini proposita est vita et mors, L. bonum et malum, G. vtrum ei placuerit, id ei dabitur.
+   - Vulgate: Ante hominem vita et mors, bonum et malum: quod placuerit ei dabitur illi:
+   - LXX: Ἔναντι ἀνθρώπων ἡ ζωὴ καὶ ὁ θάνατος, καὶ ὃ ἐὰν εὐδοκήσῃ δοθήσεται αὐτῷ.
+- **15:20** 1738: G.  et  conie&os  habet  oculos  in  fui*« / metuentes ,  et  omne  opus  hominis | 1750: G. et conicétos habet oculos infi 29 / metuentes, et omne opus hominis
+   - Latin: et conjectos habet oculos in sui metuentes, et omne opus hominis cognoscit,
+   - 1738: et coniectos habet oculos in sui metuentes, et omne opus hominis cognoscit,
+   - Vulgate: Oculi Domini ad timentes eum, et ipse agnoscit omnem operam hominis.
+   - LXX: Καὶ οἱ ὀφθαλμοὶ αὐτοῦ ἐπὶ τοὺς φοβουμένους αὐτὸν, καὶ αὐτὸς ἐπιγνώσεται πᾶν ἔργον ἀνθρώπου.
+- **16:14** 1750: vitae prudentia G. confequetur. / (Dominus Pharaonem ita indura-
+   - Latin: Omni beneficentiae locum dabit. Suis quisque digna factis et anteactae vitae prudentia consequetur. (Dominus Pharaonem ita induravit, ut Pharao eum non cognosceret, ut ipsius fortia facta subjectae caelo terrae innotescerent. Omni rerum naturae ejus clementia nota est, adamante discrevit lucem suam et tenebras.)
+   - 1738: Omni beneficentiæ locum dabit. Suis quisque digna factis L. et anteactæ vitæ prudentia G. consequetur. (Dominus Pharaonem ita indurauit, vt Pharao eum non cognosceret, vt ipsius fortia facta subiectæ cælo terræ innotescerent. Omni rerum naturæ eius clementia nota est, adamante discreuit lucem suam et tenebras.)
+   - Vulgate: Omnis misericordia faciet locum unicuique, secundum meritum operum suorum, et secundum intellectum peregrinationis ipsius.]
+   - LXX: Πάσῃ ἐλεημοσύνῃ ποιήσει τόπον, ἕκαστος κατὰ τὰ ἔργα αὐτοῦ εὑρήσει.
+- **16:20** 1738: mnium.    G.  Eius  quidem  rationes  * / et  impetus  ne  animo  quidem  com- | 1750: 2o0mnium. G. Eiusquidemrationes / et impetus ne animo quidem com-
+   - Latin: Ejus quidem rationes et impetus ne animo quidem comprehendi possunt, nedum oculis cerni humanis,
+   - 1738: Eius quidem rationes et impetus ne animo quidem comprehendi possunt, nedum oculis cerni humanis,
+   - Vulgate: Et vias illius quis intelligit, et procellam quam nec oculus videbit hominis?
+   - LXX: Καὶ καταιγὶς, ἣν οὐκ ὄψεται ἄνθρωπος, τὰ δὲ πλείονα τῶν ἔργων αὐτοῦ ἐν ἀποκρύφοις.
+- **17:3** 1738: G.  Eis  indicium,  et  linguam,et  ocu- / los,et  aures,  et  cor  dedit  ad  cogitan-
+   - Latin: et eorum metum omnibus incussit animantibus, ita ut bestiis ac volucribus imperarent, creato ex ipsis adjumento eorum simili.
+   - 1738: et eorum metum omnibus incussit animantibus, ita vt bestiis ac volucribus imperarent, L. creato ex ipsis adiumento eorum simili. G.
+   - Vulgate: Posuit timorem illius super omnem carnem, et dominatus est bestiarum et volatilium.
+   - LXX: Καὶ ἔθηκε τὸν φόβον αὐτοῦ ἐπὶ πάσης σαρκός, καὶ κατακυριεύειν θηρίων καὶ πετεινῶν.
+- **17:4** 1750: G. Eis iudicium, et linguam, etocu- 4 / los, et aures, et cor dedit ad cogitan-
+   - Latin: Eis judicium, et linguam, et oculos, et aures, et cor dedit ad cogitandum.
+   - 1738: Eis iudicium, et linguam, et oculos, et aures, et cor dedit ad cogitandum.
+   - Vulgate: Creavit ex ipso adjutorium simile sibi: consilium, et linguam, et oculos, et aures, et cor dedit illis excogitandi, et disciplina intellectus replevit illos.
+   - LXX: Διαβούλιον καὶ γλῶσσαν καὶ ὀφθαλμοὺς, ὦτα καὶ καρδίαν ἔδωκε διανοεῖσθαι αὐτοῖς.
+- **17:22** 1738: ult.    G.  Redi  ad  Dominum,  et  pec-  *T / cata  relinque:     ei  coram  fupplica,  »2, | 1750: 21 vit, G.Redi ad Dominum, et pec- / 22 cata relinque: ci coram fupplica,
+   - Latin: ei coram supplica, et offensam minue:
+   - 1738: ei coram supplica, et offensam minue:
+   - Vulgate: precare ante faciem Domini, et minue offendicula.
+- **17:26** 1738: c"h*.    G.  Supremum  quis  laudabit1^ / apud  inferos?  vt  viuiergratias  a-
+   - Latin: Supremum quis laudabit apud inferos? ut vivi et gratias agentes? Ne persiste in impiorum errore: ante mortem lauda Deum.
+   - 1738: Supremum quis laudabit apud inferos? vt viui et gratias agentes? L. Ne persiste in impiorum errore: ante mortem lauda Deum. G.
+   - Vulgate: Non demoreris in errore impiorum: ante mortem confitere: a mortuo, quasi nihil, perit confessio.
+   - LXX: Ὑψίστῳ τίς αἰνέσει ἐν ᾅδου; ἀντὶ ζώντων καὶ ζώντων καὶ διδόντων ἀνθομολόγησιν.
+- **17:27** 1738: G.  A  mortuo ,  perinde  ac  fi  nullus / esfet,  abeft  gratiarum  a&io:    vi-i? | 1750: ?7 G. A mortuo, perinde ac fi nullus / ?8 effet, abeft gratiarum actio: . vi-
+   - Latin: A mortuo, perinde ac si nullus esset, abest gratiarum actio:
+   - 1738: A mortuo, perinde ac si nullus esset, abest gratiarum actio:
+   - LXX: Ἀπὸ νεκροῦ ὡς μηδὲ ὄντος ἀπόλλυται ἐξομολόγησις· ζῶν καὶ ὑγιὴς αἰνέσει τὸν Κύριον.
+- **17:28** 1738: in  eius  mifericordia  gloriatur,G. / quae  fane  Domini  mifericordia,  et | 1750: im eius mifericordia gloriatur, G. / quae fane Domini mifericordia, et
+   - Latin: vivus et sanus Dominum laudat, et in ejus misericordia gloriatur, quae sane Domini misericordia, et erga redeuntes ad ipsum placabilitas permagna est.
+   - 1738: viuus et sanus Dominum laudat, L. et in eius misericordia gloriatur, G. quæ sane Domini misericordia, et erga redeuntes ad ipsum placabilitas permagna est.
+   - Vulgate: Confiteberis vivens, vivus et sanus confiteberis: et laudabis Deum, et gloriaberis in miserationibus illius. Quam magna misericordia Domini, et propitiatio illius convertentibus ad se !
+   - LXX: Ὡς μεγάλη ἡ ἐλεημοσύνη τοῦ Κυρίου, καὶ ἐξιλασμὸς τοῖς ἐπιστρέφουσιν ἐπʼ αὐτόν·
+- **17:30** 1738: deleclatur.      G.    Quid  folis  luce / fplendidius  ?    atqui  hare  quoque,  30
+   - Latin: Quid solis luce splendidius? atqui haec quoque, nedum ut nequiter cogitans deficit, caro et sanguis non refellatur.
+   - 1738: Quid solis luce splendidius? atqui hæc quoque, nedum vt nequiter cogitans deficit, caro et sanguis L. non refellatur. G.
+   - Vulgate: Quid lucidius sole? et hic deficiet; aut quid nequius quam quod excogitavit caro et sanguis? et hoc arguetur.
+   - LXX: Τί φωτεινότερον ἡλίου; καὶ τοῦτο ἐκλείπει, καὶ πονηρὸς ἐνθυμηθήσεται σάρκα καὶ αἷμα.
+- **17:31** 1738: G.  quum  iiie  fublimitatis  cacli  vir, / tutem  perlufiret,  et  homines  omnes | 1750: G. quum ille füblimitatis caeli vir- / tutem perluftret, et homines omnes
+   - Latin: quum ille sublimitatis caeli virtutem perlustret, et homines omnes terra sint atque cinis.
+   - 1738: quum ille sublimitatis cæli virtutem perlustret, et homines omnes terra sint atque cinis.
+   - Vulgate: Virtutem altitudinis cæli ipse conspicit: et omnes homines terra et cinis.]
+   - LXX: Δύναμιν ὕψους οὐρανοῦ αὐτὸς ἐπισκέπτεται, καὶ οἱ ἄνθρωποι πάντες γῆ καὶ σποδός.
+- **18:1** 1738: G.  (Is  miindum  fuae  manus  palmo / condiditj  cunftaque  parent  eius vo* | 1750: G. (Is mundum fuac manus palmo / 
+   - Latin: Qui sempiternus vivit, omnia pariter condidit Dominus, solus justus habendus, et manens invictus rex in perpetuum, (Is mundum suae manus palmo condidit, cunctaque parent ejus voluntati, quippe qui sua potentia regat omnia, quae in eis sunt, sacra disjungens a profanis.)
+   - 1738: Qui sempiternus viuit, omnia pariter condidit Dominus, solus iustus habendus, L. et manens inuictus rex in perpetuum, G. (Is mundum suæ manus palmo condidit, cunctaque parent eius voluntati, quippe qui sua potentia regat omnia, quæ in eis sunt, sacra disiungens a profanis.)
+   - Vulgate: [Qui vivet in æternum creavit omnia simul. Deus solus justificabitur, et manet invictus rex in æternum.
+   - LXX: Ὁ ζῶν εἰς τὸν αἰῶνα ἔκτισε τὰ πάντα κοινῇ. Κύριος μόνος δικαιωθήσεται.
+- **18:11** 1750: 12 viam aequitatis oftendit. G. Ho- / minum mifericordia eft aliorum in
+   - Latin: ideo multa utitur placabilitate, et eis viam aequitatis ostendit.
+   - 1738: ideo multa vtitur placabilitate, L. et eis viam æquitatis ostendit. G.
+   - Vulgate: Ideo adimplevit propitiationem suam in illis, et ostendit eis viam æquitatis.
+- **18:22** 1750: 23 diuina.merces aeterna manet, | G. / Priusquam vota facias, praepara te-
+   - Latin: Noli impediri, quo minus votum tempestive exsolvas, neve tui absolutionem ad mortem usque differto, quoniam divina merces aeterna manet.
+   - 1738: Noli impediri, quo minus votum tempestiue exsoluas, neue tui absolutionem ad mortem vsque differto, L. quoniam diuina merces æterna manet. G.
+   - Vulgate: Non impediaris orare semper, et ne verearis usque ad mortem justificari, quoniam merces Dei manet in æternum.
+   - LXX: Μὴ ἐμποδισθῇς τοῦ ἀποδοῦναι εὐχὴν εὐκαίρως, καὶ μὴ μείνῃς ἕως θανάτου δικαιωθῆναι.
+- **18:29** 1738: que  fciunt,  G.  et  animi  moderatio- / ne  exactas  fundunt  fejitentias.    (O-  <j | 1750: que fciunt, G. etanimi moderatio- / ne exactas fundunt fententias, (O-
+   - Latin: Prudentes et verbis sapiunt, et verum aequumque sciunt, et animi moderatione exactas fundunt sententias. (Optima loquendi auctoritas solius est Domini: siquidem mortali cor inhaeret mortuum.
+   - 1738: Prudentes et verbis sapiunt, L. et verum æquumque sciunt, G. et animi moderatione exactas fundunt sententias. (Optima loquendi auctoritas solius est Domini: siquidem mortali cor inhæret mortuum.
+   - Vulgate: Sensati in verbis et ipsi sapienter egerunt, et intellexerunt veritatem et justitiam, et impleverunt proverbia et judicia.]
+   - LXX: Συνετοὶ ἐν λόγοις καὶ αὐτοὶ ἐσοφίσαντο, καὶ ἀνώμβρησαν παροιμίας ἀκριβεῖς. ἘΓΚΡΑΤΕΙΑ ΨΥΧΗΣ.
+- **19:3** 1738: jipie  cordatos,  G.et,qui  meretricibus / 1  haeret ,  nequior  eft.     Eum  caries | 1750: que cordatos, G. etqui meretricibus / haeret, nequior cft. Eum caries
+   - Latin: et, qui meretricibus haeret, nequior est. Eum caries et vermes obtinebunt, et homo temerarius tolletur,(gravique supplicio contabescet.)
+   - 1738: et, qui meretricibus hæret, nequior est. Eum caries et vermes obtinebunt, et homo temerarius tolletur,(grauique supplicio contabescet.)
+   - Vulgate: Et qui se jungit fornicariis erit nequam: putredo et vermes hæreditabunt illum: et extolletur in exemplum majus, et tolletur de numero anima ejus.]
+   - LXX: Σήτες καὶ σκώληκες κληρονομήσουσιν αὐτόν, καὶ ψυχὴ τολμηρὰ ἐξαρθήσεται.
+- **19:7** 1738: L.  nequiter  et  dure  G.  dich  retule- / is,et  nihil  tibi  incommodabkur.  L. | 1750: L. nequiter et dure G. dicta retule- / ris, et nihil tibi incommodabitur.L.
+   - Latin: Numquam nequiter et dure dicta retuleris, et nihil tibi incommodabitur.
+   - 1738: Numquam L. nequiter et dure G. dicta retuleris, et nihil tibi incommodabitur.
+   - Vulgate: Ne iteres verbum nequam et durum, et non minoraberis.
+   - LXX: Μηδέποτε δευτερώσῃς λόγον, καὶ οὐθέν σοι οὐ μὴ ἐλαττονωθῇ.
+- **19:8** 1738: Cuius  tibi  confcius  es,  id  G.  nee / ipud  amicnm,    nee  apud  inimi- | 1750: Cuius tibi confcius es, id G. nec $ / apud amicum , nec apud inimi-
+   - Latin: Cujus tibi conscius es, id nec apud amicum, nec apud inimicum enuntiato: et si quidem inest in te peccatum, ne patefacito.
+   - 1738: L. Cuius tibi conscius es, id G. nec apud amicum, nec apud inimicum enuntiato: et si quidem inest in te peccatum, ne patefacito.
+   - Vulgate: Amico et inimico noli narrare sensum tuum: et si est tibi delictum, noli denudare:
+   - LXX: Ἐν φίλῳ καὶ ἐν ἐχθρῷ μὴ διηγοῦ, καὶ εἰ μή ἐστί σοι ἁμαρτία, μὴ ἀποκάλυπτε.
+- **19:10** 1738: uid  L.  aduerfusalterum  G.  audiui- / i,  id  'vna  tecum  moriatur,  neu  me-
+   - Latin: Siquid adversus alterum audivisti, id una tecum moriatur, neu metue, ne te rumpat.
+   - 1738: Siquid L. aduersus alterum G. audiuisti, id vna tecum moriatur, neu metue, ne te rumpat.
+   - Vulgate: Audisti verbum adversus proximum tuum? commoriatur in te, fidens quoniam non te dirumpet.
+   - LXX: Ἀκήκοας λόγον; συναποθανέτω σοι, θάρσει, οὐ μή σε ῥήξει.
+- **20:1** 1750: arguitur : G. eft et qui prudenter ta- / 
+   - Latin: Est quaedam indecora reprehensio, in ira contumeliosi: est et judicium, quod improbum arguitur: est et qui prudenter taceat.
+   - 1738: Est quædam indecora reprehensio, L. in ira contumeliosi: est et iudicium, quod improbum arguitur: G. est et qui prudenter taceat.
+   - Vulgate: Est correptio mendax in ira contumeliosi, et est judicium quod non probatur esse bonum: et est tacens, et ipse est prudens.]
+   - LXX: Ἔστιν ἔλεγχος ὃς οὐκ ἔστιν ὡραῖος, καὶ ἔστι σιωπῶν καὶ αὐτὸς φρόνιμος.
+- **20:2** 1738: arguitur :  G.  eft  et  qui  prudenter  ta- / ceat.  Longe  honeftius  eft  reprehen-  %
+   - Latin: Longe honestius est reprehendere, quam clam irasci: et qui culpam fatetur, ab incommodo defenditur.
+   - 1738: Longe honestius est reprehendere, quam clam irasci: et qui culpam fatetur, ab incommodo defenditur.
+   - Vulgate: [Quam bonum est arguere, quam irasci, et confitentem in oratione non prohibere !
+   - LXX: Ὡς καλὸν ἐλέγξαι ἢ θυμοῦσθαι, καὶ ὁ ἀνθομολογούμενος ἀπὸ ἐλαττώσεως κωλυθήσεται.
+- **20:18** 1738: jg  non  haberet.  G.  Pronior  eft  a  lin- / gua cafus,  quam  a  lacunari:  adeo | 1750: non haberet. G. Pronior eft a lin- 18 / gua cafus, quam. a lacunari: adeo
+   - Latin: Pronior est a lingua casus, quam a lacunari: adeo velociter malorum ruina venit.
+   - 1738: Pronior est a lingua casus, quam a lacunari: adeo velociter malorum ruina venit.
+   - Vulgate: Lapsus falsæ linguæ quasi qui in pavimento cadens: sic casus malorum festinanter veniet.
+   - LXX: Ὀλίσθημα ἀπὸ ἐδάφους μᾶλλον ἢ ἀπὸ γλώσσης, οὕτως πτῶσις κακῶν κατὰ σπουδὴν ἥξει.
+- **20:22** 1750: 23gendo, perdat feipfum. G. Eft, qui / 
+   - Latin: Est, qui animam suam verecundia perdat, et ob dementem personam pereat, ac personae alicui indulgendo, perdat seipsum.
+   - 1738: Est, qui animam suam verecundia perdat, et ob dementem personam pereat, L. ac personæ alicui indulgendo, perdat seipsum. G.
+   - Vulgate: Est qui perdet animam suam præ confusione, et ab imprudenti persona perdet eam: personæ autem acceptione perdet se.
+   - LXX: Ἔστιν ἀπολλύων τὴν ψυχὴν αὐτοῦ διʼ αἰσχύνην, καὶ ἀπὸ ἄφρονος προσώπου ἀπολεῖ αὐτήν.
+- **20:23** 1738: gendo,perdat  feipfum.    G. « Eft;qui  i / prae  verecundia  promittat  amico,
+   - Latin: Est, qui prae verecundia promittat amico, et eum sibi nequidquam inimicum faciat:
+   - 1738: Est, qui præ verecundia promittat amico, et eum sibi nequidquam inimicum faciat:
+   - Vulgate: Est qui præ confusione promittit amico, et lucratus est eum inimicum gratis.
+   - LXX: Ἔστι χάριν αἰσχύνης ἐπαγγελλόμενος φίλῳ, καὶ ἐκτήσατο αὐτὸν ἐχθρὸν δωρεάν.
+- **21:6** 1750: G. ita fuperbi domus deuaftatur. / 
+   - Latin: Pauperis petitio est ab ore ad ejus aures: ejusque responsum festinanter venit.
+   - 1738: Pauperis petitio est ab ore ad eius aures: eiusque responsum festinanter venit.
+   - Vulgate: Deprecatio pauperis ex ore usque ad aures ejus perveniet, et judicium festinato adveniet illi.
+   - LXX: Δέησις πτωχοῦ ἐκ στόματος ἕως ὠτίων αὐτοῦ, καὶ τὸ κρίμα αὐτοῦ κατὰ σπουδὴν ἔρχεται.
+- **21:12** 1750: poenae. G. Qui feruat legem Domi. 12 / ni, is fuis cogitationibus imperat;et
+   - Latin: Qui servat legem Domini, is suis cogitationibus imperat, et perfectus Domini metus est sapientia.
+   - 1738: Qui seruat legem Domini, is suis cogitationibus imperat, et perfectus Domini metus est sapientia.
+   - Vulgate: [Qui custodit justitiam, continebit sensum ejus. Consummatio timoris Dei, sapientia et sensus.
+   - LXX: Ὁ φύλασσων νόμον κατακρατεῖ τοῦ ἐννοήματος αὐτοῦ, καὶ συντέλεια τοῦ φόβου Κυρίου σοφία.
+- **21:23** 1738: Stulti  pes  in  L.  alterius  G.  domum  »3 / veloxeft:  atperitushomoetiamad | 1750: Stulti pes in L. alterius G. domum25 / velox eft : at peritus homo etiam ad | 1750: adfpectum L. potentis G. erubefcit. / Infipiens per ianuam domum in-24
+   - Latin: Stulti pes in alterius domum velox est: at peritus homo etiam ad adspectum potentis erubescit.
+   - 1738: Stulti pes in L. alterius G. domum velox est: at peritus homo etiam ad adspectum L. potentis G. erubescit.
+   - Vulgate: Pes fatui facilis in domum proximi: et homo peritus confundetur a persona potentis.
+   - LXX: Ποὺς μωροῦ ταχὺς εἰς οἰκίαν, ἄνθρωπος δὲ πολύπειρος αἰσχυνθήσεται ἀπὸ προσώπου.
+- **21:24** 1738: adfpedtum  L.  potentis  G.  erubefcit.    | / Infipiens  per  *  ianuam  domum  iq-  24
+   - Latin: Insipiens per januam domum introspicit: at doctus homo stat foris.
+   - 1738: Insipiens per ianuam domum introspicit: at doctus homo stat foris.
+   - Vulgate: Stultus a fenestra respiciet in domum: vir autem eruditus foris stabit.
+   - LXX: Ἄφρων ἀπὸ θύρας παρακύπτει εἰς οἰκίαν, ἀνὴρ δὲ πεπαιδευμένος ἔξω στήσεται.
+- **21:29** 1738: cordatus  houoratur.  G. /  | 1750: cordatus honoratur. G. / 
+   - Latin: Polluit semetipsum calumniator, et, ubicumque degit, invisus est: at tacitus et cordatus honoratur.
+   - 1738: Polluit semetipsum calumniator, et, vbicumque degit, inuisus est: L. at tacitus et cordatus honoratur. G.
+   - Vulgate: Susurro coinquinabit animam suam, et in omnibus odietur, et qui cum eo manserit odiosus erit: tacitus et sensatus honorabitur.]
+   - LXX: Μολύνει τὴν ἑαυτοῦ ψυχὴν ὁ ψιθυρίζων, καὶ ἐν παροικήσει μισηθήσεται.
+- **22:4** 1738: fatua  G.  fiiia  damnofa  eft.      Filia  4 / prudens  eft  fui  viri  patrimonium :
+   - Latin: Filia prudens est sui viri patrimonium: at turpis genitori dolorem parit.
+   - 1738: Filia prudens est sui viri patrimonium: at turpis genitori dolorem parit.
+   - Vulgate: Filia prudens hæreditas viro suo: nam quæ confundit, in contumeliam fit genitoris.
+   - LXX: Θυγάτηρ φρονίμη κληρονομήσει ἄνδρα αὐτῆς, καὶ ἡ καταισχύνουσα, εἰς λύπην γεννήσαντος.
+- **22:6** 1738: G.  et  vtrique  defpicatui  eft.      Car-  7 / meninlucuieft  intempeftiuus  fer- | 1750: G. ct vtrique defpicatui cft. Car- / men in luctu eft intempeftiuus fer-
+   - Latin: nec ab impietate abest, et utrique despicatui est.
+   - 1738: L. nec ab impietate abest, G. et vtrique despicatui est.
+- **22:22** 1738: et  cxmenta  fine  impcnfi  pofifa,  G. / ventumnon  lUftinent,  ica  timidus | 1750: et caementa fine impenfa pofita, G. / ventum non fuftinent, ita timidus
+   - Latin: Ut positi sublimiter valli, et caementa sine impensa posita, ventum non sustinent, ita timidus animus in cogitatione stulta nullum metum subsistere potest.
+   - 1738: Vt positi sublimiter valli, L. et cæmenta sine impensa posita, G. ventum non sustinent, ita timidus animus in cogitatione stulta nullum metum subsistere potest.
+   - Vulgate: Sicut pali in excelsis, et cæmenta sine impensa posita, contra faciem venti non permanebunt: sic et cor timidum in cogitatione stulti contra impetum timoris non resistet. Sicut cor trepidum in cogitatione fatui omni tempore non metuet, sic et qui in præceptis Dei permanet semper.]
+   - LXX: Χάρακες ἐπὶ μετεώρου κείμενοι κατέναντι ἀνέμου οὐ μὴ ὑπομείνωσιν, οὕτως καρδία δειλὴ ἐπὶ διανοήματος μωροῦ κατέναντι παντὸς φόβου οὐ μὴ ὑπομείνῃ.
+- **22:32** 1750: que G. praecedunt. Amicum tueri 32 / non me pudebit, nec me eius con-
+   - Latin: Amicum tueri non me pudebit, nec me ejus conspectui surripiam: quod si malum mihi propter eum acciderit, quisquis audiverit, ab eo sibi cavebit.
+   - 1738: Amicum tueri non me pudebit, nec me eius conspectui surripiam: quod si malum mihi propter eum acciderit, quisquis audiuerit, ab eo sibi cauebit.
+   - Vulgate: Amicum salutare non confundar, a facie illius non me abscondam: et si mala mihi evenerint per illum, sustinebo. Omnis qui audiet cavebit se ab eo.]
+   - LXX: Φίλον σκεπάσαι οὐκ αἰσχυνθήσομαι, καὶ ἀπὸ προσώπου αὐτοῦ οὐ μὴ κρυβῶ, καὶ εἰ κακά μοι συμβῇ διʼ αὐτόν, πᾶς ὁ ἀκούων φυλάξεται ἀπʼ αὐτοῦ.
+- **23:7** 1738: L.  et  vefanis  G.  addixeris  homini- / bus.    Veracis  oris  difciplinam  au-* | 1738: nequiter  fa&is  lxdatur.    G.  His  ca-  g / pientur  improbi:  his  maledici  et | 1750: L. et vefanis G. addixeris homini- / 7- bi — Veracis oris difciplinam au- | 1750: 8 nequiter faclislaedatur, G. His ta- / pientur improbi: his maledici et
+   - Latin: Veracis oris disciplinam audite nati, quam qui servaverit, non capiatur suis ipse labris, nec nequiter factis laedatur.
+   - 1738: Veracis oris disciplinam audite nati, quam qui seruauerit, non capiatur suis ipse labris, L. nec nequiter factis lædatur. G.
+   - Vulgate: [Doctrinam oris audite, filii: et qui custodierit illam non periet labiis, nec scandalizabitur in operibus nequissimis.
+   - LXX: Παιδείαν στόματος ἀκούσατε τέκνα, καὶ ὁ φυλάσσων οὐ μὴ ἁλῷ ἐν τοῖς χείλεσιν αὐτοῦ.
+- **23:9** 1738: cafus  in  eo  funt :    G.  neue  fanchim  | / /nominarcconfuefce,  L.  autfacris
+   - Latin: Jurijurando tuum os ne adsuefacito, nam multi casus in eo sunt:
+   - 1738: Iuriiurando tuum os ne adsuefacito, L. nam multi casus in eo sunt: G.
+   - Vulgate: Jurationi non assuescat os tuum: multi enim casus in illa.
+   - LXX: Ὅρκῳ μὴ ἐθίσῃς τὸ στόμα σου, καὶ ὀνομασίᾳ τοῦ ἁγίου μὴ συνεθισθῇς.
+- **23:10** 1750: 10 cafusin eo funt: G. neue fan&ium / nominare confuefce, L., aut facris
+   - Latin: neve sanctum nominare consuesce, aut sacris uti nominibus: nam ea impune non feres.
+   - 1738: neue sanctum nominare consuesce, L. aut sacris vti nominibus: nam ea impune non feres. G.
+   - Vulgate: Nominatio vero Dei non sit assidua in ore tuo, et nominibus sanctorum non admiscearis, quoniam non erit immunis ab eis.
+- **23:11** 1738: i  I  non  feres.  G.  Vt  enira  vapulans / adfidue  feriuis  non  caret  vibicibus : | 1750: Irnon feres. G. Vt enim vapulans / ad(idue feruus non caret vibicibus :
+   - Latin: Ut enim vapulans adsidue servus non caret vibicibus: ita qui semper dejerat, et Deum nominat, non est a peccato purus.
+   - 1738: Vt enim vapulans adsidue seruus non caret vibicibus: ita qui semper deierat, et Deum nominat, non est a peccato purus.
+   - Vulgate: Sicut enim servus interrogatus assidue a livore non minuitur, sic omnis jurans et nominans in toto a peccato non purgabitur.
+   - LXX: Ὥσπερ γὰρ οἰκέτης ἐξεταζόμενος ἐνδελεχῶς ἀπὸ μώλωπος οὐκ ἐλαττωθήσεται, οὕτως ὁ καὶ ὀμνύων καὶ ὀνομάζων διαπαντὸς ἀπὸ ἁμαρτίας οὐ μὴ καθαρισθῇ.
+- **23:19** 1750: Deo G. apud eosveniasin obliuio- / nem,et tua confuetudine infatueris,
+   - Latin: ne Deo apud eos venias in oblivionem, et tua consuetudine infatueris, ita ut cupias, te numquam fuisse natum, et natalem tuum execrere diem.
+   - 1738: ne L. Deo G. apud eos venias in obliuionem, et tua consuetudine infatueris, ita vt cupias, te numquam fuisse natum, et natalem tuum execrere diem.
+   - Vulgate: ne forte obliviscatur te Deus in conspectu illorum, et assiduitate tua infatuatus, improperium patiaris, et maluisses non nasci, et diem nativitatis tuæ maledicas.
+- **23:28** 1738: corda ,  G.  et  abstrufas  contemplari /  | 1750: corda, G. et abftrufas contemplari / partes. Omnia ei cognita funt, ct 29
+   - Latin: Humanos metuit oculos, nec intelligit, oculos Domini millies sole splendidiores intueri mores hominum omnes, et ima profundi, et hominum corda, et abstrusas contemplari partes.
+   - 1738: Humanos metuit oculos, nec intelligit, oculos Domini millies sole splendidiores intueri mores hominum omnes, L. et ima profundi, et hominum corda, G. et abstrusas contemplari partes.
+   - Vulgate: et non cognovit quoniam oculi Domini multo plus lucidiores sunt super solem, circumspicientes omnes vias hominum, et profundum abyssi, et hominum corda, intuentes in absconditas partes.
+   - LXX: καὶ ὀφθαλμοὶ ἀνθρώπων ὁ φόβος αὐτοῦ· καὶ οὐκ ἔγνω ὅτι ὀφθαλμοὶ Κυρίου μυριοπλασίως ἡλίου φωτεινότεροι, ἐπιβλέποντες πάσας ὁδοὺς ἀνθρώπων, καὶ κατανοοῦντες εἰς ἀπόκρυφα μέρη.
+- **23:30** 1738: G.  ac  de  impronifo  comprehende- / tur.    L.  eritque  turpis  omnibus, | 1738: quod  Domini  metumnefcierit.  G. / ltidem  etmulier,  qur  virumfuum3l | 1750: G. ac de improuifo comprehende- / tur. L. eritque turpis omnibus;
+   - Latin: Is per urbis fora punietur, et quasi pullus equinus fugabitur, ac de improviso comprehendetur. eritque turpis omnibus, quod Domini metum nescierit.
+   - 1738: Is per vrbis fora punietur, L. et quasi pullus equinus fugabitur, G. ac de improuiso comprehendetur. L. eritque turpis omnibus, quod Domini metum nescierit. G.
+   - Vulgate: Hic in plateis civitatis vindicabitur, et quasi pullus equinus fugabitur, et ubi non speravit apprehendetur. Et erit dedecus omnibus, eo quod non intellexerit timorem Domini.
+   - LXX: Οὗτος ἐν πλατείαις πόλεως ἐκδικηθήσεται, καὶ οὗ οὐχ ὑπενόησε πιασθήσεται.
+- **23:31** 1750: quod Domini metum nefcierit. G. / Itidem et mulier, quae virum fuum 5t
+   - Latin: Itidem et mulier, quae virum suum relinquit, et heredes submittit ex alieno.
+   - 1738: Itidem et mulier, quæ virum suum relinquit, et heredes submittit ex alieno.
+   - Vulgate: Sic et mulier omnis relinquens virum suum, et statuens hæreditatem ex alieno matrimonio:
+   - LXX: Οὕτως καὶ γυνὴ καταλιποῦσα τὸν ἄνδρα, καὶ παριστῶσα κληρονόμον ἐξ ἀλλοτρίου.
+- **24:5** 1738: prar dicat,  ita  dicens :    G.  ego  ex  o-  5 / re  Supremi  prodii ,  L.  ante  omnein | 1750: g praedicat, ita dicens: G. ego exo- / re Supremi prodii, L. ante omnem
+   - Latin: ego ex ore Supremi prodii, ante omnem rerum naturam genita.
+   - 1738: ego ex ore Supremi prodii, L. ante omnem rerum naturam genita.
+   - Vulgate: Ego ex ore Altissimi prodivi, primogenita ante omnem creaturam.
+   - LXX: Ἐγὼ ἀπὸ στόματος ὑψίστου ἐξῆλθον, καὶ ὡς ὁμίχλη κατεκάλυψα γῆν.
+- **24:6** 1738: G.  et  quafi  nebula  terram  omnem  O- / perui.    Ego  in  fublimi  confedi ,  to-  <y | 1750: G. et quafi nebula terram omnem o- / 
+   - Latin: Ego feci in caelis, ut oriretur perenne lumen, et quasi nebula terram omnem operui.
+   - 1738: Ego feci in cælis, vt oriretur perenne lumen, G. et quasi nebula terram omnem operui.
+   - Vulgate: Ego feci in cælis ut oriretur lumen indeficiens, et sicut nebula texi omnem terram.
+- **24:11** 1738: 1 1  ui,    G.  cum  his  omnibus  quietcm / qnaefiui,  et  cuius  in  posfesfione  de- | 1750: Irvi, G. cum his omnibus quietem / quaefiui, et cuius in pofleffione de-
+   - Latin: cum his omnibus quietem quaesivi, et cujus in possessione degerem.
+   - 1738: cum his omnibus quietem quæsiui, et cuius in possessione degerem.
+   - LXX: Μετὰ τούτων πάντων ἀνάπαυσιν ἐζήτησα, καὶ ἐν κληρονομίᾳ τίνος αὐλισθήσομαι.
+- **24:14** 1738: Melcclos  radices  agerem.  G.  Is  me / ante  aeuum  principio  creauit,  num- | 1750: Y4cleCtos radices agerem, G. Is me / ante aeuum principio creauit, num-
+   - Latin: Is me ante aevum principio creavit, numquam defecturam. In sacro tabernaculo apud eum ministerium inii,
+   - 1738: Is me ante æuum principio creauit, numquam defecturam. In sacro tabernaculo apud eum ministerium inii,
+   - Vulgate: [Ab initio et ante sæcula creata sum, et usque ad futurum sæculum non desinam: et in habitatione sancta coram ipso ministravi.
+   - LXX: Πρὸ τοῦ αἰῶνος ἀπʼ ἀρχῆς ἔκτισέ με, καὶ ἕως αἰῶνος οὐ μὴ ἐκλίπω. Ἐν σκηνῇ ἁγίᾳ ἐνώπιον αὐτοῦ ἐλειτούργησα, καὶ οὕτως ἐν Σιὼν ἐστηρίχθην.
+- **24:27** 1750: victutis. G. Accedite ad me, omnes 27 / mei cupidi, meisque fru&ibus ex-
+   - Latin: Accedite ad me, omnes mei cupidi, meisque fructibus explete vos.
+   - 1738: Accedite ad me, cmnes mei cupidi, meisque fructibus explete vos.
+   - Vulgate: Transite ad me, omnes qui concupiscitis me, et a generationibus meis implemini:
+   - LXX: Προσέλθετε πρὸς μὲ οἱ ἐπιθυμοῦντές μου, καὶ ἀπὸ τῶν γεννημάτων μου ἐμπλήσθητε.
+- **24:32** 1738: quentur  arternam.    G.  Hare  omnia / L.  vitalis  G.  eft  liber  foederis  fupre. | 1738: L.  vitalis  G.  eft  liber  foederis  fupre. / mi  Dei,L.  et  veritatis  cognitio,    G,
+   - Latin: Haec omnia vitalis est liber foederis supremi Dei, et veritatis cognitio,
+   - 1738: Hæc omnia L. vitalis G. est liber fœderis supremi Dei, L. et veritatis cognitio, G.
+   - Vulgate: [Hæc omnia liber vitæ, et testamentum Altissimi, et agnitio veritatis.
+   - LXX: Ταῦτα πάντα βίβλος διαθήκης Θεοῦ ὑψίστου, νόμον ὃν ἐνετείλατο Μωυσῆς, κληρονομίαν συναγωγαῖς Ἰακώβ.
+- **24:33** 1738: tutum  praeceptis  G.  tulit,  reipubli- / caelacobeorumposfidendam.   (Ne | 1750: L. vitalis G. cft liber foederisSupre- / mi Dei, L. et veritatiscognitio, G. 33 | 1750: mi Dei, L. et veritatiscognitio, G. 33 / lex, quam Mofes, L. tradendis vir- | 1750: tutum praeceptis G. tulit, reipubli- / cae Jacobeorum poffidendam. (Ne 34
+   - Latin: lex, quam Moses, tradendis virtutum praeceptis tulit, reipublicae Jacobeorum possidendam.
+   - 1738: lex, quam Moses, L. tradendis virtutum præceptis G. tulit, reipublicæ Iacobeorum possidendam.
+   - Vulgate: Legem mandavit Moyses in præceptis justitiarum, et hæreditatem domui Jacob, et Israël promissiones.
+- **24:37** 1750: ternum, G. Ealex fapientia abun- 37 / datvt Ganges, et vt Tigris verno
+   - Latin: Ea lex sapientia abundat ut Ganges, et ut Tigris verno tempore.
+   - 1738: Ea lex sapientia abundat vt Ganges, et vt Tigris verno tempore.
+   - Vulgate: Qui implet quasi Phison sapientiam, et sicut Tigris in diebus novorum:
+   - LXX: Ὁ πιμπλῶν ὡς Φεισὼν σοφίαν, καὶ ὡς Τίγρις ἐν ἡμέραις νέων·
+- **24:41** 1750: menfae aquae G.corrugus a flumine, / quafique aqua du&us in pomarium 4*
+   - Latin: Ego vero (sapientia) quasi immensae aquae corrugus a flumine,
+   - 1738: Ego vero (sapientia) quasi L. immensæ aquæ G. corrugus a flumine,
+   - Vulgate: Ego sapientiam effudi flumina: ego quasi trames aquæ immensæ de fluvio: ego quasi fluvii dioryx, et sicut aquæductus exivi de paradiso.
+   - LXX: Κᾀγὼ ὡς διώρυξ ἀπὸ ποταμοῦ, καὶ ὡς ὑδραγωγὸς ἐξῆλθον εἰς παράδεισον.
+- **24:42** 1738: menfx  aquae  G. corrugus  a  flumine, / quafique  aquae  dudhis  in  pomarium
+   - Latin: quasique aquae ductus in pomarium exivi, statuens, meum praestantissimum hortum irrigare, meumque justum puluinum perfundere:
+   - 1738: quasique aquæ ductus in pomarium exiui, statuens, meum præstantissimum hortum irrigare, meumque iustum puluinum perfundere:
+   - Vulgate: Dixi: Rigabo hortum meum plantationum, et inebriabo prati mei fructum.
+   - LXX: Εἶπα, ποτιῶ μου τὸν κῆπον, καὶ μεθύσω μου τὴν πρασιάν· καὶ ἰδοὺ ἐγένετό μοι ἡ διώρυξ εἰς ποταμὸν, καὶ ὁ ποταμός μου ἐγένετο εἰς θάλασσαν.
+- **25:8** 1738: et  lingua  L.hominibus  G.  eloquar. / I» Homo,  qui  et  liberis  viuensfrui- | 1750: et lingua L, hominibus G. eloquar. / 9 Homo,quiet liberis viuens fruitur,
+   - Latin: Novem decemve sunt, quae et animo beata judico, et lingua hominibus eloquar.
+   - 1738: Nouem decemue sunt, quæ et animo beata iudico, et lingua L. hominibus G. eloquar.
+   - Vulgate: [Novem insuspicabilia cordis magnificavi: et decimum dicam in lingua hominibus:
+   - LXX: Ἐννέα ὑπονοήματα ἐμακάρισα ἐν καρδίᾳ, καὶ τὸ δέκατον ἐρῶ ἐπὶ γλώσσης· ἄνθρωπος εὐφραινόμενος ἐπὶ τέκνοις, ζῶν καὶ βλέπων ἐπὶ πτώσει ἐχθρῶν.
+- **25:10** 1738: tur,  et  inimicorum  L.  fuorum  G. / iruinam  videt.      Beatus,  qui  cum | 1750: et inimicorum L. fuorum G. rui- / ionam videt. — Beatus, qui cum
+   - Latin: Beatus, qui cum prudenti uxore degit, quique nec lingua delinquit, nec indigno se servit.
+   - 1738: Beatus, qui cum prudenti vxore degit, quique nec lingua delinquit, nec indigno se seruit.
+   - Vulgate: Beatus qui habitat cum muliere sensata, et qui lingua sua non est lapsus, et qui non servivit indignis se.
+   - LXX: Μακάριος ὁ συνοικῶν γυναικὶ συνετῇ, καὶ ὃς ἐν γλώσσῃ οὐκ ὠλίσθησε, καὶ ὃς οὐκ ἐδούλευσεν ἀναξίῳ αὐτοῦ.
+- **25:12** 1738: cutusL.  devirtute  G.disferitinau- / 1  ribus  audientium.    Permagnus  eft, | 1750: - cutus L. de virtute G. differitin au- / 12 ribusaudientium. Permagnus eft,
+   - Latin: Permagnus est, qui sapientiam est adeptus: sed Domini metuentem nullus antecellit.
+   - 1738: Permagnus est, qui sapientiam est adeptus: sed Domini metuentem nullus antecellit.
+   - Vulgate: Quam magnus qui invenit sapientiam et scientiam ! sed non est super timentem Dominum.
+   - LXX: Ὡς μέγας ὁ εὑρὼν σοφίαν, ἀλλʼ οὐκ ἔστιν ὑπὲρ τὸν φοβούμενον τὸν Κύριον.
+- **25:14** 1738: vt  Dominum  reuereatur,     G.qua / reuerentia  qui  pracditus  eft,  incom- | 1750: vt Dominum reuereatur, G. qua 15 / rcuerentia qui praeditus efljincom-
+   - Latin: Beatus homo, cui datum est, ut Dominum revereatur,
+   - 1738: L. Beatus homo, cui datum est, vt Dominum reuereatur, G.
+   - Vulgate: Beatus homo cui donatum est habere timorem Dei: qui tenet illum, cui assimilabitur?
+- **25:18** 1738: I  tia.    G.  Qtioduis  csto  vulnus,  dum / ne  fit  vulnus  animi ;  quamis  nequi- | 1750: quitia., G.Quoduis efto vulnus,düm 18 / ne fit vulnus animi : quaeuis nequi-
+   - Latin: Quodvis esto vulnus, dum ne sit vulnus animi: quævis nequitia, dum ne feminae nequitia:
+   - 1738: Quoduis esto vulnus, dum ne sit vulnus animi: quæuis nequitia, dum ne feminæ nequitia:
+   - Vulgate: Et omnem plagam, et non plagam videbit cordis: et omnem nequitiam, et non nequitiam mulieris:
+   - LXX: Πᾶσαν πληγήν καὶ μὴ πληγὴν καρδίας, καὶ πᾶσαν πονηρίαν καὶ μὴ πονηρίαν γυναικός·
+- **25:31** 1738: tillum  G.  exitum  dederis,  nee  raalx / mulieri  poteftatem.    Nifi  tibi  fub3*
+   - Latin: Nec aquae vel tantillum exitum dederis, nec malae mulieri potestatem.
+   - 1738: Nec aquæ L. vel tantillum G. exitum dederis, nec malæ mulieri potestatem.
+   - Vulgate: Non des aquæ tuæ exitum, nec modicum: nec mulieri nequam veniam prodeundi.
+   - LXX: Μὴ δῷς ὕδατι διέξοδον, μηδὲ γυναικὶ πωνηρᾷ ἐξουσίαν.
+- **25:33** 1738: G.  abfeinde  earn  a  tuo  corpore,  a- 35 / manda  ac  repudia ,  L.  ne  te  femper | 1750: G.abfcinde eam a tuo corpore, a-53 / manda ac repudia, L, netefemper  -
+   - Latin: abscinde eam a tuo corpore, amanda ac repudia, ne te semper abutatur.
+   - 1738: abscinde eam a tuo corpore, amanda ac repudia, L. ne te semper abutatur. G.
+   - Vulgate: A carnibus tuis abscinde illam, ne semper te abutatur.]
+- **26:4** 1738: daturL.obrecle  facia.  G.      Tam* / diuites  quam  pauperes,    fi   bona* | 1750: 4 datur L. ob re&e facta. G. Pam / diuites quam pauperes, fi bonae
+   - Latin: Tam divites quam pauperes, si bonae mentis sunt, ii semper in Domino vultum habentes hilarem exsultant.
+   - 1738: Tam diuites quam pauperes, si bonæ mentis sunt, ii semper in Domino vultum habentes hilarem exsultant.
+   - Vulgate: divitis autem et pauperis cor bonum, in omni tempore vultus illorum hilaris.
+   - LXX: Πλουσίου δὲ καὶ πτωχοῦ καρδία ἀγαθὴ, ἐν παντὶ καιρῷ πρόσωπον ἱλαρόν.
+- **26:16** 1750: 16G. Vxoris L. fedulae G. gratia eius / virum delectat , virique pinguefa-
+   - Latin: Uxoris sedulae gratia ejus virum delectat, virique pinguefacit artus ejus peritia.
+   - 1738: Vxoris L. sedulæ G. gratia eius virum delectat, virique pinguefacit artus eius peritia.
+   - Vulgate: Gratia mulieris sedulæ delectabit virum suum, et ossa illius impinguabit.
+   - LXX: Χάρις γυναικὸς τέρψει τὸν ἄνδρα αὐτῆς, καὶ τὰ ὀστᾶ αὐτοῦ πιανεῖ ἡ ἐπιστήμη αὐτῆς.
+- **26:33** 1738: mulieris.    G.  Duo ,  vel  potius  tria / funt,  qux  animo  meo  dolorem  fa- | 1750: mulieris. G.Duo, vel potius tria 33 / funt, quae animo meo dolorem fa-
+   - Latin: Duo, vel potius tria sunt, quae animo meo dolorem faciunt, et mihi stomachum movent.
+   - 1738: Duo, vel potius tria sunt, quæ animo meo dolorem faciunt, et mihi stomachum mouent.
+   - Vulgate: [In duobus contristatum est cor meum, et in tertio iracundia mihi advenit:
+   - LXX: Επὶ δυσὶ λελύπηται ἡ καρδία μου, καὶ ἐπὶ τῷ τρίτῳ θυμός μοι ἐπῆλθεν· ἀνὴρ πολεμιστὴς ὑστερῶν διʼ ἔνδειαν, καὶ ἄνδρες συνετοὶ ἐὰν σκυβαλισθῶσιν· ἐπανάγων ἀπὸ δικαιοσύνης ἐπὶ ἁμαρτίαν, ὁ Κύριος ἑτοιμάσει εἰς ῥομφαίαν αὐτόν.
+- **26:35** 1738: dentur  et  periculofa :    G.  vix  deli- / ctum euitat  mercator:    et  caupo | 1750: dentur et periculofa: G. vix deli- / Gum euitat mercator; -et caupo
+   - Latin: Duo sunt, quae mihi difficilia videntur et periculosa: vix delictum evitat mercator: et caupo peccato non caret.
+   - 1738: L. Duo sunt, quæ mihi difficilia videntur et periculosa: G. vix delictum euitat mercator: et caupo peccato non caret.
+   - Vulgate: [Duæ species difficiles et periculosæ mihi apparuerunt: difficile exuitur negotians a negligentia, et non justificabitur caupo a peccatis labiorum.]
+   - LXX: Μόλις ἐξελεῖται ἔμπορος ἀπὸ πλημμελείας, καὶ οὐ δικαιωθήσεται κάπηλος ἀπὸ ἁμαρτίας.
+- **27:4** 1738: linquente  conteretur.  G.Nifi  qui! / Domini  metum  ftudiofe  tenuerit | 1750: 4 linquente conteretur. G. Nifi quis / Doinini metum ftudiofe tenuerit,
+   - Latin: Nisi quis Domini metum studiose tenuerit, brevi evertetur ejus domus.
+   - 1738: Nisi quis Domini metum studiose tenuerit, breui euertetur eius domus.
+   - Vulgate: Si non in timore Domini tenueris te instanter, cito subvertetur domus tua.]
+   - LXX: Ἐὰν μὴ ἐν φόβῳ Κυρίου κρατήσῃ κατὰ σπουδὴν, ἐν τάχει καταστραφήσεται αὐτοῦ ὁ οἶκος.
+- **27:10** 1750: vertetur, inuenies praefidium. G. / 16 Vt volucres ad fui fimiles diuer-
+   - Latin: Ut volucres ad sui similes divertunt: ita veritas ad eos, qui ei dant operam, se confert.
+   - 1738: Vt volucres ad sui similes diuertunt: ita veritas ad eos, qui ei dant operam, se confert.
+   - Vulgate: Volatilia ad sibi similia conveniunt: et veritas ad eos qui operantur illam revertetur.
+   - LXX: Πετεινὰ πρὸς τὰ ὅμοια αὐτοῖς καταλύσει, καὶ ἀλήθεια πρὸς τοὺς ἐργαζομένους αὐτὴν ἐπανήξει.
+- **27:12** 1738: iPii  fermo,  L.  vt '  fol,  G.  femper  eft / cum  fapientia  coniunclus :    at  infi- | 1750: 12 Pii fermo, L. vtfol , G. femper eft / cum fapientia coniunctus: at infi-
+   - Latin: Pii sermo, ut sol, semper est cum sapientia conjunctus: at insipiens more lunae mutatur.
+   - 1738: Pii sermo, L. vt sol, G. semper est cum sapientia coniunctus: at insipiens more lunæ mutatur.
+   - Vulgate: Homo sanctus in sapientia manet sicut sol: nam stultus sicut luna mutatur.
+   - LXX: Διήγησις εὐσεβοῦς διαπαντὸς σοφία, ὁ δὲ ἄφρων ὡς σελήνη ἀλλοιοῦται.
+- **27:13** 1738: G.  occafionem :    at  inter  cordatos /  | 1750: G. occafionem: at inter cordatos / 14 continuato. Stultorum fermo o-
+   - Latin: Inter imprudentes observa loquendi occasionem: at inter cordatos continuato.
+   - 1738: Inter imprudentes obserua L. loquendi G. occasionem: at inter cordatos continuato.
+   - Vulgate: In medio insensatorum serva verbum tempori: in medio autem cogitantium assiduus esto.
+   - LXX: Εἰς μέσον ἀσυνέτων συντήρησον καιρὸν, εἰς μέσον δὲ διανοουμένων ἐνδελέχιζε.
+- **28:5** 1738: G.  quis  ei  peccata  condonet  ?    Me-  6 / mento  extrema,  et  depone  inimi-
+   - Latin: ipse mortalis foveat iram, et Deum veniam oret? quis ei peccata condonet?
+   - 1738: ipse mortalis foueat iram, L. et Deum veniam oret? G. quis ei peccata condonet?
+   - Vulgate: Ipse cum caro sit reservat iram, et propitiationem petit a Deo: quis exorabit pro delictis illius?
+   - LXX: Αὐτὸς σὰρξ ὢν διατηρεῖ μῆνιν, τίς ἐξιλάσεται τὰς ἁμαρτίας αὐτοῦ;
+- **28:11** 1738: us  G.  imprudentiae  ignore.    Abs- 10 / tine  a  iurgiis,    peccata  minues: | 1750: us G. imprudentiae ignofce. Abs-19 / tine a iurgiis, peccata minucs:
+   - Latin: nam iracundus homo pugnam accendit.
+   - 1738: nam iracundus homo pugnam accendit.
+   - Vulgate: Homo enim iracundus incendit litem, et vir peccator turbabit amicos, et in medio pacem habentium immittet inimicitiam.
+- **28:18** 1750: 19 et potentes deleuit gentes, G. Lin- / gua duplex ftrenuas mulieres eic-
+   - Latin: et populorum vires excidit, et potentes delevit gentes.
+   - 1738: L. et populorum vires excidit, et potentes deleuit gentes. G.
+   - Vulgate: Virtutes populorum concidit, et gentes fortes dissolvit.
+- **28:26** 1738: rum  mores  tenet.  G.  Pios  quidem / nequaquam  tenet,  nee ii eius fiam-
+   - Latin: Ea non perdurat aeternum, sed injustorum mores tenet. Pios quidem nequaquam tenet, nec ii ejus flamma conflagrant.
+   - 1738: L. Ea non perdurat æternum, sed iniustorum mores tenet. G. Pios quidem nequaquam tenet, nec ii eius flamma conflagrant.
+   - Vulgate: Perseverantia illius non permanebit, sed obtinebit vias injustorum, et in flamma sua non comburet justos.
+   - LXX: Οὐ μὴ κρατήσῃ εὐσεβῶν, καὶ ἐν τῇ φλογὶ αὐτῆς οὐ καήσονται.
+- **28:28** 1738: *  aures  tuas  G.  circumfepito ,  L.  et / lingu3in  nequam  audire  noli,  et  ori | 1750: aures tuas G. circumfepito, L. et / linguam nequam audire noli, et ori
+   - Latin: Spinis aures tuas circumsepito, et linguam nequam audire noli, et ori tuo fores, et auribus feras facito.
+   - 1738: Spinis L. aures tuas G. circumsepito, L. et linguam nequam audire noli, et ori tuo fores, et auribus feras facito. G.
+   - Vulgate: Sepi aures tuas spinis: linguam nequam noli audire: et ori tuo facito ostia et seras.
+   - LXX: Ἴδε περίφραξον τὸ κτῆμά σου ἀκάνθαις, τὸ ἀργύριόν σου καὶ τὸ χρυσίον κατάδησον·
+- **28:29** 1738: 20  G.  *  Argenturri  aurumque  tuum / conn"ato,vnde  verbis  tuis  trutinam | 1750: 9 G. Argentumaurumque tuum Con- / flato, vnde verbis tuis trutinam
+   - Latin: Argentum aurumque tuum conflato, unde verbis tuis trutinam stateramque facias, et ori tuo portam atque claustrum:
+   - 1738: Argentum aurumque tuum conflato, vnde verbis tuis trutinam stateramque facias, et ori tuo portam atque claustrum:
+   - Vulgate: Aurum tuum et argentum tuum confla, et verbis tuis facito stateram, et frenos ori tuo rectos:
+   - LXX: καὶ τοῖς λόγοις σου ποίησον ζυγὸν καὶ σταθμὸν, καὶ τῷ στόματί σου ποίησον θύραν καὶ μοχλόν.
+- **28:30** 1750: lis, G. / 
+   - Latin: da operam, nequid ea delinquas, et coram insidiatoribus inimicis labare, qui tuus casus letalis sit et insanabilis.
+   - 1738: da operam, nequid ea delinquas, et coram insidiatoribus L. inimicis G. labare, L. qui tuus casus letalis sit et insanabilis. G.
+   - Vulgate: et attende ne forte labaris in lingua, et cadas in conspectu inimicorum insidiantium tibi, et sit casus tuus insanabilis in mortem.]
+   - LXX: Πρόσεχε μήπως ὀλισθήσῃς ἐν αὐτῇ, μὴ πέσῃς κατέναντι ἐνεδρεύοντος.
+- **29:6** 1750: fremens G. refpondebit, tempus- / euecauffabitur. Quod fifoluendo 4
+   - Latin: Idem dum solvendum erit, diem extrahet, et aegro sermone fremens respondebit, tempusque caussabitur.
+   - 1738: Idem dum soluendum erit, diem extrahet, et ægro sermone L. fremens G. respondebit, tempusque caussabitur.
+   - Vulgate: et in tempore redditionis postulabit tempus, et loquetur verba tædii et murmurationum, et tempus causabitur.
+- **29:7** 1738: fit,  L.  tergiuerfibitur  fedulo :  G.  di- / midium  vix adferet,  idque '  pro  re- | 1750: fit, L. tergiuerfabitur fedulo >G. di. / midium vixadfcret, idque pro re.
+   - Latin: Quod si solvendo sit, tergiversabitur sedulo: dimidium vix adferet, idque pro repertitio ducet.
+   - 1738: Quod si soluendo sit, L. tergiuersabitur sedulo: G. dimidium vix adferet, idque pro repertitio ducet.
+   - Vulgate: Si autem potuerit reddere, adversabitur: solidi vix reddet dimidium, et computabit illud quasi inventionem:
+   - LXX: Ἐὰν ἰσχύσῃ, μόλις κομίσεται τὸ ἥμισυ, καὶ λογιεῖται αὐτὸ ὡς εὕρεμα· εἰ δὲ μὴ, ἀπεστέρησεν αὐτὸν τῶν χρημάτων αὐτοῦ, καὶ ἐκτήσατο αὐτὸν ἐχθρὸν δωρεάν· κατάρας καὶ λοιδορίας ἀποδώσει αὐτῷ, καὶ ἀντὶ δόξης ἀποδώσει αὐτῷ ἀτιμίαν.
+- **29:9** 1738: pro  honore  L.  ac  beneficio  G.  con- / tumeliam  rependet.     Multi  homi- 1 | 1750: pro honore L. ac beneficio G. con- / tumeliam rependet. Multi homi. 10
+   - Latin: ei maledicta conviciaque reddet, et pro honore ac beneficio contumeliam rependet.
+   - 1738: ei maledicta conuiciaque reddet, et pro honore L. ac beneficio G. contumeliam rependet.
+   - Vulgate: et convitia et maledicta reddet illi, et pro honore et beneficio reddet illi contumeliam.
+- **29:17** 1750: rependat. G.Ea magis, quam prac- 13 / validus clipeus, robuftaque bafta,
+   - Latin: et postea resurgat, et in suum cujusque caput meritum rependat.
+   - 1738: et postea resurgat, et in suum cuiusque caput meritum rependat. G.
+- **29:18** 1738: rependat.  G.  Ea  magis,  quam  prae- / ualidus  clipeus,  robuftaque  hafta,
+   - Latin: Ea magis, quam praevalidus clipeus, robustaque hasta, adversus hostem pro te propugnabit.
+   - 1738: Ea magis, quam præualidus clipeus, robustaque hasta, aduersus hostem pro te propugnabit.
+   - Vulgate: Super scutum potentis et super lanceam adversus inimicum tuum pugnabit.]
+   - LXX: Ὑπὲρ ἀσπίδα κράτους, καὶ ὑπὲρ δόρυ ἀλκῆς κατέναντι ἐχθροῦ πολεμήσει ὑπὲρ σοῦ.
+- **29:24** 1738: tes  L.  verfans  G.  domo  exegit,  ita  vt / apud  extraneas  gentes  vagarentur. | 1750: tes L. verfans G. domo exegit, ita vt / apud extraneas gentes vagarentur.
+   - Latin: Viros potentes versans domo exegit, ita ut apud extraneas gentes vagarentur.
+   - 1738: Viros potentes L. versans G. domo exegit, ita vt apud extraneas gentes vagarentur.
+   - Vulgate: Viros potentes gyrans migrare fecit, et vagati sunt in gentibus alienis.
+- **29:25** 1738: faciens,  ad  L.  malas  G.  ftdeiusfiones / delabitur  .•  et  qui  redemtiones  fe- | 1750: faciens, ad L. malas G. fideiuffiones / 26 delabitur: et. qui redemtiones fe-
+   - Latin: Improbus contra Domini praecepta faciens, ad malas fidejussiones delabitur:
+   - 1738: Improbus contra Domini præcepta faciens, ad L. malas G. fideiussiones delabitur:
+   - Vulgate: Peccator transgrediens mandatum Domini incidet in promissionem nequam: et qui conatur multa agere incidet in judicium.
+   - LXX: Ἁμαρτωλὸς ἐμπεσὼν εἰς ἐγγύην, καὶ διώκων ἐργολαβείας ἐμπεσεῖται εἰς κρίσεις.
+- **29:30** 1738: >  ni  confule,  G.  et  »  peregrinitatis / probrum  non  audies.    G.  Vita  rai- | 1738: probrum  non  audies.    G.  Vita  rai- / 
+   - Latin: Vel paullum, vel multum, boni consule, et peregrinitatis probrum non audies.
+   - 1738: Vel paullum, vel multum, boni consule, G. et peregrinitatis probrum non audies. G.
+   - Vulgate: Minimum pro magno placeat tibi, et improperium peregrinationis non audies.
+   - LXX: Ἐπὶ μικρῷ καὶ μεγάλῳ εὐδοκίαν ἔχε.
+- **29:31** 1750: ni confule, G. et peregrinitatis pro- / 4rbrumnonaudics. G. Vita mifera | 1750: 4rbrumnonaudics. G. Vita mifera / cít ex alia domo in aliam migrare:
+   - Latin: Vita misera est ex alia domo in aliam migrare: ubi eris inquilinus, non audebis hiscere.
+   - 1738: Vita misera est ex alia domo in aliam migrare: vbi eris inquilinus, non audebis hiscere.
+   - Vulgate: Vita nequam hospitandi de domo in domum: et ubi hospitabitur non fiducialiter aget, nec aperiet os.
+   - LXX: Ζωὴ πονηρὰ ἐξ οἰκίας εἰς οἰκίαν, καὶ οὗ παροικήσει, οὐκ ἀνοίξει στόμα.
+- **30:2** 1738: pet  ostia  proximorum.     G.  Qui  fi- 1 / Hum  fuum  caftigat,  iuuabitur  eo,  et | 1750: pet oftia proximorum, G. Qui fi- / lium fuum caftigat, iuuabitur co, et
+   - Latin: Qui filium suum castigat, juvabitur eo, et inter notos de eo gloriabitur.
+   - 1738: Qui filium suum castigat, iuuabitur eo, et inter notos de eo gloriabitur.
+   - Vulgate: Qui docet filium suum laudabitur in illo, et in medio domesticorum in illo gloriabitur.
+   - LXX: Ὁ παιδεύων τὸν υἱὸν αὐτοῦ ὀνήσεται ἐπʼ αὐτῷ, καὶ ἀναμέσον γνωρίμων ἐπʼ αὐτῷ καυχήσεται.
+- **30:5** 1750: eum apud inimicos puduit. G.Re- 6 / liquit.et aduerfus inimicos vindi-
+   - Latin: Et in vita sua eum videns laetatus est, nec in obitu doluit, nec eum apud inimicos puduit.
+   - 1738: Et in vita sua eum videns lætatus est, nec in obitu doluit, L. nec eum apud inimicos puduit. G.
+   - Vulgate: In vita sua vidit, et lætatus est in illo: in obitu suo non est contristatus, nec confusus est coram inimicis:
+   - LXX: Ἐν τῇ ζωῇ αὐτοῦ εἶδε καὶ εὐφράνθη, καὶ ἐν τῇ τελευτῇ αὐτοῦ οὐκ ἐλυπήθη.
+- **30:6** 1738: eurn  apud  inimicos  puduit.     G.  Re-  r> / liquit  et  aduerfus  inimicos  vlndi-
+   - Latin: Reliquit et adversus inimicos vindicem, et qui amicis gratiam referat.
+   - 1738: Reliquit et aduersus inimicos vindicem, et qui amicis gratiam referat.
+   - Vulgate: reliquit enim defensorem domus contra inimicos, et amicis reddentem gratiam.
+   - LXX: Ἐναντίον ἐχθρῶν κατέλιπεν ἔκδικον, καὶ τοῖς φίλοις ἀνταποδιδόντα χάριν.
+- **30:17** 1750: bavita : et L. aeterna requies, G. / quam longus morbus.
+   - Latin: Potior est mors, quam acerba vita: et aeterna requies, quam longus morbus.
+   - 1738: Potior est mors, quam acerba vita: et L. æterna requies, G. quam longus morbus.
+   - Vulgate: Melior est mors quam vita amara, et requies æterna quam languor perseverans.
+   - LXX: Κρείσσων θάνατος ὑπὲρ ζωὴν πικρὰν, ἢ ἀῤῥώστημα ἔμμονον.
+- **30:18** 1738: acerba  vita :  et  L.  seterna  rcquies,  G. / quamlongus  morbus.      Boni  cibi  (g
+   - Latin: Boni cibi ori clauso offusi, sunt epularum fercula in sepulcro adposita.
+   - 1738: Boni cibi ori clauso offusi, sunt epularum fercula in sepulcro adposita.
+   - Vulgate: Bona abscondita in ore clauso, quasi appositiones epularum circumpositæ sepulchro.
+   - LXX: Ἀγαθὰ ἐκκεχυμένα ἐπὶ στόματι κεκλεισμένῳ, θέματα βρωμάτων παρακείμενα ἐπὶ τάφῳ.
+- **30:21** 1750: tur, L.etcriminis poenas luit: G. 21 / adípiciens oculis, et gemifcens quafi
+   - Latin: adspiciens oculis, et gemiscens quasi spado virginem complectens, et suspirans.
+   - 1738: adspiciens oculis, et gemiscens quasi spado virginem complectens, et suspirans.
+   - Vulgate: videns oculis et ingemiscens, sicut spado complectens virginem, et suspirans.
+   - LXX: Βλέπων ἐν ἐν ὀφθαλμοῖς καὶ στενάζων, ὥσπερ εὐνοῦχος περιλαμβάνων παρθένον καὶ στενάζων.
+- **30:23** 1750: fan&itatis inexhauftus, G. et homi- / nis laetitia eft longacuites, Ama?4
+   - Latin: Animi voluptas homini vita est, thesaurusque sanctitatis inexhaustus, et hominis laetitia est longaevitas.
+   - 1738: Animi voluptas homini vita est, L. thesaurusque sanctitatis inexhaustus, G. et hominis lætitia est longæuitas.
+   - Vulgate: Jucunditas cordis, hæc est vita hominis, et thesaurus sine defectione sanctitatis: et exsultatio viri est longævitas.
+   - LXX: Εὐφροσύνη καρδίας ζωὴ ἀνθρώπου, καὶ ἀγαλλίαμα ἀνδρὸς μακροημέρευσις.
+- **30:24** 1738: Deo,  eiusque  fandtimonia  G.  folare / tuum  animum,  et  mxrorem  a  te | 1750: Deo, eiusque fanctimonia G. folare / tuum animum, et macrorem a te
+   - Latin: Ama tuam ipsius animam, acceptus Deo, ejusque sanctimonia solare tuum animum, et maerorem a te procul amove.
+   - 1738: Ama tuam ipsius animam, L. acceptus Deo, eiusque sanctimonia G. solare tuum animum, et mærorem a te procul amoue.
+   - Vulgate: Miserere animæ tuæ placens Deo, et contine: congrega cor tuum in sanctitate ejus, et tristitiam longe repelle a te.
+   - LXX: Ἀγάπα τὴν ψυχήν σου, καὶ παρακάλει τὴν καρδίαν σου, καὶ λύπην μακρὰν ἀπόστησον ἀπὸ σοῦ· πολλοὺς γὰρ ἀπέκτεινεν ἡ λύπη, καὶ οὐκ ἔστιν ὠφέλεια ἐν αὐτῇ.
+- **31:11** 1738: aitur,  /.etcriminispcenasluit :     G.  care  poteft,  qui  non  peccet.' etma- / 
+   - Latin: Quis peccare potest, qui non peccet? et malefacere, qui non faciat? sanciantur ejus recte facta, ejusque beneficia omnis sanctorum coetus praedicet.
+   - 1738: Quis peccare potest, qui non peccet? et malefacere, qui non faciat? sanciantur eius recte facta, eiusque beneficia L. omnis sanctorum G. cœtus prædicet.
+   - Vulgate: Ideo stabilita sunt bona illius in Domino, et eleemosynas illius enarrabit omnis ecclesia sanctorum.]
+   - LXX: Στερεωθήσεται τὰ ἀγαθὰ αὐτοῦ, καὶ τὰς ἐλεημοσύνας αὐτοῦ ἐκδιηγήσεται ἐκκλησία.
+- **31:12** 1750: ficia L. omnis fanctorum G. coetus / 12 praedicet. Magnae menfae adcu-
+   - Latin: Magnae mensae adcubans, noli ei faucibus inhiare, aut multa ibi adposita esse cogitare.
+   - 1738: Magnæ mensæ adcubans, noli ei faucibus inhiare, aut multa ibi adposita esse cogitare.
+   - Vulgate: [Supra mensam magnam sedisti? non aperias super illam faucem tuam prior. Non dicas sic: Multa sunt, quæ super illam sunt.
+   - LXX: Ἐπὶ τραπέζης μεγάλης ἐκάθισας; μὴ ἀνοίξῃς ἐπʼ αὐτῆς φάρυγγά σου· καὶ μὴ εἴπῃς, πολλά γε τὰ ἐπʼ αὐτῆς.
+- **31:17** 1738: pofitis  tibi  vt  L.  fobrius  G.  homo / vefcere,  neue  teingurgita,  ne  ve- | 1750: pofitis tibi vt L. fobrius G. homo / ig Vefcere , neue te ingurgita , ne Ve-
+   - Latin: Adpositis tibi ut sobrius homo vescere, neve te ingurgita, ne venias in odium.
+   - 1738: Adpositis tibi vt L. sobrius G. homo vescere, neue te ingurgita, ne venias in odium.
+   - Vulgate: Utere quasi homo frugi his quæ tibi apponuntur: ne, cum manducas multum, odio habearis.
+   - LXX: Φάγε ὡς ἄνθρωπος τὰ παρακείμενά σοι, καὶ μὴ διαμασῷ, μὴ μισηθῇς.
+- **31:21** 1738: doloremfentit.  G.      Somnus  falu-ai / bris  eft  temperato  ventri :    mane | 1750: dolorem fentit. G. Somnus falu- x / bris cft temperato ventri: mane
+   - Latin: Somnus salubris est temperato ventri: mane surgit, estque sui compos:
+   - 1738: Somnus salubris est temperato ventri: mane surgit, estque sui compos:
+   - Vulgate: somnus sanitatis in homine parco: dormiet usque mane, et anima illius cum ipso delectabitur.
+   - LXX: Ὕπνος ὑγείας ἐπὶ ἐντέρῳ μετρίῳ, ἀνέστη πρωῒ, καὶ ἡ ψυχὴ αὐτοῦ μετʼ αὐτοῦ· πόνος ἀγρυπνίας καὶ χολέρας καὶ στρόφος μετὰ ἀνδρὸς ἀπλήστου.
+- **31:24** 1738: pori  tuo  contrahas.      G.  Audi  me,  %a / fili,  neue  me  fpcrne,  et  tandem  mea | 1750: pori tuo contrahas. G. Audi me, 24 / fili, neue me fperne, et tandem mea
+   - Latin: Audi me, fili, neve me sperne, et tandem mea dicta invenies.
+   - 1738: Audi me, fili, neue me sperne, et tandem mea dicta inuenies.
+   - Vulgate: Audi me, fili, et ne spernas me, et in novissimo invenies verba mea.
+   - LXX: Ἄκουσόν μου τέκνον καὶ μὴ ἐξουδενώσῃς με, καὶ ἐπʼ ἐσχάτῳ εὑρήσεις τοὺς λόγους μου· ἐν πᾶσι τοῖς ἔργοις σου γίνου ἐντρεχὴς, καὶ πᾶν αρρώστημα οὐ μή σοι ἀπαντήσῃ.
+- **31:31** 1750: principio G. creatum.eft? Laetiti- 3% / am animi parit ethilaritatem vi-
+   - Latin: Quae vita est ei, qui vino vincitur? quod ad voluptatem hominibus, non ad ebrietatem principio creatum est.
+   - 1738: Quæ vita est ei, qui vino vincitur? quod ad voluptatem hominibus, L. non ad ebrietatem principio G. creatum est.
+   - Vulgate: Quæ vita est ei qui minuitur vino? Vinum in jucunditatem creatum est, et non in ebrietatem ab initio.
+- **31:34** 1738: Ipotus  fubrius,   G.  Animo  acerbitati / 
+   - Latin: Animo acerbitati est vinum adfatim potum cum rixis ac dissidiis.
+   - 1738: Animo acerbitati est vinum adfatim potum cum rixis ac dissidiis.
+   - Vulgate: Vinum multum potatum irritationem, et iram, et ruinas multas facit. Amaritudo animæ vinum multum potatum.
+   - LXX: πικρία ψυχῆς οἶνος πινόμενος πολὺς, ἐν ὀρεθισμῷ καὶ ἀντιπτώματι.
+- **32:9** 1738: tiam.  G.  Loquere,  adolefeens, / fi  tui  vfus  eft ,  vix ,  etiam  bis  roga^ | 1750: 9 tiam. G. Lequere, adolefcens, / (i tui vfuscít , vix, etiam bisroga-
+   - Latin: Loquere, adolescens, si tui usus est, vix, etiam bis rogatus in pauca confer orationem, et paucis multa;
+   - 1738: Loquere, adolescens, si tui vsus est, vix, etiam bis rogatus in pauca confer orationem, et paucis multa;
+   - Vulgate: Adolescens, loquere in tua causa vix. Si bis interrogatus fueris, habeat caput responsum tuum.
+   - LXX: Λάλησον νεανίσκε εἰ χρεία σου, μόλις δὶς ἐὰν ἐπερωτηθῇς. Κεφαλαίωσον λόγον, ἐν ὀλίγοις πολλὰ, γίνου ὡς γινώσκων καὶ ἅμα σιωπῶν.
+- **32:13** 1738: fcqnaris.  G.    Mature furge,  et  noli  ij / vltimorum  esfe :        fuge  dotnum  14
+   - Latin: Mature surge, et noli ultimorum esse:
+   - 1738: Mature surge, et noli vltimorum esse:
+   - Vulgate: Et hora surgendi non te trices: præcurre autem prior in domum tuam, et illic avocare, et illic lude,
+   - LXX: Ἐν ὥρᾳ ἐξεγείρου καὶ μὴ οὐράγει, ἀπότρεχε εἰς οἶκον καὶ μὴ ῥαθύμει.
+- **32:24** 1738: L,  et  tuos  famulos  obferua.     G.  In  24 / omni  opere  tuo  antmum  fidelem
+   - Latin: In omni opere tuo animum fidelem habeto: hoc est enim exsecutionis praeceptorum.
+   - 1738: In omni opere tuo animum fidelem habeto: hoc est enim exsecutionis præceptorum.
+   - Vulgate: In omni opere tuo crede ex fide animæ tuæ, hoc est enim conservatio mandatorum.
+   - LXX: Ἐν παντὶ ἔργῳ πίστευε τῇ ψυχῇ σου, καὶ γὰρ τοῦτό ἐστι τήρησις ἐντολῶν.
+- **33:8** 1750: iuffa exfequatur. G. Igitur alios 9 / dies extulitet confecrauit: aliosin
+   - Latin: Domini providentia distincti sunt, qui temporum festorumque vices disposuit, divinaque sapientia divisit, facto sole, qui jussa exsequatur.
+   - 1738: Domini prouidentia distincti sunt, qui temporum festorumque vices disposuit, L. diuinaque sapientia diuisit, facto sole, qui iussa exsequatur. G.
+   - Vulgate: A Domini scientia separati sunt, facto sole, et præceptum custodiente. Et immutavit tempora, et dies festos ipsorum, et in illis dies festos celebraverunt ad horam.
+   - LXX: Ἐν γνώσει Κυρίου διεχωρίσθησαν, καὶ ἠλλοίωσε καιροὺς καὶ ἑορτάς·
+- **33:9** 1738: 9  iusfa  exfequatur.  G.  Igitur  alios / dies  extulitctconfecrauit:  alios  in
+   - Latin: Igitur alios dies extulit et consecravit: alios in reliquorum numero dierum posuit.
+   - 1738: Igitur alios dies extulit et consecrauit: alios in reliquorum numero dierum posuit.
+   - Vulgate: Ex ipsis exaltavit et magnificavit Deus, et ex ipsis posuit in numerum dierum: et omnes homines de solo et ex terra unde creatus est Adam.
+   - LXX: ἀπʼ αὐτῶν ἀνύψωσε καὶ ἡγίασε, καὶ ἐξ αὐτῶν ἔθηκεν εἰς ἀριθμὸν ἡμερῶν.
+- **33:27** 1738: G.  fubigunt .-  item  malum  ferunm / neruns  et  formenta.     Adhibe  cum  % | 1750: G. fubigunt: item malum ferum / 2$ neruus et tormenta,  Adhibe eum
+   - Latin: Jugum et lorum cervicem duram subigunt: item malum servum nervus et tormenta.
+   - 1738: Iugum et lorum ceruicem L. duram G. subigunt: item malum seruum neruus et tormenta.
+   - Vulgate: Jugum et lorum curvant collum durum, et servum inclinant operationes assiduæ. Servo malevolo tortura et compedes: mitte illum in operationem, ne vacet:
+   - LXX: Ζυγὸς καὶ ἱμὰς κάμψουσι τράχηλον, καὶ οἰκέτῃ κακούργῳ στρέβλαι καὶ βάσανοι.
+- **33:30** 1750: 3tceias, Si tibi L, fidelis G. feruus / 
+   - Latin: Sic tamen, ut ne sis nimius in ullum corpus, neve quid sine judicio facias.
+   - 1738: Sic tamen, vt ne sis nimius in vllum corpus, neue quid sine iudicio facias.
+   - LXX: Καὶ μὴ περισσεύσῃς ἐν πάσῃ σαρκὶ, καὶ ἄνευ κρίσεως μὴ ποιήσῃς μηδέν.
+- **33:31** 1738: cias.      Si  tibi  L.  fidelis  G.  fcruui  3 / eft ,  fit  eadem  conditione ,  qua  es
+   - Latin: Si tibi fidelis servus est, sit eadem conditione, qua es tu, quoniam consanguineum eum comparasti.
+   - 1738: Si tibi L. fidelis G. seruus est, sit eadem conditione, qua es tu, quoniam consanguineum eum comparasti.
+   - Vulgate: Si est tibi servus fidelis, sit tibi quasi anima tua: quasi fratrem sic eum tracta, quoniam in sanguine animæ comparasti illum.
+   - LXX: Εἰ ἔστι σοι οἰκέτης, ἔστω ὡς σὺ, ὅτι ἐν αἵματι ἐκτήσω αὐτόν.
+- **34:3** 1738: deta  L.  falfis  G.  fomniis.  m  Aliquid . / alicuius  fimile  eft  fomniorum  vifio, | 1750: deta L. falfis G. fomniis, Aliquid / alicuius fimile eft fomniorutn vifio;
+   - Latin: Aliquid alicujus simile est somniorum visio, contra formam effigies formae.
+   - 1738: Aliquid alicuius simile est somniorum visio, contra formam effigies formæ.
+   - Vulgate: Hoc secundum hoc visio somniorum, ante faciem hominis similitudo hominis.
+   - LXX: Τοῦτο κατὰ τούτου ὅρασις ἐνυπνίων, κατέναντι πρωσώπου ὁμοίωμα προσώπου.
+- **34:12** 1750: Dei beneficio, G. Reuerentitum / Dominum fpiritus Viuet: quando-
+   - Latin: Saepe de vita periclitatus, per haec evasi, Dei beneficio.
+   - 1738: Sæpe de vita periclitatus, per hæc euasi, L. Dei beneficio. G.
+   - Vulgate: Aliquoties usque ad mortem periclitatus sum horum causa, et liberatus sum gratia Dei.]
+   - LXX: Πλεονάκις ἕως θανάτου ἐκινδύνευσα, καὶ διεσώθην τούτων χάριν.
+- **34:13** 1738: Dei  benefkio.      G.  Reuerentium / Dominum  fpiritus  viuet:  quando-
+   - Latin: Reverentium Dominum spiritus vivet: quandoquidem eorum spes in ipsorum servatore sita est.
+   - 1738: Reuerentium Dominum spiritus viuet: quandoquidem eorum spes in ipsorum seruatore sita est.
+   - Vulgate: [Spiritus timentium Deum quæritur, et in respectu illius benedicetur.
+   - LXX: Πνεῦμα φοβουμένων Κυρὶον ζήσεται, ἡ γὰρ ἐλπὶς αὐτῶν ἐπὶ τὸν σώζοντα αὐτούς.
+- **34:20** 1738: Dominus.  G.  Non  ma£his  fit  Su- / premus  impiorum  libaminibus ,  L.
+   - Latin: sed solis integritatis justitiaeque viam tenentibus adest Dominus.
+   - 1738: sed solis integritatis iustitiæque viam tenentibus adest Dominus. G.
+   - Vulgate: Dominus solus sustinentibus se in via veritatis et justitiæ.
+- **34:21** 1738: G.  necob  facrificiorum  multitudi- / ;  nem  peccatis  dat  veniam.    0  Filium | 1750: 21 Dominus. G. Non mactus fit Su- / premus impiorum libaminibus, L.
+   - Latin: Non mactus fit Supremus impiorum libaminibus, nec injustorum donaria respicit, nec ob sacrificiorum multitudinem peccatis dat veniam.
+   - 1738: Non mactus fit Supremus impiorum libaminibus, L. nec iniustorum donaria respicit, G. nec ob sacrificiorum multitudinem peccatis dat veniam.
+   - Vulgate: Dona iniquorum non probat Altissimus, nec respicit in oblationes iniquorum, nec in multitudine sacrificiorum eorum propitiabitur peccatis.
+   - LXX: Οὐκ εὐδοκεῖ ὁ ὕψιστος ἐν προσφοραῖς ἀσεβῶν, οὐδὲ ἐγ πλήθει θυσιῶν ἐξιλάσκεται ἁμαρτίας.
+- **34:22** 1750: G. nec ob facrificiorum multi:udi- / 22 nem peccatis dat veniam. Filium,
+   - Latin: Filium praesente patre, mactat, qui sacra facit ex bonis pauperum.
+   - 1738: Filium præsente patre, mactat, qui sacra facit ex bonis pauperum.
+   - Vulgate: Qui offert sacrificium ex substantia pauperum, quasi qui victimat filium in conspectu patris sui.
+   - LXX: Θύων υἱὸν ἔναντι τοῦ πατρὸς αὐτοῦ, ὁ προσάγων θυσίαν ἐκ χρημάτων πενήτων.
+- **35:18** 1750: tu G. fundentem viduam non con- / temnet. Nimirum defcendentes 1$
+   - Latin: Nimirum descendentes per viduae genas lacrimae de eo expostulant, qui eas excutit.
+   - 1738: Nimirum descendentes per viduæ genas lacrimæ de eo expostulant, qui eas excutit. L.
+   - Vulgate: Nonne lacrimæ viduæ ad maxillam descendunt, et exclamatio ejus super deducentem eas?
+   - LXX: Οὐχὶ δάκρυα χήρας ἐπὶ σιαγόνα καταβαίνει, καὶ ἡ καταβόησις ἐπὶ τῷ καταγαγόντι αὐτά;
+- **35:20** 1738: ao  minus.  6.  Qui  L.  Deum  G.  colir, / is  fauorabiliter  admittitur,  eiusque | 1750: minus. G. Qui L. Deum G. colit, 29 / is fauorabiliter admittitur, eiusque
+   - Latin: Qui Deum colit, is favorabiliter admittitur, ejusque supplicatio ad usque nubila pertingit.
+   - 1738: Qui L. Deum G. colit, is fauorabiliter admittitur, eiusque supplicatio ad vsque nubila pertingit.
+   - Vulgate: Qui adorat Deum in oblectatione suscipietur, et deprecatio illius usque ad nubes propinquabit.]
+   - LXX: Θεραπεύων ἐν εὐδοκίᾳ δεχθήσεται, καὶ ἡ δέησις αὐτοῦ ἕως νεφελῶν συνάψει.
+- **36:2** 1738: fx  non  funt.  G.  incnte,  Z.  vt  intelli- / gant,  nullum  practerte  Deum  esfe, | 1750: men oftendc, G. metumque tui 7 / cunctis gentibus. L. quae tui ftudio-
+   - Latin: metumque tui cunctis gentibus. quae tui studiosae non sunt. incute, ut intelligant, nullum praeter te Deum esse, atque ita tua praedicetur amplitudo.
+   - 1738: metumque tui cunctis gentibus. L. quæ tui studiosæ non sunt. G. incute, L. vt intelligant, nullum præter te Deum esse, atque ita tua prædicetur amplitudo. G.
+   - Vulgate: et immitte timorem tuum super gentes quæ non exquisierunt te, ut cognoscant quia non est deus nisi tu, et enarrent magnalia tua.
+   - LXX: καὶ ἐπίβαλε τὸν φόβον σου ἐπὶ πάντα τὰ ἔθνη.
+- **36:3** 1738: do.  G.     Intenta  manum  istam  gen- a / tibus alienis ,  quo  tuam vidcant  po- * | 1750: 3 do. G. Intenta manum iftam gen: / tibus alienis, quo tuam videant po-
+   - Latin: Intenta manum istam gentibus alienis, quo tuam videant potentiam.
+   - 1738: Intenta manum istam gentibus alienis, quo tuam videant potentiam.
+   - Vulgate: Alleva manum tuam super gentes alienas, ut videant potentiam tuam.
+   - LXX: Ἔπαρον τὴν χεῖρά σου ἐπὶ ἔθνη ἀλλότρια, καὶ ἰδέτωσαν τὴν δυναστείαν σου.
+- **36:12** 1738: prxdicent,  G.  easque  vtolimpos- / fide.     Miferere  populi ,  Domine,  1 | 1750: praedicent, G. casque vt olim pof- / i2fide. Miferere- populi, Domine,
+   - Latin: Miserere populi, Domine, ex tuo nomine adpellati, et Israelitae, quem primogeniti loco habuisti.
+   - 1738: Miserere populi, Domine, ex tuo nomine adpellati, et Israelitæ, quem primogeniti loco habuisti.
+   - Vulgate: Miserere plebi tuæ, super quam invocatum est nomen tuum, et Israël quem coæquasti primogenito tuo.
+   - LXX: Ἐλέησον λαὸν, Κύριε, κεκλημένον ἐπʼ ὀνόματί σου, καὶ Ἰσραὴλ ὃν πρωτογόνῳ ὡμοίωσας.
+- **36:18** 1738: in  virtutis  viam  dirige ,  G.  vt  intel- / Ugant,  quicumque  vsquam  terra- | 1750: invirtutis viam dirige, G. vt intel- / ligant, quicumque vsquam terra-
+   - Latin: et nos in virtutis viam dirige, ut intelligant, quicumque usquam terrarum sunt, te dominum esse Deum sempiternum.
+   - 1738: et nos in virtutis viam dirige, G. vt intelligant, quicumque vsquam terrarum sunt, te dominum esse Deum sempiternum.
+   - Vulgate: secundum benedictionem Aaron de populo tuo: et dirige nos in viam justitiæ, et sciant omnes qui habitant terram quia tu es Deus conspector sæculorum.]
+- **36:25** 1738: -Qui  L.  bonam  G.  vxorem  naclus / '  ert ,  principium  habet  facultatum,
+   - Latin: Qui bonam uxorem nactus est, principium habet facultatum, adjutorem sibi accommodatum, et columnam, in qua conquiescat.
+   - 1738: Qui L. bonam G. vxorem nactus est, principium habet facultatum, adiutorem sibi accommodatum, et columnam, in qua conquiescat.
+   - Vulgate: Qui possidet mulierem bonam inchoat possessionem: adjutorium secundum illum est, et columna ut requies.
+   - LXX: Ὁ κτώμενος γυναῖκα ἐνάρχεται κτήσεως, βοηθὸν κατʼ αὐτὸν καὶ στύλον ἀναπαύσεων.
+- **37:13** 1738: ligiofo ,  de  iuftitia  cum  iniufto ,  G. / cum  femina  de  eius  pellice,  cum  ti-
+   - Latin: De sanctitate cum irreligioso, de justitia cum injusto, cum femina de ejus pellice, cum timido de bello, cum mercatore de permutatione, cum emtore de venditione, cum sordido de referenda gratia,
+   - 1738: De sanctitate cum irreligioso, de iustitia cum iniusto, G. cum femina de eius pellice, cum timido de bello, cum mercatore de permutatione, cum emtore de venditione, cum sordido de referenda gratia,
+   - Vulgate: Cum viro irreligioso tracta de sanctitate, et cum injusto de justitia, et cum muliere de ea quæ æmulatur, cum timido de bello, cum negotiatore de trajectione, cum emptore de venditione, cum viro livido de gratiis agendis,
+   - LXX: Μετὰ γυναικὸς περὶ ἀντιζήλου αὐτῆς, καὶ μετὰ δειλοῦ περὶ πολέμου· μετὰ ἐμπόρου περὶ μεταβολίας, καὶ μετὰ ἀγοράζοντος περὶ πράσεως· μετὰ βασκάνου περὶ εὐχαριστίας, καὶ μετὰ ἀνελεήμονος περὶ χρηστοηθείας· μετὰ ὀκνηροῦ περὶ παντὸς ἔργου, καὶ μετὰ μισθίου ἐφεστίου περὶ συντελείας, οἰκέτῃ ἀργῷ περὶ πολλῆς ἐργασίας· μὴ ἔπεχε ἐπὶ τούτοις περὶ πάσης συμβουλίας.
+- **37:17** 1738: mi  confilium  L.  tecum  G.  inftitue : / nam  eo  nemo  tibi  fidelior,    (foletig | 1750: mi confilium L.tecum G. inftitue: / 18 nam. eo nemo tibi fidelior, (folet
+   - Latin: Animi consilium tecum institue: nam eo nemo tibi fidelior,
+   - 1738: Animi consilium L. tecum G. institue: nam eo nemo tibi fidelior,
+   - Vulgate: Cor boni consilii statue tecum: non est enim tibi aliud pluris illo.
+   - LXX: Καὶ βουλὴν καρδίας στῆσον, οὐ γάρ ἐστί σοι πιστότερος αὐτῆς·
+- **38:8** 1738: malagmata  ad  valetudinem,  G.  t  nee / vllus  eft  eius  operum  modus :  ea  eft
+   - Latin: Ex his et compositiones facit seplasiarius, ad suavitatem, et malagmata ad valetudinem, nec ullus est ejus operum modus: ea est ab illo per orbem prosperitas.
+   - 1738: Ex his et compositiones facit seplasiarius, L. ad suauitatem, et malagmata ad valetudinem, G. nec vllus est eius operum modus: ea est ab illo per orbem prosperitas.
+   - Vulgate: Pax enim Dei super faciem terræ.
+   - LXX: Μυρεψὸς ἐν τούτοις ποιήσει μίγμα, καὶ οὐ μὴ συντελέσῃ ἔργα αὐτοῦ, καὶ εἰρήνη παρʼ αὐτοῦ ἐστιν ἐπὶ προσώπου τῆς γῆς.
+- **39:27** 1738: eumnoncurant,G.ficutolinUaquas /  | 1750: cum non curant, G. ficut olim aquas / 28 conuertit in falfuginem. Eius viae
+   - Latin: Utque diluvium terram mersit, sic ejus iram sentient gentes, quae eum non curant, sicut olim aquas convertit in salsuginem.
+   - 1738: Vtque diluuium terram mersit, sic eius iram sentient gentes, L. quæ eum non curant, G. sicut olim aquas conuertit in salsuginem.
+   - Vulgate: Quomodo cataclysmus aridam inebriavit, sic ira ipsius gentes quæ non exquisierunt eum hæreditabit.
+   - LXX: Οὕτως ὀργὴν αὐτοῦ ἔθνη κληρονομήσει, ὡς μετέστρεψεν ὕδατα εἰς ἅλμην.
+- **44:15** 1738: inparadifum  G.  translatus  eft,  ex- / emplum  emendandae  vitae  faccnlis. | 1750: in paradifum G. translatus eft, cx- / emplum emendandae vitae faeculis.
+   - Latin: Henochus Deo placuit, et in paradisum translatus est, exemplum emendandae vitae saeculis.
+   - 1738: Henochus Deo placuit, et L. in paradisum G. translatus est, exemplum emendandæ vitæ sæculis.
+   - Vulgate: [Enoch placuit Deo, et translatus est in paradisum, ut det gentibus pœnitentiam.
+   - LXX: Ἐνὼχ εὐηρέστησε Κυρίῳ, καὶ μετετέθη ὑπόδειγμα μετανοίας ταῖς γενεαῖς.
+- **47:10** 1750: poteftatem dediflet, G. toto pecto- / re celebrau:t omauitque, et can- 11
+   - Latin: Creatorem suum Deum, qui sibi adversus hostes potestatem dedisset, toto pectore celebravit amavitque,
+   - 1738: Creatorem suum L. Deum, qui sibi aduersus hostes potestatem dedisset, G. toto pectore celebrauit amauitque,
+   - Vulgate: De omni corde suo laudavit Dominum: et dilexit Deum, qui fecit illum, et dedit illi contra inimicos potentiam:
+- **48:2** 1738: praecepta  fustinere  non  posfent.  G. / Is  Domini  iusfu  cxlum  continuit, | 1750: praecepta fuftinere non poffent. G. / 
+   - Latin: qui eis gravem invexit famem, eosque severitate sua redegit ad paucos, quod Domini praecepta sustinere non possent.
+   - 1738: qui eis grauem inuexit famem, eosque seueritate sua redegit ad paucos, L. quod Domini præcepta sustinere non possent. G.
+   - Vulgate: Qui induxit in illos famem: et irritantes illum invidia sua pauci facti sunt: non enim poterant sustinere præcepta Domini.
+   - LXX: ὃς ἐπήγαγεν ἐπʼ αὐτοὺς λιμὸν, καὶ τῷ ζήλῳ αὐτοῦ ὠλιγοποίησεν αὐτούς.
+- **48:23** 1738: bus  eos  dedidit,    fed  G.  interprete  23 / Z.fanclovateG.  liberauit,  concifis | 1750: bus eos dedidit, fed G. interprete 28 / L. fancto vate G. liberauit; concifis | 1750: L. fancto vate G. liberauit; concifis / Aflyriorum caftris, et a Domini
+   - Latin: sed interprete sancto vate liberavit, concisis Assyriorum castris, et a Domini angelo profligatis.
+   - 1738: sed G. interprete L. sancto vate G. liberauit, concisis Assyriorum castris, et a Domini angelo profligatis.
+   - Vulgate: Dejecit castra Assyriorum, et contrivit illos angelus Domini:
+   - LXX: Ἐπάταξε τὴν παρεμβολὴν τῶν Ἀσσυρίων, καὶ ἐξέτριψεν αὐτοὺς ὁ ἄγγελος αὐτοῦ.
+- **49:13** 1738: dam  quafi  figillum  in  L.  Israelis  G. / I4manudextra:     item  Iofuam  Iofe-
+   - Latin: Zorobabelem vero quo pacto praedicem? qui fuerit quoddam quasi sigillum in Israelis manu dextra:
+   - 1738: Zorobabelem vero quo pacto prædicem? qui fuerit quoddam quasi sigillum in L. Israelis G. manu dextra:
+   - Vulgate: [Quomodo amplificemus Zorobabel? nam et ipse quasi signum in dextera manu:
+   - LXX: Πῶς μεγαλύνωμεν τὸν Ζοροβάβελ; καὶ αὐτὸς ὡς σφραγὶς ἐπὶ δεξιᾶς χειρός.
+- **49:14** 1750: dem quafi figillum in L. Hfraélis G. / t410anu dextra: item Iofuam Iofe-
+   - Latin: item Josuam Josedeci filium, qui tempore suo instauravere templum,
+   - 1738: item Iosuam Iosedeci filium, qui tempore suo instaurauere templum,
+   - Vulgate: sic et Jesum filium Josedec, qui in diebus suis ædificaverunt domum, et exaltaverunt templum sanctum Domino, paratum in gloriam sempiternam.
+   - LXX: Οὕτως Ἰησοῦς υἱὸς Ἰωσεδέκ· οἳ ἐν ἡμέραις αὐτῶν ᾠκοδόμησαν οἴκον, καὶ ἀνύψωσαν λαὸν ἅγιον Κυρίῳ ἡτοιμασμένον εἰς δόξαν αἰῶνος.
+- **50:8** 1750: na L. lucet, G. vt fol Supremi / templum colluftrans, vtque iris in
+   - Latin: ut sol Supremi templum collustrans, utque iris in splendidis refulgens nubibus:
+   - 1738: vt sol Supremi templum collustrans, vtque iris in splendidis refulgens nubibus:
+   - Vulgate: et quasi sol refulgens, sic ille effulsit in templo Dei.
+   - LXX: ὡς ἥλιος ἐκλάμπων ἐπὶ ναὸν ὑψίστου, καὶ ὡς τόξον φωτίζον ἐν νεφέλαις δόξης·
+- **51:28** 1738: tiam: G.    ceruicem  iugo  fubdite, / et   animo   doclrinam    admittite,
+   - Latin: cervicem jugo subdite, et animo doctrinam admittite, quam invenire in promtu est.
+   - 1738: ceruicem iugo subdite, et animo doctrinam admittite, quam inuenire in promtu est.
+   - Vulgate: et collum vestrum subjicite jugo: et suscipiat anima vestra disciplinam: in proximo est enim invenire eam.
+   - LXX: Τὸν τράχηλον ὑμῶν ὑπόθετε ὑπὸ ζυγὸν, καὶ ἐπιδεξάσθω ἡ ψυχὴ ὑμῶν παιδείαν, ἐγγύς ἐστιν εὑρεῖν αὐτήν.

@@ -211,8 +211,8 @@ class Indents(unittest.TestCase):
         self.assertEqual(orig.marked_anchor({**edit, "op": "merge", "anchor": ""}, usfm)["anchor"], "")
 
     def test_opening_word_beside_a_drop_capital(self):
-        self.assertEqual([orig.opening_word(w) for w in ("AVditionem", "AD", "Tvm", "CVm", "DEstinaui", "PRINCIPIO", "Igitur")],
-                         ["Auditionem", "Ad", "Tum", "Cum", "Destinaui", "PRINCIPIO", "Igitur"])
+        self.assertEqual([orig.opening_word(w) for w in ("AVditionem", "AD", "Tvm", "CVm", "DEstinaui", "PRINCIPIO", "Igitur", "ODeus", "OMnis")],
+                         ["Auditionem", "Ad", "Tum", "Cum", "Destinaui", "PRINCIPIO", "Igitur", "O Deus", "Omnis"])
 
 
 class ParagraphRowsInsideAVerse(unittest.TestCase):

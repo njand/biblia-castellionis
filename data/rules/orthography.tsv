@@ -491,7 +491,8 @@ eumdem	eundem	word	approved	decision 52 (Nathan, 2026-11-12): data/review/nd-for
 crucifig	cruci fig	stem	approved	decision 52 (Nathan, 2026-11-12): Gaffiot 'crucīfīgō ou mieux crucī fīgō', Lewis & Short 'better separated'
 crucifix	cruci fix	stem	approved	decision 52 (Nathan, 2026-11-12): as crucifig → cruci fig
 dextera	dextra	stem	approved	one stem for the right hand: Golden Age dextr- 508 : dexter- 95 (Cicero 20 : 18; Caesar 59 : 0); data/review/printed-text-flags.md §4 (Nathan, 2026-11-13)
-dexteri	dextri	stem	approved	the same (dextrī, dextrīs)
+dexteri	dextri	word	approved	the same (dextrī); narrowed from a stem 2026-12-13, which also caught dexteritās (Sir 49:3)
+dexteris	dextris	word	approved	the same (dextrīs); split from the stem row above, 2026-12-13
 dextero	dextro	stem	approved	the same (dextrō, dextrōs)
 dexteru	dextru	stem	approved	the same (dextrum)
 misertus	miseritus	word	approved	misereor's participle: neither form in Golden Age authors; miseritus the earlier (the Senecas, Quintilian) and Gaffiot's; data/review/printed-text-flags.md §3 (Nathan, 2026-11-13)
@@ -1280,3 +1281,18 @@ adspectui	aspectui	word	approved	adspec- → aspec- by assimilation-classical.md
 adpellarent	appellarent	word	approved	adpel- → appel- by assimilation-classical.md (Nathan, 2026-11-30), its key's decision assim; Wisdom phase 2, the proofreader p1 (Claude, 2026-12-12, decision 30's standing rule)
 adlectum	allectum	word	approved	adlec- → allec- by assimilation-classical.md (Nathan, 2026-11-30), its key's decision assim; Wisdom phase 2, the proofreader p1 (Claude, 2026-12-12, decision 30's standing rule); the settled text has allēctus 4×
 intelligamque	intellegamque	word	approved	decision 37: intelleg- (as intelligam, intelligamus); Wisdom phase 2, the proofreader p1 (Claude, 2026-12-12, decision 30's standing rule)
+tentabit	temptabit	word	approved	decision 37: tempto, as the tentavit, tentabat rows (Claude, 2026-12-13, Sirach 13:14; proofreader p1)
+intelligentis	intellegentis	word	approved	decision 37: intelleg-, as the intelligens rows (Claude, 2026-12-13, Sirach 21:17; proofreader p1)
+contemtim	contemptim	word	approved	-mps-/-mpt-, as the contemtis, contemto rows (Claude, 2026-12-13, Sirach 23:13, decision 30's standing rule; proofreader p1)
+emtionem	emptionem	word	approved	-mpt-, as the approved emtor, redemtio rows (Gaffiot ēmptiō); Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+redemtiones	redemptiones	word	approved	-mpt-, as the approved redemtio, redemtionis; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+caussabitur	causabitur	word	approved	decision 37: causa, as the approved caussa, caussam rows; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+adspexerit	aspexerit	word	approved	decision 37/89: ad- assimilated, as the approved adspexi, adspexit, adspexisset; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+teipso	te ipso	word	approved	decision 51, as the approved teipsum → te ipsum (the settled tē ipsō 4×); Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+adcubans	accubans	word	approved	decision 89: ad- + c assimilated, as the approved adcumbes (the settled accub-/accumb- only); Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+adcumbe	accumbe	word	approved	decision 89, as the approved adcumbes; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+adcumbito	accumbito	word	approved	decision 89, as the approved adcumbes; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+neglige	neglege	word	approved	decision 42: neglegō, as the approved negligere, negligas; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+negligito	neglegito	word	approved	decision 42: neglegō, as the approved negligere, negligas; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+adparatus	apparatus	word	approved	decision 37: ad- assimilated, as the approved adparatu, adparatum; Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)
+promtu	promptu	word	approved	-mpt-, as the approved promtuarium, promtiores (Gaffiot promptū); Sirach, proofreaders p1/p2 (Claude, 2026-12-13, decision 30's standing rule)

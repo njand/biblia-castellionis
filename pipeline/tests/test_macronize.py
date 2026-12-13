@@ -102,6 +102,7 @@ class Finish(unittest.TestCase):
                          ["Abius", "Abium", "adjumentum", "tenuium", "cujus", "Gaius"])
         # the name Uel keeps its vowel U only with its capital; lower-case uel is the word vel
         self.assertEqual([macronize.jv(w) for w in ("Uel", "Ūēl", "uel", "Uelut")], ["Uel", "Ūēl", "vel", "Velut"])
+        self.assertEqual(macronize.jv("Euergetae"), "Euergetae")          # Εὐεργέτης, Sir 0:8
 
 
 class Normalize(unittest.TestCase):

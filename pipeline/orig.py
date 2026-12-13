@@ -874,7 +874,8 @@ def from_read_lines(book, chapters, source, edits=()):
     keep, on = [], False
     for row in rows:
         if m := re.match(r"\\c (\d+)$", row[3].strip()):
-            on = int(m.group(1)) in chapters
+            # a prologue before chapter 1 is \c 0 (Sirach's translator's preface, `ocrdraft.draft_from_ocr`)
+            on = int(m.group(1)) in chapters or (int(m.group(1)) == 0 and 1 in chapters)
         if on:
             keep.append(row)
     leaves = sorted({int(r[0]) for r in keep if str(r[0]).isdigit()})
@@ -1164,8 +1165,9 @@ def opening_word(word):
     capital V (Auditionem, Ad, Cum; Nathan, 2026-11-15, data/review/exod31-40-orig.md). A word wholly in capitals
     beyond two letters (PRINCIPIO, PRIMVM, a book's first word) is the print's own convention and is kept. A drop
     capital O before a word in small capitals is the interjection, set tight (1738 Ps 79:1 *ODeus*, 84:1
-    *OAmabiles*: O Deus, O amabiles, as `ocrdraft.drop_capital`); *OVate* is one word."""
-    if re.match(r"^O[A-UW-Z][a-z]", word):
+    *OAmabiles*: O Deus, O amabiles, as `ocrdraft.drop_capital`); *OVate* and *OMnis* (Sirach 1:1) are one word."""
+    from pipeline import ocrdraft
+    if re.match(r"^O[A-UW-Z][a-z]", word) and ocrdraft._word_start(word[1:]):
         rest = word[1:]
         return "O " + (rest if re.match(r"(?:Deu|Dom|Iou|Jov)", rest) else rest[0].lower() + rest[1:])
     if re.match(r"^[A-Z]{2,}[a-zæœàèìòùáéíóú]", word) or re.match(r"^[A-Z]v[a-z]", word) or \

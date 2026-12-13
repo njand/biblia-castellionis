@@ -112,8 +112,9 @@ def parse(usfm, info):
             continue
         if marker == "c":
             number = int(rest)
-            if number != len(chapters) + 1:
-                fail(f"\\c {number} where chapter {len(chapters) + 1} was expected", line_no)
+            expected = chapters[-1].number + 1 if chapters else 1
+            if number != expected and not (number == 0 and not chapters):   # a chapter 0 may open a book: Sirach's
+                fail(f"\\c {number} where chapter {expected} was expected", line_no)  # translator's preface (decision 107)
             chapter, verse = Chapter(number, part=part), 0
             chapters.append(chapter)
             part = ""
@@ -161,6 +162,9 @@ def parse(usfm, info):
                 fail(f"text outside a paragraph: {stripped[:40]!r}", line_no)
             block = chapter.blocks[-1]
             if kind == "v":
+                if value == 0 and verse == 0:           # a printed heading numbered as verse 0 (text/orig/SIR.usfm 24:0,
+                    block.content.append(("v", value))  # 51:0, approved so; the edited text has \\d there, decision 107)
+                    continue
                 verse += 1
                 if value != verse:
                     fail(f"\\v {value} where verse {verse} was expected", line_no)
