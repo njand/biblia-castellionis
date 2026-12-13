@@ -1378,6 +1378,70 @@ From the notes reader (`data/review/wis1-19-phase2/notes.md` §A, §D). 1554 = M
   8:13–17, 11:4, 17:6–7); 1573 too ends chapter 7 with the Vulgate's and the Greek's 8:1 (*quin ea ab extremo ad extremum valentior
   pertingat*, its 7:30; canvas 451).
 
+### Sirach in 1738 (phase 1 transcription, 2026-12-13)
+
+From the sixteen readers of 1738's leaves 772–818 (`data/review/sir1-51-readers/`, `data/review/sir1-51-transcription.md`), read on
+the page images (archive.org); 1750's pages (its margin numbers) seen where 1738's gutter hides them. 1554 and 1573 not yet examined.
+
+- **Title and place.** 772, after Wisdom's end and an ornament: *ECCLESIASTICVS, / SIVE / SAPIENTIA IOSVAE / SIRACHI FILII.* in three
+  sizes; ends on 818 with 51:32, the last footnotes and a woodcut tailpiece; no FINIS or colophon; Isaiah (*VATES.*) on 819.
+- **Castellio's notice** below the title: *Quæ sunt inclusa his duabus notis (.) non in omnibus exstant græcis exemplaribus. Neque
+  tamen id vbique notauimus, præsertim vbi eadem latine exstant.* His parentheses mark what is not in all Greek copies (62 in the
+  book), alongside his *L.* … *G.* marks (passages from the Latin; one *H.*, at 3:5).
+- **The translator's preface** (*INTERPRETIS GRAECI PRAEFATIO.*) printed as text, numbered 1–9 in the margin; the Vulgate and the
+  Greek fold it into 1:1.
+- **Headings inside the text**: *Sapientiæ laudatio.* above 24:1 (the Greek's *Σοφίας αἶνος*) and *Iosuæ Sirachi filii precatio.*
+  above 51:1. Each chapter has an italic summary under *CAPVT* (not text, decision 67).
+- **Numbering**: neither the Vulgate's nor the Greek's (1,559 verses; Vulgate 1,592, Brenton 1,392); the Vulgate's order of
+  chapters; 1750's margin numbers agree with 1738's wherever both are seen.
+- **144 footnotes**, glosses, Latin and Hebrew readings and cross-references; at 45:31 (*i)*) Castellio says he put the passage
+  together from the Greek and the Latin because the text is badly corrupted. 1750 prints none of them. They are Castellio's
+  margins, found in 1573 and 1554 (next section).
+- **1750** follows 1738 line for line on the pages compared, in its own spelling (*Israëlitis*, *ae*), without the footnotes and
+  without 48:17's indent.
+
+### Ecclesiasticus in 1554 and 1573 (phase 2 notes search, 2026-12-13)
+
+From the notes reader (`data/review/sir1-51-phase2/notes.md` §A, §C–§E). 1554 = MDZ bsb10196330, hOCR of canvases 396–425 and 840–846
+(the annotations); 1573 = MDZ bsb10141277, hOCR of canvases 457–487; canvases found by the search API (*concinnaui*, *duabus notis*,
+*exemplaribus*, *intelligo*). **Page images seen** for 29:15 (1554 canvas 410, 1573 canvas 473, 1738 leaf 799), 17:30 (1573 canvas
+466, 1738 leaf 787), 38:37–38 (1554 canvas 414, 1573 canvas 477) and 50:31–32 (1554 canvas 420); everything else from the OCR
+(unverified on the page).
+
+- **Castellio's word on the book.** The *Ad lectores admonitio* names *Ecclesiastico* among the books not extant in Hebrew and so
+  translated from the Greek, the Latin's additions marked *L.* … *G.* (quoted in the Judith section above).
+- **The notice on brackets**, under the title in both, as in 1738: *Quæ sunt inclusa his duabus notis … non in omnibus extant Græcis
+  exemplaribus. Neque tamen id ubique notauimus, præsertim ubi eadem Latinè extant.* 1554 (canvas 396) prints the sign as *[ ]* and sets
+  square brackets in the text (*[ Domini me-/tus … arcet ]*, *[ Sexto loco mentem … ]*, canvases 397–404); 1573 (canvas 457) as *( . )*
+  and sets a parenthesis with a point (*( . Sexto loco …. )*, canvases 458–466), keeping the plain parenthesis for an aside (463 *A
+  malefico ( fabricatur enim mala ) caueto*). 1738 sets both kinds as plain parentheses, so the two cannot be told apart from it. The
+  bracketed passages are the longer Greek text's (e.g. 1:26, 17:5, 26:23–31, 50:31–32), and 24:41 *sapientia* (from the Latin).
+- **The same marks.** *L.* … *G.* in both where looked at (1:2–10, 17:29–30, 24:41, 29:15). At 3:5 both print *G.* (1554 canvas 397,
+  1573 canvas 458): 1738's one *H.* is a misprint.
+- **1738's footnotes are Castellio's margins**: found in 1573 (10:9 *id transposuimus*, 10:10 *locum puto deprauatum*, 13:5, 13:11 *Hanc
+  sententiam non intelligo*, 45:31 *… ex Græco simul & Latino concinnaui, vel potui … deprauata*; canvases 462, 464, 481) and in 1554
+  (10:9, canvas 400). 1738 reletters them by leaf. Not compared note by note.
+- **One annotation**, on 15:8 (*At veraces per eam tantum consequuntur*): his conjecture that the Latin's *inuenientur* renders
+  *εὑρεθήσονται*, "to attain", as Hebrew *מצא*, Phil. 3. 1554 among the annotations (*IN ECCLESIASTICVM. EX CAP. XV.*, canvas 842,
+  between Ecclesiastes and Isaiah); 1573 as an *ANNOTATIO* under the text (canvas 465), the only one in the book. 1738 keeps its
+  asterisk at 15:8 and drops the annotation.
+- **Place and apparatus.** 1554: after Wisdom's end in the same column (canvas 396), title, notice, *Interpretis Græci Præfatio* (run
+  on, unnumbered), chapter 51 from canvas 420; no argument, no chapter summaries seen. 1573: canvases 457–484, Isaiah from 485; *IN
+  ECCLESIASTICVM Argumentum.* (*Sapientia unde. In parentes pietas …*; 1738 does not print it), the preface numbered 2–9, a summary
+  under each *CAPVT* (1738 keeps them as italic summaries; not compared), margin cross-references (*3 Reg. 3.12*, *Iacobi 1.5*,
+  *Rom. 11.34*, *Num. 25.13*, *1. Mach. 2.54*) that 1738 drops.
+- **Readings.** 29:15 *aſſeret* (both, images), which 1738 prints *adſeret* (image; the read lines had *adferet*). 17:30 *atqui hæc
+  quoque deficit, nedum ut nequiter cogitans caro & sanguis L. non refellatur* (1573 image, 1554 hOCR); 1738 moves *deficit* after
+  *cogitans* (image), a later printer's change. 38:37–38: 1554 (image) has two brackets, *[uerùm nec sententiam rogantur in
+  consultatione populi,]* and *[nec pro tribunalibus sedent,]*; 1573 (image) opens *( verùm* and prints *populi,.*; 1738 runs one
+  parenthesis from *verum* to *sedent*. 50:28 *montis Samariæ* in 1573 (canvas 484), as 1738 (1750 *montibus*).
+- **The ending.** 50:31–32 in both: the bracket closes after *Prædicetur Deus in perpetuum.*, and *Etiam atque etiam.* stands centred on
+  a line of its own (1554 canvas 420, image; 1573 canvas 484, hOCR): Castellio's rendering of the longer Greek's *Amen, amen* (the KJV
+  1611's *who giueth wisedome to the godly: blessed be the Lord for euer. Amen. Amen.*, seen in freely-given.org's parallel). 1738 runs
+  it on in lower case.
+- **Verse numbers**: 1573's are 1738's where looked at (1:2–13, 3:4–7, 17:29–31, 24:39–43, 29:14–16, 38:34–38, 50:27–32); 1554 prints
+  none in the text.
+
 ### Proverbs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-02)
 
 From the notes readers (`data/review/prov1-31-phase2/notes-a.md` §H, chapters 1–15; reader B adds 16–31 below), the

@@ -138,6 +138,8 @@ class Modern(unittest.TestCase):
         self.assertEqual(ocrdraft.drop_capital("INterea populus"), "Interea populus")
         self.assertEqual(ocrdraft.drop_capital("EX hyacintho"), "Ex hyacintho")
         self.assertEqual(ocrdraft.drop_capital("Igitur"), "Igitur")
+        self.assertEqual(ocrdraft.drop_capital("ODeus"), "O Deus")
+        self.assertEqual(ocrdraft.drop_capital("OMnis sapientia"), "Omnis sapientia")   # Sirach 1:1
 
 
 class ToUsfm(unittest.TestCase):

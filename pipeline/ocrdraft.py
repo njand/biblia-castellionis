@@ -684,9 +684,10 @@ def modern_text(text, forms):
 
 def _word_start(word):
     """True if a word can begin so: a consonant before another consonant only as a Latin onset (pr, tr, cl, sc, ch …).
-    Judith 16:1 *ORdimini* is one word, Ordimini; Ps 79:1 *ODeus* the interjection and Deus."""
+    Judith 16:1 *ORdimini* is one word, Ordimini; Ps 79:1 *ODeus* the interjection and Deus; Sirach 1:1 *OMnis* one
+    word, Omnis (mn begins no word that follows the interjection)."""
     w = word.lower()
-    return w[0] in "aeiouy" or w[1] in "aeiouyhlr" or w[:2] in {"sc", "sp", "st", "sm", "sq", "gn", "ps", "pt", "tm", "mn", "x"}
+    return w[0] in "aeiouy" or w[1] in "aeiouyhlr" or w[:2] in {"sc", "sp", "st", "sm", "sq", "gn", "ps", "pt", "tm", "x"}
 
 
 def drop_capital(text):
@@ -749,7 +750,8 @@ def draft_from_ocr(osis, chapters):
     keep, on = [], False
     for row in read_lines(source):
         if m := re.match(r"\\c (\d+)$", row[3].strip()):
-            on = int(m.group(1)) in chapters
+            # a prologue before chapter 1 (Sirach's translator's preface, numbered 1-9 in 1738's margin) is \c 0
+            on = int(m.group(1)) in chapters or (int(m.group(1)) == 0 and 1 in chapters)
         if on:
             keep.append(row)
     return to_usfm(keep, header, wikisource_forms(), structure.bsb_rows(osis), osis), source

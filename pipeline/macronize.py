@@ -295,8 +295,9 @@ JV_KEEP = {"abius", "abium", "abii", "abio", "gaius", "gaio", "gaium", "gai",
            "tenuium", "tenuia", "tenuior", "tenuiores", "tenuiorem", "tenuiorum", "tenuioribus", "tenuiora"}
 # Names whose initial U is a vowel before a vowel, kept only with their capital (lower-case uel is vel):
 # Uel, Ezra 10:34 (אוּאֵל; ezra1-10-draft-fixes.md §3.3); and 3 Esdras' Jeuel (8:37, Γεουήλ) and Juel (9:34–35, Ἰουήλ),
-# whose u is a vowel (1738 Ieuel, Iuel; 1esd1-9-draft-fixes.md §6).
-JV_KEEP_NAMES = {"Uel", "Jeuel", "Juel"}
+# whose u is a vowel (1738 Ieuel, Iuel; 1esd1-9-draft-fixes.md §6); and Ptolemy's title Euergetēs (Εὐεργέτης, a diphthong;
+# 1738 Euergetæ, Sirach 0:8; sir1-51-draft-fixes.md §3).
+JV_KEEP_NAMES = {"Uel", "Jeuel", "Juel", "Euergetae", "Euergetes", "Euergetæ"}
 UNMARK = str.maketrans("āēīōūȳĀĒĪŌŪȲ", "aeiouyAEIOUY")
 # Hidden quantities Gaffiot marks that the edition does not (decision 80, data/review/usque.md): the u of usque
 # and its compounds is short, with Wiktionary and Macronizer (hūcusque keeps hūc's ū).
