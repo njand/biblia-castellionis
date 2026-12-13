@@ -1,0 +1,51 @@
+id	kinds	confidence	usfm	reason
+Num.25.3	punct	edge	\v 3 Atque ita cōnsuētūdinem habuērunt Isrāēlītæ cum Baalphegōre. Quārē īrātus in Isrāēlītās Jōva	no comma between subject Jōva and its verb jussit (25:4); edge: participle īrātus left unmarked
+Num.25.7	punct	high	\v 7 Quod cum vīdisset Phīnees, Eleāzarī fīlius, Aharōnis pontificis nepōs, surrēxit ex mediā turbā, correptōque jaculō,	detached apposition marked off; colon after the cum clause → ,
+Num.25.8	punct	high	\v 8 Isrāēlītam illum in prōstibulum cōnsecūtus, ambōs trānsverberāvit, tam Isrāēlītam quam mulierem, per ventrem ipsīus mulieris. Quō factō cohibita est clādēs Isrāēlītārum,	no comma in tam … quam of single words; verse-final colon before the ablative absolute of 25:9 → ,
+Num.25.11	punct	high	\v 11 “Phīnees, Eleāzarī fīlius, Aharōnis pontificis nepōs, suō illō ergā mē studiō, quod in Isrāēlītīs præstitit, meam ab iīs incandēscentiam āvertit, in causāque fuit, ut ego eōs meō impetū nōn omnīnō cōnficerem.	detached apposition marked off, as 25:7
+Num.25.12	punct	high	\v 12 Quamobrem dīc mē cum eō pācis inīre fœdus,	no comma before the accusative and infinitive
+Num.25.13	punct	high	\v 13 quod sit et ipsī et ejus posteritātī fœdus, perpetuī sacerdōtiī, quoniam suī Deī studiōsus, nūmen Isrāēlītīs propitiāvit.”	colon before dependent quoniam → ,
+Num.25.17	punct	high	\v 17 ut Madiānītās hostīliter īnfestārent, atque occīderent,	never ; before a dependent clause (quoniam, 25:18) → ,
+Num.26.2	punct	high	\v 2 ut summam subdūcerent omnis Isrāēlītārum multitūdinis, eōrum, quī vīcēsimum annum excēderent, per familiās, quīcumque Isrāēlītārum arma ferre possent.	relative clause marked off
+Num.26.3	punct	high	\v 3 Itaque eōs recēnsuērunt Mōsēs et Eleāzarus pontifex in campō Mōabīticō ad Jordānem Hierichūntium,	verse-final colon before the relative quī (26:4) → ,
+Num.26.5	punct	edge	\p \v 5 Ac Isrāēlītārum quidem, quī ex Ægyptō ēmigrārunt, Rūbēnis Isrāēlis prīmōgenitī fīliī fuērunt: Henōchus, auctor gentīlitātis Henōchiōrum; Phallus, Phallujōrum;	colon before the list (not comma between verb and subject); apposition marked off; list items with commas of their own take ; (with 26:6)
+Num.26.6	punct	edge	\v 6 Hesrōn, Hesrōniōrum; Carmis, Carmiōrum.	list continued from 26:5 in its form (name, clan; …); edge: could stay as is if 26:5 is left
+Num.26.9	punct	high	\v 9 Elīābī porrō Namūēl, Dāthān et Abīrāmus. Quī Dāthān et Abīrāmus fuērunt ex cōntiōnālibus in sēditiōne, quā grex illa Cōræ in Mōsem et Aharōnem, et porrō in Jōvam cōnspīrāvit, terrāque hiātū patefactā haustī sunt,	colon before the connecting relative → . with capital; verse-final colon before the cum clause (26:10) → ,
+Num.26.13	punct	high	\v 13 ā Zarā Zarāna, ā Saūlō Saūlīna.	verse-final colon before connecting relative Quārum → . (as 26:17/18)
+Num.26.14	punct	high	\v 14 Quārum Simeōniārum gentīlitātum fuērunt vīgintī duo mīllia ducentī.	capital after the new full stop (26:13)
+Num.26.19	punct	high	\p \v 19 Jūdæ fīliī fuērunt Ēr et Ōnān; sed hī quidem in Chananæā mortuī sunt.	no comma between verb and subject (cf. 26:8); colon before sed → ;
+Num.26.20	punct	high	\v 20 Ā quibus autem Jūdæ fīliīs ortæ sunt gentīlitātēs, hī sunt: Sēla, ā quō Sēlāna; Phārēs, ā quō Phārēsia; Zara, ā quō Zarāna.	colon before the list; items with commas of their own separated by ;
+Num.26.21	punct	high	\v 21 Phāris porrō fīliī fuērunt: Hesrōn, ā quō Hesrōnia; Hāmūl, ā quō Hāmūlia.	list items with commas of their own separated by ;
+Num.26.24	punct	high	\v 24 ā Jāsūbō Jāsūbīna, ā Simerōne Simerōnia.	verse-final colon before connecting relative Quārum → . (as 26:13)
+Num.26.25	punct	high	\v 25 Quārum Issācharis gentīlitātum recēnsītī sunt sexāgintā quattuor mīllia trecentī.	capital after the new full stop (26:24)
+Num.26.29	punct	high	\v 29 Manassis fīliī: Māchīr, ā quō Māchīriāna. Porrō Māchīr genuit Galaādum, ā quō Galaadīna.	colon before the list (as 26:21)
+Num.26.30	punct	high	\v 30 Galaadī fīliī fuērunt: Jeser, ā quō Jeserīna; Hēlecus, ā quō Hēlecia;	colon before the list, not comma between verb and subject; items with commas of their own separated by ;
+Num.26.31	punct	high	\v 31 Asrīēl, ā quō Asrīēlīna; Sechemus, ā quō Sechemia;	list items separated by ; (with 26:30)
+Num.26.32	punct	high	\v 32 Semīda, ā quō Semīdāna; Hēpher, ā quō Hēpheriāna.	list items separated by ; (with 26:30)
+Num.26.33	punct	high	\v 33 Salphaādus autem Hēphris fīlius nōn habuit fīliōs, sed fīliās, quārum nōmina sunt Maala, Nōa, Hegla, Melca et Thersa.	no comma between verb and subject (as 27:1)
+Num.26.40	punct	high	\v 40 Porrō Belæ fīliī fuērunt Aredus et Naaman: ab illō Arediāna, ab hoc Naamania.	no comma between verb and subject (cf. 26:8)
+Num.26.51	para	high	\p \v 51 Summa recēnsītōrum Isrāēlītārum est sescenta mīllia mīlle septingentī trīgintā.	the grand total turns from Naphtali's clans; NRSVue breaks here
+Num.26.54	punct	high	\v 54 ut quantō quīque vel plūrēs essent vel pauciōrēs, tantō vel plūs vel minus possidērent, prō ratiōne recēnsītōrum distribūtīs possessiōnibus:	no comma in a vel … vel pair of short members
+Num.26.59	punct	high	\v 59 Is Amrāmus uxōrem habuit nōmine Jacobedam, Lēvis fīliam, eī in Ægyptō nātam; ā quā Jacobedā Mōsem, Aharōnem et eōrum sorōrem Marīam sustulit.	colon before connecting relative (a main clause) → ;
+Num.26.62	punct	high	\v 62 Hōrum cēnsa sunt vīgintī tria mīllia, omnium marium, quī mēnsem excessissent. Neque enim cēnsī sunt inter Isrāēlītās, utpote inter quōs possessiōnēs nōn sunt sortītī.	relative clause marked off; colon before the dependent utpote quī clause → ,
+Num.26.64	punct	high	\v 64 in quibus nēmō fuit eōrum, quī ā Mōse et Aharōne sacerdōte cēnsī fuerant, cum in dēsertīs Sīnæ Isrāēlītās cēnsuērunt,	verse-final colon before dependent quoniam (26:65) → ,
+Num.26.65	punct	high	\v 65 quoniam dēcrēverat Jōva illōs esse in sōlitūdine moritūrōs, neque eōrum quemquam superfutūrum, exceptīs Cālēbō Jephonis et Jōsuā Nūnis fīliō.	no comma before the accusative and infinitive; none before et joining two names
+Num.27.1	punct	high	\p \v 1 Tum fīliæ Salphaādī, fīliī Hēphris, fīliī Galaadī, fīliī Māchīris, fīliī Manassis, dē Manassis Jōsēphī fīliī gentīlitāte: quārum fīliārum nōmina sunt Maala, Nōa, Hegla, Melca et Thersa:	no comma before et joining the last name (as 26:33)
+Num.27.3	punct	high	\v 3 ostendēruntque patrem suum mortuum esse in sōlitūdine, neque tamen in eōrum numerō fuisse, quī in Cōræ grege contrā Jōvam coīvissent, sed ob suum peccātum mortuum esse, neque fīliōs habuisse.	no comma before the accusative and infinitive; colon before sed → ,
+Num.27.4	punct	high	\v 4 Quāpropter nē suī illīus patris nōmen dē suā gente tollerētur, quoniam fīlium nūllum habēret, petere, ut sibi inter cōnsanguineōs suī patris darētur possessiō.	colon closing the nē/quoniam clauses before the main verb → ,
+Num.27.5	punct	high	\p \v 5 Hārum causam cum ad Jōvam retulisset Mōsēs,	verse-final colon closing a cum clause → ,
+Num.27.9	punct	high	\v 9 Quod sī fīliam nōn habeat, hērēditātem dent ejus frātribus.	sī clause closed by comma, not ;
+Num.27.10	punct	high	\v 10 Sī neque frātrēs habeat, ejus patris frātribus dent hērēditātem.	sī clause closed by comma, not ;
+Num.27.11	punct	high	\v 11 Quod sī nē patris quidem frātrēs sint, dent hērēditātem eī, quī dē ejus gente ad eum propinquitāte proximē accēdet, isque eam adītō. Atque hoc jūris īnstitūtum Isrāēlītæ tenentō, sīcut Mōsī Jōva præcēpit.”	sī clause closed by comma, not ;
+Num.27.13	punct	high	\v 13 eāque aspectā ad tuōs tū quoque concessūrus, ut concessit Aharōn frāter tuus,	verse-final colon before dependent quātenus (27:14) → ,
+Num.27.15	para	high	\p \v 15 Tum Mōsēs ita Jōvæ dīxit:	change of speaker: Moses answers the Lord's speech
+Num.27.17	punct	high	\v 17 quī et proficīscentibus et redeuntibus præeat, quī et ēdūcat et redūcat, nē sit Jōvæ multitūdō similis ovium pāstōre carentium.”	colon before dependent nē clause → ,
+Num.27.21	punct	high	\v 21 Atque ipse apud Eleāzarum pontificem adestō, quī prō eō rītū CLĀRITĀTIS ā Jōvā ōrāculum scīscitētur, ex cujus præscrīptō ipse ūnā cum omnibus Isrāēlītīs omnīque multitūdine et vādat et redeat.”	no comma between subject ipse … and verb (et … et)
+Num.27.22	punct	high	\p \v 22 Ergō Mōsēs fēcit, sīcut Jōva eī jussit, Jōsuamque adhibuit, et cōram Eleāzarō pontifice omnīque multitūdine stitit;	no comma before -que joining two words sharing cōram
+Num.28.2	punct	high	\v 2 “Præcipe Isrāēlītīs, ut mihi reī dīvīnæ dapāle mūnus suō tempore cūrent offerendum, ad mē odōre dēlīniendum;	verse-final colon before a second main clause (atque … dissere) → ;
+Num.28.3	punct	high	\v 3 atque apud eōs ita dissere: hujusmodī rem dīvīnam Jōvæ faciētis: agnōs anniculōs integrōs bīnōs cotīdiē jūgī solidō sacrificiō;	verse-final colon before connecting relative quōrum (main clause, 28:4) → ;
+Num.28.6	punct	high	\v 6 perpetuō, inquam, solidō sacrificiō, quāle factum est in monte Sīnā, cujus reī dīvīnæ odōre Jōva dēlectētur,	verse-final colon where the list goes on (cumque …, 28:7) → ,
+Num.28.13	punct	high	\v 13 et fertum singulārum decimārum similæ in oleō depsitæ ad singulōs agnōs, cujus solidī sacrificiī reī dīvīnæ odōre Jōva dēlectētur.	colon before a relative clause → , (as 28:6)
+Num.28.24	punct	edge	\v 24 idque singulīs septem diērum, cujus dapālis reī dīvīnæ odōre Jōva dēlectētur, præter solidum sacrificium perpetuum fīat, cum suā vīnī lībātiōne.	paren flag: a relative clause takes commas, not brackets; edge: the brackets keep cujus off diērum
+Num.28.30	punct	high	\v 30 caprum ūnum caprīnum, ad supplicandum prō vōbīs.	verse-final colon before connecting relative → . (Quæ, 28:31)
+Num.28.31	punct	high	\v 31 Quæ quidem cum suā vīnī lībātiōne integra facitōte, præter solidum sacrificium perpetuum ejusque fertum.	capital after the new full stop (28:30)

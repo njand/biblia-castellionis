@@ -169,3 +169,58 @@ save after each chapter; three-line reply).
 - Lev r7 (25–27) done: 65 rows. 25:22 *feretis* → *serētis*: 1738 leaf 183 line 14 prints ſeretis (crop 1738-lev25-22), 1573 ſeretis; raised to high; printed-text fix in lev-orig-fixes.md (waits for Nathan). 11:28: reader's *cadāver* restored to *cadāvera* (print *cadauera*).
 - lev-audit.md built: 384 items, 533 Apply lines ok. Items 1–330 applied (449 lines; gold rebuilt; tests OK). Edge 331–384 with Claude's recommendation (accept all except 374–375; 19:20 note line dropped) for Nathan.
 - Nathan "Accept them": lev-audit items 331–373, 376–384 applied (81 lines); 374–375 rejected (22:8–9 keeps *Jōva sum* in 9); lev-orig-fixes applied (25:22 *seretis*). Tests OK. Leviticus audited (decision 102).
+
+## Numbers
+
+- 2026-12-12 Nathan: "Start Numbers". `audit Num`: flags (after ? 15, name 47, note 3, paren 16, trace 1), 36 packets. Window 16% (resets 00:00 UTC): r1 (1–4) launched. Blocks of four chapters, nine readers, one at a time at ≤19%/h.
+- Num r1 (1–4) done: 37 rows, no slips, census numbers match the Hebrew. Claude: 4:7 *apposititiōrum* → *appositītiōrum* (W appositīcius; Exodus has appositītium); row id 4:38 → 4:38-41 (the USFM range; the packet ran the span on to 4:49). TODO at processing: *apposititiōs* short i in 1KI 7:48, 1SA 21:6, 2CH 4:19, MAT 12:4, MRK 2:26, LUK 6:4 (settled books; a separate proposal). Edge: 1:20, 2:17, 3:13, 3:18, 4:15. ~19:18 window 20%, over the line; r2 waits.
+- ~19:38 window 27% (others ~20%/h with none of mine running): r2 held.
+- ~20:08 window 27% (flat for 30 min): r2 (5–8) launched.
+- Num r2 (5–8) done: 38 rows, no slips or notes; chapter 7 numbers match the Hebrew. Edge moves 5:16–17, 8:20–21 (check order). 6:3 *bibtto*: 1738 leaf 193 line 30 prints it (crop 1738-num6-3), a misprint kept in text/orig; edited *bibitō* right. Reader left 5:14 colon, 5:17 *quod*, 7:8 commas unchanged.
+- ~20:13 window 30% (14%/h over the last hour): r3 (9–12) launched.
+- Num r3 (9–12) done: 66 rows; note 10:6 raised to high (1738 G. L. … H. present; reworded to the house form); edge move 12:9–10; *depsitītiōs* 11:8 right (W depstīcius). Edge: 10:30, 11:12–13, 11:24, 11:26, 11:27, 12:10.
+- ~20:20 window 32% (12%/h over the last hour): r4 (13–16) launched.
+- Num r4 (13–16) done: 77 rows; 13:32 *cōnsūmptrīcem* raised to high (M cōnsūmptrīx); note 14:38 (Hebrew חָיוּ, Castellio *erant*; 1573 the same, his own) edge; no G.…H. marks; numbers match. Edge: 13:30, 14:10, 15:11, 16:14 (!).
+- ~20:26 window 35% (~13%/h): r5 (17–20) launched.
+- Num r5 (17–20) done: 42 rows, no slips or notes; numbers match; no G.…H. marks. Edge: 17:12–13, 20:18, 20:27. Open: no inner quotes for the nested law-speech 18:26–32, 19:2–22 (as the NRSVue; consistent with Lev).
+- ~20:31 window 39% (~13%/h): r6 (21–24) launched.
+- Num r6 (21–24) done: 67 rows (14 edge); boundary moves 21:13–16, 21:18–19, 22:23–24, 24:3–4 (check order); no notes, no G.…H. marks; numbers match. Edge: 22:4, 23:15, 23:23, 24:23, 22:28?
+- ~20:37 window 49% (22%/h over the last hour): r7 held 30 min.
+- Num verse moves so far all SAME ORDER: 5:16–17, 8:20–21, 12:9–10, 21:13–16, 21:18–19, 22:23–24, 24:3–4.
+- ~21:07 window 59% (+10 in 30 min from others alone; 32%/h over the last hour): r7 held to the 00:00 UTC reset.
+- ~23:17 window 64% (reset in 42 min): Nathan said continue now; r7 (25–28) launched.
+- ~23:20 Nathan: launch r8 and r9 now too; r8 (29–32), r9 (33–36) launched.
+- Num r7 (25–28) done: 50 rows, 4 edge (25:3, 26:5–6, 28:24); no slips, numbers match. Open: 27:18 colon before inquit, 27:1 anacoluthon.
+- apposititius-macron.md written (6 settled verses, short i → ī as Exodus; Gospels form is Nathan's 2019): waits for Nathan.
+- Num r8 (29–32) done: 47 rows; no slips, numbers match; edge 31:32 (para), 32:17 (paren).
+- Num r9 (33–36) done: 47 rows; slip edge 34:7 septentriōnālis→-ī; moves 35:20–21, 35:32–33; edge 33:8, 33:10, 35:13, 35:29, 33:55, 35:11.
+- Num 34:7 septentriōnālis: 1573 prints ſeptentrionalis too (MDZ); kept, row reduced to para/high.
+- Num: items 1–415 applied (580 lines ok, tests OK); 35:32–33 edited to keep ; and lower-case nē; edge 416–471 wait for Nathan (recommend all but 459, 28:24 brackets).
+- Nathan accepted (2026-12-12 "Accept them"): Num edge 416–471 except 459 applied (91 lines); apposititius-macron.md applied (6); forms.tsv 1Kgs/1Sam updated; HUMAN.md row 104 (103 is Wisdom's). Numbers done.
+
+## Deuteronomy
+
+- 2026-12-13 ~00:25 UTC: Nathan "Start Deuteronomy". Flags: after ? 4, name 8, note 6, paren 19, trace 8; 34 packets. Blocks: r1 1–3, r2 4–6, r3 7–10, r4 11–14, r5 15–19, r6 20–24, r7 25–28, r8 29–31, r9 32–34. Window 7%: r1 launched.
+- Deut trace flags all checked on 1738 crops (sources/archive/crops/1738-deut*.jpg): 4:14 posſeſſi-/nem, 8:2 haberitis, 9:6 iuſtititiam, 16:11 collocandc, 18:18 cis, 22:16 calumnietnr, 23:7 abhorrerote, 23:18 mrcedem: all printed so; misprints kept in text/orig (decision 58), the edited text already right.
+- Deut r1 (1–3) done: 63 rows; no slips/notes; edge: moves 1:35–36, 2:18–19, 2:20–21, 2:23–24 (check order); quote 2:19–20 (God's speech kept open over 2:20–23?); 1:24, 1:37, 3:26 commas; tum…tum commas removed (rule 4B; Num 3:13 kept one, left). 3:25 suō veniam: 1738 and 1750 print it; 1573 OCR has no hit; left as Castellio's, mention to Nathan.
+- ~00:35 window 15%: r2 (4–6) launched.
+- Deut r2 (4–6) done: 61 rows; moves 4:45–49 SAME ORDER; Decalogue a ¶ each (5:8–21, “ reopened, as the USFM quotes God there); edge 4:9–10, 5:32–33, 6:1–2 joins, 4:23 ¶, 4:34 ?, 4:41, 5:14.
+- ~00:37 window 19% (+12 in 12 min): r3 held ~25 min.
+- ~01:01 window 20% (+1 in 25 min): r3 (7–10) launched.
+- Deut r3 (7–10) done: 53 rows; no slips/notes; edge 9:22 ¶. 9:15 dēscendere (after revertī): 1738 leaf 238 (crop 1738-deut9-15) and 1573 (MDZ) both print descendere: Castellio's own, kept.
+- ~01:12 window 23%: r4 (11–14) launched.
+- Deut r4 (11–14) done: 40 rows (7 edge): 11:4–5 join across 1738's full stop; ¶ 11:16, 12:17, 14:19 (1738), 11:13, 12:13 (NRSVue). No slips/notes.
+- ~01:10 window 28% (21 in 45 min): r5 held ~25 min.
+- ~01:36 window 34% (+6 in 25 min from others alone, ~14%/h): r5 held ~25 min more.
+- ~02:01 window 40% (others ~14%/h alone): r5 (15–19) launched; one reader an hour keeps the total near 19%/h.
+- Deut r5 (15–19) done: 60 rows; moves 15:1–2, 16:16–17, 19:17–18, 19:20–21; ¶ 18:3, 18:6, 19:4, 19:8; edge 16:16 ¶, 15:7.
+- ~02:54 window 44% (+4 in the last hour): r6 (20–24) launched.
+- Deut r6 (20–24) done: 79 rows (33 edge); moves 20:16–17, 21:3–4, 21:6–7, 21:22–23, 22:18–19, 24:3–4; law ¶s on NRSVue; 24:1 scrībitō no note (Vulgate and KJV read it so).
+- ~03:00 window 47%: r7 (25–28) launched.
+- Deut r7 (25–28) done: 81 rows (12 edge); moves 26:10–11, 26:13–14, 27:9–10, 28:63–64, 28:65–66 (66's \p dropped), 28:28–29 joined; all SAME ORDER.
+- ~03:06 window 49%: r8 (29–31) launched.
+- Deut r8 (29–31) done: 42 rows; moves 30:9–10, 31:14–15; edge 29:17–18, 29:23.
+- ~03:10 window 52% (12%/h over the last 70 min): r9 (32–34) launched.
+- Deut r9 (32–34) done: 36 rows; moves 32:20–21, 32:32–33; notes 32:8, 32:43, 33:8 kept; edge 33:29 ?, 34:10–11.
+- Deut: items 1–412 applied (586 lines ok, tests OK); 23:20 ambiguous Apply line fixed (nē fēnerātō;); edge 413–515 wait for Nathan (recommend all).
+- Deut: edge 413–515 applied (162 lines ok, tests OK; Nathan 2026-12-13 "Accept them"); HUMAN.md row 105. Deuteronomy done.

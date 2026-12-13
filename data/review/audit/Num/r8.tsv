@@ -1,0 +1,48 @@
+id	kinds	confidence	usfm	reason
+Num.29.1	punct	high	\p \v 1 “Mēnsis autem septimī diē prīmā conventum sacrum habētōte; nūllum labōris opus facitōte; diem clangōris habētōte;	colon between joined commands → ;
+Num.29.6	punct	high	\v 6 præter solidum sacrificium mēnstruāle ejusque fertum, et solidum sacrificium perpetuum ejusque fertum, et eōrum vīnī lībātiōnem, quæ rītū suō fīant, cujus reī dīvīnæ odōre Jōva dēlīniātur.	colon before a relative clause → , (as 28:13)
+Num.29.10	punct	high	\v 10 singulīs in septem agnōs;	verse-final colon where the list goes on (29:11) → ; (items with commas of their own)
+Num.29.20	para,quote,punct	high	\p \v 20 “Tertiō diē taurōs ūndecim, arietēs duōs, agnōs anniculōs quattuordecim integrōs,	each feast day a paragraph as 29:17 and the NRSVue; speech reopens; missing comma before cum eōrum fertō (29:21), as 29:17, 23, 26
+Num.29.23	para,quote	high	\p \v 23 “Diē quārtō taurōs decem, arietēs duōs, agnōs anniculōs quattuordecim integrōs,	fourth day: paragraph as 29:17 and the NRSVue; speech reopens
+Num.29.26	para,quote	high	\p \v 26 “Diē quīntō taurōs novem, arietēs duōs, agnōs anniculōs quattuordecim integrōs,	fifth day: paragraph as 29:17 and the NRSVue; speech reopens
+Num.29.29	para,quote	high	\p \v 29 “Diē sextō taurōs octō, arietēs duōs, agnōs anniculōs quattuordecim integrōs,	sixth day: paragraph as 29:17 and the NRSVue; speech reopens
+Num.29.32	para,quote	high	\p \v 32 “Septimō diē taurōs septem, arietēs duōs, agnōs anniculōs quattuordecim integrōs,	seventh day: paragraph as 29:17 and the NRSVue; speech reopens
+Num.29.39	para,quote	high	\p \v 39 “Hæc Jōvæ facitōte in sollemnitātibus vestrīs, præter vōta vestra et voluntāria mūnera in vestrīs solidīs sacrificiīs, in fertīs, in vīnī lībāmentīs, et in sacrificiīs prō salūte.”	the closing summary of the festal laws; NRSVue breaks; speech reopens
+Num.30.2	punct	high	\v 2 vir sī vōtum Jōvæ nuncupāverit, aut sē jūrejūrandō obstrīnxerit, fidem nē frangitō, sed quidquid ōre prōtulit, præstātō.	colon after the sī clause → ,
+Num.30.3	para,quote,punct	high	\p \v 3 “Mulier autem sī vōtum Jōvæ nuncupāverit, sēque religiōne obstrīnxerit in domō paternā, in pueritiā,	new case (a daughter's vow): 1738 ¶ and NRSVue; speech reopens; ; before the dependent sī clause (30:4) → ,
+Num.30.4	punct	high	\v 4 sī pater, audītō ejus vōtō et religiōne, quā sē ipsa obstrīnxit, nihil eī obstiterit, ejus vōta omnia et religiō, quā ipsa sē obstrīnxit, rata suntō.	colon after the sī clause → ,
+Num.30.5	punct	high	\v 5 Sīn autem eō audītō, pater eam prohibuerit, omnia ejus vōta et religiō, quā sē ipsa obstrīnxit, inrita suntō; Jōva eī ignōscet, utpote ā patre prohibitæ.	ablative absolute after the conjunction closed, not opened; colon after the sī clause → ,; two main clauses → ;; utpote phrase takes , not ;
+Num.30.6	punct	high	\v 6 Quod sī virum habēns vōta suscēperit, aut aliquō temere prōlātō sēsē obstrīnxerit,	verse-final colon inside the conditional (30:7 sī …) → ,
+Num.30.7	punct	high	\v 7 sī vir, eō audītō, nihil eī restiterit, ejus vōta et religiō, quā ipsa sē obstrīnxit, rata suntō.	colon after the sī clause → ,
+Num.30.8	punct	high	\v 8 Sīn autem vir, rē audītā, prohibuerit, exsolvet vōtum ab illā susceptum et temere prōnūntiātum, quō illa sē obstrīnxit, illīque Jōva ignōscet.	colon after the sīn clause → ,
+Num.30.10	punct	high	\v 10 Sīn autem domī virī suī vōverit, aut sē jūrisjūrandī religiōne obstrīnxerit,	; before the dependent sī clause (30:11) → ,
+Num.30.11	punct	high	\v 11 sī vir ejus rem audītam silentiō tulerit, neque prohibuerit, tum omnia illīus vōta, omnisque, quā sēsē obstrīnxit, religiō, rata suntō.	colon after the sī clause → ,
+Num.30.12	punct	high	\v 12 Sīn vir rem audītam dissolverit, tum quidquid illa vovendō sēque obstringendō prōnūntiāverit, inritum estō, utpote ā virō dissolūtum, et illī ā Jōvā ignōscendum.	colon after the sīn clause → ,; utpote phrase takes , not ;
+Num.30.13	punct	high	\v 13 Omne vōtum omnemque jūrātī jejūniī religiōnem vir ejus vel ratam vel inritam faciet.	no comma before -que joining two objects, none between object and subject
+Num.30.14	punct	high	\v 14 Quī sī indiēs nihil contrādīxerit, omnia illīus vōta, omnemque, quā illa obstricta est, religiōnem cōnfirmābit, ratamque faciet, quoniam rem audītam silentiō tulerit.	colon after the sī clause → ,; colon before quoniam → ,
+Num.30.15	punct	high	\v 15 Sīn ea posteā dissolverit, quam audierit, illīus culpam sustinēbit.”	colon after the sīn clause → ,
+Num.31.13	punct	high	\p \v 13 Quibus, cum Mōsēs et Eleāzarus pontifex, omnēsque reīpūblicæ prīmōrēs obviam extrā castra prōcessissent,	verse-final colon closing the cum clause before the main verb (31:14) → ,
+Num.31.19	punct	high	\v 19 Vōs autem extrā castra septem diēs manēte; ac quīcumque cædem fēcistis aut occīsum tetigistis, expiāminī tertiō diē atque septimō, nec nōn captīvæ vestræ.	colon between joined commands → ;
+Num.31.32	para	edge	\p \v 32 Fuērunt autem capta, præter ea, quæ dīripuēre mīlitēs, bālantum sescenta septuāgintā quīnque mīllia,	the tally of the booty begins; NRSVue breaks; edge: leaves 31:31 a one-sentence paragraph (1738 ¶ there)
+Num.31.36	para,punct	high	\p \v 36 Atque hōrum dīmidium, id est, eōrum pars, quī in expedītiōnem exierant, fuit bālantum trecenta trīgintā septem mīllia quīngentæ,	the soldiers' half: NRSVue breaks; verse-final colon before the relative ex quibus (31:37) → ,
+Num.31.42	para	high	\p \v 42 Itemque alterīus dīmidiæ partis, id est partis multitūdinis reliquōrum Isrāēlītārum, quam Mōsēs ā mīlitibus dīvīserat,	the people's half: NRSVue breaks
+Num.31.43	punct	high	\v 43 fuērunt bālantum trecenta trīgintā septem mīllia quīngentæ;	colons inside the list → ; (as 7:87)
+Num.31.44	punct	high	\v 44 boum trīgintā sex mīllia;	colon inside the list → ;
+Num.31.45	punct	high	\v 45 asinōrum trīgintā mīllia quīngentī;	colon inside the list → ;
+Num.31.49	punct	high	\v 49 eīque dēmōnstrārunt sēsē commissōs sibi mīlitēs recēnsuisse, nūllumque omnīnō dēsīderātum esse;	no comma before an accusative and infinitive; verse-final colon in running reported speech (31:50 quamobrem …) → ;
+Num.31.51	punct	high	\v 51 Itaque accēpit Mōsēs et Eleāzarus pontifex ab illīs aurum, quæ omnia erant ōrnāmenta aurō facta,	paren flag: a relative clause takes commas, not brackets (as 28:24); comma closes it before cujus (31:52)
+Num.32.1	punct	high	\p \v 1 Habēbant autem Rūbēnītæ et Gadīnī permagnum numerum pecorum; cumque animadverterent Jazēris et Galaadīticæ terræ solum esse pecorī accommodum,	verse-final colon closing the cum clause before the main verb (32:2) → ,
+Num.32.4	punct	high	\v 4 quās Jōva terrās Isrāēlītārum cīvitātī subēgisset, terrās esse pecorī aptās; sē autem habēre pecus.	colon before a contrasting clause (autem) → ;
+Num.32.11	punct	high	\v 11 nōn vīsūrōs esse terram, quam Abrāhāmō, Isaacō et Jācōbō jūrāvisset, quoniam suum eī officium nōn præstitissent,	; before the dependent quoniam clause → ,; verse-final colon before the ablative absolute exceptīs … (32:12) → ,
+Num.32.12	punct	high	\v 12 exceptīs Cālēbō, Jephonis fīliō, Cenezæō, et Jōsuā, Nūnis fīliō, quī suō ergā Jōvam fūnctī essent officiō.	detached apposition Nūnis fīliō marked off, as Jephonis fīliō beside it
+Num.32.16	punct	high	\p \v 16 Tum illī ad eum accēdunt, et sīc loquuntur: “Nōs hīc et caulās pecoribus et oppida parvulīs nostrīs ædificābimus;	no comma in an et … et pair of short phrases; verse-final colon before the contrast ipsī autem (32:17) → ;
+Num.32.17	punct	edge	\v 17 ipsī autem in armīs erimus ante Isrāēlītās expedītī, dōnec suum eōs in locum perdūxerimus (parvulīs nostrīs intereā manentibus in oppidīs mūnītīs, ut tūtī sint ab incolīs),	paren flag: an ablative absolute aside, so the brackets stay; the comma moves after them to mark off the participle phrase nōn prius … reditūrī (32:18); edge: whether to keep brackets at all
+Num.32.19	punct	high	\v 19 Neque enim possessiōnem cum iīs trāns Jordānem adībimus, cum ea nōbīs obvēnerit cis Jordānem ad orientem.”	colon before a causal cum clause → ,
+Num.32.23	punct	high	\v 23 Sīn autem nōn ita fēceritis, scītōte vōs in Jōvam peccāre, vestrīque peccātī pœnās datūrōs esse.	colon after the sīn clause → ,; no comma before an accusative and infinitive
+Num.32.26	punct	high	\v 26 Parvulī nostrī, mulierēs, pecora et jūmenta omnia hīc erunt in oppidīs Galaadīticīs;	verse-final colon before the contrast nōs autem (32:27) → ;
+Num.32.28	punct	high	\p \v 28 Tum Mōsēs Eleāzarō pontificī, et Jōsuæ, Nūnis fīliō, et familiārum prīncipibus Isrāēlīticārum tribuum, præcēpit super illīs in hunc modum:	detached apposition Nūnis fīliō marked off (as 32:12)
+Num.32.29	punct	high	\v 29 “Sī vōbīscum trājēcerint Gadīnī et Rūbēnītæ Jordānem, armātī omnēs ad bellum in Jōvæ cōnspectū, et vōbīs subācta fuerit terra illa, tum iīs Galaadīticum agrum datōte possidendum.	colon after the sī clause → ,
+Num.32.30	punct	high	\v 30 Sīn autem vōbīscum armātī nōn trājēcerint, possessiōnem inter vōs sortiantur in Chananæā.”	colon after the sīn clause → ,
+Num.32.39	punct	high	\v 39 At Māchīris fīliī, ā Manasse prōgenitī, Galaādum adortī cēpērunt, Amorræōsque incolās expulērunt.	participle phrase ā Manasse prōgenitī marked off both sides
+Num.32.40	punct	high	\v 40 Itaque Māchīrī, Manasse prōgnātō, Galaadītidem Mōsēs dedit habitandam.	participle phrase Manasse prōgnātō marked off both sides
+Num.32.41	punct	high	\v 41 Jāīr item, Manasse nātus, eōrum vīcōs adgressus expugnāvit, et Jāīrī vīcōs nōmināvit.	participle phrase Manasse nātus marked off both sides (as 32:39–40)
