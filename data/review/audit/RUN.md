@@ -271,3 +271,9 @@ save after each chapter; three-line reply).
 - Judg r8 (19–21) done: 40 rows; no slips; numbers match; move 20:11–12 (SAME ORDER over 11–13); 20:23 Iouam audiuissent also in 1573 (MDZ search), Castellio's own, kept.
 - Judg: proposals built (345 items, 545 Apply lines, all ok); items 1–298 applied (450 ok, tests OK); 11:7 narrowed (? kept, reported rhetorical question); edge 299–345 wait for Nathan (recommend all), with galaadi-macron.md.
 - Nathan: "Accept them": edge 299–345 applied (94 ok); galaadi-macron.md applied (8 ok; gold rebuilt Num, Deut, Josh, 1Chr); Num.forms.tsv rows 26:30, 27:1, 36:1 → Galaādī; Decision lines filled; tests OK (245); HUMAN.md row 108. Judges done.
+
+## Ruth
+
+- ~21:52 window 4%: flags built (name 2, note 1, paren 2, trace 1; 4 packets); r1 (1–4) launched.
+- r1 done: 55 rows, all high; no slips; printed 3:2 pull is, 1:15 etNoemis, 3:7 QuumqueBoozus seen on leaves 319–320, kept (decision 58); 2:14 mid-verse indent left; 3:16 note kept.
+- Proposals built (55 items, 91 Apply lines, all ok); all applied; tests OK; HUMAN.md row 110 (109 taken by Sirach). Ruth done.
