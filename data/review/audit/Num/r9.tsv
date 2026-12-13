@@ -1,0 +1,48 @@
+id	kinds	confidence	usfm	reason
+Num.33.4	punct	high	\v 4 quī tum sepeliēbant prīmōgenitōs, quōs omnēs in iīs Jōva, deōs eōrum ulcīscēns, occiderat.	colon before the relative quōs → comma
+Num.33.5	para	high	\p \v 5 Igitur ā Ramese profectī Isrāēlītæ, castra fēcērunt in Sochōthis.	para: the stations begin after the preamble (NRSVue 33:5)
+Num.33.8	para,punct	edge	\p \v 8 Ab Ahīrōthīs per medium mare trānsiērunt in sōlitūdinem Ēthāmum; per quam sōlitūdinem trīduī iter prōgressī, castra habuērunt in Mārā.	para: 1738 ¶, the sea crossing (NRSVue none); colon before connecting per quam → ;
+Num.33.9	punct	high	\v 9 Ex Mārā profectī vēnērunt in Ēlimum, ubi erant duodecim aquæ fontēs et palmæ septuāgintā, ibique castra posuērunt.	no comma before et joining two subjects of erant
+Num.33.10	para	edge	\p \v 10 Ex Ēlimō profectī, castra fēcērunt ad mare rubrum:	para: 1738 ¶ (NRSVue none)
+Num.33.39	punct	high	\v 39 annōs tum nātus vīgintī trēs suprā centum,	colon before cum quidem (dependent clause, same sentence) → comma
+Num.33.48	punct	high	\v 48 inde in campō Mōabīticō apud Jordānem Hierichūntium;	colon before atque … castra habuērunt (no explanation) → ;
+Num.33.52	punct	high	\v 52 ut cum trājectō Jordāne in Chananæam terram vēnerint, omnēs incolās exterminent, omnia simulācra, omnia cōnflāta signa disperdant, omnia sacella dēvāstent, terramque populātī incolant,	no comma between ut and the nested cum clause
+Num.33.53	punct	high	\v 53 (nam ego eam ipsīs occupandam dedī) et forte generātim ductā, ita possessiōnem adeant,	ablative absolute after et closed by a comma
+Num.33.54	punct	high	\v 54 ut quō quīque vel plūrēs vel pauciōrēs erunt, eō vel plūs vel minus teneant possidendō, utque quem cuique sors locum adsignāverit, eum habeat, possessiōnibus dīvīsīs in tribuum familiās.	colon before utque (dependent clause) → comma; no comma after utque before nested quem clause
+Num.33.55	punct	edge	\v 55 Quod sī incolās nōn extermināverint, quōs eōrum reliquōs fēcerint, eōs fore ipsōrum et oculīs quasi aculeōs et lateribus spīnās, ipsīsque futūrōs īnfestōs in terrā, in quā cōnsēderint;	verse-final colon before futūrumque (parallel acc.+inf. member with commas of its own) → ; (comma also possible)
+Num.34.4	punct	high	\v 4 vesterque terminus, ā merīdiē ad ascēnsum scorpiōrum circumductus, ad Sinem porrigētur, et ā merīdiē ad Cadēsbarnēam pertingēns, exībit ad Hazaradār, et ad Asmōnem extendētur.	participle phrase circumductus marked off both sides
+Num.34.6	para,punct	high	\p \v 6 “Occidentālem terminum habēbitis mare et ipsum terminum; hic erit terminus occidentālis.	para: western boundary (NRSVue 34:6), speech reopens “; no comma before et joining objects of habēbitis; comma splice before hic → ;
+Num.34.7	para	high	\p \v 7 “In septentriōnālis autem terminō ā marī ad montem Hōrem pergētis,	para: northern boundary (NRSVue 34:7), speech reopens “; septentriōnālis kept: 1573 prints it too (MDZ search: In ſeptentrionalis autem termino), Castellio's own (Claude)
+Num.34.8	punct	high	\v 8 inde, quā ītur Hemātham, prōgrediēminī, ita ut terminus in Sedādam exeat,	colon before et … dēsinat (same ut clause) → comma
+Num.34.9	punct	high	\v 9 et ad Zephrōnam perductus, in Hazarēnānem dēsinat. Hunc septentriōnālem terminum habēbitis.	participle phrase after et closed by a comma
+Num.34.10	para	high	\p \v 10 “In orientālī terminō comprehendētis ab Hazarēnāne ad Sephāmam.	para: eastern boundary (NRSVue 34:10), speech reopens “
+Num.34.11	punct	high	\v 11 Ā Sephāmā dēscendet terminus ad Reblam, ab oriente Ainis; hinc dēlātus ad latus Cenerethī lacūs, spectābit ad orientem,	colon before hinc (new main clause) → ;; verse-final colon before et … terminābitur → comma
+Num.34.16	punct	high	\p \v 16 Tum Jōva, cum Mōse locūtus, nōmina mōnstrāvit eōrum, quī essent illīs terræ possessiōnem dīvīsūrī.	participle phrase cum Mōse locūtus marked off both sides
+Num.34.18	punct	high	\v 18 tum ut singulōs tribuum prīncipēs ad eam terræ distribūtiōnem dēligerent, quōrum hæc sunt nōmina:	colon before the list of names
+Num.34.19	punct	high	\v 19 ex Jūdæā tribū Cālēbus, Jephonis fīlius;	list after colon: lower case; colon between list items with commas → ;
+Num.34.20	punct	high	\v 20 ex Simeōniā Samuēl, Ammīūdī;	colon between list items → ;
+Num.34.21	punct	high	\v 21 ex Benjāmīneā Elīaddus, Caselōnis;	colon between list items → ;
+Num.34.22	punct	high	\v 22 ex Daniā prīnceps Boccis, Joglis fīlius;	colon between list items → ;
+Num.34.23	punct	high	\v 23 ex Jōsēphō genitīs: ex Manassēnsī prīnceps Hanīēl, Ēphōdī;	colon between list items → ; (inner heading colon kept)
+Num.34.24	punct	high	\v 24 ex Ephrāimīnā prīnceps Camūēl, Sephthānis;	colon between list items → ;
+Num.34.25	punct	high	\v 25 ex Zabulōniā prīnceps Elīsāphān, Pharnacī;	colon between list items → ;
+Num.34.26	punct	high	\v 26 ex Issāchariānā prīnceps Phaltīēl, Azānis;	colon between list items → ;
+Num.34.27	punct	high	\v 27 ex Āsēriānā prīnceps Ahīūdus, Salōmis;	colon between list items → ;
+Num.35.6	para,punct	high	\p \v 6 “Ac quæ Lēvītīs oppida tribuētis, ea suntō sex oppida perfugiī, quō cōnfugiant percussōrēs; et prætereā quadrāgintā duo iīs datōte,	para: the forty-eight cities (NRSVue 35:6), speech reopens “; ; before relative quō → comma; colon before et prætereā → ;
+Num.35.11	punct	edge	\v 11 oppida cōnstrūxeritis, habētōte oppida perfugiī, quō percussōrēs, quī hominem per imprūdentiam occīderint, cōnfugiant;	colon after the cum clause before the main verb → comma (high); verse-final colon before connecting quibus oppidīs ūtāminī → ; (edge)
+Num.35.13	para,punct	edge	\p \v 13 “Atque ista quidem oppida, quæ in asȳla tribuētis, sex suntō,	para: the six cities (NRSVue 35:13), speech reopens “ (edge); colon before relative quārum → comma
+Num.35.16	punct	high	\p \v 16 “Quī sī ferreō tēlō percusserit, atque ille mortuus fuerit, homicīda est, moriātur percussor.	colon between protasis and apodosis → comma
+Num.35.17	punct	high	\v 17 Item sī saxō manuālī lētiferō percusserit, atque ille mortuus fuerit, homicīda est, moriātur percussor.	colon between protasis and apodosis → comma
+Num.35.18	punct	high	\v 18 Item sī ligneō tēlō manuālī lētālī percusserit, atque ille mortuus fuerit, homicīda est, moriātur percussor.	colon between protasis and apodosis → comma
+Num.35.20	slip,punct	edge	\v 20 Quod sī eum per odium pulsāverit, aut ex īnsidiīs petierit, atque ille mortuus fuerit;	boundary: aut eum hostīliter manū percusserit … is H 35:21 (KJV 21 'Or in enmity smite him'); moved to v21, no word changed
+Num.35.21	slip,punct	edge	\v 21 aut eum hostīliter manū percusserit, atque ille mortuus fuerit, morte plectātur percussor; homicīda est, homicīdam sanguinis vindex, ubi eum nactus fuerit, perimitō.	boundary: receives the clause from v20 (H 35:21); colon before apodosis → comma; colon before homicīda est → ;
+Num.35.22	para	high	\p \v 22 “Sīn autem eum forte fortūnā sine inimīcitiīs pulsāverit, aut aliquod tēlum in eum imprūdēns, aut quodvīs saxum lētāle ex imprōvīsō jēcerit, quod in illum inciderit,	para: the unintentional case (NRSVue 35:22), speech reopens “
+Num.35.23	punct	high	\v 23 unde ille mortuus fuerit, cum hic illī neque hostis esset, neque malum māchinārētur,	; before the cum clause → comma; colon before the apodosis tum … jūdicātō → comma
+Num.35.27	punct	high	\v 27 eumque extrā illōs fīnēs sanguinis vindex inventum occīderit, impūne estō.	colon between protasis and apodosis → comma
+Num.35.29	para	edge	\p \v 29 “Atque hæc jūdiciālia īnstitūta in posterum, ubicumque dēgētis, habētōte.	para: the closing statute (NRSVue 35:29), speech reopens “
+Num.35.30	punct	high	\p \v 30 “Quisquis hominem occīderit, ex ōre testium occīditor homicīda. Ūnus quidem testis contrā hominem in rē capitālī nē audītor;	verse-final colon before neque … accipitōte (new prohibition) → ;
+Num.35.32	slip,punct	edge	\v 32 Neque ab eō, quī in asȳlī suī oppidum cōnfūgerit, pretium accipitōte, ob domum reditiōnem ante mortuum pontificem;	boundary: nē terram … impiētis is H 35:33's first clause (KJV 33 'So ye shall not pollute the land'); moved, read as prohibition (1738 sets it off with ;); Claude: Castellio's ; and lower-case nē kept (purpose or prohibition, his sentence either way)
+Num.35.33	slip,punct	edge	\v 33 nē terram, in quā eritis, impiētis. Nam sanguine impiātur terra; neque ā sanguine in eā fūsō expiātur, nisi ejus sanguine, quī fūdit.	boundary: receives nē … impiētis from v32 (lower case, the sentence continues from 32); colon before neque → ;
+Num.36.2	punct	high	\v 2 “Tibi, domine, præcēpit Jōva, ut Isrāēlītīs terræ possessiōnem forte darēs; prætereā ab eōdem Jōvā tibi præceptum est, ut Salphaādī agnātī nostrī hērēditātem ejus fīliābus darēs.	colon before prætereā (new clause, no explanation) → ;
+Num.36.3	punct	high	\v 3 Nunc sī hæ aliīs Isrāēlītīs quam suīs tribūlibus nūpserint, auferētur eārum hērēditās ā nostrā paternā hērēditāte, eīque tribuī accēdet, in quam nūpserint, atque ita dē nostrā hērēditātis forte dētrahētur;	no commas round comparative quam (aliīs … quam); verse-final colon before cumque … → ;
+Num.36.4	punct	high	\v 4 cumque Jūbile erit Isrāēlītīs, eārum hērēditās, dē nostrō dētracta patrimōniō, accēdet ad ejus tribūs hērēditātem, in quam tribum concesserint.”	participle phrase dētracta … patrimōniō closed by a comma
