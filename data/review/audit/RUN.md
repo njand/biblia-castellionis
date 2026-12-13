@@ -224,3 +224,26 @@ save after each chapter; three-line reply).
 - Deut r9 (32–34) done: 36 rows; moves 32:20–21, 32:32–33; notes 32:8, 32:43, 33:8 kept; edge 33:29 ?, 34:10–11.
 - Deut: items 1–412 applied (586 lines ok, tests OK); 23:20 ambiguous Apply line fixed (nē fēnerātō;); edge 413–515 wait for Nathan (recommend all).
 - Deut: edge 413–515 applied (162 lines ok, tests OK; Nathan 2026-12-13 "Accept them"); HUMAN.md row 105. Deuteronomy done.
+
+## Joshua
+
+- 2026-12-13 ~09:50 UTC window 69% (resets 11:00): flags and 24 packets built (after ? 1, name 38, note 2, paren 19, trace 10). Readers: r1 1–4, r2 5–7, r3 8–10, r4 11–14, r5 15–17, r6 18–20, r7 21–22, r8 23–24. r1 launched.
+- Josh trace flags (10): all documented in josh-orig.md / josh1-24-stage2.md (1738 misprints read on the page; 7:12–13 sacrilegum = 1573, chosen); nothing new.
+- Josh r1 (1–4) done: 42 rows (40 high, 2 edge: 2:1 cum…tum commas, 4:14 \p); no slips, no notes; boundaries 3:16/17, 4:10/11, 4:12/13 left (would split sentences).
+- ~09:53 window 78%: r2 (5–7) launched; r3 after the 11:00 reset.
+- Josh r2 (5–7) done: 42 rows; no slips, no notes, 6:23 note kept; edge 5:5 brackets, 6:8 and 6:27 \p, 7:8–9 ?, 7:24 list; boundaries 7:2/3, 7:16–18 left.
+- ~09:59 window 85% (16% in ~10 min, other processes too): wait for the 11:00 reset before r3.
+- ~11:03 window 0% (reset): r3 (8–10) launched.
+- Josh r3 (8–10) done: 65 rows; no slips, no notes; edge 8:10/11 stop, 9:27, 10:6, \p at 10:28, 31, 33, 34, 36, 38.
+- ~11:08 window 6%: r4 (11–14) launched.
+- Josh r4 (11–14) done: 33 rows; slip 11:20 Jōvā → Jōva (subject; 1738 Ioua; as 11:23), confirmed; counts match; edge 11:16, 12:6, 13:10–11, 13:14, 13:21, 14:11.
+- ~11:12 window 9%: r5 (15–17) launched.
+- Josh r5 (15–17) done: 18 rows; no slips; 16:10 note kept; ten counts match; edge 17:15 sīquidem.
+- ~11:15 window 11%: r6 (18–20) launched.
+- Josh r6 (18–20) done: 29 rows; no slips; counts match; edge move 18:18–19 (SAME ORDER), 18:8, 19:9 brackets, 19:16.
+- ~11:19 window 15%: r7 (21–22) launched; r8 after ~12:05.
+- Josh r7 (21–22) done: 32 rows; moves 21:13–14 (Lebnam), 21:21–22 (Gazer); counts match; 21:36–37 present (1738); edge 22:25, 22:27.
+- ~12:04 window 17%: r8 (23–24) launched.
+- Josh r8 (23–24) done: 25 rows; no slips; numbers match; note proposed 23:5 (edge, tense); edge 23:14, 24:9.
+- Josh: proposals built (285 items, 431 Apply lines, all ok); items 1–245 applied (351 ok, tests OK); edge 246–285 wait for Nathan (recommend all).
+- Josh: edge 246–285 applied (78 lines ok, tests OK; Nathan 2026-12-13 "Accept them"); HUMAN.md row 106. Joshua done.
