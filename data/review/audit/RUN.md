@@ -247,3 +247,27 @@ save after each chapter; three-line reply).
 - Josh r8 (23–24) done: 25 rows; no slips; numbers match; note proposed 23:5 (edge, tense); edge 23:14, 24:9.
 - Josh: proposals built (285 items, 431 Apply lines, all ok); items 1–245 applied (351 ok, tests OK); edge 246–285 wait for Nathan (recommend all).
 - Josh: edge 246–285 applied (78 lines ok, tests OK; Nathan 2026-12-13 "Accept them"); HUMAN.md row 106. Joshua done.
+
+## Judges
+
+- 2026-12-13 ~14:03 UTC window 59% (others used ~40% since 12:04; resets 16:00): flags and 21 packets built (after ? 7, name 4, note 3, paren 10, trace 4; the four trace flags documented: 4:4 conjūnx approved rule, 9:43, 19:9, 20:23 misprints in judg-orig.md). Readers: r1 1–3, r2 4–5, r3 6–7, r4 8–9, r5 10–12, r6 13–15, r7 16–18, r8 19–21. r1 launched.
+- Judg r1 (1–3) done: 44 rows; slip 1:27 Jeblamenses → Jeblamēnsēs; edge 3:18–19 move, 1:7, 1:31, 2:14, 2:20, 3:8, \p 2:11, 3:16, 3:24; the conjunction rule (style-rules l.112) covers et/sed too.
+- ~14:07 window 65%: r2 (4–5) launched.
+- Judg r2 (4–5) done: 34 rows; slip 5:5 Sīnā → Sīna (subject); edge 4:7 Jābīniī → Jābīnis (1738 iabinii; elsewhere Iabinem, Iabine, dat. Iabini), move 4:14–15, 5:7, 5:16, 5:30.
+- ~14:12 window 68%: r3 (6–7) launched.
+- Judg r3 (6–7) done: 48 rows; no slips, no notes; numbers match; edge 6:35 inline \p, \p 7:2, 7:4, 7:19, 7:10 commas.
+- ~14:18 window 70%: r4 (8–9) launched.
+- Judg r4 (8–9) done: 60 rows; no word slips; numbers match; moves 9:7–8, 9:32–33; edge 8:11, 8:27, 8:28, 8:33, 9:4, 9:6, 9:47.
+- Judg moves 3:18–19, 4:14–15, 9:7–8, 9:32–33: SAME ORDER. ~14:23 window 74%: r5 (10–12) launched; r6 after ~15:05.
+- Judg r5 (10–12) done: 40 rows; slip 11:1 Galaadī → Galaādī (as Galaādō, -us, -um); the same Galaadī 8× more in Num, Deut, Josh, 1 Chr: a cross-book proposal to make after Judges; edge \p 10:10, 10:17, 11:40, 12:7, 11:7 ?.
+- ~14:29 window 78%: wait until ~15:05 for r6.
+- ~15:06 window 89% (others used 11% while idle): wait for the 16:00 reset before r6.
+- ~16:03 window 0% (reset): r6 (13–15) launched.
+- Judg r6 (13–15) done: 41 rows; no slips; numbers match; notes 14:15, 15:19 kept; edge 13:16–17, 13:21, 15:6, 15:14.
+- galaadi-macron.md drafted (8 settled Galaadī → Galaādī; 8 ok).
+- ~16:08 window 3%: r7 (16–18) launched.
+- Judg r7 (16–18) done: 39 rows; no slips; numbers match; 18:2 note kept; 18:30 Mōsis nepōs (main Hebrew), no note; edge \p 16:29, 17:6.
+- ~16:13 window 5%: r8 (19–21) launched.
+- Judg r8 (19–21) done: 40 rows; no slips; numbers match; move 20:11–12 (SAME ORDER over 11–13); 20:23 Iouam audiuissent also in 1573 (MDZ search), Castellio's own, kept.
+- Judg: proposals built (345 items, 545 Apply lines, all ok); items 1–298 applied (450 ok, tests OK); 11:7 narrowed (? kept, reported rhetorical question); edge 299–345 wait for Nathan (recommend all), with galaadi-macron.md.
+- Nathan: "Accept them": edge 299–345 applied (94 ok); galaadi-macron.md applied (8 ok; gold rebuilt Num, Deut, Josh, 1Chr); Num.forms.tsv rows 26:30, 27:1, 36:1 → Galaādī; Decision lines filled; tests OK (245); HUMAN.md row 108. Judges done.
