@@ -312,3 +312,35 @@ save after each chapter; three-line reply).
 - Claude: 4:18 (r2) set to slip in dorsum + ; high; 17:9 and 17:50 (r7) vīctum→victum added; docs/editions.md 1 Samuel section updated.
 - 26:7 (r10) set high after the page check. Proposals rebuilt: 539 items (907 Apply lines, all ok); items 1–478 applied (769 ok; gold rebuilt; tests OK). Edge 479–539 (61, 138 Apply lines, all ok) wait for Nathan (recommend all), with 1sam-orig-fixes.md (26:7) and cithara-spelling.md (Neh 12:27).
 - Nathan: "Accept them": edge 479–539 applied (138 ok); 1sam-orig-fixes.md applied to text/orig/1SA.usfm (1 ok); cithara-spelling.md applied (Neh; 1 ok); Decision lines filled; tests OK; HUMAN.md row 111. 1 Samuel done.
+
+## 2 Samuel
+
+- ~13:05 window 0% (reset 12:30): flags built (after ? 7, name 5, note 22, note opening 9, paren 28, trace 4; 24 packets, 514 KB). Plan: 11 readers (1–2, 3–4, 5–7, 8–10, 11–12, 13–14, 15–16, 17–18, 19–20, 21–22, 23–24), one at a time, 19%/h; brief in the scratchpad (brief_2sam.md).
+- r1 (1–2) launched.
+- 2Sam r1 (1–2) done: 35 rows (2 edge: 1:19, 2:4 \p); no slips; 2:8 note kept. No Wikisource for 2 Samuel: brief changed to report odd words with leaf/line for Claude.
+- ~13:11 window 9%: r2 (3–4) launched.
+- 2Sam r2 (3–4) done: 37 rows (8 edge: \p 3:2, 3:26; brackets 3:6, 4:10; 3:18, 3:34, 3:35–36); no slips; 4:5 *in cubile meridiabatur* = 1573 (MDZ search), kept; 4:4 note moved before the stop.
+- ~13:16 window 13%: r3 (5–7) launched.
+- 2Sam r3 (5–7) done: 42 rows (6 edge: brackets 5:2, 7:7, 7:11; \p 5:13, 6:17; 6:20 !); no slips; 6:6 note kept; 7:23 Quam left.
+- ~13:22 window 16%: r4 (8–10) launched.
+- 2Sam r4 (8–10) done: 34 rows (3 edge: brackets 8:5, 10:8; 9:7 new sentence); no slips; 8:13 note checked: added in the notes pass after the edition list (2sam1-24-edition.md l.38 named it among those left out), accurate on Syrī; the L.-marked Gebel clause has no note, left (not a slip).
+- ~13:26 window 21%: wait to ~13:36.
+- ~13:37 window 22%: r5 (11–12) launched.
+- 2Sam r5 (11–12) done: 35 rows (edge \p 11:2, 11:22; 12:9); 12:10 *absutūrum*: Claude read leaf 368 c1 l75: *abfu-|turum* (f), → *abfutūrum* high; read lines corrected; 2sam-orig-fixes.md drafted (waits for Nathan); 1573 not found by search. Notes 11:21, 12:31 kept.
+- ~13:45 window 25%: r6 (13–14) launched.
+- 2Sam r6 (13–14) done: 53 rows (7 edge: new sentence 13:12, 14:8, 14:21; \p 13:37, 14:4, 14:25; brackets 14:30); no slips; 14:9, 14:10 Castellio's; notes 14:27, 14:30 kept; 14:1 chapter opens inside the 13:39 sentence: left (the chapter division).
+- ~13:48 window 27%: wait to ~13:55.
+- ~13:55: r7 (15–16) launched.
+- 2Sam r7 (15–16) done: 43 rows (6 edge: 15:6 \p, 15:27, 16:3, 16:1, 16:13, 16:17); no slips; 15:23 silvam printed; 15:7 quattuor (no note; considered in phase 2, 2sam-notes-candidates.md l.148, 417).
+- ~14:01 window 30%: r8 (17–18) launched.
+- 2Sam r8 (17–18) done: 42 rows (14 edge, mostly \p); no slips; 17:13 ēverriculābimus printed; 17:25 note kept.
+- ~14:06 window 32%: r9 (19–20) launched.
+- 2Sam r9 (19–20) done: 59 rows; slips 19:23 Semei→Semeī (dat.), 19:40 Chamaamō, 20:14 Beriēnsibus; edge 19:2 victōriā … conversā (abl. abs.?) and 8 others.
+- ~14:11 window 36%: wait to ~14:24.
+- ~14:34: r10 (21–22) launched.
+- 2Sam r10 (21–22) done: 36 rows (9 edge); slip 22:11 cherubo→cherubō (abl., as Ps 18:10); no \b in the song (none in 2 Samuel).
+- ~14:38 window 43%: wait to ~14:46.
+- ~14:46: r11 (23–24) launched.
+- 2Sam r11 (23–24) done: 24 rows (edge \p 23:11, 23:20, 24:14 and 6 punct); no slips; 23:30 *a flumine Gaa* = 1573 (MDZ search; also 1 Chr 11:32 *Gaa* in 1573), kept; notes 23:8, 23:11, 24:1 kept.
+- 2Sam proposals: 439 items (734 Apply lines, all ok); items 1–367 applied (574 ok; gold rebuilt; tests OK); edge 368–439 (72) wait for Nathan (recommend all), with 2sam-orig-fixes.md (12:10).
+- Nathan: "Accept them": edge 368–439 applied (160 ok); 2sam-orig-fixes.md applied to text/orig/2SA.usfm (1 ok); Decision lines filled; check --all 728 already, 6 missing (superseded); tests OK; HUMAN.md row 115. 2 Samuel done.
