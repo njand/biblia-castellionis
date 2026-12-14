@@ -506,6 +506,9 @@ Read on the page images by two notes readers (`data/review/2sam1-24-phase2/notes
   *Religiosus*), as it did 1 Samuel's.
 - **Castellio's marks** at 1:19, 1:26, 8:7, 8:8, 8:13, 13:21, 13:37, 14:27, 14:30, 15:18, 15:20, 17:3 are all in 1554's
   text; 14:27's carries the margin reference *3.Reg.15* (Abijam's mother, 1 Kgs 15:2).
+- **Final audit, 2026-12-14** (`data/review/2sam-audit.md`): 1573 (search) prints *in cubile meridiabatur* (4:5) and *a
+  flumine Gaa* (23:30; *Gaa* also at 1 Chr 11:32), both kept. 1738 prints *abfu-|turum* at 12:10 (leaf 368, column 1,
+  line 75, an f, not a long s), which phase 1 had read as *absu-*; 1573's search found neither spelling.
 
 ### 1 Kings in 1738 (phase 1, 2026-11-22)
 
