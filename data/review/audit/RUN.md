@@ -277,3 +277,38 @@ save after each chapter; three-line reply).
 - ~21:52 window 4%: flags built (name 2, note 1, paren 2, trace 1; 4 packets); r1 (1–4) launched.
 - r1 done: 55 rows, all high; no slips; printed 3:2 pull is, 1:15 etNoemis, 3:7 QuumqueBoozus seen on leaves 319–320, kept (decision 58); 2:14 mid-verse indent left; 3:16 note kept.
 - Proposals built (55 items, 91 Apply lines, all ok); all applied; tests OK; HUMAN.md row 110 (109 taken by Sirach). Ruth done.
+
+## 1 Samuel
+
+- ~22:06 window 13%: flags built (after ? 25, name 15, note 13, note opening 5, paren 19, trace 9; 31 packets, 603 KB). Plan: 11 readers (1–3, 4–6, 7–9, 10–12, 13–14, 15–16, 17–18, 19–21, 22–24, 25–26, 27–31), one at a time, paced 19%/hour.
+- ~22:08: r1 (1–3) launched.
+- 1Sam r1 (1–3) done: 54 rows (4 edge: 1:12 \p, 2:26, 2:34, 3:17); no slips; numbers match; 2:8 note kept.
+- ~22:14 window 17%: r2 (4–6) launched.
+- 1Sam r2 (4–6) done: 36 rows (5 edge: 4:18, 4:20, 5:8, 6:13 \p, 6:20 ? kept); no slips by the reader; 5:6 note kept; 6:19 50,070 = Hebrew.
+- Claude: 4:18 *in deorsum* (1738) vs 1573 MDZ OCR "de ſella in dorſum delapſus" and Wikisource *in dorsum*; Hebrew backward → slip *in dorsum*, to add to the proposals; record in docs/editions.md.
+- ~22:20 window 20%: r3 (7–9) launched.
+- 1Sam r3 (7–9) done: 37 rows (3 edge: 7:12 \p, 9:20 colon, 9:26 mid-verse \p at 1738 indent); no slips; 7:3, 9:24, 9:26 settled right against Wikisource.
+- ~22:26 window 22%: r4 (10–12) launched.
+- 1Sam r4 (10–12) done: 48 rows (6 edge: 10:5, 10:19, 12:6 brackets→commas, 10:20 \p, 10:24, 12:3 indirect questions); slip 10:5 cytharā→citharā (also Neh 12:27 cytharīs, cross-book); 12:11 note kept.
+- ~22:34 window 28% (19%/h line from the 21:50 reset reaches 28% at ~23:18): wait.
+- cithara-spelling.md drafted (Neh 12:27 cytharīs → citharīs; 1 ok).
+- ~23:17 window 34% (others used 6% while idle; line reaches 34% ~23:37): wait.
+- ~23:37 window 34%: r5 (13–14) launched.
+- 1Sam r5 (13–14) done: 51 rows (5 edge: 13:19, 14:21 brackets, 14:29–30 question, 14:36/37 \p, 14:52 \p); no slips; notes 13:1, 13:17, 14:41, 14:49 kept, 14:51 note moved before the stop (high).
+- ~23:46 window 37%: r6 (15–16) launched.
+- 1Sam r6 (15–16) done: 40 rows (7 edge: 15:10, 15:17, 15:22, 15:23, 15:34 \p, 16:6 \p, 16:21); no slips; 15:4 = Hebrew.
+- ~23:52 window 39%: r7 (17–18) launched.
+- 1Sam r7 (17–18) done: 47 rows (7 edge: \p 17:19, 17:51, 18:6, 18:30; 18:8 \m→\p; 17:34, 17:45 commas); no slips; 17:46 conpingit = 1573 côpingit (MDZ search), kept; notes 17:12, 17:43, 17:50 kept.
+- ~23:55 window 42%: wait to ~00:03.
+- ~00:04 window 42%: r8 (19–21) launched.
+- 1Sam r8 (19–21) done: 56 rows (6 edge: 19:17, 20:21, 20:24, 20:27 \p, 20:30 !, 21:7 \p); slips 19:19 nūntiāta→nūntiātā (abl. abs.), 21:4 sī modō→sī modo (24× elsewhere); 21:1 note kept.
+- ~00:12 window 45%: r9 (22–24) launched.
+- 1Sam r9 (22–24) done: 50 rows (edge 22:14, 23:13 \p, 23:25; brackets kept 23:22, 23:26); slip 23:2 vīctūrum→victūrum (vincō). Claude: all vīct- forms surveyed: only 1Sam 17:9 vīctum, 17:50 vīctum, 23:2 are from vincō; the rest vīvō/convīvō, right. 17:9, 17:50 to add to the proposals. 22:20 note kept; 24:10 fēcerat already left as printed.
+- ~00:20 window 48%: r10 (25–26) launched.
+- 1Sam r10 (25–26) done: 51 rows (9 edge); slips 25:10 is nē→isne (1738 prints *is ne*), 25:12 repetitō→repetītō; 26:7 ostendunt: Claude read leaf 352 l.26 enlarged: *offen-* (ff ligature), 1573 *offendunt* (MDZ search) → slip in the edited text, read lines corrected, 1sam-orig-fixes.md drafted (waits for Nathan). 22:8 servī meī = 1573 *serui mei* (MDZ), kept.
+- ~00:27 window 52%: wait to ~00:34.
+- ~00:34 window 52%: r11 (27–31) launched.
+- 1Sam r11 (27–31) done: 69 rows (8 edge); slip 28:14 pænula→pænulā; no notes; 28:6 clāritātem left lowercase (Ezra 2:63 and Neh 7:65 lowercase; 14:41 a prayer naming them); 28:3 left.
+- Claude: 4:18 (r2) set to slip in dorsum + ; high; 17:9 and 17:50 (r7) vīctum→victum added; docs/editions.md 1 Samuel section updated.
+- 26:7 (r10) set high after the page check. Proposals rebuilt: 539 items (907 Apply lines, all ok); items 1–478 applied (769 ok; gold rebuilt; tests OK). Edge 479–539 (61, 138 Apply lines, all ok) wait for Nathan (recommend all), with 1sam-orig-fixes.md (26:7) and cithara-spelling.md (Neh 12:27).
+- Nathan: "Accept them": edge 479–539 applied (138 ok); 1sam-orig-fixes.md applied to text/orig/1SA.usfm (1 ok); cithara-spelling.md applied (Neh; 1 ok); Decision lines filled; tests OK; HUMAN.md row 111. 1 Samuel done.

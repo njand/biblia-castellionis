@@ -434,6 +434,12 @@ unless 1738's are named.
   every Old Testament verse, and his Shual of 1 Chr 7:36 is *Sualem* (1738, and 1573 by the search API). So *Saulis*
   looks like a transposition for *Sualis* in 1554 that every later printing kept; the edited text reads *Sūālis*, with a note (Nathan, 2026-11-28). 1573's name index (canvases 960,
   964: *Cis Saulis pater*, search API) uses *Saulis* as the king's genitive; not Castellio's, unverified.
+- **Final audit, 2026-12-13** (`data/review/audit/1Sam/`, `data/review/1sam-audit.md`; 1573 by the MDZ full-text search
+  only, not seen on the page): **4:18** 1738 prints *in deorsum delapsus*, 1573 *de ſella in dorſum delapſus* and
+  Wikisource *in dorsum* (backward, the Hebrew): a 1738 slip, corrected in the edited text, kept in `text/orig/`.
+  **26:7** 1738 prints *offen-|dunt Saulum* (leaf 352, enlarged), as 1573 *offendunt*; phase 1 had read it *ostendunt*
+  (`data/review/1sam-orig-fixes.md`). **17:46** 1573 *cōpingit* (present), as 1738 *compingit*, against Wikisource's
+  *compinget*. **22:8** 1573 *ſerui mei inſidias*, as 1738, against Wikisource's *servum meum*.
 
 ### 2 Samuel in 1738 (phase 1, 2026-11-21)
 
