@@ -617,6 +617,11 @@ through its search API only.
   *Netophatita* (1554 canvas 220, column 416; 1573 canvas 266); 25:19 *Sophrem exercitus ducem*, the Hebrew's "scribe"
   taken as a name, as the Vulgate's *Sopher* (1554 canvas 220; 1573 canvas 265); 23:29 *aduersus Assyriæ regem*
   (1554 canvas 219, column 414).
+- **Final audit, 2026-12-15** (`data/review/2kgs-audit.md`): 21:18 *Manassi vita defuncto* in 1738 (leaf 455, column 1,
+  line 68) and 1573 (search: *Manaſsi vita defuncto, & in hortis domus suæ, id est hortis Ozæ sepulto*), against
+  *Manasse* in the edition's other ablatives and 2 Chr 33:20; kept as Castellio's. 23:12 *earumque puluerem illinc
+  proiectum cucurrit in torrentem Cedronem* in 1738 (leaf 457, column 1, line 55) and 1573 (search) alike; *cucurrit*
+  cannot take the object, and *curauit* may have been meant, but no printing seen has it; kept. 1554 not searched.
 
 ### The books' titles, read on the page (2026-11-28, `data/review/orig-titles.md`)
 
