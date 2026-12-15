@@ -724,6 +724,10 @@ annotations' wording.
   primus*. 1554's chapter XIII begins at the KJV's 12:39 (canvas 230, column 432), as 1738's.
 - Canvas 234's margins now read (side-heads, cross-references and 20:6's gloss only); canvases 232, 235 (beyond 22:9),
   237 (beyond 26:23–29) and 238 not read whole for margins.
+- **Final audit, 2026-12-15** (`data/review/1chr-audit.md`): 1738 prints *Seliumum* at 2:40 (leaf 463, column 0, line
+  12, read on the enlarged page) beside *Sellumus* in 2:41, a misprint kept in `text/orig/`; it prints *Semeis* at
+  23:7, 23:9 and 23:10 (leaf 483, column 1, lines 73–78), *Iiseis* at 5:24 (leaf 466, column 0, line 16) and
+  *Iaphlethum* at 7:32 beside *Iaphletus* at 7:33 (leaf 468, column 1, lines 101–103).
 
 ### 2 Chronicles in 1554 and 1573 (phase 2 notes search, 2026-11-26)
 

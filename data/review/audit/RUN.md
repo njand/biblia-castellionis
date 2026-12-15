@@ -415,3 +415,34 @@ save after each chapter; three-line reply).
 - r12 (24–25) done: 31 rows (2 edge); slip 25:25 *Godolīamque* (macron; = 25:22–23).
 - Proposals: 2kgs-audit.md 470 items (860 Apply lines, all ok); items 1–389 applied (668 ok; gold rebuilt; tests OK; no doubled marks). Edges 390–470 (81) wait for Nathan: recommend all; 23:12 *cucurrit* (1738 and 1573 both) and 21:18 *Manassī* left, noted in the file.
 - Nathan, 2026-12-15: "Accept them". Edges 390–470 applied (192 ok); Decision filled; tests OK; no doubled marks; check: 841 already, 18 missing (superseded), 1 ok (7:16 item 116 chained siclō, → siclō then siclō; → siclō,: text = the reader's line). HUMAN.md row 120; editions.md 2 Kings audit line.
+
+## 1 Chronicles
+
+- 2026-12-15 ~17:35 UTC window 2% (reset 22:30): flags (after ? 5, name 182, note 27, note opening 15, paren 25, trace 2), 29 packets. Brief from 2 Kings's (poetry 12:18, 16:8–36 not harmonized with Psalms; genealogy names are phase-2 forms; 24 notes; Wikisource a witness). Readers: r1 1–2, r2 3–5, r3 6, r4 7–8, r5 9–10, r6 11–12, r7 13–16, r8 17–19, r9 20–22, r10 23–25, r11 26–27, r12 28–29.
+- ~17:36: r1 (1–2) launched.
+- r1 (1–2) done: 30 rows (11 edge); no slips; 2:40 printed *Seliumum*: the page (463/0/12, enlarged) prints *Seliumum*, a 1738 misprint kept in text/orig (decision 58); the edited text already has *Sellumum*. 2:50 note wording query (Vulgate ambiguous): for the proposals step.
+- ~17:56 window 17% (line 9%; others ~28%/h): wait to ~18:20.
+- ~18:20 window 21% (line 17%; others ~10%/h): r2 (3–5) launched.
+- r2 (3–5) done: 45 rows (edge 4:2, 4:20, 4:22, 4:28–31, 4:34, 4:41, 5:13, 5:22, 5:25); 5:24 edited *Iiseis* (printed so, 466/0/16): the only consonantal initial I left in the edition (Hebrew Yishi; 4:20 *Jeseis*, 4:42 *Jesis*): *Jiseis* by the i/j rule, a slip to add at proposals. *Meredum/Maredus* (4:17–18), *Estemōæ/Asthamōa* (4:17, 4:19) printed so: Castellio's, kept.
+- ~18:27 window 23% (line 19%): r3 (6) launched.
+- r3 (6) done: 25 rows; no slips; 6:22 note moved before the full stop; 6:76 *quamque* printed (467/1/94), kept; 6:28 note wording (Vulgate *Vasseni*, LXX Σανί; Joel only in the Syriac and some Greek) edge: verify the source at proposals.
+- ~18:44 window 25% (line 25%): r4 (7–8) launched.
+- r4 (7–8) done: 22 rows; no slips; four notes moved before their punctuation; 7:32 *Japhlethum* (printed *Iaphlethum*, 468/1/101) vs 7:33 *Japhlētus*, whose decision (1Chr.forms.tsv 612) assumed 7:32 *Japhlētum*: harmonize as edge at proposals.
+- ~18:48 window 27% (line 26%): r5 (9–10) launched.
+- r5 (9–10) done: 28 rows; no slips; 9:2 note moved; ch. 10 punctuation as audited 1 Sam 31; 10:13 *Apollinis ōrāculum* (as 1 Sam 28:8) no note.
+- ~18:52 window 29% (line 27%): r6 (11–12) launched.
+- r6 (11–12) done: 43 rows (11 edge); slip 11:43 *Mathaniēnsis* (macron, as the list's other gentilics; printed *Ma-|thaniensis* 473/0/26–27); notes 11:12, 11:40 checked; 11:32/35/37 2 Sam names (*Heddais*, *Sarari*, *Pharais*): the unifier's decisions (1Chr.forms.tsv, U2 2026-11-27), not reopened.
+- ~19:06 window 32% (line 31%): r7 (13–16) launched.
+- r7 (13–16) done: 66 rows (10 edge); no slips; 15:24 *Sechenīās* (printed, = 3:21–22 Shecaniah), 15:13 *dēfectū vestrum*, 16:8 *nātūram*, 14:10–11 as printed; 13:1 \p kept (chapter division, as 2 Sam 14:1).
+- ~19:14 window 35% (line 35%): r8 (17–19) launched.
+- r8 (17–19) done: 40 rows (4 edge); slips 17:25 *quæ causa fuit* (nom.; printed *caussa* 479/0/30; = 2 Sam 7:27), 18:10 note *īdem* (= 2 Sam 8:10 note); 17:16 *stāns*, no note.
+- ~19:20 window 37% (line 37%): r9 (20–22) launched.
+- r9 (20–22) done: 42 rows (10 edge); no slips; 20:5 note moved.
+- ~19:24 window 40% (line 38%; three readers left): r10 (23–25) launched.
+- r10 (23–25) done: 29 rows (4 edge); slip 24:19 *Hōc* (abl.; printed *Hoc* 484/1/93); 23:9 *Semeis* beside 23:7, 23:10 *Simeis*: 1738 prints *Semeis* in all three (483/1/73–78); the unifier (1Chr.forms.tsv, U2) set 7 and 10 to *Simeis* and missed 9: edge at proposals.
+- ~19:28 window 42%: r11 (26–27) launched.
+- r11 (26–27) done: 29 rows (3 edge); no slips.
+- r12 (28–29) launched (last).
+- r12 (28–29) done: 34 rows (4 edge); no slips; 28:14 *operātūs* as printed.
+- Proposals: 1chr-audit.md 431 items + 3 name items (432–434, Claude), 704 Apply lines ok (21:5 lines reordered to avoid an ambiguity); items 1–353 applied (537 ok; gold rebuilt; tests OK; no doubled marks). Edges 354–434 (81) wait for Nathan: recommend all.
+- Nathan, 2026-12-15: "Accept them". Edges 354–434 applied (167 ok); Decision filled; tests OK; no doubled marks; check: 694 already, 11 missing (superseded). HUMAN.md row 121; editions.md 1 Chronicles audit line.

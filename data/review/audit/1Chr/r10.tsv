@@ -1,0 +1,30 @@
+id	kinds	confidence	usfm	reason
+1Chr.23.4	punct	high	\p \v 4 Hōrum fuēre, quī templī Jōvæ opus sollicitārent, vīgintī quattuor mīllia; magistrātūs et jūdicēs sex mīllia;	2.3 list items with commas of their own: colons → ;
+1Chr.23.5	punct	high	\v 5 jānitōrēs quattuor mīllia; quī Jōvam laudārent īnstrūmentīs ā Dāvīde factīs ad dīcendās laudēs, quattuor mīllia.	2.3 list items: colon → ;
+1Chr.23.10	punct	high	\v 10 Simeis fīliī fuēre quattuor, Jahathus, Zīza, Jaūs et Barīa,	verse-final colon before the relative quōrum (23:11) → ,
+1Chr.23.11	punct	high	\v 11 quōrum Jahathus prīmus, Zīza secundus fuit; Jaūs et Barīa, quī nōn multōs habuēre fīliōs, prō ūnā cēnsī sunt familiā.	2.2 colon leading into nothing (contrast) → ;
+1Chr.23.20	punct	high	\v 20 Ozīēlis fīliī fuēre prīmus Micha, secundus Jesīās.	2.4 no comma between verb and complement (as 23:21)
+1Chr.23.22	punct	edge	\v 22 Eleāzarus obiit sine fīliīs; tantum fīliās habuit, quās dūxēre Cīs fīliī, eārum cognātī.	2.2 colon → ; (restriction/contrast; a colon of explanation also defensible)
+1Chr.23.25	punct	edge	\v 25 Statuerat enim Dāvīd, quoniam Jōva Isrāēlītārum Deus suum populum quiētum reddidisset, isque Hierosolymīs permānsūrus esset perpetuō,	paren: brackets round the quoniam clause → commas
+1Chr.23.26	punct	high	\v 26 Lēvītīs quidem nōn esse deinceps portandum tabernāculum et ejus operātiōnis omne īnstrūmentum.	2.4 no comma before et joining two subjects of one infinitive
+1Chr.23.27	punct	high	\v 27 Nam ultimō jussū Dāvīdis is est numerus īnstitūtus Lēvītārum, quī vīgintī annīs essent majōrēs,	verse-final colon before the relative quī (23:28) → ,
+1Chr.23.28	punct	high	\v 28 quī, Aharōnis fīliīs subditī, in æde Jōvæ operārentur, in ātriīs, in cellīs, in omnium pūrificātiōne sacrōrum, et in dīvīnī templī mūnere obeundō;	2.4 participle phrase marked off; 2.3 colon → ; between the duties (items with commas)
+1Chr.23.29	punct	high	\v 29 tum ad pānem ōrdinārium, ad similam, ad fertum, ad crustula nōn fermentāta, ad sartāginem, ad patellam, ad omnēs mēnsūrās et dīmēnsiōnēs;	2.3 colon → ; between the duties
+1Chr.23.30	punct	high	\v 30 tum ut adessent singulīs mātūtīnīs ad Jōvam celebrandum atque laudandum, itidemque vespertīnīs;	2.3 colon → ; between the duties
+1Chr.23.31	punct	high	\v 31 utque Jōvæ omnia facerent solida sacrificia in sabbatīs, novilūniīs et sollemnibus, prō īnstitūtō eōrum numerō atque rītū perpetuō apud Jōvam;	2.3 colon → ; between the duties
+1Chr.23.32	punct	high	\v 32 quīque ōrāculāris tabernāculī et sacrāriī et Aharōnis fīliōrum suōrum cōnsanguineōrum cūram gererent ad operātiōnem templī Jōvæ.	2.4 et … et list of genitives sharing cūram: no commas
+1Chr.24.2	punct	high	\v 2 Sed mortuīs Nādābō et Abīō præsente patre, nūllīs superstitibus fīliīs, sacerdōtium cēpērunt Eleāzarus et Īthāmārus.	2.4 ablative absolutes closed by a comma; colon leading into nothing removed
+1Chr.24.3	punct	high	\v 3 Eleāzarō Sadōcus, Īthāmārō Achīmelechus prōgnātī sunt, quōs Dāvīd in eōrum mūneris vicēs dīvīsit,	colon before the relative quōs → ,
+1Chr.24.4	punct	high	\v 4 et ita dīvīsit, ut quoniam iīs virītim recēnsendīs plūrēs exstābant Eleāzarī posterī quam Īthāmārī, statueret ex Eleāzariānīs familiārum prīncipēs sēdecim, ex Īthāmāriānīs octō.	2.4 no comma after ut before the nested quoniam clause; none before comparative quam
+1Chr.24.5	punct	high	\v 5 Dīvīsī sunt autem sortibus inter sē, quī essent sacrāriī dīvīnārumque rērum prīncipēs, Eleāzarō et Īthāmārō prōgnātī.	2.4 no comma before -que joining two genitives of prīncipēs
+1Chr.24.6	punct	high	\v 6 Eōs dēscrīpsit Semeiās, Nathanaēlis fīlius, scrība Lēvīticus apud rēgem et apud prīncipēs, et Sadōcus pontifex, et Achīmelechus Abiāthāris fīlius, et patrēs familiās sacerdōtum Lēvītārumque, ita ut Eleāzarō bīnæ, Īthāmārō singulæ ascrīberentur familiæ.	colon before the dependent ita ut clause → ,
+1Chr.24.7	para	high	\p \v 7 Obtigit autem prīma sors Jojārībō, secunda Jedaiæ,	2.7 the lots begin: Latin turns, NRSVue breaks here
+1Chr.24.19	slip	high	\v 19 Hōc maximē ōrdine dēstinātī sunt mūnerī suō ad ventitandum in Jōvæ templum, ut eōrum rītus ferēbat, præsidente eōrum patre Aharōne, ut eī præcēperat Jōva Deus Isrāēlītārum.	S: ablative hōc (with ōrdine) needs its macron, as hōc modō/tempore throughout; printed Hoc (leaf 484 col 1 line 93)
+1Chr.24.28	punct	high	\v 28 Ex Moholī Eleāzarus, quī fīliōs nōn habuit.	colon before the relative quī → ,
+1Chr.24.30	punct	high	\v 30 Mūsis fīliī fuēre Moholis, Ēder et Jerēmōthus. Hī fuērunt Lēvī prōgnātī, familiārum auctōrēs,	2.4 no comma between verb and complement
+1Chr.25.1	punct	edge	\p \v 1 Sēcrēvit autem Dāvīd, et exercitūs ducēs, ad mūnus obeundum fīliōs Āsāphī, Hēmānis et Jedūthūnis, vāticinantium in citharīs, nablīs et cymbalīs, quōrum hominum, quī suī mūneris opere fungerentur, numerus fuit.	2.4 no comma between the verb's phrase and its object fīliōs; the commas round the added subject et exercitūs ducēs kept (or drop both?)
+1Chr.25.5	punct	high	\v 5 Hī omnīnō fuērunt Hēmānis fīliī, fātidicī rēgiī, in dictīs dīvīnīs, ad ēvehendum cornū, quōs quattuordecim fīliōs dedit Deus Hēmānī et fīliās trēs.	2.4 no comma before et joining two objects of dedit
+1Chr.25.6	punct	high	\v 6 Hī omnēs, patrī suō subditī, canēbant in templō Jōvæ cymbalīs, nablīs et citharīs, ad dīvīnī templī mūnus, præsidentibus rēge et Āsāphō et Jedūthūne et Hēmāne.	2.4 participle phrase marked off; colon before the ablative absolute → ,; et … et list of single names without commas (4B)
+1Chr.25.7	punct	high	\v 7 Hōrum, inquam, et simul eōrum cognātōrum, Jōvānum carmen ēdoctōrum, omnium perītōrum, numerus fuit ducentī octōgintā octō,	verse-final colon before the relative quī (25:8) → ,
+1Chr.25.9	para	high	\p \v 9 Prīma sors Āsāphānōrum obtigit Jōsēphō, secunda Godolīæ,	2.7 the lots begin: Latin turns, NRSVue breaks here (as 24:7)
+1Chr.25.31	punct	high	\v 31 vīcēsima quārta Rōmamthīezerō, quī omnēs, cum suīs quisque fīliīs et cognātīs, erant duodēnī.	colon before the relative quī → ,
