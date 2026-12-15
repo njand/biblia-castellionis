@@ -478,3 +478,17 @@ save after each chapter; three-line reply).
 - r13 (34–36) done: 53 rows; no slips; 34:5 *sacrificiōrum* (printed, 524/1/101; the Hebrew "priests", *sacrificōrum* may be meant; 1573 search found neither form near *ossa*): left, for Nathan; 34:22 *Thocoathi* printed. 36:23 *populō, proficīscātur* also bears on Ezra 1:3.
 - Proposals: 2chr-audit.md 530 items (885 Apply lines ok); items 1–446 applied (696 ok; gold rebuilt; tests OK; no doubled marks). Edges 447–530 (84) wait for Nathan: recommend all; 34:5 *sacrificiōrum* left for him.
 - Nathan, 2026-12-15: "Accept them". Edges 447–530 applied (189 ok); Decision filled; tests OK; no doubled marks; check: 862 already, 23 missing (superseded). HUMAN.md row 122; editions.md 2 Chronicles audit line.
+
+## Ezra
+
+- 2026-12-15 ~21:58 UTC window 87% (reset 22:30): flags (after ? 1, name 23, note 6, note opening 4, paren 3, trace 2), 10 packets. Brief brief_ezra.md (scratchpad), from 2 Chronicles's (1:1–3 = 2 Chr 36:22–23; lists numbers; the Aramaic letters as quoted documents; 6 notes). Readers: r1 1–3, r2 4–6, r3 7–8, r4 9–10; output data/review/audit/Ezra/rN.tsv/.md. Then: audit Ezra --proposals --no-packets, apply the standing-order sections, recommend on the edges, wrap up for Nathan.
+- ~21:58: r1 (1–3) launched.
+- r1 (1–3) done: 30 rows (11 edge); no slips; numbers checked; 2:4 *Sephatiā* vs 2:57 *Saphatīā* (both settled forms), left.
+- r2 (4–6) launched.
+- r2 (4–6) done: 39 rows (7 edge: paragraphs 4:4, 4:11, 4:23, 5:3; 4:9 list commas; brackets 5:14, 6:2); no slips; traces 5:3 *eōs*, 6:13 *prætor* already in ezra1-10-draft-fixes.md; *Ēsaraddōnis* 4:2 matches 2 Kgs/Isa/Tob.
+- ~22:07 window 92% (reset 22:30): r3 (7–8) launched.
+- r3 (7–8) done: 23 rows (5 edge: \p 7:7, 7:12 letter, 8:35; 7:13 list commas; 8:18 brackets); no slips; numbers checked; 8:33 *Bennois* (536/1/101) vs *Bennūis* 10:30, 10:38 (Binnui): left for the unifier.
+- ~22:10 window 94% (reset 22:30): r4 (9–10) launched.
+- r4 (9–10) done: 25 rows (6 edge: \p 9:6, 10:9, 10:23, 10:25; 10:5 comma); no slips; names as printed left: 10:22 *Eliōnais*, 10:36 *Merēmōtus*, 10:25 *Malcīās*/*Melchīās*, 10:33 *Mattanīās* vs 10:37 *Mattenais*; asks whether the 10:15 note is too firm.
+- Proposals: 117 items (89 standing + 28 edge 90–117); check 201 ok; 1–89 applied (144 ok), gold rebuilt, tests OK, doubled marks 0. 1573 search: canvas 311 *Elionais*, *Meremotus* (so kept). Edge recommendation written: accept all; 10:15 note wording left for Nathan.
+- 2026-12-15 Nathan: "Accept them". Edges 90–117 applied (57 ok), Decision filled; tests OK, doubled marks 0, check 200 already + 1 missing (chained 1:9). HUMAN row 123; editions Ezra bullet (1573 canvas 311 *Elionais*, *Meremotus*).
