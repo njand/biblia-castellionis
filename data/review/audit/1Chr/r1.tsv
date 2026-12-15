@@ -1,0 +1,31 @@
+id	kinds	confidence	usfm	reason
+1Chr.1.5	para	edge	\p \v 5 Japhētī fīliī Gomer, Magōgus, Madæus, Javan, Thubal, Mesecus et Thiras.	2.7 new paragraph: the table of nations begins (NRSVue)
+1Chr.1.8	para	edge	\p \v 8 Chamī fīliī Chus, Misraīmus, Phutus et Chanaān.	2.7 new paragraph: Ham's line (NRSVue)
+1Chr.1.16	punct	high	\v 16 Arvadem, Samarem et Hemāthem.	2.4 no serial comma before et
+1Chr.1.17	para,note	edge	\p \v 17 Sēmī fīliī fuērunt Elamus, Assur, Arphaxadus, Lydus, Arāmus\f + \fr 1:17 \ft Hebraicē nōn est ‘Arāmī fīliī’; Usus, Hul, Gether et Masechus Arāmī fīliī sunt (Gen. 10:23).\f*, Usus, Hul, Gether et Masechus.	2.7 new paragraph: Shem's line (NRSVue) [edge]; note before the comma, at its word [high]
+1Chr.1.19	punct	high	\v 19 Heber duōs, ūnum nōmine Phalegum, quod ejus temporibus dīvīsa terra est; alterum Joctānem.	2.2/2.3 colon between list items with their own commas → ;
+1Chr.1.23	punct	high	\v 23 Ophīrem, Hevilam et Jōbābum. Hī omnēs Joctānis fīliī.	2.4 no serial comma before et
+1Chr.1.24	para,punct	edge	\p \v 24 Sēmus, Arphaxadus, Sala,	2.7 new paragraph: the line from Shem to Abraham (NRSVue) [edge]; verse-final colon in a running list → comma [high]
+1Chr.1.28	punct	high	\p \v 28 Abrāhāmī fīliī Isaacus et Ismaēl,	2.4 no comma between subject and complement (as 1:5–9, 2:1)
+1Chr.1.32	punct	high	\v 32 Ex Ceturā Abrāhāmī concubīnā nātī sunt fīliī Zamrān, Jocsān, Madān, Madiān, Isbōccus et Sua. Jocsānis fīliī Saba et Dodān.	2.4 no comma between subject and its apposed names (as 1:5–9); same for Jocsānis fīliī
+1Chr.1.34	para	edge	\p \v 34 Genuit autem Abrāhāmus Isaacum. Isaacus fīliōs habuit Ēsāum et Isrāēlem.	2.7 paragraph moves from 1:35 to 1:34: Isaac's line begins (NRSVue; the Latin turns here)
+1Chr.1.35	para	edge	\v 35 Ēsāī fīliī fuērunt Elīphazus, Ragūēl, Jeūs, Jalāmus et Cōra.	2.7 paragraph moved to 1:34
+1Chr.1.36	punct	high	\v 36 Elīphazī Thēmān, Ōmār, Saphō, Gatāmus, Cenazus, Thamna et Amālēcus.	2.1 verse-final comma, 1:37 begins a new sentence with a capital → .
+1Chr.1.39	punct	high	\v 39 Lōtān fīliōs habuit Hōrium et Hōmāmum et sorōrem Thamnam.	2.4 no comma before et joining objects of one verb; verse-final comma before the new sentence of 1:40 → .
+1Chr.1.41	punct	high	\v 41 Anæ Dīsōn. Dīsōnis Hemdān, Esbān, Jethrān et Carān.	2.2 colon leading into nothing → . (the list's pattern, 1:9, 1:18)
+1Chr.1.44	punct	high	\v 44 Mortuō Belā successit in rēgnum Jōbābus Zaræ fīlius, Bosrēnsis.	2.1 verse-final comma, 1:45 begins a new sentence → .
+1Chr.1.50	punct	high	\v 50 Baalhānānī Hadadus, cujus urbs fuit nōmine Pāo, uxor autem Meētabēl, fīlia Matrēdis, Mezaabī fīliæ.	2.2 colon before a relative clause → comma
+1Chr.1.51	punct	edge	\v 51 Mortuō Hadadō hī fuēre ducēs Idūmæī: Thamna, Alva, Jethētus,	2.2 colon before the list of chiefs (hī … ducēs announces it)
+1Chr.2.3	para,punct	edge	\p \v 3 Jūdæ fīliī Ēr, Ōnān et Sēla, quōs trēs ex Suæ Chananæī fīliā sustulit. Sed Ēre Jūdæ prīmōgenitō ā Jōvā, cui displicēbat, necātō,	2.7 new paragraph: Judah's line (NRSVue) [edge]; 2.4 no comma between subject and complement [high]
+1Chr.2.6	punct	edge	\v 6 Zaræ Zambris, Ēthān, Hēmān, Calchōl et Dara, quīnque omnīnō.	2.2 colon before a summary apposition → comma
+1Chr.2.9	para	edge	\p \v 9 Hesrōn sustulit Jerameēlem, Rāmum et Calūbaim.	2.7 new paragraph: Hezron's sons, the line to David (NRSVue)
+1Chr.2.16	punct	high	\v 16 Hōrum sorōrēs fuēre Sarvia et Abīgail; Sarviæ fīliī trēs, Abīsæus, Jōābus et Asaēl.	2.3 two main clauses with commas of their own → ;
+1Chr.2.18	para,punct	edge	\p \v 18 Cālēbus Hesrōnis fīlius uxōrem dūxit Azūbam et Jerīōtham; ex illā fīliōs habuit Jaserem, Sōbābum et Ardōnem.	2.7 new paragraph: Caleb (NRSVue) [edge]; naming apposition without the unpaired comma (as 2:50 Cālēbus Hūris fīlius) [high]; colon → ; between main clauses [high]
+1Chr.2.20	punct	high	\v 20 Hūr genuit Ūrim. Ūris Beselēlem.	list pattern: each generation its own sentence (2:10–12, 2:36–41)
+1Chr.2.21	para,punct	edge	\p \v 21 Posteā congressus Hesrōn cum Māchīris patris Galaādī fīliā, quam dūxerat, annum agēns sexāgēsimum, prōcreāvit ex eā Segūbum.	2.7 new paragraph: Hezron again, later (NRSVue) [edge]; 2.4 participle phrase annum agēns sexāgēsimum marked off [high]
+1Chr.2.24	note	high	\v 24 Post Hesrōnis obitum Cālēbus cum Ephrāthā congressus est\f + \fr 2:24 \ft Hebraicē וְאַחַר מוֹת־חֶצְרוֹן בְּכָלֵב אֶפְרָתָה, ‘post mortem Hesrōnis in Cālēb Ephrāthā’; Castelliō Septuāgintā sequitur, ut Vulgāta.\f*. Hesrōnis uxor erat Ābīa, quæ ex eō peperit Ashūrem Thecuæ patrem.	note before the closing punctuation, at its word
+1Chr.2.30	punct	high	\v 30 Nādābī fīliī fuēre Saledus et Apphaimus, quōrum Saledus sine prōle mortuus est.	2.2 colon before a relative clause → comma
+1Chr.2.34	punct	high	\v 34 Sēsān fīliōs nōn habuit, sed fīliās. Is, servum cum habēret Ægyptium, nōmine Jeraām,	2.4 cum clause marked off on both sides (Is, … ,); verse-final colon, the sentence runs on into 2:35 → comma
+1Chr.2.42	punct	high	\p \v 42 Cālēbō Jerameēlis frātrī fīliī fuēre Mēsa prīmōgenitus, Zīphī pater, et fīliī Mārēsæ patris Hebrōnis.	2.4 no comma between verb and complement; verse-final comma, 2:43 begins a new sentence → .
+1Chr.2.50	para,note	edge	\p \v 50 Hōs fīliōs habuit Cālēbus Hūris fīlius\f + \fr 2:50 \ft Hebraicē בֶּן־חוּר, ‘Hūris fīlius’; Septuāgintā et Vulgāta ‘fīliī Hūris’, nam Hūr Cālēbī fīlius est (2:19).\f*, Ephrāthæ prīmōgenitus, Sōbālem Cariathjārīmī,	2.7 new paragraph: Hur's line (NRSVue) [edge]; note before the comma, at its word [high]
+1Chr.2.53	punct	high	\v 53 Cariathjārīmī familiæ fuēre Jethrīna, Haphūtīna, Sumātīna et Masaraīna, ā quibus ortī sunt Saratheī et Estāōleī.	2.4 no comma between verb and complement
