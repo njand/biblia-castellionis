@@ -384,3 +384,34 @@ save after each chapter; three-line reply).
 - r11 (21–22) done: 59 rows (17 edge); no slips; 22:30 note kept; 22:6 *dominō dante* left lowercase.
 - Proposals: 1kgs-audit.md 517 items (862 Apply lines, all ok); items 1–445 applied (710 ok; gold rebuilt; tests OK). Edge 446–517 (72) wait for Nathan: recommend all but 447 (2:7 *quippe quī* keeps its comma, as all 9 in the audited books); with 1kgs-orig-fixes.md and baales-macron.md.
 - Nathan, 2026-12-15: "Accept them". Edges 446, 448–517 applied (151 ok; 447 rejected); 1kgs-orig-fixes.md applied to text/orig/1KI.usfm (1 ok); baales-macron.md applied (10 ok; gold rebuilt for Judg, 1Sam, 1Kgs, 2Chr, Jer). Decision lines filled; tests OK (246); no doubled punctuation or \p. HUMAN.md row 118; editions.md 1 Kings audit line.
+
+## 2 Kings
+
+- 2026-12-15 ~14:44 UTC window 55%: flags (after ? 18, name 7, note 7, note opening 5, paren 14, trace 4), 25 packets. Brief from 1 Kings's (poetry 19:21–34, numbers, formulas consistent with 1 Kings, *quippe quī* comma). Readers: r1 1–2, r2 3–4, r3 5–6, r4 7–8, r5 9–10, r6 11–13, r7 14–15, r8 16–17, r9 18–19, r10 20–22, r11 23, r12 24–25.
+- ~14:50: r1 (1–2) launched.
+- r1 (1–2) done: 34 rows (6 edge); no slips; 2:7 *procul secundum eōs* = page 430/1/62, kept; numbers checked. ~14:49 window 62% (line 56%): wait to ~15:12.
+- ~15:12 window 66% (others ~10%/h): r2 (3–4) launched.
+- r2 (3–4) done: 50 rows (9 edge); no slips; 4:16 *mihi tuæ*, 4:35, 4:38 *pulpāmentum* as printed (433/0/24, 433/1/90, 434/0/5), kept; 4:27 *inquit; “nam* vs *inquit, “nam* needs one ruling (proposals step).
+- ~15:36 window 70% (line 69%): r3 (5–6) launched.
+- r3 (5–6) done: 50 rows (8 edge); no slips; 5:20 *parsit*, 6:27, 6:28 *comēssēmus* as printed, kept; 5:26 mark dropped as decided.
+- ~15:52 window 73% (line 73%): r4 (7–8) launched.
+- r4 (7–8) done: 34 rows (5 edge); no slips; numbers checked; 8:26 *Ambris* note kept (= 1 Kings).
+- ~15:57 window 75% (line 74%): r5 (9–10) launched.
+- r5 (9–10) done: 54 rows (12 edge); no slips; 9:8 *commīnctōrem*, 10:22 *æditimō*, 9:35, 10:30 *trinepōtēs* kept; 9:2 note kept.
+- ~16:11 window 78% (line 78%): r6 (11–13) launched.
+- r6 (11–13) done: 41 rows (8 edge); no slips; 13:14, 13:15 traces documented (draft-fixes 2–3); 12:20 *Jōzābārō*, 13:13 *Jōā*, 13:21, 11:6 as printed.
+- ~16:16 window 80% (line 80%): r7 (14–15) launched.
+- r7 (14–15) done: 32 rows (5 edge); no slips; 14:13 *Jōāchazī* printed (446/0/10) = settled 2 Chr 25:23 (where the Hebrew itself has Jehoahaz), kept; 15:12 *trinepōtēs* printed, = 10:30.
+- ~16:21 window 82% (line 81%): r8 (16–17) launched.
+- r8 (16–17) done: 34 rows (15 edge); no slips; 16:6 note kept; 17:35–38 chain of , under *præcēpit* (high): consider keeping ; at 17:37 at proposals.
+- ~16:26 window 84% (line 82%; four readers left at ~2.5% each): r9 (18–19) launched.
+- r9 (18–19) done: 44 rows; no slips; 18:14 *Lāchīm*, 18:21 *perforet*, 19:4 *Mīrum, nī audīvit* (= Isa 37:4), 19:29 *sēmentim* (i-stem acc.), 19:35 *subrēctum* (rule) as printed.
+- ~16:31 window 87%: r10 (20–22) launched.
+- r10 (20–22) done: 42 rows (10 edge); no slips; 21:18 *Manassī vītā dēfūnctō* (page 455/1/68 *Manassi*) to check.
+- ~16:40 window 89%: r11 (23) launched.
+- 21:18 *Manassī*: 1573 (search, OCR *Manafsi vita defuncto, & in hortis domus suæ, id est hortis Ozæ sepulto*) prints it too, against *Manasse* in its 11 other ablatives and 2 Chr 33:20: both printings agree, so Castellio's; kept.
+- ~16:59 window 93%: r12 (24–25) launched (last).
+- r11 (23) done: 24 rows (4 edge); no slips; 23:12 *pulverem illinc prōjectum cucurrit in torrentem*: page 457/1/55 and 1573 (search) both print *cucurrit*; ungrammatical with the object, *cūrāvit* likely meant: edge for Nathan.
+- r12 (24–25) done: 31 rows (2 edge); slip 25:25 *Godolīamque* (macron; = 25:22–23).
+- Proposals: 2kgs-audit.md 470 items (860 Apply lines, all ok); items 1–389 applied (668 ok; gold rebuilt; tests OK; no doubled marks). Edges 390–470 (81) wait for Nathan: recommend all; 23:12 *cucurrit* (1738 and 1573 both) and 21:18 *Manassī* left, noted in the file.
+- Nathan, 2026-12-15: "Accept them". Edges 390–470 applied (192 ok); Decision filled; tests OK; no doubled marks; check: 841 already, 18 missing (superseded), 1 ok (7:16 item 116 chained siclō, → siclō then siclō; → siclō,: text = the reader's line). HUMAN.md row 120; editions.md 2 Kings audit line.
