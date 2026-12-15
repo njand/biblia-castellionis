@@ -848,6 +848,8 @@ of canvas 311 only (no 1573 page image read).
   on a crop) and 1573 *ad eos* (canvas 308, search API), as 1750 and the Aramaic; 1738 *venerunt ad nos*, its
   *qui ex eis quæsiuerunt* unchanged: a later editor's change toward 5:4's "we", by 1726 or 1738 (1726 not checked).
 - 7:13 *sacerdotum Leuitarum* with no *&* between them looks to be 1554's too (hOCR only, garbled; unverified).
+- **Final audit (2026-12-15)**: 10:22 *Elionais* and 10:36 *Meremotus*, against *Elioenais* and *Meremothus* elsewhere,
+  are 1573's too (canvas 311, search API), as 1738 prints them (538/1/102, 539/1/30): Castellio's forms, kept.
 
 ### Nehemiah in 1554 and 1573 (phase 2 notes search, 2026-11-27)
 
