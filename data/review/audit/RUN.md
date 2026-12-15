@@ -344,3 +344,43 @@ save after each chapter; three-line reply).
 - 2Sam r11 (23–24) done: 24 rows (edge \p 23:11, 23:20, 24:14 and 6 punct); no slips; 23:30 *a flumine Gaa* = 1573 (MDZ search; also 1 Chr 11:32 *Gaa* in 1573), kept; notes 23:8, 23:11, 24:1 kept.
 - 2Sam proposals: 439 items (734 Apply lines, all ok); items 1–367 applied (574 ok; gold rebuilt; tests OK); edge 368–439 (72) wait for Nathan (recommend all), with 2sam-orig-fixes.md (12:10).
 - Nathan: "Accept them": edge 368–439 applied (160 ok); 2sam-orig-fixes.md applied to text/orig/2SA.usfm (1 ok); Decision lines filled; check --all 728 already, 6 missing (superseded); tests OK; HUMAN.md row 115. 2 Samuel done.
+
+## 1 Kings
+
+- 2026-12-14 ~16:00 UTC: Nathan "Start 1 Kings". Flags: after ? 3, name 6, note 8, note opening 4, paren 24, trace 8; 22 packets. Window 81% (resets 17:30; last-hour rule, up to ~98%). Readers: r1 1–2, r2 3–5, r3 6–7, r4 8, r5 9–10, r6 11, r7 12–13, r8 14–16, r9 17–18, r10 19–20, r11 21–22.
+- ~16:05: r1 (1–2) launched.
+- r1 (1–2) done: 59 rows; slip 1:25 *Adōniamque* → *Adōnīamque* (page 390/1/64 *Adoniamque*; the settled text has *Adōnī-* everywhere else); notes 2:12, 2:28 accurate; edges 1:51 comma, 2:7 *quippe quī* (style-rules 2.3 vs brief), 2:30 inline \p; 2:46/3:1 paragraph inside the sentence already decided in phase 2 (ch03 item 1, as 2 Sam 14:1): left.
+- ~16:09 window 91% (r1 151k tokens; others running too): wait for the 17:30 reset.
+- ~17:31 window reset (0%): r2 (3–5) launched.
+- r2 (3–5) done: 46 rows; slips (macrons) 5:9 *obsequēris* (future), 5:16 *operīs* (dat. pl. of *operæ* after *præerant*); edges 3:19 brackets, 4:19 comma, 4:22 \p, 5:8 merged into 5:7 against 1738's indent; numbers 4–5 = Hebrew.
+- ~17:38 window 7% (r2 171k tokens): next reader at ~18:14 (line 14%).
+- ~18:14 window 16% (other sessions): wait to ~18:42 (line 23%).
+- ~18:52 window 23% (others ~20%/h): waiting for the line.
+- ~19:12 window 27% (line 32%): r3 (6–7) launched.
+- r3 (6–7) done: 44 rows; 7:9 *dēfectīs* → *dēsectīs*: page 398/0/39 enlarged shows long ſ (*deſe-*), phase 1 misread; raised to high; read line corrected; 1kgs-orig-fixes.md written (waits for Nathan). 7:38 *singulæ singulīs*: page and 1573 both print it; row withdrawn, kept. Edges \p 6:37, 7:6, 7:51; 6:12; 7:18.
+- ~19:30 window 38% (= line; others ~16%/h): wait to ~19:52.
+- ~19:53 window 53% (others +15% in 22 min): wait to ~20:39 (line 60%).
+- ~20:38 window 63% (line 60%): wait to ~21:11.
+- ~21:11 window 76% (others ~25%/h, would reach ~100% by the reset alone): wait for the 22:30 reset.
+- ~22:31 window reset (0%): r4 (8) launched.
+- r4 (8) done: 44 rows (8 edge); no word slips; 8:53 *Domine Jōva* capital; 8:51 *tuus sunt populus* as printed (402/0/20), kept; numbers 8:63, 8:65 = Hebrew; edges \p 8:14, 8:27, 8:65, brackets 8:29, 8:65.
+- ~22:37 window 7%: next at ~23:14.
+- ~23:14 window 44% (others +37% in 37 min): wait to ~01:11 (line 51%), checking hourly.
+- ~00:13 window 77% (others): wait for the 03:30 reset.
+- Nathan: "Keep going, aiming for 99% usage before the reset" (line now ~20%/h, all sessions). ~03:32 reset (0%): r5 (9–10) launched.
+- r5 (9–10) done: 42 rows (10 edge); no slips; numbers = Hebrew; 10:14–15 sentence joined (high); edges 9:11 brackets, 9:16, \p 9:25, 10:11, 10:23, 10:26, 9:28/10:8 commas, 10:5, 10:10; 10:29 reading (from/to the Hittite kings) without a note.
+- ~03:39 window 6%: r6 (11) launched.
+- r6 (11) done: 28 rows (3 edge); slip 11:24 *factāque* (abl. abs.); numbers = Hebrew; edges 11:2, 11:7, 11:26.
+- ~03:41 window 9%: r7 (12–13) launched.
+- r7 (12–13) done: 45 rows (4 edge); no slips; 12:18 note kept; edges 12:5 inline \p, 12:21 \p, 12:33 brackets, 13:20 new note (the word comes to the prophet who brought him back, Hebrew; Castellio to the man of God).
+- ~03:47 window 13%: r8 (14–16) launched.
+- r8 (14–16) done: 58 rows; slip 16:31 *scelerātē* (adverb); numbers = Hebrew; notes 15:2, 15:10 moved before the stop; edges 14:10 vs 16:7 (comma before acc.+inf. in apposition), \p 14:17, 14:29, 15:5, brackets 16:8, 16:9.
+- ~03:54 window 18%: r9 (17–18) launched.
+- r9 (17–18) done: 44 rows (10 edge); no slips; 17:13 *depsitītium* = 1738 (418/1/67) and the settled Exodus, Numbers, Hosea: kept; 18:18 *Baales*: 3rd decl. (Baalem, Baalis, Baalibus), so the plural is *Baalēs*; settled without the macron in Judg, 1Sam, 1Kgs, 2Chr, Jer (10 places): a cross-book file to go with the edges. Edges 17:14, \p 17:19, 18:3–4, \p 18:20, 18:28, 18:29 inline \p, \p 18:39.
+- ~04:00: r10 (19–20) launched.
+- r10 (19–20) done: 51 rows (9 edge); slip 20:21 *currūsque* (acc. pl.; page 422/1/82 *currusque*); 19:16 note kept; edges 19:3 inline \p, \p 19:11, 19:21, \p 20:7, 20:16, 20:19, 20:23, 20:14 three \p, 20:30.
+- baales-macron.md written (10 items, 10 ok), for Nathan with the edges.
+- ~04:07 window 30%: r11 (21–22) launched.
+- r11 (21–22) done: 59 rows (17 edge); no slips; 22:30 note kept; 22:6 *dominō dante* left lowercase.
+- Proposals: 1kgs-audit.md 517 items (862 Apply lines, all ok); items 1–445 applied (710 ok; gold rebuilt; tests OK). Edge 446–517 (72) wait for Nathan: recommend all but 447 (2:7 *quippe quī* keeps its comma, as all 9 in the audited books); with 1kgs-orig-fixes.md and baales-macron.md.
+- Nathan, 2026-12-15: "Accept them". Edges 446, 448–517 applied (151 ok; 447 rejected); 1kgs-orig-fixes.md applied to text/orig/1KI.usfm (1 ok); baales-macron.md applied (10 ok; gold rebuilt for Judg, 1Sam, 1Kgs, 2Chr, Jer). Decision lines filled; tests OK (246); no doubled punctuation or \p. HUMAN.md row 118; editions.md 1 Kings audit line.

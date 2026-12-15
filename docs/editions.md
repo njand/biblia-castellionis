@@ -566,6 +566,10 @@ Read on the page images by two notes readers (`data/review/1kgs1-22-phase2/notes
 - **His stated grounds at 22:30**: the annotation (canvas 833, column 361) defends *Achabi vestitum indueret* (from the
   Greek) against the Hebrew's "your robes": telling Jehoshaphat to wear his own clothes is pointless, he argues, and the
   charioteers' mistaking him for Ahab needs Ahab's.
+- **Final audit, 2026-12-15** (`data/review/1kgs-audit.md`): 1738 prints *deſe-|ctis* at 7:9 (leaf 398, column 0, line
+  39; the long ſ has no crossbar), read *defe-* in phase 1; corrected in the read lines and `text/orig/`
+  (`1kgs-orig-fixes.md`). 1573's OCR (search) gives *defectis*; its page was not seen. At 7:38 1738 and 1573 (search) both
+  print *singulæ singulis*: Castellio's own, kept.
 
 ### 2 Kings in 1554 and 1573 (phase 2 notes search, 2026-11-23)
 
