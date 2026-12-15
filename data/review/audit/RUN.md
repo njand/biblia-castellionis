@@ -446,3 +446,35 @@ save after each chapter; three-line reply).
 - r12 (28–29) done: 34 rows (4 edge); no slips; 28:14 *operātūs* as printed.
 - Proposals: 1chr-audit.md 431 items + 3 name items (432–434, Claude), 704 Apply lines ok (21:5 lines reordered to avoid an ambiguity); items 1–353 applied (537 ok; gold rebuilt; tests OK; no doubled marks). Edges 354–434 (81) wait for Nathan: recommend all.
 - Nathan, 2026-12-15: "Accept them". Edges 354–434 applied (167 ok); Decision filled; tests OK; no doubled marks; check: 694 already, 11 missing (superseded). HUMAN.md row 121; editions.md 1 Chronicles audit line.
+
+## 2 Chronicles
+
+- 2026-12-15 ~19:48 UTC window 50% (reset 22:30): flags (after ? 5, name 22, note 20, note opening 11, paren 23, quote 1, trace 7), 36 packets. Brief from 1 Chronicles's (poetry 6:1–2, 6:40–42, 20:21; names; 20 notes; consistent with audited Kings and 1 Chronicles). Readers: r1 1–4, r2 5–6, r3 7–9, r4 10–13, r5 14–17, r6 18–19, r7 20–21, r8 22–24, r9 25–26, r10 27–29, r11 30–31, r12 32–33, r13 34–35, r14 36.
+- ~19:48: r1 (1–4) launched.
+- r1 (1–4) done: 38 rows (6 edge); no slips; 4:17 *Sochōtha* (7 times in 2 Chr) vs settled 1 Kgs 7:46 *Sochōt*: Castellio's forms, left.
+- r2 (5–6) launched.
+- r2 (5–6) done: 43 rows (5 edge); no slips; 6:37 *ad tē supplicandum* printed (496/0/50; 1 Kgs 8:47 *tibi*), left.
+- ~19:57 window 55% (line 53%): r3 (7–9) launched.
+- r3 (7–9) done: 39 rows (6 edge); no slips; 9:20 *Libaniæ* (printed lowercase, 499/0/46), 8:17 *ad Asiōngāber* undeclined (1 Kgs *Asiōngābre*), left.
+- r4 (10–13) launched.
+- r4 (10–13) done: 52 rows (6 edge); no slips; 13:9 *sacerdōs fit* (indicative in the relative, sound) and 13:11 *mātūtīnīs* (Hebrew evening; Castellio's reading) printed (502/1/78, 89), left; 1573 search inconclusive (hits capped).
+- r5 (14–17) launched.
+- r5 (14–17) done: 43 rows (4 edge); no slips; names left: *Gerara* (unmarked in all three places, with *Gerarēnsēs*), 16:6 *Gabam*, 17:8 *Tōbadōniam*. ~20:11 window 64% (line 57%): wait to ~20:33.
+- ~20:33 window 67% (line 64%): r6 (18–19) launched.
+- r6 (18–19) done: 29 rows (1 edge); no slips; ch. 18 as audited 1 Kgs 22.
+- r7 (20–21) launched.
+- r7 (20–21) done: 35 rows (8 edge); no slips; 20:14 *Jehīēlis* (Jeiel) = 21:2 Jehiel form, left. ~20:41 window 70% (line 65%): wait to ~20:56. Next: r8 22–24, r9 25–26, r10 27–29, r11 30–31, r12 32–33, r13 34–35, r14 36; then proposals (audit 2Chr --proposals --no-packets), apply the standing-order sections, recommend on the edges.
+- ~20:57: r8 (22–24) launched.
+- r8 (22–24) done: 41 rows (9 edge); no slips; 24:5 *sacerdōtēs Lēvītās* printed (512/1/69), left.
+- r9 (25–26) launched.
+- r9 (25–26) done: 30 rows (6 edge); no slips; 25:1 *Jōadanā* decided (2Chr.forms.tsv), left.
+- ~21:03 window 75% (line 73%): r10 (27–29) launched.
+- r10 (27–29) done: 53 rows (12 edge); no slips; 27:5 *penderunt* printed (= 1 Sam 6:17); 29:22 the lambs clause absent in 1738 too (518/60–64): no note added (phase 2's notes search stands).
+- r11 (30–31) launched.
+- r11 (30–31) done: 32 rows (8 edge); no slips; 30:24 and 31:13 documented forms.
+- ~21:12 window 79% (line 76%): r12 (32–33) launched.
+- r12 (32–33) done: 43 rows (9 edge); no slips; 32:17, 33:13 as printed.
+- r13 (34–36, the last; r14 folded in) launched.
+- r13 (34–36) done: 53 rows; no slips; 34:5 *sacrificiōrum* (printed, 524/1/101; the Hebrew "priests", *sacrificōrum* may be meant; 1573 search found neither form near *ossa*): left, for Nathan; 34:22 *Thocoathi* printed. 36:23 *populō, proficīscātur* also bears on Ezra 1:3.
+- Proposals: 2chr-audit.md 530 items (885 Apply lines ok); items 1–446 applied (696 ok; gold rebuilt; tests OK; no doubled marks). Edges 447–530 (84) wait for Nathan: recommend all; 34:5 *sacrificiōrum* left for him.
+- Nathan, 2026-12-15: "Accept them". Edges 447–530 applied (189 ok); Decision filled; tests OK; no doubled marks; check: 862 already, 23 missing (superseded). HUMAN.md row 122; editions.md 2 Chronicles audit line.

@@ -812,6 +812,10 @@ Chapters 19–36, read by notes reader B (`data/review/2chr1-36-phase2/notes-155
   *Syrorum copias* (canvas 248).
 - **Changed after 1554**: 32:26 1554 *ob eam animi sui superbiam*, 1573 (canvas 302, search API) and 1738 *animi
   superbiam*; the sense the same. 20:2 1554 *Hasasonthamar* (hOCR), 1738 *Hasassonthamar*.
+- **Final audit, 2026-12-15** (`data/review/2chr-audit.md`): 1738 prints *ossa sacrificiorum* at 34:5 (leaf 524,
+  column 1, line 101), where the Hebrew has the priests' bones; 1573's search found neither *sacrificiorum* nor
+  *sacrificorum* beside *ossa*, so its reading there is unverified. 29:22 lacks the Hebrew's lambs clause in 1738 as in
+  the edited text.
 
 ### Ezra in 1554 and 1573 (phase 2 notes search, 2026-11-27)
 
