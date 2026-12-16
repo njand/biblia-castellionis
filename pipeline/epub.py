@@ -33,6 +33,7 @@ div.q1, div.q2, div.q3 { margin-left: 2em; text-indent: -1em; }
 div.q2 { margin-left: 3.5em; }
 div.q3 { margin-left: 5em; }
 div.b { height: .6em; }
+div.poem > div.b:first-child, div.poem > div.b:last-child { display: none; }   /* at a poem's edge its margin is the space, as on the site */
 span.c { float: left; font-size: 3em; line-height: .9; margin: .05em .12em 0 0; }
 /* A chapter that opens in verse: the numeral stands before the poem's first line, at the column's edge as in prose,
    and each line beside it starts .12em clear of it, the lines' -1em first-line indent made up in the numeral's margin
