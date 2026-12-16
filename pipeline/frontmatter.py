@@ -4,8 +4,8 @@ and the reading list, rendered for every format (PDF, EPUB, site, plain text).
 The master uses the USFM introduction markers (\\is1 and \\is2 headings, \\ip paragraphs, \\ipr the signature, \\ili
 the reading list, \\tr \\tc1 \\tc2 the table of signs) with \\it …\\it* for italics, and user markers (USFM's \\z…)
 for what depends on the edition: \\zvt …\\zvt* is kept only when the selection holds Old Testament books, \\znt
-only with the New, \\zboth with both, \\zntonly with the New alone, \\zapoc with the Apocrypha, \\zsong with the Song of Songs (its speakers), \\zmac with macrons and
-\\znomac without (the EPUB and text file sine macronibus). Any other marker stops the build, as in publish.parse."""
+only with the New, \\zboth with both, \\zntonly with the New alone, \\zapoc with the Apocrypha and \\zsong with the Song of Songs (its speakers).
+Any other marker stops the build, as in publish.parse."""
 
 import html
 import re
@@ -16,7 +16,7 @@ from pipeline import latex, paths, publish
 
 PATH = paths.ROOT / "text" / "FRT.usfm"
 MARKERS = {"id", "rem", "is1", "is2", "ip", "ipr", "ili", "tr"}
-CONDITION = re.compile(r"\\z(vt|nt|both|ntonly|apoc|song|mac|nomac) (.*?)\\z\1\*", re.S)
+CONDITION = re.compile(r"\\z(vt|nt|both|ntonly|apoc|song) (.*?)\\z\1\*", re.S)
 ITALIC = re.compile(r"\\it (.*?)\\it\*", re.S)
 
 
@@ -27,11 +27,11 @@ class Block:
     anchor: str = ""                            # is1: the section's id on the site and in the EPUB
 
 
-def flags(selected, macrons=True):
+def flags(selected):
     vetus = any(book.info.testament == "vetus" and not book.info.apocrypha for book in selected)
     novum = any(book.info.testament == "novum" for book in selected)
     return {"vt": vetus, "nt": novum, "both": vetus and novum, "ntonly": novum and not vetus,
-            "apoc": any(book.info.apocrypha for book in selected), "mac": macrons, "nomac": not macrons,
+            "apoc": any(book.info.apocrypha for book in selected),
             "song": any(getattr(book.info, "osis", "") == "Song" for book in selected)}
 
 
@@ -51,7 +51,7 @@ def tidy(text):
     return re.sub(r" (?=[,.;:])", "", text).strip()
 
 
-def runs(text, macrons):
+def runs(text):
     """'a \\it b\\it* c' → [('a ', False), ('b', True), (' c', False)]."""
     out, at = [], 0
     for match in ITALIC.finditer(text):
@@ -60,8 +60,7 @@ def runs(text, macrons):
     out.append((text[at:], False))
     if "\\" in "".join(piece for piece, _ in out):
         raise publish.UsfmError(f"text/FRT.usfm: unknown marker in {text[:60]!r}")
-    filt = (lambda s: s) if macrons else publish.strip_macrons
-    return [(filt(piece), italic) for piece, italic in out if piece]
+    return [(piece, italic) for piece, italic in out if piece]
 
 
 def anchor(title):
@@ -70,9 +69,9 @@ def anchor(title):
     return re.sub(r"[^a-z]+", "-", "".join(c for c in plain if not unicodedata.combining(c))).strip("-")
 
 
-def load(selected, macrons=True, path=PATH):
-    """[Block] for this selection of books (and with or without macrons)."""
-    text = resolve(path.read_text(encoding="utf-8"), flags(selected, macrons))
+def load(selected, path=PATH):
+    """[Block] for this selection of books."""
+    text = resolve(path.read_text(encoding="utf-8"), flags(selected))
     blocks = []
     for line in text.split("\n"):
         if not line.strip():
@@ -87,12 +86,12 @@ def load(selected, macrons=True, path=PATH):
             cells = re.match(r"\\tc1 (.*?) \\tc2 (.*)$", rest)
             if not cells:
                 raise publish.UsfmError(f"text/FRT.usfm: a \\tr needs \\tc1 and \\tc2: {rest[:60]!r}")
-            blocks.append(Block("tr", [runs(tidy(cells.group(1)), macrons), runs(tidy(cells.group(2)), macrons)]))
+            blocks.append(Block("tr", [runs(tidy(cells.group(1))), runs(tidy(cells.group(2)))]))
             continue
         content = tidy(rest)
         if not content:
             continue
-        block = Block(kind, runs(content, macrons))
+        block = Block(kind, runs(content))
         if kind == "is1":
             block.anchor = anchor(content)
         blocks.append(block)
