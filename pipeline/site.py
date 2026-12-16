@@ -69,9 +69,9 @@ def esc(text):
     return html.escape(text, quote=False)
 
 
-def title_h1(book, filt=lambda text: text):
+def title_h1(book):
     """The book's title as an <h1>: one line per \\mt1 part, the \\mt2/\\mt3 lines smaller."""
-    lines = "".join(f'<span class="{"mt2" if minor else "mt1"}">{esc(filt(line))}</span>' for line, minor in book.title)
+    lines = "".join(f'<span class="{"mt2" if minor else "mt1"}">{esc(line)}</span>' for line, minor in book.title)
     return f"<h1>{lines}</h1>"
 
 
@@ -84,9 +84,9 @@ def printed_title(printed, chapter):
             f'<small class="caput">Caput {chapter.number}</small>')
 
 
-def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_link=True):
+def chapter_html(chapter, verse_id, chapter_id, verse_link=True):
     """The chapter's paragraphs and poetry as HTML. `verse_id(n)` names a verse's anchor, `chapter_id` the drop
-    cap's; `filt` is applied to every piece of text (strip_macrons for the edition without macrons)."""
+    cap's."""
     out = []
     notes = []                                  # [(reference, text)]: the chapter's footnotes, listed at its end
 
@@ -95,13 +95,13 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
         letter = publish.note_letter(len(notes) - 1)
         note_id = f"{chapter_id}-n{letter}"
         return (f'<sup class="fn"><a epub:type="noteref" href="#{note_id}" id="{note_id}-ref" '
-                f'title="{esc(filt(value[1]))}">{letter}</a></sup>')
+                f'title="{esc(value[1])}">{letter}</a></sup>')
 
     def heading():                              # the title or summary, with its footnotes (a psalm title's)
-        return "".join(note_ref(v) if k == "note" else esc(filt(v)) for k, v in chapter.heading).strip()
+        return "".join(note_ref(v) if k == "note" else esc(v) for k, v in chapter.heading).strip()
 
     if chapter.part:
-        out.append(f'<p class="ms">{esc(filt(chapter.part))}</p>')
+        out.append(f'<p class="ms">{esc(chapter.part)}</p>')
     if chapter.title:
         out.append(f'<p class="d">{heading()}</p>')
     if chapter.summary:
@@ -120,7 +120,7 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
             continue
         if block.kind == "sp":                  # a speaker's label (the Song, Castellio's of 1554): its own line
             flush_poem()
-            out.append(f'<p class="sp">{esc(filt(block.content[0][1]))}</p>')
+            out.append(f'<p class="sp">{esc(block.content[0][1])}</p>')
             continue
         if block.kind == "qa":                  # an acrostic's Hebrew letter (Lamentations 1-4): kept for the next line,
             letter = block.content[0][1]        # at whose right edge it stands (2026-12-09: on a line of its own it
@@ -148,7 +148,7 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
             elif kind == "note":
                 parts.append(note_ref(value))
             else:
-                parts.append(esc(filt(value)))
+                parts.append(esc(value))
         if italic:
             parts.append("</i>")
         inner = "".join(parts).strip()
@@ -161,12 +161,12 @@ def chapter_html(chapter, verse_id, chapter_id, filt=lambda text: text, verse_li
         first = False
     flush_poem()
     if chapter.closing:
-        out.append(f'<p class="cls">{esc(filt(chapter.closing))}</p>')
+        out.append(f'<p class="cls">{esc(chapter.closing)}</p>')
     for index, (reference, text) in enumerate(notes):
         letter = publish.note_letter(index)
         note_id = f"{chapter_id}-n{letter}"
         out.append(f'<aside class="fn" epub:type="footnote" id="{note_id}"><p><a href="#{note_id}-ref">{letter}</a> '
-                   f'{esc(reference)} {esc(filt(text))}</p></aside>')
+                   f'{esc(reference)} {esc(text)}</p></aside>')
     return "\n".join(out)
 
 
@@ -290,7 +290,7 @@ tr.sel td { background: var(--mark); }
 .qt { font-style: italic; }
 /* Gentium's italic a has one storey, so its italic æ looks like œ; ss05 gives the italic the two-storey a */
 i, em, .qt, .chapter p.argumentum, .chapter p.cls, .chapter p.d, sup.fn, aside.fn a, p.ref-note, .praefatio h3,
-.praefatio p.signature, .downloads .part { font-feature-settings: "ss05" 1; }
+.praefatio p.signature, .downloads tbody th { font-feature-settings: "ss05" 1; }
 .chapters { display: flex; flex-wrap: wrap; gap: .35rem; padding: 0; list-style: none; }
 .chapters a { display: inline-block; min-width: 2.4em; text-align: center; padding: .2em .3em;
   border: 1px solid var(--rule); border-radius: 4px; text-decoration: none; }
@@ -352,12 +352,15 @@ footer span + span::before { content: " · "; }
 .downloads { border: 1px solid var(--rule); border-radius: 6px; padding: .2rem 1rem .7rem; margin: 1.5rem 0 1rem;
   background: var(--panel); font-size: .9rem; }
 .downloads h2 { margin: .6rem 0 .4rem; }
+.downloads table { border-collapse: collapse; width: 100%; margin: 0 0 .9rem; }
+.downloads th, .downloads td { text-align: left; padding: .3rem .8rem .3rem 0; border-bottom: 1px solid var(--rule); }
+.downloads thead th { font-weight: bold; }
+.downloads tbody th { font-weight: normal; font-style: italic; white-space: nowrap; }
 .downloads ul { list-style: none; padding: 0; margin: 0; display: grid;
   grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .5rem 1.25rem; }
 .downloads li { line-height: 1.45; }
 .downloads .what, .downloads .size, .downloads p { color: var(--muted); font-size: .85em; }
-.downloads li a { text-decoration: none; }
-.downloads .part { font-style: italic; }
+.downloads a { text-decoration: none; }
 .downloads p { margin: .6rem 0 0; }
 @media (max-width: 600px) {
   body { font-size: calc(18px * var(--scale)); }
@@ -933,20 +936,21 @@ SEARCH = """<h1>Quærere<small>Search the Latin</small></h1>
 
 HAS_DOWNLOADS = False           # set by write: whether the footer links to the downloads
 
-# The home page's downloads, a row per format: (format, what it is for, [(end of the file name, link label)]).
-# The stem of the names varies with the books built; a plain ending (".epub") passes over the -sine-macronibus files.
-DOWNLOADS = [
-    ("EPUB", "for e-readers and phones", [(".epub", "with macrons"), ("-sine-macronibus.epub", "without")]),
-    ("PDF", "A5, to read on a screen or print", [(".pdf", "PDF")]),
-    ("Plain text", "", [(".txt", "with macrons"), ("-sine-macronibus.txt", "without")]),
-    ("Data", "one row per verse", [(".tsv", "TSV"), (".json", "JSON")]),
-]
+# The home page's downloads (Nathan, 2026-12-16): a grid, the parts built in rows (the whole Bible, each section) and
+# the reading formats in columns, (heading, end of the file name); then a line each for the files made of the whole
+# selection only, (name, what it is, [(end, link label)]): the data, and Castellio's text as printed (text/orig/), in
+# its own verse numbering (publish.write_text). One edition, with macrons: the files without them were dropped.
+READING = [("EPUB", ".epub"), ("PDF", ".pdf"), ("Plain text", ".txt")]
+WHOLE = [("Data", "one row per verse", [(".tsv", "TSV"), (".json", "JSON")]),
+         ("As printed", "Castellio’s words as printed in 1573 and 1738",
+          [("-printed.txt", "TXT"), ("-printed.tsv", "TSV"), ("-printed.json", "JSON")])]
+VARIANTS = ("-printed",)                # the endings a plain ending passes over
 
 
 def downloads_html(files, parts=((None, None),)):
     """The home page's list of the files in downloads/: [(name, bytes)]. A format with no file built is left out.
-    `parts` are the [(label, file stem)] built: a line each under every format when there are several (the whole
-    Bible, the Old Testament, the New); a stem of None takes any file with the format's ending."""
+    `parts` are the [(label, file stem)] built, the whole selection first; a stem of None takes any file with the
+    format's ending."""
     if not files:
         return ""
 
@@ -954,22 +958,35 @@ def downloads_html(files, parts=((None, None),)):
         if stem is not None:
             return next(((name, size) for name, size in files if name == stem + end), None)
         plain = not end.startswith("-")
-        return next(((name, size) for name, size in files
-                     if name.endswith(end) and not (plain and "-sine-macronibus" in name)), None)
+        return next(((name, size) for name, size in files if name.endswith(end)
+                     and not (plain and any(name.endswith(variant + end) for variant in VARIANTS))), None)
 
-    rows = []
-    for kind, what, variants in DOWNLOADS:
-        lines = []
+    def size(found):
+        return f"{found[1] / 1_000_000:.1f} MB"
+
+    columns = [(heading, end) for heading, end in READING if any(find(stem, end) for _, stem in parts)]
+    table = ""
+    if columns:
+        head = "".join(f'<th scope="col">{esc(heading)}</th>' for heading, _ in columns)
+        rows = []
         for label, stem in parts:
-            links = [f'<a href="downloads/{html.escape(found[0])}" download>{esc(variant)}</a> '
-                     f'<span class="size">{found[1] / 1_000_000:.1f} MB</span>'
-                     for end, variant in variants if (found := find(stem, end))]
-            if links:
-                lines.append((f'<span class="part">{esc(label)}:</span> ' if label else "") + " · ".join(links))
-        if lines:
-            note = f' <span class="what">{esc(what)}</span>' if what else ""
-            rows.append(f'<li><b>{esc(kind)}</b>{note}<br/>{"<br/>".join(lines)}</li>')
-    return (f'<section class="downloads" id="downloads" lang="en"><h2>Downloads</h2><ul>{"".join(rows)}</ul>'
+            cells = []
+            for heading, end in columns:
+                found = find(stem, end)
+                cells.append(f'<td><a href="downloads/{html.escape(found[0])}" download '
+                             f'aria-label="{esc(f"{heading}, {label}" if label else heading)}">{size(found)}</a></td>'
+                             if found else "<td>—</td>")
+            rows.append(f'<tr><th scope="row">{esc(label or "")}</th>{"".join(cells)}</tr>')
+        table = f'<table><thead><tr><td></td>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
+    lines = []
+    for name, what, variants in WHOLE:
+        links = [f'<a href="downloads/{html.escape(found[0])}" download>{esc(label)}</a> '
+                 f'<span class="size">{size(found)}</span>'
+                 for end, label in variants if (found := find(parts[0][1], end))]
+        if links:
+            lines.append(f'<li><b>{esc(name)}</b> <span class="what">{esc(what)}</span><br/>{" · ".join(links)}</li>')
+    more = f'<ul>{"".join(lines)}</ul>' if lines else ""
+    return (f'<section class="downloads" id="downloads" lang="en"><h2>Downloads</h2>{table}{more}'
             f'<p>Made from the same text as these pages, and updated with them. Dated editions: '
             f'<a href="{publish.REPOSITORY}/releases">releases</a>.</p></section>\n')
 

@@ -183,9 +183,9 @@ The master marks them (`text/FRT.usfm`); the build keeps each one only where it 
 | `\zntonly` | it has the New alone | *ēditiō* before *Basiliēnsis* (otherwise said once, of Leipzig) |
 | `\zapoc` | it has the Apocrypha | the sentence placing them between the Testaments (none built yet, so it is not printed) |
 | `\zsong` | it has the Song of Songs | the sentence on the speakers' names (Castellio's labels of 1554; added 2026-12-03, `data/review/song1-8-edition.md` point 3) |
-| `\zmac` / `\znomac` | with / without macrons | *vōcālēs longæ omnēs notātæ sunt et* in *Ad lēctōrem* (without: *… accommodāta est*); the macron clause of the *Ratiō* (without: *Orthographiam ad lexicon Fēlīcis Gaffiot accommodāvī.*) |
-
-The edition without macrons (EPUB and text) is then printed with the macrons stripped.
+The `\zmac` / `\znomac` conditions (the macron clauses of *Ad lēctōrem* and the *Ratiō*, reworded for an edition without
+macrons) went on 2026-12-16 with the EPUB and text files *sine macronibus* (Nathan): there is one edition, and those
+clauses are in it.
 
 ## English, for checking
 
