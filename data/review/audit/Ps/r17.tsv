@@ -1,0 +1,40 @@
+id	kinds	confidence	usfm	reason
+Ps.110.6	punct	high	\q1 \v 6 Ulcīscētur gentēs cum vāstā strāge corporum; \q2 caput obtruncābit, quod amplæ terræ præest,	2.2 colon leads into nothing → ;
+Ps.111.1	punct	high	\q1 \v 1 Celebrābō Jōvam tōtō corde in probōrum conciliō atque cœtū.	2.4 no comma before atque joining two nouns of one verb
+Ps.111.9	punct	high	\q1 \v 9 Redimendōs cūrāvit suōs; \q2 sānxit in æternum suum fœdus, \q2 sānctum et terribile nōmen habēns.	2.2 colon between main clauses → ;
+Ps.111.10	punct	high	\b \q1 \v 10 Sapientiæ caput est Jōvæ metus; \q2 rēctē sapiunt, hæc quīcumque præstant, \q1 quōrum laus æterna manet.	2.2 colon between main clauses → ;
+Ps.112.2	punct	high	\q1 \v 2 Potēns in terrīs erit ejus prōgeniēs; \q2 genus probōrum fortūnābitur.	2.2 colon between main clauses → ;
+Ps.113.4	punct	high	\b \q1 \v 4 Excellit gentēs omnēs Jōva, \q2 glōriā cælestī.	2.1 the statement ends; 113:5 begins a direct question
+Ps.113.5	punct	high	\q1 \v 5 Quis est Jōvæ Deō nostrō cōnferendus? \q2 Quī alta incolēns,	2.5 capital for the question's sentence; after ? the connecting relative begins a new sentence (as 113:7 Quī)
+Ps.113.7	punct	high	\b \q1 \v 7 Quī tenuem excitat ex pulvere, \q2 pauperem adlevat ex fimō,	2.2 colon before the participle phrase of v. 8 → ,
+Ps.114.5	punct	high	\q1 \v 5 Quid tibi acciderat, mare, ut fugerēs? \q2 Quid tibi, Jordānis, ut retrōcēderēs?	2.5 after ? a second question, not an alternative: capital
+Ps.114.6	punct	high	\q1 \v 6 Quid vōbīs, montēs, ut arietum, \q2 quid vōbīs, collēs, ut ove nātōrum rītū exsilīrētis?	2.4 vocative collēs marked off
+Ps.114.7	punct	high	\b \q1 \v 7 Ad Dominī præsentiam contremīsce, tellūs, \q2 ad Deī Jācōbēōrum præsentiam,	2.4 vocative tellūs marked off; 2.2 colon before the relative of v. 8 → ,
+Ps.115.2	punct	high	\b \q1 \v 2 Nē quærant gentīlēs, \q2 ubinam sit Deus noster,	2.2 colon before the cum-clause of v. 3 → ,
+Ps.115.5	punct	high	\q1 \v 5 Ōs habent, neque loquuntur; \q2 oculōs habent, neque vident.	2.2 colon between main clauses → ; (as 115:6)
+Ps.115.7	punct	high	\q1 \v 7 Manūs habent, neque tangunt; \q2 pedēs habent, nec ambulant; \q2 nihil suō gutture sonant.	2.2 colons between main clauses → ;
+Ps.115.9	punct	edge	\b \q1 \v 9 Vōs Isrāēlītæ, cōnfīdite Jōvæ, \q2 quōrum ille præsidium et prōpugnāculum est.	2.4 vocative (vōs + name) closed by a comma; edge: vōs could be read as the imperative's subject
+Ps.115.10	punct	edge	\q1 \v 10 Vōs domus Aharōnis, cōnfīdite Jōvæ, \q2 quōrum ille præsidium et prōpugnāculum est.	2.4 vocative closed by a comma, as 115:9 (edge)
+Ps.115.11	punct	edge	\q1 \v 11 Vōs Jōvæ reverentēs, cōnfīdite Jōvæ, \q2 quōrum ille præsidium et prōpugnāculum est.	2.4 vocative closed by a comma, as 115:9 (edge)
+Ps.115.14	punct	high	\b \q1 \v 14 Amplificābit Jōva vōs, \q2 vōs vestrōsque nātōs.	2.4 no comma before -que joining two objects
+Ps.115.15	punct	high	\q1 \v 15 Favōrābilēs eritis Jōvæ, cælī terræque creātōrī.	2.4 detached apposition marked off
+Ps.116.1	punct	high	\q1 \v 1 Amō Jōvam, \q2 quī meam supplicem vōcem exaudīverit;	2.2 colon leads into nothing (v. 2 a new main clause with -que) → ;
+Ps.116.3	punct	high	\b \q1 \v 3 Cum mē mortis lōra circumdarent, \q2 et Stygiæ invāsissent angustiæ, \q2 cum in perīculum et sollicitūdinem incidissem,	2.2/2.3 the cum-clauses depend on 116:4's invocāvī: colon → , and the full stop → ,
+Ps.116.4	punct	high	\q1 \v 4 Jōvæ nōmen invocāvī: \q2 “Obsecrō, Jōva, līberā hanc animam.”	2.4 vocative marked off
+Ps.116.5	punct	high	\b \q1 \v 5 Exōrābilis jūstusque Jōva, \q2 Deus noster misericors.	2.4 no comma before -que joining two adjectives
+Ps.116.7	punct	high	\q1 \v 7 Redī, anima mea, ad tuam quiētem, \q2 postquam tibi Jōva benefēcit,	2.2 colon before the relative of v. 8 → ,
+Ps.116.8	punct	edge	\q1 \v 8 quī et animam meam ā morte \q2 et oculōs ā lacrimīs et pedēs ā cāsū līberāvit,	ruling 4B: et … et … et list of short phrases, commas out (edge: members of three or four words)
+Ps.116.9	para	edge	\q1 \v 9 ita ut verser apud Jōvam in vīvōrum terrīs.	\b removed: inside the sentence of 7–9 (an ut-clause), no NRSVue break at 9 (it breaks at 8)
+Ps.116.11	punct	high	\q1 \v 11 Atque in hāc trepidātiōne dīxī \q2 omnem hominem esse fallācem.	2.4 no comma before the accusative and infinitive
+Ps.116.14	punct	high	\q1 \v 14 Jōvæ mea vōta solvam, \q2 idque ejus omnī populō præsente,	2.2 colon before the relative of v. 15 → ,
+Ps.116.15	para	edge	\q1 \v 15 quī Jōva suōrum mortem piōrum tantī dūcat.	\b removed: inside the sentence of 13–15 (a relative clause), no NRSVue break at 15
+Ps.116.16	punct	high	\q1 \v 16 Euge, Jōva; nam ego servus tuus, \q2 ego servus tuus sum, ancillæ tuæ fīlius, \q2 quī mea rūpistī vincula.	2.4 vocative marked off; 2.2 ; before nam
+Ps.116.19	punct	high	\q1 \v 19 in ātriīs templī Jōvæ, \q2 in mediō tuī, Hierosolyma. \b \q1 Hallēlūia.	2.4 vocative Hierosolyma marked off
+Ps.117.1	punct	high	\q1 \v 1 Laudāte Jōvam, gentēs omnēs, \q2 hunc celebrāte, nātiōnēs omnēs,	2.2 colon before the relative of v. 2 → ,
+Ps.118.8	punct	high	\q1 \v 8 Jōvæ præstat fīdere \q2 quam hominī.	2.4 no comma before comparative quam
+Ps.118.9	punct	high	\q1 \v 9 Jōvæ præstat fīdere \q2 quam prīmātibus.	2.4 no comma before comparative quam
+Ps.118.22	punct	edge	\q1 \v 22 Lapis, ab ædificātōribus improbātus, \q2 adhibitus est ad caput angulī.	2.4 participle phrase marked off on both sides (edge: it is attributive, "the stone rejected"; alternative: no comma at all, as subject–verb)
+Ps.118.25	punct	high	\b \q1 \v 25 Eia Jōva, servā age; \q2 eia Jōva, favē age.	2.2 colon between parallel main clauses → ;
+Ps.118.26	punct	high	\b \q1 \v 26 Bene sit eī, quī venit in Jōvæ nōmine; \q2 fausta vōbīs ōmināmur, ō Jōvæ domesticī.	2.2 colon between main clauses → ;
+Ps.118.27	punct	high	\q1 \v 27 Deus Jōva nōbīs illūcet; \q1 adligāte fēstam hostiam restibus ad āræ cornua.	2.2 colon leads into nothing → ;
+Ps.118.28	punct	high	\q1 \v 28 Tibi, mī Deus, agō grātiās; \q2 tē, mī Deus, extollō.	2.2 colon between parallel main clauses → ;

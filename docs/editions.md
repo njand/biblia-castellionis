@@ -933,6 +933,9 @@ unless said.
   lacks it), 29:8 *abdebant*, 39:12 *ſata* (1554, 1573 and 1738: misread *fata* in phase 1 and by Wikisource, as 39:6
   *ſalſas*, 39:10 *ſulcis* and 10:7 *ſontem*, all seen on 1738's pages by Claude). 42:3 1573 *Qui* with a note call
   (page image; the hOCR's *Quia* is wrong).
+- **Final audit (2026-12-16)**: 1738's page images read by Claude (archive.org): leaf 622 col 0 line 13 prints *deſerunt*
+  (6:14, long ſ; phase 1 had read *deferunt*; `text/orig/` corrected, `data/review/job-orig-fixes.md`), and leaf 625 col 0
+  line 38 prints *Tunc* (11:7), a misprint for Wikisource's *Tune*, kept in `text/orig/`, *Tūne* in the edited text.
 
 ### Exodus: readings in every printing from 1551 (notes search, 2026-11-18)
 
@@ -1011,6 +1014,7 @@ named (647–717).
   two stress accents (24:7 *Attóllite*, 55:22 *labéfactari*). Long ſ that phase 1 read as f: 22:21, 26:11 *adſere*, 34:22
   *Adſeret*, 78:45 *inſecta*, 119:88 *conſerua*, 142:5 *ſortem*, 144:10 *adſeras* (every *f*-word checked against
   1573; `data/review/ps-orig-fixes.md`).
+- **Final audit (2026-12-16)**: 1738 leaf 650 col 0 line 13 read by Claude (archive.org): *Et ibi Ioua confident* plainly, as 1573 *Etibi* (MDZ OCR); 1750 and Wikisource *tibi*; kept. 1573 (MDZ search, not the image) prints 44:3 *neque suí eis lacerti* (canvas 388), so 1738's *suis eis* is a misprint (edited text *suī*; 1750 *sui*); 57:3 *qui vtetur de cælo … vtetur Deus* and 60:8, 108:9 *ad Idumum* as 1738; and its *Annotatio* on 68:22 reads *Retraham & liberabo Dominum, scilicet Christum, ex morte*, so 1738's *Dominum (inquit)* is Castellio's (`data/review/ps-audit.md`).
 
 ### Esther in 1554 and 1573 (checked for the open questions, 2026-11-30)
 
@@ -1157,6 +1161,7 @@ the items in `data/review/isa1-66-draft-fixes.md`.
   (canvas 510, seen by r9) and 1750 *ſui* (OCR): a 1738 slip. 44:28 1738 *quippe* (leaf 856, seen by r8) where 1573
   prints *quique* (canvas 508, seen by r8), 1750 *quippe* as 1738. Four of 1738's long ſ were read as *f* in phase 1
   (10:14 *ſtridente*, 27:8 *deſerendo*, 33:14 *ſontes*, 42:22 *adſerente*; all seen by Claude), found through 1573.
+- **Final audit (2026-12-16)**: 1573 read through MDZ's OCR search: 18:2 *Ite ſenes nuncij* (as 1738), 37:12 *quas mei maiores euerterunt* (1738's *meos* a misprint; edited *meī*), 51:20 *velut irretiti viri* (canvas 512, as 1738); and 33:23 read by Claude on the page image (canvas 501): *neq; malum firmabunt ſuam*, its margin *alloquitur hostium clas[sem]*, so 1738's *suam* is Castellio's (`data/review/isa-audit.md`).
 
 ### Ecclesiastes in 1738, 1554 and 1573 (phase 1, 2026-12-03; phase 2 notes search, 2026-12-03)
 
@@ -1262,6 +1267,62 @@ search API's hits (canvas 322). **No page image seen**: everything below is from
   words; and numbers the verses as 1738 does where looked at (4:58–63, 5:23–38, 8:5–9, 9:13–52). So 1738's numbering of 3 Esdras is at
   least 1573's. 1554's hOCR of canvases 273–274 shows no verse numbers (as in Tobit), only marginal line numbers.
 - **Margins 1738 drops**: summaries (1554 *Iosias agit Pascha*) and cross-references (1573 *1. Esdr.2.61* at 5:38, canvas 324).
+
+### 4 Esdras in 1554, 1573 and 1738 (phase 2 notes search, 2026-12-16)
+
+From the notes reader (`data/review/2esd1-16-phase2/notes.md`). 1554 = MDZ bsb10196330, hOCR of canvases 550–567 (Malachi's end, 4
+Esdras) and 863–864 (the annotations); 1573 = MDZ bsb10141277, hOCR of canvases 642–662 and the search API. 1738 from the read lines
+(`data/witnesses/read-1738/2Esd1-16.tsv`, leaves 1068–1096) and its OCR. **No page image seen**: everything from 1554 and 1573 is from
+the hOCR, unverified on the page.
+
+- **Place: after Malachi in all three, by Castellio's choice.**
+  - **1554**: Malachi's last words, then *ESDRAE LIBER IIII*, an *Admonitio ad Lectorem* and *CAPVT I.* (canvas 553, pages 1091–1092),
+    to about canvas 566.
+  - **1573**: *ADMONITIO AD LECTOREM de IIII. Libro Esdræ* at the foot of canvas 644 under Malachi 4:6; the book on 645–661 (pages
+    1245 ff.); then on 661 *HISTORIAE CONTINVATIO EX IOSEPHO. EX FLAVII IOSEPHI LIBRO IVDAICARVM ANTIQVITATVM Vndecimo: CAPVT vii.* So
+    1573's 645–661 is 4 Esdras alone: the "3–4 Esdras (645–660)" of the 2026-11-13 list below is wrong for 3 Esdras, which is at 320–329.
+  - **1738**: on the leaf where Malachi ends (1068), as the Malachi section above records.
+- **The *Admonitio*** (the same text in 1554 and 1573, hOCR) says four things:
+  - *Hic liber Latinè tantùm extat*, but in a diction that makes him suspect it went from Hebrew into Greek and then into Latin, or was
+    written in Greek *ab Hebraizante*, as the New Testament was;
+  - he made it more Latin than the Latin he had (*ne quem hic sermonis dissimilitudo offenderet, & simul vt alicubi esset clarior*);
+  - he joined it to the prophets, *quippe vatem*, so that all are in one body;
+  - its author calls it the second, but it is to be called the fourth, as is usual.
+
+  **1738 does not print the *Admonitio***: its read lines run from Malachi to *\c 1*. Neither 1738's nor 1750's OCR has *suspicer* or
+  *tantum extat*.
+- **No *G.*/*L.* mark** at its head in any of the three: there was no Greek to mark against.
+- **1573's *IN LIBRVM IIII. ESDRAE Argumentum*** (canvas 645: *Esdræ vatis progenies. Populi Iouani facinora. …*): 1738 does not print
+  it. 1554's not seen.
+- **Nine annotations**, the same lemmata in both editions: 5:41; 6:48 (*stupida*: the Latin's *muta*, from Greek *κωφός*); 8:4, 8:6,
+  8:44, 8:46; 9:20 (*Tunc enim quisque.) Videtur hoc velle dicere, Tunc omnia parebant: vt sit masculinum pro neutro, ab Hebræo Chol.*);
+  11:4 (the Latin's *Sed et ipsa* an error from the feminine *κεφαλή*); 16:50 (his emendation of *Zelatur fornicaria mulierem idoneam*).
+  - **1573** prints them inside the book, after chapters 5, 6, 8, 9, 11 and 16 (canvases 649, 650, 652, 654, 655, 661).
+  - **1554** prints them at the end of the volume as *IN ESDRAE LIB. IIII.*, after *IN MALACHIAM* and before *IN SAPIENTIAM* (canvas 864).
+  - 1738 drops them all, except the substance of 8:46, as its footnote *b)*.
+
+  They show him correcting the Latin from a Greek he supposed behind it.
+- **1738's 34 footnotes are all Castellio's margins**: each stands in 1573's margin at the same place, relettered by page. Several are in
+  1554's too (*Addirim* and *Mara* on 553, *In uetere* at 6:31 on 558, *Octauius* on 563, *Christus* on 566). Among them:
+  - his doubts about the Latin (6:31 *In vetere legitur … an recte verterim nescio*; 13:3 *In vetere est: cum millibus cæli, nescio an
+    velit dicere: aduersus cælestes copias*);
+  - his reading of the eagle (12:13–15 *imperium Romanum*, *duodecim Cæsares*, *Octauius Augustus*) and 16:51 *Christus*.
+
+  The table is in the notes file.
+- **Readings that are his, not 1738's**:
+  - 5:16 *Salathiel dux populi* (1554 canvas 556, 1573 649), with no *Salathiel* at 3:1 (1573 canvas 647 *Anno ab excidio vrbis tricesimo,
+    cùm essem in Babylonia*);
+  - 12:32 *hic est ventus* (1554 563, 1573 656);
+  - 14:44 *libri quatuor & ducenti* (1554 566; 1573 *ducenti* on 659);
+  - chapter 7 without the passage modern versions number 7:36–105: 1573 runs 7:35 into 1738's 7:36 and ends the chapter at 70 (canvases
+    651–652).
+- **Verse numbers**:
+  - **1573** numbers the verses as 1738 where looked at. It also **numbers 8:3** (*multis quidem creatis, sed paucis seruandis*) and
+    **8:4** (*At ego: Hauri ergo …*; its annotation's lemma *4. Hauri ergo*), which 1738's margin skips (canvas 652). Its chapter 16 ends at
+    79 (1738 78; not looked into).
+  - **1554** has no verse numbers, only marginal line counts.
+- **Margins 1738 drops**: cross-references (1573 *1. Esdr. 7.1.*, *Exod. 16.13.*, *Psal.105.39*; 1554 *Esd.7*, *Exo.14*) and
+  side-heads (1573 *Exprobrat Dominus Iudæis sua in eos beneficia*, *Decem tribus à Salmanasare in Assyriam translatæ*).
 
 ### Tobit in 1738 (phase 1, 2026-12-09)
 
@@ -1427,6 +1488,89 @@ the page images (archive.org); 1750's pages (its margin numbers) seen where 1738
   margins, found in 1573 and 1554 (next section).
 - **1750** follows 1738 line for line on the pages compared, in its own spelling (*Israëlitis*, *ae*), without the footnotes and
   without 48:17's indent.
+
+### The Letter of Jeremiah and Baruch in 1738 (phase 1 transcription, 2026-12-13)
+
+Read on the page by three readers (`data/review/bar-epjer-readers/`, `data/review/epjer1-bar1-5-transcription.md`).
+
+- **Place and order.** After Lamentations (which ends on leaf 937), 1738 prints the Letter as a book of its own, its running
+  head *IEREMIAE EPISTOLA.*, on leaves 938–940, then *BARVCHVS.* (940–945); Ezekiel begins on 945 below Baruch's end, after a
+  band of type ornaments, with no FINIS. The Vulgate and the KJV make the Letter Baruch 6, after Baruch; 1738 puts it first.
+  1554's and 1573's order not yet checked (decision 55's page-by-page check, M7).
+- **The Letter's heading.** No *CAPVT*: an italic *G. L.* on a line of its own, then the title *Exemplum Epistolæ, quam
+  Ieremias ad abducendos Babylonem a Babyloniæ rege captiuos misit, vt eis exponeret, quæ a Deo in mandatis habebat.*, an
+  italic summary, and the text from a drop capital *PROPTER*. 1750 sets the *G. L.* the same way (reader 01). Unverified
+  what it means; one more *L.* … *G.* pair inside the text (verse 33, *sunt L. istorum numina G. lignea*).
+- **Numbering.** 1738's own margin numbers (1750's the same where checked): the Letter **1–58** in one run (the Vulgate's
+  Baruch 6 has 72 verses, the KJV 73); Baruch **20, 35, 36, 36, 9** verses (the Vulgate 22, 35, 38, 37, 9; chapter 1 agrees
+  with the Vulgate to 1:15).
+- **Footnotes.** Lettered, at the foot: the Letter's *a) tectorio.*, *c) sæculum vocat decem annos.*, *d) simulacrorum.*;
+  Baruch's b)–o) (b) *Latinus legit, Sadei.* at 1:1, naming the Latin's reading of a name), 943's first printed *ff)*. Not yet
+  checked against 1554 or 1573. No marks in Baruch.
+
+### The Letter of Jeremiah and Baruch in 1554 and 1573 (phase 2 notes search, 2026-12-14)
+
+From the notes reader (`data/review/epjer-bar-phase2/notes.md` §A, §E, §F). 1554 = MDZ bsb10196330, hOCR of canvases 7 and 480–488;
+1573 = MDZ bsb10141277, hOCR of canvases 16 and 553–562; found by the search API (*furfuribus*, *marmorato*, *BARVCHVS*, *enectorum*,
+*comparuit*). **Page images seen**: 1554 canvases 483 (the Letter's head) and 484 (Baruch's head), 1573 canvases 557 (the Letter's head)
+and 558 (Baruch's head), 1738 leaf 940; everything else from the OCR (unverified on the page).
+
+- **Place and order** (answers the 1738 section's "not yet checked"): both print **the Letter, then Baruch, after Lamentations and before
+  Ezekiel**, not among the Apocrypha, the order 1738 keeps. 1554: the Letter follows Lamentations' end in the same column (canvas 483),
+  with no *CAPVT*, under the running head *IEREMIAS.* (483–484); *BARVCHVS*, *CAPVT I.* on 484, running head *BARVCHVS.* 485–486;
+  Ezekiel from 487. 1573: the Letter on 557–558 (running head *IEREMIAS*, pp. 1069–1070), Baruch 558–561, Ezekiel beginning on 561.
+- **Castellio's word**: the *Ad lectores admonitio* (1573 canvas 16, 1554 canvas 7) lists *epistola Ieremiæ, Barucho* among the books
+  not extant in Hebrew and so translated from the Greek, and gives the rule for *G.*, *L.*, *G.L.* … *H.* and for the Latin's additions
+  in books from the Greek (quoted in `notes.md` §A).
+- **Title and *G. L.***: both print *G.L. EXEMPLVM EPISTOLAE, quam Ieremias ad abducendos Babylonem à Babyloniæ rege captiuos misit, vt
+  eis exponeret quæ à Deo in mandatis habebat.* (images), as 1738, the mark marking the whole Letter as in Greek and Latin, not Hebrew
+  (as 3 Esdras's *G. L.*). **Baruch** has a *G.L.* too, at 1:1: 1554 beside *CAPVT I.*, 1573 in the margin by verse 1 (images); **1738
+  omits it** (leaf 940, image; 1750's OCR shows none). The one *L.* … *G.* inside the Letter (33) is in both (hOCR).
+- **Numbering**: the Letter has no chapter in either; 1573 numbers it 1–58 as 1738, and Baruch's five chapters as 1738 where seen
+  (to 20, 35, 36, 36, 9); 1554 prints no verse numbers.
+- **Apparatus in 1573**: *IN EPISTOLÆ EXEMPLVM Argumentum.* (*Peccatorum cumulus. …*; 1738 prints it as the Letter's italic summary,
+  not compared word by word) and *IN TOTVM BARVCHVM Argumentum.* (*Coactum argentum pro templo Iouæ. …*; not in 1738), a summary under
+  each *CAPVT*, margin cross-references (*Esaie 44.9*, *Sap. 13.2*, *Esa. 46.6*; *Infra 2.6*, *Dan. 9.5*, *Deut. 28.15*, *Leuit. 26.14*,
+  *Infra 5.6*) that 1738 drops. No annotation on either book found.
+- **1738's footnotes are Castellio's margins** (answers the 1738 section's "not yet checked"): the Letter's *c)* *sæculum vocat decem
+  annos* (1554 canvas 483, image; 1573 557), *d)* *simulacrorum*, *a)* *tectorio*; Baruch's *b)* *Latinus legit, Sadei* (both, images),
+  *c)*, *d)*, *ff)* *calamitosorum, et pæne exstinctorum* (1554 486, 1573 559), *g)*, *i)*, *k)*, *l)*, *o)*. 1573 reletters by page.
+- **Readings**: the Letter 7 *Meus enim genius uobis adest* in 1554 (canvas 483, hOCR), *angelus* in 1573 and 1738: another *genius*
+  revised after 1554 (see 1 Chronicles 21 above). The Letter 52 *nec ut luna lucent* (the sun's clause absent) in both: Castellio's. Baruch 3:3
+  *preces enectorum* (the Greek and Vulgate "the dead") and 3:36 *quæ deinceps comparuit in terris* (feminine, against the Vulgate's
+  *visus est*) in both.
+
+### Susanna and Bel in 1554, 1573 and 1738 (phase 2 notes search, 2026-12-14)
+
+From the notes reader (`data/review/sus-bel-phase2/notes.md` §A, §C, §D, §F). The edition holds them as books of their own (decision
+116). 1554 = MDZ bsb10196330, hOCR of canvases 7, 10 and 525–530; 1573 = MDZ bsb10141277, hOCR of canvases 16, 22 and 611–615; found by
+the search API (*Susanna*, *Ioacimus*, *Habacucus*, *consentio*). **Page images seen**: 1554 canvases 527 (Susanna's head), 528 (Bel's
+head), 529 (Hosea's head); 1573 canvases 612 (Susanna's head), 613 (Susanna 46 and its margin; Bel's head), 614 (Hosea's head); 1738
+leaves 1017 (foot) and 1018 (head). Everything else from the OCR (unverified on the page).
+
+- **Place**: all three print Susanna and Bel **inside Daniel**, as *CAPVT XIII.* and *CAPVT XIIII.*, under the running head *DANIEL*
+  (1738 *DANIEL. Cap. 13*), after Daniel 12 and before Hosea, with no title of their own; the lists of books (1573 canvas 22, 1554 canvas
+  10, hOCR) name *Daniel*, then *Osea*, and neither story. 1554 pp. 1040–1043 (canvases 527–529); 1573 pp. 1179–1183 (canvases 612–614;
+  Bel ends on 614 under the running head *OSEA*).
+- **The marks**: *G. L.* on a line of its own above Susanna's first verse in all three (images); no mark at Bel in 1554 or 1573 (images);
+  the return, *H.*, at Hosea 1:1 in 1554 (*CAPVT I. H.*, canvas 529, image) and 1573 (*H. 1* in the margin, canvas 614, image), **not in
+  1738** (read lines leaf 1021). So one *G. L.* covers both stories, Daniel's chapters 13–14, to the Hebrew's return. The *admonitio*
+  (1554 canvas 7, 1573 canvas 16) lists *parte Esteræ & Danielis* among what is not extant in Hebrew and so translated from the Greek.
+  The text is Theodotion's (`data/review/sus-bel-phase2/maps.md`).
+- **Summaries**: 1573 one under each *CAPVT* (*Ioacimus Babylonis incola Susannæ vir. …*; *Astyagis mors. Cyri regnum. …*), 1738 the same
+  for Susanna (leaves 1017–1018, image; Bel's not looked at); 1554 none (images).
+- **Margins**: 1573 *De Susanna narratio.* (image), *De Belo narratio.* (image), *De dracone Babylonico.* beside Bel 22 (hOCR), the
+  cross-references *Exod. 23* (by Susanna 53) and *Deut. 19.19* (62) (hOCR), and the gloss *a in huius necem non consentio.* at Susanna 46
+  (image); 1554 *De Susanna narratio* (image), *De Belo narratio*, a part of *De dracone Babylonico* and the 46 gloss (hOCR). **1738 keeps
+  only the gloss**, as its footnote *a)* (leaf 1019): Castellio's margin.
+- **Numbering**: 1573 numbers Susanna 1–64 as 1738, but with 3 at *bonisque ortam parentibus* (image; 1738's read lines at *et ab
+  iisdem*, the margin numeral fitting either), 9 at *vt neque in cœlum* and 32 at *(erat enim velata)* (hOCR); Bel 1–40, its 40 *Deinde eum
+  attraxit* inside 1738's 39 (hOCR). 1554 prints no verse numbers.
+- **Readings**: Bel 32, 34, 37 *Domini Genius*, *genius*, *Dei genius* in 1554 (canvas 529, hOCR), *angelus* in 1573 and 1738: another
+  *genius* revised after 1554, as the Letter 7. Susanna 45 *excitauit animum* (the Greek and Vulgate "the holy spirit") and the trees
+  *lentiscus* and *ilex* (54, 58) in all three.
+- **No annotation** on either story found in 1573 (canvases 612–614); 1554's *IN DANIELEM* (see "Daniel in 1554 and 1573" below) has
+  lemmas in chapters 3–5 only.
 
 ### Ecclesiasticus in 1554 and 1573 (phase 2 notes search, 2026-12-13)
 
@@ -1857,7 +2001,8 @@ Read 2026-11-06 in the BSB copy (MDZ bsb10141277: OCR of canvases 1–24, 740–
   - Wisdom and Ecclesiasticus (457–481) after the Song of Songs (446) and before Isaiah (485 on). The errata on
     canvas 948 list them in that order: Psalms, *Sap.* XVII, *Eccl.* XXXIII, Isaiah.
   - Baruch (517–519) by Jeremiah; Susanna (612–613) within Daniel.
-  - 3–4 Esdras (645–660) and the Maccabees (669–698) after Malachi (643–646).
+  - 3–4 Esdras (645–660) and the Maccabees (669–698) after Malachi (643–646). (Corrected 2026-12-16, hOCR: 645–661 is 4 Esdras alone,
+    then the Josephus history from 661; 3 Esdras is at 320–329, after Nehemiah. See "4 Esdras in 1554, 1573 and 1738".)
   - Then the Josephus history, the colophon (746) and the New Testament (747).
 
   So most of them are interspersed, roughly in the Vulgate's order, and only Esdras and the Maccabees stand between

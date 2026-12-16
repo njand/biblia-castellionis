@@ -84,9 +84,10 @@ def strip_macrons(text):
     return unicodedata.normalize("NFC", unicodedata.normalize("NFD", text).replace("\u0304", ""))
 
 
-def parse(usfm, info):
+def parse(usfm, info, printed=False):
     """The Book model of one USFM file. Raises UsfmError on any marker outside PLAN.md §3, on text outside a
-    paragraph, on verses out of order and on an unclosed \\qt."""
+    paragraph, on verses out of order and on an unclosed \\qt. printed=True (text/orig/) lets the numbers skip
+    forward where the page's margin does (1738 skips 4 Esdras 8:3–4, which the edited text numbers)."""
     header, chapters, chapter, verse = {}, [], None, 0
     titles = []                         # [(line, minor)] of \mt, \mt1, \mt2, \mt3
     part = ""                           # an \ms waiting for its \c
@@ -166,7 +167,7 @@ def parse(usfm, info):
                     block.content.append(("v", value))  # 51:0, approved so; the edited text has \\d there, decision 107)
                     continue
                 verse += 1
-                if value != verse:
+                if value != verse and not (printed and value > verse):
                     fail(f"\\v {value} where verse {verse} was expected", line_no)
                 verse = value.last                      # a range (\v 12-83) stands for all its verses
                 block.content.append(("v", value))
@@ -223,7 +224,7 @@ def load_printed(selected, drafts=False):
         if not path.exists() and drafts:
             path = paths.ROOT / "text" / "orig" / "draft" / f"{info.usfm}.usfm"
         if path.exists():
-            out[info.osis] = parse(path.read_text(encoding="utf-8"), info)
+            out[info.osis] = parse(path.read_text(encoding="utf-8"), info, printed=True)
     return out
 
 
@@ -388,7 +389,7 @@ CITATION = {
     "Neh": "Neh", "Esth": "Est", "Job": "Job", "Ps": "Ps", "Prov": "Prv", "Eccl": "Eccle", "Song": "Ct", "Isa": "Is",
     "Jer": "Jer", "Lam": "Lam", "Ezek": "Ez", "Dan": "Dn", "Hos": "Os", "Joel": "Joel", "Amos": "Am", "Obad": "Abd",
     "Jonah": "Jon", "Mic": "Mi", "Nah": "Na", "Hab": "Hab", "Zeph": "So", "Hag": "Agg", "Zech": "Zac", "Mal": "Mal",
-    "1Esd": "3Esd", "Tob": "Tob", "Jdt": "Jdt", "Wis": "Sap", "Sir": "Sir", "Bar": "Bar", "1Macc": "1Mac", "2Macc": "2Mac",
+    "1Esd": "3Esd", "Tob": "Tob", "Jdt": "Jdt", "Wis": "Sap", "Sir": "Sir", "EpJer": "EpJer", "Bar": "Bar", "Sus": "Sus", "Bel": "Bel", "2Esd": "4Esd", "1Macc": "1Mac", "2Macc": "2Mac",
     "Matt": "Mt", "Mark": "Mc", "Luke": "Lc", "John": "Jo", "Acts": "Act", "Rom": "Rom", "1Cor": "1Cor",
     "2Cor": "2Cor", "Gal": "Gal", "Eph": "Eph", "Phil": "Phil", "Col": "Col", "1Thess": "1Thess",
     "2Thess": "2Thess", "1Tim": "1Tim", "2Tim": "2Tim", "Titus": "Tit", "Phlm": "Philm", "Heb": "Hebr",

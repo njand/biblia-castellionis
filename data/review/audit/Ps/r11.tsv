@@ -1,0 +1,55 @@
+id	kinds	confidence	usfm	reason
+Ps.74.2	punct	high	\q1 \v 2 Mementō cīvitātis tuæ, quam ōlim comparāstī; \q1 nātiōnis tuī patrimōniī, quam vindicāstī; \q2 montis illīus Sīōnis, quem incolis.	2.2 colons leading into nothing → ; (list items with commas of their own)
+Ps.74.3	punct	high	\q1 \v 3 Incēde sublīmis \q2 ad ēvertendōs funditus omnēs sacrō nocentēs hostēs.	no comma between the verb and its prepositional (gerundive) phrase
+Ps.74.4	punct	edge	\b \q1 \v 4 Perstrepunt tuī perduellēs, \q2 positīs suīs signīs, hoc est tropæīs, in mediīs tuīs cūriīs,	edge: 74:5's ita ut result clause depends on this sentence: . → ,
+Ps.74.5	punct	edge	\q1 \v 5 ita ut videantur in dēnsās arborēs altē secūrēs immittī.	edge: Ita → ita, the result clause continuing 74:4 (with 74:4's . → ,)
+Ps.74.6	punct	high	\q2 \v 6 Jamque ejus valvās bipennibus simul et malleīs dēmōlītī,	no comma before et joining two words sharing the participle (simul et)
+Ps.74.9	punct	high	\q1 \v 9 Signa nostra nōn vidēmus; \q2 nōn jam vātēs, \q2 nōn nōbīs adest, quī sciat, quousque dūrātūra sint hæc.	2.2 colon → ;; 2.4 comma before the indirect question
+Ps.74.11	punct	edge	\q1 \v 11 Cūr istam manum, cūr dextram intrā sinum tuum omnīnō contrahis,	high: capital after 74:10's ? (a new question); edge: ? → , so the question runs on into 74:12's cum clause
+Ps.74.12	punct	edge	\b \q1 \v 12 cum sīs jam ōlim Deus rēx noster, \q2 victōriārum per terrās auctor?	edge: the cum clause belongs to 74:11's question; . → ? (with 74:11 ? → ,); the  then stands inside the sentence
+Ps.74.13	punct	high	\q1 \v 13 Tū, dīvulsō istā potentiā marī, \q2 capita cētōrum in aquīs perfrēgistī.	2.4 ablative absolute marked off on both sides
+Ps.74.14	punct	high	\q1 \v 14 Tū, dissectīs bālænæ\f + \fr 74:14 \ft Hebraicē לִוְיָתָן, ‘Leviāthān’; Castelliō bālænam intellegit, ut Jōb. 41:1.\f* capitibus, \q2 eam silvānōrum populō dedistī ad pāstum.	2.4 ablative absolute marked off on both sides
+Ps.74.15	punct	high	\q1 \v 15 Tū fontem flūmenque expressistī; \q2 tū vehementia exsiccāvistī flūmina.	2.2 colon → ;
+Ps.74.16	punct	high	\q1 \v 16 Tua diēs, ipsa tua nox est; \q2 tū lūcem sōlemque condidistī.	2.2 colon → ;
+Ps.74.19	punct	high	\q1 \v 19 Nē prōde ferīs vītam tuæ turturis; \q2 nōlī perpetuō gregis inopum tuōrum esse immemor.	2.2 colon → ;
+Ps.74.22	punct	high	\b \q1 \v 22 Agedum, Deus, age tuam causam; \q2 mementō ignōminiæ, quā tē cotīdiē adficiunt īnsānī.	2.2 colon → ;
+Ps.75.3	punct	high	\q1 \v 3 Dissolvitur et tellūs et omnēs ejus incolæ, \q2 cujus ego cōnstabilīvī columnās, Sēla.	4B no comma in a short et … et list
+Ps.75.4	punct	high	\q1 \v 4 Ēdīcō vēsānīs: ‘Nē īnsānīte’; \q2 et impiīs: ‘Nē cornū efferte.	speech without inquit takes a colon (ruling 2026-12-12); colon leading into nothing → ;
+Ps.75.6	punct	high	\b \q1 \v 6 Nam nec ab ortū occāsūve \q2 nec ā merīdiē proficīscitur excellentia.	4B no comma in a short nec … nec list
+Ps.75.7	punct	edge	\q1 \v 7 Sed rērum Deus arbiter \q2 hunc dēprimit, illum extollit.	edge: no comma between subject (Deus arbiter) and verb, unless arbiter is read as a detached apposition
+Ps.76.3	punct	high	\q1 \v 3 Ibi frēgit arcuum spīcula, \q2 et clipeōs et ēnsēs et bellum, Sēla.	4B no commas inside the et … et list of single words
+Ps.76.4	punct	high	\q1 \v 4 Tū clārior es \q2 et generōsior, quam sunt montānī prædōnēs.	no comma before et joining two words sharing es; comma before quam kept (its own verb)
+Ps.76.5	punct	high	\q1 \v 5 Dīreptī sunt magnanimī, suō somnō sōpītī, \q2 nec invēnēre tot bellātōrēs suās manūs.	2.4 participle phrase marked off on both sides
+Ps.76.8	punct	high	\q1 \v 8 Quō dē cælō sententiam prōnūntiante, \q2 tellūs ipsa territa silēscit,	colon before 76:9's ablative absolute (no speech, list or explanation) → ,
+Ps.76.10	punct	high	\q1 \v 10 Nam tibi rabiēs hominum laudī est; \q2 tū exsuperantibus furōribus decorāris.	2.2 colon → ;
+Ps.76.11	punct	high	\b \q1 \v 11 Vovēte, et vōta solvite Jōvæ Deō vestrō, omnēs ejus necessāriī; \q2 adferte mūnera terribilī.	2.4 vocative marked off; 2.2 colon → ;
+Ps.77.1	punct	high	\q1 \v 1 Invocātus vōce meā Deus, \q2 meā vōce invocātus Deus mihi auscultāvit;	comma splice before 77:2's main clause (cum essem … ōrāvī) → ; (as 69:1)
+Ps.77.3	punct	high	\q1 \v 3 Memor eram Deī turbidus \q2 et cōgitābundus, animō sēsē cruciante. Sēla.	no comma before et joining two adjectives sharing eram
+Ps.77.6	punct	high	\q1 \v 6 recolēbam meam cantilēnam noctū, \q2 cum mente meā cōgitābundus, animō hunc in modum scīscitante:	2.2 colon before the speech opening 77:7 (hunc in modum announces it)
+Ps.77.12	punct	edge	\q1 \v 12 tuaque tot facinora recōgitāns, \q2 dē tuō sīc ratiōcinābar ingeniō:	edge: sīc announces 77:13ff (the reasoning addressed to God; NRSVue unquoted): . → :
+Ps.77.17	punct	high	\q1 \v 17 Cum quidem nūbēs aquīs mānārent, \q2 nūbila fragōrem ēderent, \q2 tua tēla ferrentur,	colons inside an asyndetic run of cum clauses → ,
+Ps.77.19	punct	high	\b \q1 \v 19 Tū, per mare mēnsus iter, \q2 per vāstās ingressus aquās, \q2 tuīs nōn exstantibus vestīgiīs,	2.4 participle phrases opened after the subject Tū
+Ps.78.1	punct	high	\q1 \v 1 Audīte, meī populārēs, meam disciplīnam, \q2 præbēte aurēs ōrātiōnī meæ;	comma splice before 78:2's main clause (aperiam) → ;
+Ps.78.7	punct	high	\q1 \v 7 Quō suam in Deō spem conlocent, \q2 dīvīnīque mōris haud immemorēs, \q2 ejus præcepta tueantur;	colon leading into nothing → ; (coordinate clause neque sint, members with their own commas)
+Ps.78.8	punct	high	\q1 \v 8 neque sint, quālēs eōrum majōrēs, \q2 nātiō dēgener atque contumāx, \q1 nātiō vēcors \q2 et animī ergā Deum īnfīdī.	colon inside the appositions → ,; no comma before et joining two attributes; verse-final colon → . (78:9 begins a new sentence and stanza)
+Ps.78.11	punct	high	\q1 \v 11 ejusque mōrum immemorēs \q2 et mīrāculōrum, quæ iīs exhibuerat.	no comma before et joining two genitives sharing immemorēs
+Ps.78.14	punct	high	\q1 \v 14 Et per nūbem interdiū \q2 tōtāsque noctēs per lūmen ignis dūxerat.	no comma before -que joining phrases sharing dūxerat
+Ps.78.20	punct	high	\q1 \v 20 Estō, cautem percussit, mānatque lympha, \q2 et exundant flūmina; \q1 num et pānem suppeditāre poterit, \q2 aut carnis cōpiam suīs facere?”	2.2 colon → ;
+Ps.78.21	punct	high	\b \q1 \v 21 Itaque eā rē audītā, \q2 indignātō Jōvā, \q1 exārsit in Jācōbidās ignis, \q2 et in Isrāēlītās sævītum est,	colon before 78:22's relative clause → ,
+Ps.78.29	punct	high	\q1 \v 29 Igitur cum vēscentēs sēsē ingurgitārent, \q2 ab illō, quæ concupīverant, adeptī,	colon before the main clause in 78:30 → ,
+Ps.78.34	punct	high	\q1 \v 34 Quod sī quandō eō interficiente, eum requīrēbant, \q2 Deōque resipīscentēs invigilābant,	5A no comma after the conjunction before the ablative absolute; colon inside the sī clause → ,
+Ps.78.35	punct	high	\q1 \v 35 recordantēs Deum esse ipsōrum nūmen, \q2 Deum suprēmum ipsōrum vindicem,	no comma before the accusative and infinitive; colon → , (the sentence runs to 78:38's main clause)
+Ps.78.36	punct	high	\b \q1 \v 36 quamvīs ōre eum fallerent, \q2 et linguā eī mentīrentur,	colon inside the sentence (quamvīs clause) → ,
+Ps.78.37	punct	high	\q1 \v 37 nōn bene ergā eum animātī, \q2 neque in ejus fœdere fidēlēs,	colon before the main clause (78:38 ipse tamen) → ,
+Ps.78.38	punct	high	\b \q1 \v 38 ipse tamen exōrābilis, \q2 datā veniā, eōs nōn perdēbat; \q1 sæpeque īram suam coercēns, \q2 nōn tōtam bīlem suam incitābat,	2.2 colon → ;
+Ps.78.39	punct	high	\q1 \v 39 memor eōs carnem esse, \q2 spīritū abeunte neque redeunte.	no comma before the accusative and infinitive; none before neque joining the two participles of one ablative absolute
+Ps.78.40	punct	high	\b \q1 \v 40 Quotiēns eum in sōlitūdine inrītārunt? \q2 Quotiēns eī in dēsertīs negōtium facessērunt?	2.5 capital after ? (a new question; after-? flag)
+Ps.78.41	punct	edge	\q1 \v 41 Et iterātō Deum temptāvērunt, \q2 augustō\f + \fr 78:41 \ft Augustus hīc Deus est; Hebraicē קְדוֹשׁ, ‘Sānctus’.\f* Isrāēlītārum præscrībentēs,	high: capital Et after 78:40's ?; edge: ? → , since 78:42's participle immemorēs runs on in the same question
+Ps.78.42	punct	edge	\q1 \v 42 immemorēs ejus manūs, \q2 tum cum eōs ex perīculīs vindicārat?	edge: the question closes here (with 78:41 ? → ,)
+Ps.78.46	punct	high	\q1 \v 46 Et brūchīs frūgēs eōrum \q2 et lōcustīs labōrem addīxerat.	no comma before et joining phrases sharing addīxerat
+Ps.78.47	punct	high	\q1 \v 47 Et grandine vītēs \q2 et imbre conglaciātō perēmerat sȳcomorōs.	no comma before et joining phrases sharing perēmerat
+Ps.78.48	punct	high	\q1 \v 48 Et eōrum veterīna grandinī \q2 et pecora prēstēribus exposuerat.	no comma before et joining phrases sharing exposuerat
+Ps.78.49	punct	high	\b \q1 \v 49 Ūsus erat in eōs īræ suæ fervōre, \q2 indignātiōne, sevēritāte et asperitāte, \q2 operā malōrum angelōrum.	no serial comma before et
+Ps.78.57	punct	high	\q1 \v 57 Retrōque cēdentēs prævāricātī sunt, ut ipsōrum majōrēs, \q2 inversī, ut fallāx arcus.	colon before a participle phrase (no speech, list or explanation) → ,
+Ps.78.64	punct	high	\q1 \v 64 Sacerdōtēs occubuēre ferrō; \q2 nec viduīs dēflētī sunt.	2.2 colon → ;
+Ps.78.72	punct	high	\q1 \v 72 Quōs ille sincērā mente \q2 perītīsque manibus pāvit atque dūxit.	no comma before -que joining phrases sharing the verbs

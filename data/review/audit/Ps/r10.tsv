@@ -1,0 +1,49 @@
+id	kinds	confidence	usfm	reason
+Ps.69.1	punct	high	\q1 \v 1 Cōnservā mē, Deus, \q2 in aquā dē vītā perīclitantem;	comma splice before 69:2's main clause → ;
+Ps.69.2	punct	high	\q1 \v 2 dēmergor in tantam palūdis vorāginem, \q2 ut nūllum sit fundum; \q1 veniō in tantam aquæ profunditātem, \q2 ut flūctibus obruar.	2.2 colon leading into nothing → ;
+Ps.69.4	punct	high	\q1 \v 4 Mē plūrēs, quam sunt meī capitis capillī, \q2 ōdērunt immeritō; \q1 tot mē hostēs injūriā incessunt, \q2 ut, quod nōn rapuī, tamen reddam.	2.2 colon → ;
+Ps.69.13	slip,punct	edge	\b \q1 \v 13 Ego vērō ā tē precibus, Jōva, contendō, \q2 tempore acceptō, \q1 Deus, ut prō tuā singulārī clēmentiā \q2 mihi, quæ tuæ tūtēlæ fidēs est, exōrēris.	S (high): exoreris → exōrēris, pres. subj. passive of exōrō after ut ('that you be won over'; macron tool; left as a homograph in phase 2); no comma before mihi (the prō phrase is not a clause); edge (flag paren): brackets round the relative → commas
+Ps.69.14	punct	high	\q1 \v 14 Ēripe mē ex lutō, \q2 nē summergar; \q1 līberer ā meīs ōsōribus, \q2 ex aquæ profunditāte.	2.2 colon → ;
+Ps.69.15	punct	high	\q1 \v 15 Nē mē flūctus obruat aquæ, \q2 nē gurges hauriat, \q2 nē hiātū absorbeat vorāgō.	2.2 colon inside a series of parallel nē clauses → ,
+Ps.69.16	punct	high	\q1 \v 16 Exaudī mē, Jōva, \q2 prō tuā tam benignā clēmentiā; \q2 prō tam præstantī hūmānitāte respice mē,	2.2 colon → ;
+Ps.69.17	punct	high	\q1 \v 17 nēve mē tuum āversāre, \q2 quī sum in perīculō; \q2 properā exaudīre mē.	2.2 colon → ;
+Ps.69.18	punct	high	\q1 \v 18 Accēde ad vītam meam vindicandam; \q2 mē propter hostēs meōs redime.	comma splice between imperatives → ;
+Ps.69.19	punct	high	\b \q1 \v 19 Tū meum probrum, pudōrem et ignōminiam nōvistī; \q2 habēs omnēs adversāriōs meōs in cōnspectū.	2.4 no comma before et in A, B et C; comma splice → ;
+Ps.69.20	punct	high	\q1 \v 20 Cor mihi probrō rumpitur; \q1 ānxius exspectō commiserātiōnem, quæ nūlla est; \q2 cōnsōlātiōnem, quam nūllam adipīscor.	2.2 colons → ; (the second between objects with commas of their own, 2.3)
+Ps.69.31	punct	high	\q1 \v 31 Id quod erit Jōvæ grātius quam bōs, \q2 quam taurus cornūtus cornipēs.	2.4 no comma before comparative quam
+Ps.69.32	punct	high	\q1 \v 32 Quō vīsō lætābuntur inopēs; \q2 Deī studiōsī mente vīvent,	comma splice (two subjects, no conjunction) → ;
+Ps.70.2	punct	high	\b \q1 \v 2 Turpiter frūstrentur, quī meæ necī student; \q2 fœdē retrō cēdant meī malevolī.	2.2 colon → ;
+Ps.70.3	punct	high	\q1 \v 3 Auferant hoc impudentiæ suæ præmium, \q2 ut vertantur, quī dictitant: “Oho, oho.”	speech without inquit takes a colon
+Ps.70.4	punct	high	\b \q1 \v 4 Exsultent et lætentur in tē omnēs tuī studiōsī, \q2 semperque dictitent magnificandum esse Deum, amātōrēs tuæ tūtēlæ.	2.4 no comma before the accusative and infinitive
+Ps.70.5	punct	high	\q1 \v 5 Mihi vērō inopī et pauperī, \q2 Deus, properā, \q1 quī meus es prōpugnātor atque līberātor, \q2 Jōva, nē cūnctāre.	2.4 no comma before atque joining two nouns
+Ps.71.1	punct	high	\q1 \v 1 Tibi, Jōva, cōnfīdō, \q2 nē frūstrer umquam.	2.4 vocative marked off
+Ps.71.2	punct	high	\q1 \v 2 Prō tuā jūstitiā dēfende et līberā mē; \q2 præbē mihi aurem, sīc ut mē cōnservēs.	2.2 colon → ;
+Ps.71.3	punct	high	\q1 \v 3 Estō mihi prō firmā rūpe, \q2 in quam mē semper recipiam; \q1 tū, quī mē mandās cōnservandum, \q2 quī mihi rūpis et arcis es locō.	2.2 colon → ;; 2.4 relative clause marked off after tū
+Ps.71.6	punct	high	\q1 \v 6 Tē nīxus sum jam ab uterō; \q2 tū mē ex meæ parentis ventre extrāxistī; \q2 in tē mea perpetuātur laudātiō.	2.2 colons → ;
+Ps.71.7	punct	high	\q1 \v 7 Equidem multīs sum quasi portentum quoddam; \q2 sed tū mihi firma fīdentia es.	2.2 colon before sed → ;
+Ps.71.9	punct	high	\b \q1 \v 9 Nē mē rejice tempore senectūtis; \q2 nē mē vīribus effētum dēsere.	2.2 colon → ;
+Ps.71.10	punct	high	\q1 \v 10 Etenim contrā mē dēlīberant hostēs meī, \q2 quīque meam vītam captant, in hunc modum cōnsultant:	2.2 colon before the -que clause → , (the final colon before 71:11's speech stays)
+Ps.71.11	punct	high	\q1 \v 11 “Deus eum dēseruit; \q2 persequendus est et capiendus, \q2 dum nūllus dēfendit.”	2.2 colon → ;; 2.4 no comma before et sharing est
+Ps.71.12	punct	high	\b \q1 \v 12 Deus, nōlī ā mē abesse; \q2 mī Deus, ad mihi succurrendum festīnā.	comma splice between imperatives → ;
+Ps.71.13	punct	high	\q1 \v 13 Pudōre cōnficiantur meæ vītæ adversāriī; \q2 īnfāmiā et turpitūdine cooperiantur, quī meō malō student.	2.2 colon → ;
+Ps.71.18	punct	high	\q1 \v 18 Nē ad senectam quidem et cānōs, \q2 Deus, mē dēsere, \q1 dum tuum bracchium posterīs, \q2 dum tuam futūrīs omnibus prædīcō virtūtem,	2.2 verse-final colon before 71:19's et arduam … jūstitiam, a further object of prædīcō → ,
+Ps.71.20	punct	edge	\b \q1 \v 20 Quī cum mihi multa exhibuissēs adversa atque trīstia, \q2 mihi vītam reconciliātus dēfenderīs, \q1 quī mē ex īmā tellūre reconciliātus extrāxerīs,	2.4 no comma after the relative before the nested cum clause (high); colons between the parallel relative clauses → , (edge: the series runs on into 71:21)
+Ps.71.21	punct	edge	\q1 \v 21 quī meam amplificāverīs magnitūdinem, \q2 quī mē, pācātior factus, recreāverīs.	colon between the parallel relative clauses → , (edge, with 71:20)
+Ps.71.22	punct	high	\b \q1 \v 22 Ego quoque tē īnstrūmentō nablō, \q2 tuam fidem celebrābō, mī Deus; \q1 tē citharā cantābō, \q2 ō augustē\f + \fr 71:22 \ft Augustus hīc Deus est; Hebraicē קְדוֹשׁ, ‘Sānctus’.\f* Isrāēlītārum.	comma splice → ; after the vocative
+Ps.71.23	punct	high	\q1 \v 23 Tē ovantibus cantābō labrīs \q2 atque animō, quem redēmerīs.	2.4 no comma before atque joining two ablatives of one verb
+Ps.72.4	punct	high	\q1 \v 4 Hominibus patrōcinābitur inopibus; \q2 tuēbitur genus pauperum, \q2 fraudātōrēs attenuāns.	2.2 colon → ;
+Ps.72.5	punct	high	\q1 \v 5 Atque ita dum sōl \q2 et diūtius quam lūna dūrābit, \q2 æternīs timēbere sæculīs.	2.4 no comma before et sharing dūrābit, none before comparative quam
+Ps.72.10	punct	high	\q1 \v 10 Eī Ciliciæ īnsulārumque rēgēs mūnera pēnsitābunt; \q2 eī Arabēs Sabæīque stīpendium adferent.	2.2 colon → ;
+Ps.72.12	punct	high	\b \q1 \v 12 Līberābit enim conquerentēs pauperēs \q2 et dēfēnsōre carentēs inopēs.	2.4 no comma before et joining two objects
+Ps.72.17	punct	high	\q1 \v 17 Erit nōmen ejus in perpetuum; \q2 quamdiū sōl manēbit, ejus fāma prōpāgābitur; \q1 in eōque sibi placēbunt omnēs gentēs, \q2 eum beātum ferentēs.	2.2 colons → ;
+Ps.72.19	punct	high	\q1 \v 19 Laudētur et ejus glōriōsum nōmen in æternum, \q2 ejusque glōriā repleātur ūniversus orbis terrārum; \q1 etiam atque etiam.	2.2 colon leading into nothing → ;
+Ps.73.4	punct	high	\b \q1 \v 4 Nōn sunt enim necessitātēs, quæ eōs ēnecent; \q2 sed vigent valentque.	2.2 colon before sed → ;
+Ps.73.14	punct	high	\q1 \v 14 cum cotīdiānās calamitātēs \q2 adsiduaque perferam supplicia.	2.4 no comma before -que joining two objects
+Ps.73.15	punct	high	\q1 \v 15 Sī hunc in modum argūmentārī cōgitō, \q2 ēn injūriam faciō tuōrum fīliōrum generī.	2.2 colon closing the sī clause → ,
+Ps.73.16	punct	high	\q1 \v 16 Itaque hoc mihi perspicere cōnantī, \q2 vidēbātur arduum,	sentence runs on into 73:17's dōnec clause: . → ,
+Ps.73.17	punct	high	\q1 \v 17 dōnec ingressus in Deī sānctuārium, \q2 cōnsīderāvī illōrum exitum.	dōnec continues 73:16's sentence: lower case
+Ps.73.23	punct	high	\b \q1 \v 23 Cum apud tē eā semper condiciōne sim, \q2 ut tū mē, dextrā meā prehēnsum, tuō cōnsiliō dūcās,	2.4 participle phrase marked off
+Ps.73.24	punct	edge	\q1 \v 24 deinde ad honōrem cooptēs,	the cum clause of 73:23–24 is no question (printed ?, leaf 680 col 1 line 81); it leads into 73:25's question: ? → , (edge)
+Ps.73.25	punct	edge	\q1 \v 25 ecquem, exceptō tē, vel in cælīs habeō \q2 vel in terrīs, quem adamem?	lower case after 73:24's comma (edge, with 73:24); ruling 4B no comma in the short vel … vel (high)
+Ps.73.26	punct	high	\q1 \v 26 Dēficiat licet corpus corque meum, \q2 meī cordis nūmen est \q2 meaque condiciō Deus in perpetuum.	2.4 no comma before -que joining two subjects; none between complement, verb and subject (Deus subject, Hebrew)
+Ps.73.27	punct	high	\b \q1 \v 27 Nam certē peritūrī sunt, quī ā tē recēdunt; \q2 perdēs omnēs, quī ā tē meretrīciō mōre dēficiunt.	2.2 colon → ;

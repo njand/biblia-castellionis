@@ -1,0 +1,47 @@
+id	kinds	confidence	usfm	reason
+Ps.144.1	punct	high	\q1 \v 1 Grātiās agō Jōvæ meō nūminī, \q2 quī meās manūs ad certāmen, \q2 meōs digitōs ad pugnam docet,	2.2 colon before 2's appositions to Jōvæ (no speech, list or explanation) → ,
+Ps.144.2	punct	high	\q1 \v 2 in mē beneficus, mea arx, \q2 meum prōpugnāculum, meus dēfēnsor, \q1 meus clipeus, cui cōnfīdam, \q2 quī meum populum\f + \fr 144:2 \ft Cōdicēs Hebræī multī habent ‘populōs’.\f* mihi subjicit.	2.3 colon before the relative quī clause → ,
+Ps.144.3	punct	high	\b \q1 \v 3 Jōva, quid est homō, ut ejus habeās ratiōnem? \q2 Quid est homine nātus, ut eum cūrēs?	2.5 capital after ? (a new question)
+Ps.144.5	punct	high	\b \q1 \v 5 Jōva, inclīnā cælōs tuōs, et dēscende; \q2 tange montēs, et fūmābunt.	2.2 colon → ;
+Ps.144.6	punct	high	\q1 \v 6 Stringe fulmen, quō eōs dissipēs; \q2 mitte tuās sagittās, quibus eōs disturbēs.	2.2 colon → ;
+Ps.144.7	punct	high	\q1 \v 7 Porrige manūs tuās ex altō; \q2 ēripe et līberā mē ex tantīs aquīs, \q2 ex manū generis aliēnōrum,	2.2 colon → ;; verse-final colon before 8's relative quī → ,
+Ps.144.8	punct	high	\q1 \v 8 quī et ōs falsiloquum \q2 et dextram habent fallācem.	ruling 4B: no comma in the short et … et pair
+Ps.144.11	punct	high	\q1 \v 11 Ēripe et līberā mē ex manū generis aliēnōrum, \q1 quī et ōs falsiloquum \q2 et dextram habent fallācem.	ruling 4B: no comma in the short et … et pair (as 8)
+Ps.144.12	punct	high	\b \q1 \v 12 Nam nostrī quidem fīliī sunt crēscentibus similēs plantīs, \q2 in pueritiā; \q1 nostræ fīliæ quasi angulārēs quædam columnæ, \q2 templī similitūdine incīsæ.	2.2 colon between parallel clauses → ;
+Ps.144.13	punct	high	\q1 \v 13 Penāria nostra altē referta sunt, \q2 ab aliā annōnā in aliam; \q1 bālantēs nostræ millecuplīs, \q2 deciēs millecuplīs per vīcōs nostrōs fētibus augentur.	2.2 colon → ;
+Ps.144.14	punct	high	\q1 \v 14 Bovēs habēmus oneris ferentēs; \q2 nūlla strāgēs, \q1 nūllus abāctus, \q2 nūlla est in vīcīs nostrīs ejulātiō.	2.2 colon → ;
+Ps.144.15	punct	high	\b \q1 \v 15 Beātus populus, cum quō sīc agitur; \q2 beātus populus, cujus Jōva Deus est.	2.2 colon between parallel clauses → ;
+Ps.145.5	punct	high	\q1 \v 5 Tuæ glōriōsæ majestātis decorem \q2 tuaque mīra facta meditābor.	2.4 no comma before -que joining two objects of one verb
+Ps.145.8	punct	high	\b \q1 \v 8 Exōrābilis et misericors est Jōva, \q2 ad īram tardus clēmentiāque magnus.	2.4 no comma before -que joining two predicates
+Ps.145.9	punct	high	\q1 \v 9 Bonus est omnibus Jōva \q2 et in omnia sua opera præditus lēnitāte.	2.4 no comma before et joining two predicates of one est
+Ps.145.10	punct	high	\q1 \v 10 Celebrant tē, Jōva, omnia tua opera; \q2 tuī tē piī conlaudant,	2.2 colon → ;; verse-final colon before 11's participle phrase → ,
+Ps.145.11	punct	high	\q1 \v 11 tuī rēgnī glōriam dīcentēs, \q2 tuamque virtūtem ēloquentēs,	verse-final colon before 12's ad-phrase (no clause) → ,
+Ps.145.12	punct	high	\q1 \v 12 ad dēclārandās hominum generī tuās virtūtēs \q2 tuīque glōriōsī majestātem rēgnī.	2.4 no comma before -que joining two objects
+Ps.145.13	punct	high	\q1 \v 13 Rēgnum tuum rēgnum est omnium sæculōrum; \q2 imperium tuum in omnem dūrat ætātum seriem\f + \fr 145:13 \ft Versiōnēs antīquæ addunt ‘Fidēlis Dominus in omnibus verbīs suīs, et sānctus in omnibus operibus suīs’, versum litteræ נ, quī Hebraicē dēest.\f*.	2.4 no comma between subject and verb; 2.2 colon → ;
+Ps.145.16	slip	high	\q1 \v 16 Apertāque manū omnia vīventia optātīs satiās.	S: ablative (absolute) apertā manū needs long ā; Hebrew 'opening your hand'
+Ps.146.2	punct	high	\b \q1 \v 2 Laudābō Jōvam, dōnec vīvam; \q2 Deum meum cantābō, dōnec erō.	2.2 colon between parallel clauses → ;
+Ps.146.3	punct	high	\b \q1 \v 3 Nōlīte prīmātibus, nōlīte homine nātō cōnfīdere, \q2 cui salūs nōn est,	verse-final colon before 4's relative quī → ,
+Ps.146.7	punct	high	\q1 \v 7 Quī Jōva jūs reddit adfectīs injūriā, \q2 vīctum dat famēlicīs, \q1 vīnctōs solvit.	2.2 colons in a series of clauses of one subject → ,
+Ps.146.8	punct	high	\q2 \v 8 Jōva cæcōs inlūstrat, \q1 Jōva conlāpsōs attollit, \q2 Jōva jūstōs amat.	2.2 colon in an asyndetic series of clauses → ,
+Ps.146.9	punct	high	\q1 \v 9 Jōva peregrīnōs tuētur, \q2 pūpillōs et viduās sublevat, \q2 et impiōrum īnstitūtum ēvertit.	2.2 colon in a series of verbs of one subject → ,
+Ps.147.1	punct	high	\q1 \v 1 Conlaudāte Jōvam; \q2 convenit enim Deum cantāre nostrum; \q2 nam jūcunda est laudātiōnis ēlegantia.	2.2 colon before enim and nam → ;; 2.4 no comma before the infinitive
+Ps.147.5	punct	high	\q1 \v 5 Magnus est Dominus noster multārumque vīrium \q2 et immēnsæ prūdentiæ.	2.4 no comma before -que and et joining predicates of one est
+Ps.147.6	punct	high	\q1 \v 6 Sublevat humilēs Jōva; \q2 impiōs sternit humī.	2.2 colon (contrast) → ;
+Ps.147.8	punct	high	\q1 \v 8 Quī cælum nūbibus obdūcit, \q2 quī parat tellūrī pluviam, \q2 quī facit, ut germinent montēs grāmina.	2.2 colons in a series of relative clauses → ,
+Ps.147.12	punct	high	\b \q1 \v 12 Commendā, Hierosolyma, Jōvam; \q2 laudā Deum tuum, Sīōn.	2.2 colon between parallel commands → ;
+Ps.147.16	punct	high	\q1 \v 16 Quī dat nivem, tamquam lānam; \q2 pruīnam spargit, ut cinerem.	2.2 colon → ;
+Ps.148.0	punct	edge	\d Hallēlūia, Haggæī et Zacharīæ\f + \fr 148:0 \ft ‘Haggæī et Zacharīæ’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	edge: comma after Hallēlūia as in the same title at 146:0 (1738 prints it at 146, not at 148)
+Ps.148.5	punct	high	\q1 \v 5 Hæc Jōvæ nōmen conlaudent, \q2 quō jubente creāta sunt,	verse-final colon before 6's relative quæque → ,
+Ps.148.7	punct	high	\b \q1 \v 7 Laudāte Jōvam, terrestria, \q2 cētē et omnēs undæ.	2.4 vocative marked off (as cælestia in 1)
+Ps.148.9	punct	high	\q1 \v 9 Montēs et collēs omnēs, \q2 arborēs frūctiferæ cedrīque omnēs.	2.4 no comma before -que
+Ps.148.12	punct	edge	\q1 \v 12 Adulēscentēs simul et virginēs, \q2 senēs pariter et juvenēs	edge: 11–12's nominatives are the subject of 13's conlaudent; colon between subject and verb dropped (no comma)
+Ps.148.13	punct	high	\q1 \v 13 conlaudent Jōvæ nōmen; \q2 cujus ūnīus cum adeō augustum nōmen sit, \q2 ut ejus majestās terrā cælōque pateat,	2.2 colon before a connecting relative opening a new clause (main verb ēvehit, 14) → ;
+Ps.149.2	punct	high	\q1 \v 2 Lætentur Isrāēlītæ in creātōre suō, \q2 exsultent Sīōniī in suō rēge,	verse-final colon before 3's participle phrases → ,
+Ps.149.6	punct	high	\b \q1 \v 6 Deī prædicātiōnem in gutture \q2 et gladium in manū habentēs ancipitem,	2.4 no comma before et joining two objects of habentēs; colon before 7's ad-phrase → ,
+Ps.149.7	punct	high	\q1 \v 7 ad sūmendum dē gentibus supplicium, \q2 ad capiendās dē populīs pœnās,	colon before 8's ad-phrase (no clause) → ,
+Ps.150.1	punct	high	\q1 \v 1 Laudāte Deum in ejus fānō; \q2 laudāte in ejus potestātis æthere.	2.2 colon between parallel commands → ;
+Ps.151.1	punct	high	\q1 \v 1 Cum frātrum meōrum īnfimus \q2 et paternæ familiæ nātū minimus, \q2 pāscerem meī patris ovēs,	2.4 no comma before et joining two appositions
+Ps.151.3	punct	high	\q1 \v 3 Quod quis meō Dominō renūntiāvit? \q2 Ipse ipse Dominus exaudit.	2.5 capital after ? (the answer is a new sentence; NRSVue the same); ipse ipse kept (1573, 1750 print it)
+Ps.151.4	punct	high	\q1 \v 4 Ipse mē, suō missō nūntiō, \q2 ā meī patris ovibus abdūxit, \q2 suōque ūnctōriō inūnxit oleō.	2.4 ablative absolute marked off on both sides
+Ps.151.6	punct	high	\q1 \v 6 Ego ad congrediendum cum Palæstīnō illō prōcessī; \q2 quī cum mē per suōs deastrōs exsecrārētur,	2.2 colon before a connecting relative (main clause ego … abscīdī, 7) → ;
+Ps.151.7	punct	high	\q1 \v 7 ego, ipsīus ēnse strictō, \q2 eī caput abscīdī, \q2 et Isrāēlītārum ignōminiam abolēvī.	2.4 ablative absolute marked off on both sides

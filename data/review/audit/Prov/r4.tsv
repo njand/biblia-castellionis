@@ -1,0 +1,64 @@
+id	kinds	confidence	usfm	reason
+Prov.16.1	punct	high	\q1 \v 1 Hominis est mentis compositiō; \q2 sed ā Jōvā est linguæ respōnsiō.	2.2 colon between the two halves of one saying → ;
+Prov.16.2	punct	high	\b \q1 \v 2 Suæ hominibus āctiōnēs pūræ videntur; \q2 sed animōs compōnit Jōva.	2.2 colon between the two halves of one saying → ;
+Prov.16.5	punct	high	\b \q1 \v 5 Abōminātur Jōva omnēs mente superbōs; \q2 manus manuī jūncta nōn erit impūnīta.	2.2 colon between the two halves of one saying → ;
+Prov.16.6	punct	high	\b \q1 \v 6 Clēmentiā et fidē venia culpæ impetrātur; \q2 et Jōvæ metū dēclīnātur malum.	2.2 colon between the two halves of one saying → ;
+Prov.16.8	punct	high	\b \q1 \v 8 Præstat cum jūstitiā tenuitās \q2 quam multī prōventūs absque æquitāte.	2.4 no comma before comparative quam (no verb follows)
+Prov.16.9	punct	high	\b \q1 \v 9 Mēns hominis dē ejus viā dēlīberat; \q2 sed ejus gressum compōnit Jōva.	2.2 colon between the two halves of one saying → ;
+Prov.16.12	punct	high	\b \q1 \v 12 Impiē agere rēgibus est invīsum; \q2 nam jūstitiā solium aptum est.	2.4 no comma between the infinitive subject and its verb; ; before nam
+Prov.16.16	punct	high	\b \q1 \v 16 Habēre sapientiam longē est præstantius quam aurum; \q2 et prūdentiam habēre excellentius est quam argentum.	2.4 no comma between the infinitive subjects and their verbs; 2.2 colon → ;
+Prov.16.17	punct	high	\b \q1 \v 17 Probōrum iter est dēclīnāre malum; \q2 quī sē ipsum cūrat, is viam suam tuētur.	2.4 no comma between verb and its infinitive complement; 2.2 colon → ;
+Prov.16.19	punct	high	\b \q1 \v 19 Præstat animum summittere cum modestīs \q2 quam spolia participāre cum superbīs.	2.4 no comma before comparative quam (no finite verb follows)
+Prov.16.20	punct	high	\b \q1 \v 20 Quī rem callet, inveniet bonum; \q2 et quī Jōvæ cōnfīdit, fēlīx est.	2.2 colon between the two halves of one saying → ;
+Prov.16.21	punct	high	\b \q1 \v 21 Cui mēns sapit, vocātur prūdēns; \q2 et labiōrum suāvitās adquīrit ērudītiōnem.	2.2 colon between the two halves of one saying → ;
+Prov.16.22	punct	high	\b \q1 \v 22 Ingenium suīs est vītæ fōns; \q2 stultōrum admonitiō stultitia est.	2.2 colon between the two halves of one saying → ;
+Prov.16.24	punct	high	\b \q1 \v 24 Favus mellis est amœna ōrātiō, \q2 et animō dulcis et corporī salūbris.	2.4 4B: no comma in a short et … et list
+Prov.16.30	punct	high	\b \q1 \v 30 Quī nictat oculīs, improba comminīscitur; \q2 agitāns labra maleficium patrat.	2.2 colon between the two halves of one saying → ;
+Prov.16.32	punct	high	\b \q1 \v 32 Præstantior est lentus quam fortis; \q2 et quī animō suō imperat, quam quī urbem capit.	2.4 no comma before comparative quam (no verb); 2.2 colon → ; (the second quam keeps its comma, a clause follows)
+Prov.17.1	punct	high	\q1 \v 1 Melior est cum incolumitāte buccella sicca \q2 quam domus jūrgiōsīs referta victimīs.	2.4 no comma before comparative quam (no verb follows)
+Prov.17.4	punct	high	\b \q1 \v 4 Malus ōrātiōnem nēquam attendit; \q2 mendāx improbæ linguæ obtemperat.	2.2 colon between the two halves of one saying → ;
+Prov.17.5	punct	high	\b \q1 \v 5 Quī pauperem dērīdet, ejus creātōrem vituperat; \q2 quī perniciē gaudet, nōn feret impūne.	2.2 colon between the two halves of one saying → ;
+Prov.17.7	punct	edge	\b \q1 \v 7 Nec stultum præstābilis \q2 nec prīmārium falsa decet ōrātiō.	2.4 4B: nec … nec short gapped members, no comma (line break stays); edge as 10:29
+Prov.17.8	punct	high	\b \q1 \v 8 Ēlegāns gemma est dōnum in oculīs suōrum; \q2 quōcumque sē vertit, prōficit.	2.2 colon between the two halves of one saying → ;
+Prov.17.9	punct	high	\b \q1 \v 9 Quī peccātum cēlat, amōrem quærit; \q2 et quī rem iterat, prīmātēs abaliēnat.	2.2 colon between the two halves of one saying → ;
+Prov.17.10	punct	high	\b \q1 \v 10 Centiēs plūs absterret intellegentem objūrgātiō \q2 quam īnsānum plāgæ.	2.4 no comma before comparative quam (verb gapped)
+Prov.17.12	punct	high	\b \q1 \v 12 Occurrat homō potius orbæ ursæ \q2 quam vēsānō in ejus stultitiā.	2.4 no comma before comparative quam (verb gapped)
+Prov.17.14	punct	high	\b \q1 \v 14 Laxat aquam prīnceps sēditiōnis; \q2 antequam misceātur līs, dēserenda est.	2.2 colon between the two halves of one saying → ;
+Prov.17.16	punct	high	\b \q1 \v 16 Quōrsum habet in manū pretium īnsānus ad comparandam sapientiam, \q2 cum sit cordis expers? \q1 Quī altam facit domum suam, quærit ruīnam; \q2 et quī disciplīnam dētrectat, incidet in mala\f + \fr 17:16 \ft ‘Quī altam … in mala’ Castelliō ex Græcō addit, ut Vulgāta; Hebraicē nōn est.\f*.	2.2 colon between the two halves → ; (note kept at mala, before the full stop)
+Prov.17.19	punct	high	\b \q1 \v 19 Quī peccātum amat, rixam amat; \q2 quī suās forēs extollit, quærit clādem.	2.2 colon between the two halves of one saying → ;
+Prov.17.20	punct	high	\b \q1 \v 20 Quī perversæ mentis est, nōn inveniet bonum; \q2 et quī prāvā linguā est, incidet in malum.	2.2 colon between the two halves of one saying → ;
+Prov.17.22	punct	high	\b \q1 \v 22 Mēns hilaris bonam reddit habitūdinem; \q2 at trīstis animus corpus exsiccat.	2.2 colon between the two halves of one saying → ;
+Prov.17.24	punct	high	\b \q1 \v 24 In vultū prūdentis est sapientia; \q2 īnsānōrum oculī sunt in extrēmō terrārum.	2.2 colon between the two halves of one saying → ;
+Prov.17.25	punct	edge	\b \q1 \v 25 Et patrī suō molestiæ \q2 et genitrīcī acerbitātī est fīlius īnsipiēns.	2.4 4B: et … et short members sharing est, no comma (line break stays)
+Prov.17.26	punct	edge	\b \q1 \v 26 Nec jūstōs premere \q2 nec prīncipēs ferīre ob æquitātem convenit.	2.4 4B: nec … nec short infinitive phrases sharing convenit, no comma (line break stays)
+Prov.17.28	punct	high	\b \q1 \v 28 Quamvīs stultus, dum silet, sapiēns habētur; \q2 quī labra sua comprimit, prūdēns est.	2.2 colon between the two halves of one saying → ;
+Prov.18.3	punct	high	\b \q1 \v 3 Ubi adest impietās, adest et contemptus; \q2 et dēspicātiōnis comes est ignōminia.	2.2 colon between the two halves of one saying → ;
+Prov.18.4	punct	high	\b \q1 \v 4 Profunda aqua sunt hominis verba; \q2 fluvius torrēns est sapientiæ flūxiō.	2.2 colon between the two halves of one saying → ;
+Prov.18.15	punct	high	\b \q1 \v 15 Mēns prūdēns scientiam comparat; \q2 sapientum auris studet scientiæ.	2.2 colon between the two halves of one saying → ;
+Prov.18.20	punct	high	\b \q1 \v 20 Suī cujusque ōris frūctū suus satiābitur venter; \q2 prōventū suōrum labrōrum satiābitur.	2.2 colon between the two halves of one saying → ;
+Prov.18.23	punct	high	\b \q1 \v 23 Suppliciter loquitur pauper; \q2 dīves dūrē respondet.	2.2 colon between the two halves of one saying → ;
+Prov.18.24	punct	high	\b \q1 \v 24 Necessārius necessitūdinī idōneus est, \q2 et hæret interdum magis amīcus quam frāter.	2.4 no comma before comparative quam (no verb follows)
+Prov.19.4	punct	high	\b \q1 \v 4 Opēs multōs parant amīcōs; \q2 tenuis ab amīcō disjungitur.	2.2 colon between the two halves of one saying → ;
+Prov.19.5	punct	high	\b \q1 \v 5 Testis falsus nōn impūne feret; \q2 quī falsa ēloquitur, nōn ēvādet.	2.2 colon between the two halves of one saying → ;
+Prov.19.8	punct	high	\b \q1 \v 8 Quī cordātus est, sē ipsum amat; \q2 quī prūdentiam servat, inventūrus est bonum.	2.2 colon between the two halves of one saying → ;
+Prov.19.9	punct	high	\b \q1 \v 9 Testis falsus nōn impūne feret; \q2 et quī mendācia ēloquitur, perībit.	2.2 colon → ;; no comma after et before the nested relative (rule near line 112)
+Prov.19.10	punct	edge	\b \q1 \v 10 Nec vēsānum dēliciæ \q2 nec servum decet imperāre prīncipibus.	2.4 4B: nec … nec short gapped members, no comma (line break stays)
+Prov.19.12	punct	high	\b \q1 \v 12 Similis leōnīnī fremitūs est rēgis indignātiō; \q2 favor autem quasi rōs in herbās.	2.2 colon between the two halves of one saying → ;
+Prov.19.13	punct	high	\b \q1 \v 13 Patris miseria est vēsānus fīlius; \q2 et rixōsa uxor stīllicidium perfluēns.	2.2 colon between the two halves of one saying → ;
+Prov.19.14	punct	high	\b \q1 \v 14 Domus et opēs sunt hērēditās patria; \q2 sed intellegēns uxor ā Jōvā est.	2.2 colon between the two halves of one saying → ;
+Prov.19.16	punct	high	\b \q1 \v 16 Quī præceptiōnem servat, vītam suam servat; \q2 quī suās āctiōnēs spernit, moriētur.	2.2 colon between the two halves of one saying → ;
+Prov.19.19	punct	high	\b \q1 \v 19 Tardus ad bīlem damnum faciet; \q2 nam sī sīveris ēvādere, iterandum tibi erit.	2.2 ; before nam
+Prov.19.21	punct	high	\b \q1 \v 21 Multæ sunt in hominis mente cōgitātiōnēs; \q2 sed Jōvæ cōnsilium ratum est.	2.2 colon between the two halves of one saying → ;
+Prov.19.25	punct	high	\b \q1 \v 25 Scurram ferī, cautus fīet ex incautō; \q2 prūdentem castīgā, scīre discet.	2.2 colon between the two halves of one saying → ;
+Prov.20.1	punct	high	\q1 \v 1 Scurrīle vīnum, tumultuōsum tēmētum; \q2 et quisquis eō dēcipitur, dēsipit.	2.2 colon → ;; no comma after et before the nested relative (rule near line 112)
+Prov.20.2	punct	high	\b \q1 \v 2 Quasi leōnis rūgītus est rēgis terror; \q2 eum quī inrītat, peccat in sē ipsum.	2.2 colon between the two halves of one saying → ;
+Prov.20.8	punct	high	\b \q1 \v 8 Rēx, in jūdiciālī soliō sedēns, \q2 discutit oculīs suīs omne maleficium.	2.4 participle phrase marked off both sides (no lone comma between subject and verb)
+Prov.20.10	punct	high	\b \q1 \v 10 Et dispār pondus et dispār mēnsūra, \q2 utrumque juxtā invīsum est Jōvæ.	2.4 4B: no comma in a short et … et list
+Prov.20.12	punct	edge	\b \q1 \v 12 Utrumque et aurem audientem \q2 et oculum cernentem Jōva fēcit.	2.4 4B: et … et short members, no comma (line break stays)
+Prov.20.13	punct	high	\b \q1 \v 13 Somnum nē ama, nē sīs egēns; \q2 aperī tuōs oculōs, ut satiēre vīctū.	2.2 colon between the two halves of one saying → ;
+Prov.20.17	punct	high	\b \q1 \v 17 Dulcis est hominī pānis inīquus; \q2 sed posteā ejus ōs replet calculīs.	2.2 colon between the two halves of one saying → ;
+Prov.20.19	punct	high	\b \q1 \v 19 Ēnūntiat arcānum, quī sē loquācem præbet; \q2 cum pellāce nōlī contrahere.	2.2 colon between the two halves of one saying → ;
+Prov.20.22	punct	high	\b \q1 \v 22 Nē statue injūriam rependere; \q2 exspectā Jōvam, quī tē vindicet.	2.2 colon between the two halves of one saying → ;
+Prov.20.23	punct	high	\b \q1 \v 23 Jōvæ invīsa sunt disparia pondera; \q2 fraudulenta trutina rēs est nōn bona.	2.2 colon between the two halves of one saying → ;
+Prov.20.29	punct	high	\b \q1 \v 29 Juvenum decus vīrēs sunt; \q2 senum majestās cānitiēs.	2.2 colon between the two halves of one saying → ;
+Prov.20.30	punct	high	\b \q1 \v 30 Plāgārum vībicēs \q2 et in vīscera penetrantēs ictūs ēmendant malōs.	2.4 no comma before et joining two subjects of one verb

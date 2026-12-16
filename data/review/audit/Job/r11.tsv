@@ -1,0 +1,27 @@
+id	kinds	confidence	usfm	reason
+Job.40.4	punct	high	\b \q1 \v 4 “Tam vīlis ego,” inquit, “quid tibi respondeam? \q2 Meam manum meō ōrī admoveō;	2.5 after ? a new sentence → capital
+Job.40.8	punct	high	\b \q1 \v 8 Tūne mihi jūs meum extorquēbis? \q2 Mē condemnābis, ut absolvāris ipse?	2.5 a second question, new sentence → capital
+Job.40.9	punct	high	\q1 \v 9 Quod sī lacertōs habēs, ut Deus, \q2 et vōce tonās, ut īdem,	2.2 colon closing the sī clause before its main clause (40:10 ōrnāre) → ,
+Job.40.14	punct	high	\q1 \v 14 Ita fatēbor ego \q2 tuā tē posse dextrā tē ipsum tuērī.	2.4 no comma before the accusative and infinitive
+Job.40.16	punct	high	\q1 \v 16 is, inquam, vīrēs et rōbur habet in lateribus \q2 et ventris umbilīcō.	2.4 no comma before et joining two phrases under one verb
+Job.40.22	punct	high	\q1 \v 22 umbrā tēctus opācārum arborum, \q2 fluviālibusque circumfūsus salicibus;	2.2 verse-final colon leading into nothing (40:23 a new main clause) → ;
+Job.40.23	punct	high	\q1 \v 23 adeōque flūmen sorbet intrepidus, \q2 ut sē Jordānem faucibus haustūrum cōnfīdat;	2.4 no comma inside the ut clause before its accusative and infinitive; 2.3 ; before the next main clause tantum abest (as 41:10)
+Job.41.4	punct	high	\q1 \v 4 Pacīscētur, crēdō, tēcum, \q2 ut tū eam in æternum servitium abdūcās;	2.2 colon leading into nothing → ;
+Job.41.5	punct	high	\q1 \v 5 lūdēs vidēlicet eā quasi aviculā, \q2 eamque tuīs ligābis puellīs;	2.2 colon leading into nothing → ;
+Job.41.7	punct	high	\q1 \v 7 Scīlicet ejus pelle ēverriculum \q2 et capite nassam replēbis piscātōriam.	2.4 no comma before et joining two objects of one verb
+Job.41.8	punct	high	\q1 \v 8 Cōnsere cum eā manum, \q2 meminerīs nōn repetendum prœlium,	2.4 no comma before the accusative and infinitive
+Job.41.9	para	edge	\q1 \v 9 adeōque spēs tua fallāx erit, \q2 ut vel ad ejus cōnspectum cōnsternēre.	2.7 the stanza break stood inside Castellio's sentence (41:8 ends with a comma, 1738 too); \b moved to 41:10
+Job.41.10	para	edge	\b \q1 \v 10 Nēmō tam ferōx est, ut illam excitet; \q2 tantum abest, ut mihi resistere quis possit.	2.7 \b from 41:9: 1738 begins its chapter 41 here (leaf 645 col 1 line 71), the sentence's start
+Job.41.11	punct	high	\q1 \v 11 Quis mē officiīs antevertit, ut eī grātiam referam? \q2 Quod usquam sub cælō est, meum est.	2.5 after ? a new sentence → capital
+Job.41.12	punct	high	\b \q1 \v 12 Nōn silēbō ejus membra \q2 vīriumque ratiōnem et compositiōnis ēlegantiam.	2.4 objects of one verb joined by -que and et: no commas
+Job.41.13	punct	high	\q1 \v 13 Quis ejus summum vestītum patefaciat? \q2 Quis geminum rōstrum subeat?	2.5 after ? a new question → capital
+Job.41.14	punct	edge	\q1 \v 14 Faciēī forēs quis aperiat, \q2 ejus dentibus formīdine circumdatīs?	after ?: ejus dentibus … circumdatīs is an ablative absolute hanging on the question, not a sentence; ? → , and the ? at its end (1738 prints ? … circumdatis.)
+Job.41.25	punct	high	\b \q1 \v 25 Eā sē commovente, formīdant dīvī, \q2 frāctīque labefactantur.	2.4 the ablative absolute marked off
+Job.42.2	punct	high	\b \q1 \v 2 “Sciō tē omnia posse,” inquit, \q2 “et esse tuōs cōnātūs inēluctābilēs.	2.4 no comma before the accusative and infinitive
+Job.42.3	punct	high	\q1 \v 3 Quī prōvidentiam tollit, imperītus est; \q2 itaque quæ ego exposuī, nōn intellegēbam; \q1 et majōra sunt quam prō meō captū mīrācula.	2.2 two colons leading into nothing → ;; no comma after itaque before the nested relative; no commas round comparative quam without a verb
+Job.42.7	punct	high	\p \v 7 Postquam hujusmodī verbīs Jōbum adfātus est Jōva, Elīpham Thēmānītam sīc adloquitur: “Īrāscor tibi tuīsque duōbus amīcīs, quoniam dē mē nōn rēctē locūtī estis, sīcut meus Jōbus.	2.2 colon closing the postquam clause → ,
+Job.42.8	punct	high	\v 8 Quamobrem sūmite septem taurōs et totidem arietēs, et Jōbum meum adīte, ac sacrificium prō vōbīs facite, et Jōbus meus prō vōbīs ōrābit, et ego in ejus grātiam nōn agam vōbīscum, ut vestra merētur īnsānia, quī nōn rēctē dē mē locūtī sītis, sīcut meus Jōbus.”	2.4 no comma before et joining two objects
+Job.42.9	para	edge	\v 9 Igitur īvērunt Elīphas Thēmānīta, Baldadus Sūhīta, et Sōphar Naamāthīta, et Jōvæ mandātum exsecūtī sunt.	2.7 narrative after the speech stays with it (NRSVue 42:7–9 one paragraph; 1738 none); \p removed
+Job.42.10	punct	high	\p \v 10 Et Jōva, Jōbō prō amīcīs supplicantī exōrātus, ab eō calamitātem dēpulit prō suīs amīcīs dēprecātō, eīque omnia, quæ habuerat, conduplicāvit.	2.4 the participle phrase marked off
+Job.42.11	punct	high	\v 11 Atque ad eum vēnērunt omnēs ejus cognātī et cognātæ et anteā nōtī, et cum eō in ejus domō epulātī sunt, ejusque vicem dolentēs, eum super tot malīs, quæ eī Deus invēxerat, cōnsōlātī sunt, eīque singulās quessitas\f + \fr 42:11 \ft Hebraicē קְשִׂיטָה, nummus incertī pretiī; Castelliō vōcem retinet, ut Gen. 33:19.\f*, singulāsque aureās armillās dōnārunt.	2.4 no comma before et joining subjects of one verb
+Job.42.12	para,punct	edge	\v 12 Jōva autem Jōbum posteā fortūnātiōrem fēcit, quam fuerat anteā, ita ut habuerit quattuordecim bālantum mīllia, camēlōrum sex mīllia, mīlle boum juga et mīlle asinās.	2.4 no comma before et in A, B, C et D (high); \p removed: 42:12 goes on from 42:10–11's restoration, NRSVue 42:10–17 one paragraph, 1738 none (edge)

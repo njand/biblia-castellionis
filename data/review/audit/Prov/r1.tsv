@@ -1,0 +1,51 @@
+id	kinds	confidence	usfm	reason
+Prov.1.3	punct	edge	\q1 \v 3 ad adipīscendam ingeniī disciplīnam, \q2 jūstitiam, æquitātem ac probitātem,	2.5 1:2–4 are one string of ad-phrases hanging on 1:1 (the Hebrew's infinitives); full stop → comma so 1:4 is not a verbless sentence (with 1:4)
+Prov.1.4	punct	edge	\q1 \v 4 ad conciliandam incautīs cautiōnem, \q2 juvenibus doctrīnam ac sōlertiam.	2.5 Ad → ad, continuing 1:3's series (with 1:3)
+Prov.1.7	punct	high	\b \q1 \v 7 Jōvæ metus caput est scientiæ; \q2 sapientiam disciplīnamque stultī contemnunt.	2.2 colon between two halves of one saying → ;
+Prov.1.8	punct	high	\b \q1 \v 8 Audī, mī fīlī, disciplīnam patris tuī, \q2 nēve mātris tuæ doctrīnam dēsere;	2.2 ; before nam (1:9)
+Prov.1.10	punct	high	\b \q1 \v 10 Fīlī mī, sī tē adlicient improbī, \q2 nē obsequere;	2.2 colon leading into nothing → ;
+Prov.1.11	punct	high	\q1 \v 11 sī dīcent: “Comitāre nōs; īnsidiābimur sanguinī; \q2 occultī observābimus īnsontēs sine causā;	2.2 colons between the sinners' clauses → ; (the colon before the speech stays)
+Prov.1.12	punct	high	\q1 \v 12 eōs vīvōs integrōsque dēvorābimus, \q2 sīcut orcus humātōs;	2.2 colon leading into nothing → ;
+Prov.1.13	punct	high	\q1 \v 13 omne genus pretiōsās opēs nactī, \q2 replēbimus nostrās domōs spoliīs;	2.2 colon leading into nothing → ;
+Prov.1.14	punct	high	\q1 \v 14 tū sortem tuam cōnferēs nōbīscum; \q2 ūnam crumēnam omnēs habēbimus”,	2.3 the sī dīcent clause (1:11–14) is closed by a comma before its main clause in 1:15, not a colon
+Prov.1.15	punct	high	\q1 \v 15 fīlī mī, nē habētō cum iīs iter; \q2 continē tuum pedem ab eōrum trāmite,	2.2 colon leading into nothing → ;
+Prov.1.20	punct	high	\b \q1 \v 20 Vōciferātur in forō sapientia, \q2 vīcātim vōcem ēdēns apud frequentiōrēs turbās;	2.2 colon leading into nothing (the speech is announced in 1:21) → ;
+Prov.1.22	punct	edge	\b \q1 \v 22 “Quousque, imperītī, amābitis imperītiam, \q2 et scurræ scurrīlitātis erunt cupidī, \q2 et stultī scientiam ōderint?	flag after ?: Quousque governs all three members (one question in the Hebrew and NRSVue); colon and first ? → commas, one ? at the end. Alternative (high by 2.5): keep both ? and capitalize Et
+Prov.2.13	punct	high	\q1 \v 13 quī, omissīs certīs sēmitīs, \q2 per tenebrōsās gradiuntur viās,	2.3 colon before the next relative clause (2:14 quī) → comma
+Prov.2.14	punct	high	\q1 \v 14 quī malefacere gaudent, \q2 exsultantēs in perversitāte malā,	2.3 colon before the next relative clause (2:15 quī) → comma
+Prov.3.1	punct	high	\q1 \v 1 Fīlī mī, disciplīnam meam nē oblīvīscere, \q2 meaque præcepta mente retinē;	2.2 ; before nam (3:2)
+Prov.3.3	punct	high	\q1 \v 3 Nōlī benignitāte et fidē dēstituī; \q2 eās et collō tuō inligā, \q2 et tabulæ mentis īnscrībe,	2.2 colon leading into nothing → ;
+Prov.3.4	punct	high	\q1 \v 4 et grātiam ingeniumque bonum inveniēs tum apud Deum tum apud hominēs.	ruling 4B: no comma in a short tum … tum list
+Prov.3.5	punct	high	\b \q1 \v 5 Cōnfīde Jōvæ tōtō corde, \q2 nēve tuæ prūdentiæ innītere;	2.2 colon leading into nothing → ;
+Prov.3.7	punct	high	\q1 \v 7 Nē tibi videāre sapiēns, \q2 metue Jōvam, malumque dēclīnā;	2.2 colon leading into nothing → ;
+Prov.3.11	punct	high	\b \q1 \v 11 Jōvæ disciplīnam aut castīgātiōnem, fīlī mī, nē respue, \q2 nēve fastīdī;	2.2 ; before nam (3:12)
+Prov.3.12	punct	high	\q1 \v 12 nam quem amat Jōva, \q2 et quō, sīcut pater fīliō, dēlectātur, eum castīgat.	2.4 no comma after a conjunction before a nested clause (nam quem)
+Prov.3.13	punct	high	\b \q1 \v 13 Ō fēlīcem hominem, \q2 quī sapientiam prūdentiamque invēnit ac obtinuit;	2.2 ; before nam (3:14)
+Prov.3.14	punct	high	\q1 \v 14 nam melior est ejus negōtiātiō ac prōventūs \q2 quam argentum aut obrizum.	2.4 no comma before comparative quam (no verb follows) nor before aut joining two nouns
+Prov.3.18	punct	high	\q1 \v 18 Ea vītālis arbor est ipsam tenentibus; \q2 quīque eam prehendērunt, beātī sunt.	2.2 colon leading into nothing → ;
+Prov.3.23	punct	high	\q1 \v 23 Ita tūtus iter faciēs, \q2 neque pēs tuus impinget;	2.2 colon leading into nothing → ;
+Prov.3.27	punct	high	\b \q1 \v 27 Nē alterī suum bonum dēnegā, \q2 cum tibi sit in manū facere;	2.2 colon leading into nothing → ;
+Prov.3.28	punct	high	\q1 \v 28 nē alterī dīcitō, \q2 ut abeat, deinde redeat, tē eī crās datūrum esse, \q2 cum sit penes tē; \q1 nescīs enim, quid crāstina pariet\f + \fr 3:28 \ft ‘nescīs … pariet’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	2.2 ; before an enim clause; note checked and kept
+Prov.3.31	punct	high	\b \q1 \v 31 Nē æmulāre hominem inhūmānum, \q2 aut ūllam ejus viam ēligitō;	2.2 ; before nam (3:32)
+Prov.4.3	punct	high	\q1 \v 3 Nam cum mē pater meus fīlium habēret dēlicātum, \q2 mātrī meæ cārissimum,	2.4 no comma after a conjunction before a nested clause (Nam cum)
+Prov.4.6	punct	high	\q1 \v 6 Nē eam relinque, et tē cōnservābit; \q2 amā eam, et tē tuēbitur.	2.2 colon leading into nothing → ;
+Prov.4.8	punct	high	\q1 \v 8 Eam extolle, et ipsa tē ēvehet; \q2 tē decorābit, sī eam fueris amplexātus.	2.2 colon leading into nothing → ;
+Prov.4.9	punct	high	\q1 \v 9 Addet tuō capitī additāmentum grātiæ; \q2 tē decoris corōna mūniet.”	2.2 colon leading into nothing → ;
+Prov.4.11	punct	high	\q1 \v 11 Nam per sapientiæ viam dīrigō tē, \q2 per rēctōs dūcēns trāmitēs;	2.2 colon leading into nothing → ;
+Prov.4.12	punct	high	\q1 \v 12 cum incēdēs, nōn prementur tua vestīgia; \q2 et sī currēs, nōn impingēs.	2.2 colon leading into nothing → ;
+Prov.4.13	punct	high	\q1 \v 13 Ita tenētō disciplīnam, nē remittās; \q2 retinē eam; nam ea est vīta tua.	2.2 colon → ;; ; before nam, never a comma
+Prov.4.15	punct	high	\q1 \v 15 Eam ēvītātō; per eam nē trānsītō; \q2 dēclīnā eam ac præterī.	2.2 colons leading into nothing → ;
+Prov.4.16	punct	high	\q1 \v 16 Etenim nōn dormiunt, \q2 nisi malefēcerint; \q1 īnsomnēsque sunt, \q2 nisi damnum dederint;	2.2 colon → ;; verse-final ; before the enim clause of 4:17
+Prov.4.23	punct	high	\q1 \v 23 Omnī cūrā tuēre mentem tuam; \q2 nam ex eā vītæ est orīgō.	2.2 ; before nam, never a comma
+Prov.4.27	punct	high	\q1 \v 27 Nec ad dextram dēflecte nec ad lævam, \q2 abstinē pedēs tuōs ā maleficiō. \q1 Dextrās enim viās nōvit Deus, \q2 sinistræ vērō sunt perversæ. \q1 Ipse vērō dīriget tuās sēmitās, \q2 tuōsque gressūs fēlīciter prōmovēbit\f + \fr 4:27 \ft ‘Dextrās … prōmovēbit’ Castelliō ex Græcō addit, ut Vulgāta; Hebraicē nōn est.\f*.	ruling 4B: no comma in a short nec … nec pair; note checked and kept
+Prov.5.3	punct	high	\q1 \v 3 Nam favō fluunt aliēna labra, \q2 ejusque faucēs oleō sunt molliōrēs;	2.2 colon before sed (5:4) → ;
+Prov.5.4	punct	high	\q1 \v 4 sed ejus exitus tam est amārus quam absinthium, \q2 tamque acūtus quam gladius anceps.	2.4 no comma before comparative quam (no verb follows)
+Prov.5.9	punct	edge	\q1 \v 9 nē honōrem tuum aliīs, \q2 nē tuōs annōs addīcās crūdēlibus,	2.5 the nē clauses run on through 5:10–14 (Hebrew pen … pen); full stop → comma so 5:10 is not a verbless sentence (with 5:10)
+Prov.5.10	punct	edge	\q1 \v 10 nē tuīs facultātibus satientur aliēnī, \q2 sintque tuī labōrēs in peregrīnā domō,	2.5 Nē → nē, continuing 5:9 (with 5:9)
+Prov.5.11	punct	high	\q1 \v 11 et tū postrēmō, \q2 tuō corpore vīctūque cōnsūmptō, gemās,	2.4 no comma before -que joining two nouns inside the ablative absolute
+Prov.5.12	punct	edge	\q1 \v 12 atque ita dīcās: “Cūr ōdī disciplīnam, \q2 et castīgātiōnem animō fastīdīvī,	Cūr governs 5:12–13 (Hebrew: how I hated … and did not listen): ? → comma, the question ends in 5:13 (with 5:13)
+Prov.5.13	punct	edge	\q1 \v 13 nec magistrōrum meōrum dictīs obtemperāvī, \q2 nec præceptōribus aurem præbuī?	colon → comma inside the one question (with 5:12)
+Prov.5.15	punct	high	\b \q1 \v 15 Bibe ex tuīs cisternīs aquam et laticēs, \q2 et ex mediō tuō puteō;	2.2 colon leading into nothing → ;
+Prov.5.19	punct	high	\q1 \v 19 amābilī cervā lepidāque dāmā, \q2 cujus tē omnī tempore inrigent ūbera, \q2 cujus amōre potiāre semper.	2.4 no comma before -que joining two nouns
+Prov.5.20	punct	high	\q1 \v 20 Cūr autem potiāre, mī fīlī, aliēnā? \q2 Cūr in gremiō nōn tuæ hæreās?	flag after ?: a new question, capital Cūr (2.5)
+Prov.5.21	punct	edge	\q1 \v 21 Cum ob oculōs positās habeat Jōva viās hominis, \q2 et ejus gressūs lībret omnēs.	2.5 after 5:20's ? a new sentence takes a capital (Cum). Alternative: 5:20 hæreās? → hæreās, and 5:21 omnēs. → omnēs?, the cum clause inside the question

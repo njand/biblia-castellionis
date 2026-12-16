@@ -1830,7 +1830,7 @@ leaf	column	line	text
 1018	0	13	vxorem duxit nomine Susan-
 1018	0	14	nam, Helciæ filiam, formosam in
 1018	0	15	primis, et Domini reuerentem,
-1018	0	16	bonisque ortam parentibus, #3 et ab
+1018	0	16	#3 bonisque ortam parentibus, et ab
 1018	0	17	iisdem in lege Mosis eruditam. #4 E-
 1018	0	18	rat Ioacimus prædiues, et hortos
 1018	0	19	habebat domui suæ proximos. Ad
@@ -1887,7 +1887,7 @@ leaf	column	line	text
 1018	1	70	quis surgunt continuo, ad eamque
 1018	1	71	accurrunt, et ei sic dicunt: #20 vi-
 1018	1	72	des,hortorum ianuam esse clausam
-1018	1	73	neque nos quisquam cernit, et fu-
+1018	1	73	neque nos quisquam cernit, et su-
 1018	1	74	mus tui cupidi. Quapropter conce-
 1018	1	75	de te nobis in congressum. #21 Alio-
 1018	1	76	qui testificabimur, tecum fuisse
@@ -2079,7 +2079,7 @@ leaf	column	line	text
 1020	1	66	comesa, morte pœnas luemus: aut
 1020	1	67	ipse Daniel, si fuerit mentitus con-
 1020	1	68	tra nos. #12 Erant autem securi ani-
-1020	1	69	mo, propterea quod sub mensa se-
+1020	1	69	mo, propterea quod sub mensa fe-
 1020	1	70	cerant occultum aditum, per quem
 1020	1	71	adsidue introibant, et illa consume-
 1020	1	72	bant. #13 Ergo quum, egressis illis, ci-

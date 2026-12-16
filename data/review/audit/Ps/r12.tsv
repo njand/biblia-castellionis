@@ -1,0 +1,43 @@
+id	kinds	confidence	usfm	reason
+Ps.79.1	punct	high	\q1 \v 1 Ō Deus, gentēs, tuum adgressæ patrimōnium, polluunt tuum sacrum fānum, \q2 Hierosolymam redigentēs in rūdera.	2.4 participle phrase with words of its own marked off
+Ps.79.6	punct	high	\q1 \v 6 Effunde bīlem istam in gentēs ignārās tuī; \q1 in rēgna, \q2 quæ tuum nōn invocant nōmen.	2.2 colon leading into nothing → ;
+Ps.79.8	punct	high	\b \q1 \v 8 Nōlī in nōs animadvertere præterita commissa; \q2 properā in nōs ūtī tuā misericordiā; \q2 nam valdē sumus attenuātī.	2.2 colon → ; between commands; ; before nam
+Ps.79.9	punct	high	\q1 \v 9 Succurre nōbīs, Deus nostræ salūtis, \q2 tuī nōminis glōriæ causā; \q1 nōsque līberā, et nostrīs peccātīs veniam dā, \q2 tuī nōminis grātiā.	2.2 colon leading into nothing → ;
+Ps.79.11	punct	high	\b \q1 \v 11 Veniat in tuum cōnspectum gemitus vīnctōrum; \q2 prō tuī magnitūdine lacertī reliquōs fac eōs, quī sunt mortī dēstinātī.	2.2 colon leading into nothing → ;
+Ps.79.13	punct	high	\q1 \v 13 Nōs vērō, tuus populus et ovēs tuī pāscuī, \q2 tē in omnem sæculōrum perpetuitātem, tuās ēnarrandō laudēs, concelebrābimus.	2.4 detached apposition marked off; no comma before et joining the apposition's two nouns
+Ps.80.1	punct	high	\q1 \v 1 Ō pāstor Isrāēlītārum, auscultā, \q2 quī Jōsēphēōs agis ut ovēs; \q1 cherūbīs īnsidēns, adfulgē.	2.4 no comma before verbless ut ovēs; participle phrase marked off; 2.2 colon → ;
+Ps.80.2	punct	high	\q1 \v 2 Apud Ephrāimītās, Benjamītās et Manassēnsēs excitā tuam fortitūdinem, \q2 et nōbīs suppetiās venī.	2.4 no comma before et in A, B et C
+Ps.80.4	punct	edge	\b \q1 \v 4 Jōva Deus armipotēns, \q2 quem ad fīnem succēnsēbis tuīs precantibus,	edge (after-?): 80:5 quōs … is a relative clause of the same question: ? → , here, ? at 80:5's end
+Ps.80.5	punct	edge	\q1 \v 5 quōs tergeminārum cibō pōtūque lacrimārum pāscis?	edge: the question of 80:4 closes here (. → ?)
+Ps.80.9	punct	high	\q1 \v 9 Eīque ita pūrgāvistī solum, \q2 ut āctīs rādīcibus, replēverit terram,	no comma after the conjunction before the ablative absolute; 2.2 verse-final colon → , (the ut clause runs on in 80:10–11)
+Ps.80.10	punct	high	\q1 \v 10 et umbrā montēs operuerit, \q2 rāmīs dīvīnās æquantibus cedrōs,	2.2 colon → , (the ut clause runs on into 80:11)
+Ps.80.12	punct	edge	\b \q1 \v 12 Cūr ejus dīruistī sēpem, \q2 ut ab omnibus carpātur viātōribus,	edge (after-?): 80:13 ut … ut … continues the same question: ? → ,
+Ps.80.14	punct	edge	\q1 \v 14 Deus armipotēns, reconciliāre, quæsō; \q2 aspice dē cælīs, \q1 et hanc vīneam respice atque cūrā,	quæsō parenthesis marked off; colon → ; between commands (high); edge: verse-final colon → , before the apposition vītiārium in 80:15
+Ps.80.18	punct	high	\q1 \v 18 Nē nōs ā tē recēdāmus, \q2 sed ā tē cōnservātī, nōmen tuum invocēmus.	no comma after sed before the participle phrase
+Ps.81.1	punct	high	\q1 \v 1 Ovāte Deō, potentiæ nostræ; \q2 resonāte Jācōbēōrum Deum.	2.2 colon leading into nothing → ;
+Ps.81.7	punct	high	\q1 \v 7 Vōsque, in angustiīs invocantēs, līberāvī, \q2 vōbīs occultus in tonitrū postulāta concessī, \q2 cum vōs ad aquam jūrgiī explōrāssem. Sēla.	2.4 participle phrase with words of its own marked off
+Ps.81.11	punct	high	\b \q1 \v 11 Sed meus populus mihi dictō audiēns nōn fuit; \q2 Isrāēlītæ mihi nōn obtemperārunt.	2.2 colon leading into nothing → ;
+Ps.81.13	punct	high	\q1 \v 13 Quod sī mihi meus populus obœdīret, \q2 sī Isrāēlītæ meīs graderentur viīs,	colon after the sī clauses before the main clause (81:14) → ,
+Ps.82.5	punct	edge	\q1 \v 5 Indoctī imperītīque sunt, \q2 in tenebrīs gradiuntur; \q2 nūtant omnia terrārum fundāmenta.	edge: new subject → ;; the sentence ends here (NRSVue stanza at 6), 82:6 Equidem begins a new one
+Ps.82.6	punct	edge	\q1 \v 6 Equidem vōs ūniversōs appellō dīvōs \q2 et Suprēmī fīliōs.	edge: capital Equidem (with 82:5's full stop); no comma before et joining two complements (high)
+Ps.82.8	punct	high	\b \q1 \v 8 Surge, Deus, jūdicā terrās, \q2 tū, quī gentēs omnēs hērēditāte obtentūrus es.	2.4 relative clause marked off
+Ps.83.6	punct	high	\q1 \v 6 tabernācula Idūmæōrum Ismaēlītārumque, \q2 Mōabītārum et Hagārēnōrum,	2.2 colons in a list → commas; no comma before et joining two names
+Ps.83.7	punct	high	\q1 \v 7 Gebālēnsēs et Ammonītæ atque Amālēchītæ, \q2 Palæstīna cum Tyriīs.	2.2 colon in a list → ,; no comma before et joining names
+Ps.83.11	punct	edge	\q1 \v 11 Tractā eōrum ducēs, ut Ōrēbum, ut Zēbum, \q2 ut Zebam et ut Salmanam, omnēs eōrum gubernātōrēs,	edge: comma before omnēs eōrum gubernātōrēs, the second object (Hebrew: all their princes like Zebah and Zalmunna)
+Ps.83.14	punct	high	\q1 \v 14 Ut silvam combūrit ignis, \q2 ut montēs incendit flamma,	colon after the ut clauses before the main clause sīc (83:15) → ,
+Ps.83.17	punct	high	\b \q1 \v 17 Fœdē perturbentur perpetuō, \q2 turpiterque pereant,	2.2 colon before the dependent ut clause (83:18) → ,
+Ps.83.18	punct	high	\q1 \v 18 ut intellegātur \q2 tē sōlum istō nōmine, Jōva, suprēmum esse tōtō orbe terrārum.	no comma before the accusative and infinitive
+Ps.84.1	punct	edge	\q1 \v 1 Ō amābilēs tuās sēdēs, \q2 Jōva armipotēns!	edge: ō with an exclamatory accusative: . → ! (2.1)
+Ps.84.10	punct	high	\q1 \v 10 Præstat enim diēs ūnus in tuīs ātriīs \q2 quam mīlle; \q1 mālim in Deī meī domō ad līmen esse \q2 quam in impiōrum tabernāculīs habitātor.	no comma before comparative quam (twice); 2.2 colon → ;
+Ps.84.11	punct	high	\q1 \v 11 Nam sōl et prōpugnāculum Jōva Deus; \q2 Jōva grātiam glōriamque cōnfert iīs, \q1 quī sē gerunt innocenter, \q2 iīs bona nōn dēnegāns.	2.3 two main clauses, the second with its own verb: , → ;
+Ps.85.6	punct	high	\q1 \v 6 Nōnne tū nōs reconciliātus cōnservābis, \q2 ut tuī lætentur in tē?	2.5 a new question after ?: capital Nōnne
+Ps.85.8	punct	high	\b \q1 \v 8 Audiō, quid prōmittat Deus Jōva; \q2 prōmittit enim pācem suō populō suīsque piīs, \q2 ita, ut ad dēmentiam nōn revertantur.	;  before an enim clause; no comma before -que joining two datives
+Ps.85.10	punct	high	\b \q1 \v 10 Pietās vēritāsque inter sēsē occurrent; \q2 jūstitia et pāx deōsculābuntur invicem.	2.2 colon leading into nothing → ;
+Ps.86.2	punct	high	\q1 \v 2 Tuēre meam animam, quī pius sum; \q2 servā cultōrem tuum, mī Deus, tibi cōnfīdentem.	2.2 colon leading into nothing → ;
+Ps.86.6	punct	high	\q1 \v 6 Auscultā, Jōva, meās precēs, \q2 attentus ad meam vōcem supplicem,	colon before the relative quī of 86:7 → ,
+Ps.86.8	punct	high	\b \q1 \v 8 Nūllus tibi deōrum pār est, Domine; \q2 nūlla cum tuīs facta sunt comparanda.	2.2 colon leading into nothing → ;
+Ps.86.11	punct	high	\b \q1 \v 11 Ērudī mē, Jōva, ad viam tuam, \q2 ut in tuā fidē gradiar; \q1 applicā meam mentem ad tuī nōminis reverentiam.	vocative marked off; 2.2 colon → ;
+Ps.86.12	punct	high	\q1 \v 12 Celebrābō tē, Domine mī Deus, \q2 tōtā mente tuum nōmen honōrāns in æternum,	colon before the relative quī of 86:13 → ,
+Ps.86.15	punct	high	\q1 \v 15 Tū vērō, Domine, Deus exōrābilis et misericors, \q2 ad īram tardē, ad clēmentiam et auxilium prōpēnsē,	no comma before et joining two adjectives
+Ps.86.16	punct	high	\b \q1 \v 16 respice mē, et miserēre meī; \q2 præbē tuam potentiam tuō servō, \q2 et ancillæ tuæ fīlium tuēre.	2.2 colon leading into nothing → ;
+Ps.86.17	punct	high	\q1 \v 17 Ēde mihi faustum ōmen; \q2 quō vīsō meōs pudeat ōsōrēs, \q2 quod tū mihi, Jōva, succurrerīs, mēque fuerīs cōnsōlātus.	2.2 colon → ; before the connective relative; vocative marked off

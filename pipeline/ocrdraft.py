@@ -790,6 +790,23 @@ def book_rows(rows, chapters):
     return keep
 
 
+# Books 1738 prints as one chapter with no CAPVT heading: the Letter of Jeremiah (leaves 938-940, before Baruch).
+HEADLESS = {"EpJer"}
+
+
+def headless_rows(rows):
+    """The lines file's rows (header first) of a book with no chapter heading: every row before the first `\\c`
+    (the next book's), under a `\\c 1` put at the first row's place."""
+    keep = [rows[0]]
+    for row in rows[1:]:
+        if re.search(r"\\c \d+$", row):
+            break
+        if len(keep) == 1:
+            keep.append("\t".join(row.split("\t")[:3] + ["\\c 1"]))
+        keep.append(row)
+    return keep
+
+
 def make_lines(osis, leaves, chapters, vote=True):
     """(text, how, doubts): the lines file's text for these chapters of a book, from 1738's leaves, voted with 1750,
     Wikisource and 1726 (where each has the book); `how` counts where each voted word came from, and `doubts` lists
@@ -819,7 +836,7 @@ def make_lines(osis, leaves, chapters, vote=True):
     order, out = build("1738", leaves, voter, others)
     text = lines_tsv(order, out, place_verses(order, numbered_1750(order)))
     rows = text.splitlines()
-    keep = book_rows(rows, chapters)
+    keep = headless_rows(rows) if osis in HEADLESS else book_rows(rows, chapters)
     kept = {tuple(r.split("\t")[:3]) for r in keep[1:]}
     found = []
     for li, wi, ocr, voted, other in (voter.doubts if voter else []):

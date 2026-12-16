@@ -85,7 +85,13 @@ BOOKS = [
     _ap("Jdt", "JDT", "juditha", "Juditha"),
     _ap("Wis", "WIS", "sapientia", "Sapientia"),
     _ap("Sir", "SIR", "ecclesiasticus", None),
+    _ap("EpJer", "LJE", "jeremiae epistola", None),   # 1738 prints it as a book of its own before Baruch (Nathan, 2026-12-13);
+                                                   # the Vulgate and the KJV make it Baruch 6
     _ap("Bar", "BAR", "baruchus", None),
+    _ap("Sus", "SUS", "susanna", None),   # 1738 prints Susanna and Bel as Daniel 13-14; books of their own here, as the
+    _ap("Bel", "BEL", "belus et draco", None),   # KJV's Apocrypha (Nathan, 2026-12-14)
+    _ap("2Esd", "2ES", "esdrae liber 4", None),   # Castellio's Esdrae Liber IV (the Latin 4 Esdras, the KJV's 2 Esdras), after
+                                               # Malachi in 1738 (leaves 1068-1095); in scope (Nathan, 2026-12-14, decision 116)
     _ap("1Macc", "1MA", "machabaeorum liber 1", None),
     _ap("2Macc", "2MA", "machabaeorum liber 2", None),
     _nt("Matt", "MAT", "matthaeus", "Evangelium auctore Matthaeo", "matthaeus"),

@@ -1,0 +1,50 @@
+id	kinds	confidence	usfm	reason
+Ps.33.1	punct	high	\q1 \v 1 Ovāte, jūstī, in Jōvā; \q2 probōs decet laudātiō.	comma splice between imperative and statement → ; (as r4 26:11)
+Ps.33.2	punct	high	\q1 \v 2 Celebrāte Jōvam citharā; \q2 hunc nabliō cantāte decem chordārum.	2.2 colon between parallel imperatives → ;
+Ps.33.5	punct	high	\q1 \v 5 Amat jūstitiam atque jūs; \q2 Jōvæ benignitāte plēnus est orbis terrārum.	2.2 colon leading into nothing → ;
+Ps.33.8	para	edge	\b \q1 \v 8 Ergō Jōvam metuant omnēs terræ, \q2 hunc omnēs reformīdent habitātōrēs orbis.	edge: stanza break at Ergō (the Latin turns to the consequence; NRSVue breaks here)
+Ps.33.9	punct	high	\q1 \v 9 Nam quod ipse dīcit, id fit; \q2 quod jubet, exsistit.	2.2 colon between parallel clauses → ;
+Ps.33.11	punct	high	\q1 \v 11 Jōvæ cōnsilium in sempiternum; \q2 Jōvæ mentis cōgitāta in aliās atque aliās dūrant ætātēs.	2.2 colon between parallel clauses → ;
+Ps.33.12	punct	high	\q1 \v 12 Fēlīx est nātiō, cujus Jōva Deus est; \q2 populus, quem ille sibi possidendum dēlēgit.	2.2 colon between parallel members → ;
+Ps.33.13	punct	edge	\b \q1 \v 13 Dē cælīs dēspectāns, Jōva \q2 cernit omne genus hominum.	edge: no comma between subject Jōva and cernit; the participle phrase marked off instead (line division kept)
+Ps.33.18	punct	high	\b \q1 \v 18 Enimvērō intentum habet oculum Jōva in suī metuentēs, \q2 in eōs, quī suspiciunt ejus clēmentiam,	2.2 colon before the dependent ut-clause of 33:19 → comma
+Ps.33.20	punct	high	\b \q1 \v 20 Anima nōbīs in Jōvam spectat, \q2 adjūtōrem et prōpugnātōrem nostrum,	2.2 colon before the relative in quō of 33:21 → comma
+Ps.34.9	punct	high	\q1 \v 9 Reverēminī Jōvam, vōs ejus sānctī; \q2 nam eum reverentibus nihil deest.	2.4 vocative marked off; ; before nam
+Ps.34.10	punct	high	\q1 \v 10 Etiam juvenēs leōnēs pēnūriā et famē labōrant; \q2 at Jōvæ studiōsī nūllō bonō carent.	2.2 colon before the contrast (at) → ;
+Ps.34.12	punct	high	\b \q1 \v 12 Sī quis es homō vītæ cupidus, \q2 ævī amāns, ut potiāre bonīs,	2.2 colon after the sī-clause before its main clause (34:13) → comma
+Ps.34.14	punct	high	\q1 \v 14 Abstinē ā malō, et fac bene; \q2 studē pācī, eamque sequere.	2.2 colon between parallel commands → ;
+Ps.34.15	punct	high	\q1 \v 15 Habet Jōva intentōs oculōs in jūstōs \q2 et aurēs ad eōrum implōrātiōnem.	2.4 no mark before et joining two objects of habet (colon removed)
+Ps.35.1	punct	high	\q1 \v 1 Contende, Jōva, cum iīs, quī contendunt mēcum; \q2 pugnā cum meīs oppugnātōribus.	2.2 colon between parallel imperatives → ;
+Ps.35.3	punct	high	\q1 \v 3 Hastam expedī, et īnfestus occurre meīs īnfestīs, \q2 prōnūntiāns mihi esse tē meam salūtem.	2.4 no comma before the accusative and infinitive (reported, so no quotation marks)
+Ps.35.4	punct	high	\b \q1 \v 4 Turpiter frūstrentur, \q2 quī meæ necī student; \q1 fœdē retrōcēdant, \q2 quī mihi malum cōgitant.	2.2 colon between parallel wishes → ;
+Ps.35.6	punct	high	\q1 \v 6 Sit eōrum via tenebricōsa atque lūbrica, \q2 persequente Jōvæ angelō.	2.4 no comma before atque joining two predicate adjectives
+Ps.35.7	punct	high	\q1 \v 7 Nam contrā mē sine causā suum perniciōsum rēte abdunt; \q2 sine causā foveam in meum faciunt perīculum.	2.2 colon between parallel clauses → ;
+Ps.35.8	punct	high	\q1 \v 8 Accidat eī nec opīnantī perniciēs; \q2 capiat eum rēte, quod ipse occuluit, \q2 eō dēlāpsum ad exitium.	2.2 colon between parallel wishes → ;
+Ps.35.10	punct	edge	\q1 \v 10 Omnia mea membra sīc dīcent: \q2 “Ō Jōva, quis tibi pār est? \q1 Quī inopēs ā potentiōribus, \q2 inopēs et pauperēs ab ipsōrum tuēre dēprædātōribus.”	2.5 after ?: Quī as connective relative opens a new sentence; edge: or keep quī lowercase and move ? to the end (est, … dēprædātōribus?)
+Ps.35.13	punct	high	\q1 \v 13 Atque mihi, ægrōtantibus iīs, vestis erat centō; \q1 adflīctābam mē ipsum jejūniō, \q2 precēs in sinū meō iterāns.	2.2 colon leading into nothing → ;
+Ps.35.14	punct	high	\q1 \v 14 Perinde ac sī meus necessārius aut frāter esset, \q2 sīc mē gerēbam; \q1 tamquam in māternō fūnere pullātus \q2 atque dējectus.	2.2 colon → ;; 2.4 no comma before atque joining two participles
+Ps.35.15	punct	high	\q1 \v 15 At illī in meō cāsū gaudent, \q2 et coeunt; \q1 coeunt in mē nec opīnantem mutilī, \q2 sine intermissiōne prōscindentēs,	2.2 colon before the repeated coeunt (no explanation) → ;
+Ps.35.17	punct	high	\b \q1 \v 17 Ō Domine, ecquandō hæc aspiciēs? \q2 Retrahe hanc animam ab eōrum sævitiā, \q2 ā leōnibus hanc ūnicam.	2.1 direct question takes ?; 2.5 capital after it
+Ps.35.19	punct	high	\q1 \v 19 Effice, nē dē mē gaudeant, quī mihi falsō sunt hostēs, \q2 nē oculīs significent, quī mē immeritō ōdēre.	2.2 colon before the second nē-clause depending on Effice → comma
+Ps.35.20	punct	high	\q1 \v 20 Quī quidem tantum abest, ut amīcē loquantur, \q2 ut in hominum quiētissimōs malitiōsa verba excōgitent,	2.2 colon before 35:21's et … dictitent (same ut-clause) → comma
+Ps.35.21	punct	high	\q1 \v 21 et dīductō contrā mē ōre, ita dictitent: \q2 “Oho, oho, vidēmus oculīs nostrīs.”	2.4 no comma after et before the ablative absolute
+Ps.35.22	punct	high	\b \q1 \v 22 Vidēs, Jōva; nē connīvētō; \q2 Domine, nōlī ā mē abesse.	comma splices between statement and commands → ; (Domine with its line, as the line division has it)
+Ps.35.24	punct	high	\q1 \v 24 Jūdicā mē prō tuā jūstitiā, Jōva mī Deus, \q2 et effice, nē dē mē lætentur,	2.2 colon before the second nē-clause (35:25) → comma
+Ps.35.25	punct	high	\q1 \v 25 nē sīc cum animīs suīs cōgitent \q2 sē vōtī compotēs esse, \q1 jactantēs mē ā sē dēvorātum.	2.4 no comma before the accusative and infinitive (reported, no quotation marks)
+Ps.35.26	punct	high	\b \q1 \v 26 Pudeat ignōminiōsē eōs, \q2 quī meō malō gaudent; \q1 pudōre et turpitūdine circumfundantur, \q2 quī contrā mē īnsolēscunt.	2.2 colon between parallel wishes → ;
+Ps.35.27	punct	high	\q1 \v 27 Ovent et gaudeant innocentiæ meæ cupidī, \q1 semper dictitantēs magnificandum esse Jōvam, \q2 cui suī cultōris salūs placeat.	2.4 no comma before the accusative and infinitive (reported speech)
+Ps.36.1	punct	high	\q1 \v 1 Impiī perversitās mihi penitus in mente loquitur \q2 eum nūllam ob oculōs habēre prōpositam religiōnem.	2.4 no comma before the accusative and infinitive
+Ps.36.3	punct	high	\q1 \v 3 Ejus ōris verba improba sunt et fraudulenta; \q2 ā rēctā vel sententiā vel āctiōne abstinet.	2.4 no comma before et joining two predicates; 4B vel … vel; 2.2 colon → ;
+Ps.36.5	punct	high	\b \q1 \v 5 Ō Jōva, tua cælestis est benignitās, \q2 ætheria fidēs,	2.2 colon inside the list of clauses that runs on into 36:6 → comma
+Ps.36.6	punct	high	\q1 \v 6 jūstitia prōcērīs montibus altior, \q2 jūdicia ōceanō profundiōra; \q2 hominēs tū bēstiāsque cōnservās, Jōva.	2.2 colon leading into nothing → ;
+Ps.36.7	punct	high	\q1 \v 7 Tam excellentī præditus es clēmentiā, Deus, \q2 ut hominum genus in ālārum tuārum umbrā fīdūciam habeat,	2.4 vocative Deus marked off
+Ps.37.3	punct	high	\b \q1 \v 3 Cōnfīde Jōvæ, et benefac; \q2 incolēs terram, et firmē pāscēris.	2.2 colon leading into nothing → ;
+Ps.37.9	punct	high	\q1 \v 9 Nam malī exscindentur; \q2 quī vērō in Jōvā spem habent, terram possidēbunt.	2.2 colon before the contrast (vērō) → ;
+Ps.37.16	punct	high	\b \q1 \v 16 Multō præstat tenuis rēs jūstōrum \q2 quam impiōrum opulentia.	2.4 no comma before comparative quam
+Ps.37.17	punct	high	\q1 \v 17 Nam impiōrum lacertī frangentur; \q2 at bonōs Jōva sustinet.	2.2 colon before the contrast (at) → ;
+Ps.37.21	punct	high	\b \q1 \v 21 Mūtuātur impius, neque reddit; \q2 bonus vērō miserātur, atque largītur.	2.2 colon before the contrast → ;
+Ps.37.22	punct	high	\q1 \v 22 Nam quibus ille bene vult, terram possidēbunt; \q2 quibus autem male vult, exscindentur.	2.2 colon before the contrast → ;
+Ps.37.33	punct	high	\q1 \v 33 Sed Jōva eum nōn dēseret in illīus manū, \q2 neque damnābit, cum jūdicābitur.	2.2 colon → comma (same subject, neque joins); 2.4 comma before the cum-clause
+Ps.37.35	punct	high	\b \q1 \v 35 Vīdī ferōcem impium, \q2 et frondentis mōre laurī virentem,	2.2 colon before the relative quī of 37:36 → comma
+Ps.37.37	punct	high	\b \q1 \v 37 Observā hominēs integrōs, cōnsīderā probōs, \q2 et inveniēs hujusmodī hominum exitum esse fēlīcem,	2.2 colon before the dependent cum-clause of 37:38 → comma
+Ps.37.40	punct	high	\q1 \v 40 Quī Jōva iīs succurrit, eōsque līberat; \q2 līberat ab impiīs, atque cōnservat, \q2 quandoquidem habent in eō fīdūciam.	2.2 colon before the repeated līberat (no explanation) → ;

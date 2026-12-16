@@ -1,0 +1,49 @@
+id	kinds	confidence	usfm	reason
+Ps.120.4	punct	high	\q1 \v 4 sagittæ mīlitārēs acūtæ \q2 carbōnēsque jūniperinī?	2.4 no comma before -que joining two appositive nouns
+Ps.120.7	punct	high	\q1 \v 7 quī mē pācis mentiōnem faciente, \q2 ad bellum inclīnant.	2.4 rule 5A: the ablative absolute after the relative closed, not opened
+Ps.121.4	punct	high	\q1 \v 4 Scītō nōn dormītātūrum \q2 neque dormītūrum custōdem Isrāēlītārum.	2.4 no comma before the acc. + inf.; none before neque joining two words (4B)
+Ps.121.6	punct	high	\q1 \v 6 Tē neque sōl interdiū \q2 neque lūna noctū feriet.	2.4 ruling 4B: neque … neque short phrases, no comma
+Ps.123.2	punct	high	\q1 \v 2 Et quidem ut servōrum oculī dominōrum manum, \q1 ut ancillæ oculī heræ manum, \q1 sīc nostrī Jōvam Deum nostrum intuentur, \q2 dum misereātur nostrī.	2.4 rule 5A: no comma opening the nested ut clause; 2.2 colon before the correlative sīc → ,
+Ps.123.3	punct	high	\b \q1 \v 3 Miserēre nostrī, Jōva, miserēre nostrī, \q2 quī multō sumus contemptū saturī,	2.3 colon before the relative quōrum (123:4) → ,
+Ps.124.1	punct	edge	\q1 \v 1 Nisi Jōva nōbīs adfuisset, \q2 dīcant Isrāēlītæ,	edge: brackets round the aside → commas (flag paren)
+Ps.124.2	punct	high	\q1 \v 2 nisi Jōva nōbīs adfuisset, \q2 cum in nōs cōnsurgerent hominēs,	2.2 colon before the apodosis (124:3 jam prīdem …) → ,
+Ps.124.3	punct	edge	\q1 \v 3 jam prīdem nōs vīvōs dēvorāssent, \q2 cum in nōs ārdērent īrā;	edge: ; between the parallel apodoses (3, 4, 5), each with commas of its own
+Ps.124.4	punct	high	\q1 \v 4 jam prīdem nōs aquæ inundāssent, \q2 obrutōs torrente;	2.2 colon leads into nothing (a parallel clause) → ;
+Ps.124.7	punct	edge	\q1 \v 7 Vīta nostra, sīcut avicula, ēvāsit aucupum laqueum; \q2 ruptō laqueō nōs ēvāsimus.	edge: colon → ; (the second clause restates rather than explains)
+Ps.125.2	punct	edge	\q1 \v 2 Et montēs Hierosolymam \q2 et Jōva suum populum circumdat hinc in sempiternum.	edge: 4B et … et short members sharing circumdat, no comma
+Ps.125.4	punct	high	\b \q1 \v 4 Benefac, Jōva, bonīs \q2 et mente rēctīs.	2.4 no comma before et joining two datives
+Ps.126.2	punct	high	\q1 \v 2 Tunc et ōra nostra rīsū \q2 et linguæ cantū plēnæ erant; \q1 tunc dictitābātur inter gentēs: \q2 “Jōva hīs magna præstitit.”	2.4 4B et … et short phrases; 2.2 colon between parallel tunc clauses → ; (the colon before the speech stays)
+Ps.127.1	punct	high	\q1 \v 1 Nisi Jōva domum īnstruat, \q2 frūstrā labōrant, quī eam īnstruunt; \q1 nisi Jōva urbem custōdiat, \q2 frūstrā vigilat custōs.	2.2 colon between parallel sentences → ;
+Ps.127.2	punct	edge	\q1 \v 2 Frūstrā et summō māne surgitis \q2 et tardē residētis, \q1 vīctū vēscentēs labōriōsō; \q2 adeō ille dīlēctīs suīs somnum conciliat.	edge: 4B et … et short members, no comma; ; before the asyndetic main clause adeō … conciliat
+Ps.127.3	punct	high	\b \q1 \v 3 Līberōrum quidem hērēditās ā Jōvā est; \q2 fētus ventris præmiō datur ab eōdem.	2.2 colon between parallel clauses → ;
+Ps.127.5	punct	high	\q1 \v 5 Fēlīcēs, \q2 quī tālibus refertās habent pharetrās; \q1 nōn illī frūstrābuntur, \q2 cum disceptābunt cum adversāriīs in cūriā.	2.2 colon leads into nothing → ;
+Ps.128.3	punct	high	\q1 \v 3 Uxor tua similis erit fēcundæ vītis, \q2 in lateribus domūs tuæ; \q1 līberī tuī, quasi olīvārum plantæ, \q2 circum tuam mēnsam.	2.2 colon between parallel clauses → ;
+Ps.129.1	punct	edge	\q1 \v 1 Sæpe oppugnātus sum ā pueritiā, \q2 dīcat Isrāēlīta.	edge: brackets round the aside → commas (flag paren); 129:2 begins its own sentence
+Ps.129.5	punct	high	\b \q1 \v 5 Turpiter retrō aguntur omnēs Sīōnis ōsōrēs,	2.2 colon before the -que clause (129:6 suntque) → ,
+Ps.129.6	punct	high	\q1 \v 6 suntque similēs herbæ tēctōrum, \q2 quæ priusquam ēvellātur, ārēscit,	2.4 rule 5A: nested priusquam clause closed, not opened; 2.3 colon before the relative quā (129:7) → ,
+Ps.129.7	punct	high	\q1 \v 7 quā neque messor manum \q2 neque manipulātor sinum implet,	2.4 4B neque … neque short members; colon before the third neque clause (129:8) → ,
+Ps.129.8	punct	high	\q1 \v 8 neque dīcunt viātōrēs: \q2 “Adsit vōbīs Jōvæ favor; \q2 fausta vōbīs precāmur per Jōvæ nōmen.”	2.2 speech without inquit takes a colon; inner colon between two clauses → ;
+Ps.130.1	punct	high	\q1 \v 1 Ex profundō tē invocō, Jōva.	2.1 the sentence ends (130:2 Domine, audī is a new imperative sentence)
+Ps.130.2	punct	high	\q1 \v 2 Domine, audī vōcem meam; \q2 præbē aurēs attentās meæ vōcī supplicī.	2.2 colon leads into nothing → ;
+Ps.130.6	punct	edge	\q1 \v 6 Animō Dominum suspiciō, \q2 ā mātūtīnīs custōdiīs ad alterās mātūtīnās custōdiās.	edge: no comma inside the ā … ad phrase
+Ps.130.7	punct	high	\b \q1 \v 7 Suspiciat Isrāēlīta Jōvam; \q2 nam in Jōvā est clēmentia multumque præsidiī.	2.2 ; before nam
+Ps.131.1	punct	high	\q1 \v 1 Jōva, neque animum efferō, \q2 aut supercilium tollō; \q1 neque majōra \q2 aut magis ardua quam prō mē tractō.	2.2 colon → ;; 2.4 no comma before aut joining two objects, none before comparative quam (no verb of its own)
+Ps.132.2	punct	high	\q1 \v 2 Quī Jōvæ jūrāvit, \q2 quī sīc Jācōbēōrum nūminī vōvit:	2.2 the oath's speech (132:3–5) follows with no inquit: colon
+Ps.132.3	punct	high	\q1 \v 3 “Neque meæ domūs tēctum subībō, \q2 neque cubiculārem lectum īnscendam,	2.2 colon inside the neque series (132:4 neque …) → ,
+Ps.132.12	punct	high	\q1 \v 12 Quod sī servāverint tuī nātī meum fœdus \q2 et ōrācula, quæ eōs docuerō, \q1 eōrum quoque nātī in perpetuum sedēbunt in tuō soliō.”	2.4 no comma before et joining two objects
+Ps.132.13	punct	high	\b \q1 \v 13 Dēlēgit enim Jōva Sīōnem, \q2 eam sibi sēdem optāns:	2.2 God's speech (132:14–18) follows with no inquit: colon
+Ps.132.15	punct	high	\q1 \v 15 Cujus et annōnam fēcundābō, \q2 et pauperēs saturābō vīctū;	2.2 colon leads into nothing (132:16 et …) → ;
+Ps.133.1	punct	edge	\q1 \v 1 Ō quam suāve quamque jūcundum est \q2 habitāre frātrēs simul!	high: 2.4 no comma before -que, none before the subject infinitive; edge: 2.1 ! after Ō quam (how!)
+Ps.133.2	punct	high	\q1 \v 2 Ut bonum unguentum, \q2 quod ex capite in barbam, \q1 barbam, inquam, Aharōnis, \q2 et vestīmentōrum ōram dēfluit.	2.4 inquam marked off
+Ps.135.1	punct	high	\q1 \v 1 Laudāte Jōvæ nōmen, \q2 laudāte, ō Jōvæ cultōrēs,	2.4 vocative marked off
+Ps.135.5	punct	high	\b \q1 \v 5 Sciō enim Jōvam dominumque nostrum omnium esse maximum deōrum.	2.4 no comma before the acc. + inf.
+Ps.135.7	punct	high	\q1 \v 7 Nebulās excit ab ultimīs terrīs; \q1 fulgura per pluviam facit; \q2 ex suīs ventōs cellīs excitat.	2.2 colons between parallel clauses → ;
+Ps.135.8	punct	high	\b \q1 \v 8 Quī occīdit Ægyptī prīmōgenita, \q2 tum hominum tum pecorum,	2.4 4B tum … tum short members
+Ps.135.9	punct	high	\q1 \v 9 missīs in mediō tuī, Ægypte, ostentīs \q2 et prōdigiīs in Pharaōnem omnēsque Pharaōniōs.	2.4 no comma before et / -que joining nouns in one phrase
+Ps.135.10	punct	high	\q1 \v 10 Quī multās occīdit gentēs, \q2 rēgēsque potentēs interfēcit:	2.2 colon before the list of kings (135:11, objects of interfēcit)
+Ps.135.14	punct	high	\q1 \v 14 Patrōcinātur enim suō populō Jōva, \q2 suī cultōribus reconciliātus.	2.1 the sentence ends: 135:15 is a new main clause after the stanza break (1738 has the comma)
+Ps.135.15	punct	high	\b \q1 \v 15 Gentium signa argentum aurumque sunt, \q2 hūmānārum opus manuum.	2.5 capital: a new sentence
+Ps.135.16	punct	high	\q1 \v 16 Ōs habent, neque loquuntur; \q2 oculōs habent, neque vident;	2.2 colons between parallel clauses → ;
+Ps.135.17	punct	high	\q1 \v 17 aurēs habent, nec audiunt; \q2 nec est in eōrum ōre spīritus.	2.2 colon between parallel clauses → ;
+Ps.135.19	punct	high	\b \q1 \v 19 Vōs, domus Isrāēlis, commendāte Jōvam; \q2 vōs, domus Aharōnis, commendāte Jōvam;	2.2 colons between parallel clauses → ;
+Ps.135.20	punct	high	\q1 \v 20 vōs, domus Lēvis, commendāte Jōvam; \q2 vōs, Jōvæ reverentēs, commendāte Jōvam;	2.2 colon leads into nothing → ;

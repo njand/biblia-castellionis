@@ -1,0 +1,70 @@
+id	kinds	confidence	usfm	reason
+Prov.26.10	punct	high	\q1 \v 10 Magister obit omnia; \q2 quī vērō stultum condūcit, īnfīdum condūcit.	2.2 colon between the halves of one saying → ; (vērō)
+Prov.26.12	punct	high	\q1 \v 12 Sī videās hominem, quī sibi sapiēns esse videātur, \q2 major est dē stultō spēs quam dē illō.	2.4 no comma before comparative quam without a verb
+Prov.26.18	punct	high	\q1 \v 18 Quālis est, quī, īnsāniam simulāns, jaculātur ignēs, sagittās, necem,	2.4 participle phrase marked off; quālis … tālis one sentence: ; → , (2.3, not before the correlative clause)
+Prov.26.20	punct	high	\b \q1 \v 20 Ubi dēsunt ligna, exstinguitur ignis; \q2 itidem ubi calumniātor abest, cessant concertātiōnēs.	2.2 colon → ; (itidem)
+Prov.26.25	punct	high	\q1 \v 25 Quamvīs suppliciter verba faciat, nē crēde eī; \q2 nam septem habet in mente scelera.	2.2 colon before nam → ;
+Prov.26.28	punct	high	\q1 \v 28 Lingua mendāx, quōs premit, ōdit, \q2 et ōs blandum efficit vexātiōnem.	2.4 relative clause marked off both sides
+Prov.27.1	punct	high	\q1 \v 1 Nē glōriēris in diem crāstinum; \q2 nescīs enim, quid paritūra sit diēs.	2.2 colon before enim → ;
+Prov.27.2	punct	high	\b \q1 \v 2 Laudet alius tē, nōn tuum ōs; \q2 alter, nōn tua labia.	2.2 colon between parallel halves → ;
+Prov.27.3	punct	high	\b \q1 \v 3 Gravis lapis, arēna ponderōsa; \q2 sed utrōque gravior stultī vēsānia.	2.2 colon before sed → ;
+Prov.27.5	punct	high	\b \q1 \v 5 Melior est manifesta reprehēnsiō \q2 quam occultus amor.	2.4 no comma before comparative quam without a verb
+Prov.27.7	punct	high	\b \q1 \v 7 Satur favum fastīdit; \q2 ēsurientī quantumvīs amārum dulce est.	2.2 colon → ;
+Prov.27.10	punct	high	\b \q1 \v 10 Tuum aut tuī patris amīcum nē dēsere, \q2 et tuī frātris domum nē adītō tuō perīculōsō tempore. \q1 Potior est propinquus vīcīnus \q2 quam remōtus frāter.	2.4 no comma before comparative quam without a verb
+Prov.27.12	punct	high	\b \q1 \v 12 Cautus animadversum malum ēvādit; \q2 incautī pergentēs læduntur.	2.2 colon → ;
+Prov.27.15	punct	high	\b \q1 \v 15 Stīllicidium pluviō tempore perfluēns \q2 et uxor rixōsa similia sunt.	2.4 no comma before et joining two subjects of one verb
+Prov.27.18	punct	high	\b \q1 \v 18 Quī fīcum custōdit, vēscitur ejus frūctū; \q2 et quī dominum suum servat, honōrātur.	2.2 colon → ;
+Prov.27.23	punct	high	\b \q1 \v 23 Agnōsce bālantum tuārum faciem; \q2 applicā ad gregēs animum.	2.2 colon between two commands → ;
+Prov.27.27	punct	high	\q1 \v 27 Sufficiet tuæ familiæque tuæ alimōniæ caprīnum lac \q2 et ancillārum tuārum vīctuī.	2.4 no comma before et joining two datives of one verb
+Prov.28.3	punct	high	\b \q1 \v 3 Vir pauper et īdem tenuium oppressor pluvia est, \q2 quæ pānificium noxia perimit.	2.4 no comma before et inside the subject
+Prov.28.6	punct	high	\b \q1 \v 6 Præstantior est pauper sincērē sē gerēns \q2 quam perversīs mōribus dīves.	2.4 no comma before comparative quam without a verb
+Prov.28.7	punct	high	\b \q1 \v 7 Quī lēgem tuētur, fīlius est prūdēns; \q2 quī vērō alit heluōnēs, patrī suō pudōrī est.	2.2 colon → ;
+Prov.28.11	punct	high	\b \q1 \v 11 Dīves suō jūdiciō sapiēns est; \q2 sed pauper prūdēns eum explōrat.	2.2 colon before sed → ;
+Prov.28.12	punct	high	\b \q1 \v 12 Exsultāre jūstōs perhonestum est, \q2 sed ēvectīs impiīs, requīruntur hominēs.	2.4 (5A) no comma after sed before the ablative absolute
+Prov.28.13	punct	high	\b \q1 \v 13 Quī sua peccāta tegit, nōn sospitābitur; \q2 sed quī fatētur et relinquit, huic venia dabitur.	2.2 colon → ;; 2.4 (5A) no comma after sed before the nested relative
+Prov.28.14	punct	high	\b \q1 \v 14 Beātus homō, quī semper pavet; \q2 sed quī mentem suam obstinat, cadet in malum.	2.2 colon before sed → ;
+Prov.28.15	punct	high	\b \q1 \v 15 Fremēns leō aut famēlicus ursus \q2 est dominātor impius in tenuem plēbem.	2.4 no comma before aut joining two words; none before the verb
+Prov.28.18	punct	high	\b \q1 \v 18 Quī sē præbet integrum, servābitur; \q2 sed quī perversīs est mōribus, semel cadet.	2.2 colon → ;
+Prov.28.19	punct	high	\b \q1 \v 19 Quī suam colit humum, vīctū satiābitur; \q2 sed quī ignāvōs imitātur, egestāte satiābitur.	2.2 colon → ;
+Prov.28.20	punct	high	\b \q1 \v 20 Fidēlis homō multæ est opulentiæ; \q2 quī vērō dītēscere properat, nōn feret impūne.	2.2 colon → ;
+Prov.28.25	punct	high	\b \q1 \v 25 Quī animō īnsolēns est, dissidium excitat; \q2 quī vērō Jōvæ cōnfīdit, sagīnābitur.	2.2 colon → ;
+Prov.28.26	punct	high	\b \q1 \v 26 Quī animī fīdēns est, vēsānus est; \q2 quī sapienter sē gerit, ēvādet.	2.2 colon → ;
+Prov.28.27	punct	high	\b \q1 \v 27 Quī pauperī largītur, nōn egēbit; \q2 quī oculōs suōs subtrahit, erit plānē īnfortūnātus.	2.2 colon → ;
+Prov.28.28	punct	high	\b \q1 \v 28 Cum ēvehuntur impiī, latent hominēs; \q2 cum iīdem perduntur, multī sunt jūstī.	2.2 colon → ;
+Prov.29.2	punct	high	\b \q1 \v 2 Pollentibus jūstīs, gaudet populus; \q2 impiō imperante congemīscit.	2.2 colon → ;
+Prov.29.3	punct	high	\b \q1 \v 3 Homō sapientiæ amātor patrem suum exhilarābit; \q2 quī vērō meretrīcēs alit, perdet opēs.	2.2 colon → ;
+Prov.29.4	punct	high	\b \q1 \v 4 Rēx æquitāte regiōnem stabilit; \q2 sed homō tribūtīs indulgēns eam ēvertit.	2.2 colon before sed → ;
+Prov.29.6	punct	high	\b \q1 \v 6 Peccātum virō malō damnōsum est; \q2 jūstus triumphat lætus.	2.2 colon → ;
+Prov.29.7	punct	high	\b \q1 \v 7 Cūrat jūstus tenuium causam; \q2 impius nihil habet pēnsī.	2.2 colon → ;
+Prov.29.8	punct	high	\b \q1 \v 8 Nūgātōrēs hominēs cīvitātem labefactant; \q2 sapientēs īram reprimunt.	2.2 colon → ;
+Prov.29.10	punct	high	\b \q1 \v 10 Integrum virum ōdērunt sanguināriī; \q2 probī vērō ejus vītæ student.	2.2 colon → ;
+Prov.29.11	punct	high	\b \q1 \v 11 Tōtum animum suum prōmit stultus; \q2 sapiēns in posterum reprimit.	2.2 colon → ;
+Prov.29.15	punct	high	\b \q1 \v 15 Virga et castīgātiō sapientiam conciliat; \q2 laxātus puer pudōre mātrem suam adficit.	2.2 colon → ;
+Prov.29.16	punct	high	\b \q1 \v 16 Quō plūrēs sunt impiī, eō plūra sunt scelera; \q2 sed jūstī vidēbunt eōrum ruīnam.	2.2 colon before sed → ;
+Prov.29.18	punct	high	\b \q1 \v 18 Ubi absunt ōrācula, prōflīgātur populus; \q2 et quī lēgem servat, fēlīx est.	2.2 colon → ;
+Prov.29.20	punct	high	\b \q1 \v 20 Vidēs hominem ōrātiōne præcipitem: \q2 major est dē stultō spēs quam dē istō.	2.4 no comma before comparative quam without a verb (the colon kept: it leads to the verdict)
+Prov.29.21	punct	high	\b \q1 \v 21 Dēlicātē nūtrītus ā pueritiā servus \q2 ad extrēmum erit fīlius familiās.	2.4 no comma between the subject and its verb
+Prov.29.25	punct	high	\b \q1 \v 25 Hominēs formīdāre dētrīmentōsum est; \q2 quī vērō Jōvæ cōnfīdit, prōtegētur.	2.4 no comma between the infinitive subject and its verb; 2.2 colon → ;
+Prov.29.26	punct	high	\b \q1 \v 26 Dominantis cōnspectum requīrunt multī; \q2 sed ā Jōvā est hominum jūdicium.	2.2 colon before sed → ;
+Prov.30.4	punct	edge	\q1 \v 4 Quis in cælum ascendit, et dēscendit? \q2 Quis ventum pugnīs suīs comprehendit? \q1 Quis aquās veste cōnstrīnxit? \q2 Quis cōnstituit omnēs fīnēs terræ? \q1 Quod est ejus nōmen? aut quod ejus fīliī nōmen est? \q2 Sī nōstī.	2.5 capitals after ? for separate questions (aut stays lowercase); edge: Sī nōstī as its own sentence
+Prov.30.8	punct	high	\q1 \v 8 Vānitātem falsamque ōrātiōnem ā mē removē, \q2 neque pauperiem mihi neque dīvitiās dederīs; \q2 pāsce mē meō statō vīctū,	2.4 (4B) no comma in a short neque … neque pair; 2.2 colon → ;
+Prov.30.9	punct	high	\q1 \v 9 nē aut satiātus ingrātus sim, \q2 nec Jōvam agnōscam; \q1 aut egēns fūrer, \q2 Deīque meī nōmen pejerem.	2.2 colon between the aut alternatives → ;
+Prov.30.10	punct	high	\b \q1 \v 10 Nōlī servum apud dominum suum crīminārī, \q2 nē illō tē dētestante, in crīmen incurrās.	2.4 (5A) no comma after nē before the ablative absolute
+Prov.30.15	punct	edge	\b \q1 \v 15 Sanguisūga duās habet fīliās, \q2 cedo, cedo. \m Tria quattuorve sunt īnsatiābilia, quæ numquam dīcunt esse satis:	2.2 the list of 30:16 follows: colon, as 30:18, 30:21, 30:24, 30:29 (with 30:16 lowercase orcus)
+Prov.30.16	punct	edge	\b \q1 \v 16 orcus, \q2 contracta vulva, \q2 terra aquīs īnsatiābilis, \q2 et ignis, quī numquam dīcit esse satis.	2.5 the list after 30:15's colon begins lowercase (orcus lowercase as 27:20)
+Prov.30.19	punct	high	\b \q1 \v 19 aquilæ vestīgium in āere, \q2 serpentis vestīgium in saxō, \q2 nāvis vestīgium in marī \q2 et virī vestīgium in puellā.	2.2 colons inside the list → commas; no comma before et (2.4)
+Prov.30.20	punct	high	\b \q1 \v 20 Tālis adulteræ fēminæ mōs est: \q2 comedit, \q2 et abstersō ōre suō negat sē admīsisse flāgitium.	2.4 no comma before the accusative and infinitive
+Prov.30.23	punct	high	\q1 \v 23 invīsam nuptam \q2 et ancillam heræ suæ hērēdem.	2.4 no comma before et ending the list
+Prov.30.25	punct	edge	\b \q1 \v 25 formīcæ, populus imbellis, \q2 quæ tamen æstāte vīctum sibi comparant;	2.3 the list after 30:24's colon: items with commas of their own joined by ;
+Prov.30.26	punct	edge	\q1 \v 26 cunīculī, populus imbēcillis, \q2 quī tamen in rūpibus domum suam conlocant;	2.3 list item continued: lowercase, ;
+Prov.30.27	punct	edge	\q1 \v 27 lōcustæ, quæ rēge carentēs, \q2 omnēs tamen gregātim proficīscuntur;	2.3 list item continued: lowercase, ;
+Prov.30.28	punct	edge	\q1 \v 28 arānea, quæ manibus carpit, \q2 et in rēgiīs dēgit palātiīs.	2.3 last list item: lowercase
+Prov.30.30	punct	high	\b \q1 \v 30 leō bēstiārum fortissimus, \q2 quī nūllīus occursum vītat;	2.3 list item with a comma of its own: colon → ;
+Prov.30.31	punct	high	\q1 \v 31 gallus nōn ēlumbis, \q2 hircus \q2 et invictus rēx.	2.2 colon inside the list → comma; no comma before et
+Prov.30.33	punct	high	\q1 \v 33 Quī lac premit, exprimit būtȳrum; \q2 quī nāsum, sanguinem; \q2 quī īrās, lītem.”	2.2 colons between parallel gapped clauses → ;
+Prov.31.2	punct	high	\b \q1 \v 2 Quid, mī gnāte? \q2 Quid, uterī meī gnāte? \q2 Quid, exoptāte mihi gnāte?	2.5 capitals after ? (separate questions); 2.4 vocatives marked off as in the first
+Prov.31.10	punct	edge	\b \q1 \v 10 Strēnuam mulierem quis inveniat? \q2 Cujus pretium gemmās longē superat.	2.1 quis inveniat is a direct question: ? and a capital for the connecting relative (edge)
+Prov.31.15	punct	high	\b \q1 \v 15 Surgitque dē nocte, \q2 et familiæ suæ cibum \q2 ancillīsque pēnsum distribuit.	2.4 no comma before -que
+Prov.31.22	punct	high	\q1 \v 22 Strāgulam vestem sibi facit; \q2 līneum purpureumque vestītum habet.	2.2 colon → ;
+Prov.31.28	punct	high	\q1 \v 28 Adsurgunt līberī, quī eam beātam ferant; \q2 ejus quoque marītus eam laudat:	2.2 colon → ; between the clauses; colon before the husband's speech (31:29), which no inquit introduces
+Prov.31.29	punct	high	\q1 \v 29 “Multæ fēminæ rem fēcērunt; \q2 sed tū eās omnēs trānsscendis.”	2.2 colon before sed → ;

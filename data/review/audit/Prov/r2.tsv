@@ -1,0 +1,42 @@
+id	kinds	confidence	usfm	reason
+Prov.6.3	punct	high	\q1 \v 3 Hoc agedum, effice, mī fīlī, ut līberēris, \q2 quī vēnerīs in alterīus manum, \q1 ī, īnstā, \q2 urgē alterum,	2.4 vocative mī fīlī marked off
+Prov.6.4	punct	high	\q1 \v 4 nē concēde tuīs oculīs et palpebrīs somnum et sopōrem;	2.2 verse-final colon leading into no speech or explanation (6:5 another command) → ;
+Prov.6.7	punct	high	\q1 \v 7 quæ cum rēctōrem, præfectum aut dominum nōn habeat,	2.4 no serial comma before aut
+Prov.6.8	punct	high	\q1 \v 8 condit æstāte vīctum suum, \q2 congerit in messe alimentum. \q1 Aut apem adī, et disce, quam operōsa sit, \q2 quamque augustum opus exerceat. \q1 Cujus labōribus et rēgēs et prīvātī vēscuntur salūbriter, \q2 eaque omnibus est et amābilis et inlūstris; \q1 et quamvīs vīribus īnfirma sit, \q2 sīc tamen sapientiæ studiō prōmōvit\f + \fr 6:8 \ft ‘Aut apem … prōmōvit’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	2.2 colon between clauses → ;
+Prov.6.9	punct	high	\q1 \v 9 Quousque, piger, cubābis? \q2 Quandō ex istō somnō surgēs?	2.4 vocative piger; 2.5 capital after ? (two questions, two interrogatives)
+Prov.6.11	punct	edge	\q1 \v 11 veniet tibi mōre viātōris aut hominis scūtātī indigentia ac egestās. \q1 Sīn autem impiger fueris, veniet ut fōns messis tua, \q2 egestās autem procul aufugiet, ut cursor\f + \fr 6:11 \ft ‘Sīn autem … cursor’ Castelliō ex Græcō addit, ut Vulgāta; Hebraicē nōn est.\f*.	2.4 no comma between the verb (with its comparison ut fōns) and its subject messis tua
+Prov.6.22	punct	edge	\q1 \v 22 Hæc tē ambulantem dūcant, \q2 hæc cubantem custōdiant; \q2 in hāc meditātiōne experrēctus versāre	2.2 colon → ; (no explanation); comma moved after 6:23's bracket (with 6:23)
+Prov.6.23	punct	edge	\q1 \v 23 (nam præceptiō et disciplīna lucerna est atque lūx, \q2 et vītæ via est disciplīnæ castīgātiō),	bracket kept (6:24's ut hangs on versāre; commas would blur it); comma out of the bracket after it (with 6:22)
+Prov.6.25	para	high	\q1 \v 25 nēve ejus pulchritūdinem animō concupīscās, \q2 aut ejus capiāre palpebrīs.	2.7 \b removed: inside Castellio's sentence (nēve continues 6:24's ut … caveās); NRSVue no break
+Prov.6.28	punct	high	\q1 \v 28 aut ingrediētur per carbōnēs, \q2 nec ejus pedēs adūrentur?	2.5 alternative aut after ? stays lowercase (as Job 6:5)
+Prov.6.35	punct	high	\q1 \v 35 nūllīus habet redēmptiōnis ratiōnem; \q2 et quamvīs multa dōnēs, renuit.	2.2 colon → ;
+Prov.7.3	punct	high	\q1 \v 3 Ea et digitīs adligāta \q2 et in tabulā cordis īnscrīpta habētō.	4B et … et with short phrases: no comma
+Prov.7.11	punct	high	\q1 \v 11 Garrula erat, prōflīgāta, \q2 cujus pedēs domī nōn habitārent;	2.2 colon leading into no explanation (7:12 historical infinitive) → ;
+Prov.7.13	punct	high	\q1 \v 13 hæc, illum prehēnsum suāviāta, impudentī vultū sīc adloquitur:	2.4 participle phrase marked off
+Prov.7.15	punct	high	\q1 \v 15 ideōque tibi obviam ēgressa sum, \q2 tuum vultum vidēre mātūrāns; itaque tē invēnī.	2.2 colon → ; before itaque
+Prov.7.21	punct	high	\b \q1 \v 21 Hāc ōrātiōnis suæ cōpiā verbōrumque blandīmentīs \q2 illum pellexit ac impulit,	2.4 no comma before -que joining two ablatives, none between them and the verb
+Prov.7.22	slip	high	\q1 \v 22 ut sē cōnfestim sequerētur, \q2 ut bōs ad cædem vādit, \q2 aut compede coercētur īnsānus,	S: cœrcētur → coercētur (co-erceō, no œ; 1738 coercetur per the review's Apply; pipeline: coercētur MW; every other occurrence in text/ coerc-)
+Prov.7.23	punct	high	\q1 \v 23 dōnec trānsfīgat eī sagitta jecur, \q2 quemadmodum properat avis ad laqueum, \q2 nesciēns hīc agī suam vītam.	2.4 no comma before an accusative and infinitive
+Prov.8.1	punct	high	\q1 \v 1 Clāmat vidēlicet sapientia, \q2 et prūdentia vōcem ēmittit;	2.2 colon leading into no speech (8:2–3 the places, then vōciferātur) → ;
+Prov.8.3	punct	high	\q1 \v 3 in urbis faucibus, \q2 in ōstiōrum aditū vōciferātur:	2.2 speech (8:4) with no inquit takes a colon
+Prov.8.4	punct	edge	\b \q1 \v 4 “Ad vōs, hominēs, clāmō, \q2 hūmānum genus appellō.	2.4 vocative hominēs (Hebrew vocative); edge: could be read as apposition to vōs
+Prov.8.5	punct	edge	\q1 \v 5 Discite, imperītī, calliditātem, \q2 et, stultī, discite cordātī esse.	2.4 vocatives imperītī, stultī marked off; edge: the second (et, stultī,) reads heavily
+Prov.8.6	punct	high	\q1 \v 6 Audīte; nam nōbilia loquor, \q2 et dē virtūte verba faciō.	2.2 ; before nam
+Prov.8.10	punct	high	\q1 \v 10 Accipite disciplīnam meam ac scientiam \q2 potius quam argentum aut aurum lēctissimum.	2.4 no comma before comparative quam
+Prov.8.13	punct	edge	\q1 \v 13 Jōvæ metus est ōdisse malum; \q2 superbiam, arrogantiam, malōs mōrēs et ōs perversum ōdī.	2.2 colon → ; (edge: the second half could be read as explaining malum)
+Prov.8.14	punct	high	\q1 \v 14 Meum est cōnsilium et ratiō; \q2 ego prūdentia sum; mea est fortitūdō.	2.2 colons between parallel clauses → ;
+Prov.8.17	punct	high	\b \q1 \v 17 Ego amātōrēs meōs amō; \q2 mēque quī dīligenter quærunt, inveniunt.	2.2 colon → ;
+Prov.8.25	punct	edge	\q1 \v 25 Priusquam dēfīxī montēs essent, \q2 ante collēs ego genita fuī,	2.5 8:26's cum clause depends on genita fuī: . → , (with 8:26)
+Prov.8.26	punct	edge	\q1 \v 26 cum nōndum terram et fora et humī mundānæ caput fēcisset.	2.5 Cum → cum, continuing 8:25 (a cum clause is not a sentence) (with 8:25)
+Prov.8.31	punct	high	\q1 \v 31 lūdēns in orbe ejus terræ; \q2 et mihi voluptātī est esse cum hominum genere.	2.2 colon → ;; 2.4 no comma before the infinitive subject
+Prov.8.35	punct	high	\q1 \v 35 Nam quī mē invenit, vītam invenit, \q2 et obtinet ā Jōvā favōrem.	2.4 no comma after the conjunction before a nested clause
+Prov.8.36	punct	high	\q1 \v 36 At quī in mē peccat, is vītæ suæ facit injūriam; \q2 quīcumque mē ōdērunt, mortem amant.”	2.2 colon → ;
+Prov.9.1	punct	high	\q1 \v 1 Sapientia domum suam exstrūxit, \q2 excīsīs septem ejus columnīs;	2.2 verse-final colon leading into no explanation (9:2 the next actions) → ;
+Prov.9.3	punct	high	\q1 \v 3 et dīmissīs pedisequīs suīs, clāmat ex urbis arce summā:	2.4 ablative absolute closed by a comma (none after et)
+Prov.9.4	punct	high	\q1 \v 4 “Quī imperītus est, hūc dīvertat; \q2 āmentēs, adeste,” inquit iīs.	2.2 colon → ;; 2.4 vocative āmentēs
+Prov.9.8	punct	high	\q1 \v 8 Nē castīgā scurram, nē tē ōderit; \q2 castīgā sapientem, et amābit tē.	2.2 colon → ;
+Prov.9.9	punct	high	\q1 \v 9 Dā sapientī, et sapiet magis; \q2 docē jūstum, et doctrīnam adquīret.	2.2 colon → ;
+Prov.9.12	punct	high	\q1 \v 12 Sī sapiēs, sapiēs tibi; \q2 sīn scurrāberis, ipse sōlus luēs. \q1 Fīlius ērudītus sapiēns erit, \q2 et vēsānō ūtētur famulō. \q1 Quī mendāciīs nītitur, ventōs pāscit, \q2 atque īdem volantēs sectātur avēs. \q1 Relīquit enim suæ vīneæ viās, \q2 et ā prædiī suī orbitīs aberrat, \q1 ac per āridam sōlitūdinem sitīculōsamque terram graditur, \q2 et manibus congerit sterilitātem\f + \fr 9:12 \ft ‘Fīlius … sterilitātem’ Castelliō ex Græcō addit (Septuāgintā 10:4 et 9:12); Hebraicē nōn est.\f*.	2.2 colon → ;
+Prov.9.15	punct	edge	\q1 \v 15 vocāns iter habentēs, \q2 quī rēctā viam eunt	comma moved after 9:16's bracket (with 9:16)
+Prov.9.16	punct	edge	\q1 \v 16 (“Quī incautus est, dēflectat hūc.”), \q2 et āmentem sīc adloquēns:	2.1 ! → . after a jussive (no exclamation; cf. Wisdom's same call 9:4); bracket kept (it holds a whole speech); comma after the bracket (with 9:15)
+Prov.9.18	punct	high	\q1 \v 18 Ille vērō nescit ibi mānēs esse, \q2 et ejus invītātōs in īmō orcō. \q1 Vērum resilī, nēve cūnctātus fuerīs in ejus locō, \q2 nēve ad eam oculum adjēcerīs. \q1 Sīc enim trānsībis in aliēnam aquam, \q2 et alium fluvium trājiciēs. \q1 Ab aquā vērō aliēnā abstinētō, \q2 nēve ex aliēnō fonte biberīs, \q1 ut longō vīvās tempore, \q2 multōrumque annōrum vītam cōnsequāre\f + \fr 9:18 \ft ‘Vērum … cōnsequāre’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	2.4 no comma before an accusative and infinitive

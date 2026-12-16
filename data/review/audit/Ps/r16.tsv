@@ -1,0 +1,55 @@
+id	kinds	confidence	usfm	reason
+Ps.106.4	punct	high	\b \q1 \v 4 Mementō meī, Jōva, prō tuō ergā tuōs favōre, \q2 adfice mē tuā salūte,	2.2 colon before the ut-clauses of v. 5 → ,
+Ps.106.10	punct	high	\q1 \v 10 et ab adversāriōrum manū dēfendit, \q2 ab hostium manū vindicāvit,	2.2 colon before the cum-clause of v. 11 → ,
+Ps.106.14	punct	high	\q1 \v 14 captī cupīdine in silvīs, \q2 Deum in sōlitūdine temptārunt;	2.2 colon leads into nothing (v. 15 connecting relative) → ;
+Ps.106.16	punct	high	\b \q1 \v 16 Item invīdērunt Mōsī in castrīs \q2 et Aharōnī, Jōvæ sacrō.	2.4 no comma before et joining two datives of one verb; detached apposition Jōvæ sacrō marked off
+Ps.106.17	punct	high	\q1 \v 17 Itaque tellūs hiāns Dāthānem dēvorāvit, \q2 Abīrāmīque gregem obruit;	2.4 no comma between subject (tellūs hiāns) and verb; 2.2 colon → ;
+Ps.106.18	punct	high	\q1 \v 18 et incēnsō in eōrum cœtum igne, \q2 impiōs flammā combussit.	2.4 no comma after et before the ablative absolute
+Ps.106.20	punct	high	\q1 \v 20 glōriam suam permūtantēs cum herbivorī bovis imāgine,	2.2 colon inside a run of participle phrases (21 oblītī) → ,
+Ps.106.23	punct	high	\q1 \v 23 Itaque statuerat eōs exstinguere, \q2 nisi Mōsēs ejus ēlēctus eum interpellāsset in illā strāge, \q2 ut ejus sævitiam ab illōrum interneciōne retraheret.	2.4 no comma before the infinitive object
+Ps.106.24	punct	high	\b \q1 \v 24 At illī tam ēlegantem terram āspernātī sunt, \q2 ejus dictīs nōn crēdentēs;	2.2 colon → ;
+Ps.106.25	punct	high	\q1 \v 25 et in suīs murmurantēs tabernāculīs, \q2 Jōvæ dictō audientēs nōn fuēre.	2.4 no comma after et before the participle phrase
+Ps.106.26	punct	high	\q1 \v 26 Ergō ille manum illīs attulit, \q2 eōs per silvās sternendō,	2.2 colon inside the run of gerunds (27) → ,
+Ps.106.27	punct	high	\q1 \v 27 eōrumque prōgeniem per gentēs dējiciendō \q2 et eōs dispergendō per terrās.	2.4 no comma before et joining two gerund phrases
+Ps.106.28	punct	high	\b \q1 \v 28 Itemque cum Baalphegōre cōpulātī, \q2 mortuālēs pollūxēre victimās;	2.2 colon → ;
+Ps.106.29	punct	edge	\q1 \v 29 quibus eōrum mōribus inrītātō Deō, \q2 grassāta in eōs clādēs est,	edge: 30 Cum quidem (1738 Quum quidem) read as cum inversum, so . → , here
+Ps.106.30	punct	edge	\q1 \v 30 cum quidem exstitit Phīnees, \q2 ad cujus precēs cohibita clādēs est,	edge: cum inversum, lowercase; colon before the apposition id quod (31) → ,
+Ps.106.34	punct	high	\b \q1 \v 34 Nōn dēlēvēre nātiōnēs, \q2 quās iīs Jōva jusserat;	2.2 colon → ; (before sed)
+Ps.106.37	punct	high	\q1 \v 37 suōsque fīliōs et fīliās sacrificārunt cacodæmonibus;	2.2 colon → ;
+Ps.106.40	punct	edge	\b \q1 \v 40 ut īrātus suō populō Jōva \q2 suam abhorruerit hērēditātem,	edge: no comma after ut; the phrase's closing comma would part subject Jōva from its verb, so none
+Ps.106.41	punct	high	\q1 \v 41 et illōs gentibus in potestātem trāditōs, \q2 inimīcōrum imperiō subjēcerit;	2.2 colon → ; (42 connecting relative)
+Ps.106.43	punct	high	\q1 \v 43 Ille eōs sæpenumerō līberāvit, \q2 cum ipsī suō cōnsiliō eī adversārentur, \q2 suāque culpā attenuārentur;	2.2 colon → ;
+Ps.106.44	para	edge	\q1 \v 44 et in adversīs respexit rēbus, \q2 audītīs eōrum querēlīs.	edge: \b removed: inside the sentence begun at 43, no NRSVue break at 44
+Ps.106.45	punct	high	\q1 \v 45 Memorque fœderis, quod ipsī cum iīs intercēdēbat, \q2 reconciliātus est prō suā singulārī clēmentiā;	2.2 colon → ;
+Ps.107.2	punct	high	\q1 \v 2 Dīcant hoc Jōvæ clientēs, \q2 quōs ille vindicat ex perīculīs,	2.2 colon inside the relative clause running into 3 (et … colligit) → ,
+Ps.107.4	punct	high	\b \q1 \v 4 Quī per silvās et āvia loca errant, \q2 oppidum, quod incolātur, nōn invenientēs,	2.2 colon inside the sentence (to 6 ille eōs līberat) → ,
+Ps.107.5	punct	high	\q1 \v 5 famēlicī et sitibundī, \q2 animōque ānxiī,	2.2 colon before the sī-clause → ,
+Ps.107.6	punct	high	\q1 \v 6 sī in eā angustiā Jōvam invocant, \q2 ille eōs līberat ex perīculīs;	2.2 colon → ;
+Ps.107.11	punct	high	\q1 \v 11 quoniam suprēmī Deī dictīs \q2 et cōnsiliō contumēliōsē adversātī sint,	2.4 no comma before et joining two datives; 2.2 colon before the relative quōrum → ,
+Ps.107.13	punct	high	\q1 \v 13 sī in eā angustiā Jōvam invocant, \q2 ille eōs adserit ex perīculīs;	2.2 colon → ;
+Ps.107.15	punct	high	\q1 \v 15 Celebrent illī Jōvæ clēmentiam \q2 et mīrācula apud hominum genus,	2.4 no comma before et joining two objects (as 8, 31); colon before the relative quī → ,
+Ps.107.17	punct	high	\b \q1 \v 17 Vēsānī, quī propter peccandī cōnsuētūdinem \q2 propterque sua vitia torquentur,	2.4 no comma before -que joining two phrases; 2.2 colon → , (sentence runs to 19)
+Ps.107.18	punct	high	\q1 \v 18 quī animō cibum omnem abhorrentēs, \q2 ad lētī portās appellunt,	2.2 colon before the sī-clause → ,
+Ps.107.20	punct	high	\q1 \v 20 Suōque jussū sānandōs cūrat \q2 et ab interitū līberandōs.	2.4 no comma before et joining two gerundives of one verb
+Ps.107.21	punct	high	\q1 \v 21 Celebrent illī Jōvæ clēmentiam \q2 et mīrācula apud hominum genus,	2.4 no comma before et joining two objects (as 8, 31)
+Ps.107.23	punct	high	\b \q1 \v 23 Quī nāvibus in mare dēscendunt, \q2 negōtia in vāstīs exercentēs aquīs,	2.2 colon before the resumptive iī (24) → ,
+Ps.107.29	punct	high	\q1 \v 29 tempestātem tranquillāns, \q2 illōsque flūctūs sēdāns;	2.2 colon → ; (30 connecting relative)
+Ps.108.1	punct	high	\q1 \v 1 Compositō sum animō, Deus, \q2 ad canendum atque cantandum.	2.4 no comma before atque joining two gerunds
+Ps.108.2	punct	high	\q1 \v 2 Age, mea glōria; expergīscere, nablum et cithara; \q2 expergīscar prīmō māne.	2.4 vocative nablum et cithara marked off; 2.2 colon → ;
+Ps.108.8	punct	high	\q1 \v 8 Meus est Galaādus, meus Manasses, \q2 et Ephrāimus meī capitis firmāmentum. Jūdās meum est imperium;	2.2 colon → ;
+Ps.108.9	punct	high	\q1 \v 9 Mōabus meæ lebēs lōtiōnis; \q2 ad Idūmum jaciam meum calceāmentum; \q2 in Palæstīnam adōream sonābō.”	2.2 colons → ;
+Ps.108.10	punct	edge	\b \q1 \v 10 Quis mē ad urbem sistet mūnītam? \q2 Quis mē perdūcet ad Idūmæum,	after-? flag: capital for the second question (high); edge: ? → , since 108:11's cum-clause belongs to it (as r9 at 60:9)
+Ps.108.11	punct	edge	\q1 \v 11 cum tū nōs, Deus, rejēcerīs, \q2 neque cum nostrīs proficīscāre cōpiīs?	edge: with 10, the cum-clause ends the question (lowercase, . → ?; 60:10 settled so; Hebrew asks)
+Ps.109.2	punct	high	\q1 \v 2 Nam impium perfidumque ōs in mē aperītur; \q2 adversum mē loquitur lingua mendāx;	2.2 colons → ;
+Ps.109.4	punct	high	\q1 \v 4 Prō amōre meō īnfēstor, \q2 idque comprecātiōne ūsus;	2.2 colon → ;
+Ps.109.5	punct	high	\q1 \v 5 malōque prō bonō \q2 et odiō prō meō amōre adficior.	2.4 no comma before et joining two phrases of one verb
+Ps.109.8	punct	high	\q1 \v 8 Sit ejus ætās brevis, \q2 ejus mūnus excipiat alius;	2.2 colon → ;
+Ps.109.9	punct	high	\q1 \v 9 sint ejus nātī pūpillī, \q2 et uxor vidua;	2.2 colon → ;
+Ps.109.14	punct	high	\q1 \v 14 Recolātur ejus parentum culpa apud Jōvam; \q2 nec ejus mātris crīmen oblitterētur.	2.2 colon → ;
+Ps.109.17	punct	high	\q1 \v 17 Et postquam īnfēlīcitātem amat, \q2 ea contingat eī; \q1 postquam fēlīcitāte nōn dēlectātur, \q2 facessat ab eō.	2.2 colon → ;
+Ps.109.18	punct	high	\q1 \v 18 Vestiātur īnfēlīcitātis amictū, \q2 quæ ut aqua in ejus vīscera, \q2 ut oleum in artūs penetret,	2.2 colon before the second relative quæ (19) → ,
+Ps.109.21	punct	high	\b \q1 \v 21 Tū vērō, Jōva Domine, \q2 trānsige meum negōtium propter tuum nōmen; \q2 prō tuæ beneficentiæ bonitāte līberā mē.	2.2 colon → ;
+Ps.109.26	punct	high	\b \q1 \v 26 Succurre mihi, Jōva mī Deus, \q2 cōnservā mē prō tuā clēmentiā,	2.2 colon before the ut-clause (27) → ,
+Ps.109.27	punct	high	\q1 \v 27 ut sciātur hoc opus esse tuum, \q2 hoc tē, Jōva, fēcisse.	2.4 no comma before the accusative and infinitive
+Ps.109.28	punct	high	\q1 \v 28 Dētestentur illī, tū faveās; \q2 iīsque turpiter cōnfūtātīs, \q2 tuus ego gaudeam.	2.2 colon → ;
+Ps.109.30	punct	high	\q1 \v 30 Agam Jōvæ grātiās ingentēs hoc ōre, \q2 et eum in frequentī corōnā laudābō,	2.2 colon before the causal relative quī (31) → ,

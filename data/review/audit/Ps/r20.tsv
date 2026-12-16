@@ -1,0 +1,37 @@
+id	kinds	confidence	usfm	reason
+Ps.136.7	punct	high	\q1 \v 7 Quī ingentia fēcit lūmināria, \q2 quia æternā benignitāte est.	2.2 colon before the dependent quia → , (as every other verse of the refrain)
+Ps.137.5	punct	high	\q1 \v 5 Quandō tē sumus oblītī, Hierosolyma, \q2 oblīta est nostra dextra.	2.4 vocative marked off
+Ps.138.4	punct	high	\b \q1 \v 4 Tē, Jōva, celebrābunt terrārum rēgēs omnēs, \q2 cum audierint ōris tuī prōmissa;	2.4 vocative marked off; 2.2 colon leading into nothing (canentque) → ;
+Ps.138.8	punct	high	\q1 \v 8 Tū, Jōva, meam rem peragēs; \q2 Jōva, æternā benignitāte præditus, manuum tuārum facta nōn omittēs.	2.4 vocative marked off; participle phrase closed; 2.2 colon between parallel clauses → ;
+Ps.139.2	punct	high	\q1 \v 2 Tū mē sedentem surgentemque nōstī, \q2 meam longē ratiōnem perspiciēns;	2.2 colon leading into nothing → ;
+Ps.139.3	punct	high	\q1 \v 3 mē gradientem cubantemque cingis, \q2 omnēsque meās ratiōnēs pervestīgātās habēs,	2.4 -que joining a clause takes a comma; 2.3 colon before the dependent result clause adeō, ut (139:4) → ,
+Ps.139.4	slip,punct	edge	\q1 \v 4 adeō, ut nē prōlātam quidem meā linguā sententiam tū, Jōva, pernōscās.	S (edge, macron): mea lingua cannot be the subject (tū is); the agent/instrument of prōlātam needs meā linguā (Hebrew 'on my tongue'); phase 2 settled it as a homograph without comment (ps1-151-ch139.md item 4). 2.4 vocative Jōva marked off both sides
+Ps.139.8	punct	high	\q1 \v 8 Sīve cælum scandam, ibi tū es; \q2 sīve in orcō cubem, tū ades.	2.2 colon between parallel clauses → ;
+Ps.139.9	punct	edge	\q1 \v 9 Sūmam aurōræ ālās, \q2 habitem in ultimō marī,	2.2 colon before the apodosis of a paratactic condition (etiam illīc …) → , (edge: ; also possible)
+Ps.139.12	punct	high	\q1 \v 12 Ipsæ etiam tenebræ tibi nōn contenebrant; \q2 ipsaque nox splendet ut diēs, \q2 nūllō tenebrārum lūcīsque discrīmine.	2.2 colon between parallel clauses → ;
+Ps.139.17	punct	edge	\b \q1 \v 17 Vah! Quantī apud mē sunt tuæ ratiōnēs, Deus! \q2 Quārum tanta summa est,	2.5 capital after Vah! (the interjection stands as a sentence); 2.4 vocative Deus marked off; edge: Quārum capitalized as a connecting relative opening a new sentence after !
+Ps.139.18	punct	high	\q1 \v 18 ut cum iīs numerandīs invigilō, \q2 sint arēnā numerōsiōrēs, \q1 et adhūc tēcum hæream.	2.4 ruling 5A: no comma after ut before the nested cum clause
+Ps.139.19	punct	edge	\b \q1 \v 19 Ō sī ēvertās impiōs, Deus! \q2 Facessite ā mē, hominēs sanguināriī,	2.1 the wish Ō sī … exclaims: ! and a capital; the colon led into nothing (the address turns to the men). Edge: ; also possible
+Ps.139.21	punct	high	\q1 \v 21 Nempe tuōs ōsōrēs ōdī, Jōva, \q2 tibi contrāriīs īnfēnsus.	2.4 vocative marked off
+Ps.139.23	punct	high	\b \q1 \v 23 Explōrā mē, Deus, meam mentem nōscitāns; \q2 probā mē, meōs sēnsūs nōscitāns.	2.2 colon between parallel clauses → ;
+Ps.140.4	punct	high	\q1 \v 4 Tūtāre mē, Jōva, ab impiōrum manibus; \q1 ab inhūmānīs hominibus tuēre mē, \q2 quī mea labefactāre vestīgia cōgitant.	2.2 colon between parallel clauses → ;
+Ps.140.5	punct	high	\q1 \v 5 Abscondunt mihi laqueōs atque fūnēs superbī, \q2 tendunt secundum sēmitam rētia; \q2 mihi pōnunt offendicula. Sēla.	2.2 colon in a series of parallel clauses → ;
+Ps.140.11	punct	high	\q1 \v 11 Homō linguāx nē cōnsistat in terrīs; \q2 inhūmānus homō malō agātur in ruīnam.	2.2 colon between parallel clauses → ;
+Ps.140.12	punct	high	\b \q1 \v 12 Sciō Jōvam inopum pauperumque lītem et causam āctūrum esse.	2.4 no comma before the accusative and infinitive
+Ps.141.4	punct	edge	\q1 \v 4 Nē inclīnā meum animum ad rem malam, \q2 ut sim impiīs ingeniī mōribus cum maleficīs; \q2 nēve eōrum vēscar dēliciīs.	2.2 colon leading into nothing → ; (edge: nēve may continue the ut clause, then ,)
+Ps.141.5	punct	high	\b \q1 \v 5 Verberent mē jūstī, beneficiī locō dūcam; \q2 castīgent mē, id mihi prō præstantissimō erit unguentō; \q1 neque sōlum mihi caput nōn lædent, \q2 vērum etiam in eōrum incommodīs precābor,	2.2 colons between parallel clauses → ;
+Ps.141.8	punct	high	\b \q1 \v 8 Atquī in tē, Jōva Domine, conjectōs oculōs, \q1 in tē fīdūciam habeō; \q2 nōlī vītam meam profundere.	2.2 colon leading into nothing → ;
+Ps.142.3	punct	high	\q1 \v 3 animō meō sēsē in mē cruciante. \q2 Et tū quidem viam meam nōstī; \q1 in sēmitā, quā sum itūrus, \q2 abditur mihi laqueus.	2.2 colon → ; (contrast, not an explanation)
+Ps.142.4	punct	high	\q1 \v 4 Ad dextram intuēns, \q2 videō nūllum esse, quī mē agnōscat; \q1 periit mihi perfugium, \q2 nōn est, quī meam vītam cūret.	2.2 colon between parallel clauses → ;
+Ps.142.5	punct	high	\b \q1 \v 5 Ad tē clāmō, Jōva, tē meam fīdūciam, \q2 tē meam appellō sortem in terrā vīventium.	2.4 vocative marked off
+Ps.142.6	punct	high	\b \q1 \v 6 Attende meam querimōniam, \q2 quī tantopere sum attenuātus; \q1 dēfende mē ā meīs īnfestīs, \q2 quī sunt mē potentiōrēs.	2.2 colon between parallel clauses → ;
+Ps.142.7	punct	high	\q1 \v 7 Ēdūc ex claustrō hanc animam, \q2 ad tuum celebrandum nōmen; \q1 stīpābunt mē jūstī, \q2 cum tū sīc dē mē fueris meritus.	2.2 colon leading into nothing → ;
+Ps.143.0	punct	high	\d Cantiō Dāvīdis, cum eum persequerētur Absālōmus, ejus fīlius\f + \fr 143:0 \ft ‘cum eum … fīlius’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	2.4 detached apposition marked off (note text unchanged)
+Ps.143.1	punct	high	\q1 \v 1 Jōva, audī meās precēs; \q2 auscultā meæ supplicātiōnī, prō tuā fidē, \q2 exaudī mē prō tuā jūstitiā.	2.2 colon between parallel imperatives → ;
+Ps.143.2	punct	high	\q1 \v 2 Nēve in jūs mēcum, quī tuus sum, venītō; \q2 nam cōram tē nēmō mortālium absolvētur.	2.2 ; before nam
+Ps.143.3	punct	high	\b \q1 \v 3 Hostis enim, hanc animam persequēns, \q2 meam vītam pessundat humī; \q1 mē ad tenebrās redigit, \q2 in quālibus sunt perpetuō mortuī.	2.4 participle phrase marked off both sides; 2.2 colon → ;
+Ps.143.4	punct	high	\q1 \v 4 Itaque æstuat mihi animus; \q2 mihi mēns penitus attonita est.	2.2 colon between parallel clauses → ;
+Ps.143.5	punct	high	\b \q1 \v 5 Recolō prīsca tempora; \q2 recōgitō tua tot opera, \q2 tuārum manuum facta contemplāns.	2.2 colon between parallel clauses → ;
+Ps.143.7	punct	edge	\q1 \v 7 Properā exaudīre mē, Jōva, \q2 animō dēficientem; \q1 nē mihi tuum vultum abde, \q2 ut fīam quālēs, quī dēscendunt in barathrum.	2.2 colon → ; (high); edge: comma before the relative quī after quālēs (2.4 relative marked off; quālēs quī may be read as one phrase)
+Ps.143.10	punct	high	\q1 \v 10 Docē mē tuam exsequī voluntātem, \q2 tū, quī meus es Deus; \q1 dēdūcat mē tuus bonus spīritus per plānum solum.	2.2 colon leading into nothing → ;
+Ps.143.11	punct	high	\b \q1 \v 11 Propter nōmen tuum, Jōva, \q2 cōnservā mihi vītam; \q1 prō tuā jūstitiā ēripe ex perīculō hanc animam.	2.2 colon between parallel imperatives → ;

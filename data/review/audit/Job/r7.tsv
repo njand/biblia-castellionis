@@ -1,0 +1,30 @@
+id	kinds	confidence	usfm	reason
+Job.25.3	punct	high	\q1 \v 3 cum ejus et agmina sint innumera, \q2 et lūx in nūllum nōn oriātur,	2.2 colon before the main clause (25:4) after the cum clauses → ,
+Job.25.4	punct	high	\q1 \v 4 scīlicet innocēns sit homō apud Deum? \q2 Scīlicet pūrus sit fēminā nātus?	2.5 after ?: a second question, not an alternative → capital
+Job.25.5	punct	high	\q1 \v 5 Cum in ejus oculīs nē lūna quidem splendeat, \q2 neque sīdera niteant,	2.2 colon before the main clause nēdum (25:6) → ,
+Job.26.2	punct	edge	\b \q1 \v 2 “Quemnam tū adjuvās?” inquit. \q2 “Imbēcillum, crēdō, dēfendis, invalidī lacertī.	edge: new sentence after inquit (first sentence complete), colon → . and capital; high: parenthetical crēdō marked off
+Job.26.3	punct	high	\q1 \v 3 Cuinam cōnsulis? Īnsipientī vidēlicet, \q2 et multum acūminis ostendis.	2.5 after ?: the ironic answer is a new sentence → capital
+Job.26.4	punct	high	\q1 \v 4 Cui ōrātiōnem expōnis? \q2 Et apud quem verba facis?	2.5 after ?: a new question, not an alternative → capital
+Job.26.10	punct	edge	\q1 \v 10 Terminum dēfīnīvit aquīs dūrātūrum, \q2 dōnec lūx simul et tenebræ dēficiant.	2.2 colon leading into nothing → . (26:11 a connecting relative, like 26:12 Cujus, 26:13 Quī)
+Job.26.11	punct	edge	\q1 \v 11 Quō increpante labefīunt attonitæ cælī columnæ.	2.5 capital for the connecting relative after 26:10's new full stop
+Job.26.14	punct	high	\q1 \v 14 Atque hæc sunt ejus operum pars, \q2 et quantula portiō ejus audīta est? \q1 Et quis ejus virtūtum tonitrū perspicit?”	2.5 after ?: a new question → capital
+Job.27.3	punct	high	\q1 \v 3 quamdiū dūrābit in mē flātus, \q2 et in nāsō dīvīnum habēbō spīritum,	2.2 colon after the quamdiū clause before the main clause (27:4) → ,
+Job.27.5	punct	high	\q1 \v 5 Absit ā mē, ut ā vōbīs jūs esse fatear; \q2 citius animam agam, quam mihi integritātem dētraham.	2.4 no comma after ut before the nested acc. + inf., none before fatear; 2.2 colon leading into nothing → ;
+Job.27.6	punct	high	\q1 \v 6 Innocentiam meam tenēbō, nec remittam; \q2 nec umquam, dōnec vīvam, mihi mēns erit irreligiōsa.	2.2 colon leading into nothing → ;
+Job.27.14	punct	high	\q1 \v 14 quod sī līberīs abundant, pereunt ferrō, \q2 eōrumque prōgeniēs nōn habet vīctum ad saturitātem.	2.2 colon between the sī clause and its main clause → ,
+Job.27.16	punct	high	\q1 \v 16 Sī argentī congesserit, quanta humus est, \q2 et tantum vestis comparāverit, quanta est argilla,	2.2 colon after the sī clauses before the main clause (27:17) → ,
+Job.27.17	punct	high	\q1 \v 17 quod comparāverit, induet aliquis jūstus, \q2 argentīque particeps erit innocēns.	2.2 colon leading into nothing (27:18 a new sentence) → .
+Job.28.3	punct	high	\q1 \v 3 Tenebrīs impōnitur fīnis, \q2 et quidquid perfectum est, rīmantur, \q2 cālīginis et ātræ noctis gemmās.	2.4 no comma after et before the nested relative
+Job.28.4	punct	high	\q1 \v 4 Dērīvantur ex peregrīnō solō flūmina, \q2 et ignōrāta pedibus, \q2 et quæ caruerant hominibus, vagantur.	2.4 no comma after et before the nested relative
+Job.28.9	para	edge	\b \q1 \v 9 Cautibus adferunt manūs, \q2 ēvertunt ā stirpe montēs,	stanza break: NRSVue breaks here, the Latin returns to the miners after 28:8's full stop (NRSVue's 28:7 break falls inside Castellio's sentence, not taken)
+Job.28.12	punct	high	\b \q1 \v 12 Sed sapientia unde inveniētur? \q2 Et ubinam prūdentiæ locus est?	2.5 after ?: a new question, not an alternative → capital
+Job.28.22	punct	edge	\q1 \v 22 Plūtō lētumque dīcunt \q2 sē ejus quidem audīsse fāmam.	high: no comma before the acc. + inf.; edge: colon → . (contrast with 28:23, where the NRSVue breaks)
+Job.28.23	para,punct	edge	\b \q1 \v 23 Quā sit adeunda, \q2 et quō sit in locō, nōvit Deus,	edge: stanza break as the NRSVue, capital after 28:22's new stop; high: ; before the dependent utpote quī (28:24) → ,
+Job.28.25	punct	high	\q1 \v 25 is, quī et ventō pondus facit, \q2 et aquam mēnsūrā condit,	2.4 relative clause marked off on both sides
+Job.28.26	punct	high	\q1 \v 26 quī et pluviæ lēgem \q2 et fulgentibus tonitruīs viam præscrībit.	4B: no comma in a short et … et list sharing one verb
+Job.28.28	punct	high	\q1 \v 28 hominīque dīxit \q2 Dominī metum esse sapientiam \q2 et maleficiī dēclīnātiōnem prūdentiam.”	2.4 no comma before the acc. + inf., none before et joining two acc. + inf. sharing esse
+Job.29.1	punct	high	\p \v 1 Hæc fātus Jōbus sententiīs ūtī perrēxit in hunc modum:	2.4 no comma between subject and verb (Hæc fātus a two-word participle at the head)
+Job.29.10	punct	edge	\q1 \v 10 Latēbat procerum vōx, \q2 et palātō adhærēbat lingua,	colon before quippe cum + subjunctive (29:11), a dependent clause → , (as quippe quī keeps its comma); edge as the brief also says ; before quippe
+Job.29.12	punct	high	\q1 \v 12 Nam et conquerentēs inopēs līberābam \q2 et adjūtōre carentēs pūpillōs.	4B: no comma in a short et … et list sharing one verb
+Job.29.15	punct	high	\q1 \v 15 Eram ego et cæcīs oculōrum \q2 et claudīs pedum locō.	4B: no comma in a short et … et list sharing one verb
+Job.29.18	punct	high	\b \q1 \v 18 Itaque cōgitābam mē in meō exspīrātūrum nīdō, \q2 et tam diū prōrogātūrum ætātem, quam numerōsa est arēna.	2.4 no comma before the acc. + inf.

@@ -1,0 +1,57 @@
+id	kinds	confidence	usfm	reason
+Ps.19.2	punct	high	\q1 \v 2 Cujus reī cognitiōnem parit diērum noctiumque vicissitūdō, \q2 quasi fundēns ōrātiōnem;	2.2 colon leading into nothing (idque ita …) → ;
+Ps.19.3	punct	high	\q1 \v 3 idque ita, ut nūllus sermō, nūlla lingua sit, \q2 ubi nōn audiātur eōrum vōx,	2.2 colon before the relative quōrum (19:4) → comma
+Ps.19.4	punct	edge	\q1 \v 4 quōrum rēgula\f + \fr 19:4 \ft Versiōnēs antīquæ habent ‘sonus’.\f* ad omnēs terrās, \q2 quōrum ōrātiō ad ultimum pertingat orbem. \q1 In illīs quidem tabernāculum posuit sōlis,	edge: colon before a new main clause with a new subject (God sets the sun's tent; NRSVue stanza break) → . In (; would also do)
+Ps.19.7	punct	high	\b \q1 \v 7 Jōvæ lēx integra animum recreat; \q2 Jōvæ fīdum ōrāculum ex īnfante reddit sapientem.	2.2 colon between parallel clauses → ;
+Ps.19.8	punct	high	\q1 \v 8 Jōvæ mandāta rēcta mentem exhilarant; \q2 Jōvæ pūra disciplīna inlūstrat oculōs;	2.2 colon between parallel clauses → ;; verse-end comma splice before 19:9's parallel clause → ;
+Ps.19.9	punct	high	\q1 \v 9 Jōvæ castus metus perpetuō manet; \q2 Jōvæ sententiæ vēræ simul et æquæ sunt,	2.2 colon between parallel clauses → ;
+Ps.19.10	punct	high	\q1 \v 10 longē et aurō obrizōque jūcundiōrēs \q2 et favōrum dulciōrēs nectare.	2.4 no comma before et joining two predicate phrases of one verb (line ends in nothing)
+Ps.19.13	punct	high	\q1 \v 13 tum etiam ab iīs, quæ volēns commīsī, vindicā tū mē, \q2 nē dominentur in mē; \q1 tum integer erō, \q2 et ā tot peccātīs innocēns.	2.2 colon leading into nothing → ;
+Ps.19.14	punct	high	\q1 \v 14 Macte estō hāc et ōris meī ōrātiōne \q2 et mentis cōgitātiōne, \q2 Jōva meum nūmen atque vindex.	2.4 no comma in a short et … et list (4B); none before atque joining two nouns
+Ps.20.1	punct	high	\q1 \v 1 Exaudiat tē Jōva temporibus adversīs; \q2 prōtegat tē nōmen Deī Jācōbēōrum.	2.2 colon between parallel wishes → ;
+Ps.20.6	punct	high	\b \q1 \v 6 Nunc intellegimus Jōvam, dē suō sānctō cælō exōrātum, \q2 dēfendere ūnctum suum, \q2 salūtāris dextræ suæ vīribus.	2.4 no comma before the accusative and infinitive; participle phrase marked off
+Ps.20.7	punct	high	\q1 \v 7 Aliī currūs, aliī equōs; \q2 at nōs Jōvæ Deī nostrī nōmen memorāmus.	2.2 colon before a contrast (at) → ;
+Ps.20.8	punct	high	\q1 \v 8 Illī subāctī cadent; \q2 at nōs ērēctī cōnsistēmus,	2.2 colon before a contrast (at) → ;
+Ps.20.9	slip,punct	high	\q1 \v 9 Jōvā rēgem dēfendente \q2 et nōs invocantēs exaudiente.	S: ablative absolute needs Jōvā (as 22:28 Jōvā rēgnum tenente; 1738 Ioua); 2.4 no comma before et joining the two participles
+Ps.21.1	punct	high	\q1 \v 1 Jōva, in tuā potentiā gaudet rēx, \q2 inque tuā dēfēnsiōne exsultat majōrem in modum,	2.2 colon before the dependent ut clause (21:2) → comma
+Ps.21.3	punct	high	\q1 \v 3 Nam eum ēgregiīs adfēcistī beneficiīs, \q2 ejusque capitī auream imposuistī corōnam,	2.2 colon before the third coordinated clause (21:4 et … dedistī) → comma
+Ps.21.4	punct	high	\q1 \v 4 et vītam ā tē rogantī \q2 ætātis longitūdinem dedistī perennem.	2.4 no comma after a conjunction before a participle phrase; the dative participle phrase is the verb's object, so no closing comma (line ends in nothing)
+Ps.21.7	punct	high	\q1 \v 7 Nam Jōvā suprēmīque clēmentiā frētus rēx \q2 nōn convellētur.	2.4 no comma before -que joining two nouns; none between subject and verb (line ends in nothing)
+Ps.21.8	punct	high	\b \q1 \v 8 At hostēs tuōs omnēs adsequētur ista manus; \q2 istā dextrā tuōs adversāriōs dēprehendēs;	2.2 colon between parallel clauses → ;
+Ps.21.9	punct	high	\q1 \v 9 eōsque tum, cum īrāsceris, ō Jōva, \q2 quasi in ārdentem redāctōs fornācem, \q1 īrā tuā cōnficiēs, \q2 atque igne cōnsūmēs;	2.2 colon leading into nothing → ;
+Ps.21.13	punct	high	\b \q1 \v 13 Īnsurge, Jōva, cum tuā potentiā; \q2 nōs tuam carminibus virtūtem cantābimus.	2.2 colon leading into nothing → ;
+Ps.22.1	punct	high	\q1 \v 1 Mī Deus, mī Deus, \q2 cūr mē dērelīquistī? \q1 Cūr ā meīs verbīs querulīs remōta salūs est?	2.5 capital after ? (a new question; flag)
+Ps.22.2	punct	high	\q1 \v 2 Ego vocō, mī Deus, interdiū, \q2 nec tū exaudīs; \q1 noctū et quidem sine ūllā intercapēdine.	2.2 colon leading into nothing → ;
+Ps.22.5	punct	high	\q1 \v 5 Tē invocantēs līberātī sunt; \q2 tibi cōnfīdentēs nōn sunt frūstrātī.	2.2 colon between parallel clauses → ;
+Ps.22.6	punct	high	\b \q1 \v 6 At ego vermis sum, nōn homō: \q2 hominum opprobrium et populī contemptus.	2.4 no comma before et joining two nouns (the explaining colon kept)
+Ps.22.14	punct	high	\q1 \v 14 Diffluō ut aqua; \q2 dissolvuntur omnēs artūs meī; \q1 cor mihi mediīs in vīsceribus quasi cēra colliquēscit.	2.2 colons between parallel clauses → ;
+Ps.22.15	punct	high	\q1 \v 15 Ārēscunt tamquam testa vīrēs meæ; \q2 lingua mihi faucibus adhæret; \q2 dēnique tū mē in mortis cinerem redigis.	2.2 colons between parallel clauses → ;
+Ps.22.16	note	edge	\b \q1 \v 16 Circumsistunt enim mē canēs, \q2 mē circumvāllat improbōrum caterva, \q2 quī mihi manūs et pedēs perfōdērunt\f + \fr 22:16 \ft Hebraicē כָּאֲרִי, ‘ut leō’; Castelliō Septuāgintā sequitur.\f*.	R edge: Hebrew 'like a lion (at my hands and feet)', LXX ὤρυξαν; Castellio follows the LXX on a verse read of Christ (candidate in ps-notes-candidates.md, no decision recorded); formula as 2:9
+Ps.22.17	punct	high	\q1 \v 17 Ēnumerāre possem omnia ossa mea; \q2 ipsī mē intuentēs aspiciunt;	comma splice → ;; 2.2 colon leading into nothing → ;
+Ps.22.19	punct	high	\b \q1 \v 19 Tū vērō, Jōva, abesse nōlī; \q2 ō meæ vīrēs, ad succurrendum mihi festīnā;	2.2 colons between parallel imperatives → ;
+Ps.22.21	punct	high	\q1 \v 21 Dēfende mē ab ōre leōnis; \q2 adsere mē ā cornibus monocerōtiīs.	2.2 colon between parallel imperatives → ;
+Ps.22.23	punct	high	\q1 \v 23 Quī Jōvam reverēminī, laudāte eum; \q2 hunc, omnēs Jācōbī posterī, honōrāte; \q2 hunc formīdā, omnis Isrāēlītica prōgeniēs,	2.4 vocatives marked off; 2.2 colons between parallel imperatives → ;; colon before the relative quī (22:24) → comma
+Ps.22.24	punct	high	\q1 \v 24 quī quidem inopum inopiam nōn dēspiciat aut abhorreat, \q1 nec eōs āversētur, \q2 sed clāmantēs exaudiat.	2.2 colon inside the relative clause → comma (; never before a dependent clause)
+Ps.22.26	punct	high	\q1 \v 26 Comedent inopēs ad satietātem; \q2 Jōvam laudābunt ejus studiōsī, \q2 animīsque vīvent in perpetuum.	2.2 colon between parallel clauses → ;
+Ps.22.27	punct	high	\b \q1 \v 27 Jōvæ memorēs ad eum sē convertent omnēs orbis regiōnēs, \q2 et tē cōram omnēs gentium nātiōnēs adōrābunt,	2.2 colon before the ablative absolute of 22:28 → comma
+Ps.22.28	punct	high	\q1 \v 28 Jōvā rēgnum tenente \q2 et gentibus imperante.	2.4 no comma before et joining the two participles of one ablative absolute
+Ps.22.29	punct	high	\q1 \v 29 Comedent, et adōrābunt omnēs orbis opulentī; \q2 eī sē summittent omnēs, quī in pulverem rediguntur;	comma splice → ;; 2.2 colon leading into nothing → ; (two verbs, one subject: comma kept)
+Ps.22.30	punct	high	\q1 \v 30 eōrumque prōgeniēs, quōrum vīta nōn perdūrat, eum colent, \q2 et Dominī fīet in futūrum mentiō;	2.2 colon leading into nothing → ;
+Ps.23.1	punct	high	\q1 \v 1 Pāstor meus est Jōva; \q2 nihil mihi deest.	comma splice → ;; 2.2 verse-final colon where the next verse begins a sentence → .
+Ps.23.2	punct	high	\q1 \v 2 In grāminōsīs pāscuīs mē stabulat; \q2 mē ad tranquillās dūcit aquās,	2.2 colon between parallel clauses → ;
+Ps.23.6	punct	high	\q1 \v 6 Quīn etiam mē bonitās et benignitās, quamdiū vīvam, sequētur, \q2 incolamque Jōvæ domum longō ævō.	2.4 no comma after the conjunction before the subject (the quamdiū clause marked off)
+Ps.24.1	punct	high	\q1 \v 1 Jōvæ est terra, et quidquid eā continētur; \q2 orbis et ejus incolæ.	2.2 colon between parallel clauses → ;; 2.4 no comma before et joining two nouns
+Ps.24.3	punct	high	\b \q1 \v 3 Quis ascendet in montem Jōvæ? \q2 Quis in ejus sacrō locō stābit?	2.5 capital after ? (a new question; flag)
+Ps.24.4	punct	high	\q1 \v 4 Quī et īnsontibus manibus et pūrā mente præditus est, \q2 quī nōn animō suō ad nēquitiam ūtitur, \q2 neque malitiōsē jūrat.	2.4 no comma in a short et … et list (4B); 2.2 colon between parallel relative clauses → comma
+Ps.24.7	punct	high	\q1 \v 7 Attollite, portæ, capita vestra; \q2 efferte vōs, aditūs æternī, \q2 rēx ut glōriōsus intret.	2.4 vocatives marked off; 2.2 colon between parallel imperatives → ;
+Ps.24.8	punct	high	\q1 \v 8 Quis est iste rēx glōriōsus? \q2 Jōva potēns et fortis, \q2 Jōva fortis bellātor.	2.4 no comma before et joining two adjectives
+Ps.24.9	punct	high	\q1 \v 9 Attollite, portæ, capita vestra; \q2 efferte vōs, aditūs æternī, \q2 rēx ut glōriōsus intret.	2.4 vocatives marked off; comma splice between the imperatives → ; (as 24:7)
+Ps.25.2	punct	high	\q2 \v 2 tibi, mī Deus, cōnfīdō; \q1 effice, nē frūstrer, \q2 nē mihi īnsultent hostēs meī.	comma splice before the new imperative → ;
+Ps.25.3	punct	high	\q1 \v 3 Et sānē quīcumque in tē spērant, nōn frūstrantur; \q2 frūstrantur perfidiōsī nēquam.	2.4 no comma after the opening Et sānē before the nested clause; 2.2 colon between contrasting clauses → ;
+Ps.25.5	punct	high	\q1 \v 5 Dīrige mē per tuam vēritātem, mē docēns; \q2 nam tū Deus es meæ salūtis, \q2 in quō perpetuam spem habeō.	2.2 ; before nam
+Ps.25.7	punct	high	\q1 \v 7 Meæ juventūtis peccāta atque dēlicta meminisse nōlī, \q2 ut postulat tua clēmentia; \q1 mementō meī prō bonitāte tuā, Jōva.	2.2 colon between parallel imperatives → ;
+Ps.25.8	punct	high	\b \q1 \v 8 Bonus et æquus est Jōva, \q2 itaque sontēs viam docet;	2.2 colon leading into nothing → ;
+Ps.25.10	punct	high	\q1 \v 10 Omnēs Jōvæ ratiōnēs clēmentia sunt et vēritās iīs, \q2 quī ejus fœdus et ōrācula cōnservant.	2.4 no comma before et joining two nouns of one verb
+Ps.25.14	punct	high	\q1 \v 14 Jōvæ metuentibus patefit ejus arcānum \q2 atque fœdus.	2.4 no comma before atque joining two nouns (line ends in nothing)
+Ps.25.15	punct	high	\q1 \v 15 Jōvam in oculīs semper habeō; \q2 nam is meōs pedēs explicat ex rētibus.	2.2 ; before nam
+Ps.25.17	punct	high	\q1 \v 17 Ingentibus animī premor angōribus; \q2 ēdūc mē ex meīs perīculīs;	2.2 colons leading into nothing → ;

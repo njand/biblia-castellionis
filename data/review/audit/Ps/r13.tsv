@@ -1,0 +1,34 @@
+id	kinds	confidence	usfm	reason
+Ps.87.4	punct	edge	\q1 \v 4 “Cum Ægyptum et Babylōnem apud meōs nōtōs commemorō, \q1 adde Palæstīnam et Tyrum cum Æthiopiā: \q2 ille ibi nātus est.”	2.4 the cum clause takes a comma, not a full stop (adde lowercase); comma → : before the saying (edge)
+Ps.87.5	punct	high	\b \q1 \v 5 Dē Sīōne vērō dīcētur \q2 alium atque alium in eā nātum, \q2 eamque ab ipsō Suprēmō esse conditam.	2.4 no comma before the accusative and infinitive
+Ps.88.8	punct	high	\q1 \v 8 Atque ita meōs ā mē familiārēs aliēnāstī, \q2 ut mē iīs abōminandum reddiderīs; \q2 ita inclūsum, ut exitū caream.	2.2 colon leading into nothing → ;
+Ps.88.11	punct	high	\q1 \v 11 Scīlicet in sepulcrō tua clēmentia, \q2 tua fidēs in interitū prædicētur?	2.5 capital after ? (a new question)
+Ps.88.12	punct	high	\q1 \v 12 Scīlicet tua mīrācula in tenebrīs, \q2 tua jūstitia in oblīviōnis terrā cognōscātur?	2.5 capital after ? (a new question)
+Ps.88.16	punct	edge	\q1 \v 16 Tuæ mē īræ obruunt, \q2 tuæ pervādunt formīdinēs,	88:17's participles and 88:18's cum clause have no verb of their own: the sentence runs on (full stop → ,)
+Ps.88.17	punct	edge	\q1 \v 17 undātim circumdantēs adsiduē, \q2 et simul obsidentēs,	runs on from 88:16 (lowercase); full stop → , before 88:18's cum clause
+Ps.88.18	punct	edge	\q1 \v 18 cum tū ā mē amīcōs necessāriōsque remōverīs, \q2 familiārēsque meī dēlitēscant.	the cum clause hangs on 88:16–17 (lowercase)
+Ps.89.2	punct	high	\q1 \v 2 Etenim cōgitō tuam clēmentiam perpetuō prōpāgandam, \q2 quī tuam fidem cælīs in ipsīs cōnstituerīs hunc in modum:	2.2 speech with no inquit follows (hunc in modum): colon
+Ps.89.3	punct	high	\b \q1 \v 3 “Percussī fœdus cum dēlēctō meō, \q2 sīc jūrāns Dāvīdī, meō cultōrī:	2.2 sīc jūrāns leads into the oath quoted in 89:4: colon
+Ps.89.6	punct	high	\q1 \v 6 Nam quis in æthere cum Jōvā comparandus? \q2 Quis Jōvæ similis est in genere dīvōrum?	2.5 capital after ? (a new question)
+Ps.89.11	punct	high	\q1 \v 11 Tuī sunt cælī, tua et tellūs; \q2 mundum tū, et quidquid eō continētur, fundāvistī.	2.2 colon between parallel clauses → ;
+Ps.89.12	punct	high	\q1 \v 12 Aquilōnem tū dextramque creāvistī; \q2 in tuō nōmine ovant Tābōr et Hermōn.	2.2 colon between parallel clauses → ;
+Ps.89.14	punct	high	\q1 \v 14 Tuum solium jūstitiā et æquitāte aptum est; \q2 tibi præstō adsunt benignitās atque fidēs.	2.2 colon between parallel clauses → ;
+Ps.89.15	punct	edge	\b \q1 \v 15 Beātus populus, quī tē, Jōva, cantāre nōrunt, \q2 in tuī vultūs lūmine gradientēs,	vocative Jōva marked off (high); full stop → , as 89:16's quī clause continues the relative (edge)
+Ps.89.16	punct	edge	\q1 \v 16 quī in tuō nōmine gestiunt adsiduē, \q2 in tuā sēsē jactantēs jūstitiā.	a second relative on populus (89:15): lowercase (edge)
+Ps.89.24	punct	high	\q1 \v 24 tantāque eum fidē prōsequar et benignitāte, \q2 ut in meō nūmine ejus cornū ēvehātur.	2.4 no comma before et joining two nouns under one verb
+Ps.89.29	punct	high	\q1 \v 29 Et ejus sēmen in æternum, \q2 ejus solium, dum cælī dūrābunt, prōpāgābō.	2.2 verse-final colon leading into nothing; 89:30 Quod sī begins a sentence
+Ps.89.30	punct	high	\b \q1 \v 30 Quod sī ex eō prōgnātī, relictā meā lēge, \q2 nōn sē gesserint, ut meæ sententiæ postulant,	2.5 capital Quod (new sentence, also keeps the \b at a sentence start); colon before the next sī clause → ,
+Ps.89.31	punct	high	\q1 \v 31 sī profānātīs meīs placitīs, \q2 mea præcepta nōn cōnservāverint,	no comma after sī before the ablative absolute; colon before the main clause (89:32) → ,
+Ps.89.46	punct	high	\q1 \v 46 Quousque tandem, Jōva, latēbis, \q2 īrā istā quasi igne flagrāns?	2.4 vocative marked off
+Ps.89.48	punct	edge	\q1 \v 48 Quis homō vīvit, quī nōn sit mortem sēnsūrus, \q2 quī sit animam suam ab orcō vindicātūrus?	the second quī + subjunctive is a relative on homō, the same question: ? → ,
+Ps.90.9	punct	high	\q1 \v 9 Etenim tōta ætās nostra, īrātō tē, cēdit; \q2 fīnīmus annōs nostrōs dictō citius.	2.2 colon between parallel clauses → ;
+Ps.90.10	punct	edge	\q1 \v 10 Ætātis nostræ spatium septuāgintā terminātur annīs, \q2 aut ut sit bona valētūdō, octōgintā, \q1 quōrum tamen potissima pars labōrēs sunt et incommoda; \q2 tam celerī sectiōne āvolāmus.	brackets round ut sit bona valētūdō → commas, none after aut (edge); colons → , (aut … octōgintā; before the relative quōrum) and ; ; no comma before et incommoda
+Ps.90.13	punct	high	\b \q1 \v 13 Reconciliāre, Jōva, quid differs? \q2 Et plācāre tuīs.	2.5 capital after ? (a new command)
+Ps.90.15	punct	high	\q1 \v 15 Exhilarā nōs prō tempore, quō nōs adflīgis; \q2 prō annīs, quibus malum patimur.	2.2 colon leading into nothing → ; (members with commas of their own)
+Ps.91.2	punct	high	\q1 \v 2 statue Jōvam tibi esse fīdūciam arcemque \q2 et Deum, cui cōnfīdās.	2.4 no comma before the accusative and infinitive, nor inside fīdūciam arcemque et Deum
+Ps.91.5	punct	edge	\q1 \v 5 Nōn tū nocturnōs terrōrēs, \q2 nōn volucrēs interdiū sagittās formīdābis,	91:6 continues formīdābis's objects: full stop → ,
+Ps.91.6	punct	edge	\q1 \v 6 nōn pestem in cālīgine pervādentem, \q2 nōn merīdiē grassantem luem.	objects of 91:5's formīdābis: lowercase
+Ps.91.11	punct	high	\q1 \v 11 Nam dē tē suīs mandābit angelīs, \q2 ut tē, quōcumque pergēs, tueantur,	2.3 colon before the relative clause of 91:12 → ,
+Ps.91.13	punct	high	\q1 \v 13 Pardōs pervādēs et aspidēs; \q2 leōnēs conculcābis et dracōnēs.	2.2 colon → ;; 2.4 no comma before et joining two objects
+Ps.91.14	punct	high	\b \q1 \v 14 “Quoniam meī percupidus est, eum līberābō; \q2 eum prōtegam, quī meum nōmen agnōscat,	2.2 colon between parallel clauses → ;
+Ps.91.15	punct	high	\q1 \v 15 et ab eō invocātus exōrābor; \q1 eī in adversīs aderō, \q2 eum līberāns et honōrāns.	2.2 colon between parallel clauses → ;

@@ -1,0 +1,28 @@
+id	kinds	confidence	usfm	reason
+Job.30.11	punct	high	\q1 \v 11 Quoniam Deus, laxātō nervō, mē adflīxit,	2.2 colon after the quoniam clause before its main clause (30:12) → ,
+Job.30.16	punct	high	\q1 \v 16 Itaque versat sēsē meus animus; \q2 mē misera invāsēre tempora.	2.2 colon leading into nothing → ;
+Job.30.20	punct	high	\b \q1 \v 20 Ad tē sī queror, nōn exaudīs mē; \q2 sīn stō, contemplāris mē;	2.2 colons leading into nothing (sī … sīn contrast; 30:21 a further clause) → ;
+Job.30.22	punct	high	\q1 \v 22 Mē sublātum ventō imposuistī, \q2 et nē prōficiam, dissolvistī.	2.4 no comma after et before the nested nē clause
+Job.30.24	punct	high	\b \q1 \v 24 Et certē nōn adferet ille manum tumulīs, \q2 carēbuntque, quōs dederit exitiō, querimōniā.	2.4 relative clause marked off
+Job.30.25	punct	high	\q1 \v 25 Equidem eōs dēflēvī, quōrum erant dūra tempora; \q2 pauperum vicem animō doluī.	2.2 colon leading into nothing → ;
+Job.30.30	punct	high	\q1 \v 30 Mihi præ æstū et pellis nigrat \q2 et membra æstuant;	2.2 colon leading into nothing (30:31 a parallel clause) → ;
+Job.31.5	punct	high	\b \q1 \v 5 Sī mē gessī nēquiter, \q2 et ad fraudem pedibus festīnāvī,	2.2 colon after the sī clause before its main clause (31:6) → ,
+Job.31.7	punct	high	\q1 \v 7 Sī gressū dē viā dēflexī, \q2 et oculōs meōs mente secūtus sum, \q2 aut adhæsit manibus meīs macula,	2.2 colon after the sī clauses before the main clause (31:8) → ,
+Job.31.8	punct	high	\q1 \v 8 quod sēmināverō, comedant aliī, \q2 meīque fētūs ērādīcentur.	2.4 relative clause marked off (as 27:17 quod comparāverit,)
+Job.31.9	punct	high	\b \q1 \v 9 Sī mentem habuī ad mulierēs prōclīvem, \q2 aut prō foribus alterīus īnsidiātus sum,	2.2 colon after the sī clauses before the main clause (31:10) → ,
+Job.31.12	punct	high	\q1 \v 12 est, inquam, ignis ad interitum usque edāx, \q2 quī omnem meum prōventum exstirpāret.	2.3 ; before a relative clause → ,
+Job.31.13	punct	high	\b \q1 \v 13 Sī servī aut ancillæ meæ jūs dētrectāvī, \q2 cum mēcum contenderent,	2.2 colon after the sī clause before its main clause (31:14) → ,
+Job.31.21	punct	high	\q1 \v 21 sī attulī pūpillō manūs, \q2 quod vidērem habēre mē præsidium in senātū,	2.4 no comma before the acc. + inf.; 2.2 colon after the sī clauses before the main clause (31:22) → ,
+Job.31.25	punct	high	\q1 \v 25 Nōn sum lætātus habēre mē multās opēs \q2 grandemque facultātem comparāsse.	2.4 no comma before the acc. + inf., none before -que joining the two infinitives
+Job.31.26	punct	high	\q1 \v 26 Sī splendentem sōlem, \q2 sī præclārē incēdentem lūnam vīdī,	2.2 colon after the sī clause before its main clause (31:27) → ,
+Job.31.30	punct	high	\q1 \v 30 neque commīsī, ut ita meō palātō peccārem, \q2 illīus ut vītæ imprecārer,	2.2 colon before the dependent quamvīs clause (31:31) → ,
+Job.31.32	punct	high	\q1 \v 32 Forīs nōn pernoctāvēre peregrīnī; \q2 forēs meās viātōribus patefēcī.	2.2 colon leading into nothing → ;
+Job.31.35	punct	edge	\b \q1 \v 35 Utinam ille mē audiat; \q2 mea quidem cupiditās est, \q1 ut mēcum disputet omnipotēns, \q2 cōdicem scrībente ipsō adversāriō meō;	high: mid-verse colon leading into nothing → ;. edge: verse-final colon → ; before 31:36's affirmative nē (= nae, Hebrew 'surely I would carry it'), a new main clause
+Job.31.39	punct	high	\q1 \v 39 sī vīrēs ejus sine pecūniā comēdī, \q2 aut ejus dominōrum animōs vexāvī,	2.2 colon after the sī clauses before the main clause (31:40) → ,
+Job.32.1	punct	high	\p \v 1 Hīc cum trēs illī virī cum Jōbō disputāre dēsiissent, quoniam sibi innocēns esse vidērētur,	2.3 ; before the dependent quoniam clause → ,; 2.2 colon before the main clause (32:2) → ,
+Job.32.2	punct,form	edge	\v 2 indignātus est Elīus, Barachēlis fīlius Būzīta, ex cognātiōne Rāmiā, et indignātus est tum in Jōbum, quī suam causam jūstiōrem esse contenderet quam Deī,	high: no comma before comparative quam. edge: detached apposition Barachēlis fīlius Būzīta marked off (as Jōhannēs, Zebedæī fīlius); form: rāmiā → Rāmiā, adjective from the name Ram (cf. Hīrāmicā 1 Kgs 10:22), case slip?
+Job.32.5	punct	edge	\v 5 Sed cum vidēret Elīus, Barachēlis fīlius Būzīta, illōs trēs virōs nihil habēre, quod contrādīcerent, indignātus sīc contrā verba fēcit:	high: colon after the cum clause before the main clause → ,; the speech heading ends in a colon, the speech opening at 32:6 (as 4:1 verba fēcit in hanc sententiam:). edge: apposition marked off as 32:2
+Job.32.6	punct	high	\b \q1 \v 6 “Ego nātū minimus, \q2 vōs grandiōrēs estis; \q1 quæ causa fuit, ut dubitāverim, \q2 veritus meam vōbīs aperīre sententiam.	2.2 colon leading into nothing (a connecting relative) → ;
+Job.32.13	punct	high	\q1 \v 13 nē forte dīcātis invēnisse vōs sapientiam, \q2 eum ā Deō persequendum esse, nōn ab hominibus.	2.4 no comma before the acc. + inf.
+Job.32.16	punct	high	\q1 \v 16 Et quia sīc, ut exspectābam, nōn loquuntur, \q2 sed cessantēs nihil jam contrādīcunt,	2.2 colon after the quia clause before its main clause (32:17) → ,
+Job.32.21	punct	high	\q1 \v 21 Neque vērō cujusquam ratiōnem habēbō, \q2 nec ūllī hominī indulgēbō, \q1 quippe indulgendī nescius;	2.2 colon leading into nothing (aliōquī, 32:22) → ;

@@ -1,0 +1,51 @@
+id	kinds	confidence	usfm	reason
+Ps.45.1	punct	high	\q1 \v 1 Dictat meus animus ēlegantem ōrātiōnem; \q2 ēloquor ego meum opus rēgī, \q2 linguā ūtēns prō stilō vēlōcis notāriī.	2.2 colon between parallel clauses → ;
+Ps.45.2	punct	high	\q1 \v 2 Tū generis hominum fōrmōsissimus, \q2 labra habēs grātiā perfūsa; \q2 ergō tibi favet Deus in perpetuum.	2.2 colon before a consequence (ergō) → ;
+Ps.45.4	punct	high	\q1 \v 4 Atque istā gravitāte fēlīciter invehere, \q2 fideī et tam mītis jūstitiæ ergō; \q2 et tua tibi dextra rēs ostendet stupendās,	2.2 colon leading into nothing → ;
+Ps.45.5	punct	edge	\q1 \v 5 tēla ista acūta, populīs tibi succumbentibus, \q2 in hostium rēgis corda dīrigendō.	paren flag: brackets round the ablative absolute → commas (edge)
+Ps.45.7	punct	high	\q1 \v 7 Jūstitiam amās, perōsus impietātem; \q1 proptereā Deus, tuus Deus, oleō tē lætificō potius inūnxit \q2 quam tuōs sociōs.	2.4 participle phrase marked off; 2.2 colon before consequence → ;; no comma before comparative quam
+Ps.45.9	punct	high	\q1 \v 9 Rēgiæ puellæ tibi sunt in dēliciīs; \q2 adstat tibi ad dextram aurō Ophīriō exōrnāta spōnsa.	2.2 colon between parallel clauses → ;
+Ps.45.10	punct	high	\b \q1 \v 10 Audī, puella, vidē, ut aurem præbeās, \q2 et tuōs populārēs patriamque oblīvīscāre domum;	2.2 verse-final colon leading into nothing → ; (45:11 et … capiētur rēx)
+Ps.45.11	punct	high	\q1 \v 11 et tuæ pulchritūdinis amōre capiētur rēx; \q2 is enim tuus est dominus tibi colendus.	2.2 ; before enim
+Ps.45.13	punct	high	\b \q1 \v 13 Omnis puellæ rēgiæ splendor est intimus, \q2 veste aurō segmentātā.	2.2 verse-final colon leading into nothing → . (45:14 begins a sentence)
+Ps.45.14	punct	high	\q1 \v 14 Ea dūcitur ad tē, ō rēx, in vestibus phrygiīs, \q2 eamque sequentēs virginēs, ejus amīcæ, tibi addūcuntur.	2.5 capital after 45:13's new full stop; apposition ejus amīcæ marked off (no lone comma between subject and verb)
+Ps.45.16	punct	high	\b \q1 \v 16 Parentibus tuīs succēdent tuī līberī, quōs tōtō orbe prīncipēs cōnstituās.	2.4 comma before the relative clause
+Ps.46.2	punct	high	\q1 \v 2 Itaque nōn metuēmus, \q2 licet terra moveātur, \q1 et montēs in medium mare trānsferantur,	2.2 verse-final colon → comma: 46:3 turbentur continues the licet clause
+Ps.46.4	para	edge	\b \q1 \v 4 Dīvīnam quidem urbem, sacrum suprēmī domicilium, \q2 suus dēlectābit amnis fluviī.	edge: stanza break after Sēla, where the Latin turns to the city; NRSVue breaks here
+Ps.46.5	punct	edge	\q1 \v 5 Quæ, cum in eā versētur Deus, nōn commovēbitur, \q2 Deō eī mātūrē succurrente.	paren flag: brackets round the cum clause → commas (edge)
+Ps.46.8	para	edge	\b \q1 \v 8 Adeste, contemplāminī Jōvæ opera, \q2 quam stupenda ēdat in terrīs.	edge: stanza break after the Sēla refrain; NRSVue breaks here
+Ps.47.2	para	edge	\q1 \v 2 Nam Jōva suprēmus terribilis est, \q2 rēx magnus in tōtō orbe terrārum,	edge: break removed: Nam gives the reason for 47:1, NRSVue has none
+Ps.47.5	para	edge	\b \q1 \v 5 Ascendit cum jūbilātiōne Deus, \q2 Jōva cum tubæ sonitū.	edge: stanza break after Sēla, where the Latin turns; NRSVue breaks here
+Ps.47.7	punct	high	\q1 \v 7 Nam rēx est tōtīus orbis Deus; \q2 cantāte scītē.	comma splice between main clauses → ;
+Ps.48.8	punct	high	\b \q1 \v 8 Quālia audīvimus, tālia vidēmus in urbe Jōvæ armipotentis, \q1 in urbe Deī nostrī; \q2 eam Deus condit in æternum. Sēla.	comma splice between main clauses → ;
+Ps.48.12	punct	high	\b \q1 \v 12 Circuīte et circumdate Sīōnem; \q2 numerāte turrēs ejus.	2.4 no comma before et joining two verbs with one object; 2.2 colon between parallel imperatives → ;
+Ps.49.1	punct	high	\q1 \v 1 Audīte hoc, nātiōnēs omnēs; \q2 attendite, omnēs orbis incolæ,	2.2 colon between parallel imperatives → ;; verse-final colon → comma (49:2 continues the vocative)
+Ps.49.2	punct	edge	\q1 \v 2 obscūrī juxtā ac inlūstrēs, \q2 dīvitēs æquē ac pauperēs:	edge: verse-final comma → colon before 49:3, the hoc the address announces
+Ps.49.6	punct	edge	\q1 \v 6 Quī suīs fīdunt opibus, \q2 et in suārum abundantiā dīvitiārum glōriantur,	edge: the relative clause is the subject of 49:7 nōn rediment; full stop → comma
+Ps.49.7	punct	edge	\q1 \v 7 nōn rediment alius alium, \q2 nōn suæ redēmptiōnis pretium Deō solvent:	edge: lowercase, continuing 49:6's sentence; colon kept (explanation in 49:8)
+Ps.49.8	punct	high	\q1 \v 8 tantī est cujusque animæ redēmptiō, \q2 ut quis æternum dūret,	verse-final . → comma: 49:9 vīvat (subjunctive) continues the ut clause
+Ps.49.9	punct	high	\q1 \v 9 iterumque perpetuō vīvat, \q2 nōn passūrus interitum.	2.5 lowercase: continues 49:8's ut clause
+Ps.49.10	punct	high	\b \q1 \v 10 Appāret enim sapientēs simul et stultōs fatuōsque morī atque perīre, \q2 aliīs suās relinquentēs opēs.	2.4 no comma before the accusative and infinitive
+Ps.49.11	punct	high	\q1 \v 11 Cōgitant illī quidem\f + \fr 49:11 \ft Versiōnēs antīquæ habent ‘sepulcra eōrum domūs eōrum in æternum’.\f* suās domōs æternās fore, \q2 suāque domicilia in aliās atque aliās ætātēs dūrātūra, \q2 terrās ex suīs appellantēs nōminibus.	2.4 no comma before the accusative and infinitive
+Ps.49.16	para	edge	\b \q1 \v 16 Nē metue, sī quis dīves sit, \q2 domumque multī splendōris habeat.	edge: stanza break where the Latin turns to address the hearer; NRSVue breaks here
+Ps.49.17	punct	high	\q1 \v 17 Nam in morte nōn auferet quidquam; \q2 nōn eum sua sequētur deorsum glōria.	comma splice between main clauses → ;
+Ps.49.18	punct	high	\q1 \v 18 Placent illī quidem sibi in hāc vītā, \q2 et sī tū tibi indulgeās, laudant.	no comma after a conjunction before a nested clause
+Ps.50.2	punct	high	\q1 \v 2 Ex Sīōne, cujus perfecta pulchritūdō est, \q2 Deus exsistet;	2.2 verse-final colon leading into a parallel clause → ;
+Ps.50.4	punct	high	\q1 \v 4 Vocābit supernē cælōs atque terrās, \q2 ad suōs jūdicandōs:	2.2 speech with no inquit (50:5) takes a colon
+Ps.50.7	para	edge	\b \q1 \v 7 “Audī, mī populus, inquiet, dum loquor, \q2 Isrāēlīta, dum tē commonefaciō, \q2 Deus, Deus ego tuus.	edge: stanza break where God's speech begins; NRSVue breaks here
+Ps.50.12	punct	high	\q1 \v 12 Quod sī ēsurīrem, nōn id tibi dīcerem, \q2 meus cum sit mundus et quidquid eō continētur.	2.4 no comma before et joining two subjects of one verb
+Ps.50.15	slip,punct	high	\q1 \v 15 Tum mē rērum adversārum tempore invocātō; \q2 et ego tē ita dēfendam, ut tū mē honōrēs.” \b	S: stray backslash (text/PSA.usfm line 2095 reads \q1, a doubled backslash) dropped; 2.2 colon → ;; speech ends: ; → .
+Ps.50.16	punct	edge	\q1 \v 16 Impium autem sīc adloquētur Deus: \q2 “Quōrsum tū mea narrās īnstitūta, \q2 meumque fœdus in ōre habēs,	2.5 capital: new sentence after the speech closes; edge: ? moved to 50:17, whose cum clause belongs to the question
+Ps.50.17	punct	edge	\q1 \v 17 cum disciplīnam exōsus, \q2 mea dicta post tergum rejiciās?	edge: the question ends here (? from 50:16)
+Ps.50.18	punct	high	\q1 \v 18 Sī fūrem cōnspexistī, curris cum eō; \q2 et cum adulterīs habēs commercium.	2.2 colon leading into nothing → ;
+Ps.50.21	punct	high	\q1 \v 21 Et ista, mē dissimulante, faciēns, \q2 arbitrāris mē tuī fore similem; \q1 ego vērō coarguam, \q2 et præsentem convincam.	2.4 no comma before the accusative and infinitive; 2.2 colon before a contrast → ;
+Ps.50.23	punct	high	\q1 \v 23 Quī grātiīs agendīs sacrificat, is mē honōrat; \q2 hāc viā quī graditur, \q2 huic ego dīvīnam salūtem præstābō.”	2.2 colon between parallel clauses → ;
+Ps.51.4	punct	high	\q1 \v 4 In tē, in sōlum tē peccāvī, \q2 tēque offendī, \q1 ut dictōrum tuōrum æquitās \q2 jūdiciīque pūritās appāreat.	2.4 no comma before -que joining two subjects of one verb
+Ps.51.7	punct	high	\q1 \v 7 Expiā mē hyssōpō, et pūrus erō; \q2 ablue mē, et erō nive candidior.	2.2 colon between parallel clauses → ;
+Ps.51.8	punct	high	\q1 \v 8 Nūntiā mihi lætitiam atque voluptātem; \q2 exsultent contūsa ā tē membra.	2.2 colon between parallel clauses → ;
+Ps.51.11	punct	high	\q1 \v 11 Nē mē ā tuō cōnspectū rejice; \q2 nēve mihi tuum sānctum spīritum aufer.	2.2 colon between parallel imperatives → ;
+Ps.51.14	punct	high	\b \q1 \v 14 Vindicā mē ā sanguine, Deus, \q2 Deus meæ salūtis; \q2 mea lingua tuam modulābitur jūstitiam.	2.2 colon before a consequence → ;
+Ps.51.16	punct	high	\q1 \v 16 Nōn enim sacrificiō dēlectāris, ut id exhibeam; \q2 nōn tibi acceptæ sunt victimæ.	2.2 colon between parallel clauses → ;
+Ps.51.17	punct	high	\q1 \v 17 Dīvīna sacrificia sunt frāctus spīritus; \q2 frāctam adflīctamque mentem tū, Deus, nōn dēspicis.	2.2 colon between parallel clauses → ;
+Ps.51.18	punct	high	\b \q1 \v 18 Benefac prō tuō favōre Sīōnī; \q2 cōnstrue mūrōs Hierosolymæ.	2.2 colon between parallel imperatives → ;
+Ps.51.19	punct	high	\q1 \v 19 Tunc jūstīs sacrificiīs, \q2 victimīs et solidā rē dīvīnā dēlectābere; \q2 tunc immolābuntur ad āram tuam taurī.	2.4 no comma before et ending a list; 2.2 colon between parallel clauses → ;

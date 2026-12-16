@@ -1,0 +1,18 @@
+id	kinds	confidence	usfm	reason
+Job.37.5	punct	high	\q1 \v 5 Intonat Deus suā vōce mīrificē; \q2 majōra facit, quam ut ea perspicere possīmus.	2.2 colon leading into a parallel clause, no speech or list → ;
+Job.37.17	punct	high	\q1 \v 17 aut quō pactō tua vestīmenta caleant, \q2 illō terrās ab austrō quiētās reddente?	2.5 aut continues 37:16's Nostīne (the alternative of the same question) → lowercase
+Job.37.22	punct	edge	\q1 \v 22 veniente ā septentriōnibus aurō, \q2 Deī terribilis est majestās.	2.4 the Cum clause of 37:21 has no main clause until Deī terribilis est majestās; full stop → , (1738 prints the stop; edge)
+Job.37.23	punct	high	\q1 \v 23 Omnipotēns is est, quem invenīre nōn possīmus: \q2 vīribus, æquitāte et jūstitiæ præstantiā tantus, \q1 ut respondēre nōn dēbeat.	2.4 no comma before et in A, B et C
+Job.38.1	punct	high	\p \v 1 Tum Jōva Jōbō ex turbine sīc respondit:	2.2 speech with no inquit takes a colon (decision 101), as 40:1
+Job.38.4	punct	high	\q1 \v 4 Ubi erās, fundante mē terram? \q2 Expōne, sī eā ērudītiōne es.	2.5 new sentence (imperative) after ? → capital
+Job.38.5	punct	high	\q1 \v 5 Quis eī dīmēnsiōnēs adhibuit, sī nōstī? \q2 Quis in eam rēgulam intendit?	2.5 new question after ? → capital
+Job.38.11	punct	high	\q1 \v 11 ‘Hūcusque nōn ulterius veniēs; \q2 et hīc pōnet tuōrum flūctuum altitūdō.’	2.2 colon leading into nothing → ;
+Job.38.12	punct	edge	\b \q1 \v 12 An ætāte tuā mātūtīnō præcēpistī? \q2 Suum aurōræ locum adsignāstī,	2.5 new question after ? → Suum (high); the final ? → , since 38:13's ut clause depends on adsignāstī and the question ends there (edge)
+Job.38.18	punct	high	\q1 \v 18 Num ipsam adeō terræ amplitūdinem perspexistī? \q2 Indicā, sī hoc tōtum nōstī.	2.5 new sentence (imperative) after ? → capital
+Job.38.20	punct	high	\q1 \v 20 Ut eās fīnibus suīs comprehendās, \q2 et quibus ad eārum domicilium sēmitīs īrī possit, teneās?	2.4 no comma after et before the nested clause
+Job.38.26	punct	edge	\q1 \v 26 pluendō in dēsertam terram, \q2 in quā nūllī sint hominēs,	inner ? → , : the gerunds of 38:27 continue the same question (edge)
+Job.38.27	punct	edge	\q1 \v 27 inculta vāstaque satiandō, \q2 et terræ redditum germinandō?	2.5 continuation of 38:25's question → lowercase (with 38:26; edge)
+Job.38.36	punct	high	\b \q1 \v 36 Quis in pectoribus sapientiam posuit? \q2 Quis conlocāvit in præcordiīs prūdentiam?	2.5 new question after ? → capital
+Job.38.39	punct	high	\b \q1 \v 39 Num tū leænæ prædam vēnāberis, \q2 et juvenum leōnum appetītum explēbis,	2.2 colon before the dependent cum clause (38:40) → ,
+Job.39.15	punct	high	\q1 \v 15 nōn cōgitāns ea pedibus conculcātum \q2 et ā terrestribus bēstiīs comminūtum īrī:	2.4 no comma before the accusative and infinitive
+Job.39.30	punct	high	\q1 \v 30 lambendumque suīs pullīs sanguinem præbet; \q2 et ubi sunt cadāvera, ibi adest.”	2.4 no comma after et before the nested ubi clause
