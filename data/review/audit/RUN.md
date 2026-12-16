@@ -513,3 +513,135 @@ save after each chapter; three-line reply).
 - r1 (1–3) done: 34 rows (edge: \p 1:5, 1:21; brackets → commas 1:9–11, 3:6; the 3:13 letter in three paragraphs as Addition B); no slips; notes 3:13 checked; 3:13 letter *decimō tertiō* (Brenton: fourteenth) is as read on the page (609/0/49 *decimo tertio die mensis duodeci-*), Castellio's with the Hebrew, no note.
 - Proposals: 102 items (1 slip 9:30 *officiōsē*, 82 more standing, 19 edge 84–102); item 93 (5:8) Apply line made unique (`tū rēx,`); check 259 ok; 1–83 applied (130 ok), gold rebuilt, tests OK, doubled marks 0. Edge recommendation: accept all.
 - 2026-12-15 Nathan: "Accept them". Edges 84–102 applied (129 ok), Decision filled; tests OK, doubled marks 0, check 248 already + 10 missing (chained) + 1 ok, `build Esth --only site` OK. HUMAN row 125.
+
+## Job
+
+- 2026-12-15 23:10 UTC window 41% at 35 min after the 22:30 reset (line ~11%): Nathan "Remember to pace yourself. No more than 19% usage per hour." The Nehemiah and Esther readers ran in parallel against that rule; from here one reader at a time on the 19%/hour line. Flags (after ? 33, name 2, note 11, note opening 1, paren 2, trace 18), 42 packets (433 kB). Brief brief_job.md (verse rules, speeches quoted, stanza breaks edge). Readers planned one at a time: r1 1–4, r2 5–8, r3 9–12, r4 13–16, r5 17–20, r6 21–24, r7 25–29, r8 30–32, r9 33–36, r10 37–39, r11 40–42. First launch when under the line (~00:40).
+- 02:51 UTC: readers 1–3 (chapters 1–12) launched together on Nathan's "aim for 98% before the reset" (usage 83%, reset 03:30).
+- 02:56 UTC: r1 42 rows (1–4, no slips), r2 29 (5–8; slip 7:9 *cōnsūmptā*→*cōnsūmpta*; 6:14 *dēferunt* to read on leaf 622), r3 56 (9–12; 11:7 *Tunc* vs Wikisource *Tune*, to read on leaf 625). Usage 91%; nothing more this window (Nathan: "Pace yourself"). Next: r4 after the 03:30 reset, one at a time on the 19%/hour line.
+- 03:46 UTC: window reset 03:30; usage 5%; r4 (13–16) launched alone.
+- 03:47 UTC: read on the page (archive.org 1738, crops in sources/archive/crops/job-zoom-*): leaf 622 col 0 line 13 prints *deſerunt* (long ſ, no crossbar; *fit* above has one): phase 1 misread *deferunt*, so text/ 6:14 *dēferunt*→*dēserunt* (slip) and text/orig/ *deferunt*→*deserunt* (orig fix, job-orig-fixes.md). Leaf 625 col 0 line 38 prints *Tunc* (c clear): a 1738 misprint for *Tune* (Wikisource *Tune*; the question with *aut*), kept in text/orig/, the edited text 11:7 *Tunc*→*Tūne* (slip).
+- 03:50 UTC: r4 51 rows (13–16; no slips; edge 15:34 *numāria*→*nummāria*). Usage 8%, line ~6%: r5 at ~04:20.
+- 04:19 UTC: usage 8% (line ~16%); r5 (17–20) launched.
+- 04:23 UTC: r5 31 rows (17–20; no slips; 5 edge). Usage 10% (line ~17%); r6 (21–24) launched.
+- 04:27 UTC: r6 42 rows (21–24; no slips; 4 edge, two open questions in r6.md). Usage 12% (line ~18%); r7 (25–29) launched.
+- 04:30 UTC: r7 29 rows (25–29; no slips; edge 26:2, 26:10–11, 28:9/28:23 \b, 29:10; 28:16 *ophīreō* and 28:19 æthiopicus lowercase, against *Ophīriēnsis* elsewhere). Usage 14% (line ~19%); r8 (30–32) launched.
+- Capitals: the edition writes *Æthiop-* with a capital 43 times of 44 and *Ophīriēnsis*; so 28:16 *ophīreō*→*Ophīreō* and 28:19 *æthiopicus*→*Æthiopicus* go with the standing items.
+- 04:34 UTC: r8 27 rows (30–32; no certain slips; edge 31:35, 32:2/32:5 apposition, 32:2 *rāmiā*→*Rāmiā*). 30:17 *īnfēstor*: the edition has *īnfest-* about 100 times, *īnfēst-* 4 (Job 30:17 and three others; W īnfestō, Gaffiot īnfēstō): an edition-wide macron call, edge. Usage 16% (line ~20%); r9 (33–36) launched.
+- 04:38 UTC: r9 42 rows (33–36; no slips; edge 34:7, 35:10). Usage 18% (line ~21%); r10 (37–39) launched.
+- 04:40 UTC: r10 17 rows (37–39; no slips; edge 37:22, 38:12, 38:26–27). Usage 19% (line ~22%); r11 (40–42) launched.
+- 04:44 UTC: r11 26 rows (40–42; no slips; edge 41:9→41:10 \b, 41:14, 42:9, 42:12). All eleven readers done; rz (Claude: 6:14, 11:7 slips read on the page; 28:16, 28:19 capitals).
+- 04:45 UTC: proposals built (396 items: 1–3 slips, 4–328 punctuation, 329–332 paragraphs, 333–396 edges; 501 Apply lines ok); 1–332 applied; tests OK, doubled marks 0, site built. Edge recommendation written (accept all but 336, 4:7 keeps its ?); job-orig-fixes.md (6:14 text/orig) pending.
+- 04:50 UTC: Nathan "Accept them": edges 333–396 applied but 336 (rejected; 4:7 keeps its ?); job-orig-fixes.md applied to text/orig/ (6:14 *deserunt*). HUMAN row 126; editions bullet. Then Nathan: "Work through the whole night, pacing yourself. Accept any recommendations you propose, and proceed to the next books." and "Do not use more than 19% quota per hour."
+
+## Psalms
+
+- 04:51 UTC: flags (after ? 46, doubled 2, name 10, note 60, note opening 5, paren 16, trace 23), 151 packets (1.4 MB). Brief brief_ps.md (from Job's; titles \d, \ms, 60 notes). Readers one at a time on 19%/hour (Nathan 2026-12-16): r1 1–9, r2 10–18, r3 19–25, r4 26–32, r5 33–37, r6 38–44, r7 45–51, r8 52–59, r9 60–68, r10 69–73, r11 74–78, r12 79–86, r13 87–91, r14 92–100, r15 101–105, r16 106–109, r17 110–118, r18 119, r19 120–135, r20 136–143, r21 144–151.
+- 05:44 UTC: usage 43% (line ~42%), drawn by other sessions (another project's orchestrators, Apocrypha); no Psalms reader yet. Recheck every ~40 min.
+- 06:33 UTC: usage 57% = the line; other sessions keep pace with it. Waiting for the 08:30 reset.
+- 08:35 UTC: new window, usage 3%; first Psalms reader at ~08:50 by the line.
+- 08:52 UTC: usage 3%; launched Psalms r1 (Ps 1–9).
+- 08:57 UTC: r1 done (62 rows; odd word 9:10 Et ibi). Usage 5%; launched r2 (Ps 10–18).
+- 9:10 *Et ibi*: leaf 650 l.13 read (crop sources/archive/crops/ps-zoom-650.jpg): *Et ibi* clearly, as 1573 *Etibi*; 1750/Wikisource *tibi*. Kept, as ps1-151-draft-fixes.md already judged; no row.
+- 09:03 UTC: r2 done (67 rows, no slips). Usage 8% (line ~10%); waiting ~10 min for r3.
+- 09:13 UTC: usage 8%; launched r3 (Ps 19–25).
+- 09:17 UTC: r3 done (56 rows; slip 20:9 Jōvā; edge 22:16 note proposed). Usage 10%; launched r4 (Ps 26–32).
+- 22:16 note (r3): phase 2 left it out on purpose (notes-a.md, 'Disputed: no note (§3)'; Nathan accepted the list 2026-12-03): to recommend reject. 20:9 *Jōvā* confirmed by notes-a.md's own quotation.
+- 09:21 UTC: r4 done (45 rows; orig word 28:3 impiornm to check). Usage 13%; launched r5 (Ps 33–37).
+- 28:3 *impiornm* (r4): already read 8× in phase 2 (turned u), kept in orig as printed, corrected in the edited text (ps1-151-draft-fixes.md 5). Nothing to do.
+- 09:24 UTC: r5 done (49 rows, no slips). Usage 14%; launched r6 (Ps 38–44).
+- 09:30 UTC: r6 done (44 rows). 44:3 *suīs*→*suī* confirmed (1573 canvas 388 *suí*, 1750 *sui*): rz row.
+- 09:30 UTC: usage 16% (line ~18.6%); waiting ~10 min for r7.
+- 09:40 UTC: usage 17%; launched r7 (Ps 45–51).
+- 09:43 UTC: r7 done (50 rows; markup slip 50:15/16 doubled backslash, the only one in text/). Usage 19%; launched r8 (Ps 52–59).
+- 57:3 *ūtētur* (r8): 1573 prints *qui vtetur de cælo … vtetur Deus* too (MDZ search *vtetur*): Castellio's own; kept, no row.
+- 09:47 UTC: r8 done (41 rows). Usage 21%; launched r9 (Ps 60–68).
+- 09:53 UTC: r9 done (51 rows). 60:8 *Idūmum*: 1573 the same (60:8, 108:9), kept. 68:22 *Dominum (inquit)*: Castellio's 1573 Annotatio reads *Retraham & liberabo Dominum, scilicet Christum, ex morte*: deliberate, kept. No rows.
+- 09:53 UTC: usage 23%; launched r10 (Ps 69–73).
+- 09:57 UTC: r10 done (48 rows; 69:13 *exōrēris* macron slip). Usage 25% (line ~27.5%); waiting ~5 min for r11.
+- 10:02 UTC: usage 25%; launched r11 (Ps 74–78).
+- 10:06 UTC: r11 done (54 rows, no slips). Usage 27%; launched r12 (Ps 79–86).
+- 10:10 UTC: r12 done (42 rows, no slips). Usage 29% (line ~31.7%); short wait.
+- 10:14 UTC: usage 29%; launched r13 (Ps 87–91).
+- 10:18 UTC: r13 done (33 rows, no slips). Usage 31%; launched r14 (Ps 92–100).
+- 10:24 UTC: r14 done (53 rows, no slips; 95:7 mid-verse \b to check in build). Usage 34% (line ~36%); short wait.
+- 10:29 UTC: usage 34%; launched r15 (Ps 101–105).
+- 10:35 UTC: r15 done (55 rows; 103:5 *maxillās* edge: Gaffiot *maxilla*, edition *maxillārēs*: recommend). Usage 36%; launched r16 (Ps 106–109).
+- 10:40 UTC: r16 done (54 rows, no slips). Usage 38%; launched r17 (Ps 110–118).
+- 10:45 UTC: r17 done (39 rows, no slips; 115:16 and 114:2 as printed, no rows). Usage 40% (line ~42.8%); r18 is Ps 119 (larger): short wait.
+- 10:51 UTC: usage 40%; launched r18 (Ps 119).
+- 10:55 UTC: r18 done (48 rows; slip 119:100 intellegentiā). rz row 107:43 *intelleget*; Hos (line 718) *intelliget* left for the Hosea audit.
+- 10:56 UTC: usage 42%; launched r19 (Ps 120–135).
+- 11:00 UTC: r19 done (48 rows, no slips; 132:2/5 two Jacob forms as printed). Usage 44%; launched r20 (Ps 136–143).
+- 11:05 UTC: r20 done (37 rows; 139:4 *meā linguā* edge, sound: recommend). Usage 46%; launched r21 (Ps 144–151).
+- 11:09 UTC: r21 done (46 rows; slip 145:16 *Apertāque*). All 21 readers in. Building proposals.
+- 11:25 UTC: Psalms applied: 868 standing + 153 edges (893 rejected). Doubled marks 0, tests OK, site OK. HUMAN 127, editions bullet. Next: Proverbs.
+
+## Proverbs
+
+- Flags: after ? 17, note 17, paren 3, trace 7; 279 colons before lowercase. 31 packets. Brief: scratchpad brief_prov.md (from brief_ps.md).
+- Readers, one at a time: r1 1–5, r2 6–9, r3 10–15, r4 16–20, r5 21–25, r6 26–31.
+- 11:08 UTC (by the usage clock; earlier RUN times after 11:00 ran ~15 min fast): usage 50%, at the line; waiting ~10 min.
+- 11:18 UTC: usage 50%; launched Prov r1 (1–5).
+- 11:22 UTC: Prov r1 done (50 rows, no slips; 1:23 *quæ vōs adflābō* = 1573, per prov1-31-draft-fixes.md: kept). Usage 52%; launched r2 (6–9).
+- 11:27 UTC: Prov r2 done (41 rows; slip 7:22 *coercētur*, the only cœrc- in text/). Usage 54%; launched r3 (10–15).
+- 11:31 UTC: Prov r3 done (133 rows). rz 15:19 *sæpēs* (decision 18). Open, edition-wide: sēp- left in 1CH/1KI/JOB (audited), ISA/JER/EZK/HOS (to come).
+- 11:31 UTC: usage 56%; launched Prov r4 (16–20).
+- 11:33 UTC: Prov r4 done (63 rows, no slips; 4B across \q lines at 17:7, 17:25, 17:26, 19:10, 20:12 edge). Usage 57%; launched r5 (21–25).
+- 11:37 UTC: Prov r5 done (53 rows, no slips). Usage 59%; launched r6 (26–31).
+- 11:42 UTC: Prov r6 done (69 rows, no slips). All 6 in. Building proposals.
+- 11:47 UTC: Proverbs applied: 370 standing + 39 edges. Doubled 0, tests OK, site OK. HUMAN 128. Next: Ecclesiastes.
+- Correction: 1KI 222 and JOB 2224 are *præsēpia* (mangers), not sæpēs; the only audited open one is 1 Chr 4:23 *sēpiumque*.
+
+## Ecclesiastes
+
+- Flags: after ? 4, note 2, paren 5, trace 2. 12 packets. Brief: brief_eccl.md. Readers: r1 1–6, r2 7–12.
+- 11:42 UTC (usage clock): usage 62% (line ~61%); waiting ~15 min for Eccl r1.
+- 11:57 UTC: usage 62%; launched Eccl r1 (1–6).
+- 12:03 UTC: Eccl r1 done (53 rows). rz 2:19 *sapiēnsne* (edge; joined as 1 Sam 25:10). Separate *ne* also in ISA/JER/EZK/MIC/NAM/ZEC (9) for their audits. Usage 65%.
+- 12:07 UTC: usage 65%; launched Eccl r2 (7–12).
+- 12:13 UTC: Eccl r2 done (58 rows, no slips). Building proposals.
+- 12:17 UTC: Ecclesiastes applied (111). Doubled 0, tests OK, site OK. HUMAN 129. Next: Song of Songs.
+
+## Song of Songs
+
+- Flags: after ? 5, note 2, paren 2. 8 packets. Brief: brief_song.md. One reader, 1–8.
+- 12:16 UTC (usage clock): usage 68%; launched Song r1 (1–8).
+- 12:24 UTC: Song applied (54). Doubled 0; quotes: ch 2 reopens at each stanza (as 18 chapters elsewhere); tests OK, site OK. HUMAN 130. Next: Isaiah.
+
+## Isaiah
+
+- Flags: after ? 50, doubled 3, name 12, note 7, note opening 2, paren 15, trace 12. 66 packets. Brief: brief_isa.md (adds tonight's sæp-, joined -ne, intelleg-).
+- Readers, one at a time: r1 1–6, r2 7–11, r3 12–17, r4 18–24, r5 25–30, r6 31–37, r7 38–43, r8 44–49, r9 50–56, r10 57–62, r11 63–66.
+- 12:26 UTC: usage 71%; launched Isa r1 (1–6).
+- 12:33 UTC: Isa r1 done (73 rows; slips 4:1 sūmptū, 5:2 sæpīvit, 5:5 sæpem). Usage 74%; launched r2 (7–11).
+- 12:40 UTC: Isa r2 done (62 rows; slips 9:4 umerōrumque, 8:19 vīvīsne; names 7:3, 10:9 harmonized, kept). Usage 76%; launched r3 (12–17).
+- 12:45 UTC: Isa r3 done (45 rows). rz 14:9 *tītānēs* (acc. pl.). 14:32 *in eō* kept (neuter, the place). Usage 79%.
+- 12:51 UTC: usage 79%; launched Isa r4 (18–24).
+- 12:58 UTC: Isa r4 done (70 rows; slip 23:1 vāstātīs). 18:2 *senēs nūntiī*: 1573 *Ite ſenes nuncij* (MDZ search), as 1738: Castellio's, kept. 21:13 *Dodānim* harmonized, kept.
+- 12:58 UTC: usage 82%; launched Isa r5 (25–30).
+- 13:04 UTC: Isa r5 done (70 rows; slip 29:2 Leodeō; edge 30:7 nēquidquam). Usage 84%; launched r6 (31–37).
+- 13:10 UTC: Isa r6 done (76 rows; slips 36:10 Jōva, 37:12 meī: 1573 *quas mei maiores euerterunt* confirms). 33:23 *mālum firmābunt suam*: 1573 canvas 501 image read by Claude prints *firmabunt ſuam* (margin *alloquitur hostium clas[sem]*): Castellio's, kept; crop sources/archive/crops/isa33-1573.jpg. For editions.md at the Isaiah record: these two 1573 readings.
+- 13:10 UTC: usage 87% (line ~88.7%); waiting for the 13:30 reset before Isa r7 (38–43).
+- 13:31 UTC: window reset (0%); launched Isa r7 (38–43).
+- 13:38 UTC: Isa r7 done (86 rows; slip 43:13 quōque). Usage 4% (new window 13:30); waiting ~14 min for r8.
+- 13:52 UTC: usage 4%; launched Isa r8 (44–49).
+- 14:00 UTC: Isa r8 done (87 rows; slip 44:10 simulācrumve; edge 44:14 satā auctāque, sound: recommend). Usage 7%; short wait.
+- 14:03 UTC: usage ~7%; launched Isa r9 (50–56).
+- 14:10 UTC: Isa r9 done (60 rows, no slips). 51:20 *irretītī virī*: 1573 *velut irretiti viri* (canvas 512, MDZ OCR), kept; 50:2 *in silvās* kept.
+- 14:10 UTC: usage 15% (line ~12%; other sessions active); waiting ~18 min for Isa r10.
+- 14:27 UTC: usage 18% (line 18%); waiting ~10 min.
+- 14:37 UTC: usage 19% (line ~21%); launched Isa r10 (57–62).
+- 14:44 UTC: Isa r10 done (55 rows, no slips). 60:6 *Ephani*: the review's *Ephānī* has no source ('unknown: no source'): kept bare, as Song 8:11.
+- STATE 14:45 UTC (for continuity): Isa r1–r10 done; r11 (63–66) next. Isa/rz.tsv has 14:9 *tītānēs*. To recommend at Isaiah's edges: accept all (44:14 *satā auctāque*, 30:7 *nēquidquam* sound); kept words (no rows): 18:2 *senēs* (1573 *ſenes*), 33:23 *suam* (1573 image canvas 501), 51:20 *virī* (1573), 50:2, 14:32, 60:6 *Ephani*, names 7:3, 10:9, 21:13. editions.md bullet for Isaiah: 1573 readings 18:2, 33:23 (image), 37:12 *mei maiores*, 51:20. HUMAN next row 131. After Isaiah: Jeremiah (sēpēs at JER 3068; separate *ne*), then Lam, Ezek (sēpītis; *ne* ×2), Dan, Hos (sēpī, sēpiam, intelliget 14:9) …
+- 14:50 UTC: usage 23%; launched Isa r11 (63–66).
+- 14:57 UTC: Isa r11 done (47 rows, no slips). Building proposals.
+- 15:05 UTC: Isaiah applied (732). Doubled 0, tests OK, site OK. HUMAN 131, editions bullet. Next: Jeremiah.
+
+## Jeremiah
+
+- 15:07 UTC: flags (after ? 70, name 15, note 5, note opening 3, paren 21, trace 22). brief_jer.md. Plan 8 readers: 1-7, 8-14, 15-21, 22-28, 29-35, 36-42, 43-48, 49-52. rz to add 31:20 Pretiōsusne (joined -ne) and 49:3 sæpēs, merged with r5/r8. Usage 28%, r1 launched.
+- 15:16 UTC: r1 done (124 rows, 20 edge; slip 4:18 permānet). Checked 4:11 ēvellendum (1738 *ventilandum aut euellendum*, his own) and 7:21 legite (1750 l.113909 *legite* too): both kept. Usage 32%, waiting for the line.
+- 15:31 UTC: r2 done (85 rows, 14 edge; slip 12:11 regiō). Checked 10:16 cum quibus (1750 l.114326 *cum quibus rem habent Iacobei*, = 1738): kept. 10:11 note wording kept (notes.md §E.1: 1738 prints his annotation's Latin, so *ex ejus annotātiōne* is right). Usage 39% (line 38), waiting to ~15:46.
+- 15:46 UTC: usage 44% (line 43) though idle since 15:31: other sessions drawing. Waiting to ~16:02.
+- 16:01 UTC: usage 48% (line 47.8). Another project's orchestrator is working, about 16%/h; my readers fit only in what is left. Next check ~16:32.

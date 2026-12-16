@@ -1,0 +1,54 @@
+id	kinds	confidence	usfm	reason
+Ps.92.1	punct	high	\q1 \v 1 Convenit tē, Jōva, concelebrāre \q2 tuumque, ō Suprēme, nōmen cantāre,	2.4 no comma before -que joining two infinitives under one verb
+Ps.92.5	punct	edge	\q1 \v 5 ō quam magna facta tua, Jōva, \q2 quam profundæ sunt cōgitātiōnēs!	edge: 2.1 ō quam = how! → ! for ? (Hebrew מַה exclaims; as Ps 8:1, 31:19)
+Ps.92.9	punct	edge	\b \q1 \v 9 Nam certē tuī hostēs, Jōva, \q2 nam certē tuī hostēs peritūrī sunt, \q2 et prōflīgandī omnēs maleficī,	edge: . → , so the cum clause of 92:10 attaches (with 92:10)
+Ps.92.10	punct	edge	\q1 \v 10 cum intereā extollēs, velut ūnicornis, meum cornū, \q2 viridīque dēlibūtus oleō.	edge: the cum clause has no main clause of its own; joined to 92:9 (9's . → ,), cum lowercase
+Ps.92.11	punct	high	\q1 \v 11 Pœnās hostium meōrum et īnfestantium mē improbōrum \q2 et oculīs cernam et auribus audiam.	2.4 no comma before et joining two genitives on one noun
+Ps.93.3	punct	high	\b \q1 \v 3 Ēdant licet flūmina, Jōva, \q2 ēdant flūmina sonitum, \q2 ēdant suum flūmina strepitum,	2.3 the licet clauses are concessive, dependent on 93:4: colons → commas
+Ps.93.5	punct	high	\b \q1 \v 5 Ōrācula tua certissima sunt; \q2 domum tuam decet, Jōva, diūturna sānctitās.	2.2 colon leading into nothing → ;
+Ps.94.1	punct	high	\q1 \v 1 Deus ultor, Jōva, \q2 Deus ultor, adfulgē.	2.4 vocatives marked off
+Ps.94.2	punct	high	\q1 \v 2 Invehere, terrārum arbiter; \q2 redde superbīs præmium.	2.4 vocative; 2.2 colon → ;
+Ps.94.3	punct	high	\q1 \v 3 Quousque impiī, Jōva, \q2 quousque exsultābunt impiī?	2.1 direct question (Hebrew עַד־מָתַי) takes ?; colon → ?
+Ps.94.4	punct	high	\b \q1 \v 4 Intoleranda verba prōferunt, \q2 īnsolēscentēs omnēs maleficī.	2.5 capital after 94:3's ?
+Ps.94.5	punct	high	\q1 \v 5 Populum tuum, Jōva, atterunt; \q2 tuum patrimōnium adflīgunt.	2.2 colon → ;
+Ps.94.6	punct	high	\q1 \v 6 Viduās et peregrīnōs interimunt, \q2 et pūpillōs occīdunt;	2.2 colon leading into nothing (94:7 et … negant) → ;
+Ps.94.8	punct	high	\b \q1 \v 8 Intellegite, ō hominum stupidissimī et īnsānī; \q2 ecquandō sapiētis?	2.4 no comma before et inside the vocative; 2.2 colon → ;
+Ps.94.10	punct	high	\q1 \v 10 Scīlicet gentium pūnītor nōn pœnās sūmet? \q2 Quī scīre docet hominēs,	2.5 capitals: Scīlicet a new question after 94:9's ?, Quī a new sentence (antecedent Jōva in 94:11)
+Ps.94.11	punct	high	\q1 \v 11 Jōva scit \q2 hominum cōgitātiōnēs esse vānās.	2.4 no comma before the accusative and infinitive
+Ps.94.14	punct	edge	\q1 \v 14 Nōn enim dēstituet Jōva suum populum, \q2 nōn dēseret suum patrimōnium,	edge: 94:15 quīn + subjunctive read as dependent (but that…): colon → ,; alternative ; if quīn = nay rather
+Ps.94.16	punct	high	\b \q1 \v 16 Quis mihi resistit improbīs? \q2 Quis mihi cum maleficīs congreditur?	2.5 capital after ? (a new question)
+Ps.94.17	punct	high	\q1 \v 17 Nisi Jōva mihi succurreret, \q2 perīculum esset, nē apud īnferōs habitārem.	2.5 capital after 94:16's ? (a new sentence)
+Ps.94.18	punct	high	\q1 \v 18 Sed cum mihi pedem labefierī cōgitō, \q2 tua mihi, Jōva, adminiculātur clēmentia.	2.4 vocative marked off
+Ps.94.22	punct	high	\q1 \v 22 Sed mihi Jōva præsidiō est; \q2 mihi Deus meus nūmen est, cui cōnfīdam,	2.2 colon → ;; colon before the relative quī (94:23) → ,
+Ps.95.2	punct	high	\q1 \v 2 Interpellēmus eum celebrandō \q2 et cantiōnibus resonandō.	2.4 no comma before et joining two gerunds under one verb
+Ps.95.7	para	edge	\q1 \v 7 Is enim Deus noster est, \q2 et nōs ejus gubernātiōnis populus, \q2 ejusque prōcūrātiōnis ovēs. \b \q1 Cujus vōcem sī hodiē audieritis,	edge: stanza break inside the verse where the Latin turns to the warning and God's speech (NRSVue breaks there)
+Ps.95.10	punct	high	\q1 \v 10 Quōrum generis ego quadrāgintā pertæsus annōs, \q2 cōgitāns hominēs esse socordēs \q2 meæque ignārōs viæ,	2.4 no comma before -que joining two predicates of one accusative and infinitive
+Ps.95.11	punct	high	\q1 \v 11 īrātus jūrāvī \q2 nōn esse in meam requiētem perventūrōs.	2.4 no comma before the accusative and infinitive
+Ps.96.1	punct	high	\q1 \v 1 Cantāte Jōvam novō carmine, \q2 cantāte Jōvam, tōtus orbis terrārum.	2.4 vocative marked off
+Ps.96.4	punct	high	\b \q1 \v 4 Nam maximus est Jōva et laudābilissimus \q2 omniumque deōrum formīdābilissimus.	2.4 no comma before et/-que joining predicates of one verb
+Ps.96.5	punct	high	\q1 \v 5 Omnēs enim cēterārum nātiōnum diī deastrī sunt; \q2 at Jōva cælōrum conditor est,	2.2 colon → ; (contrast with at)
+Ps.96.6	punct	high	\q1 \v 6 quem penes est majestās et auctōritās, \q2 cujusque in sacrāriō potentia est atque decus.	2.4 no comma before et joining two subjects of one verb
+Ps.96.9	punct	high	\q1 \v 9 Venerāminī Jōvam cum decentī sānctimōniā; \q2 hunc contremīscite, ūniversus orbis terrārum.	2.2 colon → ;; 2.4 vocative marked off
+Ps.96.10	punct	high	\b \q1 \v 10 Dictitāte per gentēs: “Jōva rēgnat, \q2 is quī mundum condidit immōbilem, \q2 populōs ex æquō jūdicātūrus.”	2.2 speech without inquit takes a colon
+Ps.96.11	punct	high	\b \q1 \v 11 Gaudeant cælī, \q2 exsultetque tellūs; \q1 intonet mare \q2 et quod eō continētur.	2.2 colon → ;; 2.4 no comma before et joining two subjects of one verb
+Ps.96.13	punct	high	\q1 \v 13 In adventum Jōvæ, quī venit, \q2 quī venit jūdicātum terrās, \q1 orbem jūstē \q2 et populōs fidēliter jūdicātūrus.	2.4 no comma before et joining two objects of one participle
+Ps.97.6	punct	high	\q1 \v 6 Ejus prædicant jūstitiam cælī; \q2 ejus glōriam vident omnēs nātiōnēs.	2.2 colon → ;
+Ps.97.7	punct	high	\b \q1 \v 7 Pudeat omnēs simulācricolās, \q2 dē deastrīs glōriantēs; \q2 eum venerāminī, omnēs diī.	2.2 colon → ;; 2.4 vocative marked off
+Ps.97.8	punct	high	\q1 \v 8 Quō audītō gaudeat Sīōn, \q2 lætenturque Jūdææ puellæ, \q2 propter tua, Jōva, jūdicia,	2.3 colon before the relative quī (97:9) → ,
+Ps.97.12	punct	high	\q1 \v 12 Gaudēte, jūstī, in Jōvā, \q2 ejus sānctam celebrantēs memoriam.	2.4 vocative marked off
+Ps.98.0	punct	edge	\d Cantiō Dāvīdis\f + \fr 98:0 \ft ‘Dāvīdis’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	edge: 1738's stop before its G. mark (Cantio. G. Dauidis. H.) left stranded once the mark became a note; one heading, as 99:0
+Ps.98.2	punct	high	\q1 \v 2 Ostendit Jōva suam victōriam, \q2 in oculīs gentium suam patefacit jūstitiam,	2.2 colon before the adjective phrase memor … (98:3), no new clause → ,
+Ps.98.3	punct	high	\q1 \v 3 memor suæ ergā domum Isrāēlīticam mānsuētūdinis atque fideī, \q2 spectantibus Deī nostrī victōriam omnibus terrārum fīnibus.	2.4 no comma before atque joining two genitives
+Ps.98.4	punct	high	\b \q1 \v 4 Resonāte Jōvam, tōtus orbis; \q2 prōrumpite, ovāte et cantāte.	2.4 vocative marked off; 2.2 colon → ;
+Ps.98.7	punct	high	\b \q1 \v 7 Reboet et mare, et quod eō continētur; \q2 orbis et ejus habitātōrēs.	2.2 colon → ;; 2.4 no comma before et joining two subjects
+Ps.98.9	punct	high	\q1 \v 9 in adventum Jōvæ, \q2 quī venit jūdicātum terrās, \q1 orbem jūstē \q2 et populōs jūdicātūrus ex æquō.	2.3 colon before the relative quī → ,; 2.4 no comma before et joining two objects (as 96:13)
+Ps.99.1	punct	high	\q1 \v 1 Jōva rēgnat, \q2 contremīscant populī; \q1 cherūbīs īnsidet, \q2 commoveātur tellūs.	2.2 colon → ;
+Ps.99.4	punct	high	\b \q1 \v 4 Rēgia quidem potentia jūs amat; \q2 tū æquitātem cōnstituis, \q1 tū jūs æquumque facis apud Jācōbēōs.	2.2 colon → ;
+Ps.99.8	punct	high	\q1 \v 8 Tū, Jōva Deus noster, \q2 quī tē sīc facilem Deum iīs præbēbās, ut ab iīs exōrārēris, \q2 tamen eōrum factum ultus es.	2.4 vocative marked off
+Ps.99.9	punct	high	\b \q1 \v 9 Extollite Jōvam Deum nostrum, \q2 ejusque sānctum montem venerāminī; \q2 nam sānctus est Jōva Deus noster.	2.2 ; before nam
+Ps.100.0	punct	edge	\d Cantiō agendīs grātiīs Dāvīdis\f + \fr 100:0 \ft ‘Dāvīdis’ Castelliō ex Græcō addit; Hebraicē nōn est.\f*.	edge: as 98:0, 1738's stop before its G. mark (Cantio agendis gratiis. G. Dauidis, H.) dropped
+Ps.100.1	punct	high	\q1 \v 1 Persōnāte Jōvam, tōtus orbis;	2.4 vocative marked off; 2.2 colon leading into nothing → ;
+Ps.100.2	punct	high	\b \q1 \v 2 servīte Jōvæ cum lætitiā; \q2 venīte in ejus cōnspectum cum modulīs.	2.2 colon → ;
+Ps.100.3	punct	high	\q1 \v 3 Cognōscite Jōvam Deum esse, \q2 ā quō, nōn ā nōbīs ipsīs\f + \fr 100:3 \ft Hebraicē scrīptum est ולא, ‘et nōn’; legitur וְלוֹ, ‘et ejus sumus’.\f*, factī sīmus, \q2 ejus populus ejusque pāscuī ovēs.	2.4 the parenthesis nōn ā nōbīs ipsīs closed by a comma (after the note)
+Ps.100.4	punct	high	\q1 \v 4 Ingrediminī ejus portās cum commendātiōne, \q2 ātria cum laudibus, \q2 eum celebrantēs, ejus nōmen conlaudantēs.	2.2 colon before participle phrases (no clause, nothing announced) → ,
+Ps.100.5	punct	high	\b \q1 \v 5 Nam bonus est Jōva, \q2 perpetuæ clēmentiæ \q2 et sempiternæ fideī.	2.4 no comma before et joining two genitives of quality

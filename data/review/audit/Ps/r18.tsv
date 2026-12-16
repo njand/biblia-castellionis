@@ -1,0 +1,49 @@
+id	kinds	confidence	usfm	reason
+Ps.119.8	punct	high	\q1 \v 8 Tua dēcrēta servābō; \q2 nē mē dēsere omnīnō.	2.2 colon leads into nothing → ;
+Ps.119.9	punct	high	\b \q1 \v 9 Quānam rē pūrget adulēscēns suōs mōrēs? \q2 Exsequendīs tuīs verbīs.	2.5 the answer after ? a new sentence: capital
+Ps.119.12	punct	edge	\q1 \v 12 Tū, laudande Jōva, \q2 docē mē tua dēcrēta.	2.4 vocative marked off (tū the imperative's subject); edge: tū may belong to the address
+Ps.119.19	punct	high	\q1 \v 19 Peregrīnus in terrīs ego sum; \q2 nē mihi subtrahe tua præcepta.	2.2 colon leads into nothing → ;
+Ps.119.23	punct	high	\q1 \v 23 Quamvīs contrā mē dēlīberantēs sedeant prīncipēs, \q2 tamen tuus ego tua dēcrēta meditor;	2.4 no comma between verb and subject; 2.2 colon before the second tamen clause (24) → ;
+Ps.119.25	punct	high	\b \q1 \v 25 Humī prōstrāta est anima mea; \q2 cōnservā mihi vītam ex tuīs prōmissīs.	2.2 colon leads into nothing → ;
+Ps.119.26	punct	high	\q1 \v 26 Mōrēs meōs expōnō, ut tū exōrēre mihi; \q2 docē mē tua dēcrēta.	2.2 colon leads into nothing → ;
+Ps.119.28	punct	high	\q1 \v 28 Mihi perfluit animus præ ānxietāte; \q2 ērige mē, ut ferunt tua prōmissa.	2.2 colon leads into nothing → ;
+Ps.119.33	punct	high	\b \q1 \v 33 Īnstitue mē, Jōva, in ratiōne tuōrum dēcrētōrum, \q2 et ea prōrsus exsequar.	2.2 colon before et-clause → , (coordinated main clause)
+Ps.119.34	punct	high	\q1 \v 34 Ērudī mē in exsequendā tuā lēge, \q2 et eam obībō tōtō corde.	2.2 colon before et-clause → , (coordinated main clause)
+Ps.119.35	punct	high	\q1 \v 35 Dīrige mē per iter præceptōrum tuōrum; \q2 nam id mihi placet.	2.2 ; before nam
+Ps.119.39	punct	high	\q1 \v 39 Aufer meum dēdecus, quod exhorreō; \q2 nam tuæ sententiæ bonæ sunt.	2.2 ; before nam
+Ps.119.64	punct	high	\q1 \v 64 Benignitāte tuā, Jōva, plēnus est orbis terrārum; \q2 docē mē tua dēcrēta.	2.2 colon leads into nothing → ;
+Ps.119.67	punct	high	\q1 \v 67 Priusquam vexārer, errābam; \q2 nunc tuīs dictīs pāreō.	2.2 contrast, colon → ;
+Ps.119.72	punct	high	\q1 \v 72 Mihi ūtilior est ōris tuī disciplīna \q2 quam aureōrum argenteōrumque mīllia.	2.4 no comma before comparative quam (no verb of its own)
+Ps.119.73	punct	high	\b \q1 \v 73 Manūs tuæ mē fēcērunt atque condidērunt; \q2 ērudī mē, ut discam tua præcepta.	2.2 colon leads into nothing → ;
+Ps.119.75	punct	high	\q1 \v 75 Sciō, Jōva, æquās esse tuās sententiās, \q2 mēque vērē ā tē premī.	2.2 colon before the second acc. + inf. of sciō → ,
+Ps.119.77	punct	high	\q1 \v 77 Contingat mihi misericordia, ut vīvam; \q2 nam tua lēx meæ sunt dēliciæ.	2.2 ; before nam (trace tua documented, no word change)
+Ps.119.78	punct	high	\q1 \v 78 Pudeat superbōs, quī mihi exitium falsō māchinantur; \q2 ego tua mandāta meditābor.	2.2 contrast, colon → ;
+Ps.119.79	punct	high	\q1 \v 79 Concilientur mihi, quī tē verentur, \q2 tuaque nōrunt ōrācula.	2.2 colon inside the relative clause (two verbs, one subject quī) → ,
+Ps.119.84	punct	high	\q1 \v 84 Quodnam mihi tuō spatium statuitur? \q2 Ecquandō dē meīs īnfestīs sūmēs supplicium?	2.5 a second question, not an alternative: capital
+Ps.119.86	punct	high	\q1 \v 86 Omnia tua præcepta vēra sunt; \q2 succurre mihi, quem illī īnsectantur injūriā.	2.2 colon leads into nothing → ;
+Ps.119.89	punct	high	\b \q1 \v 89 In æternum, Jōva, tuum verbum permanet in cælīs.	2.4 vocative Jōva marked off (H: forever, O YHWH)
+Ps.119.91	punct	high	\q1 \v 91 Quæ quidem ex tuā sententiā stant hodiē; \q2 nam omnia tibi serviunt.	2.2 ; before nam
+Ps.119.93	punct	high	\q1 \v 93 Numquam tuōrum mandātōrum oblīvīscar; \q2 nam per ea mihi vītam tuēris.	2.2 ; before nam
+Ps.119.96	punct	high	\q1 \v 96 Omnium interitūrārum rērum fīnem videō; \q2 tuum præceptum perquam lātē patet.	2.2 contrast, colon → ;
+Ps.119.99	punct	edge	\q1 \v 99 Plūs sapiō quam meī doctōrēs ūniversī, \q2 quod ōrācula tua mea sunt meditātiō.	2.4 no comma before comparative quam, none inside the noun phrase (H: than all my teachers); edge: 1738 leaf 706 col 0 l.19 prints quam mei, (meī could be read as "my own", doctōrēs in apposition)
+Ps.119.100	form	high	\q1 \v 100 Senēs intellegentiā superō, \q2 quod tua mandāta teneō.	S: spelling intelleg- by the approved orthography rows (decision 37; intelligentia → intellegentia, 2026-12-09); the only intelli- in the Psalms
+Ps.119.101	punct	high	\q1 \v 101 Ab omnī viā malā contineō meōs pedēs, \q2 ut tuīs dictīs pāream.	2.2 verse-final colon, 102 can begin a sentence → .
+Ps.119.102	punct	high	\q1 \v 102 Dē tuīs sententiīs nōn dēflectō, \q2 quod tū mē ērudiās.	2.5 new sentence after 101's full stop: capital
+Ps.119.106	punct	edge	\q1 \v 106 Jūrāvī, id quod præstābō, \q2 mē servātūrum esse tua jūsta jūra.	2.3 no ; before the acc. + inf. object; brackets round the relative aside → commas (edge)
+Ps.119.116	punct	high	\q1 \v 116 Sustinē mē ōrātiōne tuā, ut vīvam; \q2 nēve meam exspectātiōnem frūstrātō.	2.2 colon leads into nothing → ;
+Ps.119.127	punct	high	\q1 \v 127 Itaque tua præcepta plūs quam aurum et obrizum amō.	2.4 no comma before comparative quam (no verb of its own)
+Ps.119.129	punct	high	\b \q1 \v 129 Mīra sunt ōrācula tua; \q2 ideō ea animō teneō.	2.2 consequence, colon → ;
+Ps.119.136	punct	high	\q1 \v 136 Rīvīs aquæ mānant oculī meī, \q2 quoniam nōn servātur tua lēx.	2.3 colon before a dependent quoniam clause → ,
+Ps.119.137	punct	high	\b \q1 \v 137 Jūstus es, Jōva, \q2 rēctæque sunt tuæ sententiæ.	2.4 vocative marked off
+Ps.119.138	punct	high	\q1 \v 138 Ōrācula trādidistī æquissima \q2 atque vērissima.	2.4 no comma before atque joining two adjectives
+Ps.119.142	punct	high	\q1 \v 142 Jūstitia tua jūstitia est sempiterna, \q2 tuaque lēx vēra.	2.4 no comma between subject and verb
+Ps.119.144	punct	high	\q1 \v 144 Tuōrum æquitās ōrāculōrum æterna est; \q2 ērudī mē, et vīvam.	2.2 colon leads into nothing → ;
+Ps.119.145	punct	high	\b \q1 \v 145 Tōtō corde invocō; exaudī mē, Jōva, \q2 et tua tenēbō dēcrēta.	2.2 colon leads into nothing → ;
+Ps.119.146	punct	high	\q1 \v 146 Tē invocō, servā mē; \q2 tuīs ōrāculīs pārēbō.	2.2 colon leads into nothing → ;
+Ps.119.153	punct	high	\b \q1 \v 153 Vidē meam miseriam, et mē līberā, \q2 quī tuæ lēgis oblītus nōn sum.	2.3 colon before a dependent relative → ,
+Ps.119.157	punct	high	\q1 \v 157 Multī sunt, quī mē īnsectantur, mihique adversantur; \q2 neque tamen ā tuīs ōrāculīs dēflectō.	2.2 contrast, colon → ;
+Ps.119.158	punct	high	\q1 \v 158 Vidēns perfidōs, crucior, \q2 quod tuīs dictīs nōn pārent.	2.4 participle with its own object marked off
+Ps.119.159	punct	high	\q1 \v 159 Cōnsīderā mē tua mandāta amāre, Jōva; \q2 prō tuā clēmentiā cōnservā mē.	2.4 no comma before the acc. + inf.; 2.2 colon → ;
+Ps.119.168	punct	high	\q1 \v 168 Servō tua mandāta atque ōrācula; \q2 nam meī mōrēs omnēs tibi sunt expositī.	2.2 ; before nam
+Ps.119.169	punct	high	\b \q1 \v 169 Accēdat in tuum cōnspectum ōrātiō mea, Jōva; \q2 ex tuō prōmissō ērudī mē.	2.2 colon leads into nothing → ;
+Ps.119.170	punct	high	\q1 \v 170 Veniat in tuum cōnspectum mea supplicātiō; \q2 dēfende mē, ut pollicitus es.	2.2 colon leads into nothing → ;

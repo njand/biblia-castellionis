@@ -206,3 +206,13 @@ class BookRows(unittest.TestCase):
     def test_chapters_outside_the_range_left_out(self):
         kept = ocrdraft.book_rows(self.rows(30, 31, 41), range(31, 41))
         self.assertEqual([r.split("\t")[3] for r in kept[1:]], ["\\c 31", "verse of 31"])
+
+
+class Headless(unittest.TestCase):
+    def test_rows_before_the_next_books_chapter(self):
+        rows = ["leaf\tcolumn\tline\ttext", "938\t0\t5\tExemplum", "938\t0\t6\tPROPTER peccata",
+                "940\t0\t47\t\\c 1", "940\t0\t52\tVERBA libri"]
+        self.assertEqual(ocrdraft.headless_rows(rows),
+                         ["leaf\tcolumn\tline\ttext", "938\t0\t5\t\\c 1", "938\t0\t5\tExemplum",
+                          "938\t0\t6\tPROPTER peccata"])
+

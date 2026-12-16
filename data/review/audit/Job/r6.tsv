@@ -1,0 +1,43 @@
+id	kinds	confidence	usfm	reason
+Job.21.3	punct	high	\q1 \v 3 Ferte mē, dum loquor; \q2 et postquam locūtus fuerō, dērīdēbitis.	2.2 colon leading into nothing → ;; no comma after et before the nested postquam clause
+Job.21.5	punct	high	\q1 \v 5 Aspicite mē, \q2 et admōtā ad ōs manū, obstupēscite,	no comma after et before the ablative absolute
+Job.21.7	punct	high	\q1 \v 7 Cūr impiī vīvunt, \q2 dūrant et pollent opibus?	2.4 no comma before et ending a series
+Job.21.8	punct	high	\q1 \v 8 Eōrum prōgeniēs cōram apud ipsōs, \q2 eōrum posteritās, spectantibus ipsīs, conditur;	2.2 colon in a list of parallel clauses → ;
+Job.21.9	punct	high	\q1 \v 9 domūs habent ā pavōre salvās; \q2 nōn vāpulant dīvīnō verbere;	2.2 colons in a list of parallel clauses → ;
+Job.21.10	punct	high	\q1 \v 10 eōrum bovēs fēcundī sunt, nōn inertēs; \q2 vaccæ ēdūcant, nōn sunt sterilēs.	2.2 colon in a list of parallel clauses → ;
+Job.21.14	punct	high	\q1 \v 14 dīcuntque Deō: ‘Abī hinc; \q2 tuās quidem nōsse viās nōbīs nōn libet.	2.2 colon leading into nothing → ; (trace nōbīs documented, draft-fixes 4)
+Job.21.17	punct	high	\b \q1 \v 17 Sī quandō lūx impiī exstinguitur, \q2 eīque suum contingit exitium, \q2 Deō eī dolōrēs īrā suā impertiente,	2.2 colon between the sī clause and its main clause (21:18 est) → ,
+Job.21.18	punct	high	\q1 \v 18 est quasi quædam ācta ventō palea \q2 aut raptī turbine acerēs.	2.4 no comma before aut joining phrases that share est
+Job.21.19	punct	edge	\q1 \v 19 At ipsīus dolōrem reservat Deus ejus nātīs;	2.2 colon leading into nothing (21:20 remūnerētur is a new jussive, not an explanation) → ;
+Job.21.24	punct	high	\q1 \v 24 mammīs lacte plēnīs \q2 et ossium medullīs succulentīs.	2.4 no comma before et joining two ablative phrases
+Job.21.28	punct	high	\q1 \v 28 Quærētis enim, ubi sint prīmāriōrum domūs, \q2 ubi impiīs habitāta tabernācula.	2.1 indirect question (sint after quærētis) loses its ?
+Job.21.29	punct	high	\q1 \v 29 Nīmīrum sī faciās iter, hoc tibi scīscitandum esse, \q2 quippe illōrum indicia nōn agnōscī.	2.2 colon before enim (21:30 Prōrogārī, capital) → .
+Job.21.31	punct	high	\q1 \v 31 Quis iīs cōram eōrum ēventūs indicābit? \q2 aut quod fēcērunt ipsī, quis iīs rependet?	no comma after aut before the nested quod clause
+Job.22.2	punct	high	\b \q1 \v 2 “Quasi vērō quidquam cōnferat mortālis Deō, \q2 aut quasi nōn sibimetipsī commodet, quī sapit,	2.2 colon inside a run of quasi clauses (22:3, 22:4) → ,
+Job.22.4	para	edge	\q1 \v 4 aut quasi tē ob tuam religiōnem castīget, \q2 tēcum jūdiciō congressus.	 removed: it falls inside the sentence of 22:2–4 (aut quasi…), the NRSVue has no break here
+Job.22.7	punct	high	\q1 \v 7 Nōn aquam lassō dedistī bibere, \q2 et famēlicō negāstī pānem,	2.3 colon before the dependent cum clause (22:8) → ,
+Job.22.13	punct	high	\q1 \v 13 et negās quidquam scīre Deum? \q2 Perinde ac sī per cālīginem jūdicet,	2.4 no comma before the accusative and infinitive
+Job.22.14	punct	high	\q1 \v 14 et cum sit in nūbium latebrā, nōn cernat, \q2 in orbe cælestī ambulāns.	no comma after et before the nested cum clause
+Job.22.16	punct	high	\q1 \v 16 Quī immātūrō tempore perditī sunt, \q2 eōrum fundāmentō flūctibus offūsō,	2.3 colon before the relative quī of 22:17 → ,
+Job.22.18	punct	high	\q1 \v 18 quī eōrum domōs implēvisset bonīs? \q2 Et mē præterit impiōrum cōnsilium?	2.5 capital after ?: a new question, not an alternative
+Job.22.21	punct	edge	\b \q1 \v 21 Compōne cum illō, mihi crēde, et salvus eris, \q2 atque ita fīet, ut tibi bene ēveniat.	brackets round the aside mihi crēde → commas (edge by convention)
+Job.22.23	punct	high	\q1 \v 23 Sī tē ad omnipotentem converteris, reficiēris, \q2 remōtā ex tabernāculō tuō nēquitiā;	2.2 colon leading into nothing → ;
+Job.22.25	punct	high	\q1 \v 25 et aurī vim immēnsam \q2 et argentī cumulōs habēbis.	2.4 no comma before et joining objects of habēbis
+Job.22.27	punct	high	\q1 \v 27 isque tē ōrantem exaudiet, \q2 et vōta tua solvēs;	2.2 colon leading into nothing → ;
+Job.23.3	punct	high	\q1 \v 3 Utinam illum sciam ac inveniam; \q2 venīrem ad ejus sēdem,	2.2 colon leading into nothing (a consequence) → ;
+Job.23.4	punct	high	\q1 \v 4 agerem apud eum causam, \q2 et ōs plēnum habērem argūmentīs;	2.2 colon leading into nothing → ;
+Job.23.5	punct	high	\q1 \v 5 cognōscerem, quibus ille verbīs mihi respondēret, \q2 et quid mihi dīceret, cōnsīderārem.	no comma after et before the nested indirect question
+Job.23.6	punct	high	\q1 \v 6 Utrum numerōsīs cōpiīs mēcum dēcertāret \q2 an potius ipse mē invāderet?	2.4 no comma before an of utrum … an
+Job.23.8	punct	high	\b \q1 \v 8 Sed sīve orientem versus eam, nusquam est; \q2 sīve retrō, nōn animadvertam eum;	no comma after sed before the nested sīve clause; colon leading into nothing → ;
+Job.23.9	punct	high	\q1 \v 9 ad sinistram sī quid faciet, nōn cernam; \q2 sī sē ad dextram abdet, nōn vidēbō.	2.2 colon between parallel clauses → ;
+Job.23.13	punct	high	\b \q1 \v 13 Sed ipse ita ūnīusmodī est, ut retrahī nequeat, \q2 quō minus quod animō concupīvit, id faciat.	no comma between sed and the subject; none after quō minus before the nested quod clause
+Job.24.1	punct	high	\q1 \v 1 “Cūr ab omnipotente nōn sunt occultāta tempora, \q2 ita ut quī eum nōrunt, nōn vidērent ejus diēs?	ita ut one conjunction; no comma before the nested relative
+Job.24.2	punct	high	\q1 \v 2 Summoventur līmitēs; \q2 raptī pāscuntur gregēs;	2.2 colons in a list of parallel clauses → ;
+Job.24.3	punct	high	\q1 \v 3 pūpillōrum abiguntur asinī; \q2 viduæ bōs pignorī capitur;	2.2 colons in a list of parallel clauses → ;
+Job.24.4	punct	high	\q1 \v 4 ēvertuntur suīs fortūnīs pauperēs, \q2 adeō ut latitāre cōgantur terrārum inopēs.	adeō ut one conjunction (as 24:1 ita ut); verse-final colon → . (24:5 Ecce begins a sentence, at the stanza break)
+Job.24.5	punct	high	\b \q1 \v 5 Ecce autem prōdeunt in silvās onagrī, \q2 ex professō invigilantēs prædæ, \q2 quibus sōlitūdō vīctum suppeditat ad puerōs.	2.5 capital: new sentence after 24:4's full stop
+Job.24.10	punct	high	\q1 \v 10 Nūdōs īre cōgunt sine vestītū \q2 et famēlicōs portāre mergitēs.	2.4 no comma before et joining two objects of cōgunt
+Job.24.16	punct	high	\q1 \v 16 Perfodiunt in tenebrīs domōs, \q2 quās sibi interdiū notārunt, \q2 nesciunt lūcem;	2.2 ; before nam (24:17), never a comma
+Job.24.20	punct	high	\q1 \v 20 eōs oblīvīscitur uterus, \q2 iīs dulcis est putrēdō, \q1 nūllā superstite eōrum memoriā; \q2 ac velut lignum franguntur improbī,	2.2 colon leading into nothing → ;; no commas round the verbless velut lignum after ac
+Job.24.22	para	edge	\q1 \v 22 trahuntque generōsōs vī suā, \q2 et ita īnsurgunt, ut illī dē vītā diffīdant.	 removed: it falls inside the sentence of 24:20–22 (improbī, quī …, trahuntque)
+Job.24.25	punct	high	\q1 \v 25 Quod sī nōn ita est, convincat sānē aliquis mē mendāciī, \q2 meamque cōnfūtet ōrātiōnem.”	2.2 colon between the sī clause and its main clause → ,

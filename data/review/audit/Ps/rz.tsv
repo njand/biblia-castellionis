@@ -1,0 +1,3 @@
+id	kinds	confidence	usfm	reason
+Ps.44.3	slip,punct	high	\q1 \v 3 Neque enim suīs armīs quæsīvēre terram, \q2 neque suī iīs lacertī peperēre victōriam; \q1 sed tua dextra, \q2 tuum bracchium, tuī vultūs lūmen, \q2 quod iīs favēbās.	slip: 1738 *suis eis lacerti* (leaf 666) a misprint: *suī* agrees with *lacertī*; 1573 prints *suí eis lacerti* (canvas 388, MDZ OCR), 1750 *sui eis*. With r6 row (colon before sed → ;)
+Ps.107.43	slip	high	\b \q1 \v 43 Quī sapiet, hæc observābit, \q2 et intelleget beneficia Jōvæ.	slip: *intelliget* → *intelleget*, the approved intelleg- spelling (decision 37; edition 255 intelleg- : 3 intellig-)

@@ -1,0 +1,59 @@
+id	kinds	confidence	usfm	reason
+Eccl.7.1	punct	high	\q1 \v 1 Potius est bonum nōmen quam bonum unguentum, \q2 et diēs mortis quam suus cujusque nātālis.	2.4 no comma before comparative quam without its own verb (twice)
+Eccl.7.2	punct	high	\q1 \v 2 Præstat in lūgubrem īre domum \q2 quam in epulārem: \q1 in eam, quæ cūnctīs hominibus fīnis est, \q2 quam quæ vītam in eōrum corda īnsinuat.	2.4 no comma before comparative quam without its own verb (the colon explains and stays)
+Eccl.7.3	punct	high	\b \q1 \v 3 Præstat tædium rīsuī; \q2 nam per vultūs trīstitiam lætātur mēns.	2.2 ; before nam
+Eccl.7.8	punct	high	\q1 \v 8 Præstat cujusque reī extrēmum ejusdem prīncipiō; \q2 præstat animō lentus superbō.	2.2 colon between parallel clauses → ;
+Eccl.7.9	punct	high	\b \q1 \v 9 Nē estō animō inrītābilī; \q2 nam inrītābilitās in stultōrum sinū posita est.	2.2 ; before nam
+Eccl.7.10	punct	high	\q1 \v 10 Nōlī quærere, quid sit, cūr superiōra tempora fuerint meliōra præsentibus; \q2 nam istud parum sapienter interrogās.	2.2 ; before nam
+Eccl.7.11	punct	high	\b \q1 \v 11 Melior est sapientia quam patrimōnium, \q2 et sōlem cernentibus ūtilior.	2.4 no comma before comparative quam without its own verb
+Eccl.7.13	punct	high	\b \q1 \v 13 Aspice Deī opus, \q2 quod ejusmodī est, ut quod ipse dēprāvat, nēmō possit corrigere.	2.4 no comma after the conjunction before the nested quod clause
+Eccl.7.14	punct	high	\q1 \v 14 Bonō tempore ita estō in bonō, \q2 ut malum tempus spectēs; \q1 sīquidem utrīusque vicissitūdinem fēcit Deus eō cōnsiliō, \q2 nē quid in eō dēprehendat homō.	2.2 ; before sīquidem (a reason, as nam)
+Eccl.7.15	punct	high	\p \v 15 Omnia videō in meā tam inānī ætāte: est, quī innocēns in suā pereat innocentiā; est, quī nocēns dūret in improbitāte suā.	2.2 first colon announces the two cases and stays; second → ;
+Eccl.7.18	punct	high	\v 18 Expedit, ut hoc teneās, adeō ut hoc dē manū nōn dīmittās; nam Deī metuēns ēvādet omnia,	2.2 ; before nam
+Eccl.7.19	punct	high	\q1 \v 19 sapientem deciēs magis cōnfirmat sapientia \q2 quam esse in rēpūblicā prīncipem.	2.4 no comma before comparative quam without a finite verb
+Eccl.7.22	punct	high	\v 22 quippe cum tūte tibi cōnscius sīs tē quoque sæpenumerō aliīs imprecātum esse.	2.4 no comma before the accusative and infinitive
+Eccl.7.23	punct	high	\p \v 23 Hæc omnia temptāvī sapientiā, cōnāns sapientiam adipīscī; sed ea procul abest ā mē.	2.2 colon → ; (contrast, sed)
+Eccl.7.26	punct	high	\v 26 inveniō ego morte acerbiōrem fēminam, cujus et mēns rētia sunt atque cassēs, et manūs vincula, quam quidem, quī Deō cārus est, ēvādit; quī autem improbus, is ab eā capitur.	2.2 colon → ; (contrast, autem)
+Eccl.7.28	punct	high	\v 28 quam adhūc animō quærō, nec invēnī. Virum ūnum ex mīlle invēnī; sed fēminam in omnī fēminārum numerō nōn invēnī.	2.2 colon → ; (contrast, sed)
+Eccl.7.29	punct	edge	\v 29 Prætereā ecce quid invēnerim: ā Deō hominēs factōs esse probōs, sed ipsōs multās quæsīvisse ratiōnēs.”	edge: the comma before the accusative and infinitive that explains quid invēnerim → colon (2.2 explanation); or drop it (2.4)
+Eccl.8.1	punct	high	\p \v 1 Quis cum sapiente cōnferendus? Et quis rērum explicātiōnem nōvit? Hominis sapientia ejus vultum inlūstrat, et adimit feritātem.	2.5 capital after ? (a second question, not an alternative)
+Eccl.8.3	punct	high	\v 3 Nē temere ab ejus præsentiā recēditō, nē in rē malā perstātō; nam quidquid eī libet, facit.	2.2 ; before nam
+Eccl.8.5	punct	high	\p \v 5 Quī præceptum exsequitur, nescit rem malam; et tempus et jūs nōvit mēns sapiēns;	2.2 colon → ; ; verse-final colon before 8:6 nam → ;
+Eccl.8.6	punct	high	\v 6 nam quidquid libet, id et tempus et jūs habet, quoniam homō multīs adficitur malīs,	2.3 colon before the dependent quoniam clause → comma
+Eccl.8.7	punct	high	\v 7 utpote quī, quid futūrum sit, ignōret; nam futūra quis eī significet?	2.2 ; before nam
+Eccl.8.12	punct	high	\p \v 12 Sed quamvīs centiēs malefaciant improbī, et tamen dūrent, sciō tamen fore bene religiōsīs et Deī metuentibus;	2.4 no comma before the accusative and infinitive; 2.2 verse-final colon → ; (contrast, autem in 8:13)
+Eccl.8.14	punct	high	\p \v 14 Est quiddam vānum, quod fit in terrīs, quod sunt īnsontēs, quibus accidunt digna sontibus; rūrsumque sontēs, quibus accidunt digna īnsontibus; quod etiam vānum esse dīcō.	2.2/2.3 colons → ; (list members with commas of their own; connective relative)
+Eccl.8.16	punct	high	\p \v 16 Cum animum ad sapientiæ cognitiōnem appulissem et ad cōnsīderandam miseriam, quæ contingit in terrīs, adeō ut nec interdiū nec noctū somnum suīs videant oculīs,	2.4 no comma before et joining two phrases of one verb
+Eccl.8.17	punct	high	\v 17 animadvertī ejusmodī esse omnia Deī opera, ut nōn possit homō eōrum ratiōnem pervestīgāre, quæ sub sōle fīunt, et quantumvīs in perquīrendō labōret, nōn tamen inveniat; et licet id discere statuat sapiēns, nōn tamen invenīre possit.	2.4 no comma before the accusative and infinitive; 2.2 colon → ;
+Eccl.9.1	punct	edge	\p \v 1 Nam hoc tōtum in animō meō agitāvī ac perscrūtātus sum: jūstōs ac sapientēs eōrumque opera in manū Deī esse, adeō ut nec amōrem hominēs nec odium nōrint, cum sit iīs plānē perspicuum eadem ūsū venīre cūnctīs.	high: 4B no comma in the short nec … nec pair; 2.4 none before the accusative and infinitive after perspicuum; edge: the comma before the acc.+inf. that explains hoc tōtum → colon (2.2)
+Eccl.9.2	para	edge	\v 2 Eadem est jūstī fortūna et injūstī, bonī pūrīque et impūrī, sacrificantis et nōn sacrificantis, bonī et improbī, perjūrī et perjūrium reformīdantis.	edge: \p removed; 9:2 spells out 9:1's eadem ūsū venīre cūnctīs; the NRSVue runs 9:1–6 as one paragraph
+Eccl.9.4	punct	edge	\p \v 4 Etenim (id quod optandum est) vīvīs omnibus spēs est; nam vīvus canis præstat leōnī mortuō.	high: ; before nam; edge (paren flag): brackets kept round the aside, the commas round and inside them dropped (commas instead would read id as the subject)
+Eccl.9.5	punct	high	\v 5 Sīquidem sciunt vīvī sē moritūrōs esse; at mortuī nihil sciunt, nec superest iīs præmium, quippe dēlētā eōrum memoriā;	2.4 no comma before the accusative and infinitive; 2.2 colon → ; (contrast, at); verse-final colon → ;
+Eccl.9.9	punct	high	\p \v 9 Fruere vītā cum dīlēctā tibi conjuge, quamdiū dūrābit ista inānis vīta, quæ tibi sub sōle concessa est, quamdiū dūrābit, inquam, ista vānitās. Nam istud est, quod in vītā cōnsequeris istō labōre, quem sub sōle pateris.	2.3 colon before the repeated dependent quamdiū clause → comma
+Eccl.9.10	punct	high	\v 10 Quidquid tibi facere licēbit, facitō tōtīs vīribus; nam nec opus nec ratiō nec scientia aut sapientia est apud īnferōs, quō tū discēdis.	2.2 ; before nam; 4B no commas in the short nec list
+Eccl.9.12	punct	high	\v 12 Nam neque suum fātum nōrunt hominēs; utque piscēs fallācī rētī et avēs laqueō capiuntur, sīc hominēs ipsī adversō tempore inrētiuntur, oppressī inexspectātō cāsū.	2.2 colon → ; ; 2.4 no comma before et joining two subjects of one verb
+Eccl.9.15	para	edge	\v 15 In eō reperītur vir ignōbilis ita sapiēns, ut oppidum suā sapientiā līberet, cum ejus ignōbilis nēmō memor esset.	edge: \p removed inside the parable of the small town (9:13–16 one paragraph in the NRSVue)
+Eccl.9.16	punct	high	\v 16 Itaque dīcō ego sapientiam vīribus esse præstantiōrem, tametsī hominis ignōbilis sapientia sit contempta, nec ejus verbīs obtemperētur.	2.4 no comma before the accusative and infinitive
+Eccl.9.17	punct	high	\b \q1 \v 17 Sapientum quiēta dicta magis audiuntur \q2 quam clāmor dominantis inter īnsipientēs.	2.4 no comma before comparative quam without its own verb
+Eccl.10.4	punct	high	\q1 \v 4 Sī tibi succēnsēbit rēctor, locum tuum nē dēseritō; \q2 nam tranquillum esse magnīs peccātīs medētur.	2.2 ; before nam; 2.4 no comma between the infinitive subject and its verb
+Eccl.10.6	punct	high	\q1 \v 6 ēvehitur stultus ad magnum fastīgium, \q2 cum dīvitēs sedeant humiliter;	2.2 verse-final colon between the two parallel cases → ;
+Eccl.10.8	punct	high	\b \q1 \v 8 Quī fossam fodit, in eam cadet; \q2 et quī sæpem dissipat, eum mordēbit anguis.	2.2 colon → ;
+Eccl.10.9	punct	high	\q1 \v 9 Quī saxa portat, in iīs labōrat; \q2 et quī ligna findit, in iīs æstuat.	2.2 colon → ;
+Eccl.10.10	punct	high	\q1 \v 10 Quemadmodum sī obtūsum et impolītā superficiē est ferrāmentum, \q2 etiam rōbustōs fatīgat, \q2 ita præstantiam reddit efficācem sapientia.	2.4 no comma after the conjunction before the nested sī clause
+Eccl.10.12	punct	high	\b \q1 \v 12 Sapientis ōrātiō grātiōsa est; \q2 stultum sua labra perdunt.	2.2 colon → ; (contrast)
+Eccl.10.16	punct	high	\b \q1 \v 16 Miseram tē, terra, quæ juvenem rēgem \q2 et prīncipēs habēs māne epulantēs.	2.4 no comma before et joining two objects of one verb
+Eccl.10.18	punct	high	\b \q1 \v 18 Pigritiā vitiātur contignātiō; \q2 et manuum inertiā perpluit domus.	2.2 colon → ;
+Eccl.10.20	punct	high	\b \q1 \v 20 Nē per cōgitātiōnem quidem rēgī maledīcitō, \q2 nec in penetrālis tuī lectō dīvitem dētestātor; \q1 nam vōcem āereæ ferent avēs, \q2 et rem ēnūntiābunt āligeræ.	2.2 ; before nam
+Eccl.11.1	punct	high	\q1 \v 1 Jace tuum pānificium in hūmōrem; \q2 nam diūturnitāte temporis id inveniēs.	2.2 ; before nam
+Eccl.11.2	punct	high	\q1 \v 2 Impertī vel septem aut etiam octō hominibus; \q2 nescīs enim, quid malī sit futūrum in terrīs.	2.2 ; before the enim clause
+Eccl.11.4	punct	high	\q1 \v 4 Quī ventum observat, nōn serit; \q2 et quī spectat nūbēs, nōn metit.	2.2 colon → ;
+Eccl.11.5	punct	high	\b \q1 \v 5 Quōmodo ignōrās, quod ventī vestīgium, \q2 quālia sint in prægnantis uterō ossa, \q1 sīc Deī opus ignōrās, \q2 quī facit omnia.	2.4 the quōmodo clause closed by a comma before its correlative sīc; colon → ,
+Eccl.11.6	punct	high	\q1 \v 6 Et māne sēmen tuum sēminā, \q2 et vespere nē remitte manum; \q1 nescīs enim, hocne an illud magis expediat \q2 an utrumque æquē bonum sit.	2.2 ; before the enim clause; 2.4 no comma before an
+Eccl.11.7	punct	high	\b \q1 \v 7 Et dulce lūmen est, \q2 et suāve oculīs est vidēre sōlem;	2.2 verse-final colon before 11:8 sed → ;
+Eccl.11.9	punct	high	\b \q1 \v 9 Fruere, juvenis, adulēscentiā tuā, \q2 et mentem tuam exhilarā tuā juvenīlī ætāte, \q1 et animō tuō oculōrumque sēnsuī ac libīdinī indulgē; \q2 sed scītō futūrum, ut tē Deus ob ista omnia jūdiciō sistat.	2.2 colon → ; (contrast, sed); 2.4 no comma before the infinitive futūrum
+Eccl.11.10	punct	high	\q1 \v 10 Tolle ergō ex mente tuā ferōcitātem, \q2 et ex tuō corpore scelus aufer; \q2 nam adulēscentia et imperītia vāna est.	2.2 ; before nam
+Eccl.12.4	punct	edge	\q1 \v 4 et claudentur forēs extrīnsecus, \q2 cum exīlī sonitū molæ, \q1 et surgētur ad avis vōcem, \q2 et cassæ erunt omnēs mūsicæ puellæ,	edge: full stop → comma; 12:5 is another cum clause of the one sentence that hangs on mementō (12:1–7, no main verb after 12:1; 1738 prints the stops)
+Eccl.12.5	punct	edge	\q1 \v 5 cum etiam alta et illīsus in viā timēbuntur, \q2 et flōrēbit amygdalus, \q1 et convenient cicādæ, \q2 et perībit appetītus, \q1 discēdente homine in æternam domum suam, \q2 et circumeuntibus in vīcō lūgentibus,	edge: Cum → cum, full stop → comma (as 12:4: dependent clauses of mementō, 12:1)
+Eccl.12.6	punct	edge	\b \q1 \v 6 antequam abrumpātur argentea catēna, \q2 et quassētur guttus aureus, \q1 et urna frangātur ad scatebram, \q2 et conquassētur ad foveam currus,	edge: Antequam → antequam (it resumes 12:1–2's antequam under mementō); the stanza break stays
+Eccl.12.13	punct	high	\p \v 13 In summā, omnibus audītīs Deum metue, ejusque præcepta exsequere; nam hoc est omnium hominum.	2.2 ; before nam
+Eccl.12.14	punct	high	\v 14 Etenim omne opus, quamlibet occultum, sistet ad jūdicium Deus, tum bonum tum malum.	4B no comma in a short tum … tum pair

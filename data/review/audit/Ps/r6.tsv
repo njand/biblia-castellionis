@@ -1,0 +1,45 @@
+id	kinds	confidence	usfm	reason
+Ps.38.1	punct	high	\q1 \v 1 Jōva, nōlī in mē sævius animadvertere; \q2 nōlī mē īrācundē pūnīre.	2.2 colon between parallel imperatives → ;
+Ps.38.3	punct	high	\b \q1 \v 3 Nihil est sānum in meō corpore, \q2 tanta est tua sævitia; \q1 nihil est in meīs membrīs illæsum, \q2 propter peccātum meum.	2.2 colon between parallel clauses → ;
+Ps.38.4	punct	high	\q1 \v 4 Nam mea dēlicta, meum supergressa caput, \q2 mē quasi grave quoddam onus opprimunt.	2.4 participle phrase marked off on both sides (no lone comma between subject and verb)
+Ps.38.9	punct	high	\b \q1 \v 9 Domine, quid omnīnō cupiam, tibi perspicuum est; \q2 quid suspīrem, nōn tē præterit.	2.2 colon between parallel clauses → ;
+Ps.38.11	punct	high	\q1 \v 11 Amīcī necessāriīque meī ā meō vulnere absistunt; \q2 meī propinquī procul abstant.	2.2 colon between parallel clauses → ;
+Ps.39.1	punct	high	\q1 \v 1 Statueram eam vītæ viam tenēre, \q2 ut nē quid linguā peccārem, \q1 meumque ōs frēnāre, \q2 quamdiū mihi obversārentur impiī.	2.2 colon after the ut-clause before the second infinitive of Statueram → comma
+Ps.39.2	punct	high	\q1 \v 2 Sed cum tacitus obdūrārem, \q2 tantum aberat, ut aliquid prōficerem, \q2 ut etiam meus dolor crūdēsceret,	2.2 verse-final colon → comma: 39:3 adeōque … incalēsceret continues the ut-clause
+Ps.39.5	punct	high	\q1 \v 5 Ēn tū mihi ætātem concessistī dōdrantālem, \q2 meumque ævum ferē nihil est apud tē; \q1 adeō omnīnō nihilī est omnis hominis nātūra. Sēla.	2.2 colon before a consequence → ;
+Ps.39.6	punct	high	\q1 \v 6 Adeō imāgināriam vītam dūcit homō; \q2 adeō temere tumultuātur, \q1 congerēns, quæ quis sit perceptūrus, ignōrat.	2.2 colon between parallel clauses → ;
+Ps.39.7	punct	high	\b \q1 \v 7 Et nunc quid spērem, Domine, \q2 nisi ut in tē sitam spem habeam?	2.2 colon inside one question before nisi → comma (vocative marked off)
+Ps.39.8	punct	high	\q1 \v 8 Ex omnibus meīs dēlictīs līberā mē; \q2 nē mē īnsānōrum lūdibriīs expōne.	2.2 colon between parallel imperatives → ;
+Ps.39.11	punct	high	\q1 \v 11 Quī cum dē homine vitiī sūmis supplicium, \q2 ejus ēlegantiam tineæ mōre sīderās; \q2 adeō nihilī est omnis homō. Sēla.	comma splice between main clauses → ; (as 39:5)
+Ps.39.12	punct	high	\q1 \v 12 Exaudī meās precēs, Jōva, \q2 meam attendēns querēlam; \q1 ad meās lacrimās nē obsurdēsce, \q2 quī peregrīnus apud tē sum, \q2 advena, sīcut omnēs meī majōrēs.	2.2 colon between parallel imperatives → ;
+Ps.40.2	punct	high	\q1 \v 2 Et mē ex horridā vorāgine, \q2 ex cænōsō lutō extrāxit, \q1 meōsque pedēs in rūpem ēvēxit, \q2 meōs gressūs cōnfirmāns,	2.2 verse-final colon → comma: 40:3 et … suppeditāvit continues the sentence
+Ps.40.5	punct	high	\q1 \v 5 Tam multa facis tū, Jōva, mī Deus, \q2 ut tua ergā nōs mīrācula atque cōgitāta sint inæstimābilia, \q1 adeō ut mihi, dē tē prædicāre et loquī volentī, \q2 occurrant innumera.	2.4 vocative marked off (as 38:21); no comma before atque joining two subjects; colon before the dependent adeō ut-clause → comma
+Ps.40.6	punct	edge	\b \q1 \v 6 Sacrificium et fertum tibi nōn placet: \q2 aurem mihi vellis \q1 tē victimās et piācula nōn postulāre.	edge: no comma before the accusative and infinitive after aurem vellis (= you remind me); colon kept as explanation
+Ps.40.11	punct	high	\b \q1 \v 11 Tū, Jōva, nōlī mē ā tuā exclūdere misericordiā, \q2 quīn mē tuā clēmentiā et fidē semper tueāre.	2.4 vocative marked off
+Ps.40.12	punct	high	\q1 \v 12 Nam mē innumerābilia mala circumclūdunt; \q2 tot mē mea vitia opprimunt, ut ea perspicere nequeam; \q1 adeōque meī capitis capillōs superant, \q2 ut animum dēspondeam.	2.2 colons between main clauses → ;
+Ps.40.13	punct	high	\q1 \v 13 Placeat tibi, Jōva, līberāre mē; \q2 Jōva, ad mihi succurrendum festīnā.	2.2 colon between parallel petitions → ;
+Ps.40.14	punct	high	\b \q1 \v 14 Frūstrentur fœdē, \q2 quī mihi animam exstinguere cōnantur; \q1 retrōcēdant turpiter, \q2 quī mihi malum cupiunt.	2.2 colon between parallel wishes → ;
+Ps.40.17	punct	high	\b \q1 \v 17 Mē vērō inopem et pauperem, Jōva, cūrātō; \q1 tū, quī dēfēnsor līberātorque meus es, \q2 mī Deus, nē cūnctāre.	2.2 colon between parallel imperatives → ;
+Ps.41.1	punct	high	\q1 \v 1 Beātus, quī egentium habet ratiōnem; \q2 eum adversō tempore līberābit Jōva.	2.2 colon leading into nothing → ;
+Ps.41.2	punct	high	\q1 \v 2 Atque ita tuēbitur et cōnservābit, \q2 ut sit in terrīs fēlīx; \q1 nec eum libīdinī dēdet inimīcōrum.	2.2 colon → ;; verse-final colon → . (41:3 Jōva … begins a sentence)
+Ps.41.11	punct	high	\q1 \v 11 Hinc intellegō tē mihi favēre, \q2 quod dē mē nōn triumphat inimīcus meus.	2.4 no comma before the accusative and infinitive
+Ps.42.2	punct	edge	\q1 \v 2 Sitit meus animus Deum; \q2 ad immortālem Deum quandō veniam, et in Deī præsentiā compārēbō?	edge: statement and direct question joined by a comma → ; (or . and capital Ad)
+Ps.42.4	punct	edge	\q1 \v 4 Equidem hæc, animī meī adfectiōnem apud mē effundēns, recordor: \q2 solitum mē illīs numerōsē præīre ad fānum, \q1 cum lætā vōce laudumque celebrātiōne, \q2 turbā fēstum agente.	paren flag: brackets round a participle phrase → commas (edge); edge: comma before the acc.+inf. explaining hæc → colon
+Ps.42.7	punct	high	\q1 \v 7 Unda undam invītat, \q2 sonantibus tuīs torrentibus; \q1 omnēs mē tuæ impressiōnēs et flūctūs obruunt.	2.2 colon leading into nothing → ;
+Ps.42.9	punct	high	\b \q1 \v 9 Nunc mihi sīc ad Deum rūpem meam conquerendum est: \q2 “Cūr ita meī immemor es? \q1 Cūr pullātus incēdō, \q2 hoste sæviente?”	2.5 capital after ? (a new question)
+Ps.43.1	punct	high	\q1 \v 1 Patrōcināre mihi, Deus, et meam causam age; \q2 ab inhūmānā nātiōne, \q2 ab homine malitiōsō et inīquō līberā mē.	2.2 colon between parallel imperatives → ;
+Ps.43.2	punct	high	\q1 \v 2 Nam tū, quī meæ potentiæ Deus es, \q2 cūr mē repellis? \q1 Cūr pullātus ingredior, \q2 hoste sæviente?	2.5 capital after ? (a new question)
+Ps.43.3	punct	high	\b \q1 \v 3 Mitte lūcem fidemque tuam, \q2 quæ mihi ducēs sint, \q1 mēque in sacrum tuum montem \q2 et in tuās perdūcant sēdēs.	2.4 no comma before et joining two phrases with one verb
+Ps.44.1	punct	edge	\q1 \v 1 Deus, audītiōne \q2 et majōrum nostrōrum narrātiōne accēpimus, \q1 quāle tū opus ōlim eōrum temporibus patrāverīs,	2.4 no comma before et joining two ablatives (high); edge: final . → , since 44:2 quī (= how) … cōnsēverīs is a second indirect question
+Ps.44.2	punct	edge	\q1 \v 2 quī eōs, expulsīs tuā manū gentibus, cōnsēverīs, \q2 cēterīsque nātiōnibus malō adfectīs immīserīs.	paren flag: brackets round the ablative absolute → commas; edge: quī lowercase, continuing 44:1's indirect question
+Ps.44.3	punct	high	\q1 \v 3 Neque enim suīs armīs quæsīvēre terram, \q2 neque suīs iīs lacertī peperēre victōriam; \q1 sed tua dextra, \q2 tuum bracchium, tuī vultūs lūmen, \q2 quod iīs favēbās.	2.2 colon before sed → ;
+Ps.44.4	punct	high	\b \q1 \v 4 Tū rēx noster es, ō Deus; \q2 adfice victōriā Jācōbēōs.	comma splice between statement and imperative → ;
+Ps.44.5	punct	high	\q1 \v 5 Per tē nostrōs prōflīgāmus hostēs; \q2 per tuum nōmen pessundamus adversāriōs.	2.2 colon between parallel clauses → ;
+Ps.44.9	para	edge	\b \q1 \v 9 Atquī tū nōs repulsōs adficis ignōminiā, \q2 neque cum nostrīs cōpiīs ēgrederis.	edge: stanza break at Atquī (the Latin turns to the complaint; NRSVue breaks here)
+Ps.44.15	punct	high	\q1 \v 15 Adsiduē nōbīs obversātur nostra turpitūdō, \q2 vultūsque pudōre vēlāmur,	verse-final . → , : 44:16 propter … continues the sentence
+Ps.44.16	punct	high	\q1 \v 16 propter maledicōrum convīciātōrumque vōcēs, \q2 propter hostēs et īnfestōs.	2.5 lowercase: the phrase continues 44:15's sentence
+Ps.44.18	punct	edge	\q1 \v 18 Nōn mentibus retrōcēdimus, \q2 aut gressibus dē viīs tuīs dēflectimus,	edge: verse-final . → , since 44:19 Cum tamen … operiās depends on it
+Ps.44.19	punct	edge	\q1 \v 19 cum tamen nōs, in fērālem dētrūsōs locum, \q2 tætrā nocte operiās.	edge: lowercase cum (dependent on 44:18); 2.4 participle phrase marked off (no lone comma between object and verb)
+Ps.44.20	punct	high	\b \q1 \v 20 Quod sī Deī nostrī nōmen oblītī, \q2 manūs ad aliēnum Deum porrigerēmus,	2.2 verse-final colon before the main clause (44:21 esset) → comma
+Ps.44.23	punct	high	\b \q1 \v 23 Excitāre, cūr dormīs, Domine? \q2 Expergīscere, nē nōs perpetuō rejiciās.	2.5 capital after ? (new sentence)
+Ps.44.24	punct	edge	\q1 \v 24 Cūr tuum vultum abdis, \q2 immemor nostræ miseriæ et calamitātis,	edge: one question runs to 44:25 terræ? (immemor and quī belong to it), ? → comma; colon before the relative quī → comma (high)

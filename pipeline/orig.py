@@ -888,6 +888,11 @@ def from_read_lines(book, chapters, source, edits=()):
         if text.strip().startswith(("\\c", "%")):
             marked.append((leaf, column, line, text))
             continue
+        if not text.strip().startswith("#") and marked and marked[-1][3].strip().startswith("\\c"):
+            # a line between a chapter's heading and its first verse number (1738's *G. L.* above Daniel 13, leaf
+            # 1018), which the verses leave out: the leaf's mark waits for verse 1 (2026-12-14)
+            marked.append((leaf, column, line, text.strip()))
+            continue
         lead = f"⁅{leaf}⁆ " if leaf != previous else ""      # a mark where a leaf begins (none inside a phrase)
         previous = leaf
         para = PARAGRAPH_MARK + " " if (int(leaf), int(line)) in starts else ""
@@ -1046,7 +1051,7 @@ def write_from_read_lines(book, chapters):
     """`pipeline orig BOOK CH-CH --read-lines`: the printed text of chapters drafted from 1738's read lines
     (`from_read_lines`), merged into text/orig/draft/<USFM>.usfm beside the chapters built from the OCR, their leaves
     into data/orig/<osis>.pages.tsv, and a review file. Returns the paths written."""
-    span = f"{chapters.start}-{chapters.stop - 1}"
+    span = f"{chapters.start}-{chapters.stop - 1}" if len(chapters) > 1 else str(chapters.start)   # as `lines` names it
     source = paths.WITNESSES / "read-1738" / f"{book.osis}{span}.tsv"
     if not source.exists():
         raise SystemExit(f"no {source.relative_to(paths.ROOT).as_posix()}: these chapters were not drafted from read lines")

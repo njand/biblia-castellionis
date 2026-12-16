@@ -1,0 +1,32 @@
+id	kinds	confidence	usfm	reason
+Job.17.3	punct	high	\b \q1 \v 3 Dēpōne sānē, fac mēcum spōnsiōnem; \q2 quis erit, quī mihi manum det?	2.2 comma splice before the question, a new main clause → ;
+Job.17.6	punct	high	\b \q1 \v 6 Ille mē redēgit eō, ut vulgī fābula sim \q2 et pūblicum ostentum,	2.4 no comma before et joining two predicates of one verb (fābula … et ostentum)
+Job.17.8	punct	edge	\q1 \v 8 Animadvertentēs hoc, probī et īnsontēs \q2 sē, crēdō, adversum simulātōrēs excitābunt,	2.4 participle phrase marked off; no comma between the subject probī et īnsontēs and its object sē (edge: the participle could be read as attributive)
+Job.17.9	punct	high	\q1 \v 9 tenēbuntque jūstī suam vītæ viam, \q2 et quī pūrās habent manūs, firmitātem adquīrent.	2.4 no comma after et before the nested relative
+Job.17.11	punct	high	\b \q1 \v 11 Ætās mea præterit, \q2 inritīs meīs cōnātibus;	2.2 colon leading into nothing → ;
+Job.18.2	punct	edge	\b \q1 \v 2 “Quem tandem loquendī fīnem faciētis?” inquit. \q2 “Intellegite, deinde loquēmur.	edge: a new sentence after inquit (the first sentence complete), as 16:2
+Job.18.6	punct	high	\q1 \v 6 Cālīgat in ejus tabernāculō lūx, \q2 et quod habet, lūmen exstinguitur.	2.4 no comma after et before the nested relative
+Job.18.15	punct	high	\q1 \v 15 Habitat in ejus tabernāculō nōn suus, \q2 quī ejus domicilium sulphure cōnspergat;	2.2 colon leading into nothing (18:16 a new clause) → ;
+Job.19.4	punct	high	\q1 \v 4 Quod sī rēipsā errāvissem, \q2 et hærēret in mē meus error,	2.3 no ; before the second sī clause (19:5) → comma
+Job.19.5	punct	high	\q1 \v 5 sī meritō in mē inveherēminī, \q2 et mē probrī coarguerētis,	2.2 colon before the main clause (tamen scītōte, 19:6) → comma
+Job.19.6	punct	high	\q1 \v 6 tamen scītōte mihi Deum injūriam facere, \q2 quī mē ita suā cingat indāgine.	2.4 no comma before the accusative and infinitive
+Job.19.7	punct	high	\b \q1 \v 7 Sī crūdēlitātem conqueror, nōn exaudior, \q2 neque clāmāns jūs obtineō.	2.3 no ; between the sī clause and its main clause → comma
+Job.19.8	punct	high	\q1 \v 8 Mihi sēmitam obsæpsit, nē trānseam, \q2 meōsque callēs offūdit tenebrīs;	2.2 colon leading into nothing (19:9 goes on with the list) → ;
+Job.19.11	punct	high	\q1 \v 11 et in mē īrā ārdēns, \q2 mē hostium locō habuit.	2.4 no comma after et before the participle phrase
+Job.19.12	punct	high	\q1 \v 12 Mē simul invāsērunt ejus agmina, \q2 et factā contrā mē expedītiōne, \q2 meum tabernāculum circumsēdērunt undique.	2.4 no comma after et before the ablative absolute
+Job.19.19	punct	high	\q1 \v 19 Mē abōminantur omnēs meī mortālēs intimī, \q2 et quōs amāvī, sunt mihi contrāriī.	2.2 colon leading into nothing before et → comma (coordinated main clauses)
+Job.19.22	punct	edge	\q1 \v 22 Cūr mē vōs īnsectāminī, ut Deus, \q2 carne meā īnsatiābilēs?	edge: after-? flag; carne meā īnsatiābilēs is no sentence of its own but describes vōs in the same question → comma (else capital Carne)
+Job.19.25	punct	high	\q1 \v 25 Equidem sciō vindicem meum vīvere \q2 et postrēmō in terram subrēctūrum esse,	2.4 no comma before the accusative and infinitive, none before et joining the two infinitives of one subject
+Job.19.26	punct	high	\q1 \v 26 et posteā hoc ipsum circumdatum īrī meā cute\f + \fr 19:26 \ft Hebraicē וְאַחַר עוֹרִי נִקְּפוּ־זֹאת, ‘et postquam cutis mea ita cōnfecta erit’; Castelliō ‘circumdare’ intellegit, ut Vulgāta ‘rūrsum circumdabor pelle meā’.\f*, \q2 et mē ex meō corpore vīsūrum esse Deum,	2.4 no comma between the adverb posteā and its accusative and infinitive
+Job.19.28	punct	high	\b \q1 \v 28 Itaque dolēbitis vōs īnsectātōs esse mē, \q2 in quō reī fuerit inventa rādīx.	2.4 no comma before the accusative and infinitive
+Job.19.29	punct	high	\q1 \v 29 Metuite vōbīs ā gladiō; \q2 nam gladiō crīmina pūnientur, \q2 ut jūdicium sciātis.”	2.2 ; before nam
+Job.20.2	punct,move	edge	\b \q1 \v 2 “Ergō mē cōgitātiōnēs impellunt meæ; \q2 et quia festīnō,	2.2 colon leading into nothing → ;; edge (move): et quia festīnō to 20:2, where the Hebrew has וּבַעֲבוּר חוּשִׁי בִי and the BSB its second line (20:3 now opens with a \q2 before its \q1)
+Job.20.3	move	edge	\q1 \v 3 ignōminiōsam mihi castīgātiōnem audiam, \q2 et meæ prūdentiæ spīritū prō mē respondēbō.	edge (move): et quia festīnō to 20:2 (with 20:2's row)
+Job.20.5	punct	high	\q1 \v 5 impiōrum triumphātūs esse brevēs \q2 et simulātōris lætitiam cadūcam?	2.4 no comma before et joining two objects of one esse
+Job.20.7	punct	high	\q1 \v 7 tandem perit nōn minus quam ipsīus stercus, \q2 ita ut quī eum vīderant, quærant, ubi sit.	2.4 no comma before comparative quam
+Job.20.13	punct	high	\q1 \v 13 cui indulget, nec id dēserit, \q2 sed in mediō palātō suō cohibet,	2.2 colon before the main clause (20:14) after the sī clause → comma
+Job.20.23	punct	high	\q1 \v 23 Dum in explendō ventre suō occupātur, \q2 ille, in eum laxāns ārdōrem īræ suæ, \q2 compluit epulantem.	2.4 participle phrase marked off on both sides
+Job.20.24	punct	high	\q1 \v 24 Effūgerit arma ferrea, \q2 excipit eum chalybeus arcus.	2.2 verse-final colon leading into nothing; 20:25 a new sentence → .
+Job.20.25	punct	high	\q1 \v 25 Dēprōmpta et ejus ēgressa corpus sagitta \q2 ejus felle splendet, \q2 terrōribus perculsī.	2.4 no comma between the subject sagitta and its verb splendet
+Job.20.26	punct	high	\q1 \v 26 Omnēs tenebræ eī penitus reconditæ sunt, \q2 eum cōnsūmit nōn adflātus ignis; \q2 adflīguntur ejus domī superstitēs.	2.2 colon leading into nothing → ;
+Job.20.29	punct	high	\b \q1 \v 29 Hæc sors est, quæ impium manet ā Deō; \q2 hæc est hērēditās eī dicta dīvīnitus.”	2.2 colon between parallel clauses → ;

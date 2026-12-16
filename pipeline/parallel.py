@@ -150,11 +150,17 @@ def fetch(text: Text, refresh=False):
 OTHER_CODES = {("lxx", "ESG"): "Esth"}
 # Books a text joins: Brenton's 2 Esdras (EZR) is Ezra 1-10 and, from chapter 11, Nehemiah 1-13.
 JOINED = {("lxx", "EZR"): (11, "Neh")}
+# Chapters a text files inside another book that are books of their own here: the WEB's Greek Daniel (DAG) has Susanna
+# as chapter 13 and Bel and the Dragon as chapter 14; each is taken out as its book's chapter 1, the rest left.
+CHAPTERS_AS_BOOKS = {("web", "DAG"): {13: "Sus", 14: "Bel"}}
 
 
 def book_parts(key, code, rows):
     """[(osis, rows)] for one parsed USFM file of the text `key`: one book, or two where JOINED splits it; [] when
     the code names no book of this edition."""
+    if (key, code) in CHAPTERS_AS_BOOKS and rows:
+        return [(name, part) for chapter, name in CHAPTERS_AS_BOOKS[(key, code)].items()
+                if (part := [(1,) + tuple(row[1:]) for row in rows if row[0] == chapter])]
     osis = OTHER_CODES.get((key, code)) or (books.BY_USFM[code].osis if code in books.BY_USFM else None)
     if not osis or not rows:
         return []
@@ -291,10 +297,23 @@ def verse_map(key):
 def aligned(key, osis, sources=None):
     """A parallel text's verses of one book in the KJV's numbering: ({kjv id: text}, {chapter: note} where verses are
     left out as not aligned), or None when the text is not at hand or its numbering is unchecked for this book."""
-    path = (sources or paths.SOURCES) / "parallel" / key / f"{osis}.tsv"
+    folder = (sources or paths.SOURCES) / "parallel" / key
+    host = CHAPTER_OF.get(osis) if not (folder / f"{osis}.tsv").exists() else None   # the Letter: Baruch 6
+    path = folder / f"{(host[0] if host else osis)}.tsv"
     if not path.exists():
         return None
-    return realign(key, osis, [(row["id"] + row.get("letter", ""), row["text"]) for row in tsv.read(path)])
+    rows = [(row["id"] + row.get("letter", ""), row["text"]) for row in tsv.read(path)]
+    if host:
+        rows = [(v, t) for v, t in rows if tsv.parse_id(v.rstrip(LETTERS))[1] == host[1]]
+    else:
+        held = {c for b, c in CHAPTER_OF.values() if b == osis}
+        rows = [(v, t) for v, t in rows if tsv.parse_id(v.rstrip(LETTERS))[1] not in held]
+    return realign(key, osis, rows)
+
+
+# A book Castellio prints on its own that the parallels number as a chapter of another (decision 112): its rows are that
+# chapter's, moved to the book's ids by its map rows (`Bar.6.1-…  EpJer.1.1`), and the other book goes without it.
+CHAPTER_OF = {"EpJer": ("Bar", 6), "Sus": ("Dan", 13), "Bel": ("Dan", 14)}
 
 
 def realign(key, osis, rows, join=lambda a, b: " ".join(x for x in (a, b) if x)):

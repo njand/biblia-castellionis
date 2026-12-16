@@ -1,0 +1,44 @@
+id	kinds	confidence	usfm	reason
+Job.33.6	punct	high	\q1 \v 6 Ecce mē prō Deō, sīcutī postulābās, \q2 quī cum et ipse sim ex lutō fictus,	2.2 colon after the cum clause before its main clause (33:7) → ,
+Job.33.12	punct	high	\b \q1 \v 12 Injūstē tū quidem istud, ut tibi contrādīcam. \q2 Nam sī major est homine Deus,	2.3 ; after the sī clause before its main clause (33:13) → ,
+Job.33.15	punct	high	\q1 \v 15 Per nocturnī somniī vīsum, \q2 cum sopōre oppressī stertunt hominēs in cubīlī,	2.2 colon after the cum clause before the main clause (33:16 tum …) → ,
+Job.33.21	punct	high	\q1 \v 21 et carne sīc tābente, ut nōn appāreat, \q2 et artubus ita dēpopulātīs, ut nōn exstent,	2.4 no comma after et before the ablative absolute
+Job.33.23	punct	high	\b \q1 \v 23 sī quis eī adsit ōrātor angelus vel ūnus ex mīlle, \q2 quī hominī suum ostendat officium,	2.2 colon after the sī clause before its main clause (33:24) → ,
+Job.33.24	punct	high	\q1 \v 24 Deus, ejus miseritus, jubet \q2 eum ā dēscendendō in interitum vindicārī, \q2 sēsē invēnisse multam.	2.4 participle phrase marked off; no comma before the acc. + inf. after jubet
+Job.33.27	punct	high	\q1 \v 27 Et ille, hominēs intuēns, fatētur \q2 sē peccāsse, illum autem æquum esse; \q1 sē improbē fēcisse, \q2 illum nōn sibi pār retulisse,	2.4 participle phrase marked off; no comma before the acc. + inf.; colon in the series → ;
+Job.33.31	punct	high	\q1 \v 31 Attende, Jōbe, audī mē tacitus, \q2 dum ego loquar;	2.2 verse-final colon leading into nothing → ;
+Job.33.32	punct	high	\q1 \v 32 sī suppetit ōrātiō, respondē mihi, \q2 loquere; nam equidem tē īnsontem esse cupiō;	2.2 colons leading into nothing: , between the imperatives, ; before nam, ; before sīn minus (33:33)
+Job.34.3	punct	high	\q1 \v 3 Nam auris est ōrātiōnem probāre, \q2 ut palātī dē cibī sapōre jūdicāre.	2.4 no comma before the infinitives
+Job.34.5	punct	high	\q1 \v 5 Dīcit Jōbus \q2 sē īnsontem ā Deō jūre suō prīvātum esse,	2.4 no comma before the acc. + inf.
+Job.34.7	punct	edge	\q1 \v 7 Quis homō est cum Jōbō cōnferendus? \q2 Quī nūgīs abundē imbūtus est,	2.5 after ?: quī begins a new sentence (connecting relative, runs to 34:9); edge: or one question with ? at 34:9
+Job.34.8	punct	high	\q1 \v 8 et maleficīs socium sē præbēns, \q2 versātus est cum hominibus impiīs;	2.2 colon leading into nothing (et tamen …, a contrast) → ;
+Job.34.9	punct	high	\q1 \v 9 et tamen dīcit nihil profectūrum hominem, \q2 sī cum Deō cursū contendat.	2.4 no comma before the acc. + inf.
+Job.34.11	punct	high	\q1 \v 11 quīn hominēs prō meritō remūnerātur, \q2 et ut dignum est cujusque mōribus, adficit.	2.4 no comma after et before the nested ut clause
+Job.34.14	punct	high	\q1 \v 14 Īdem sī animum indūceret \q2 suum spīritum flātumque ad sē recipere,	2.4 no comma before the infinitive; 2.2 colon after the sī clause before its main clause (34:15) → ,
+Job.34.16	punct	high	\b \q1 \v 16 Quod sī quid est ingeniī, audī hoc, \q2 auscultā meīs dictīs.	2.2 colon after the sī clause → ,
+Job.34.19	punct	high	\q1 \v 19 quī nūllam habet prīncipālium persōnārum ratiōnem, \q2 nec locuplētem antepōnit tenuī, \q2 quippe quī sint utrīque ejus manuum opus.	quippe quī + subjunctive keeps a comma; colon → ,
+Job.34.27	punct	high	\q1 \v 27 proptereā quod ab eō sequendō dēclīnāverint, \q2 neque sē prūdenter in omnibus trāditīs ab eō vīvendī ratiōnibus gesserint,	2.3 ; inside the dependent quod clause → ,
+Job.34.32	punct	high	\q1 \v 32 ‘Sī quid mē latuit, tū submonē mē; \q2 sī quid improbē fēcī, nōn amplius faciam.’	2.2 colon leading into nothing → ;
+Job.34.33	punct	high	\q1 \v 33 An id ā tē perficiētur, \q2 ut tū improbēs, tū idem probēs, \q1 ego nōn item? \q2 Quod sī quid scīs, dīcitō.	2.5 after ?: quod sī begins a new sentence → capital
+Job.35.2	punct	high	\b \q1 \v 2 “Hoccine æquum esse arbitrāris,” inquit, \q2 “quod dīxistī tē jūstiōrem habēre causam quam Deum,	2.4 no comma between the acc. + inf. and its verb, nor before the acc. + inf. after dīxistī
+Job.35.6	punct	high	\q1 \v 6 Sīve dēlinquās et multa peccēs, \q2 quid illī faciēs, aut officiēs?	2.2 colon after the sīve clause before its main clause → ,
+Job.35.8	punct	high	\q1 \v 8 Tuæ condiciōnis hominem et homine nātum tua vel impietās attingit \q2 vel virtūs.	4B no comma in a short vel … vel pair
+Job.35.10	punct	edge	\q1 \v 10 ‘Ubi est Deus creātor noster, \q2 quī noctū cantāre dat,	2.5 after ?: the relatives of 35:10–11 belong to the one question ending at 35:11; inner ? → , (edge)
+Job.35.11	punct	high	\q1 \v 11 quī nōs et bēstiīs terrestribus \q2 et āeriīs volucribus doctiōrēs fēcit ac sapientiōrēs?’	4B no comma in a short et … et pair
+Job.35.12	punct	high	\q1 \v 12 Igitur tum dē malōrum superbiā quirītantēs nōn exaudit,	2.2 colon before the dependent utpote cum clause (35:13) → ,
+Job.35.14	punct	high	\q1 \v 14 Enimvērō quamvīs, ut dīcis, vīsūrus eum nōn sīs, \q2 est tamen apud eum jūris obtinendī locus, modo eum exspectēs.	2.2 colon after the quamvīs clause → ,; 2.3 ; before the dependent modo clause → ,
+Job.35.15	punct	high	\q1 \v 15 Nunc, cum nōn īrātē animadvertat, \q2 nec sciat esse vehementior,	2.2 colon after the cum clause before its main clause (35:16) → ,
+Job.36.1	punct	high	\p \v 1 Tum ōrātiōnem continuāns Elīus,	the speech has its inquit (36:2): the heading ends in a comma, as 34:1 and 35:1
+Job.36.2	punct	high	\b \q1 \v 2 “Sustinē mē paulīsper,” inquit, “dum tibi ēdisserō; \q2 habet enim Deus adhūc, quod dīcat.	2.2 ; before enim
+Job.36.5	punct	high	\b \q1 \v 5 Cum sit Deus excellēns, \q2 cum sit, inquam, et excellēns et magnanimus,	2.2 colon after the cum clauses before the main clause (36:6) → ,
+Job.36.8	punct	high	\b \q1 \v 8 Quod sī catēnīs vīnctī \q2 et calamitōsīs captī fūnibus fuerint,	2.2 colon after the sī clause before its main clause (36:9) → ,
+Job.36.10	punct	high	\q1 \v 10 iīsque aurem vellit, \q2 et ut sē corrigant, atque ab improbitāte recēdant, admonet.	2.4 no comma after et before the nested ut clause
+Job.36.11	punct	high	\q1 \v 11 Sī obœdiunt ac obsequuntur, \q2 bene et ēleganter trānsigunt ætātem annōsque suōs;	2.2 colon after the sī clause → ,; colon before sīn minus (36:12) → ;
+Job.36.12	punct	high	\q1 \v 12 sīn minus obœdiunt, \q2 pereunt armīs, \q2 et imprūdentēs intereunt.	2.3 ; after the sīn clause before its main clause → ,
+Job.36.14	punct	high	\q1 \v 14 Vītā dēfunguntur ac moriuntur in juventā inter effēminātōs,	2.2 colon before the dependent cum clause (36:15) → ,
+Job.36.15	punct	high	\q1 \v 15 cum interim inopēs līberet ille in eōrum miseriā, \q2 et iīs in calamitāte aurēs vellat.	2.3 ; inside the dependent cum clause → ,
+Job.36.17	punct	high	\q1 \v 17 Sī injūstō jūdiciō fungeris, \q2 tē jūdicium atque jūs tenēbunt.	2.2 colon after the sī clause → ,
+Job.36.22	punct	high	\b \q1 \v 22 Deus quidem, doctor incomparābilis, \q2 major est vīribus,	2.4 detached apposition marked off
+Job.36.27	punct	high	\q1 \v 27 Nam eō aquæ guttās ēliciente, \q2 funditur ex ejus vapōre pluvia,	2.4 no comma after nam before the ablative absolute
+Job.36.30	punct	high	\q1 \v 30 in quās quidem suum lūmen explicāns, maris rādīcēs tegit.	2.4 participle phrase closed by a comma
+Job.36.33	punct	high	\q1 \v 33 cui dum nūntiat alteram, \q2 accēdit adversus ascendentem īra.	2.2 colon after the nested dum clause → ,

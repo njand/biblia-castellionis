@@ -1,0 +1,130 @@
+# 2Esd: candidates for light notes
+
+Built by `python -m pipeline notes 2Esd` (pipeline/otnotes.py); the process and its decisions are in
+`data/review/ot-notes-process.md`. These are not proposals: each is read against the Hebrew and the NRSVue
+before a note is put to Nathan in `2esd-notes.md`.
+
+Latin: 872 verses (settled and draft); already noted: 0. BSB notes naming a version: 0 verses (against MT 0, with MT 0, other 0); WEB notes besides: 40. Numerals differing from the Hebrew: 0. Latin far shorter than the Hebrew: 0. Castellio's G. … H. marks: 0. **The OSHB's Hebrew is not at hand or its numbering is unchecked: no numbers or lengths.**
+
+## Versions: the WEB's notes (40 verses)
+
+- **4:7** WEB: So the Syriac. The Latin omits of hell? or which are the paths.
+   - Latin: Et ille: si te, inquit, interrogarem, quot sint habitationes in medio mari, quot fontes in ortu profundi, quot venae super liquidum, aut qui paradisi sint termini:
+   - 1738: Et ille: si te, inquit, interrogarem, quot sint habitationes in medio mari, quot fontes in ortu profundi, quot venæ super liquidum, aut qui paradisi sint termini:
+- **4:11** WEB: So the Syriac and Aethiopic. The Latin is corrupt.
+   - Latin: et poterit scilicet vas istud capere Supremi rationem: aut jam exterius corrupta vita, intelligere corruptionem mihi perspicuam?
+   - 1738: et poterit scilicet vas istud capere Supremi rationem: aut iam exterius corrupta vita, intelligere corruptionem mihi perspicuam?
+- **4:28** WEB: so the Syriac and Aethiopic.
+   - Latin: Quae autem interrogas, dicam: seminatum est malum, necdum venit ejus interitus.
+   - 1738: Quæ autem interrogas, dicam: seminatum est malum, necdum venit eius interitus.
+- **4:34** WEB: So the Syriac. The Latin is corrupt.
+   - Latin: Ne conare supra supremum, inquit ille mihi respondens, frustra enim eum superare niteris, et modum excedis.
+   - 1738: Ne conare supra supremum, inquit ille mihi respondens, frustra enim eum superare niteris, et modum excedis.
+- **4:35** WEB: So the Syriac. The Latin has shall I hope on this fashion?
+   - Latin: Nimirum haec eadem sciscitatae sunt animae justorum, in penetralibus suis, dicentes: quousque ita sperabimus? aut quando nobis continget fructus metendae mercedis nostrae?
+   - 1738: Nimirum hæc eadem sciscitatæ sunt animæ iustorum, in penetralibus suis, dicentes: quousque ita sperabimus? aut quando nobis continget fructus metendæ mercedis nostræ?
+- **5:16** WEB: The Syriac has Psaltiel.
+   - Latin: Secunda autem nocte venit ad me Salathiel dux populi: et, ubi eras? inquit: cur tristi vultu es?
+   - 1738: Secunda autem nocte venit ad me Salathiel dux populi: et, vbi eras? inquit: cur tristi vultu es?
+- **5:45** WEB: So the Syriac.
+   - Latin: Et ego: quemadmodum, ut tute mihi dixisti, creatam rerum naturam simul in vitam produxisti, idque sustinebat natura rerum: ita et nunc posset praesentes simul ferre.
+   - 1738: Et ego: quemadmodum, vt tute mihi dixisti, creatam rerum naturam simul in vitam produxisti, idque sustinebat natura rerum: ita et nunc posset præsentes simul ferre.
+- **6:4** WEB: So the Syriac.
+   - Latin: antequam extolleretur sublimitas aeris, antequam liquidi dimensiones nominarentur, antequam aestuarent in Sione camini,
+   - 1738: antequam extolleretur sublimitas aeris, antequam liquidi dimensiones nominarentur, antequam æstuarent in Sione camini,
+- **6:10** WEB: So the Syriac, etc. The Latin is defective.
+   - Latin: hominis manus inter calcem et manum: aliud noli quaerere, Esdra:
+   - 1738: hominis manus inter calcem et manum: aliud noli quærere, Esdra:
+- **6:30** WEB: So the Syriac. The Latin is corrupt.
+   - Latin: Atque ille mihi: Ego veni tibi ostensum, inquit, tempus venturae noctis.
+   - 1738: Atque ille mihi: Ego veni tibi ostensum, inquit, tempus venturæ noctis.
+- **6:55** WEB: So the Syriac. The Latin has the firstborn world.
+   - Latin: Haec autem omnia dixi apud te, Domine, qui propter nos creasti mundum:
+   - 1738: Hæc autem omnia dixi apud te, Domine, qui propter nos creasti mundum:
+- **7:33** WEB: The Syriac adds and the end will come.
+   - Latin: et aderit Supremus pro tribunali: praeteritisque miseriis peribit patientia.
+   - 1738: et aderit Supremus pro tribunali: præteritisque miseriis peribit patientia.
+- **8:5** WEB: So the Syriac. The Latin is incorrect.
+   - Latin: postquam audiendi ac vaticinandi cupiditate venisti: nec enim tibi datum est amplius, quam vivendi spatium.
+   - 1738: postquam audiendi ac vaticinandi cupiditate venisti: nec enim tibi datum est amplius, quam viuendi spatium.
+- **8:6** WEB: So the Syriac. The Latin has place.
+   - Latin: O Domine, nisi mihi permittas, ut te oremus, nostrisque cordibus et sensibus semen ac cultum, unde fructus exsistat, adhibeas: unde nam possit quisquam corruptus vivere, qui hominis locum sustineat?
+   - 1738: O Domine, nisi mihi permittas, vt te oremus, nostrisque cordibus et sensibus semen ac cultum, vnde fructus exsistat, adhibeas: vnde nam possit quisquam corruptus viuere, qui hominis locum sustineat?
+- **8:9** WEB: So the Syriac. The Latin is imperfect.
+   - Latin: Et quod servat autem, et quod servatur, utrumque servatur: servatusque porro uterus, tandem reddit, quae in eo adoleverunt.
+   - 1738: Et quod seruat autem, et quod seruatur, vtrumque seruatur: seruatusque porro vterus, tandem reddit, quæ in eo adoleuerunt.
+- **8:14** WEB: So the Syriac. The Latin is incorrect.
+   - Latin: Quod si perdis eum, qui tantis laboribus est conformatus, facile est tuo jussu perfici, ut et id, quod factum est, servetur.
+   - 1738: Quod si perdis eum, qui tantis laboribus est conformatus, facile est tuo iussu perfici, vt et id, quod factum est, seruetur.
+- **8:29** WEB: The Syriac has received the brightness of your law.
+   - Latin: Noli eos perdere, qui brutis sunt moribus, sed eos respice, qui legem tuam praeclare docent.
+   - 1738: Noli eos perdere, qui brutis sunt moribus, sed eos respice, qui legem tuam præclare docent.
+- **8:31** WEB: So the Syriac and Aethiopic versions.
+   - Latin: Nam nos quidem majoresque nostri ejusmodi laboramus morbis, ut tu propter nos nocentes sis adpellandus misericors.
+   - 1738: Nam nos quidem maioresque nostri eiusmodi laboramus morbis, vt tu propter nos nocentes sis adpellandus misericors.
+- **8:52** WEB: The Syriac has established.
+   - Latin: perfecta bonitas, perfecta sapientia. Vobis nihil rei est cum radice mali: vobis detracta est infirmitas atque tabes, et in orci oblivionem fugit interitus:
+   - 1738: perfecta bonitas, perfecta sapientia. Vobis nihil rei est cum radice mali: vobis detracta est infirmitas atque tabes, et in orci obliuionem fugit interitus:
+- **9:5** WEB: So the Syriac. The Latin is corrupt.
+   - Latin: Sicut enim quidquid in orbe fit, id et initium habet et exitum, eumque manifestum:
+   - 1738: Sicut enim quidquid in orbe fit, id et initium habet et exitum, eumque manifestum:
+- **9:13** WEB: So the Syriac and other versions. The Latin has and whose... created, and when.
+   - Latin: Porro tu noli curiosius quaerere, quomodo cruciandi sint impii:
+   - 1738: Porro tu noli curiosius quærere, quomodo cruciandi sint impii:
+- **9:19** WEB: So the Syriac. | WEB: So the Syriac.
+   - Latin: Ergo quum his, qui nunc sunt, ante conditum mnndum pararem, in quo habitarent, nemo mihi contradicebat:
+   - 1738: Ergo quum his, qui nunc sunt, ante conditum mnndum pararem, in quo habitarent, nemo mihi contradicebat:
+- **9:21** WEB: So the Syriac and other versions. The Latin has great tribes.
+   - Latin: Igitur mundum considerans, animadverti, periculum esse ab exortis in eo moribus: quo viso, multum ei peperci, mihique acinum ex uva, et plantarium ex tam copioso genere servavi.
+   - 1738: Igitur mundum considerans, animaduerti, periculum esse ab exortis in eo moribus: quo viso, multum ei peperci, mihique acinum ex vua, et plantarium ex tam copioso genere seruaui.
+- **9:26** WEB: The Syriac and Aethiopic have Arphad.
+   - Latin: Igitur profectus ego, ut ille mihi dixerat, in campum, qui vocatur Ardath.mansi ibi in floribus, vescens herbis terrestribus, quarum cibus mihi saturitatem attulit.
+   - 1738: Igitur profectus ego, vt ille mihi dixerat, in campum, qui vocatur Ardath. mansi ibi in floribus, vescens herbis terrestribus, quarum cibus mihi saturitatem attulit.
+- **10:11** WEB: So the Syriac.
+   - Latin: Utram igitur par est lugere magis? hancne, quae tantam multitudinem amittit? an te, quae unius caussa doles?
+   - 1738: Vtram igitur par est lugere magis? hancne, quæ tantam multitudinem amittit? an te, quæ vnius caussa doles?
+- **10:44** WEB: So the Syriac and other versions. The Latin is incorrect.
+   - Latin: Haec mulier, quam tu vidisti, Sion est.Quod autem tibi dixit ea, quam modo ut urbem construi cernebas,
+   - 1738: Hæc mulier, quam tu vidisti, Sion est. Quod autem tibi dixit ea, quam modo vt vrbem construi cernebas,
+- **11:11** WEB: The Syriac has her little wings, and, etc.
+   - Latin: numeransque contrarias ejus pennas, deprehendi octo:
+   - 1738: numeransque contrarias eius pennas, deprehendi octo:
+- **11:20** WEB: The Syriac has little wings.
+   - Latin: Deinde spectante me per interualla temporis, pennae sequentes erigebantur a dextera parte, ut tenerent et ipsae principatum, et ex his erant, quae tenerent, sed quae statim evanescerent:
+   - 1738: Deinde spectante me per interualla temporis, pennæ sequentes erigebantur a dextera parte, vt tenerent et ipsæ principatum, et ex his erant, quæ tenerent, sed quæ statim euanescerent:
+- **11:25** WEB: The Syriac has little wings.
+   - Latin: Deinde vidi, quum subalares erigere se, et principatum occupare conarentur,
+   - 1738: Deinde vidi, quum subalares erigere se, et principatum occupare conarentur,
+- **11:31** WEB: The Syriac has little wings.
+   - Latin: conversumque caput cum comitibus suis comedit subalares duas, quae regnum adsectabant.
+   - 1738: conuersumque caput cum comitibus suis comedit subalares duas, quæ regnum adsectabant.
+- **12:29** WEB: So the Syriac. The Latin has over the head.
+   - Latin: Quod autem vidisti duas subalares ad dexterae partis caput transeuntes, haec est interpretatio.
+   - 1738: Quod autem vidisti duas subalares ad dexteræ partis caput transeuntes, hæc est interpretatio.
+- **12:32** WEB: The words in brackets are added from the Syriac. | WEB: The Syriac has set in order.
+   - Latin: hic est ventus, quem Supremus adversus eos, et eorum scelera reservat ad extremum, qui eos coarguet, eorumque nequitiam coram convincet.
+   - 1738: hic est ventus, quem Supremus aduersus eos, et eorum scelera reseruat ad extremum, qui eos coarguet, eorumque nequitiam coram conuincet.
+- **12:40** WEB: So the Syriac. The Latin has heard.
+   - Latin: Interea quum audivisset omnis populus, exactis septem diebus, me tamen in urbem non revertisse, coierunt ab infimis ad summos universi, et me adgressi, hujusmodi verbis adlocuti sunt.
+   - 1738: Interea quum audiuisset omnis populus, exactis septem diebus, me tamen in vrbem non reuertisse, coierunt ab infimis ad summos vniuersi, et me adgressi, huiusmodi verbis adlocuti sunt.
+- **12:47** WEB: So the Syriac.
+   - Latin: Habet enim in memoria vos Supremus, neque vestri oblitum est numen in rebus adversis.
+   - 1738: Habet enim in memoria vos Supremus, neque vestri oblitum est numen in rebus aduersis.
+- **13:3** WEB: The words in brackets are added from the Syriac. | WEB: So the Syriac. The Latin has grew strong
+   - Latin: deinde convalescentem illum hominem cum copiis caelestibus, ita ut quocumque vultum suum adspiciendi gratia converteret, tremerent, quaecumque sub eo cernerentur:
+   - 1738: deinde conualescentem illum hominem cum copiis cælestibus, ita vt quocumque vultum suum adspiciendi gratia conuerteret, tremerent, quæcumque sub eo cernerentur:
+- **13:4** WEB: So the Syriac and other Oriental versions.
+   - Latin: et quocumque ferretur ex ejus ore vox, arderent, quicumque ejus audirent sonitus, quemadmodum pervastatur incendio grassante terra.
+   - 1738: et quocumque ferretur ex eius ore vox, arderent, quicumque eius audirent sonitus, quemadmodum peruastatur incendio grassante terra.
+- **13:10** WEB: So the Syriac and Arabic.
+   - Latin: sed, (ut vidi,) dumtaxat misit ex ore suo quemdam quasi flatum ignis, ex labiis suis flammantem spiritum, et ex lingua scintillas ac procellas ejaculans,
+   - 1738: sed, (vt vidi,) dumtaxat misit ex ore suo quemdam quasi flatum ignis, ex labiis suis flammantem spiritum, et ex lingua scintillas ac procellas eiaculans,
+- **13:20** WEB: So the Syriac. | WEB: So the Syriac.
+   - Latin: Attamen tolerabilius est periclitantem eo venire, ut nunc videam, quae futura sint in posterum, quam veluti quamdam in mundo nubem transire, tum ille mihi sic respondit:
+   - 1738: Attamen tolerabilius est periclitantem eo venire, vt nunc videam, quæ futura sint in posterum, quam veluti quamdam in mundo nubem transire, tum ille mihi sic respondit:
+- **13:23** WEB: So the Syriac.
+   - Latin: Qui periculum illo tempore pertulerit, is se servaverit: qui in periculum inciderint, hi sunt, qui opera fidemque praestant omnipotenti.
+   - 1738: Qui periculum illo tempore pertulerit, is se seruauerit: qui in periculum inciderint, hi sunt, qui opera fidemque præstant omnipotenti.
+- **14:11** WEB: Verses 11, 12 are omitted in the Syriac. The Aethiopic has For the age is divided into ten parts, and is come to the tenth: and half of the tenth remains. Now etc.
+   - Latin: Nam in duodecim partes divisum est saeculum, quarum decem et dimidia transierunt:
+   - 1738: Nam in duodecim partes diuisum est sæculum, quarum decem et dimidia transierunt:

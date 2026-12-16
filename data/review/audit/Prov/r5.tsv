@@ -1,0 +1,54 @@
+id	kinds	confidence	usfm	reason
+Prov.21.3	punct	high	\b \q1 \v 3 Jūstum æquumque facere \q2 Jōvæ acceptius est quam sacrificium.	2.4 no comma between the infinitive subject and its verb
+Prov.21.4	punct	high	\b \q1 \v 4 Supercilium animīque fastus sunt impiōrum lūminis piāculum.	2.4 no comma before -que joining two subjects
+Prov.21.5	punct	high	\b \q1 \v 5 Strēnuōrum cōnātūs dumtaxat ad abundantiam; \q2 omnēs autem temerāriī ad egestātem spectant.	2.2 colon between the two halves of one saying → ;
+Prov.21.6	punct	high	\b \q1 \v 6 Rem facere linguā mendācī \q2 frīvola vānitās est mortem quærentium.	2.4 no comma between the infinitive subject and its verb
+Prov.21.8	punct	high	\b \q1 \v 8 Quī homō negōtium invertit, is invīsus est; \q2 pūrī opus probum est.	2.2 colon between the two halves → ;
+Prov.21.9	punct	high	\b \q1 \v 9 Præstat in angulō tēctī dēgere \q2 quam uxōrem habēre rixōsam et domum commūnem.	2.4 no comma before comparative quam (no finite verb follows)
+Prov.21.14	punct	high	\b \q1 \v 14 Dōnum clandestīnum īram, \q2 mūnus īnsinuātum impotentem bīlem restinguit.	2.2 colon → comma: the first member is gapped (shares restinguit)
+Prov.21.15	punct	high	\b \q1 \v 15 Æquum facere et jūstīs jūcundum \q2 et maleficīs inamābile est.	2.4 no comma between the infinitive subject and its verb; 4B et … et
+Prov.21.19	punct	high	\b \q1 \v 19 Satius est in dēsertā terrā dēgere \q2 quam cum uxōre contentiōsā ac inrītābilī.	2.4 no comma before comparative quam (no finite verb follows)
+Prov.21.21	punct	high	\b \q1 \v 21 Quī līberālitātem clēmentiamque sequitur, \q2 is vītam, līberālitātem et glōriam inveniet.	2.4 series A, B et C: no comma before et
+Prov.21.26	punct	high	\q1 \v 26 Semper cupit cupidus; \q2 at jūstus largīrī nōn parcit.	2.2 colon before at → ;
+Prov.21.28	punct	high	\b \q1 \v 28 Testis mendāx perībit; \q2 sed audītor homō semper loquētur.	2.2 colon before sed → ;
+Prov.21.29	punct	high	\b \q1 \v 29 Frontem perfricuit impius homō; \q2 probus suōs mōrēs compōnit.	2.2 colon between the two halves → ;
+Prov.22.3	punct	high	\b \q1 \v 3 Cautus malum videt, et ēvītat; \q2 incautī pergunt, et læduntur.	2.2 colon between the two halves → ;
+Prov.22.5	punct	high	\b \q1 \v 5 Spīnæ et laqueī sunt in prāvā vīvendī viā; \q2 quī suam vītam cūrat, ea dēclīnābit.	2.2 colon between the two halves → ;
+Prov.22.9	punct	high	\b \q1 \v 9 Bonus oculus fortūnābitur, \q2 quī vīctum suum tenuibus impertiat. \q1 Victōriam honōremque parit, quī dōna dat; \q2 sed īdem animam aufert accipientium\f + \fr 22:9 \ft ‘Victōriam … accipientium’ Castelliō ex Græcō addit, ut Vulgāta; Hebraicē nōn est.\f*.	2.2 colon before sed (inside the Greek addition) → ;
+Prov.22.13	punct	high	\b \q1 \v 13 Dīcit piger: “Leō forīs est, \q2 in mediīs vīcīs interficiar.”	2.2 speech without inquit takes a colon
+Prov.22.18	punct	edge	\q1 \v 18 Sunt enim amœna, sī ea in pectore custōdiās, \q2 et simul in labrīs habeās composita,	2.2/2.3 verse-final colon before the relative quæ (22:19) → comma; edge: connecting relative, ; possible
+Prov.22.24	punct	high	\b \q1 \v 24 Nōlī amīcitiam contrahere cum homine īrācundō \q2 aut cum bīliōsō versārī,	2.4 no comma before aut joining two infinitives under one nōlī; verse ends with comma, 22:25 nē-clause depends on it
+Prov.22.25	punct	high	\q1 \v 25 nē ejus mōrēs discās, \q2 atque ita animæ tuæ dētrīmentum patiāris.	2.5 the nē-clause depends on 22:24: lowercase
+Prov.22.27	punct	high	\q1 \v 27 nē sī solvendō nōn sīs, \q2 tibi lectus tuus subtrahātur.	2.4 no comma after the conjunction before the nested sī-clause
+Prov.23.4	punct	high	\b \q1 \v 4 Nē labōrā dītēscere; \q2 istā prūdentiā supersedē.	2.2 colon between two commands → ;
+Prov.23.7	punct	edge	\q1 \v 7 Nam ut sunt ejus animī sordēs, \q2 tē ad edendum bibendumque invītābit ille quidem, \q2 sed animō ā tē aliēnō.	paren flag: brackets round the ut-clause → comma (closed, not opened after nam); edge
+Prov.23.9	punct	high	\b \q1 \v 9 Audiente vēsānō, nē loquere; \q2 nam ōrātiōnis tuæ ingenium contemnet.	2.2 ; before nam
+Prov.23.12	punct	high	\b \q1 \v 12 Adhibē mentem tuam disciplīnæ \q2 et aurēs verbīs perītīs.	2.4 no comma before et joining phrases under one verb (adhibē)
+Prov.23.13	punct	high	\b \q1 \v 13 Puerum castīgātiōne prīvāre nōlī, \q2 quem sī ferulā verberābis, nōn moriētur;	2.2 verse-final colon; 23:14 goes on with a parallel command → ;
+Prov.23.15	punct	high	\b \q1 \v 15 Fīlī mī, sī tibi mēns sapuerit, \q2 et mihi quoque mēns gaudēbit,	2.2 verse-final colon before the -que clause of 23:16 → comma
+Prov.23.20	punct	high	\q1 \v 20 Nē sīs ex vīnī pōtōribus \q2 carnisque ligūrītōribus.	2.4 no comma before -que joining nouns under one verb
+Prov.23.24	punct	high	\q1 \v 24 Lætitiā gestit pater jūstī, \q2 quīque sapientem prōgenuit, gaudet eō.	2.2 verse-final colon; 23:25 begins a new sentence (jussive) → .
+Prov.23.25	punct	high	\q1 \v 25 Gaudeat tuus pater atque māter, \q2 et exsultet tua genitrīx.	2.5 new sentence after 23:24 full stop
+Prov.23.29	punct	high	\b \q1 \v 29 Cui heu? Cui hei? \q2 Cui jūrgia? Cui sollicitūdō? \q2 Cui vulnera impūne? Cui oculōrum rubor?	2.5 after-? flags: separate questions, each a new sentence → capital
+Prov.23.30	punct	high	\q1 \v 30 Vīnī sectātōribus, \q2 compōtātiōnēs rīmātum euntibus. \q1 Nōlīte vīnō inēbriārī, \q2 sed cum bonīs virīs et sē probē gerentibus cōnsuētūdinem habēte ac versāminī\f + \fr 23:30 \ft ‘Nōlīte … versāminī’ Castelliō ex Græcō addit, ‘et sē probē gerentibus’ ex Hebræō 23:31 hūc trānsferēns; Hebraicē hīc nōn est.\f*.	2.5 the answer to 23:29 begins a sentence; 2.4 no comma between the prepositional phrase and its verb (in the addition)
+Prov.23.34	punct	high	\q1 \v 34 Erisque quasi quī in mediō marī \q2 aut quasi quī in malī nāvis vertice cubet.	2.4 no comma after quasi before its clause; none before aut joining two quasi-clauses sharing cubet
+Prov.24.12	punct	high	\q1 \v 12 Quod sī prætermittēs, quippe quī negēs istud scīre tē, \q2 certē ipse mentium conditor perspiciet, \q1 ipse animī tuī fōrmātor cognōscet, \q2 et hominēs prō ipsōrum operibus remūnerābitur.	2.4 no comma before the accusative and infinitive
+Prov.24.13	punct	high	\b \q1 \v 13 Comede, mī fīlī, mel, quod bonum est, \q2 et favum tuō palātō dulcem.	2.4 the quod-clause marked off both sides
+Prov.24.15	punct	high	\b \q1 \v 15 Nē īnsidiāre, impie, mānsiōnī jūstī, \q2 nē vāstā ejus cubīle.	2.4 vocative impie marked off
+Prov.24.16	punct	high	\q1 \v 16 Nam licet septiēs in diē cadat jūstus, resurgit, \q2 cum impiī corruant in malum.	2.2 colon before the dependent cum-clause → comma
+Prov.24.18	punct	high	\q1 \v 18 Nē id vidēns, Jōva improbet, \q2 et ab illō īram suam āvertat.	2.4 no comma between subject and verb; the participle phrase after nē closed by a comma, not opened
+Prov.24.19	punct	high	\b \q1 \v 19 Nōlī ob malōs indignārī \q2 aut impiīs invidēre.	2.4 no comma before aut joining two infinitives under one nōlī
+Prov.24.20	punct	high	\q1 \v 20 Nam nōn habēbit malus posteritātem; \q2 impiōrum lūx exstinguētur.	2.2 colon between the two halves → ;
+Prov.24.21	punct	high	\b \q1 \v 21 Timē Jōvam, mī fīlī, et rēgem; \q2 cum incōnstantibus nē habētō commercium.	2.2 colon between two commands → ;
+Prov.24.22	punct	high	\q1 \v 22 Nam īnspērātum venit ab iīs exitium, \q2 incognita omnibus utrīusque sævitia. \q1 Præcepta servāns fīlius erit extrā perniciem, \q2 quæ ubi accēperit, nūllum rēgī mendācium dīcitō, \q2 nihilque falsum linguā suā prōmitō. \q1 Gladius est lingua rēgis, nōn carnea; \q2 eī quisquis trāditur, conteritur. \q1 Nam sī ea incanduit, cum nervīs hominēs cōnsūmit, \q2 hominumque ossa exēst, et quasi flamma combūrit, \q2 ita, ut aquilārum pullīs nōn sint ēsuī. \q1 Mea dicta, fīlī, reverētor, \q2 iīsque admissīs mōrēs corrige\f + \fr 24:22 \ft ‘Præcepta … corrige’ Castelliō ex Græcō addit (Septuāgintā 24:22a–f); Hebraicē nōn est.\f*.	2.2 colon in the addition between two clauses → ;
+Prov.24.23	punct	high	\m \v 23 Hæc quoque sunt sapientum. \q1 Habēre persōnārum ratiōnem \q2 in jūdiciō nefās.	2.4 no comma between the infinitive subject and its predicate
+Prov.24.29	punct	high	\q1 \v 29 Nē cōgitā pār parī referre \q2 et hominī digna ejus factō reddere.	2.4 no comma before et joining two infinitives under one cōgitā
+Prov.24.31	punct	edge	\q1 \v 31 animadvertī ēnātās ubīque urtīcās, \q2 ejusque sōlum ruscīs obductum, \q2 dīrutā ejus lapideā māceriā.	2.2 verse-final colon; 24:32 can begin a sentence → . (edge: ; possible)
+Prov.24.32	punct	edge	\q1 \v 32 Id quod ego contemplātus, in animum dēmīsī; \q2 eō vīsō documentum cēpī.	2.5 new sentence after 24:31; 2.2 colon between the two parallel clauses → ; (edge with 24:31)
+Prov.25.2	punct	high	\b \q1 \v 2 Deō rem cēlāre glōriōsum est; \q2 rēgibus rem scrūtārī glōriōsum est.	2.2 colon between the two halves → ;
+Prov.25.7	punct	edge	\q1 \v 7 Nam satius est, ut tibi dīcātur: “Hūc ascende,” \q2 quam ut tē apud prīncipem dējicī cernās ipse tuīs oculīs.	2.2 speech without inquit takes a colon; the colon before comparative quam (a clause follows) → comma; edge: the colon inside the comparison
+Prov.25.9	punct	high	\b \q1 \v 9 Ita dē causā tuā disceptātō cum alterō, \q2 ut arcānum aliī nōn patefaciās,	2.2 verse-final colon before the dependent nē-clause (25:10) → comma
+Prov.25.12	punct	high	\b \q1 \v 12 Inauris aurea aut monīle aureum est reprehendēns sapiēns aurem audientem.	2.4 no comma before aut joining two subjects
+Prov.25.19	punct	high	\b \q1 \v 19 Dēns vitiātus et pēs luxātus est conlocāta in perfidiōsō fīdūcia in rēbus adversīs.	2.4 no comma before et joining two subjects
+Prov.25.21	punct	high	\b \q1 \v 21 Sī ēsurit inimīcus tuus, præbē eī cibum; \q2 sī sitit, præbē pōtiōnem.	2.2 colon between two parallel conditionals → ;
+Prov.25.24	punct	high	\b \q1 \v 24 Præstat in angulō tēctī habitāre \q2 quam contentiōsam habentem uxōrem in domō commūnī.	2.4 no comma before comparative quam (no finite verb follows)

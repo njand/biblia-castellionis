@@ -1,0 +1,63 @@
+id	kinds	confidence	usfm	reason
+Ps.2.1	punct	high	\q1 \v 1 Quid tumultuantur gentēs? \q2 Populī vāna cōnantur?	2.5 capital after ? (a new question; flag)
+Ps.2.2	punct	high	\q1 \v 2 Cōnspīrant orbis rēgēs? \q2 Coeunt optimātēs contrā Jōvam atque ejus ūnctum?	2.5 capital after ? (a new question; flag)
+Ps.2.3	punct	high	\q1 \v 3 “Abrumpāmus eōrum nexūs; \q2 abjiciāmus eōrum vincula.”	2.2 colon between parallel clauses → ;
+Ps.2.4	punct	high	\b \q1 \v 4 Rīdet cælicola; \q2 lūdificātur eōs Dominus.	2.2 colon between parallel clauses → ;
+Ps.2.5	punct	high	\q1 \v 5 Tandem eōs īrācundē adloquētur, \q2 et sīc incandēscēns perturbābit:	2.2 the LORD's speech (2:6) has no inquit: colon before it
+Ps.2.7	punct	high	\b \q1 \v 7 Narrābō Jōvæ dēcrētum, \q2 quī mihi dīxit: \q1 “Tū fīlius meus es, \q2 ego tē hodiē genuī;	comma splice before the new imperative sentence of 2:8 → ;
+Ps.2.8	punct	high	\q1 \v 8 postulā ā mē, et tibi gentēs in hērēditātem, \q2 orbis fīnēs in possessiōnem dabō,	2.2 colon before the relative clause of 2:9 → comma
+Ps.2.9	punct	high	\q1 \v 9 quōs tū, scēptrō regēns\f + \fr 2:9 \ft Hebraicē תְּרֹעֵם, ‘conterēs’; Castelliō Septuāgintā sequitur.\f* ferreō, \q2 tamquam fictile conlīdās.”	2.4 participle phrase marked off (opening comma)
+Ps.2.12	punct	edge	\q1 \v 12 Ōsculāminī nātum, nē sī indignētur, \q2 vestrās rēs perdātis, \q2 illīus īrā prōtinus incēnsā. \q1 Cui fēlīcēs quīcumque cōnfīdunt.	2.4 no comma after nē before the nested sī clause (high); edge: colon before the relative-connective beatitude → . Cui (NRSVue sets the line apart)
+Ps.3.1	punct	edge	\q1 \v 1 Ō Jōva, quam multī mē īnfestant! \q2 Quam multī in mē cōnsurgunt!	2.5 capital after the stop (flag; high); edge: 2.1 quam multī = how many! → ! for ? (Hebrew exclaims, NRSVue !)
+Ps.3.2	punct	edge	\q1 \v 2 Quam multī negant \q2 ūllam animæ meæ in Deō salūtem esse positam! Sēla.	2.4 no comma before the accusative and infinitive (high); capital after 3:1's stop; edge: ! for ? as 3:1
+Ps.3.3	punct	high	\q1 \v 3 Atquī tū, Jōva, meus es clipeus et glōria, \q2 quīque meum caput extollis.	2.4 no comma before et joining two nouns
+Ps.3.4	punct	high	\q1 \v 4 Quī, meā vōce invocātus, \q2 mē ex tuō sacrō monte exaudīs;	2.4 participle phrase marked off; 2.2 colon leading into nothing → ;
+Ps.4.1	punct	high	\q1 \v 1 Invocantem mē exaudī, ō Deus æquitātis meæ, \q2 quī mē ex rēbus adversīs explicās. \q1 Miserēre meī, et meās exaudī precēs.	2.1 ! after a relative clause, not an exclamation → .
+Ps.4.2	punct	high	\b \q1 \v 2 Ō hominum genus, quousque meam glōriam in īnfāmiam? \q2 Quousque, falsa studentēs, amābitis frīvola? Sēla.	2.5 capital after ? (new question; flag); 2.4 participle phrase marked off
+Ps.4.6	punct	high	\b \q1 \v 6 “Vērum quis nōbīs exhibēbit bona?” inquiunt multī. \q2 Conlūstrā nōs lūce tuī vultūs, Jōva,	2.4 vocative marked off
+Ps.4.7	punct	high	\q1 \v 7 quī meum animum voluptāte adficis ob annōnam frūmentī atque vīnī, \q2 quibus abundant,	2.4 no comma before atque joining two nouns; 2.2 colon before the parallel relative of 4:8 → comma
+Ps.5.1	punct	high	\q1 \v 1 Verbīs meīs auscultā, Jōva; \q2 perpende cōgitātiōnem meam;	2.2 colons between parallel imperatives → ;
+Ps.5.2	punct	high	\q1 \v 2 attende meæ querēlæ vōcem, \q2 mī rēx atque Deus; \q2 tē enim ōrō.	2.2 ; before a short enim reason
+Ps.5.5	punct	high	\q1 \v 5 cujus oculīs obversentur īnsānī; \q2 ōdistī maleficōs omnēs;	2.2 colons leading into nothing → ;
+Ps.5.6	punct	high	\q1 \v 6 falsiloquōs perdis; \q2 abōmināris sanguināriōs et fraudulentōs, Jōva.	2.2 colon leading into nothing → ;
+Ps.5.8	punct	high	\b \q1 \v 8 Jōva, dēdūc mē per tuam jūstitiam, \q2 propter adversāriōs meōs, \q2 dīrigēns ante mē tuam viam.	2.2 colon before a participle phrase → comma
+Ps.5.9	punct	high	\q1 \v 9 Nam in eōrum ōre nihil certī est; \q2 pectus iīs dīrum est; \q1 guttur sepulcrum patēns; \q2 linguā blandiuntur.	2.2 colons between parallel clauses → ;
+Ps.5.10	punct	high	\b \q1 \v 10 Perverte eōs, Deus; \q2 dēcidant dē suīs cōnsiliīs; \q1 ob eōrum tot scelera prōflīgā eōs, \q2 quī sint in tē contumācēs.	2.2 colons between parallel clauses → ;
+Ps.5.11	punct	high	\b \q1 \v 11 Lætentur autem perpetuō, \q2 quīcumque tibi cōnfīdunt; \q1 ovent, tē eōs prōtegente, \q2 exsultent in tē tuī nōminis amantēs.	2.2 colon leading into nothing → ;
+Ps.6.1	punct	high	\q1 \v 1 Jōva, nōlī in mē īrācundē animadvertere; \q2 nōlī mē atrōciter pūnīre.	2.2 colon between parallel clauses → ;
+Ps.6.2	punct	high	\q1 \v 2 Miserēre meī ægrōtantis, Jōva; \q2 sānā mē, Jōva, et membrīs et animō valdē perturbātum;	2.2 colons leading into nothing → ;
+Ps.6.4	punct	high	\b \q1 \v 4 Reconciliāre, Jōva; līberā hanc animam; \q2 cōnservā mē prō tuā clēmentiā.	2.2 colons between parallel imperatives → ;
+Ps.6.5	punct	high	\q1 \v 5 Nam in morte quidem quæ tuī fīet mentiō? \q2 Apud īnferōs quis tibi grātiās aget?	2.5 capital after ? (new question; flag)
+Ps.6.6	punct	high	\b \q1 \v 6 Fessus sum gemendō, \q2 lectum meum tōtās noctēs madefaciēns, \q2 cubīle lacrimīs hūmectāns.	2.2 colons before participle phrases → commas
+Ps.6.8	punct	high	\b \q1 \v 8 Facessite ā mē, omnēs maleficī; \q2 nam exaudit Jōva meam vōcem flēbilem.	2.4 vocative marked off; 2.2 ; before nam
+Ps.6.9	punct	high	\q1 \v 9 Exaudit Jōva meam supplicātiōnem; \q2 Jōva meās precēs admittit.	2.2 colon between parallel clauses → ;
+Ps.7.3	punct	high	\b \q1 \v 3 Jōva mī Deus, sī id fēcī, \q2 sī sontēs manūs habeō,	2.2 colons between parallel sī clauses → commas
+Ps.7.4	punct	high	\q1 \v 4 sī malum malō rependī, \q2 aut mihi immeritō adversantem spoliāvī,	2.2 colon closing the sī clauses before the apodosis (7:5) → comma
+Ps.7.5	punct	high	\q1 \v 5 īnsectētur hostis hanc animam, \q2 adsecūtusque meam vītam ad terram prōculcet, \q2 et glōriam pessumdet humī. Sēla.	2.2 colon before -que joining a second verb of the same subject → comma
+Ps.7.6	punct	high	\q1 \v 6 Īnsurge, Jōva, in īram; \q2 incitāre propter adversāriōrum meōrum sævitiam, \q2 et dē mē quod dēcrēvistī, jūdicium repræsentā,	2.2 colon leading into nothing → ;; 2.4 no comma after et before the nested relative
+Ps.7.9	punct	high	\q1 \v 9 Quæsō tē, ut coercitā impiōrum perversitāte, \q2 jūstōs cōnfirmēs, \q2 ō jūstē Deus, quī corda explōrās atque rēnēs.	2.4 no comma after ut before the ablative absolute
+Ps.7.11	punct	high	\q1 \v 11 Quī quidem Deus jūdex jūstus est; \q2 Deus cotīdiē minātur.	2.2 colon between parallel clauses → ;
+Ps.7.12	punct	high	\q1 \v 12 At iste nōn sōlum nōn sē corrigit, \q2 sed etiam gladium suum acuit; \q2 arcum intendit, et compōnit,	2.2 colon leading into nothing → ;
+Ps.7.13	punct	high	\q1 \v 13 comparātīs ad hoc tēlīs mortiferīs, \q2 et factīs ad īnstandum sagittīs.	the sentence ends; 7:14 Ēn begins a new one (and keeps its stanza break)
+Ps.7.14	punct	high	\b \q1 \v 14 Ēn parturit inīquitātem, \q2 et facinore gravidus, nefās pariet.	2.5 capital for the new sentence; 2.2 colon before et + same subject → comma; 2.4 phrase facinore gravidus closed by a comma, none after et
+Ps.8.1	punct	edge	\q1 \v 1 Ō Jōva Domine noster, \q2 quam nōbile tuum nōmen est in tōtō orbe terrārum! \q1 Quī cum tuam majestātem in cælīs conlocāverīs,	2.1 quam nōbile = how! → ! for ? (Hebrew מָה exclaims, NRSVue !), so Quī (relative connective) capital; phase 2 (ch08) kept the ? deliberately; flag answered
+Ps.8.3	punct	edge	\b \q1 \v 3 Equidem cum cælōs, \q2 opera digitōrum tuōrum, \q1 cum lūnam et stēllās ā tē conditās videō,	2.2 colon closing the cum clause before its main clause (8:4) → comma
+Ps.8.4	punct,para	edge	\q1 \v 4 quid est homō, ut ejus meminerīs? \q2 Quid est homine nātus, ut eum cūrēs?	2.5 capital after ? (new question; flag; high); edge: stanza break removed inside Castellio's sentence (8:3's cum clause runs into it; NRSVue breaks after 8:4, not before)
+Ps.8.5	para	edge	\b \q1 \v 5 Atquī eum propemodum Deum fēcistī, \q2 tantāque glōriā et auctōritāte ōrnāstī,	stanza break where the Latin turns (Atquī) and the NRSVue breaks (after 8:4)
+Ps.8.7	punct	high	\q1 \v 7 nōn sōlum pecora omnia, tam majōra quam minōra, \q2 vērum etiam bēstiās agrestēs,	2.4 no comma before the correlative quam (tam … quam)
+Ps.8.9	punct	edge	\b \q1 \v 9 Ō Jōva Domine noster, \q2 quam nōbile tuum nōmen est in tōtō orbe terrārum!	2.1 quam nōbile = how! → ! for ?, as 8:1
+Ps.9.1	punct	high	\q1 \v 1 Celebrābō tē, Jōva, tōtā mente, \q2 narrāns tua tot mīrācula;	2.2 colon between parallel clauses → ;
+Ps.9.2	punct	high	\q1 \v 2 lætābor et exsultābō in tē, \q2 tuum cantāns suprēmum nōmen,	2.2 colon before the dependent cum clause (9:3) → comma
+Ps.9.3	para	edge	\q1 \v 3 cum retrō versī hostēs meī per tē lāpsī perierint.	stanza break removed: it falls inside Castellio's sentence (9:1–3), though the NRSVue breaks after 9:2
+Ps.9.4	punct	high	\q1 \v 4 Nam tū causam lītemque meam agis, \q2 prō jūstī jūdicis tribūnālī sedēns.	2.4 no comma before -que joining two nouns
+Ps.9.5	punct	high	\q1 \v 5 Tū gentēs prōtēlās; \q2 impiōs perdis, \q2 eōrum nōmen in omnem abolēns æternitātem.	2.2 colon leading into nothing → ;
+Ps.9.6	punct	high	\q1 \v 6 Ō hostis, dēsiēre perpetuō vāstātiōnēs; \q2 tū quidem urbēs sīc ēvertistī, \q2 ut eārum memoria simul perierit.	2.2 colon leading into nothing → ;
+Ps.9.7	punct	high	\b \q1 \v 7 Sed Jōva, compositō ad jūdicium tribūnālī suō, \q2 sedet in perpetuum,	2.2 colon before et + a second verb of the same subject (9:8) → comma
+Ps.9.8	punct	high	\q1 \v 8 et mundum jūstē jūdicāns, \q2 jūs populīs ex æquō dīcet;	2.2 colon leading into nothing → ;
+Ps.9.10	punct	edge	\q1 \v 10 Et ibi, Jōva, cōnfīdent, quī tuum nōvēre nōmen, \q2 quī quidem tuī studiōsōs nōn dēserās.	2.4 vocative Jōva marked off (phase 2 left it bare); 2.2 colon before the causal relative quī … dēserās → comma. See md: ibi may be 1738's misprint for tibi
+Ps.9.11	punct	high	\b \q1 \v 11 Cantāte Sīōnis habitātōrem Jōvam, \q2 prædicandō per populōs ejus nātūram,	2.2 colon before the relative clause of 9:12 → comma
+Ps.9.13	punct	high	\b \q1 \v 13 Miserēre meī, Jōva; \q2 aspice, ut ā meīs opprimar ōsōribus; \q1 retrahe mē dē jānuā lētī,	2.2 colons between parallel imperatives → ;; colon before the ut clause of 9:14 → comma
+Ps.9.14	punct	high	\q2 \v 14 ut in tuā exsultāns tūtēlā, \q1 tuās tot laudēs intrā puellæ Sīōnis portās sīc ēnarrem.	the sentence ends (1738 begins 9:15 with a capital, Demerguntur)
+Ps.9.15	punct	high	\b \q1 \v 15 Dēmerguntur in factam ā sē foveam gentēs; \q2 capitur eārum pēs occultātō ab ipsīsmet rētī;	2.5 capital for the new sentence (1738 Demerguntur); 2.2 colons → ;
+Ps.9.19	punct	high	\b \q1 \v 19 Īnsurge, Jōva, nē corrōborentur hominēs; \q2 jūdicentur apud tē gentēs.	comma splice before the jussive main clause → ;
+Ps.9.20	punct	high	\q1 \v 20 Statue iīs, Jōva, documentum, \q2 quō sē hominēs esse gentēs intellegant. Sēla.	2.4 no commas round the accusative and infinitive

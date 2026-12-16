@@ -1,0 +1,30 @@
+id	kinds	confidence	usfm	reason
+Job.5.18	punct	high	\q1 \v 18 Nam īdem et cruciat et medicātur; \q2 īdem suīs manibus vulnerat, iīsdemque sānat.	4B no comma in et … et of single verbs; colon → ; (parallel clause, no announcement)
+Job.5.27	punct	high	\b \q1 \v 27 Ecce quod ā nōbīs conquīsītum sīc habet; \q2 tū id audī atque cognōsce.”	2.2 colon leads into no speech/explanation → ;
+Job.6.1	punct	high	\p \v 1 Tum Jōbus respondēns sīc fātur:	2.4 no comma between subject (with bare participle) and verb
+Job.6.2	punct	high	\b \q1 \v 2 “Utinam mea impatientia cum meā miseriā in eādem conlocātā trutinā ponderētur;	2.2 ; before the enim clause (6:3), not :
+Job.6.9	punct	high	\q1 \v 9 et mē velit obterere, \q2 ac laxātā manū, cōnficere.	2.4 no comma after the conjunction ac before the ablative absolute
+Job.6.25	punct	high	\q1 \v 25 Ō quam valida sunt rēctē dicta! \q2 Ecquid coarguit, quī vestrum arguit?	2.1 ō quam exclaims → !; 2.5 capital for the new question
+Job.6.29	punct	high	\q1 \v 29 Iterāte sānē, nē sit inīquitās; \q2 iterāte, an maneat adhūc innocentia mea,	2.2 colon between parallel clauses → ;
+Job.7.2	punct	high	\q1 \v 2 Ut anhēlat umbram servus, \q2 utque spērat mercēdem suam mercēnārius,	2.2/2.4 colon after the ut clauses before the main clause sīc (7:3) → ,
+Job.7.4	punct	high	\q1 \v 4 Sī dēcumbō, cōgitō, \q2 quandō sim subrēctūrus, \q1 et mētiendā nocte sērā jactātiōnibus exsatior usque ad dīlūculum.	2.3 ; after the sī clause → ,
+Job.7.7	punct	high	\b \q1 \v 7 Mementō vītam meam esse ventum, \q2 neque rūrsus meōs oculōs vīsūrōs esse bona.	2.4 no comma before the accusative and infinitive
+Job.7.8	punct	high	\q1 \v 8 Nōn mē jam spectābunt oculī cernentium; \q2 vix oculōs in mē conjēceris, cum ego perierō.	2.2 colon leads into no explanation → ;
+Job.7.9	slip,punct	high	\q1 \v 9 Ut cōnsūmpta nūbēs abit, \q2 sīc, quī dēscendit in orcum, nōn ascendit,	S: cōnsūmptā (abl.) → nominative cōnsūmpta agreeing with nūbēs (Wikisource consumpta; H כָּלָה עָנָן); 2.2 colon after the ut clause before sīc → ,
+Job.7.10	punct	high	\q1 \v 10 nōn deinceps domum suam repetit; \q2 nec eum suus amplius agnōscit locus.	2.2 colon → ;
+Job.7.12	punct	edge	\q1 \v 12 Num pelagus ego sum, aut cētus, \q2 ut tū mihi custōdiam adhibeās?	edge: one question (H הֲיָם … אִם … כִּי); the ? inside the run become commas, the ut clause depends on it
+Job.7.13	punct	high	\q1 \v 13 Quod sī cōgitō fore, ut mē meus lectulus cōnsōlētur, \q2 ut meam levet querimōniam meum cubīle,	2.4 no comma before the infinitive fore; 2.2 colon after the sī clause before the main clause (7:14) → ,
+Job.7.15	punct	high	\q1 \v 15 adeō ut meus animus suspendium mālit et mortem \q2 quam meōs artūs.	2.4 no comma before et joining two objects, none before comparative quam
+Job.7.16	punct	high	\q1 \v 16 Nōlō vīvere perpetuō; \q2 missum mē fac, cum tam sit inānis ætās mea.	2.2 colon → ;
+Job.7.17	punct	high	\b \q1 \v 17 Quid est homō, ut eum tantī faciās, \q2 ejus ut ratiōnem habeās,	2.2 colon inside the question whose ut clauses run on into 7:18 → ,
+Job.7.19	punct	edge	\q1 \v 19 Quamdiū mē nōn omittēs, \q2 nōn laxābis, dum meam glūtiam salīvam?	edge: dum clause belongs to the question (H עַד־בִּלְעִי); ? moved to its end
+Job.7.20	punct	high	\q1 \v 20 Peccāverim, quid tibi faciam hominēs observantī? \q1 Cūr mē tibi contrārium fēcistī, \q2 ut ipse mihi sim onerī\f + \fr 7:20 \ft Septuāgintā habent ‘ut tibi sim onerī’.\f*?	2.5 capital after ? for the new question
+Job.7.21	punct	high	\q1 \v 21 Aut cūr nōn peccātum meum tollis, \q2 et crīmen abolēs, \q1 quī, cum jam humī jacēbō, \q2 sī mē vigilanter conquīrās, nusquam erō?”	2.1 the direct question (aut cūr …) ends with ? (its relative clause inside it)
+Job.8.5	punct	high	\q1 \v 5 Sī tū Deō invigilāveris, \q2 et omnipotentī supplicāveris,	2.3 ; after a sī clause → ,
+Job.8.6	punct	edge	\q1 \v 6 sī quidem pūrus probusque es, \q2 nē ille jam, tuā causā permōtus, tuæ innocentiæ domicilium beābit,	high: ; after the sī clause and before the adeō ut clause (8:7) → ,; edge: participle phrase tuā causā permōtus marked off (jam taken with beābit)
+Job.8.9	punct	high	\q1 \v 9 (nam nōs quidem hesternī sumus et ignārī, \q2 quippe cum nostra in terrīs ætās sit umbra)	2.4 no comma before et joining two predicates; no comma before the closing bracket; brackets kept (commas would pile up)
+Job.8.10	punct	high	\q1 \v 10 nīmīrum illī tē docēbunt, \q2 et animō dictante, hujusmodī verbīs adloquentur:	2.4 no comma after the conjunction et before the ablative absolute
+Job.8.11	para	edge	\b \q1 \v 11 ‘Nēquāquam adolēscit scirpus absque ūlīgine, \q2 nōn sine hūmōre crēscit cārex.	edge: stanza break where the ancients' saying begins (NRSVue stanza 8:11–19)
+Job.8.15	punct	high	\q1 \v 15 cui domuī sī quis innītātur, nōn stat; \q2 sī quis eam prehendat, nōn cōnsistit.	2.2 colon between parallel clauses → ;
+Job.8.16	punct	high	\q1 \v 16 Novella arbor, exposita sōlī, ad ejus splendōrem suōs ēmittit rāmōs,	2.4 participle with words of its own marked off
+Job.8.18	punct	high	\q1 \v 18 Quod sī ex suō ēruātur locō, \q2 adeō ut ibi nūlla ejus exstent vestīgia,	2.2 colon after the sī clause before the main clause (8:19) → ,

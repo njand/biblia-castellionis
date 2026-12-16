@@ -1,0 +1,57 @@
+id	kinds	confidence	usfm	reason
+Job.9.2	punct	high	\b \q1 \v 2 “Profectō,” inquit, “sciō ita rem habēre, \q2 nec posse īnsontem esse hominem apud Deum,	2.4 no comma before the accusative and infinitive
+Job.9.4	punct	high	\q1 \v 4 Est mente sagāx, vīribus pollēns; \q2 quis eī sē salvus opposuit?	2.2/2.3 two main clauses (statement, question): comma → ;
+Job.9.5	punct	high	\q1 \v 5 Quī montēs ex imprōvīsō trānsfert, \q2 eōs īrātus ēvertēns;	2.2 colon leads into nothing → ;
+Job.9.9	punct	high	\q1 \v 9 Fēcit Arctūrum, Ōrīōnem, \q2 Vergiliās et austrī penetrālia.	2.4 series A, B, C et D: no comma before et
+Job.9.10	punct	edge	\q1 \v 10 Magna et incomprehēnsibilia, \q2 mīra facit et innumera.	2.4 no comma before et joining words sharing facit; verse-final colon → . (9:11 Quī is the connective relative, God, beginning a sentence) (edge: the stop)
+Job.9.11	punct	edge	\q1 \v 11 Quī etiamsī mē prætereat, nōn vidēbō; \q2 sī trānseat, nōn eum animadvertam.	2.5 capital Quī with 9:10's stop (edge); 2.2 colon between parallel clauses → ;
+Job.9.12	punct	high	\q1 \v 12 Sī rapiat, quis eum impediet? \q2 Quis ab eō, quid agat, quæret?	2.5 flag: a new question after ? takes a capital
+Job.9.13	para	edge	\b \q1 \v 13 Deī irrevocābilis īra est, \q2 eī succumbunt cōnspīrātī superbī,	stanza break moved from 9:14 to 9:13: the Latin turns here (new sentence after 9:12's question), the NRSVue breaks at 13
+Job.9.14	para,punct	edge	\q1 \v 14 nēdum ut ego cum eō disceptem, \q2 sēlēctīs ūtēns verbīs apud eum.	\b taken out: inside Castellio's sentence (9:13 ends with a comma), no NRSVue break; no comma inside nēdum ut
+Job.9.15	punct	high	\q1 \v 15 Quī sīve innocēns essem, nōn tamen respondērem;	2.3 ; after a dependent clause → ,; 2.2 verse-final colon between parallel clauses → ;
+Job.9.16	punct	high	\q2 \v 16 sīn jūdicī meō supplicārem, \q1 tametsī invocantem mē exaudīret, \q2 nōn crēderem eum meam percēpisse vōcem.	2.2 colon after the dependent clause → ,; 2.4 no comma before the accusative and infinitive
+Job.9.17	punct	high	\q1 \v 17 Quod sī mē tempestāte labefactāret, \q2 et multīs vulneribus adficeret immeritō,	2.2 colon after the sī clause before its main clause (9:18) → ,
+Job.9.19	punct	high	\q1 \v 19 Sī vīribus agātur, \q2 invictus est; \q1 sīn jūre, \q2 quis mē submonēbit\f + \fr 9:19 \ft Septuāgintā ad Deum referunt: ‘quis ejus jūdiciō resistet?’\f*?	2.2 colon between parallel clauses → ;; note accurate and anchored, kept
+Job.9.20	punct	high	\q1 \v 20 Sī innocēns erō, meum mē damnābit ōs, \q2 et quamvīs inculpātum pervertet.	2.3 ; after the sī clause → ,
+Job.9.21	punct	edge	\b \q1 \v 21 Integer sim, mē ipsum ignōrābō, \q2 meamque damnābō vītam.	concessive subjunctive (suppose I be blameless) before its main clause: colon → , (edge)
+Job.9.22	punct	high	\q1 \v 22 In summā sīc statuō: \q2 ille integrōs æquē ac sontēs cōnficit.	2.2 sīc statuō announces its content: comma → colon (Castellio's statement, not quoted)
+Job.9.23	punct	high	\q1 \v 23 Sī verberandō cōnfestim interfēcerit, \q2 dērīdēbit innocentum perīcula.	2.3 ; after the sī clause → ,
+Job.9.25	punct	high	\b \q1 \v 25 Mea quidem ætās cursōre vēlōcior fugit, \q2 neque bonīs fruitur;	2.2 colon leads into nothing (9:26 another main clause) → ;
+Job.9.27	punct	high	\q1 \v 27 Sī statuō meam querimōniam oblīvīscī \q2 et mēmet, omissā trīstitiā, colligere,	2.4 no comma before the infinitives statuō governs; colon after the sī clause before its main clause (9:28) → ,
+Job.9.29	punct	high	\q1 \v 29 Erō ego nocēns; \q2 cūr tandem frūstrā labōrem?	2.2 colon not announcing (a consequence) → ;
+Job.9.30	punct	high	\q1 \v 30 Etiamsī mē aquā nivālī lāverō, \q2 meāsque manūs pūrissimē ēmundāverō,	2.2 colon after the dependent clause before its main clause (9:31 tamen) → ,
+Job.9.32	punct	high	\b \q1 \v 32 Nec enim ille homō est, ut ego, ut cum eō disputem, \q2 nōbīs inter nōs jūre experientibus;	2.2 colon leads into nothing (9:33 a new main clause) → ;
+Job.9.34	punct	high	\q1 \v 34 Auferat ā mē suam virgam, \q2 neque mē perterrendō perturbet;	2.2 colon leads into nothing → ;
+Job.9.35	punct	high	\q1 \v 35 loquar, nihil eum metuēns; \q2 nam sīc quidem nōn sum apud mē.	2.4 participle phrase marked off; ; before nam
+Job.10.2	punct	high	\q2 \v 2 ‘Nōlī mē condemnāre; \q2 ostende mihi, quam ob causam mēcum certēs.	2.2 colon leads into nothing → ;
+Job.10.3	punct	high	\q1 \v 3 Hoccine tibi placet, \q2 manuum tuārum labōrem opprimere ac repudiāre \q2 et impiōrum inlūstrāre cōnsilium?	2.1 Hoccine is a direct question: . → ?; 2.4 no comma before et joining infinitives sharing placet
+Job.10.5	punct	high	\q1 \v 5 Estne tuum ævum hūmānō simile, \q2 aut annī tuī, quālis est ætās hominum,	2.2 colon before the ut clause (10:6) that depends on it → ,
+Job.10.6	punct	edge	\q1 \v 6 ut in meum crīmen et peccātum inquīrās ac animadvertās,	the question runs on into 10:7's cum clause, which has no main clause of its own: ? → , (edge, with 10:7)
+Job.10.7	punct	edge	\q1 \v 7 cum sciās mē nōn esse sontem, \q2 nec sit, quī contrā tuam manum dēfendat?	2.4 no comma before the accusative and infinitive; the cum clause ends 10:5-6's question (lowercase cum, ? at the end) (edge)
+Job.10.9	punct	high	\q1 \v 9 Recordāre, quæsō, ut tū mē argillæ modō fēcerīs, \q2 et mē in pulverem redigēs?	2.4 quæsō a parenthesis, marked off
+Job.10.13	punct	high	\b \q1 \v 13 Atque hæc habēs in animō condita; \q2 sciō hoc esse penes tē.	2.4 no comma before the accusative and infinitive; colon not announcing → ;
+Job.10.14	punct	high	\q1 \v 14 An sī peccāvī, tū mē observābis, \q2 neque meum crīmen mihi impūne esse sinēs?	2.4 no comma after An before the nested sī clause
+Job.10.15	punct	edge	\q1 \v 15 Sī sum nocēns, heu mē miserum! \q2 Sīn innocēns, nōn attollam caput, \q1 dēspicātiōne satur, \q2 et ecce meam miseriam,	2.3 ; after the sī/sīn clauses → ,; 2.1 heu exclaims: ! and a capital Sīn (edge: ! versus ;)
+Job.10.18	punct	high	\b \q1 \v 18 Cūr mē autem ex uterō ēdūxistī? \q2 Exspīrāssem, nūllī vīsus oculō;	2.5 flag: a new sentence after ? takes a capital
+Job.10.20	punct	edge	\q1 \v 20 Cum sit ætās mea brevis, \q2 dēsinat ille, omittat mē, ut mē paulīsper recipiam,	2.3 ; after the cum clause → ,; the sentence runs on into 10:21's prius quam clause, which has no main clause of its own: . → , (edge, with 10:21)
+Job.10.21	punct	edge	\q1 \v 21 prius quam nōn reditūrus discēdam in tenebricōsam tētræque noctis terram, in obscūram,	lowercase prius with 10:20's comma (edge)
+Job.10.22	punct	high	\q1 \v 22 nempe mortiferæ cālīginis et umbræ terram inōrdinātam, \q2 cujus splendor idem est atque cālīgō.’”	2.4 no comma before comparative atque
+Job.11.4	punct	edge	\q1 \v 4 et tuam ōrātiōnem mundam esse dīcēs \q2 tēque pūrum esse in illīus cōnspectū?	2.4 no commas round dīcēs: the accusatives and infinitives are its object (edge: Castellio's commas treat it as a tag)
+Job.11.6	punct	high	\q1 \v 6 ac tibi patefaciat arcāna sapientiæ. \q2 Nam meritō duplum esset, \q1 ut intellegās \q2 Deum tibi dē tuā culpā remittere.	2.4 no comma before the accusative and infinitive
+Job.11.7	slip	edge	\b \q1 \v 7 Tūne Deī intima pervestīgēs, \q2 aut ipsam adeō perfectiōnem omnipotentis inveniās?	S: 1738 prints Tunc (leaf 625 col 0 line 38, read lines); Wikisource Tune; the Hebrew's question (הַ) and the -ne … aut alternative want Tūne (you?), as 1 Kgs 18:7, 18:17; Claude to check the page and 1750
+Job.11.8	punct	high	\q1 \v 8 Quæ cum cælum altitūdine adæquet, quid agēs? \q2 Cum sit orcō profundior, quid intellegēs?	flag: capital Cum after ?; 2.2 colons after the cum clauses → ,
+Job.11.9	punct	edge	\q1 \v 9 Cum sit ejus modus et terrā longior \q2 et marī lātior,	ruling 4B no comma in the short et … et pair; the cum clause has no main clause in 11:9: ; → , into 11:10's question (edge)
+Job.11.10	para,punct	edge	\q1 \v 10 sī ēvertet, sī conclūdet, sī congregābit, \q2 quis eum impediet?	\b taken out (inside the sentence from 11:9; no NRSVue break); colon after the sī clauses → , (edge)
+Job.11.13	punct	high	\b \q1 \v 13 Quod sī tū, compositā mente, \q2 manūs ad eum tetenderis,	2.3 ; before the second sī clause (11:14) → ,; 11:14's ; at the main joint kept
+Job.11.16	punct	high	\q1 \v 16 ita tū labōrem oblīvīscēris, \q2 eum nōn aliter recordātūrus quam præterlāpsam aquam.	2.4 no comma before comparative quam
+Job.11.17	punct	high	\q1 \v 17 Ac surget ævum, merīdiē clārius; \q2 tū mātūtīnī similis splendēbis,	2.2 colon leads into nothing → ;
+Job.11.18	punct	high	\q1 \v 18 et spē tūtus agēs, \q2 et cum fōderis, tūtō quiēscēs,	2.4 no comma after et before the nested cum clause
+Job.11.19	para	edge	\q1 \v 19 et cubābis imperterritus, \q2 tibique multī supplicēs erunt,	\b taken out: inside Castellio's sentence (11:18 ends with a comma), no NRSVue break
+Job.12.6	punct	high	\q1 \v 6 Fortūnāta habent tabernācula prædōnēs, \q2 suntque in tūtō, quī Deum lacessunt, \q2 quibus Deus adfert suā ipsīus manū.	2.4 the relative clause marked off
+Job.12.7	punct	high	\b \q1 \v 7 Sed interrogā, quæsō, bēlluās aut cælestēs volucrēs, \q2 quæ tē ērudiant, ac tibi rem expōnant;	2.4 no comma before aut joining two objects; colon before the relative → ,; verse-final colon leads into nothing → ;
+Job.12.9	punct	high	\q1 \v 9 Quis nescit \q2 ista omnia esse Jōvæ manū facta?	2.4 no comma before the accusative and infinitive
+Job.12.13	punct	high	\b \q1 \v 13 Penes illum sapientia est atque fortitūdō; \q2 ejusdem est cōnsilium atque prūdentia.	2.2 colon between parallel clauses → ;
+Job.12.14	punct	high	\q1 \v 14 Sī quid dēmōlītur, id nōn īnstaurātur; \q2 sī hominem conclūdit, nōn solvitur.	2.2 colon between parallel clauses → ;
+Job.12.15	punct	high	\q1 \v 15 Sī cohibet aquam, ārēscit; \q2 sīn laxat, ea terram ēvertit.	2.2 colon between parallel clauses → ;
+Job.12.16	punct	high	\q1 \v 16 Penes eum est potentia atque ratiō; \q2 ejus sunt et dēceptī et dēceptōrēs.	2.2 colon between parallel clauses → ;
+Job.12.25	punct	high	\q1 \v 25 et palpantēs sine lūce tenebrās, \q2 errent ēbriōrum rītū.	2.4 no comma after et before the participle phrase

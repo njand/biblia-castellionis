@@ -1,0 +1,56 @@
+id	kinds	confidence	usfm	reason
+Ps.101.2	punct	high	\b \q1 \v 2 Innocentiæ viam prūdenter īnsistam; \q2 quandō ad mē veniēs, \q1 sincērā mē mente geram in meā familiā.	2.2 colon leads into nothing → ;
+Ps.101.3	punct	edge	\q1 \v 3 Nōn mihi nēquitiam prōpōnam, \q1 maleficentiam sīc exōsus, \q2 ut apud mē nōn hæreat.	edge: colon → , (exōsus a participle phrase on the subject of prōpōnam; ; if read with sum understood)
+Ps.101.6	punct	high	\q1 \v 6 Regiōnis fidēlissimōs quōsque in oculīs ferēns, \q2 contubernālēs habēbō; \q1 quī sē gerent innocenter, \q2 mihi ministrābunt.	2.2 colon → ;
+Ps.102.2	punct	high	\q1 \v 2 Nōlī tuum mihi vultum abdere, \q2 cum versor in angustiīs; \q1 præbē mihi aurem, \q2 invocantī prōtinus exōrātus.	2.2 colon between two commands → ;
+Ps.102.8	punct	edge	\b \q1 \v 8 Cotīdiānā mē ignōminiā adficiunt hostēs meī, \q2 et in mē dēbacchantēs conjūrant,	edge: final colon before 9's adeō ut (result clause) → ,
+Ps.102.9	punct	high	\q1 \v 9 adeō ut pulvere prō pāne vēscar, \q2 meamque pōtiōnem flētū dīluam,	colon before 10's ob-phrase (no clause) → ,
+Ps.102.12	punct	high	\b \q1 \v 12 At tū, Jōva, quī mānēs æternus, \q2 cujusque sempiterna est memoria,	2.4 vocative marked off
+Ps.102.13	punct	high	\q1 \v 13 tū age miserēre Sīōnis; \q2 nam tempus, nam ejus miserandī vēnit occāsiō.	; before nam
+Ps.102.15	punct	high	\b \q1 \v 15 Ita gentēs tuum, Jōva, nōmen, \q2 ita omnēs terrārum rēgēs tuam reverēbuntur glōriam,	colon before 16's quod clause → ,
+Ps.102.18	punct	high	\b \q1 \v 18 Scrībētur hoc ad posteritātem, \q2 hominēsque futūrī Jōvam conlaudābunt,	colon before 19's relative quī clause → ,
+Ps.102.22	punct	high	\q1 \v 22 cum populī eōdem rēgnaque ad Jōvam colendum convēnerint.	2.4 no comma before -que joining two subjects of one verb
+Ps.102.27	punct	edge	\q1 \v 27-28 At tuōrum cultōrum nātī (quī annōrum es īnfīnītōrum) perdūrābunt, \q2 eōrumque stirps erit apud tē stabilis.”	paren flag, edge: brackets kept (with commas the 2nd-person quī clause would seem to hang on nātī); the comma before the bracket removed
+Ps.103.5	form	edge	\q1 \v 5 Quī bonīs tuās satiat maxillās, \q2 tuam quasi aquilæ juventam renovāns.	edge: māxillās → maxillās? Gaffiot (latin macron) has maxilla unmarked; the text's only other form is maxillārēs; Wiktionary māxilla
+Ps.103.8	punct	high	\q1 \v 8 Misericors et exōrābilis Jōva, \q2 īrā tardus, clēmentiā multus.	colon before capital Nōn (9 a new sentence) → .
+Ps.103.14	punct	high	\q1 \v 14 Nōvit enim condiciōnem nostram, \q2 memor nōs esse pulverem.	2.4 no comma before the acc. + inf.
+Ps.103.17	punct	high	\q1 \v 17 At Jōvæ clēmentia ab æternō dūrat in æternum ergā ejus reverentēs, \q1 et jūstitia ergā nātōs nātōrum,	colon before 18's ergā phrase (no clause) → ,
+Ps.103.18	punct	edge	\q2 \v 18 ergā ejus fœderis cōnservantēs, \q2 et obeundōrum ejus placitōrum memorēs.	edge: colon → . (19 quī Jōva … a connecting relative, its own sentence; NRSVue stanza at 19)
+Ps.103.19	punct	edge	\q1 \v 19 Quī Jōva solium sibi composuit in cælīs, \q2 rēgnō suō omnibus imperāns.	edge: capital with 18's full stop
+Ps.103.20	punct	high	\b \q1 \v 20 Conlaudāte Jōvam, ejus angelī virtūte præstantēs, \q2 ejus exsequentēs jussa, \q2 audītīs ejus mandātīs.	2.4 vocative marked off
+Ps.103.21	punct	high	\q1 \v 21 Conlaudāte Jōvam, omnis ejus exercitus, \q2 ejus ministrī, ejus facientēs voluntātem.	2.4 vocative marked off
+Ps.103.22	punct	high	\q1 \v 22 Conlaudāte Jōvam, ūniversa ejus opera, \q2 in ūniversīs ejus imperiī locīs; \q1 conlaudā, anima mea, Jōvam.	2.4 vocative marked off; colon → ;
+Ps.104.1	punct	high	\q1 \v 1 Conlaudā, anima mea, Jōvam: \q1 Jōva, mī Deus, perquam magnus es, \q2 auctōritāte vestītus et majestāte.	2.4 vocative marked off; no comma before et joining two words under one participle
+Ps.104.7	punct	edge	\q1 \v 7-8 tē increpante fūgērunt; \q2 et ad tuī tonitruī sonum, \q1 in locum sibi ā tē dēstinātum, ascendentibus montibus dēscendentibusque vallibus, \q2 præcipitāvērunt.	colon → ; (high); paren flag, edge: brackets round the ablative absolute → commas, the comma before -que and inside the bracket removed
+Ps.104.13	punct	high	\q1 \v 13 Tū, montēs ex tuīs inrigāns fornicibus, \q2 terram tuōrum operum frūctū exsaturās.	2.4 participle phrase marked off both sides
+Ps.104.14	punct	high	\b \q1 \v 14 Grāmina pecudibus germināre facis \q2 et herbās ad ūsum hominum, \q2 ēliciēns ex terrā vīctum,	2.4 no comma before et joining two objects of one verb; colon before 15's continuing objects → ,
+Ps.104.19	punct	high	\b \q1 \v 19 Tū lūnam statōrum temporum causā fēcistī \q2 sōlemque perītum occāsūs suī.	2.4 no comma before -que joining two objects
+Ps.104.21	punct	high	\q1 \v 21 Leōnēs ad prædam frementēs \q2 et ā Deō pābulum sibi petentēs.	2.4 no comma before et joining two participle phrases of one subject
+Ps.104.23	punct	high	\q1 \v 23 Prōdit homō ad opus mūnusque suum \q2 usque ad vesperum.	2.4 no comma between the prepositional phrase and its verb
+Ps.104.24	punct	edge	\b \q1 \v 24 Ō quam multa sunt opera tua, Jōva, \q2 quī cūncta sapienter fēcistī, \q2 cujus rērum plēna tellūs est!	after-? flag, edge: ō quam exclaims → !, moved to the sentence's end so the quī clauses stay with the vocative (alternative: ! after Jōva, Quī capital)
+Ps.104.25	punct	high	\q1 \v 25 Tum vāstum illud lātēque patēns pelagus, \q2 ubi natantia sunt innumera, \q2 animantēs minūtæ simul et magnæ.	2.4 no comma before -que joining two attributes
+Ps.104.27	punct	edge	\b \q1 \v 27 Ā tē pendent omnia, \q2 ut iīs suō tempore pāstum suppeditēs;	edge: colon → ; (28 quem … colligunt read as a connecting relative; , if a plain relative on pāstum)
+Ps.104.29	punct	high	\q1 \v 29 Sī faciem tuam abdis, \q2 conturbantur; \q1 sī eōrum spīritum comprimis, \q2 exspīrant, et in suum pulverem redeunt.	2.2 colon between parallel clauses → ;
+Ps.104.31	punct	high	\b \q1 \v 31 Dūret Jōvæ glōria in æternum, \q2 lætante Jōvā suīs factīs,	colon before 32's relative cujus clause → ,
+Ps.104.33	punct	high	\q1 \v 33 Canam Jōvam, dum vīvam; \q2 cantābō Deum meum, dōnec erō,	2.2 colon → ;
+Ps.104.34	punct	edge	\q1 \v 34 cui dum mea placeat ōrātiō, \q2 in Jōvā lætābor,	edge, with 35: . → , so 35's cum intereā clause attaches (as reader 14 at 92:9–10)
+Ps.104.35	punct	edge	\q1 \v 35 cum intereā scelerātī omnīnō ex orbe tollentur, \q2 et impiī jam nusquam erunt. \q1 Conlaudā, anima mea, Jōvam. \b \q1 Hallēlūia.	edge, with 34: cum lowercase; colon → . and Conlaudā capital (the refrain its own sentence)
+Ps.105.4	punct	high	\q1 \v 4 Studēte Jōvæ ejusque potentiæ, \q2 ejus vultum requīrentēs continenter.	2.4 no comma before -que joining two datives
+Ps.105.5	punct	high	\q1 \v 5 Recolite, quæ ēdidit mīrācula, \q2 prōdigia et lātās ab eō sententiās.	2.4 A, B et C: no comma before et
+Ps.105.6	punct	high	\q1 \v 6 Ō Abrāhāmī stirps ejus cultōris, \q2 ō Jācōbō prōgnātī, ejus ēlēctō:	2.4 colon between two vocatives → , (final colon kept: 7 explains)
+Ps.105.7	punct	high	\b \q1 \v 7 is Jōva Deus noster est, \q2 cujus jūra tōtō patent orbe terrārum,	colon before 8's predicate memor … → ,
+Ps.105.12	punct	high	\b \q1 \v 12 In quā cum essent exiguī numerō, \q2 paucī, et iī peregrīnī,	colon before the second cum clause (13) → ,
+Ps.105.13	punct	high	\q1 \v 13 cumque ex aliīs gentibus ad aliās, \q2 ex aliīs rēgnīs ad aliās migrārent nātiōnēs,	colon between the cum clauses and their main clause (14) → ,
+Ps.105.14	punct	edge	\q1 \v 14 nōn permīsit iīs ā quōquam injūriam fierī; \q2 quīn eōrum causā animadvertit in rēgēs:	no comma before the acc. + inf., colon → ; before quīn (high); edge: final . → : before 15's speech, which no inquit introduces
+Ps.105.19	punct	high	\q1 \v 19 usque ad id tempus, quō vēnit, quod erat dē eō dēcrētum; \q2 eumque Jōvæ jussū explōrātum,	2.2 colon → ; (a new main clause, 19b–20)
+Ps.105.20	punct	high	\q1 \v 20 rēx hominum dominātor ēruendum solvendumque cūrāvit;	2.2 colon → ;
+Ps.105.21	punct	high	\q1 \v 21 et domūs suæ dominum \q2 omniumque suārum facultātum gubernātōrem cōnstituit,	2.4 no comma before -que joining two predicates; colon before 22's ut clause → ,
+Ps.105.25	punct	high	\q1 \v 25 Itaque illōrum animōs ad populī suī odium, \q2 ad suōs cultōrēs circumveniendōs convertit.	2.4 no comma between the prepositional phrase and its verb
+Ps.105.28	punct	edge	\q1 \v 28 Tum tenebrārum obscūritātem invēxit, \q2 illīs ejus mandāta nōn dētrectantibus\f + \fr 105:28 \ft Septuāgintā habent ‘et exacerbāvērunt sermōnēs ejus’, sine ‘nōn’.\f*.	edge, with 29: final , → . (29 a new main clause after a \b)
+Ps.105.29	punct	edge	\b \q1 \v 29 Mūtāvit illōrum aquās in sanguinem, \q2 eōrumque piscēs necāvit.	edge, with 28: capital
+Ps.105.31	punct	high	\q1 \v 31 Jussit et īnsecta prōvenīre \q2 et pēdiculōs in omnibus eōrum fīnibus.	2.4 short et … et list: no comma
+Ps.105.32	punct	high	\q1 \v 32 Iīs pluviæ locō grandinem \q2 flammantēsque immīsit ignēs in eōrum terram,	2.4 no comma before -que joining two objects
+Ps.105.35	punct	high	\q1 \v 35 quī omnēs in eōrum territōriō herbās \q2 terræque frūgēs perēdērunt.	2.4 no comma before -que joining two objects
+Ps.105.39	punct	high	\q1 \v 39 Ille nūbem explicuit in operīmentum \q2 ignemque ad noctū prælūcendum.	2.4 no comma before -que joining two objects
+Ps.105.43	punct	high	\q1 \v 43 Igitur populum suum cum lætitiā, \q2 dēlēctōs suōs cum cantū ēdūxit;	2.2 colon → ;
+Ps.105.44	punct	high	\q1 \v 44 iīsque gentium aliārum terrās, \q2 iīs populōrum labōrem dedit possidendum,	colon before 45's ut clause → ,
