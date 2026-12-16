@@ -276,6 +276,7 @@ aside.fn a { font-style: italic; text-decoration: none; color: inherit; }
 .chapter .q2 { padding-left: 3.5em; }
 .chapter .q3 { padding-left: 5em; }
 .chapter .b { height: .6em; }
+.chapter .poem > .b:first-child, .chapter .poem > .b:last-child { display: none; }   /* a break at a poem's edge: its margin is the space (2026-12-16) */
 .c { float: left; font-size: 3.3em; line-height: .9; margin: .04em .14em 0 0; color: var(--accent); text-indent: 0; }
 .chapter .poem > .c { margin-right: .443em; }   /* a poem's numeral (printed): as epub.py */
 @media screen { .chapter .c { display: none; } }      /* the "Caput" heading names the chapter on screen */
