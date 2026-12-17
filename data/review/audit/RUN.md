@@ -724,3 +724,8 @@ save after each chapter; three-line reply).
 - 20:40 UTC: usage 43% (line 22; other sessions). Zechariah waits; hourly checks.
 - 21:40 UTC: usage 59% (line 41; other sessions). Zechariah waits for the 00:30 reset.
 - 21:52 UTC (2 Maccabees session): merging main's 1 Maccabees work, the audit's HUMAN rows were renumbered: Lamentations 133 → 143, Ezekiel 134 → 144, Jeremiah 132 → 145 (1 Maccabees holds 133–134; 4 Esdras 132; final -i 141; 2 Maccabees 142). The next free decision number is 146.
+
+## Second pass: length-only homographs
+
+- 2026-12-17: `pipeline/quantity.py` extended with §6's pairs (*hic*, *occidō*, *cædō*, *jacēre*, *sōlum*, *lātus*, *mālus*, *līber*, *comedit*, the first persons plural); tests 18, all pass. 147 candidates in 47 books, read by Claude: 33 changes in 19 books (`data/review/<osis>-quantity.md`, 33 Apply lines ok), waiting for Nathan (decision 146 on acceptance). 1 Maccabees' three *Hoc audītō* (10:2, 10:77, 11:23) left to its workstation.
+- 2026-12-17: Nathan: "Apply these changes". 33 Apply lines applied (decision 146; Decision lines filled), gold rebuilt for the 19 books, tests OK, `build … --only site` OK. The finder now gives 116: the 114 left as they are, and Matthew 11:19 *Vēnit, comēdit* and Proverbs 25:11 *māla* flagged the other way, as expected.

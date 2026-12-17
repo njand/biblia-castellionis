@@ -212,3 +212,61 @@ chapter, an upper bound). So a block of three or four chapters a reader holds, a
    2026-12-09: rules approved (decision 91), tools built (`pipeline audit`).
 2. The pilot on Mark (§3.3).
 3. The New Testament, then the Old.
+4. The second pass (§6): length-only homographs, on the finder's candidates.
+
+## 6. Second pass: length-only homographs (2026-12-17)
+
+The first pass traced every edited word to the printed one. A macron cannot fail that trace: *hoc* and *hōc* both
+trace to 1738's *hoc*, so the readers had no flag at *ab hoc diē* (Haggai 2:18–19, found after the audit,
+`data/review/hoc-ablative.md`), and they read for what was flagged. The second pass does not reread the books. A
+finder picks the verses where a word could be one form or another by its length alone, and a reader checks only
+those verses.
+
+    python -m pipeline.quantity [BOOK…]   → data/review/audit/<osis>-quantity.md (a count per book)
+
+What it looks for (`pipeline/quantity.py`, tests in `pipeline/tests/test_quantity.py`):
+
+- ***hoc* / *hōc*.** *hoc* after an ablative preposition (not *cum*, which may be the conjunction), or before an
+  ablative noun or adjective: a word in -ō, -ā, -ē or -e whose stem the settled text also has in another case
+  (*diē*: *diem*; *audītō*: *audītus*), not a verb (*faciō*: *faciunt*), an adverb (*certō*) or an i-stem neuter
+  (*omne*: *omnia*). *hōc* after an accusative preposition or before *est, erat, fuit, sit, esse*.
+- **Perfect or present** (*venit / vēnit, fugit / fūgit, legit / lēgit, emit / ēmit, fodit / fōdit* and their
+  compounds): the present in a verse with perfects and no presents, and the perfect in a verse with presents
+  (-ant, -ent, -unt, not imperfects or futures) and no perfects.
+- **Fourth declension** (*frūctus / frūctūs*; the stems from the -ūs forms the settled text has): -us beside an
+  accusative plural or after an accusative preposition; -ūs after an ablative preposition or beside a nominative in
+  -us. Names and capitalized words are left (*Jēsūs*), and so is a following genitive.
+- **The pairs added the same day** (the settled text's counts, each word once): *hic / hīc* (197 / 253): *hic* before
+  *ego, tū, nōs, vōs* or beside a verb of being here, *hīc* before a masculine noun it could agree with;
+  *occidō / occīdō* (fall, set / kill; every form but *occidēns* and *occiduus*): the short stem with no sun or moon in
+  the verse, the long one with them; *cadō / cædō* (*cecidit / cecīdit* 21 / 1, and their other forms): the short
+  stem after an accusative that is no preposition's object, the long one with none; *jacere / jacēre* (3 / 0): *jacere*
+  with no object before it; *solum / sōlum* (25 / 146): *sōlum* after a genitive (*terræ, templī*), a preposition or
+  *nātāle*, *solum* after *nōn, nec, mē, tē* or before *sed*; *latus / lātus* (65 / 1): *lātus* without *esse*,
+  *latus* beside a measure; *malus / mālus* (*malum / mālum* 173 / 2): the short forms beside *pūnic-, aure-, arbor-*,
+  and every long noun form not beside *pūnic-*; *liber / līber* (14 / 9): *liber* beside *esse* or *servus*. The tense
+  check took *comedit* (8 / 15 *comēdit*) and the first persons plural (*venimus / vēnimus* 0 / 14, *fugimus, legimus,
+  ēmimus* and compounds). *edit / ēdit* (0 / 10) was left out: every *ēdit* is *ēdere*'s present (puts forth), and the
+  tense check would misread it.
+
+Most candidates are right: the finder picks a context, the reader reads the sentence. A historical present
+(*Banaiās … venit, et … imperat*; 1 Samuel 15:12–13 *māne surgit … venit*), *hoc* as the object of an ablative absolute
+(*Hoc illā … faciente*), *hoc* with an instrumental ablative beside it (*hoc animō reputāns*), *post mē venit* (John 1:27,
+present in the Greek) and *Vōs, domus Aharōnis* (Psalms 115 and 135, a collective vocative) stay as they are.
+
+**Size.** 147 candidates in 47 books on 2026-12-17 (24 *hoc*, 48 tense, 28 fourth declension, 16 *cadō / cædō*,
+9 *solum*, 9 *malus*, 8 *occidō*, 2 *jacere*, 2 *hic*, 1 *liber*; the first three kinds after rules that cut a first run
+of 430 to 95). Claude read them all the same day, with the verse before each.
+
+**What came of it.** 33 changes in 19 books (`data/review/<osis>-quantity.md`, each with its reason and an exact
+**Apply** line against `text/<USFM>.usfm`, checked by `review check`), applied on Nathan's word (decision 146, 2026-12-17): *hōc* 3 (Tobit 2:4, Bel 37,
+Ezekiel 45:16), the perfect 11 (*fūgit, effūgit, vēnit, supervēnit, subvēnit, comēdit*), *frūctūs, tribūs* 4,
+*solum* (ground) 7, *occīd- / occid-* 5, *cecīdit / ceciderō* 2, Daniel 12:5 *Hīc ego*, Proverbs 25:11 *Aurea māla*,
+1 John 5:19 *jacēre*. 1 Maccabees' three (10:2, 10:77, 11:23 *Hoc audītō*) are listed for the other workstation, not
+written. Candidates left as they are need no line; the per-book candidate lists (`data/review/audit/<osis>-quantity.md`)
+keep them.
+
+**What reads it.** Per book, `data/review/<osis>-quantity.md`: for each change, the verse, the word, the reason (the
+construction) and an exact **Apply** line; applied like the audit's other files, by `review apply` once Nathan accepts.
+
+The *-a / -ā* ablative of the first declension (*eā, quā, suā*) is already the first pass's form check.
