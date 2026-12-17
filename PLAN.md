@@ -236,9 +236,9 @@ One master (`text/*.usfm`), several outputs, all generated:
 | Output | How | For |
 |---|---|---|
 | **Website** | Static HTML from the USFM, published with GitHub Pages; replaces the WordPress site (which then points to it) | Reading online: a page per chapter, linkable verses (`…/matthaeus/14#3`), a button to show or hide macrons, and an optional public-domain English column (BSB or KJV) beside the Latin, already aligned by verse id |
-| **EPUB** | Generated from the USFM (two editions: with and without macrons), checked with epubcheck; markup kept Kindle-friendly, following e-liber | E-readers; Kindle via Send-to-Kindle or KDP |
+| **EPUB** | Generated from the USFM (one edition, with macrons; the one without was dropped 2026-12-16), checked with epubcheck; markup kept Kindle-friendly, following e-liber | E-readers; Kindle via Send-to-Kindle or KDP |
 | **Print PDF** | USFM → generated LaTeX using your current memoir layout (A5, drop-cap chapter numbers, running heads, verse numbers), built with `latexmk`. Never edited by hand. SIL's **PTXprint**, which typesets USFM directly, is the fallback if the LaTeX route becomes a burden | Print-on-demand (Lulu, KDP paperback) and download |
-| **Plain text and data** | TXT (with and without macrons) and per-verse TSV/JSON | Readers, researchers, other tools |
+| **Plain text and data** | TXT and per-verse TSV/JSON; the same of the text as printed (`text/orig/`, its own numbering; 2026-12-16) | Readers, researchers, other tools |
 | **ebible.org** | Submit the USFM (CC BY-SA 4.0 qualifies) once the New Testament is complete | ebible.org generates its own HTML, EPUB and PDF and the formats Bible apps use (e.g. SWORD modules for AndBible and Xiphos), where readers can show this text beside other translations |
 
 **Releases:** a tagged GitHub release at each milestone carries the PDF, both EPUBs and the TXT/TSV files, and redeploys the website. The first is v1.0 *Evangelia* (end of M2). The ebible.org submission follows *Novum Fœdus* (end of M3).
@@ -326,7 +326,7 @@ Ideas Nathan has raised. None is started; each needs a decision on scope before 
    (Nathan, 2026-11-11). Builds on item 2: the reader toggles each chapter between the normalized text (Gaffiot
    spelling, macrons, modern layout and punctuation) and Castellio's text as printed (item 2's layer), the choice
    remembered as the macron switch's is today. The ā / a switch goes; the macron-free text stays in the downloads
-   (the *sine macronibus* TXT and EPUB). Since the two texts differ in punctuation and layout, not only spelling,
+   (the *sine macronibus* TXT and EPUB; dropped 2026-12-16, Nathan, the text as printed offered there instead). Since the two texts differ in punctuation and layout, not only spelling,
    the switch swaps whole verses (the page carrying both, each verse id'd as now), not words; the verse anchors and
    the parallel view work in either. The printed text keeps its own paragraphs; the PDF stays the reading edition
    only (decision 57). **Built 2026-11-13**: a chapter page carries the printed chapter in two inert `<template>`s

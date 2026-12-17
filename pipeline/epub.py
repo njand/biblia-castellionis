@@ -1,6 +1,6 @@
 """EPUB 3 (with an NCX for older readers and Kindle), following e-liber's package layout: a title page, the
 front matter (text/FRT.usfm, pipeline/frontmatter.py), one XHTML file per book with an anchor at each chapter's
-drop cap, a colophon, nav.xhtml and toc.ncx nested book → chapter. Plain CSS, no script, no web fonts: Kindle-friendly. `macrons=False` writes the edition without macrons.
+drop cap, a colophon, nav.xhtml and toc.ncx nested book → chapter. Plain CSS, no script, no web fonts: Kindle-friendly.
 
 The zip is reproducible apart from dcterms:modified: fixed file times, mimetype first and stored."""
 
@@ -33,6 +33,7 @@ div.q1, div.q2, div.q3 { margin-left: 2em; text-indent: -1em; }
 div.q2 { margin-left: 3.5em; }
 div.q3 { margin-left: 5em; }
 div.b { height: .6em; }
+div.poem > div.b:first-child, div.poem > div.b:last-child { display: none; }   /* at a poem's edge its margin is the space, as on the site */
 span.c { float: left; font-size: 3em; line-height: .9; margin: .05em .12em 0 0; }
 /* A chapter that opens in verse: the numeral stands before the poem's first line, at the column's edge as in prose,
    and each line beside it starts .12em clear of it, the lines' -1em first-line indent made up in the numeral's margin
@@ -75,32 +76,31 @@ def xhtml(title, body, lang="la"):
 """
 
 
-def book_xhtml(book, filt):
-    parts = [site.title_h1(book, filt)]
+def book_xhtml(book):
+    parts = [site.title_h1(book)]
     for chapter in book.chapters:
         parts.append(f'<div class="chapter">\n'
                      + site.chapter_html(chapter, lambda n, c=chapter.number: f"c{c}v{n}", f"c{chapter.number}",
-                                         filt, verse_link=False)
+                                         verse_link=False)
                      + "\n</div>")
-    return xhtml(filt(book.short), "\n".join(parts))
+    return xhtml(book.short, "\n".join(parts))
 
 
-def title_xhtml(title, version, filt):
+def title_xhtml(title, version):
     edition = f'<p>{site.esc(version)}</p>' if version else ""
-    return xhtml(filt(title), f"""<div class="title">
+    return xhtml(title, f"""<div class="title">
 <p class="series">Biblia Sacra</p>
 <p>ex</p>
-<p>{site.esc(filt("Sēbastiānī Castelliōnis"))}</p>
-<p>{site.esc(filt("interpretātiōne"))}</p>
+<p>{site.esc("Sēbastiānī Castelliōnis")}</p>
+<p>{site.esc("interpretātiōne")}</p>
 <p>&#160;</p>
-<p>{site.esc(filt(title))}</p>
+<p>{site.esc(title)}</p>
 {edition}
 </div>""")
 
 
-def colophon_xhtml(selected, filt=lambda text: text, macrons=True):
-    info = {key: filt(value) if isinstance(value, str) else value
-            for key, value in publish.credits(selected, macrons).items()}
+def colophon_xhtml(selected):
+    info = publish.credits(selected)
 
     def link(url):                      # on a line of its own, shown without "https://"
         return f'<br/><a href="{html.escape(url)}">{site.esc(publish.short_url(url))}</a>'
@@ -118,9 +118,9 @@ def colophon_xhtml(selected, filt=lambda text: text, macrons=True):
 </div>""")
 
 
-def praefatio_xhtml(blocks, filt=lambda text: text):
+def praefatio_xhtml(blocks):
     """The front matter (text/FRT.usfm), one file: its name as a book's title (h1), its sections h2."""
-    name = filt(frontmatter.GROUP)
+    name = frontmatter.GROUP
     return xhtml(name, f'<h1>{site.esc(name)}</h1>\n'
                        f'<div class="praefatio">\n{frontmatter.to_html(blocks, level=2)}\n</div>')
 
@@ -136,36 +136,36 @@ def sections(selected):
             for key in keys]
 
 
-def nav_xhtml(selected, filt, front=()):
+def nav_xhtml(selected, front=()):
     items = []
     for name, group in sections(selected):
         entries = []
         for index, book in group:
             chapters = "".join(f'<li><a href="book{index}.xhtml#c{c.number}">{c.number}</a></li>'
                                for c in book.chapters)
-            entries.append(f'<li><a href="book{index}.xhtml">{site.esc(filt(book.short))}</a><ol>{chapters}</ol></li>')
+            entries.append(f'<li><a href="book{index}.xhtml">{site.esc(book.short)}</a><ol>{chapters}</ol></li>')
         if name:                                        # the section links to its first book
-            items.append(f'<li><a href="book{group[0][0]}.xhtml">{site.esc(filt(name))}</a><ol>{"".join(entries)}</ol></li>')
+            items.append(f'<li><a href="book{group[0][0]}.xhtml">{site.esc(name)}</a><ol>{"".join(entries)}</ol></li>')
         else:
             items.extend(entries)
     return xhtml("Index", f"""<nav epub:type="toc" id="toc">
 <h1>Index</h1>
 <ol>
-<li><a href="title.xhtml">{site.esc(filt("Titulus"))}</a></li>
-{f'<li><a href="praefatio.xhtml">{site.esc(filt(frontmatter.GROUP))}</a><ol>' + "".join(f'<li><a href="praefatio.xhtml#{key}">{site.esc(label)}</a></li>' for label, key in front) + "</ol></li>" if front else ""}
+<li><a href="title.xhtml">{site.esc("Titulus")}</a></li>
+{f'<li><a href="praefatio.xhtml">{site.esc(frontmatter.GROUP)}</a><ol>' + "".join(f'<li><a href="praefatio.xhtml#{key}">{site.esc(label)}</a></li>' for label, key in front) + "</ol></li>" if front else ""}
 {chr(10).join(items)}
-<li><a href="colophon.xhtml">{site.esc(filt(publish.credits(selected)["title"]))}</a></li>
+<li><a href="colophon.xhtml">{site.esc(publish.credits(selected)["title"])}</a></li>
 </ol>
 </nav>
 <nav epub:type="landmarks" id="landmarks" hidden="hidden">
 <ol>
 <li><a epub:type="titlepage" href="title.xhtml">Titulus</a></li>
-<li><a epub:type="bodymatter" href="book1.xhtml">{site.esc(filt(selected[0].short))}</a></li>
+<li><a epub:type="bodymatter" href="book1.xhtml">{site.esc(selected[0].short)}</a></li>
 </ol>
 </nav>""")
 
 
-def ncx(selected, uid, title, filt, front=()):
+def ncx(selected, uid, title, front=()):
     points, order = [], 0
 
     def point(label, src, children=""):
@@ -174,24 +174,24 @@ def ncx(selected, uid, title, filt, front=()):
         return (f'<navPoint id="np{order}" playOrder="{order}"><navLabel><text>{site.esc(label)}</text></navLabel>'
                 f'<content src="{src}"/>{children}</navPoint>')
 
-    points.append(point(filt("Titulus"), "title.xhtml"))
+    points.append(point("Titulus", "title.xhtml"))
     if front:                                           # the sections nested under the front matter's name
-        head = point(filt(frontmatter.GROUP), "praefatio.xhtml")
+        head = point(frontmatter.GROUP, "praefatio.xhtml")
         children = "".join(point(label, f"praefatio.xhtml#{key}") for label, key in front)
         points.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
     grouped = sections(selected)
     for name, group in grouped:
         if name:                                        # the section first, then its books inside it
-            section_head = point(filt(name), f"book{group[0][0]}.xhtml")
+            section_head = point(name, f"book{group[0][0]}.xhtml")
         entries = []
         for index, book in group:
-            label = filt(book.short)
+            label = book.short
             head = point(label, f"book{index}.xhtml")   # numbered before its chapters, as playOrder requires
             children = "".join(point(f"{label} {c.number}", f"book{index}.xhtml#c{c.number}") for c in book.chapters)
             entries.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
         points.append(section_head.removesuffix("</navPoint>") + "".join(entries) + "</navPoint>" if name
                       else "\n".join(entries))
-    points.append(point(filt(publish.credits(selected)["title"]), "colophon.xhtml"))
+    points.append(point(publish.credits(selected)["title"], "colophon.xhtml"))
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
 <head><meta name="dtb:uid" content="{uid}"/><meta name="dtb:depth" content="{3 if len(grouped) > 1 else 2}"/></head>
@@ -231,17 +231,16 @@ def opf(selected, uid, title, modified, files):
 """
 
 
-def write(selected, path, title, version, stamp, macrons=True):
-    filt = (lambda text: text) if macrons else publish.strip_macrons
-    full_title = f"Biblia Sacra (Castellio): {filt(title)}" + ("" if macrons else " (sine macronibus)")
+def write(selected, path, title, version, stamp):
+    full_title = f"Biblia Sacra (Castellio): {title}"
     uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, f"{publish.REPOSITORY}#{path.stem}"))
-    contents = {"title.xhtml": title_xhtml(title, version, filt)}
-    blocks = frontmatter.load(selected, macrons)
-    contents["praefatio.xhtml"] = praefatio_xhtml(blocks, filt)
+    contents = {"title.xhtml": title_xhtml(title, version)}
+    blocks = frontmatter.load(selected)
+    contents["praefatio.xhtml"] = praefatio_xhtml(blocks)
     front = frontmatter.sections(blocks)
     for index, book in enumerate(selected, 1):
-        contents[f"book{index}.xhtml"] = book_xhtml(book, filt)
-    contents["colophon.xhtml"] = colophon_xhtml(selected, filt, macrons)
+        contents[f"book{index}.xhtml"] = book_xhtml(book)
+    contents["colophon.xhtml"] = colophon_xhtml(selected)
     files = {
         "META-INF/container.xml": """<?xml version="1.0" encoding="utf-8"?>
 <container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">
@@ -249,8 +248,8 @@ def write(selected, path, title, version, stamp, macrons=True):
 </container>
 """,
         "EPUB/content.opf": opf(selected, uid, full_title, stamp.strftime("%Y-%m-%dT%H:%M:%SZ"), list(contents)),
-        "EPUB/nav.xhtml": nav_xhtml(selected, filt, front),
-        "EPUB/toc.ncx": ncx(selected, uid, full_title, filt, front),
+        "EPUB/nav.xhtml": nav_xhtml(selected, front),
+        "EPUB/toc.ncx": ncx(selected, uid, full_title, front),
         "EPUB/style.css": CSS,
         **{f"EPUB/{name}": text for name, text in contents.items()},
     }

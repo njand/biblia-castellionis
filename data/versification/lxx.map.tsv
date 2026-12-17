@@ -888,7 +888,24 @@ Bel	=	checked against 1738's numbering 2026-12-14 (every verse read beside 1738'
 Bel.1.2-30	Bel.1.1	Brenton's 2-30 (Καὶ ἦν Δανιὴλ συμβιωτὴς τοῦ) are 1738's 1-29 (Astyage rege vita defuncto, Cyrus)
 Bel.1.31-41	Bel.1.29	Brenton's 31-41 (Οἱ δὲ ἔβαλον αὐτὸν εἰς) are 1738's 29-39 (Rex, quum videret, se ita)
 Bel.1.42	Bel.1.39	Brenton's 42 (Καὶ ἀνέσπασεν αὐτόν· τοὺς δὲ) is 1738's 39 (Magnus es, (inquit,) Domine Deus)
-2Macc	=	checked against 1738's numbering 2026-12-17 (every chapter's verse lengths compared with 1738's, the differing stretches read side by side; Castellio's own numbering, decisions 90 and 136): Brenton's Greek, 15 chapters, 555 verses; each verse goes to the 1738 verse where its content begins; 1738's margin has no 7:7, which the edition numbers at Hoc pacto as 1750 does, so 7:7 needs no row; 1738's 12:46 is in Brenton's 12:45 (data/review/2macc1-15-phase2/maps.md)
+1Macc	=	checked against 1738's numbering 2026-12-16 (every chapter read beside 1738's, Castellio's own numbering, decision 90): Brenton's Greek, 924 verses (64 in 1, 53 in 12 and 13), divided as the WEB's throughout (its other clause breaks at 8:11-12, 9:12-13, 9:66-67, 10:75-76 and 15:35-36 move no verse); Castellio divides as it except in 1:4-64, 4:14-24, 6:45-46, 11:12, 11:67-74, 13:53, 15:11-12 and 16:12; each verse goes to the 1738 verse where its content begins, or to the next where only a few opening words fall in the one before; one left out (1:64, the wrath on Israel), no crossings (Castellio's 15:11-12 reverse the order of its 15:11-12; kept monotonic, both to 15:10-11) (data/review/1macc1-16-phase2/maps.md)
+1Macc.1.4-19	1Macc.1.5	Brenton's 1:4-19 (Καὶ συνήγαγε δύναμιν ἰσχυρὰν σφόδρα) are 1738's 1:5-20 (regionibus, gentibus et tyrannis imperauit)
+1Macc.1.32-45	1Macc.1.33	Brenton's 1:32-45 (Καὶ ᾐχμαλώτευσαν τὰς γυναῖκας καὶ) are 1738's 1:33-46 (mulieres et paruulos in captiuitatem)
+1Macc.1.46	1Macc.1.48	Brenton's 1:46 (καὶ μιᾶναι ἁγίασμα καὶ ἁγίους·) is 1738's 1:48 (sanctuarium sanctosque contaminarent, aras, lucos)
+1Macc.1.47-48	1Macc.1.48	Brenton's 1:47-48 (οἰκοδομῆσαι βωμοὺς, καὶ τεμένη, καὶ) are 1738's 1:48-49 (sanctuarium sanctosque contaminarent, aras, lucos)
+1Macc.1.52-63	1Macc.1.53	Brenton's 1:52-63 (Καὶ συνηθροίσθησαν ἀπὸ τοῦ λαοῦ) are 1738's 1:53-64 (itaque multi ad eos de)
+1Macc.1.64	-	Brenton's 1:64 (Καὶ ἐγένετο ὀργὴ μεγάλη ἐπὶ) has no counterpart in Castellio's text
+1Macc.4.14-15	1Macc.4.13	Brenton's 4:14-15 (Καὶ συνῆψαν, καὶ συνετρίβησαν τὰ) are 1738's 4:13-14 (et Iudæi signo tuba dato)
+1Macc.4.22-24	1Macc.4.21	Brenton's 4:22-24 (ἔφυγον πάντες εἰς γῆν ἀλλοφύλων) are 1738's 4:21-23 (magnopere territi sunt: tum Iudæ)
+1Macc.6.45-46	1Macc.6.44	Brenton's 6:45-46 (Καὶ ἐπέδραμεν αὐτῷ θράσει εἰς) are 1738's 6:44-45 (vt et suis salutem, et)
+1Macc.11.12	1Macc.11.11	Brenton's 11:12 (Καὶ ἀφελόμενος αὐτοῦ τὴν θυγατέρα) is 1738's 11:11 (Atque ita Alexandrum, eius regni)
+1Macc.11.67-68	1Macc.11.68	Brenton's 11:67-68 (Καὶ Ἰωνάθαν καὶ ἡ παρεμβολὴ) are 1738's 11:68-69 (Ionathan autem cum suis militibus)
+1Macc.11.69	1Macc.11.71	Brenton's 11:69 (Τὰ δὲ ἔνεδρα ἐξανέστησαν ἐκ) is 1738's 11:71 (Itaque commisso prœlio, quum ii)
+1Macc.11.70-74	1Macc.11.71	Brenton's 11:70-74 (οὐδὲ εἷς κατελείφθη ἀπʼ αὐτῶν) are 1738's 11:71-75 (Itaque commisso prœlio, quum ii)
+1Macc.13.53	1Macc.13.54	Brenton's 13:53 (Καὶ εἶδε Σίμων τὸν Ἰωάννην) is 1738's 13:54 (Tum Ioannem filium suum in)
+1Macc.15.11-12	1Macc.15.10	Brenton's 15:11-12 (Καὶ ἐδίωξεν αὐτὸν Ἀντίοχος ὁ) are 1738's 15:10-11 (Igitur anno centesimo septuagesimo quarto)
+1Macc.16.12	1Macc.16.13	Brenton's 16:12 (ἦν γὰρ γαμβρὸς τοῦ ἀρχιερέως) is 1738's 16:13 ((erat enim gener pontificis,) tantos)
+2Macc	=	checked against 1738's numbering 2026-12-17 (every chapter's verse lengths compared with 1738's, the differing stretches read side by side; Castellio's own numbering, decisions 90 and 142): Brenton's Greek, 15 chapters, 555 verses; each verse goes to the 1738 verse where its content begins; 1738's margin has no 7:7, which the edition numbers at Hoc pacto as 1750 does, so 7:7 needs no row; 1738's 12:46 is in Brenton's 12:45 (data/review/2macc1-15-phase2/maps.md)
 2Macc.2.17	2Macc.2.18	Brenton's 2:17 (Ὁ δὲ Θεὸς ὁ σώσας) is in 1738's 2:18 (Speramus autem breui futurum), with Brenton's 2:18; Brenton's 2:16 holds 1738's 2:16-17
 2Macc.2.19-30	2Macc.2.20	Brenton's 2:19-30 (Τὰ δὲ κατὰ τὸν Ἰούδαν) are 1738's 2:20-31 (Ceterum Iudæ Machabæi): Brenton's 2:18 holds 1738's 2:18-19
 2Macc.2.31	2Macc.2.31	Brenton's 2:31 (Τὸ δὲ σύντομον τῆς λέξεως) is the end of 1738's 2:31, with Brenton's 2:30; Brenton's 2:32 holds 1738's 2:32-33
