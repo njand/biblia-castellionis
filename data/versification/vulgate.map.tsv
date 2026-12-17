@@ -760,3 +760,18 @@ Dan.14.1-29	Bel.1.1	Vulgate Daniel 14:1-29 (Erat autem Daniel conviva regis) are
 Dan.14.30-40	Bel.1.29	Vulgate Daniel 14:30-40 (Qui miserunt eum in lacum) are 1738's 29-39 (Rex, quum videret, se ita)
 Dan.14.41	Bel.1.39	Vulgate Daniel 14:41 (Porro illos, qui perditionis ejus) is 1738's 39 (Magnus es, (inquit,) Domine Deus)
 Dan.14.42	-	Vulgate Daniel 14:42 (Tunc rex ait: Paveant omnes) has no counterpart in Castellio, who ends with 41's devouring as the Greek does
+1Macc	=	checked against 1738's numbering 2026-12-16 (every chapter read beside 1738's, Castellio's own numbering, decision 90): the Clementine Vulgate, 929 verses (67 in 1, 68 in 5, 74 in 11); Castellio divides as it except in 1:21-67 (where he follows the Greek's verses), 4:14-24, 6:45-46, 11:12, 11:67-74, 15:11-12 and 16:12; each verse goes to the 1738 verse where its content begins, or to the next where only a few opening words fall in the one before; one left out (1:67, the wrath on Israel), no crossings (Castellio's 15:11-12 reverse the order of its 15:11-12; kept monotonic, both to 15:10-11) (data/review/1macc1-16-phase2/maps.md)
+1Macc.1.21-31	1Macc.1.20	Vulgate 1:21-31 (Et convertit Antiochus, postquam percussit) are 1738's 1:20-30 (Aegyptumque victam deprædatus, rediit anno)
+1Macc.1.32-33	1Macc.1.30	Vulgate 1:32-33 (Et irruit super civitatem repente) are 1738's 1:30-31 (et cum eis amice per)
+1Macc.1.34-49	1Macc.1.33	Vulgate 1:34-49 (et captivas duxerunt mulieres, et) are 1738's 1:33-48 (mulieres et paruulos in captiuitatem)
+1Macc.1.50-66	1Macc.1.48	Vulgate 1:50-66 (Et jussit ædificari aras, et) are 1738's 1:48-64 (sanctuarium sanctosque contaminarent, aras, lucos)
+1Macc.1.67	-	Vulgate 1:67 (et facta est ira magna) has no counterpart in Castellio's text
+1Macc.4.14-15	1Macc.4.13	Vulgate 4:14-15 (Et congressi sunt: et contritæ) are 1738's 4:13-14 (et Iudæi signo tuba dato)
+1Macc.4.22-24	1Macc.4.21	Vulgate 4:22-24 (Et fugerunt omnes in campum) are 1738's 4:21-23 (magnopere territi sunt: tum Iudæ)
+1Macc.6.45-46	1Macc.6.44	Vulgate 6:45-46 (Et cucurrit ad eam audacter) are 1738's 6:44-45 (vt et suis salutem, et)
+1Macc.11.12	1Macc.11.11	Vulgate 11:12 (Et abstulit filiam suam, et) is 1738's 11:11 (Atque ita Alexandrum, eius regni)
+1Macc.11.67-68	1Macc.11.68	Vulgate 11:67-68 (Et Jonathas et castra ejus) are 1738's 11:68-69 (Ionathan autem cum suis militibus)
+1Macc.11.69	1Macc.11.71	Vulgate 11:69 (Insidiæ vero exsurrexerunt de locis) is 1738's 11:71 (Itaque commisso prœlio, quum ii)
+1Macc.11.70-74	1Macc.11.71	Vulgate 11:70-74 (Et fugerunt qui erant ex) are 1738's 11:71-75 (Itaque commisso prœlio, quum ii)
+1Macc.15.11-12	1Macc.15.10	Vulgate 15:11-12 (Et insecutus est eum Antiochus) are 1738's 15:10-11 (Igitur anno centesimo septuagesimo quarto)
+1Macc.16.12	1Macc.16.13	Vulgate 16:12 (erat enim gener summi sacerdotis) is 1738's 16:13 ((erat enim gener pontificis,) tantos)
