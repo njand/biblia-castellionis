@@ -19,7 +19,7 @@ from pipeline import latin, paths
 CACHE = paths.SOURCES / "cache" / "lexicon.json"
 VOWELS = "aeiouy"
 LONG = dict(zip("aeiouyAEIOUY", "āēīōūȳĀĒĪŌŪȲ"))
-SHORT_FINAL = {"mihi", "tibi", "sibi", "ubi", "ibi"}          # brief: final -i short in these
+SHORT_FINAL = {"mihi", "tibi", "sibi", "ubi", "ibi", "sicuti"}   # brief: final -i short in these (sicuti: data/review/final-i.md)
 UNCERTAIN = "̆̈"                                   # a breve after a macron, a diaeresis
 LINE = re.compile(r"^(\S+)\s+\[([MW]+)\]\s+←\s+(.*)$")
 

@@ -1,0 +1,6 @@
+id	settled	printed	reason
+2Macc.1.4	et	¶-	1738 leaf 1129, left column, read on the page (Claude, 2026-12-17, checking the readers' indents): 'et mentem vobis in lege ac præ-' starts flush beside the margin 4, like the lines around it; the hOCR took it for an indent (reader 01: no indent but 1:19)
+2Macc.11.16	Sunt	¶	1738 leaf 1146, left column (reader 09, row 1637): 'Sunt autem scriptæ Iudæis lit-' indented about one em beside the margin 16, the only indent on 1145–1146; the hOCR misses it
+2Macc.12.21	Timotheus	¶	1738 leaf 1148, left column, read on the page (Claude, 2026-12-17): 'Timotheus,cognito Iudæ aduen-', the leaf's first line, indented about one em against 'tu,mulieres' below it, beside the margin 21 (reader 10, row 1805); the hOCR misses it
+2Macc.13.10	Quod	¶	1738 leaf 1149, right column, read on the page (Claude, 2026-12-17): 'Quod vbi Iudas accepit,multitudi-' indented about one em after the line 'qualia sub eius patre facta fuerant.', beside the margin 10 (reader 11, row 1965); the hOCR misses it
+2Macc.14.39	IgiturNicanor	¶	1738 leaf 1152 (reader 12, row 2197): 'IgiturNicanor volens perspicuum' indented about one em after the short line 'ma constantia exposuerat.'; the margin 39 stands a line above; the hOCR misses it

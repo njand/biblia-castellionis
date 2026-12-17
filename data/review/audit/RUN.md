@@ -645,3 +645,81 @@ save after each chapter; three-line reply).
 - 15:31 UTC: r2 done (85 rows, 14 edge; slip 12:11 regiō). Checked 10:16 cum quibus (1750 l.114326 *cum quibus rem habent Iacobei*, = 1738): kept. 10:11 note wording kept (notes.md §E.1: 1738 prints his annotation's Latin, so *ex ejus annotātiōne* is right). Usage 39% (line 38), waiting to ~15:46.
 - 15:46 UTC: usage 44% (line 43) though idle since 15:31: other sessions drawing. Waiting to ~16:02.
 - 16:01 UTC: usage 48% (line 47.8). The latin-emotions orchestrator (another project) is working, about 16%/h; my readers fit only in what is left. Next check ~16:32.
+- 16:32 UTC: usage 60% (line 57.6); other sessions ~24%/h. No reader fits before the 18:30 reset; next check ~18:40.
+- 17:11 UTC: Nathan: "Continue now". r3 (15-21) launched ahead of the line; still one reader at a time.
+- 17:20 UTC: r3 done (71 rows, 9 edge; slips 16:6 glabrandīsve, 16:7 maternōve, 16:20 Hominemne). r4 (22-28) launched. Checked: 18:20 cavent and 20:17 necāveris (1750 the same) kept; 19:11 jūstum → istum (1554 canvas 458 image *iſtum*), rz row. Tōphet/Tōpheth: to look at before applying.
+- 17:27 UTC: r4 done (102 rows, 15 edge; slip 22:15 ēsset). r5 (29-35) launched.
+- 17:38 UTC: r5 done (116 rows, 10 edge; slips 31:20 Pretiōsusne, 35:14/16/18 Jōnādābī). 32:38 ipse → ipsī (1554 canvas 466 image), rz. r6 (36-42) launched.
+- 17:46 UTC: r6 done (95 rows, 3 edge; no slip; 38:27 audīssent kept, as printed and good sense). r7 (43-48) launched.
+- 17:56 UTC: r7 done (78 rows, 8 edge; slip 46:9 Libyēsque). rz: 46:25 Minoanam (1554 image), 48:31/36 -ēnsēs; 48:6 futūræ kept (1554 image). r8 (49-52) launched.
+- 18:02 UTC: r8 done (71 rows; slips 49:3 sæpēs, 49:16, 51:12). rz 49:8 Dedanēnsēs. Jeremiah applied (746 items, 1201 lines; edges 662-746 accepted). Doubled 0, tests OK, site OK. HUMAN 132, editions bullet. Next: Lamentations.
+
+## Lamentations
+
+- 18:03 UTC: flags (after ? 9, note 2, note opening 1, paren 1, trace 4). brief_lam.md. One reader (1-5) launched.
+- 18:30 UTC: Lam r1 stopped by the 5-hour limit (resets 18:30 UTC); to be resumed by message after the reset.
+- 18:33 UTC: new window 18:30-23:30, usage 3%. Back to the 19%/h line (Nathan's "Continue now" was for the earlier wait). Lam r1 to resume ~18:50.
+- 18:51 UTC: usage 9% (line 6.6); the latin-emotions session draws ~21%/h by itself, so the line leaves no room. Asked Nathan whether to keep the line account-wide; holding Lam r1 till he answers or the slack opens.
+- 18:57 UTC: Nathan: "Keep it account-wide". Holding; checks every 30 min.
+- 19:28 UTC: usage 22% (line 18.4). Holding.
+- 19:58 UTC: usage 34% (line 28); others ~24%/h. Holding; hourly checks.
+- 20:57 UTC: usage 61% (line 46.6); others still drawing. Holding until the 23:30 window.
+- 21:58 UTC: usage 78% (line 66). Holding until the 23:30 window.
+- 23:03 UTC: Nathan: "Continue now. Aim to use up to 98% of the quota before the reset." (ends at the 23:30 reset). Lam r1 resumed.
+- 23:07 UTC: Lamentations applied (75 items, 111 Apply lines ok; 6 edges accepted; doubled marks 0; tests OK; site OK; HUMAN 133). 4:11 Adsūmpsit kept (1554 Aſſumpſit). Ezekiel r1 (ch 1–6) running.
+- 23:12 UTC: Ezek r1 done (55 rows; slip 3:8 fron tem, a recorded draft fix never applied; 13:8 in quit the same, for rz). Usage 93%: a reader (~5%) would hit the limit, so Ezek r2 waits for the 23:30 reset; then back to 19%/h.
+- 23:23 UTC: Nathan: "Continue now. ... Aim for 99% usage." (ends at the 23:30 reset). Ezek r2 (ch 7–12) launched; if the limit stops it, resume it after the reset.
+- 23:31 UTC: new window (23:30). Ezek r2 done (64 rows). 8:2 kept (1554 canvas 490 the same); 8:11 suumquemque → suum quemque (1554 canvas 491 image ſuum quemq;). Ezek r3 (ch 13–18) launched; back to 19%/h.
+- 23:39 UTC: Ezek r3 done (100 rows; slips incl. 13:8 in quit, 13:18 vō bis). Usage 17% ten minutes into the window (line ~3): holding; hourly checks.
+- 00:41 UTC: usage 42% (line 22); the other project ~25%/h. Holding; hourly checks.
+- 01:41 UTC: usage 58% (line 41); others ~16%/h. Holding; hourly checks.
+- 02:41 UTC: usage 82% (line 60); others ~24%/h. Holding until the 04:30 window.
+- 04:31 UTC: new window, usage 0%. Ezek r4 (ch 19–24) launched.
+- 04:47 UTC: Ezek r4 done (110 rows); 22:15 sordibus, 24:4 offās, 24:6 sorte raised to high in rz (ſ read as f; 1738 page to check for text/orig). Usage 14% (line 5): holding; hourly checks.
+- 05:44 UTC: usage 25% (line 23.4); others ~11%/h. Holding; check at ~06:25.
+- 06:24 UTC: usage 42% (line 36); others ~25%/h again. Holding; hourly checks.
+- 07:24 UTC: usage 65% (line 55); others ~23%/h. Holding until the 09:30 window.
+- 09:31 UTC: new window, usage 0%. Ezek r5 (ch 25–30) launched.
+- 09:40 UTC: Ezek r5 done (85 rows); 30:24 sauciōrum raised to high; 35:8 fauciīs to add after r6.
+- 10:21 UTC: usage 17% (line 16). Holding; check at ~11:00.
+- 11:01 UTC: usage 30% (line 28.8); others ~19%/h. Holding; hourly checks.
+- 12:01 UTC: usage 32% (line 47.8). Ezek r6 (ch 31–36) launched.
+- 12:10 UTC: Ezek r6 done (83 rows). 33:25 epulābiminī (1554 image), 36:36 cōnseram (1554 image), 35:15 fīās high in rz.
+- 12:11 UTC: usage 36% (line 51). Ezek r7 (ch 37–42) launched.
+- 12:24 UTC: Ezek r7 done (79 rows). rz: genitive domūs (8:10, 18:15, 29:21, 35:15), 38:5 Libyēs; rz.tsv rebuilt after a csv-writer truncation (all 12 rows restored). Usage 40% (line 54). Ezek r8 (ch 43–48) launched.
+- 12:32 UTC: Ezek r8 done (75 rows); rz 46:14 tertiā. Ezekiel applied (654 items, 1034 Apply lines ok; 77 edges accepted; doubled marks 0; tests OK; site OK; HUMAN 134; editions bullet).
+
+## Daniel
+
+- 12:32 UTC: audit Dan (capital 2, note 8, note opening 1, paren 10, spacing 1, trace 2; 12 packets); brief_dan.md. Usage 43% (line 58). Dan r1 (ch 1–3) launched.
+- 12:39 UTC: Dan r1 done (68 rows); rz 1:6 Āzarīās. Usage 46% (line 60.8). Dan r2 (ch 4–7) launched.
+- 12:48 UTC: Dan r2 done (76 rows); rz 7:25 et dīmidium (1554 OCR). Usage 49% (line 63). Dan r3 (ch 8–12) launched.
+- 12:56 UTC: Dan r3 done (74 rows); rz 11:36 omnem deum. Daniel applied (219 items, 439 Apply lines ok; 33 edges accepted; doubled 0; tests OK; site OK; HUMAN 135; editions bullet).
+
+## Hosea
+
+- 12:57 UTC: audit Hos (after ? 4, note 3, paren 4, trace 3; 14 packets); brief_hos.md. Usage 53% (line 66). Hos r1 (ch 1–14) launched.
+- 13:06 UTC: Hos r1 done (111 rows). Hosea applied (111 items, 170 Apply lines ok; 8 edges accepted; doubled 0; tests OK; site OK; HUMAN 136). 13:14 and 14:2 notes: Versiōnēs antīquæ → Græcē est (Vulgate differs); 14:2 by hos-audit-note14-2.md.
+
+## Joel, Amos, Obadiah, Jonah
+
+- 13:07 UTC: audits run (Joel name 1, note 1, paren 1, trace 1; Amos after ? 7, name 1, note 1, paren 1; Obad after ? 1, name 1, paren 1; Jonah note 1, paren 1); briefs brief_joel/amos/obad/jonah.md. Usage 63% (line 69). One reader for Joel, Obadiah, Jonah launched.
+- 13:17 UTC: Joel (51 items, 89 ok), Obadiah (12, 18 ok), Jonah (26, 50 ok) applied; edges 4, 1, 4 accepted; doubled 0; tests OK; site OK; HUMAN 137. Joel 2:16 subrumes kept (1554 ſubrumes).
+- 13:18 UTC: usage 71% (line 72). Amos waits; check at ~13:45.
+- 13:44 UTC: usage 77% (line 80.75). Amos r1 (ch 1–9) launched.
+- 13:53 UTC: Amos r1 done (81 rows). Amos applied (81 items, 132 ok; 12 edges accepted; doubled 0; tests OK; site OK; HUMAN 138).
+
+## Micah to Malachi
+
+- 13:55 UTC: audits run (Mic after ? 6, name 2, paren 2; Nah after ? 5, paren 1, trace 3; Hab after ? 5; Zeph after ? 2; Hag after ? 1, note 2, trace 1; Zech after ? 4, note 2, note opening 1, paren 13, trace 1; Mal after ? 12, doubled 1, note 1, paren 1, trace 1); briefs written. Usage 84% (line 85): readers wait for the 14:30 window.
+- 14:31 UTC: new window, usage 0%. Reader for Micah, Nahum, Habakkuk launched.
+- 14:44 UTC: Micah (55 items, 87 ok), Nahum (30, 50 ok), Habakkuk (25, 44 ok) applied; edges 3, 3, 2 accepted; Mic 6:16 Ambriāna in rz; doubled 0; tests OK; site OK; HUMAN 139.
+- 14:44 UTC: usage 12% (line ~5). Holding; check at ~15:35.
+- 15:40 UTC: usage 28% (line 22). Holding; hourly checks.
+- 16:41 UTC: usage 58% (line 41; other sessions on the account). Holding; hourly checks.
+- 17:41 UTC: usage 72% (line 60; other sessions). Holding until the 19:30 reset.
+- 19:29 UTC: Nathan: "Continue now". Reader for Zephaniah, Haggai and Malachi launched.
+- 19:40 UTC: Zephaniah (37 items, 77 ok), Haggai (25, 55 ok), Malachi (43, 79 ok) applied; edges 4, 2, 8 accepted; Hag 2:7 and Mal 2:16 notes cut in rz; doubled 0; tests OK; site OK; HUMAN 140.
+- 19:41 UTC: new window (from 19:30), usage 14% (line ~4). Zechariah's reader waits; check at ~20:40.
+- 20:40 UTC: usage 43% (line 22; other sessions). Zechariah waits; hourly checks.
+- 21:40 UTC: usage 59% (line 41; other sessions). Zechariah waits for the 00:30 reset.

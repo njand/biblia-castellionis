@@ -75,6 +75,9 @@ class Choose(unittest.TestCase):
 class Finish(unittest.TestCase):
     def test_brief_overrides(self):
         self.assertEqual(macronize.finish("mihi", {3}), "mihi")          # final -i short in mihi
+        self.assertEqual(macronize.finish("sicuti", {1, 5}), "sīcuti")   # Ennius, Lucilius: sīcutĭ (final-i.md)
+        self.assertEqual(macronize.finish("veluti", {5}), "velutī")       # the Augustans: velutī
+        self.assertEqual(macronize.finish("ibique", {2}), "ibīque")       # Lucretius, Vergil: ibīque
         self.assertEqual(macronize.finish("ibi", {0, 2}), "ībi")         # the adverb, as the lexicon gives it
         self.assertEqual(macronize.finish("ibi", {0, 2}, decided=True), "ībī")   # Deut 14:16–17, the ibis
         self.assertEqual(macronize.finish("ejus", {0}), "ejus")          # vowel before j unmarked
