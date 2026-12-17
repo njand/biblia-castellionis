@@ -1,0 +1,6 @@
+id	settled	printed	reason
+1Macc.11.44	Itaque	¶	1738 leaf 1119 col. 1: *Itaque misit ei Ionathan* indented (reader 12); the hOCR missed it (Claude, 2026-12-16, on the page image)
+1Macc.13.49	Deinde	¶	1738 leaf 1124 col. 0: *Deinde qui Hierosolymis arcem* indented after the short line *lium construxit.* (reader 14); the hOCR missed it (Claude, 2026-12-16, on the page image)
+1Macc.14.4	Quieuit	¶	1738 leaf 1124 col. 1: *Quieuit autem Iudæa* indented after the short line *a quo in custodiam datus est.* (reader 14); the hOCR missed it (Claude, 2026-12-16, on the page image)
+1Macc.14.28	Quum#1	¶-	1738 leaf 1125 col. 0: *Quum sæpe bella* (inside 1738's 14:28) starts flush like the lines around it; the margin numeral 29 beside the next line made the hOCR take it for an indent (reader 15: no indents on 1125–1126) (Claude, 2026-12-16, on the page image)
+1Macc.15.37	Quumque	¶	1738 leaf 1127 col. 1: *Quumque Tryphon, conscen-* indented after the short line *lit.* (reader 16); the hOCR missed it (Claude, 2026-12-16, on the page image)
