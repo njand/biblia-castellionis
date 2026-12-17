@@ -79,7 +79,10 @@ them are dated in `HUMAN.md` § Decided.
 - Every long vowel, including hidden quantities; not vowels long only by position.
 - Gaffiot decides stems and hidden quantities; Wiktionary/Macronizer decide endings. When the sources disagree,
   flag it.
-- Final -i short in *mihi, tibi, sibi, ubi, ibi*.
+- Final -i short in *mihi, tibi, sibi, ubi, ibi* (and *mihique, tibique, sibique, mihimet, sibimet*), *nisi, quasi, cui*,
+  *sīcuti*, and the compounds *utinam, utique, ubinam, ubivīs, ubicumque, alicubi, sīcubi, nēcubi*; long in *utī* (the
+  conjunction), *velutī*, *ibīdem, ibīque, ubīque* (decision 141: Allen and Greenough §604 f, Gildersleeve and Lodge §707, and
+  the verse, `data/review/final-i.md`).
 - *usque* with a short u, against Gaffiot's *ūsque*, with Wiktionary and Macronizer (decision 80): *usque*,
   *adusque*, *hūcusque*, *quousque* (joined, no macron); *eō usque* written apart.
 - **Names** (decision 52): Gaffiot's marks first; then the Greek's long letters (η, ω, ει); then another dictionary

@@ -1,0 +1,13 @@
+id	kinds	confidence	usfm	reason
+Obad.1.2	punct	high	\b \q1 \v 2 Cum ego tē gentium minimum effēcerim, \q2 ita ut sīs contemptissimus,	2.2 verse-final colon → , (the cum clause runs into 1:3's main clause tū … turgēs)
+Obad.1.4	form	edge	\q1 \v 4 Etiamsī tē, ut aquila, ēvēxeris, \q2 adeōque nīdum tuum posueris inter sīdera, \q2 inde ego tē dētraham, inquit Jōva.	edge: posuerīs → posueris, future perfect beside ēvēxeris in the same etiamsī clause (phase 2 listed the mismatch, obad1-1-ch01.md 41–42)
+Obad.1.5	punct	high	\q1 \v 5 Sī tē fūrēs, \q2 sī nocturnī grassātōrēs invāsissent, \q1 (ō quam dēpopulātus es!) \q2 profectō fūrātī essent, quantum ipsīs fuisset satis. \q1 Sī tē vīndēmiātōrēs adgressī forent, \q2 profectō relīquissent racēmōs.	2.1 ! after exclamatory ō quam (not a question); brackets kept round the aside
+Obad.1.6	punct	high	\q1 \v 6 At quam pervestīgātī sunt Ēsāīnī! \q2 Quam perquīsīta eōrum intima!	2.1 exclamatory quam (H אֵיךְ, how!) → !
+Obad.1.7	punct	high	\q1 \v 7 Usque ad cōnfīnia tē dēdūcunt omnēs tuī fœderātī, \q1 tē dēceptum vīcērunt hominēs, \q2 quī erant ergā tē pācātī; \q1 tuī convīctōrēs tibi vulnus subjēcērunt imprūdentī.	2.2 colon → ;
+Obad.1.8	punct	high	\q1 \v 8 Nīmīrum illō tempore, inquit Jōva, \q2 perdam Idūmææ sapientēs \q1 et Ēsāīnī montis prūdentiam;	no comma before et joining objects of perdam; verse-final colon → ; (1:9 pavēbuntque)
+Obad.1.11	punct	high	\q1 \v 11 Cum tū contrā stārēs, \q2 cum captīvās abigerent aliēnī cōpiās ejus, \q1 et aliēnigenæ, portās ejus adortī, \q2 dūcerent super Hierosolyma sortem, \q2 tū quoque sīcut eōrum ūnus erās.	2.4 participle phrase marked off
+Obad.1.13	punct	high	\q1 \v 13 nē ītō ad meōrum portam, \q2 cum erit eōrum exitium; \q1 nē spectā tū quoque eōrum malum, \q2 cum erit eōrum exitium; \q1 nēve invehāris in eōrum cōpiās, \q2 cum erit eōrum exitium;	2.2 colons → ; (the prohibitions go on in 1:14)
+Obad.1.14	punct	high	\q1 \v 14 nēve steterīs ad viārum dīvortia, \q2 ut eōrum ēlāpsōs perdās; \q1 nēve eōrum reliquōs dēdiderīs adversō tempore.	2.2 colon → ;
+Obad.1.15	punct	high	\b \q1 \v 15 Nam īnstat Jōvæ diēs adversum gentēs omnēs; \q1 ut tū fēceris, sīc tibi fīet; \q2 pār parī tuō capitī referētur.	2.2 colons → ;
+Obad.1.18	punct	high	\q1 \v 18 eritque Jācōbēōrum genus ignis, \q2 et Jōsēphēōrum genus flamma, \q1 et Ēsāīnōrum genus prō stipulā; \q2 eōsque illī cremābunt atque cōnsūment, \q1 ita ut ex Ēsāīnōrum genere nūllus supersit, \q2 quoniam Jōva loquitur.	2.2 colon → ;
+Obad.1.19	punct	high	\q1 \v 19 Possidēbunt autem austrālem Ēsāīnōrum montem \q2 dēpressaque loca Palæstīnōrum, \q1 et Ephrāimīticum Samarītānumque agrum tenēbunt, \q2 et Benjamītæ Galaadītidem;	no comma before -que joining objects; verse-final colon → ; (1:20 istīus autem)

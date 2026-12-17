@@ -2,7 +2,7 @@
 
 Built by `python -m pipeline audit` (pipeline/audit.py; docs/audit-plan.md §3.1). Candidates for the readers, not decisions: each is read in its verse.
 
-Totals: after ? 9, name 1, note 10, paren 19, trace 6; colons before a lowercase word 386
+Totals: after ? 9, name 1, note 10, paren 19, trace 7; colons before a lowercase word 386
 
 ## Ezek 1
 
@@ -90,6 +90,7 @@ Colons before a lowercase word: 2.
 Colons before a lowercase word: 14.
 
 - `Ezek.16.23` **paren** … tam multa scelera, (hei, hei tibi, inqui…
+- `Ezek.16.31` **trace** edited *neglegendō* / printed *negligendo*
 
 ## Ezek 17
 

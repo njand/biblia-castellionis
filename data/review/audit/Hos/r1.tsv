@@ -1,0 +1,112 @@
+id	kinds	confidence	usfm	reason
+Hos.1.2	punct	high	\v 2 Prīncipiō adlocūtus est Ōsēam Jōva hīs verbīs: “Ī, dūc uxōrem meretrīcem, līberōs genitūrus meretrīciōs, quoniam terra, omissō Jōvā, meretrīcābitur.”	2.3 colon before quoniam → ,
+Hos.1.3	punct	high	\v 3 Itaque īvit, dūxitque Gomeram Diblami fīliam, quæ gravidāta fīlium eī peperit,	2.4 bare participle, no comma subject-verb; verse-final colon → , (relative dē quō follows)
+Hos.1.4	punct	high	\v 4 dē quō Jōva sīc eī dīxit: “Nōmina eum Jezrælem; nam propediem pœnās sūmam Jezrælīticī sanguinis dē domō Jēhū, tollamque rēgnum domūs Isrāēlīticæ.	2.2 ; before nam
+Hos.1.6	punct	high	\p \v 6 Deinde cum iterum gravida facta fīliam peperisset, jussit Ōsēæ Jōva, ut eam Immiserandam nōmine vocāret: “Quoniam nōn jam deinceps miserābor Isrāēlīticam domum,” inquit, “sed eōs tollam.	2.3 ; after the cum clause → ,
+Hos.1.8	punct	high	\p \v 8 Deinde cum post abāctam ā mammīs Immiserandam gravidāta conjūnx fīlium peperisset, ille ita jussit:	2.4 no comma subject-verb; ; after cum clause → ,
+Hos.1.9	punct	high	\v 9 “Nuncupā eum Nopopulmeum, quoniam neque vōs meus populus estis, nec ego vester erō,	2.3 colon before quoniam → ,
+Hos.1.10	punct	high	\v 10 eruntque Isrāēlītæ numerō parēs arēnæ maris immēnsæ ac innumerābilis; ac prō eō, quod negātī fuerint meus esse populus, dīcentur vīventis Deī fīliī,	2.2 colon → ;; 2.4 quod clause marked off
+Hos.2.2	punct	high	\b \q1 \v 2 Objūrgāte mātrem vestram, \q2 objūrgāte, \q1 quoniam nec ipsa mea uxor, \q2 nec ego vir ejus sum, \q1 ut sua stupra ā suō vultū, \q2 suaque adulteria ā suō auferat intermammiō,	2.3 colon before quoniam → ,
+Hos.2.6	form,punct	high	\b \q1 \v 6 Quamobrem ego viās tuās spīnīs obstruam, \q2 ac sæpī obsæpiam, \q2 ita ut sēmitās suās nōn inveniat,	decision 18 sæp-; verse-final colon → , (the ut clause runs on in 2:7)
+Hos.2.7	punct	high	\q1 \v 7 suōsque persequēns amātōrēs, nōn adsequātur, \q2 et quærēns, nōn inveniat, \q1 atque ita dīcat: \q2 “Referam mē ad virum meum priōrem; \q2 nam melius tunc mēcum agēbātur quam nunc.”	colon between the ut clauses → ,; ; before nam; no comma before comparative quam
+Hos.2.8	punct	high	\q1 \v 8 Ipsa quidem nescit \q2 mē sibi suppeditāre frūmentum, mustum, oleum, \q1 argentīque multum et aurī dare, \q2 quibus Baalī operantur.	2.4 no comma before acc.+inf.
+Hos.2.13	punct	high	\q1 \v 13 Sūmamque dē eā supplicium temporis Baalum, \q2 quibus suffīvit, \q1 et inaure monīlīque suō cōmpta, \q2 suōs amātōrēs secūta est, \q1 oblīta meī, inquit Jōva.	2.4 no comma after the conjunction before the participle phrase
+Hos.2.18	punct	high	\q1 \v 18 atque illōs tum fœdere conjungam cum bēstiīs agrestibus, āeriīs volucribus, \q2 et cum iīs, quæ in terrā moventur, \q1 et frāctīs per terrās arcubus, gladiīs atque bellīs, \q2 eōs in tūtō conlocābō,	2.4 no comma after et before the ablative absolute; none before atque in A, B atque C
+Hos.2.19	punct	high	\q1 \v 19 ac tē mihi in perpetuum dēspondēbō, \q2 tē mihi jūstitiā, jūre, pietāte ac hūmānitāte dēspondēbō;	2.4 none before ac in the series; colon leading to nothing → ;
+Hos.3.2	punct	high	\v 2 cum ego eam mihi quīndecim argenteīs nummīs, hordeīque corō et dīmidiō hordeī corō conciliāverim,	2.4 no comma before et joining objects, none between object and verb
+Hos.3.5	punct	high	\v 5 Posteā rūrsum quærent Isrāēlītæ Jōvam suum Deum, Dāvīdemque suum rēgem, formīdābuntque Jōvam et ejus bonitātem postrēmīs temporibus.	2.4 et joins two objects of one verb
+Hos.4.1	punct	high	\q1 \v 1 Audīte Jōvæ dicta, \q2 Isrāēlītæ; \q1 nam Jōvæ līs est cum terræ incolīs, \q1 quoniam nūlla fidēs, nūlla pietās, \q2 nūlla Deī cognitiō est in terrā.	; before nam; colon before quoniam → ,
+Hos.4.3	punct	high	\q1 \v 3 Ideōque lūgēbit terra, \q2 perībuntque omnēs ejus incolæ, \q1 ūnā cum terrestribus bēstiīs avibusque āeriīs, \q2 cōnfectīs etiam piscibus aquātilibus.	2.4 -que joins two words, no comma
+Hos.4.4	punct	high	\b \q1 \v 4 Jam vērō nēmō quemquam objūrget aut reprehendat, \q2 cum tua plēbēs cum sacerdōtibus certāre videātur.	2.3 colon before cum clause → ,
+Hos.4.6	punct	edge	\q1 \v 6 Pereunt meī præ īnscītiā; \q1 quoniam tū scientiam rejicis, \q2 ego tē ab obeundō mihi sacerdōtiō rejiciam; \q1 quoniamque Deī tuī lēgem oblītus es, \q2 ego quoque tuōs nātōs oblīvīscar.	colons → ; (the first could be read as announcing the reason: edge)
+Hos.4.7	punct	high	\b \q1 \v 7 Quō plūrēs sunt, \q2 eō magis in mē dēlinquunt; \q1 eōrum ego glōriam convertam in dēdecus.	colon leading to nothing → ;
+Hos.4.10	punct	high	\q1 \v 10 ut comedentēs nōn saturentur, \q2 scortantēs nōn prōpāgentur, \q2 quia Jōvam dēsiērunt observāre.	2.3 colon before quia → ,
+Hos.4.11	punct	high	\b \q1 \v 11 Venus et vīnum mustumque mentem ēripiunt.	2.4 et joins subjects of one verb
+Hos.4.12	punct	high	\q1 \v 12 Meī lignum suum cōnsulunt, \q2 iīsque suus dat respōnsa stīpes, \q1 quippe impudīcitiæ adflātū dēcipiente, \q2 ita ut omissō Deō suō, meretrīcentur.	2.4 no comma after ut before the ablative absolute
+Hos.4.13	punct	high	\q1 \v 13 In montium verticibus sacrificant, \q2 inque collibus suffiunt sub rōbore et pōpulō et quercū, \q2 cujus bona umbra sit. \q1 Hanc ob causam vestræ et fīliæ scortābuntur, \q2 et nurūs adulterābunt,	ruling 4B et … et list of single words
+Hos.4.14	punct	high	\q1 \v 14 nec ego in vestrās vel fīliās scortātās vel mœchātās nurūs animadvertam, \q1 quippe cum ipsī cum scortīs sēcēdātis, \q2 cumque meretrīcibus sacrificētis; \q1 itaque vāpulābit indocilis populus.	4B vel … vel; colon before quippe cum → ,; colon → ; before itaque
+Hos.4.15	punct	high	\b \q1 \v 15 Sī scortāris tū, Isrāēlīta, \q2 at nē committat crīmen Jūdæus; \q1 nē īte Galgala, \q2 nē proficīsciminī Bēthāven, \q1 nēve vīventem jūrāte Jōvam.	vocative marked off; ; after the sī clause → ,; colons leading to nothing → ; and , in the list of prohibitions
+Hos.4.17	punct	high	\q1 \v 17 Conjūnctus est simulācrīs Ephrāimīta; \q2 omitte eum.	colon leading to nothing → ;
+Hos.5.1	punct	high	\q1 \v 1 Audīte hoc, sacerdōtēs, \q2 attendite, domus Isrāēlis, \q2 et, rēgia domus, auscultāte; \q1 nam vestra causa agitur, \q2 quī laqueus estis ad Maspham, \q2 et expānsum rēte in Tābōre,	vocatives marked off; ; before nam
+Hos.5.3	punct	high	\q1 \v 3 Ego nōvī Ephrāimītam, \q2 nec mē latet Isrāēlīta: \q1 nempe nunc meretrīcāris, Ephrāimīta, \q2 polluitur Isrāēlīta.	vocative marked off
+Hos.5.8	punct	high	\b \q1 \v 8 Clangite tubā in colle, \q2 buccinā in sublīmī; \q1 strepite apud Bēthāven, \q2 post tē, ō Benjamīta.	colon leading to nothing → ;
+Hos.5.10	punct	high	\q1 \v 10 Sunt Jūdæī prīncipēs \q2 tamquam trānslātōrēs terminōrum, \q1 quōs ego atrōcitāte meā undātim perfundam.	2.4 no comma between verb and complement
+Hos.5.11	punct	high	\q1 \v 11 Opprimitur Ephrāimīta, quassātur suppliciō, \q2 quoniam tam cupidē sequitur præceptum.	2.3 colon before quoniam → ,
+Hos.5.13	punct	high	\b \q1 \v 13 Cum videat autem Ephrāimīta suum morbum, \q2 et Jūdæus suum vulnus, \q1 adit Ephrāimīta Assyrium, \q2 arcessitque Jarebum rēgem; \q1 sed is vōs sānāre nōn poterit, \q2 neque vulnerī vestrō medērī.	; after the cum clause → ,; colon → ; before sed
+Hos.5.14	punct	high	\q1 \v 14 Nam ego quasi panthēra erō Ephrāimītæ, \q2 quasi leō Jūdææ domuī. \q1 Ego, ego rapiam, \q2 et abībō; \q1 auferam, \q2 ēripiente nūllō.	colon leading to nothing → ;
+Hos.6.1	punct	high	\q1 \v 1 “Agite, redeāmus ad Jōvam; \q1 nam idem nōs et rapuit \q2 et sānābit; \q1 idem et sauciāvit \q2 et cūrābit;	; before nam; 4B et … et; colons → ;
+Hos.6.2	punct	high	\q1 \v 2 revocābit nōs in vītam post bīduum, \q2 diē tertiō suscitābit nōs, \q2 et cōram eō vīvēmus;	verse-final colon leading to nothing → ;
+Hos.6.5	punct	high	\q1 \v 5 Ideō vātēs fodicō, \q2 eōs ōris meī verbīs ēnecāns, \q2 ut oriātur æquitātis tuæ lūx,	verse-final colon before quandoquidem clause → ,
+Hos.6.6	punct	high	\q1 \v 6 quandoquidem pietātem malō quam sacrificium, \q2 et Deī cognitiōnem \q2 quam victimās.	2.4 no comma before comparative quam
+Hos.6.7	punct	high	\b \q1 \v 7 At illī, ut Ādamus, faciunt contrā fœdus, \q2 et ibi sunt in mē perfidī.	2.4 comparison opened by a comma is closed by one
+Hos.6.8	punct	high	\q1 \v 8 Galaādus cīvitās est maleficōrum, \q2 sanguine callida;	verse-final colon, estque follows → ;
+Hos.6.11	punct	high	\b \q1 \v 11 Tū quoque, Jūdæe, comparā tibi messem, \q2 quæ erit, revocante mē, meī populī captīvōs.	vocative marked off
+Hos.7.2	punct	high	\q1 \v 2 neque cōgitant cum suīs animīs \q2 mē omnia sua scelera meminisse, \q1 quōs jam sua circumvenient facinora, \q2 mihi prōposita.	2.4 no comma before acc.+inf.
+Hos.7.4	punct	edge	\q1 \v 4 Ūniversī sunt adulterī, \q2 tam ārdentēs quam est pistōris furnus, \q1 quī pistor excitāre cessat, \q2 subāctā massā, dōnec fermentāta sit.	colon before the relative → , (a connective relative: ; also possible)
+Hos.7.6	punct	high	\q1 \v 6 Adplicant enim furnī rītū animum suum suīs īnsidiīs; \q1 tōtā nocte dormit eōrum pistor, \q2 māne ārdet tamquam flamma ignea.	colon leading to nothing → ;
+Hos.7.7	punct	high	\q1 \v 7 Ūniversī flagrant ut furnus, \q2 cōnficiuntque suōs gubernātōrēs; \q1 lābuntur omnēs eōrum rēgēs, \q2 nūllō eōrum invocante mē.	colon leading to nothing → ;
+Hos.7.9	punct	high	\q1 \v 9 Comedunt ejus facultātēs aliēnī, \q2 et tamen nōn sentit; \q1 etiam cānitiē cōnspergitur, \q2 et tamen nōn sentit;	colons → ;
+Hos.7.10	punct	high	\q1 \v 10 loquiturque Isrāēlītæ superbia in ipsīus vultū, \q2 et tamen nōn redeunt ad Jōvam Deum suum, \q2 nec eum requīrunt;	verse-final colon, suntque follows → ;
+Hos.7.11	punct	high	\q1 \v 11 suntque Ephrāimītæ tam fatuī ac excordēs, quam est columba. \q2 Ægyptiōs advocant, Assyriōs adeunt,	verse-final colon before the relative quōs → ,
+Hos.7.13	punct	edge	\b \q1 \v 13 Væ iīs, quī ā mē dēficiant, \q2 perniciēs iīs, quī in mē rebellent! \q1 Quī, ā mē redēmptī, \q2 falsa adversum mē loquuntur;	! after the væ exclamation, connective Quī capital (edge); verse-final colon → ;
+Hos.7.14	punct	high	\q1 \v 14 neque mē animō implōrant, \q2 sed in suīs lectīs ejulant, \q1 et ob frūmentum mustumque frementēs, \q2 ā mē recēdunt;	verse-final colon → ;
+Hos.7.16	punct	high	\q1 \v 16 Revertentur, sed nēquidquam; \q2 fallācis arcūs similēs cadent ēnse prīncipēs eōrum, \q1 et ita suæ linguæ pœnās dabunt. \q2 Id erit eōrum lūdibrium in Ægyptiā terrā.	colon leading to nothing → ;
+Hos.8.3	punct	high	\q1 \v 3 Relīquit Isrāēlīta bonum; \q2 eum persequētur hostis.	colon → ;
+Hos.8.4	punct	high	\b \q1 \v 4 Ipsī rēgem creārunt, nōn auctōre mē; \q2 prīncipēs fēcērunt, īnsciō mē; \q1 argentō aurōque suō sibi simulācra fēcērunt, \q2 ut excīdantur.	colons → ;
+Hos.8.6	punct	high	\q1 \v 6 Nam Isrāēlīticus est et ipse, \q2 factus ā fabrō, nōn deus; \q1 nam fragmenta erit Samarītānus vitulus.	; before nam
+Hos.8.7	punct	high	\b \q1 \v 7 Sēmināvērunt enim ventum, \q2 messūrī tempestātem; \q1 seges erit carēns germine, \q2 nōn factūra farīnam, \q1 aut sī fēcerit, \q2 vorandam ab aliēnīs.	colon → ;; colon before the aut-phrase continuing the participle → ,
+Hos.8.10	punct	high	\q1 \v 10 Etiamsī condūxerint, \q2 ego per gentēs eōs jam ita cōgam, \q1 ut parum doleant præ rēgis fātō procerēs.	2.3 ; after the etiamsī clause → ,
+Hos.8.11	punct	high	\b \q1 \v 11 Facit enim Ephrāimīta multās ārās ad peccandum; \q2 āræ sunt eī causa peccātī.	colon → ;
+Hos.8.13	punct	high	\q1 \v 13 Lībandārum mihi victimārum immolant corpora, \q2 comeduntque, \q2 quibus adeō nōn dēlectātur Jōva, \q1 ut jam sit eōrum culpam recordātūrus et in peccātum animadversūrus. \q2 Ipsī repetent Ægyptum;	colon before relative → ,; et joins two participles of one verb; verse-final colon → ;
+Hos.8.14	punct	high	\q1 \v 14 cumque oblītus Isrāēlīta conditōrem suum, palātia cōnstruat, \q2 multāsque faciat Jūdæus urbēs mūnītās, \q1 immittam in ejus urbēs ignem, \q2 quī ejus cōnsūmat arcēs.	2.3 colon after the cum clause → ,
+Hos.9.2	punct	high	\q1 \v 2 Nec ārea nec torcular pāscet eōs, \q2 et mustum iīs mentiētur;	verse-final colon → ;
+Hos.9.4	punct	high	\b \q1 \v 4 Nōn lībābunt Jōvæ vīnum, \q2 nec eī placēbunt eōrum sacrificia, \q1 quæ iīs erunt perinde ac lūgubris pānis, \q2 quō quīcumque vēscuntur, polluuntur; \q1 nam eōrum daps prō eōrum vītā nōn intrābit in ædem Jōvæ.	; before nam
+Hos.9.6	punct	edge	\q1 \v 6 Nam, ut hoc sciātur, ob calamitātem dīgressōs Ægyptus colliget, \q2 Memphis sepeliet; \q1 eōrum pecūniæ ēlegantiam occupābit urtīca; \q2 erit lappa in eōrum tabernāculīs.	brackets round the aside → commas (edge); colons → ;
+Hos.9.7	punct	high	\b \q1 \v 7 Adventant animadversiōnis diēs, \q2 adventant remūnerātiōnis diēs; \q2 cognōscent Isrāēlītæ vēsānum vātem, lymphātum hominem, ventōsum, \q1 ob tuōrum crīminum multitūdinem, \q2 et simultātis magnitūdinem.	colon → ;
+Hos.9.8	punct	high	\q1 \v 8 Speculātor Ephrāimītārum apud Deum meum vātēs, \q1 laqueus est aucupātōrius per omnēs eōrum viās, \q2 simultās in æde eōrum Deī;	verse-final colon → ;
+Hos.9.9	punct	high	\q1 \v 9 tam penitus dēprāvātī sunt \q2 quam Gabāānō tempore; \q1 recordābitur eōrum crīmen, \q2 animadvertet in eōrum peccātum.	no comma before comparative quam; colon → ;
+Hos.9.11	punct	high	\q1 \v 11 Ephrāimītārum ut volucris āvolābit glōria ā partū, ā ventre et ā conceptū;	none before et in A, B et C; verse-final colon → ;
+Hos.9.12	punct	high	\q1 \v 12 quod sī suōs ēducāverint nātōs, \q2 eōs ego ex hominibus tollam; \q1 nam væ etiam illīs, \q2 cum ab iīs discesserō.	; before nam
+Hos.9.13	punct	edge	\q1 \v 13 Ephrāimīta, ut videō, Tyrī similis, \q2 amœniter sitæ, \q1 idem Ephrāimīta ēductūrus est ad interfectōrem suōs nātōs.	brackets round the aside → commas (edge)
+Hos.9.14	punct	high	\q1 \v 14 Dā iīs, Jōva, \q2 quod dare dēbēs: \q1 dā iīs et uterum sterilem \q2 et sicca ūbera.	vocative marked off; 4B et … et
+Hos.9.15	punct	high	\b \q1 \v 15 Omne eōrum scelus est Galgalīs; \q2 nam ibi eōs ōdī ob scelus mōris eōrum, \q1 eōs ex æde meā expellam, \q2 nōn amplius amātūrus eōs, \q2 quōrum omnēs prīncipēs sint dēgenerēs.	; before nam
+Hos.9.16	punct	high	\q1 \v 16 Cæsī Ephrāimītæ, \q2 ārefactā eōrum rādīce, \q2 frūctum nōn ferent; \q1 quod sī etiam genuerint, \q2 perimam eōrum ventris dēliciās.	colon → ;
+Hos.10.1	punct	high	\q1 \v 1 Vītis inūtilis Isrāēlīta, \q2 frūctum sibimet ēdit; \q1 quō plūs habet frūctūs, \q2 eō plūrēs facit ārās; \q1 quō melior est eōrum terra, \q2 eō melius simulācra faciunt.	colons → ;
+Hos.10.2	punct	high	\q1 \v 2 Dīvīsum habent animum, \q2 jamjam crīmen commissūrī; \q1 eōrum ipse et ārās cōnfringet, \q2 et statuās disperdet.	colon → ;
+Hos.10.3	punct	high	\b \q1 \v 3 Jam enim dīcent: \q2 “Carēmus rēge; \q1 quoniam Jōvam nōn metuimus, \q2 rēx quidem quid faciet nōbīs?”	colon → ; (the quoniam clause belongs to the question after it)
+Hos.10.4	punct	high	\q1 \v 4 Verba dedērunt, \q2 falsum jūrantēs, fœdus ferientēs; \q1 itaque germinābit fellea pœna per agrī sulcōs.	colon → ;
+Hos.10.5	punct	edge	\b \q1 \v 5 Ad Bēthāvēnsēs vitulās horrēscent Samarītānī, \q2 suō illum lūgente populō, \q1 suīsque, quī dē eō exsultābant, flāminibus, \q2 ob ejus glōriam, quā prīvātus erit.	bracketed relative → commas; colon → , (suīsque … flāminibus continues the ablative absolute) (edge)
+Hos.10.6	form,punct	high	\q1 \v 6 Ipse quoque in Assyriam dēportābitur, \q2 mūnus rēgī Jarebō; \q1 pudor invādet Ephrāimītam, \q2 et suī cōnsiliī pudēbit Isrāēlītam.	dative Jarebō (2nd decl., cf. 5:13 Jarebum); colon → ;
+Hos.10.8	punct,quote	edge	\q1 \v 8 perdenturque Āvenēnsia sacella, \q2 scelus Isrāēlītārum; \q2 crēscent in eōrum altāribus spīnæ ac tribulī; \q1 dīcentque montibus: “Obruite nōs,” \q2 et collibus: “Dēcidite in nōs.”	no comma before ac joining two subjects; colon → ;; ”: between the two speeches → ,” (edge)
+Hos.10.13	punct	high	\b \q1 \v 13 Arātis impietātem, improbitātem metitis, \q2 comeditis frūctum mendāciī, \q1 quoniam tuīs mōribus, \q2 tuōrum mīlitum multitūdinī cōnfīdis.	2.3 colon before quoniam → ,
+Hos.11.2	punct	high	\q1 \v 2 Quō magis vocantur, \q2 eō magis abeunt ē cōnspectū; \q1 Baalibus sacrificant, \q2 et simulācrīs suffiunt.	colon → ;
+Hos.11.3	punct	high	\q1 \v 3 Cumque ego, prehēnsōs bracchiīs, Ephrāimītās pedāverim, \q2 nesciunt mē sibi remedium attulisse.	2.4 no comma before acc.+inf.
+Hos.11.4	punct	high	\q1 \v 4 Hūmānīs fūnibus, \q2 lōrīs amātōriīs, eōs attrāxī, \q1 iīsque fuī, quasi quī impositum eōrum māxillīs jugum adlevāret, \q2 et iīs dēmīsī pābulum,	verse-final colon before quasi clause → ,
+Hos.11.5	punct	high	\q1 \v 5 quasi quī nōn essent reditūrī in Ægyptiam terram, \q2 aut Assyrium rēgem habitūrī; \q2 sed corrigī recūsārunt.	colon → ; before sed
+Hos.11.8	punct	high	\b \q1 \v 8 Ut ego tē dēdam, Ephrāimīta? \q2 Ut tē addīcam, Isrāēlīta? \q1 Ut tē dēdam sīcut Adamam? \q2 Tē adficiam ut Seboim? \q1 Versātur mihi mēns, \q2 simulque adfectū permoveor;	2.5 capitals after ? (separate questions); verse-final colon → ;
+Hos.11.9	punct	high	\q1 \v 9 nōn ūtar īræ meæ fervōre, \q2 nōn mē ad corrumpendum Ephrāimītās convertam, \q1 quippe cum Deus sim, nōn homō, \q2 inter vōs sānctus, \q2 quī in urbem nōn intrem.	colon before quippe cum → ,
+Hos.11.10	punct	high	\q1 \v 10 Jōvam sequentur, \q2 leōnis rītū rūgientem; \q1 rūgiet enim, \q2 et pavēbunt fīliī in marī,	; before enim-clause
+Hos.11.11	punct	high	\q1 \v 11 pavēbunt, ut avis in Ægyptō, \q2 utque columba in Assyriā terrā; \q1 et eōs in suīs domibus conlocābō, \q2 inquit Jōva.	colon → ;
+Hos.12.1	punct	high	\q1 \v 1 Ephrāimītæ ventum pāscunt, \q2 eurumque sectantur, \q2 cotīdiānum frequentantēs mendācium atque perniciem; \q1 et fœdus cum Assyriō percutiunt, \q2 et oleum portātur in Ægyptum.	colon → ;
+Hos.12.4	note	high	\q1 \v 4 et angelum dīmicandō vīcit, \q2 sibi flēbiliter supplicantem\f + \fr 12:4 \ft Hebraicē בָּכָה וַיִּתְחַנֶּן־לוֹ, ‘flēvit et eī supplicāvit’: interpretēs nostræ ætātis Jācōbum flentem intellegunt, Castelliō angelum.\f*, Bēthēle nactus eum, \q2 et ibi cum eō conlocūtus.	note before the comma
+Hos.12.7	punct	high	\b \q1 \v 7 Chananæus, fallācem habēns in manū trutinam, \q2 amat fraudāre;	verse-final colon → ;
+Hos.12.8	punct	high	\q1 \v 8 dīcitque Ephrāimīta sē dītātum, \q2 invēnisse sibi facultātēs, \q1 nec ūllum inventum īrī in omnibus suīs labōribus crīmen, \q2 in quō peccātum sit.	2.4 no comma before acc.+inf.
+Hos.12.9	punct	high	\b \q1 \v 9 At ego, Jōva tuus ab Ægyptiā terrā Deus, \q2 aliquandō tē in tabernāculīs conlocābō, \q2 sīcut sollemnibus diēbus;	apposition marked off; verse-final colon → ;
+Hos.12.14	punct	high	\b \q1 \v 14 Inrītāvit Ephrāimīta acerbē suum Dominum; \q2 itaque ille eum capitāliter fœdēque pūniet, \q2 ac remūnerābitur, ut dignus est.	colon → ;
+Hos.13.3	punct	high	\q1 \v 3 Itaque erunt ut mātūtīna nūbēs, \q2 utque rōs celeriter abiēns, \q1 ut abreptī ex āreā acerēs, \q2 utque fūmus ex fūmāriō.	2.4 no comma between verb and complement
+Hos.13.4	punct	high	\b \q1 \v 4 Atquī ego sum Jōva Deus tuus ab Ægyptiā terrā, \q2 nec Deus ūllus, præter mē, tibi agnōscendus est; \q2 nec servātor ūllus est, exceptō mē,	colon → ;
+Hos.13.6	punct	high	\q1 \v 6 Quī simul ac pāstū saturātī sunt, \q2 saturī animum extulērunt; \q2 ideōque oblītī sunt meī.	colon → ;
+Hos.13.7	punct	high	\q1 \v 7 Itaque iīs erō quasi panthēra, \q2 quasi tigris ad viam Assyriæ;	no comma between verb and complement; verse-final colon → ;
+Hos.13.8	punct	high	\q1 \v 8 iīs occurram, ut orbātus ursus, \q2 et lacerātīs eōrum præcordiīs, \q1 eōs ibi leōnis mōre comedam, \q2 ā ferīs agrestibus discerpendōs.	colon → ,; no comma after et before the ablative absolute
+Hos.13.10	punct	edge	\b \q1 \v 10 Ubi nunc est tuus rēx, \q2 quī tē in omnibus tuīs urbibus servet, \q1 tuīque gubernātōrēs, \q2 quī tibi rēgem prīncipēsque darī postulāveris?	one question (Ubi … rēx … tuīque gubernātōrēs): one ? (edge)
+Hos.13.12	punct	high	\b \q1 \v 12 Ephrāimītæ artum crīmen, \q2 intimum peccātum est;	verse-final colon → ;
+Hos.13.13	punct	high	\q1 \v 13 eum parientis dolōrēs invādent, \q2 fīlius est īnsipiēns; \q1 sed erit cum nōn manēbit in angustiā pariendī.	colon → ; before sed
+Hos.13.14	punct	high	\b \q1 \v 14 Eōs ab orcī potestāte redimam, \q2 ā morte vindicābō; \q1 erō tua pestis, ō mors; \q2 erō tua luēs, ō orce\f + \fr 13:14 \ft Versiōnēs antīquæ habent ‘ubi est pestis tua, ō mors? ubi luēs tua, ō orce?’, quod Paulus sequitur (Cor. I 15:55).\f*; \q1 sōlātiō carēbunt oculī meī.	colons → ; (and ; at the turn to erō)
+Hos.13.16	punct	high	\b \q1 \v 16 Crīmen commīsit Samarīa, \q2 quæ ā Deō suō dēfēcerit; \q1 ēnse cadent; \q2 eōrum et īmpūberēs conlīdentur, \q2 et gravidæ dissecābuntur.	colons → ;
+Hos.14.1	punct	high	\q1 \v 1 Redī, Isrāēlīta, ad Jōvam Deum tuum, \q2 quoniam tuā culpā lāpsus es.	2.3 colon before quoniam → ,
+Hos.14.3	punct	high	\q1 \v 3 Nōn nōs servābit Assyrius, \q2 nōn in equīs equitābimus, \q1 nec dīcēmus amplius deōs nostrōs opus nostrārum manuum, \q2 cum tuum sit miserērī pūpillī.”	2.3 ; before cum clause → ,
+Hos.14.4	punct	high	\b \q1 \v 4 Medēbor eōrum āversātiōnī, \q2 eōs meā sponte amāns; \q2 quippe mea in eōs īra coercita.	; before quippe (no verb: not quippe quī)
+Hos.14.5	punct	high	\q1 \v 5 Erō Isrāēlītæ quasi rōs quīdam; \q2 germinābit in modum rosæ, \q2 agetque rādīcēs mōre Libanī.	no comma verb-complement; colon → ;
+Hos.14.7	punct	high	\q1 \v 7 Redībunt in ejus umbrā habitātūrī, \q2 vīvent frūmentō, et vītis mōre pullulāscent; \q2 ejus memoria erit ut Libanium vīnum.	colon → ;; no comma verb-complement
+Hos.14.8	punct	high	\b \q1 \v 8 Ō Ephrāimīta, quid mihi amplius reī est cum simulācrīs? \q1 Ego eum exōrātus respiciam; \q2 ego virentis pīnus similis, \q2 ex quō eōdem mē tuus frūctus exstat.	colon → ;
+Hos.14.9	form,punct	high	\b \q1 \v 9 Quī sapiēns et prūdēns erit, \q2 hæc intelleget ac cognōscet; \q1 nam rēctæ sunt Jōvæ viæ; \q2 in iīsque et jūstī gradiuntur, \q2 et sontēs offendunt.	decision 37 intelleg-; ; before nam; colon → ;

@@ -1324,6 +1324,69 @@ the hOCR, unverified on the page.
 - **Margins 1738 drops**: cross-references (1573 *1. Esdr. 7.1.*, *Exod. 16.13.*, *Psal.105.39*; 1554 *Esd.7*, *Exo.14*) and
   side-heads (1573 *Exprobrat Dominus Iudæis sua in eos beneficia*, *Decem tribus à Salmanasare in Assyriam translatæ*).
 
+### 2 Maccabees in 1738 (phase 1, 2026-12-17)
+
+Read on 1738's leaves 1129–1154 by thirteen readers (`data/review/2macc1-15-readers/`), with 1750's OCR as a check; 1554 and 1573 not
+yet examined for 2 Maccabees.
+- **Title and place**: *MACHABAEORVM / LIBER II.* under an ornament on leaf 1129, after 1 Maccabees (which fills leaf 1128); each
+  chapter has an italic summary, not transcribed.
+- **The end of the Old Testament**: 2 Maccabees ends on leaf 1154 (*Atque hic finis erit.*) with no colophon of its own; below it,
+  across the page, *VETERIS TESTAMENTI* / *FINIS.*, a woodcut tailpiece (a putto reading between two lamps) and the catchword
+  *NOVVM*. So 1738's first volume closes its Old Testament with the Apocrypha inside it, 2 Maccabees last (reader 13).
+- **Numbering**: 557 numbered verses, mostly the Clementine Vulgate's, the divisions differing in places (one or two clauses early at
+  4:35, 6:22, 6:24, 8:8, 9:7, 14:24; 5:2 split; 11:37–38 one ahead). 1738 has no verse for the Vulgate's 11:38 (the date): its 12:1
+  begins with it (*IGitur anno centesimo quadragesimo octauo, Xantici vicesimaquinta, …*), as 1750 does. The margin has no **7:7**
+  (1750 prints 7 at *Hoc pacto*); it prints **15:38** as *83*.
+- **Three footnotes**, two giving the Latin (Vulgate) reading (whether Castellio's own, or Bünemann's, is not checked: 1554 and 1573 not yet seen): 6:1 *a) Latinus habet Antiochenum.* (at *Atheniensem*),
+  13:15 *a) Latinus quatuordecim.* (at *quatuor millia*), and 7:24 *b) suspicans ex pronuntiatione matris, (nam ipse hebraice nesciebat,)
+  eam sibi maledicere.* No *G.*/*L.*/*H.* marks; 1750 has an asterisk at *et Macedones* in chapter 8 that 1738 lacks (reader 07).
+  (Answered 2026-12-17, next section: all three are Castellio's margins in 1554 and 1573.)
+
+### 2 Maccabees in 1554, 1573 and 1738 (phase 2 notes search, 2026-12-17)
+
+From the notes reader (`data/review/2macc1-15-phase2/notes.md`). 1554 = MDZ bsb10196330, hOCR of canvases 5, 7, 567–580, 590–610 and
+863–864, page images of 593 and 603; 1573 = MDZ bsb10141277, hOCR of canvases 16, 22, 661, 663–672 and 684–704, page images of 688 and
+698. Everything not on a page image named here is from the hOCR, unverified on the page. 1 Maccabees was looked at only for its place and
+head.
+
+- **Place: inside the Josephus history, between the Testaments.** In both editions, after 4 Esdras, *HISTORIAE CONTINVATIO EX IOSEPHO*
+  (*Antiquities* XI, *CAPVT vii*, Bagoses: 1554 canvas 568, 1573 canvas 661), then *MACHABAEORVM LIBER I* (1554 from canvas 575; 1573
+  from 669, with *IN I. LIB. MACHABAEORVM Argumentum*), then 2 Maccabees (1554 canvases 593–606; 1573 canvases 688–701, pages 1331 ff.),
+  then on the page where it ends *QVAE POST MACHABAEOS GESTA SVNT, EX FLAVII IOSEPHI ANTIQVITATVM LIBRO DECIMOTERTIO. CAPVT XV.*
+  (*Ptolemæus principatum affectat, Hyrcanus occupat*; 1554 canvas 606, 1573 canvas 701), up to the New Testament. 1573's *Ordo librorum*
+  (canvas 22): *Historiæ continuatio ex Iosepho* 1277, *Machabæorum libri II.* 1293, *Continuatio historiæ ex Iosepho* 1357. (This also
+  refines the 2026-11-13 list below, "the Maccabees (669–698)": 1 Maccabees 669–687, 2 Maccabees 688–701.)
+- **Why the history is there**, in the *admonitio* (1573 canvas 16, 1554 canvas 7, the same words): the Bible's history is *mutila*,
+  holding nothing *ab Esdræ temporibus vsque ad Machabeos, itemq; à Machabeis vsque ad CHRISTVM*, so *eam suppleui ex Iosepho, scriptore
+  Iudæo*; *Neq; verò id feci, quò supplementum hoc pro sacris literis habeatur*; *Quòd si cui tamen displicebit hoc supplementum, licebit
+  non legere.* The same list names *Machabeis* among the books *quæ cùm in Hebræo non extent, de Græco transtulimus*. 1554's title page
+  (canvas 5): *adiecit ex Flauio Iosepho historiæ supplementum ab Esdræ temporibus usq; ad Machabæos, itemq; à Machabæis usq; ad CHRISTVM*.
+- **1738 drops the Josephus history** (its OCR has neither *CONTINVATIO* nor *Bagoses*; not checked on the page) and ends its Old
+  Testament with 2 Maccabees (*VETERIS TESTAMENTI FINIS.*, leaf 1154).
+- **Titles**: 1554 *MACHABAEORVM / LIBER SECVNDVS.* (canvas 593, image), set under 1 Maccabees' last lines, with *CAPVT I.* and no
+  *Argumentum*; 1573 *MACHABAEORVM / LIBER II.* and *IN II. LIB. MACHABAEORVM Argumentum.* (canvas 688, image: *Iudæorum ad populares
+  epistola. Antiochi lethum. Ignis putei. … Nicanoris nex.*), an italic summary under each chapter. 1738 keeps the chapter summaries, not
+  the *Argumentum*.
+- **No *G.*/*L.*/*H.* mark** at the head (images) or inside (hOCR), in either. **No annotations**: none inside the book in 1573; none at
+  the end of 1554 (its annotations go *IN MALACHIAM*, *IN ESDRAE LIB. IIII.*, *IN SAPIENTIAM*, canvases 863–864).
+- **1738's three footnotes are Castellio's margins**, at the same places in both editions: 6:1 *Latinus habet Antiochenum* (1573 canvas
+  692, 1554 598; his text follows the Greek's *senem Atheniensem*); 7:24 *suspicans ex pronunciatione matris (nam ipse Hebraice nesciebat)
+  eam sibi maledicere* (1573 693, 1554 599); 13:15 *Latinus quatuordecim* (1573 699, 1554 604). Not Bünemann's.
+- **Other margins 1738 drops**: side-heads (1554 *Præfatio* at 1:1, image; 1573 *Propositio* at 2:20, *Secundus* … *Sextus*, *Mater* down
+  chapter 7) and cross-references (1573 *Deut.32.43* at 7:6, *4.Reg.18.* at 8:19, *2. Par.16.12* in chapter 9).
+- **Readings that are his, not 1738's** (1573, and 1554 where looked at): 1:10 *Anno centesimo duodeuigesimo* (the Greek 188); 4:40 *duce
+  quodam tyranno* (the Greek a name, *Τυράννου*; the Vulgate the same as Castellio); 10:35 *illucescente vigesimo quinto die* (the Greek
+  the fifth day and twenty young men); 11:33 and 12:1 *Xantici vigesima quinta* (the Greek the fifteenth); 12:1 opening with the date,
+  after 11:38's *Valete*; 12:24 ***à Sositheo, & Sosipatro*** (1573 canvas 698 and 1554 canvas 603, page images), though 12:19 has
+  *Dositheus & Sosipater* (1573 canvas 698, image) and the Greek *Δωσίθεον* at 12:24: his slip, not 1738's; 12:29 *stadia sexaginta*
+  (the Greek 600); 12:36 *Gorgianis* (the Greek *τῶν περὶ τὸν Ἔσδριν*).
+- **Verse numbers**: 1573 numbers the verses; 1554 has line counts only. 1573 **numbers 7:7** at *Hoc pacto cùm primus occubuisset*
+  (canvas 693), where 1738's margin has none; it begins **14:9** at *His omnibus perspectis* (canvas 699), where 1738 and 1750 set 9 three
+  lines early at *Nam eorum*; it begins 13:2 at *& cum eo Lysiam* and 14:14 at *Tum extranei* (canvas 699), as the edited draft's fixes;
+  it divides 4:35 and 6:22 as the Vulgate, not as 1738; its chapter 15 ends at 40, as 1738 (whose *83* is 38).
+- **The BSB copy of 1573** has a later owner's handwriting in the margins of canvas 698 at 12:43–46 (*An sit orandum pro Mortuis?* and a
+  Protestant answer, *De Oratione verò pro defunctis verbum & mandatum Dei non extat …*; image): not Castellio's.
+
 ### Tobit in 1738 (phase 1, 2026-12-09)
 
 From the eight readers of 1738's leaves 571–586 (`data/review/tob1-14-transcription.md`, `tob1-14-readers/`), the reading
@@ -1845,11 +1908,13 @@ or carried over from an earlier printing, and whether 1551 reads so, is **unveri
 Isaiah's footnotes run to 183; most gloss a word (*scilicet …*) or cite a passage (*2 Regum 8.*).
 
 **Jeremiah in 1738 (read 2026-12-05).** Leaves 874–932 (`data/witnesses/read-1738/Jer1-52.tsv`, twenty readers; `data/review/jer1-52-transcription.md`). 156 lettered footnotes, none citing the first edition (no *1. ed.* as in Isaiah; searched in the read lines); most gloss a word (874 *k) amygdalus hebraice a maturando nomen habet.*, 905 *h) femininum in Hebr. est …*). No *G.*, *L.* or *H.* marks. Readings of 1738 worth a later comparison with 1551/1554/1573 (**unverified** there): 39:1–2 give the breach of the city before the siege, one sentence; 52:15 lacks *certain of the poor of the people* (1750 the same); 52:31 *die vicesimoquarto* (the 24th, as the Septuagint; the Hebrew and the Vulgate the 25th); 29:3 *Babylonem ad Babyloniæ regem* and 46:23 without *inquit Ioua*, where 1750 differs. 1738 follows the Hebrew order of the chapters (the oracles against the nations at 46–51, not after 25:13 as the Septuagint).
+- **Misprints of 1738 against 1554 (final audit, 2026-12-16; page images seen):** 19:11 1738 *iustum populum*, 1554 *Sic ego iſtum populum urbemque frangam* (canvas 458); 32:38 1738 *et ipse se mihi populum*, 1554 *et ipſi ſe mihi populum* (canvas 466), as Ezekiel 37:23. 1750 copies 1738 in both (OCR lines 115631, 117716). 46:25 1554 capitalizes *turbam Minoanam* (canvas 474), where 1738 prints *minoanam*; 48:6 1554 *ſimiles futuræ ſylueſtris myricæ* (canvas 475), the same as 1738.
 
 **Lamentations in 1738 (read 2026-12-07).** Leaves 932–937 (`data/witnesses/read-1738/Lam1-5.tsv`, two readers; `data/review/lam1-5-transcription.md`), beginning below the end of Jeremiah 52 on leaf 932 under the title *IEREMIAE / LAMENTATIONES.* (*IEREMIAE* the smaller line). Four things the page shows: (1) the Hebrew acrostic letter (א ב ג … ת) is printed in front of every verse's first word in chapters 1–4 (chapter 3 repeats each letter for its three verses; chapter 5 has none), where the Vulgate prints the letter names (*Aleph*, *Beth* …) and Brenton's Septuagint the Greek names (ΑΛΕΦ, ΒΗΘ …); (2) 1738 puts ע before פ in chapters 2–4 (the order of the Hebrew's chapter 1; the Masoretic chapters 2–4 have פ first), seen at 2:16–17 on the page; (3) an unnumbered preamble before 1:1, *POSTQVAM actis in captiuitatem Israelitis … his verbis: H.*, marked *G. L.* at its head and *H.* at its end (the Septuagint's and the Vulgate's *Et factum est, postquam …*, not in the Hebrew); (4) chapter 5 ends with a repeat of verse 21 (*Reconcilia nos tibi, Ioua … quondam.*), 1738's 22, as the Hebrew reading tradition repeats 5:21 after the book's last verse, so 1738 numbers 19 for the KJV's 19–20, 20, 21, 22. Fourteen lettered footnotes (m–z, a, b: glosses such as *per lutum agitur in exsilium …* and *Vide Esai 3.*) and no paragraph indent. Not yet looked at in 1554 or 1573 (unverified).
 
 
 **Lamentations in 1554 and 1573 (phase 2 notes search, 2026-12-07).** From the notes reader (`data/review/lam1-5-phase2/notes.md`). 1573 = MDZ bsb10141277: Lamentations on canvases 553 (after Jeremiah 52) to 556 (hOCR read; no page image seen). It prints the preamble (*POSTQVAM actis in captiuitatem …*, closed *his uerbis :*) under a Latin argument (*Hierosolymam lamentans vates. Vrbis, & incolarum erumna …*), the Hebrew letters before the verses, and the same numbering as 1738 for chapter 5, including the repeat of 5:21 as its 22 (*Reconcilia nos tibi Ioua … quondam.*), so the repeat is Castellio's own, not a later editor's (1554's text of the book not read). Its margins are the lettered glosses 1738 turns into footnotes m–b (cross-references *Ierem. 14.17*, *Deut. 28.15*, *Esa. 65. 4* also there), and *ANNOTATIONES* under chapter 4 on three places. 1554 = bsb10196330: *IN LAMENTA[TIONES]* on canvas 848 (hOCR only, columns interleaved with the end of the annotations on Jeremiah; no page image seen) with the same three lemmas: **3:5** (he doubts *fatigatione* beside *felle* and suggests the Hebrew *wormwood*), **3:19** (he emends the Hebrew's *meruḏî* "wandering" to *merorî* "bitternesses", a slip of daleth for resh, which is why his Latin has *acerbitātis*) and **4:13** (the "innocent blood" the prophets shed is their false prophecy). 1738 marks the three places with asterisks and prints none of the annotations, as in Isaiah and Jeremiah. All fourteen of 1738's footnotes whose margins the 1573 OCR shows are 1573's lettered margins (some, *r, s, t*, not found in the OCR). 1738 and 1573 print the Hebrew letters; the order ע before פ in chapters 2–4 is 1738's (seen on the page at 2:16–17); whether 1573 has it was not checked. Unverified: the Hebrew reading tradition's repetition of 5:21 as the reason for Castellio's repeat (the transcription's statement, not checked in a Hebrew source).
+- 4:11 in 1554 (final audit, 2026-12-16; OCR only, no image seen): *Aſſumpſit Ioua bilem ſua: effudit ardentẽ iram ſuam* (bsb10196330 canvas 482), so 1738's *Adsumsit* is Castellio's word and not a misprint for *Absumsit*.
 
 **Jeremiah in 1554 and 1573 (phase 2 notes search, 2026-12-05).** From the notes reader's part 1
 (`data/review/jer1-52-phase2/notes.md` §E–F). 1554 = MDZ bsb10196330 (search API and the hOCR of canvases 847–848; one
@@ -1885,6 +1950,7 @@ images seen, canvases 519 and 525).
   footnotes cites the first edition (no *1. ed.*).
 
 **Ezekiel in 1554 and 1573 (phase 2 notes search, 2026-12-08).** From the notes reader (`data/review/ezek1-48-phase2/notes.md`). 1554 = MDZ bsb10196330: hOCR of canvases 848–853 (no page image seen); 1573 = bsb10141277: hOCR of canvases 554–630 (Ezekiel = canvases 558–600; no page image seen). 1738 leaf 985 seen.
+- Misprints of 1738 against 1554 (final audit, 2026-12-17; page images seen, crops in sources/archive/crops/): 8:11 1738 *suumquemque* one word, 1554 *ſuum quemq;* (canvas 491); 33:25 1738 *epulabamini*, 1554 *epulabimini* (canvas 506); 36:36 1738 *conferam* as read, 1554 *conſeram* (canvas 508). Read in 1554's OCR only (no image): 8:2 *ſupra cuius laterum formam ignis erat, infra latera erat forma ſplendoris* (as 1738, the reverse of the Hebrew: Castellio's); 24:4 *offas*, 24:6 *iacta for-te*; 45:19 *quatuor aræ altaris cornua*; 46:14 *olei tertia hinis*.
 - **Annotations.** 1554 prints *IN EZECHIELEM* from the foot of canvas 848 (after *IN LAMENTA[TIONES]*) to 853 (OCR page numbers 393–402; canvas 849 a diagram of the chariot), on 1:5 and 1:10 (genders and numbers, the arrangement of the four faces on the whole chariot, *Hasmal* = *ēlectrum* "cum nihil de eo certius haberemus", then read with the alphabet reversed as Christ), 3:3, 14:22, 15:2, 16:53, 17:6, 19:3, 19:7, 19:10, 20:5, 20:29 (*Bamah*), 21:10, 21:25–27, 24:7, 26:18, 26:21, 29:7 (his emendation to העמקת), 31:3, 31:11 (*Deum gentium vocat Cyrum regem Persarum, Assyrii regni eversorem*), 32:18, 33:32, 37:5, 38:2 (Josephus's equivalents for Gomer, Togarmah, Meshech and Tubal; **ends *Sed quale sit hoc de Gog & Magog oraculum, ego nescio. Hæc quidem nondum euenisse suspicor***) and the temple of chapters 40–48 (he gives plans, *ichnographia*; avoids *canna mensoria* for *decempeda*). 1573 prints the same annotations under the chapters (the wording matches 1554's where compared; no word-by-word collation). 1738's asterisks reach only some of them (none reported at 14:22, 19:3–10, 20:5, 20:29, 32:18, 33:32; not checked on the page).
 - **The *G.* … *H.* marks are Castellio's own.** 1573 prints them as 1738 does: 20:15 *G. L. eis H.* (canvas 574), 40:43 *G. Supra easdem mensas … interius atrium.* and 40:44 *H. Erant extra portam interiorem G. duo H. coenacula* (canvas 589), 43:7 *Homo G.vides H.* (canvas 596; all hOCR). The Septuagint has the roof of 40:43, 40:44's *two* chambers and 43:7's *you have seen*. 38:6's mark in the candidates file is not Ezekiel's: the same words stand in the OCR of 1738 (line 71035) and 1750 (line 74092) in Judith 2; leaf 985 (38:6) seen, no mark.
 - **Readings the same in 1573.** 28:14 *in sacro Dei monte positus ita es, vt sis Deus* (canvas 580), 27:15 *Rhodii* (1738's footnote *Secutus sum Græcum, alioquin Dedan bis poneretur*; 1573's margin not found in the OCR), 40:49 *decem gradibus* with the margin *Lat.* (canvas 589; 1738's footnote *Lat. octo.*: the Vulgate has eight steps). 38:6 reads *Galatiam* in both (Gomer, by Josephus's equivalent in the annotation).
@@ -1892,6 +1958,7 @@ images seen, canvases 519 and 525).
 - **A *G.* … *H.* pair in 1573 that 1738 prints without its marks (2026-12-08, proofreader p4 and Claude).** 41:3: 1573 (canvas 592, hOCR from the scratchpad copy; no page image) prints *ostii latitudinem G.vtriusque humeri H.septenis*; 1738 prints the same words, *ostii latitudinem vtriusque humeri septenis* (leaf 990 lines 35–36, seen by p4; `text/orig/EZK.usfm`), without the marks. So *vtriusque humeri* is Castellio's Greek reading and 1738 dropped the signs, here and at no other place found in Ezekiel. The edition's text has the words (their reading is the Greek's: the Hebrew has no *both*); a note in the form of the four proposed (20:15, 40:43, 40:44, 43:7) would fit, **for Nathan**; not added.
 
 **Daniel in 1554 and 1573 (phase 2 notes search, 2026-12-09).** From the notes reader (`data/review/dan1-12-phase2/notes.md`). 1554 = MDZ bsb10196330: hOCR of canvases 853-866 (no page image seen); 1573 = bsb10141277: hOCR of canvases 601-614 (Daniel = 601-611, Susanna 612-613; no page image seen). 1738 leaf 1002 (the line of 3:1) seen.
+- Read in 1554's OCR in the final audit (2026-12-17; no image seen): 7:25 *ad tempus & tempora & dimidium temporis* (canvas 524), where 1738 prints *ad tempus et tempora ad dimidium* (a 1738 misprint); 8:9 *in auſtrum atque Occidentem* (canvas 524) and 10:6 *oculis ignearum facium* (canvas 525), as 1738 (Castellio's own readings; the Hebrew has east at 8:9).
 - **Annotations.** 1554 prints *IN DANIELEM* on canvases 861-862 (OCR page numbers 419-420; *IN OSEAM* follows) with five lemmas: 3:15 *Quod si tamen adhuc protinus* (an unfinished sentence, as Luke 13:9), 3:25 *Quorum quartus formam habet Deo nati similem* (*Deo natus* stands for *Deus aut divinus*, as *homine natus* for *homo*; the witch of Endor's *deos ascendentes*), 4:17 *Haec res decreto vigilum* (the angels' deliberation about Nebuchadnezzar, as in 1 Kings 22), 6:5 (those who persecute the pious attack their religion when they cannot fault their conduct) and 11:17 (*Facietque ut mulierem*: Antiochus the Great gives Cleopatra to Ptolemy Epiphanes; the *rector* is the Roman people; Seleucus Philopator and Antiochus Epiphanes follow), **ending: *Quae sequuntur, ego non intelligo* ... *Itaque & haec, & septimum Danielis caput, & alia in Vatibus innumera omittimus, ne caecutiamus*** (an admission, as at Ezekiel 38:2). 1573 prints the same five under the chapters (canvases 605, 606, 608, 611; wording matches where compared, no word-by-word collation). 1738's asterisks without a note (3:15, 3:93, 4:17, 6:5 in the transcription) stand at four of the five; 11:17's was not looked for.
 - **The marks.** Castellio's *G.* ... *CHAL.* (the return to the Chaldee, the book's Aramaic part, 2:4-7:28) and *G.* ... *H.*: 1573 and 1738 print *G. L.* before the Greek insertion at 3:23 (1738's 3:24, canvas 603/leaf 1003), *CHAL.* at its end (our 3:24; 1573 canvas 604), *G.* ... at 3:30 (1738's 3:98, canvas 605) with *CHALD.* centred above chapter 4 (1738 leaf 1006 col. 0 line 10 in the read lines, 1573 canvas 605; **`text/orig/DAN.usfm` lacks it**), and *G.* ... *H.* at 7:9 (canvas 608). At 3:1 1573 (canvas 603 hOCR) has a *G.* beside the drop capital and *CHAL.* after *vndevigesimo*; **1738's page (leaf 1002, seen) has *CHAL.* and no *G.***. Brenton's Greek (Theodotion's text; sources/parallel/lxx/files/66-DAGgrcbrent.usfm) has the eighteenth year at 3:1 where Castellio has the nineteenth (**his source for the number unverified**), has 3:97's *all the Jews* (his 3:30 *G.*), and lacks 7:9's *that horn made war against the saints* (which is 7:21's; the Old Greek was not seen).
 - **Readings the same in 1573.** 5:2, 5:11, 5:13, 5:18 *avus* and 5:22 *nepos* where the Aramaic, the Vulgate and the Greek have father and son (1573 canvases 606-607, hOCR): Castellio's own, with no annotation.
