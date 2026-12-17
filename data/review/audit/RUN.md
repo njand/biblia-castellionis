@@ -723,3 +723,4 @@ save after each chapter; three-line reply).
 - 19:41 UTC: new window (from 19:30), usage 14% (line ~4). Zechariah's reader waits; check at ~20:40.
 - 20:40 UTC: usage 43% (line 22; other sessions). Zechariah waits; hourly checks.
 - 21:40 UTC: usage 59% (line 41; other sessions). Zechariah waits for the 00:30 reset.
+- 21:52 UTC (2 Maccabees session): merging main's 1 Maccabees work, the audit's HUMAN rows were renumbered: Lamentations 133 → 143, Ezekiel 134 → 144, Jeremiah 132 → 145 (1 Maccabees holds 133–134; 4 Esdras 132; final -i 141; 2 Maccabees 142). The next free decision number is 146.
