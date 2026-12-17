@@ -100,7 +100,6 @@ class Model(unittest.TestCase):
         page = site.chapter_html(book.chapters[0], str, "c1")
         self.assertIn('<sup class="fn"><a epub:type="noteref" href="#c1-na"', page)
         self.assertIn('<aside class="fn" epub:type="footnote" id="c1-na">', page)
-        self.assertNotIn("ā", site.chapter_html(book.chapters[0], str, "c1", publish.strip_macrons).split("<aside")[1])
         tex = latex.to_latex(SAMPLE.replace("dīcentem: ", f"dīcentem{note}: "))
         self.assertIn("dīcentem\\footnote{\\textbf{1:3} Græcē \\Graece{κάμηλος}; Castelliō fūnem.}:", tex)
 
@@ -207,11 +206,10 @@ class Html(unittest.TestCase):
         self.assertIsNone(root.find(".//*[@id='v1']").text)       # verse 1: an anchor only, under the drop cap
         self.assertEqual(root.find(".//sup[@id='v2']").text, "2")
 
-    def test_filter_and_links(self):
+    def test_links(self):
         chapter = sample().chapters[0]
-        markup = site.chapter_html(chapter, str, "c", publish.strip_macrons)
-        self.assertIn('<a class="v" id="2" href="#2">2</a>Abrahamus', markup)
-        self.assertNotIn("ā", markup)
+        markup = site.chapter_html(chapter, str, "c")
+        self.assertIn('<a class="v" id="2" href="#2">2</a>Abrahāmus', markup)
 
     def test_printed_text_templates(self):
         """Castellio's text as printed travels in inert templates: the reading view with the edition's verse ids,
@@ -365,29 +363,34 @@ class Build(unittest.TestCase):
             verses = publish.verses(mark)
             # TXT/TSV/JSON
             stem = "castellio-marcus"
-            self.assertIn("Vicifontis", (out / "txt" / f"{stem}.txt").read_text(encoding="utf-8"))
-            plain_txt = (out / "txt" / f"{stem}-sine-macronibus.txt").read_text(encoding="utf-8")
-            self.assertNotIn("ā", plain_txt)
-            # the colophon of an edition without macrons does not claim its long vowels are marked
-            self.assertIn("vocales longæ nullo macro notatæ", plain_txt)
-            self.assertNotIn("omnes macro notatæ", plain_txt)
-            self.assertIn("omnēs macrō notātæ", (out / "txt" / f"{stem}.txt").read_text(encoding="utf-8"))
-            with zipfile.ZipFile(out / "epub" / f"{stem}-sine-macronibus.epub") as plain_epub:
-                self.assertIn("nullo macro notatæ", plain_epub.read("EPUB/colophon.xhtml").decode("utf-8"))
+            edited_txt = (out / "txt" / f"{stem}.txt").read_text(encoding="utf-8")
+            self.assertIn("Vicifontis", edited_txt)
+            self.assertIn("omnēs macrō notātæ", edited_txt)
+            self.assertFalse(list(out.glob("*/*sine-macronibus*")))           # one edition, with macrons
+            # Castellio's text as printed (text/orig/): text and data, its own colophon, no front matter
+            printed = publish.load_printed([mark])["Mark"]
+            printed_txt = (out / "txt" / f"{stem}-printed.txt").read_text(encoding="utf-8")
+            self.assertIn("Textus ut excūsus est.", printed_txt)
+            self.assertIn("typographōrum etiam errōrēs nōn mūtātī", printed_txt)
+            self.assertNotIn("omnēs macrō notātæ", printed_txt)
+            self.assertNotIn("Ad lēctōrem", printed_txt)
+            self.assertIn(publish.verses(printed)[0][3][:40], printed_txt)
+            self.assertEqual(len((out / "txt" / f"{stem}-printed.tsv").read_text(encoding="utf-8").splitlines()),
+                             len(publish.verses(printed)) + 1)
+            printed_data = json.loads((out / "txt" / f"{stem}-printed.json").read_text(encoding="utf-8"))
+            self.assertEqual(printed_data["text"], "printed")
+            self.assertEqual(printed_data["books"][0]["verses"][0]["text"], publish.verses(printed)[0][3])
             self.assertEqual(len((out / "txt" / f"{stem}.tsv").read_text(encoding="utf-8").splitlines()),
                              len(verses) + 1)
             data = json.loads((out / "txt" / f"{stem}.json").read_text(encoding="utf-8"))
             self.assertEqual(len(data["books"][0]["verses"]), len(verses))
             # EPUB: mimetype first and stored; every XHTML file well-formed
-            for name in (f"{stem}.epub", f"{stem}-sine-macronibus.epub"):
-                with zipfile.ZipFile(out / "epub" / name) as z:
-                    first = z.infolist()[0]
-                    self.assertEqual((first.filename, first.compress_type), ("mimetype", zipfile.ZIP_STORED))
-                    for item in z.namelist():
-                        if item.endswith((".xhtml", ".opf", ".ncx", ".xml")):
-                            ET.fromstring(z.read(item))
-                    if "sine" in name:
-                        self.assertNotIn("ā", z.read("EPUB/book1.xhtml").decode("utf-8"))
+            with zipfile.ZipFile(out / "epub" / f"{stem}.epub") as z:
+                first = z.infolist()[0]
+                self.assertEqual((first.filename, first.compress_type), ("mimetype", zipfile.ZIP_STORED))
+                for item in z.namelist():
+                    if item.endswith((".xhtml", ".opf", ".ncx", ".xml")):
+                        ET.fromstring(z.read(item))
             # LaTeX, not compiled
             self.assertTrue((out / "pdf" / f"{stem}.tex").exists())
             # the site: a page per chapter, a verse anchor per verse
@@ -400,8 +403,12 @@ class Build(unittest.TestCase):
             # the downloads built with the site are copied and listed (no PDF: the LaTeX was not compiled)
             self.assertTrue((out / "site" / "downloads" / f"{stem}.epub").exists())
             home = (out / "site" / "index.html").read_text(encoding="utf-8")
-            self.assertIn(f'href="downloads/{stem}-sine-macronibus.epub"', home)
-            self.assertNotIn("<b>PDF</b>", home)
+            self.assertIn(f'href="downloads/{stem}.epub"', home)
+            self.assertIn(f'href="downloads/{stem}.txt"', home)
+            self.assertIn(f'href="downloads/{stem}-printed.txt"', home)
+            self.assertIn("<b>As printed</b>", home)
+            self.assertIn('<th scope="row">Euangelium Auctōre Mārcō</th>', home)   # one part: the selection's title
+            self.assertNotIn('<th scope="col">PDF</th>', home)
             self.assertIn("index.html#downloads", sixteen)
 
     def test_testaments_built_apart(self):
@@ -411,17 +418,23 @@ class Build(unittest.TestCase):
             publish.build(["Gen", "Jude"], out, references=(), formats=("site", "txt"), compile_pdf=False)
             for stem in ("castellio", "castellio-vetus-foedus", "castellio-novum-foedus"):
                 self.assertTrue((out / "txt" / f"{stem}.txt").exists(), stem)
-            old = (out / "txt" / "castellio-vetus-foedus.tsv").read_text(encoding="utf-8")
-            new = (out / "txt" / "castellio-novum-foedus.tsv").read_text(encoding="utf-8")
-            self.assertIn("\nGen.1.1\t", old)
-            self.assertNotIn("\nJude.", old)
-            self.assertIn("\nJude.1.1\t", new)
-            self.assertNotIn("\nGen.", new)
+            old = (out / "txt" / "castellio-vetus-foedus.txt").read_text(encoding="utf-8")
+            new = (out / "txt" / "castellio-novum-foedus.txt").read_text(encoding="utf-8")
+            self.assertIn("GENESIS", old)
+            self.assertNotIn("JŪDÆ", old)
+            self.assertIn("JŪDÆ", new)
+            self.assertNotIn("GENESIS", new)
+            # the data and the text as printed: the whole selection only (its book column picks out a section)
+            self.assertTrue((out / "txt" / "castellio.tsv").exists())
+            self.assertTrue((out / "txt" / "castellio-printed.tsv").exists())
+            self.assertEqual(sorted(path.name for path in (out / "txt").glob("castellio-*-foedus*")),
+                             ["castellio-novum-foedus.txt", "castellio-vetus-foedus.txt"])
             home = (out / "site" / "index.html").read_text(encoding="utf-8")
             for label, stem in (("Whole Bible", "castellio"), ("Old Testament", "castellio-vetus-foedus"),
                                 ("New Testament", "castellio-novum-foedus")):
-                self.assertIn(f'<span class="part">{label}:</span>', home)
+                self.assertIn(f'<th scope="row">{label}</th>', home)
                 self.assertIn(f'href="downloads/{stem}.txt"', home)
+            self.assertIn('href="downloads/castellio.json"', home)
             # one testament: no split, no labels
             self.assertEqual(len(publish.parts(publish.load(["Jude"]), "Jūdæ", "castellio-judae")), 1)
 

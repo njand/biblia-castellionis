@@ -31,8 +31,8 @@
                                 verse → data/calibration/<osis><CH-CH>-collation.tsv (places, sorted by kind)
   propose BOOK CH-CH [--rates]  stages 3–5 on an unmarked draft, one review item per verse (data/decisions/ for the
                                 calls made by reading) → data/review/<osis>F-L-chNN.md and text/draft/<USFM>.preview.usfm
-  build [BOOK…]                 stage 7: text/*.usfm → build/ (website, EPUB with and without macrons, PDF via generated
-                                LaTeX, TXT/TSV/JSON); every book with a USFM master if none is named. --only FORMAT…,
+  build [BOOK…]                 stage 7: text/*.usfm → build/ (website, EPUB, PDF via generated LaTeX,
+                                TXT/TSV/JSON, and the text as printed as TXT/TSV/JSON); every book with a USFM master if none is named. --only FORMAT…,
                                 --parallel KEY,…|none, --sources DIR (for sources/parallel), --version LABEL, --no-compile;
                                 --only print [--gutter 0.75in]: the PDF for binding → build/print/ (not on the site)
   rules [BOOK…]                 learn spelling rules, Wikisource vs the gold → data/rules/orthography.tsv (proposed),

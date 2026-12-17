@@ -1,4 +1,4 @@
-"""The front matter (text/FRT.usfm, pipeline/frontmatter.py): edition conditions, macrons, markers, rendering."""
+"""The front matter (text/FRT.usfm, pipeline/frontmatter.py): edition conditions, markers, rendering."""
 
 import pathlib
 import tempfile
@@ -15,8 +15,8 @@ def book(testament, apocrypha=False):
 VETUS, NOVUM, APOC = book("vetus"), book("novum"), book("vetus", apocrypha=True)
 
 
-def text(selected, macrons=True):
-    return frontmatter.to_text(frontmatter.load(selected, macrons))
+def text(selected):
+    return frontmatter.to_text(frontmatter.load(selected))
 
 
 class Conditions(unittest.TestCase):
@@ -55,12 +55,12 @@ class Conditions(unittest.TestCase):
         self.assertNotIn("Canticō Canticōrum quis loquātur", text([VETUS, NOVUM]))
         self.assertIn("nōnnumquam mūtāvī. In Canticō Canticōrum quis loquātur", text([VETUS, song]))
 
-    def test_without_macrons(self):
-        out = text([VETUS, NOVUM], macrons=False)
-        self.assertEqual(out, publish.strip_macrons(out))
-        self.assertNotIn("vocales longae", out.replace("æ", "ae"))
-        self.assertIn("Accedit quod hic orthographia ad hodiernam normam accommodata est, id quod", out)
-        self.assertIn("Orthographiam ad lexicon Felicis Gaffiot accommodavi. Versiculi", out)
+    def test_one_edition(self):
+        """The macron clauses are in every edition now (the files without macrons were dropped 2026-12-16)."""
+        out = text([VETUS, NOVUM])
+        self.assertIn("Accēdit quod hīc vōcālēs longæ omnēs notātæ sunt et orthographia ad hodiernam normam "
+                      "accommodāta, id quod", out)
+        self.assertIn("Orthographiam ad lexicon Fēlīcis Gaffiot accommodāvī, et vōcālēs longās omnēs macrō notāvī", out)
 
 
 class Markers(unittest.TestCase):
@@ -129,11 +129,9 @@ class Reruns(unittest.TestCase):
 class Master(unittest.TestCase):
     def test_master_loads_for_every_edition(self):
         for selected in ([VETUS], [NOVUM], [VETUS, NOVUM]):
-            for macrons in (True, False):
-                blocks = frontmatter.load(selected, macrons)
-                self.assertEqual([title for title, _ in frontmatter.sections(blocks)][0],
-                                 "Ad lēctōrem" if macrons else "Ad lectorem")
-                self.assertTrue(any(b.kind == "ipr" for b in blocks))
+            blocks = frontmatter.load(selected)
+            self.assertEqual([title for title, _ in frontmatter.sections(blocks)][0], "Ad lēctōrem")
+            self.assertTrue(any(b.kind == "ipr" for b in blocks))
 
 
 if __name__ == "__main__":

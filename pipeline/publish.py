@@ -2,10 +2,11 @@
 
   build/site/                 the website (GitHub Pages): a page per chapter, verse anchors (matthaeus/14.html#3),
                               a macron switch, an optional English column (pipeline/site.py)
-  build/epub/<stem>.epub      EPUB 3 with macrons, and <stem>-sine-macronibus.epub without (pipeline/epub.py)
+  build/epub/<stem>.epub      EPUB 3 (pipeline/epub.py)
   build/pdf/<stem>.tex        print LaTeX in the legacy markup, under pipeline/templates/preamble.tex; <stem>.pdf when a
                               TeX install is found (pipeline/pdf.py)
-  build/txt/<stem>.txt        reading text with and without macrons; <stem>.tsv and <stem>.json one row per verse
+  build/txt/<stem>.txt        the reading text; <stem>.tsv and <stem>.json one row per verse; <stem>-printed.txt, .tsv
+                              and .json the same of Castellio's text as printed (text/orig/), in its own numbering
 
 The USFM is parsed into a small model (Book → Chapter → Block → content) shared by every format. Only the markers
 of PLAN.md §3 are accepted; anything else stops the build, so a typo in the master never reaches print. Nothing
@@ -310,9 +311,9 @@ def transcription_credit(selected):
             f"eādem licentiā dīvulgātur et in {' atque '.join(ablatives)} ēditōris textum sequitur.")
 
 
-def credits(selected, macrons=True):
+def credits(selected, printed=False):
     """What every format prints in its colophon: licence, sources, the Wikisource pages and revisions used.
-    `macrons=False`: for the editions without macrons, whose long vowels are not marked."""
+    `printed=True`: for the files of Castellio's text as printed (text/orig/), which say what that text keeps."""
     manifest = {row["book"]: row for row in tsv.read(MANIFEST)} if MANIFEST.exists() else {}
     pages = []
     for book in selected:
@@ -344,9 +345,14 @@ def credits(selected, macrons=True):
         "about": ("Sēbastiānī Castelliōnis Biblia Latīna, Basileæ prīmum excūsa annō 1551, in ūsum legentium ēdita: "
                   "orthographia ad normam lexicī Fēlīcis Gaffiot (ēditiōnis annī 2016) redācta, "
                   # macron, -ī (n.): the Greek μακρόν as a loan word (Nathan, 2026-11-12)
-                  + ("vōcālēs longæ omnēs macrō notātæ" if macrons else "vōcālēs longæ nūllō macrō notātæ")
-                  + ", textus hodiernō mōre in paragraphōs distribūtus, carmina per versūs disposita, ōrātiō rēcta "
-                  "inter “\u00a0” posita, versiculī ut in Bibliīs Anglicīs Rēgis Jācōbī numerātī."),
+                  "vōcālēs longæ omnēs macrō notātæ, textus hodiernō mōre in paragraphōs distribūtus, carmina per "
+                  "versūs disposita, ōrātiō rēcta inter “\u00a0” posita, versiculī ut in Bibliīs Anglicīs Rēgis "
+                  "Jācōbī numerātī.") if not printed else
+                 # the printed text (decisions 57, 58): the words as the base editions print them, s for ſ; its
+                 # verses as text/orig/ numbers them (1738's chapters in places, the Apocrypha 1738's own)
+                 ("Sēbastiānī Castelliōnis Biblia Latīna, Basileæ prīmum excūsa annō 1551. Verba hīc dantur ut in "
+                  "ēditiōnibus īnfrā nōminātīs excūsa sunt: orthographia, interpūnctiō, litteræ majusculæ, "
+                  "typographōrum etiam errōrēs nōn mūtātī; s tantum prō ſ scrīptum est."),
         "bases": "; ".join(bases) + "." if bases else "",
         "editor": EDITOR,
         "edited": f"Ēdidit {EDITOR}.",
@@ -364,7 +370,7 @@ def credits(selected, macrons=True):
         # 52, 53) follow it. Credited wherever the selection holds a New Testament book (2026-11-14).
         "sblgnt": ("Verba Græca in adnotātiōnibus et uncī quibus notantur quæ cōdicēs antīquiōrēs nōn habent ex "
                    "SBL Greek New Testament sūmpta sunt (© 2010 Society of Biblical Literature et Logos Bible "
-                   "Software), quod licentiā CC BY 4.0 dīvulgātur.") if "novum" in testaments else "",
+                   "Software), quod licentiā CC BY 4.0 dīvulgātur.") if "novum" in testaments and not printed else "",
         "sblgnt_url": "https://github.com/LogosBible/SBLGNT",
         "wikisource_name": "Vicifontis",            # linked to wikisource_url on the site
         "wikisource_url": "https://la.wikisource.org/wiki/Biblia_Sacra_interprete_Sebastiano_Castellione",
@@ -466,38 +472,51 @@ def reading_text(book):
     return "\n".join(out).rstrip() + "\n"
 
 
-def write_text(selected, folder, stem, title):
+def write_text(selected, folder, stem, title, printed=None, data=True):
+    """The reading text (<stem>.txt) and, with `data`, its verses (<stem>.tsv, .json) and, given `printed` ({osis:
+    Book}, load_printed), the same of Castellio's text as printed (<stem>-printed.txt, .tsv, .json), its verses under the ids text/orig/
+    gives them: in a few chapters (Ezekiel 21, Hosea 12, Jonah 2, the Greek in Daniel 3) 1738 divides them otherwise
+    than the KJV, so a printed verse is not always the edited verse of the same id."""
     folder.mkdir(parents=True, exist_ok=True)
-    info = credits(selected)
-    head = "\n".join([SERIES.upper(), title, ""]) + "\n"
-    body = "\n".join(reading_text(book) for book in selected)
+    from pipeline import frontmatter
+    made = []
 
-    def tail(macrons):
-        info = credits(selected, macrons)
+    def tail(books, printed):
+        info = credits(books, printed)
         return "\n".join(["", "—" * 3, "", info["about"], info["bases"], info["edited"], "", info["licence"],
                           info["licence_url"], "", info["wikisource"], info["wikisource_list"], "",
                           *([info["sblgnt"], info["sblgnt_url"], ""] if info["sblgnt"] else []),
                           info["source_note"], ""])
 
-    def front(macrons):                 # the front matter (text/FRT.usfm), then a rule before the books
-        from pipeline import frontmatter
-        return frontmatter.to_text(frontmatter.load(selected, macrons)) + "\n" + "—" * 3 + "\n\n"
+    def write(books, suffix, head, front, about):
+        body = "\n".join(reading_text(book) for book in books)
+        (folder / f"{stem}{suffix}.txt").write_text(head + front + body + tail(books, about == "printed"),
+                                                    encoding="utf-8", newline="\n")
+        made.append(folder / f"{stem}{suffix}.txt")
+        if not data:
+            return
+        rows = [(vid, book.info.osis, c, v, text) for book in books for vid, c, v, text in verses(book)]
+        tsv.write(folder / f"{stem}{suffix}.tsv", rows, header=("id", "book", "chapter", "verse", "text"))
+        doc = {"title": title, "series": SERIES, "text": about, "licence": "CC BY-SA 4.0",
+                "licence_url": credits(books)["licence_url"], "repository": REPOSITORY,
+                "books": [{"osis": book.info.osis, "usfm": book.info.usfm,
+                           "title": " ".join(line for line, _ in book.title) if about == "printed" else book.long,
+                           "short": book.short,
+                           "verses": [{"id": vid, "chapter": c, "verse": v, "text": text}
+                                      for vid, c, v, text in verses(book)]} for book in books]}
+        (folder / f"{stem}{suffix}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
+                                                     encoding="utf-8", newline="\n")
+        made.extend(folder / f"{stem}{suffix}{end}" for end in (".tsv", ".json"))
 
-    full = head + front(True) + body + tail(True)
-    (folder / f"{stem}.txt").write_text(full, encoding="utf-8", newline="\n")
-    (folder / f"{stem}-sine-macronibus.txt").write_text(strip_macrons(head + front(False) + body + tail(False)),
-                                                        encoding="utf-8", newline="\n")
-    rows = [(vid, book.info.osis, c, v, text, strip_macrons(text))
-            for book in selected for vid, c, v, text in verses(book)]
-    tsv.write(folder / f"{stem}.tsv", rows, header=("id", "book", "chapter", "verse", "text", "sine_macronibus"))
-    data = {"title": title, "series": SERIES, "licence": "CC BY-SA 4.0", "licence_url": info["licence_url"],
-            "repository": REPOSITORY,
-            "books": [{"osis": book.info.osis, "usfm": book.info.usfm, "title": book.long, "short": book.short,
-                       "verses": [{"id": vid, "chapter": c, "verse": v, "text": text}
-                                  for vid, c, v, text in verses(book)]} for book in selected]}
-    (folder / f"{stem}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8",
-                                         newline="\n")
-    return [folder / f"{stem}{suffix}" for suffix in (".txt", "-sine-macronibus.txt", ".tsv", ".json")]
+    # the front matter (text/FRT.usfm) and a rule before the books; the printed text has none (it describes the
+    # edition), only a line saying what the file holds
+    write(selected, "", "\n".join([SERIES.upper(), title, ""]) + "\n",
+          frontmatter.to_text(frontmatter.load(selected)) + "\n" + "—" * 3 + "\n\n", "edited")
+    books_printed = [printed[book.info.osis] for book in selected if data and printed and book.info.osis in printed]
+    if books_printed:
+        write(books_printed, "-printed", "\n".join([SERIES.upper(), title, "Textus ut excūsus est.", ""]) + "\n",
+              "", "printed")
+    return made
 
 
 # ---------------------------------------------------------------- everything
@@ -514,8 +533,9 @@ def build(names=(), out=None, references=None, sources=None, version="", formats
     title, stem = collection(selected)
     stamp = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
     made = {}
-    for part in parts(selected, title, stem):
-        for kind, items in build_downloads(part, out, formats, version, stamp, compile_pdf, gutter).items():
+    for index, part in enumerate(parts(selected, title, stem)):
+        for kind, items in build_downloads(part, out, formats, version, stamp, compile_pdf, gutter,
+                                           whole=index == 0).items():
             made.setdefault(kind, []).extend(items)
     if "site" in formats:
         # the other formats built with it are offered on the site (build/site/downloads/)
@@ -524,7 +544,7 @@ def build(names=(), out=None, references=None, sources=None, version="", formats
                  and item.exists()]
         made["site"] = site.write(selected, out / "site", title, version,
                                    tuple(site.BY_REF) if references is None else references, sources, files,
-                                   [(label, part_stem) for label, _, part_stem, _ in parts(selected, title, stem)],
+                                   [(label or title, part_stem) for label, _, part_stem, _ in parts(selected, title, stem)],
                                    load_printed(selected, printed_drafts))
     return made
 
@@ -545,17 +565,16 @@ def parts(selected, title, stem):
         for key in sections for label, part_title, part_stem in [SECTIONS[key]]]
 
 
-def build_downloads(part, out, formats, version, stamp, compile_pdf, gutter=None):
-    """The EPUBs, PDF and text files of one part: {format: [paths or messages]}."""
+def build_downloads(part, out, formats, version, stamp, compile_pdf, gutter=None, whole=True):
+    """The EPUBs, PDF and text files of one part: {format: [paths or messages]}. The data (TSV, JSON) and the text
+    as printed only for the `whole` selection: their book column picks out a section (Nathan, 2026-12-16)."""
     from pipeline import epub, pdf
     _, title, stem, books = part
     made = {}
     if "txt" in formats:
-        made["txt"] = write_text(books, out / "txt", stem, title)
+        made["txt"] = write_text(books, out / "txt", stem, title, load_printed(books) if whole else None, whole)
     if "epub" in formats:
-        made["epub"] = [epub.write(books, out / "epub" / f"{stem}.epub", title, version, stamp, macrons=True),
-                        epub.write(books, out / "epub" / f"{stem}-sine-macronibus.epub", title, version, stamp,
-                                   macrons=False)]
+        made["epub"] = [epub.write(books, out / "epub" / f"{stem}.epub", title, version, stamp)]
     if "pdf" in formats:
         made["pdf"] = pdf.write(books, out / "pdf", stem, title, version, compile_pdf)
     if "print" in formats:              # the print edition: build/print/, never offered on the site or released

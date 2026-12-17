@@ -1603,6 +1603,80 @@ and 558 (Baruch's head), 1738 leaf 940; everything else from the OCR (unverified
   *preces enectorum* (the Greek and Vulgate "the dead") and 3:36 *quæ deinceps comparuit in terris* (feminine, against the Vulgate's
   *visus est*) in both.
 
+### 1 Maccabees in 1738 (phase 1 transcription, 2026-12-16)
+
+From the sixteen readers of 1738's leaves 1096–1129 (`data/review/1macc1-16-readers/`, `data/review/1macc1-16-transcription.md`),
+read on the page images (archive.org); 1750's margin numbers and letters seen where 1738's gutter or the image's edge cuts them.
+1554 and 1573: the next section.
+
+- **Place and title.** 1096, below 4 Esdras's last ten lines and a woodcut ornament: *MACHABAEORVM* (large capitals, no point) over
+  *LIBER I.*; then *CAPVT I.* and its italic summary. The book ends on 1129, col. 1 line 3, *est.* (16:24): no FINIS, no rule, a
+  blank about two lines deep, a page-wide woodcut ornament (foliage and a basket of flowers), then *MACHABAEORVM / LIBER II.*
+  Seen by Claude (1096) and reader 16 (1129).
+- **Numbering**: the Vulgate's in 13 of 16 chapters, often divided otherwise inside: 928 verses (Clementine 929, Brenton 924):
+  chapter 1 has 64 (the Greek's count, though 1738's 1:31–64 are the Greek's 1:30–63, the Greek's 1:64 not printed), 5 has 69 and 11
+  has 75 (the Vulgate's 68 and 74, one verse split); 12 and 13 have the Vulgate's 54 (Brenton 53). Its margin skips 11:59 and 10:24
+  (placed by the sequence and 1750). 1750's margin numbers agree with 1738's wherever both are seen.
+- **No *G.*/*L.*/*H.* marks** (unlike Tobit, Judith, Wisdom and Sirach); 14 parentheses.
+- **Eleven footnotes**, lettered in series by gathering: 1:20 *l)*, 3:50 *a)*, 7:1 *b)*, 7:8 *c)*, 8:5 *d)*, 8:8 *e)*, 9:15 *f)*,
+  9:37 *g)*, 10:30 *a)*, 12:50 *b)*, 13:54 *c)*. Six cite Josephus (7:1 *b) videlicet Tripolim, vt est apud Iosephum.*; 7:8
+  *c) Mesopotamiæ, vt scribit Iosephus.*; 9:15 *f) Aram vocat Iosephus.* on *Azotum*; 9:37 *g) Latinus habet Medaba, Iosephus
+  Gadaba.*; 10:30 *a) Hoc verbum ex Iosepho adiecimus.*, a word added from Josephus; 13:54 *c)* on Hyrcanus). **8:8 is
+  Castellio's own correction**: his text has *et Lycaoniam, Myliada, Lydiam … Eumeni regi tribuissent* where the Vulgate has
+  *regionem Indorum, et Medos, et Lydos*, and his note *e)* says why: *Et in Græco, et in Latino legitur, Indiam et Mediam: sed est
+  locus alioqui corruptus, et hoc quum omnes, tum Liuii refellit historia.* 1750 prints no footnotes. The notes and the 8:8
+  reading are Castellio's, in 1554 and 1573: see the next section.
+- **Paragraphs**: each chapter's drop capital and eleven indents (1:12, 11:44, 11:52, 11:57, 12:28, 12:35, 13:27, 13:43, 13:49,
+  14:4, 15:37), most of them after a short line; 1750 runs several of them on (11:44–57, 15:37).
+- **1750** sets 1 Maccabees nearly line for line with 1738, margin numbers included, in its own spelling; a few small differences
+  in wording (6:30 adds *et* before *ad pugnandum*; 8:23 *ab eis* for 1738's *ab ei*; 15:10 *ad eum* for 1738's *ad cum*).
+
+### 1 Maccabees in 1554 and 1573 (phase 2 notes search, 2026-12-16)
+
+From the notes reader (`data/review/1macc1-16-phase2/notes.md`). 1554 = MDZ bsb10196330, hOCR of canvases 5, 7, 10, 566–600 and
+860–870; 1573 = MDZ bsb10141277, hOCR of canvases 16, 22 and 662–689; both through the search API. **No page image seen**: everything
+from 1554 and 1573 is from the hOCR, unverified on the page.
+
+- **The source, in his words.** The *Ad lectores admonitio* (1554 canvas 7, 1573 canvas 16, the same text) lists the Maccabees among
+  the books *quæ cum in Hebræo non extent, de Græco transtulimus* (with Judith, Wisdom, Ecclesiasticus, 3 Esdras, the Letter, Baruch
+  and parts of Esther and Daniel). No *G.*, *L.* or *H.* mark anywhere in the book, in either edition.
+- **The history from Josephus around it.** The same *Admonitio*: the biblical history is *mutila*, having nothing *ab Esdræ temporibus
+  usque ad Machabæos, itemque à Machabæis usque ad CHRISTVM*, so he supplied it from Josephus, *Neque verò id feci, quò supplementum hoc
+  pro sacris literis habeatur*, but for those who want to know those times, when the Jewish state changed greatly and came under Rome;
+  *Quòd si cui tamen displicebit hoc supplementum, licebit non legere*. He shortened Josephus where long or off the sacred history, and
+  drew at places on the *Jewish War* where it is clearer than the *Antiquities*. 1554's title page says it too (canvas 5: *adiecit ex
+  Flauio Iosepho historiæ supplementum ab Esdræ temporibus usq; ad Machabæos, itemq; à Machabæis usq; ad CHRISTVM*).
+- **Place.** In both editions: Malachi; 4 Esdras; the first part, *HISTORIAE CONTINVATIO EX IOSEPHO. EX FLAVII IOSEPHI LIBRO
+  IVDAICARVM ANTIQVITATVM Vndecimo: CAPVT VII.* (Bagoses; 1554 canvases 568–575, 1573 661–669), ending with Antiochus Epiphanes turned
+  out of Egypt by the Romans; then on the same page 1 Maccabees, headed **1554 *MACHABAEORVM / LIBER PRIMVS.*** (canvas 575, to about
+  596) and **1573 *MACHABAEORVM / LIBER I.*** (canvas 669, to 688); 2 Maccabees; the second part of the history (running heads
+  *HISTORIAE CONTINVATIO*, 1554 canvases 608–648, 1573 704–742, by the search API, not read); then, in 1573, the New Testament (747).
+  **1738 prints neither part**: 1 Maccabees follows directly under 4 Esdras's last lines (leaf 1096), and neither 1738's nor 1750's
+  OCR has *CONTINVATIO* or *Bagoses*.
+- **1573's *IN I. LIB. MACHABAEORVM Argumentum*** (canvas 669: *Magnus Alexander. Antiochus Hierosolymæ vastator. Mattathiæ pietas
+  constans, obitusque. …*) and an italic summary under each chapter; 1738 keeps the summaries, not the *Argumentum*. 1554's not seen.
+- **No annotations** on the book: 1554's annotations go from *IN ESDRAE LIB. IIII.* to *IN SAPIENTIAM* (canvas 864); 1573 has no
+  *ANNOTATIO* block in 669–688.
+- **1738's eleven footnotes are all Castellio's margins**, each at the same word in 1554 and 1573, lettered by page: 1:20 *videlicet
+  regni Græcorum* (1554 576, 1573 669); 3:50 *scilicet Nazaræis* (578, 672); 7:1 *videlicet Tripolim, vt est apud Iosephum* (582,
+  676); 7:8 *Mesopotamiæ, vt scribit Iosephus* (582, 676); 8:5 *Macedonum* (583, 677); 8:8 *Et in Græco, & in Latino legitur …*
+  (583, 677); 9:15 *Aram vocat Iosephus* (584, 678); 9:37 *Latinus habet Medaba, Iosephus Gadaba* (585, 679); 10:30 *Hoc verbum ex
+  Iosepho adiecimus* (586, 680), the call standing before ***transiordaninæ***, so that is the word he added (the Greek and the Vulgate:
+  the three districts added from Samaria and Galilee; his own 10:38 and 11:34 keep them *ex Samaria*); 12:50 *hoc est audiuissent, nec
+  enim erat adhuc mortuus Ionathan* (590, 684); 13:54 *hic etiam Hyrcanus dictus est, autore Iosepho* (591, 685). **One more Josephus
+  margin 1738 does not print**: 9:62, by *Bethbasim*, *Bethalaga vocat Iosephus* (1573 679; 1554 585, in pieces). The other margins are
+  side-heads (*Alexander Magnus*, *Antiochus Epiphanes Aegyptum depopulatur*, …) and cross-references (1573 671: *Eccl. 45.28*,
+  *Iosue 1.1*, *Dan. 3.16* in Mattathias's speech); 1738 drops them.
+- **Readings that are his, not 1738's**: 8:8 *Lycaoniam, Myliada, Lydiam* for India and Media (1554 583, 1573 677; 1750 the same).
+  Livy 38.39 (The Latin Library's text, seen) lists among Eumenes' gains *Lycaoniam et Milyada et Lydiam*: Castellio's three, *Myliada*
+  being Livy's *Milyada* with two letters transposed, in all his printings. Also his: chapter 1's end without the Greek's and the
+  Vulgate's *And there was very great wrath upon Israel* (1554 576, 1573 670: *atque ita interierunt*, then chapter 2); 2:65 *Ecce
+  Simeon frater vester* (1554 577, 1573 671); 4:15 *Assaremotha* (1573 673); 14:28 *Hierosolymis frequenti … concilio* for *Asaramel*
+  (1554 591, 1573 686).
+- **Verse numbers**: **1573** numbers the verses as 1738 where looked at (1:12–25, 1:62–64, 8:3–11, 9:34–39, 12:48–52, 13:52–54, 14:28),
+  except that it begins 3:50 at *Quid his faciemus?* (canvas 672), where 1738's read lines begin it at *conquerebantur*. **1554** has none,
+  only marginal line counts.
+
 ### Susanna and Bel in 1554, 1573 and 1738 (phase 2 notes search, 2026-12-14)
 
 From the notes reader (`data/review/sus-bel-phase2/notes.md` §A, §C, §D, §F). The edition holds them as books of their own (decision
