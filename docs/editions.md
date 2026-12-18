@@ -1384,6 +1384,11 @@ head.
   (canvas 693), where 1738's margin has none; it begins **14:9** at *His omnibus perspectis* (canvas 699), where 1738 and 1750 set 9 three
   lines early at *Nam eorum*; it begins 13:2 at *& cum eo Lysiam* and 14:14 at *Tum extranei* (canvas 699), as the edited draft's fixes;
   it divides 4:35 and 6:22 as the Vulgate, not as 1738; its chapter 15 ends at 40, as 1738 (whose *83* is 38).
+- **1738's margin numbers seen on the page** (Claude, phase 2, 2026-12-18): leaf 1149, column 1, line 31, the *2* beside *am , et cum eo
+  Lyſiam*; leaf 1151, column 1, line 6, the *14* beside *templi. Tum extranei*. So 1738 starts 13:2 and 14:14 where 1573 does; the read
+  lines had put the starts inside the words *Iudæ-am* and *summi templi*, corrected in `text/orig/` on settling (`2macc-orig-fixes.md`).
+  Leaf 1150, column 2: the *9* beside *…bens Nam eorum, quos dixi, im-*, *His omnibus perspectis* opening a line with no number: 1738's
+  own 14:9, kept (decision 90; `2macc1-15-edition.md`).
 - **The BSB copy of 1573** has a later owner's handwriting in the margins of canvas 698 at 12:43–46 (*An sit orandum pro Mortuis?* and a
   Protestant answer, *De Oratione verò pro defunctis verbum & mandatum Dei non extat …*; image): not Castellio's.
 

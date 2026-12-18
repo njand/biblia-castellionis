@@ -1044,8 +1044,8 @@ Bar.2		settled	usfm	-	-		settled 2026-12-14 (decision 114), three notes
 Bar.3		settled	usfm	-	-		settled 2026-12-14 (decision 114), three notes
 Bar.4		settled	usfm	-	-		settled 2026-12-14 (decision 114), three notes
 Bar.5		settled	usfm	-	-		settled 2026-12-14 (decision 114), three notes
-Sus.1		pending	usfm-draft	-	-		
-Bel.1		pending	usfm-draft	-	-		
+Sus.1	64	settled	usfm	-	-		settled 2026-12-14 (decision 117; ledger row corrected 2026-12-18)
+Bel.1	39	settled	usfm	-	-		settled 2026-12-14 (decision 117; ledger row corrected 2026-12-18)
 2Esd.1	40	settled	usfm	0	-		settled 2026-12-16, eight notes
 2Esd.2	48	settled	usfm	0	-		settled 2026-12-16, eight notes
 2Esd.3	37	settled	usfm	0	-		settled 2026-12-16, eight notes
@@ -1078,6 +1078,21 @@ Bel.1		pending	usfm-draft	-	-
 1Macc.14	49	settled	usfm	-	-		settled 2026-12-17 (decision 134; 1macc1-16-edition.md)
 1Macc.15	41	settled	usfm	-	-		settled 2026-12-17 (decision 134; 1macc1-16-edition.md)
 1Macc.16	24	settled	usfm	-	-		settled 2026-12-17 (decision 134; 1macc1-16-edition.md)
+2Macc.1	36	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.2	33	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.3	40	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.4	50	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.5	27	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.6	31	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.7	42	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.8	36	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.9	29	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.10	38	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.11	38	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.12	46	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.13	26	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.14	46	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
+2Macc.15	40	settled	usfm	-	-		settled 2026-12-18 (decision 150; 2macc1-15-edition.md)
 Matt.1	25	settled	usfm	25	25		
 Matt.2	23	settled	usfm	23	23		
 Matt.3	17	settled	usfm	17	17		

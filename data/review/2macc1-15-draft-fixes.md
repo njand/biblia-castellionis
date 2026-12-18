@@ -104,3 +104,12 @@ Most are a tall *i* read as *l* where no dot shows (decision 58 keeps them in th
     **Apply:** `2Macc.15.3` la: `diem agl` → `diem agi`
 37. **15:32** *capiteNicanoris* → *capite Nicanoris*: 1750 *capite Nicanoris* (151093).
     **Apply:** `2Macc.15.32` la: `capiteNicanoris` → `capite Nicanoris`
+
+## Slips found by proofreader p1 (chapters 1–8; checked by Claude in the draft)
+
+38. **7:10** *exservit* → *exseruit*: the draft's u/v pass made the perfect's vowel a consonant; 1738 prints *exseruit*, 1750 *ex-/ferüit* (149195–6, its diaeresis marking the vowel).
+    **Apply:** `2Macc.7.10` la: `illico exservit` → `illico exseruit`
+39. **3:13** *adiudicabat* → *adjudicabat*: an i/j slip; the settled books always print *adj-*.
+    **Apply:** `2Macc.3.13` la: `regi adiudicabat` → `regi adjudicabat`
+40. **12:11** *adiuturos* → *adjuturos*: an i/j slip found by proofreader p2; the settled books print *adj-*.
+    **Apply:** `2Macc.12.11` la: `in aliis adiuturos` → `in aliis adjuturos`
