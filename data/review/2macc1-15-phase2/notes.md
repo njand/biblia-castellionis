@@ -32,7 +32,7 @@ No 1 Maccabees file in the repo was opened.
 
 ## A. The head note
 
-**Decision:**
+**Decision:** accepted, shortened (Claude, 2026-12-18, under Nathan's "Finish 2 Maccabees phase 2"): 1 Maccabees, settled first, tells the Josephus history in its head note (`text/1MA.usfm` 1:1), so this one says only what differs; the Apply line below is the shortened one.
 1. **1:1: what the book is in Castellio's Bible.**
    - **His *admonitio*** (1573 canvas 16, hOCR; 1554 canvas 7, hOCR, the same words): *Vetus de Hebræo, exceptis Iuditha, Sapientia,
      Ecclesiastico, tertio Esdræ, epistola Ieremiæ, Barucho, Machabeis, parte Esdræ Danielis: quæ cùm in Hebræo non extent, de Græco
@@ -56,11 +56,11 @@ No 1 Maccabees file in the repo was opened.
    lighter than the others; and the clause on the Josephus history belongs as much to 1 Maccabees (being done elsewhere: whichever book
    settles second should not repeat it at length, or 1 Maccabees' head note can say it and this one shorten to the first sentence).
    **Recommendation (Claude): accept.**
-   **Apply:** `2Macc.1.1` la: `salūtem et bonam pācem.` → `salūtem et bonam pācem\f + \fr 1:1 \ft Castelliō in admonitiōne ad lēctōrēs librōs Māchabæōrum, quī Hebraicē nōn exstant, ex Græcō sē trānstulisse dīcit. In ejus ēditiōnibus inter Testāmenta stant, in mediā historiā quam ex Jōsēphō addidit ab Esdræ temporibus ūsque ad Māchabæōs et inde ūsque ad Chrīstum, nōn ut prō sacrīs litterīs habērētur; ēditiō Lipsiēnsis historiam omittit et hunc librum Veteris Testāmentī postrēmum pōnit.\f*.`
+   **Apply:** `2Macc.1.1` la: `salūtem et bonam pācem.` → `salūtem et bonam pācem\f + \fr 1:1 \ft Hunc quoque librum, ut priōrem, Castelliō ex Græcō trānstulit; in ejus ēditiōnibus inter Testāmenta stat, ante historiam quam ex Jōsēphō addidit. Ēditiō Lipsiēnsis eum Veteris Testāmentī postrēmum pōnit.\f*.`
 
 ## B. Three more proposed
 
-**Decision:**
+**Decision:** 2–4 accepted (Claude, 2026-12-18): 12:24 keeps Castellio's *Sōsitheō* with its note (all three editions print it); 4:40's note cut to what was seen (the Greek and the Vulgate; the WEB's *Hauran* alone is not "the modern versions").
 2. **4:40 *duce quōdam tyrannō*: a name read as a common noun, with the Vulgate.**
    - Brenton's Greek *προηγησαμένου τινὸς Τυράννου* (a name, capitalized); the WEB *under the leadership of Hauran*; the Vulgate *duce quodam
      tyranno*, as Castellio.
@@ -71,7 +71,7 @@ No 1 Maccabees file in the repo was opened.
    name him and Castellio does not. **Against it**: `../ot-notes-process.md` gives none where *a name Castellio reads as an ordinary word with
    the Vulgate or the KJV, the moderns divided*; here the modern versions are not seen divided (the WEB alone seen, with *Hauran*, a form
    the Greek here does not give). **Recommendation (Claude): accept, short**; the weakest of the four.
-   **Apply:** `2Macc.4.40` la: `duce quōdam tyrannō,` → `duce quōdam tyrannō\f + \fr 4:40 \ft Græcē nōmen virī est, ‘Tyrannus’; versiōnēs recentiōrēs ‘Hauran’. Castelliō ut Vulgāta.\f*,`
+   **Apply:** `2Macc.4.40` la: `duce quōdam tyrannō,` → `duce quōdam tyrannō\f + \fr 4:40 \ft Græcē nōmen virī est, ‘Tyrannus’; Castelliō ut Vulgāta.\f*,`
 
 3. **12:24 *ā Sōsitheō et Sōsipatrō exceptus*: Dositheus under another name.**
    - 12:19 *Dōsitheus et Sōsipater, quī erant ex Māchabæānōrum ducibus*; at 12:24 Timotheus falls into the hands of the same two, but
