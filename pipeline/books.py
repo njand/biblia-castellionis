@@ -80,18 +80,20 @@ BOOKS = [
     _ot("Hag", "HAG", "haggaeus", "Haggaeus"),
     _ot("Zech", "ZEC", "zacharias", None),
     _ot("Mal", "MAL", "malachias", "Malachias"),
-    _ap("1Esd", "1ES", "esdrae liber 3", None),   # Castellio's Esdrae Liber III (the Greek 1 Esdras), before Tobit in 1554, 1573, 1738
+    # The Apocrypha in the King James Version's order (Nathan, 2026-12-18; data/review/apocrypha-order-and-additions.md),
+    # not Castellio's: he set 3 Esdras after Nehemiah, the Letter of Jeremiah before Baruch and 4 Esdras after Malachi.
+    _ap("1Esd", "1ES", "esdrae liber 3", None),   # Castellio's Esdrae Liber III (the Greek 1 Esdras, the KJV's 1 Esdras)
+    _ap("2Esd", "2ES", "esdrae liber 4", None),   # Castellio's Esdrae Liber IV (the Latin 4 Esdras, the KJV's 2 Esdras); in
+                                               # scope (Nathan, 2026-12-14, decision 116)
     _ap("Tob", "TOB", "tobias", "Tobias"),
     _ap("Jdt", "JDT", "juditha", "Juditha"),
     _ap("Wis", "WIS", "sapientia", "Sapientia"),
     _ap("Sir", "SIR", "ecclesiasticus", None),
-    _ap("EpJer", "LJE", "jeremiae epistola", None),   # 1738 prints it as a book of its own before Baruch (Nathan, 2026-12-13);
-                                                   # the Vulgate and the KJV make it Baruch 6
     _ap("Bar", "BAR", "baruchus", None),
+    _ap("EpJer", "LJE", "jeremiae epistola", None),   # 1738 prints it as a book of its own (Nathan, 2026-12-13); the Vulgate
+                                                   # and the KJV make it Baruch 6, hence after Baruch
     _ap("Sus", "SUS", "susanna", None),   # 1738 prints Susanna and Bel as Daniel 13-14; books of their own here, as the
     _ap("Bel", "BEL", "belus et draco", None),   # KJV's Apocrypha (Nathan, 2026-12-14)
-    _ap("2Esd", "2ES", "esdrae liber 4", None),   # Castellio's Esdrae Liber IV (the Latin 4 Esdras, the KJV's 2 Esdras), after
-                                               # Malachi in 1738 (leaves 1068-1095); in scope (Nathan, 2026-12-14, decision 116)
     _ap("1Macc", "1MA", "machabaeorum liber 1", None),
     _ap("2Macc", "2MA", "machabaeorum liber 2", None),
     _nt("Matt", "MAT", "matthaeus", "Evangelium auctore Matthaeo", "matthaeus"),
@@ -125,6 +127,39 @@ BOOKS = [
 
 # The sections in order, with their Latin names (the site's index, the PDF's contents, the downloads' titles)
 SECTIONS = {"vetus": "Vetus Fœdus", "apocrypha": "Librī Apocryphī", "novum": "Novum Fœdus"}
+
+@dataclass(frozen=True)
+class Pars:
+    """A passage of a canonical book that the King James Version prints in its Apocrypha, enclosed in ⸢ ⸣ where
+    Castellio set it, and listed in the Apocrypha's contents at the KJV's place as a pointer to it (decision 152):
+    its title, the book it follows in that list, and its verses (the first is where the pointer leads)."""
+    title: str
+    after: str
+    verses: tuple
+
+    def places(self):
+        """"3:13, 4:17, …": the verses as chapter:verse."""
+        return ", ".join(verse.split(".", 1)[1].replace(".", ":") for verse in self.verses)
+
+
+PARTES = (
+    Pars("Reliqua Estēræ", "Jdt", ("Esth.3.13", "Esth.4.17", "Esth.5.1", "Esth.8.12", "Esth.10.3")),
+    Pars("Precātiō Āzarīæ et Hymnus trium puerōrum", "EpJer", ("Dan.3.23",)),
+    Pars("Manassis Precātiō", "Bel", ("2Chr.33.13",)),
+)
+
+
+def partes(selected):
+    """{the osis of the book an entry follows: [(Pars, the book holding the passage)]} for a selection of built books
+    (with .info.osis): an entry only where both books are in it."""
+    by_osis = {book.info.osis: book for book in selected}
+    found = {}
+    for pars in PARTES:
+        host = by_osis.get(pars.verses[0].split(".", 1)[0])
+        if host and pars.after in by_osis:
+            found.setdefault(pars.after, []).append((pars, host))
+    return found
+
 
 BY_OSIS = {book.osis: book for book in BOOKS}
 BY_USFM = {book.usfm: book for book in BOOKS}

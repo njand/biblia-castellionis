@@ -299,7 +299,8 @@ p.front a { text-decoration: none; }
 .libri h2 { text-align: center; border-top: 1px solid var(--rule); padding-top: 1.2rem; }
 .libri ul { list-style: none; padding: 0; margin: 0; columns: 3 9em; column-gap: 1.1em; }
 .libri li { padding: .15em 0; break-inside: avoid; }
-.libri a { text-decoration: none; white-space: nowrap; }   /* "Ad Thessalonīcēnsēs II" never breaks after "Ad" */
+.libri a { text-decoration: none; white-space: nowrap; }
+.libri li.pars a { font-style: italic; white-space: normal; }   /* a pointer into a canonical book (decision 152) */   /* "Ad Thessalonīcēnsēs II" never breaks after "Ad" */
 .pager { display: flex; justify-content: space-between; margin-top: 2.5rem; font-size: .9rem; }
 .pager a { text-decoration: none; }
 #verse-bar { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 3; display: flex;
@@ -1085,8 +1086,17 @@ def write(selected, folder, title, version, references=tuple(BY_REF), sources=No
     def book_link(book):
         href = f"{book.slug}/1.html" if len(book.chapters) == 1 else f"{book.slug}/index.html"
         return f'<li><a href="{href}" title="{esc(book.long)}">{esc(book.short)}</a></li>'
+    # after a book of the Apocrypha, the passages of canonical books that the KJV prints there (decision 152), as
+    # pointers to where Castellio set them
+    partes = books.partes(selected)
+
+    def pars_links(book):
+        return "".join(f'<li class="pars"><a href="{host.slug}/{pars.verses[0].split(".")[1]}.html#'
+                       f'{pars.verses[0].split(".")[2]}" title="{esc(host.short)} {pars.places()}">'
+                       f'{esc(pars.title)}</a></li>' for pars, host in partes.get(book.info.osis, ()))
     sections = "\n".join(
-        f'<section class="libri"><h2>{name}</h2>\n<ul>{"".join(book_link(b) for b in group_books)}</ul></section>'
+        f'<section class="libri"><h2>{name}</h2>\n<ul>{"".join(book_link(b) + pars_links(b) for b in group_books)}'
+        f'</ul></section>'
         for section, name in books.SECTIONS.items()
         if (group_books := [b for b in selected if b.info.section == section]))
     edition = f"<br/><small>{esc(version)}</small>" if version else ""

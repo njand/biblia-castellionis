@@ -59,6 +59,14 @@
 \newcommand{\Hebraice}[1]{}
 % \usepackage{imfellEnglish}
 \usepackage{palatino}
+% The longer passages Castellio added from the Greek or the Vulgate (decision 152), written ⸢ … ⸣ in the USFM:
+% latex.unicode_to_latex turns them into these, amssymb's corners, which the T1 Palatino lacks.
+\usepackage{amssymb}
+\newcommand{\GraecumIncipit}{\ensuremath{\ulcorner}}
+\newcommand{\GraecumDesinit}{\ensuremath{\urcorner}}
+% In the contents, after a book of the Apocrypha: a passage of a canonical book that the KJV prints there, in italics,
+% with where Castellio set it in place of a page number (pipeline/pdf.py; decision 152).
+\newcommand{\ParsApocrypha}[2]{\par\noindent\hspace*{1.5em}\textit{#1}\hfill{\small #2}\par}
 
 \setlrmarginsandblock{0.5in}{0.6in}{*}
 \setulmarginsandblock{0.8in}{0.6in}{*}

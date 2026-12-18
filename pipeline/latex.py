@@ -254,8 +254,10 @@ def unicode_to_latex(text):
     for char, latex in FROM_UNICODE:
         text = text.replace(char, latex)
     # Brackets (decision 52): "[" in braces, or after a line's \\ it would be read as \\[<length>] (Matt 6:13);
-    # ⟦ ⟧ drawn as two brackets, which the T1 Palatino lacks.
+    # ⟦ ⟧ drawn as two brackets, which the T1 Palatino lacks; ⸢ ⸣ (the longer Greek additions, decision 152) as
+    # amssymb's corners, which it lacks too.
     text = text.replace("[", "{[}").replace("]", "{]}")
+    text = text.replace("⸢", "\\GraecumIncipit{}").replace("⸣", "\\GraecumDesinit{}")
     return text.replace("⟦", "{[\\kern-.18em[}").replace("⟧", "{]\\kern-.18em]}")
 
 

@@ -136,14 +136,30 @@ def sections(selected):
             for key in keys]
 
 
+def pars_targets(selected):
+    """{the osis of the book an entry follows: [(title, href)]}: the passages of canonical books that the KJV prints in
+    its Apocrypha, as pointers to where Castellio set them (decision 152)."""
+    index_of = {book.info.osis: index for index, book in enumerate(selected, 1)}
+    out = {}
+    for after, found in books.partes(selected).items():
+        for pars, host in found:
+            _, chapter, verse = pars.verses[0].split(".")
+            out.setdefault(after, []).append(
+                (pars.title, f"book{index_of[host.info.osis]}.xhtml#c{chapter}v{verse}"))
+    return out
+
+
 def nav_xhtml(selected, front=()):
     items = []
+    targets = pars_targets(selected)
     for name, group in sections(selected):
         entries = []
         for index, book in group:
             chapters = "".join(f'<li><a href="book{index}.xhtml#c{c.number}">{c.number}</a></li>'
                                for c in book.chapters)
             entries.append(f'<li><a href="book{index}.xhtml">{site.esc(book.short)}</a><ol>{chapters}</ol></li>')
+            entries.extend(f'<li><a href="{href}"><i>{site.esc(title)}</i></a></li>'
+                           for title, href in targets.get(book.info.osis, ()))
         if name:                                        # the section links to its first book
             items.append(f'<li><a href="book{group[0][0]}.xhtml">{site.esc(name)}</a><ol>{"".join(entries)}</ol></li>')
         else:
@@ -180,6 +196,7 @@ def ncx(selected, uid, title, front=()):
         children = "".join(point(label, f"praefatio.xhtml#{key}") for label, key in front)
         points.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
     grouped = sections(selected)
+    targets = pars_targets(selected)
     for name, group in grouped:
         if name:                                        # the section first, then its books inside it
             section_head = point(name, f"book{group[0][0]}.xhtml")
@@ -189,6 +206,7 @@ def ncx(selected, uid, title, front=()):
             head = point(label, f"book{index}.xhtml")   # numbered before its chapters, as playOrder requires
             children = "".join(point(f"{label} {c.number}", f"book{index}.xhtml#c{c.number}") for c in book.chapters)
             entries.append(head.removesuffix("</navPoint>") + children + "</navPoint>")
+            entries.extend(point(title, href) for title, href in targets.get(book.info.osis, ()))
         points.append(section_head.removesuffix("</navPoint>") + "".join(entries) + "</navPoint>" if name
                       else "\n".join(entries))
     points.append(point(publish.credits(selected)["title"], "colophon.xhtml"))

@@ -5,7 +5,7 @@ sections 7 to 20). **The master copy is now `text/FRT.usfm`**, which the build r
 edit the Latin there, not here. The six parts are *Ad lēctōrem*, *Dē vītā Castelliōnis*, *Dē ejus interpretātiōne*,
 *Ratiō hujus ēditiōnis*, *Notæ* and *Librī legendī*, after the contents and before the first book. The variants listed
 below are the conditions marked in the master (`\zvt`, `\znt` and the rest), so each edition prints only what holds
-for it; the sentence on the Apocrypha appears only once they are built.
+for it.
 
 ## Biblia Sacra (the whole Bible)
 
@@ -117,8 +117,11 @@ for it; the sentence on the Apocrypha appears only once they are built.
 > dedit Basiliēnsis annī 1573, quam Petrus Perna, decem annīs post Castelliōnis mortem, ex postrēmā ejus
 > recognitiōne excūdit. Ea ab ultimā quam ipse vīvus ēdidit (1556) aliquot locīs differt, nec cōnstat utrum ipse ea
 > mūtāverit an alius; ubi typographus annī 1573 manifestō errāvit, ēditiōnem annī 1556 secūtus sum. In utrōque
-> Fœdere vocābula ecclēsiastica quæ Castelliō restituit leguntur. Librōs apocryphōs, quōs Hebræī nōn habent et ille
-> ex Græcō vertit, inter duo Fœdera posuī, ōrdine servātō quō ipse eōs ēdidit.
+> Fœdere vocābula ecclēsiastica quæ Castelliō restituit leguntur. Librōs apocryphōs, quōs Hebræī nōn habent, inter
+> duo Fœdera posuī, eōdem ōrdine quō in versiōne Anglicā Jācōbī rēgis jussū factā (1611) leguntur. Castelliō eōs Veteris Fœderis librīs
+> interposuerat, Esdræ librum tertium post Nehemīam, quārtum post Malāchīam, quod ejus auctōrem vātem dūceret.
+> Esdrās et Nehemīās apud Castelliōnem, ut in Vulgātā, Esdræ librī prīmus et secundus īnscrībuntur; itaque quī
+> inter apocryphōs sunt tertius et quārtus dīcuntur, quōs Biblia Anglica prīmum et secundum appellant.
 >
 > Orthographiam ad lexicon Fēlīcis Gaffiot accommodāvī, et vōcālēs longās omnēs macrō notāvī, ut verba rēctē
 > prōnūntientur et fōrmā similia, ut *venit* et *vēnit*, distinguantur. Versiculī, quī sæculō sextō decimō in ūsum
@@ -129,7 +132,8 @@ for it; the sentence on the Apocrypha appears only once they are built.
 > majusculīs litterīs scrīpsī, quod in ēditiōne annī 1556 nōn fit; et quī in utrōque Fœdere idem homō est, eōdem
 > nōmine appellātur quō in Vetere, ut *Nōa*, nōn *Nōē*. Argūmenta capitum, adnotātiōnēs Castelliōnis et historiam ex
 > Jōsēphō inter duo Fœdera īnsertam omīsī, item notās quibus verba ex Septuāgintā interpretibus aut ex Vulgātā
-> addita indicāvit; ipsa verba retinuī.
+> addita indicāvit; ipsa verba retinuī, et quæ longiōra sunt, quæque aliī inter librōs apocryphōs ēdunt, ⸢ ⸣
+> inclūsī.
 >
 > Restat ut idem ā lēctōre petam quod Castelliō in Admonitiōne ad lēctōrēs petiit: “Quod sīcubi errōrem aliquem
 > nostrum inveniēs, dā veniam, et admonētō nōs amīcē.”
@@ -142,6 +146,7 @@ for it; the sentence on the Apocrypha appears only once they are built.
 > |---|---|
 > | ⟦ ⟧ | Mc 16,9–20 et Jo 7,53–8,11, quæ antīquissima exemplāria Græca nōn habent. |
 > | [ ] | Verba quæ cōdicēs antīquiōrēs nōn habent. |
+> | ⸢ ⸣ | Longiōra quæ Hebræī nōn habent: Castelliō ea ex Græcō aut Vulgātā addidit (Vetus Fœdus). |
 > | *oblīquæ* | Verba ex priōribus Bibliōrum librīs citāta. |
 > | ᵃ | Adnotātiōnēs īmā pāginā, ubi Castelliōnis ēditiōnēs ā textū Hebræō aut Græcō discēdunt. Ubi sōla verba Hebræa aut Græca adnotantur, Castelliō aliter vertit, nec ejus verba mūtāvī. Paucæ etiam vōcēs explicantur quās ipse fīnxit aut Hebræās retinuit. Versiōnēs antīquās, Græcam Septuāgintā interpretum, Syram, Vulgātam, Samarītānōrum Pentateuchum, tum adnotō, cum eās interpretēs nostræ ætātis sequuntur, ubi textus Hebræus corruptus vidētur (Vetus Fœdus). Cōdicēs antīquiōrēs eōs dīcō quōs ēditiōnēs Græcæ nostræ ætātis sequuntur: Castelliō enim textum Græcum suæ ætātis vertit, ex recentiōribus cōdicibus ductum. |
 >
@@ -178,11 +183,11 @@ The master marks them (`text/FRT.usfm`); the build keeps each one only where it 
 
 | Marker | Kept when | Covers |
 |---|---|---|
-| `\zvt` | the edition has Old Testament books | the Leipzig base sentence; Bünemann's *cujus ēditiōnem Veteris Fœderis sequor*; *ex Septuāgintā interpretibus*; *Hebræō* in the footnote row |
+| `\zvt` | the edition has Old Testament books | the Leipzig base sentence; Bünemann's *cujus ēditiōnem Veteris Fœderis sequor*; *ex Septuāgintā interpretibus*; *Hebræō* in the footnote row; the ⸢ ⸣ clause and row |
 | `\znt` | it has New Testament books | the Basel base sentences; *ex Vulgātā*; *Græcō* in the footnote row; the ⟦ ⟧ and [ ] rows |
 | `\zboth` | it has both | *In utrōque Fœdere … leguntur*; the *Nōa* clause; the *aut* joining each pair |
 | `\zntonly` | it has the New alone | *ēditiō* before *Basiliēnsis* (otherwise said once, of Leipzig) |
-| `\zapoc` | it has the Apocrypha | the sentence placing them between the Testaments (none built yet, so it is not printed) |
+| `\zapoc` | it has the Apocrypha | the sentences placing them between the Testaments in the KJV's order and naming Castellio's places |
 | `\zsong` | it has the Song of Songs | the sentence on the speakers' names (Castellio's labels of 1554; added 2026-12-03, `data/review/song1-8-edition.md` point 3) |
 The `\zmac` / `\znomac` conditions (the macron clauses of *Ad lēctōrem* and the *Ratiō*, reworded for an edition without
 macrons) went on 2026-12-16 with the EPUB and text files *sine macronibus* (Nathan): there is one edition, and those
@@ -293,8 +298,12 @@ clauses are in it.
 > ten years after Castellio's death, from his last revision. It differs in a number of places from the last edition
 > he published in his lifetime (1556), and whether he made the changes or someone else is not known; where the
 > printer of 1573 plainly erred, I have followed the edition of 1556. In both Testaments the church words that
-> Castellio restored are what you read. The Apocrypha, which the Hebrews do not have and which he translated from
-> the Greek, I have placed between the Testaments, keeping the order in which he published them.
+> Castellio restored are what you read. The Apocrypha, which the Hebrews do not have, I have placed between the
+> Testaments, in the order in which they stand in the English Bible of 1611. Castellio had set them among the books
+> of the Old Testament: the third book of Esdras after Nehemiah, the fourth after Malachi, because he held its author
+> to be a prophet. Ezra and Nehemiah are titled in Castellio, as in the Vulgate, the first and second books of
+> Esdras; so those among the Apocrypha are called the third and fourth, which the English Bible calls the first and
+> second.
 >
 > I have fitted the spelling to Félix Gaffiot's dictionary and marked every long vowel with a macron, so that words
 > are pronounced rightly and those of the same form, such as *venit* and *vēnit*, are told apart. Verses,
@@ -308,7 +317,8 @@ clauses are in it.
 > person who appears in both Testaments is called by the same name as in the Old, as *Nōa*, not *Nōē*. I have left
 > out the chapter summaries, Castellio's notes and the history from Josephus that he set between the Testaments. I
 > have also left out the marks with which he showed words added from the Septuagint or the Vulgate; the words
-> themselves I have kept.
+> themselves I have kept, and the longer passages, which others print among the apocryphal books, I have enclosed
+> in ⸢ ⸣.
 >
 > It remains for me to ask of the reader what Castellio asked in his *Admonition to the Readers*: "If you find any
 > error of ours anywhere, pardon it, and tell us as a friend."
@@ -316,7 +326,8 @@ clauses are in it.
 > *Nathan Anderson, November 2026*
 >
 > **Signs.** ⟦ ⟧ Mark 16:9–20 and John 7:53–8:11, which the oldest Greek copies do not have. [ ] Words that the older
-> manuscripts do not have. *Italics:* words quoted from earlier
+> manuscripts do not have. ⸢ ⸣ Longer passages the Hebrews do not have, which Castellio added from the Greek or the
+> Vulgate (Old Testament). *Italics:* words quoted from earlier
 > books of the Bible. Footnotes: where Castellio's editions depart from the Hebrew or Greek. By the older manuscripts
 > I mean those that the Greek editions of our time follow; for Castellio translated the Greek text of his own day,
 > drawn from later manuscripts.
@@ -377,18 +388,21 @@ clauses are in it.
 | Reprinted to about 1780; used in German schools | Buisson II:287–288, 358–361; the prefaces of 1738 (Vockerodt, Woll, Bünemann) and 1747 (Gesner); the 1750 title page |
 | 18th-century reputation; Buisson and Zweig; scholars' reservations ("pédagogue, traducteur") | Gomez-Géraud, *Avant-propos*; Zahnd 371; Mahlmann-Bauer cols. 6–7 |
 | Bünemann corrected the errors after 1573 from 1551; 1738 keeps *angelus* | 1738, *Praefatio* pp. 2–3 (page images); the settled Genesis 28–50 and Exodus |
-| The Apocrypha between the Testaments, in Castellio's order | decision 55; 1573 book order (MDZ search, `docs/editions.md`) |
+| The Apocrypha between the Testaments, in the KJV's order; Castellio's places | decisions 55, 152; Castellio's places: `docs/editions.md` (3 Esdras, 4 Esdras); *quippe vatem* from the 1554/1573 hOCR, not yet read on a page |
 | His marks *G. lect. … H.* (Old Testament) and *L. … G.* (New) around words added from the Greek or Latin versions | `docs/editions.md` (Genesis 1–27; 2 Tim 3:4; Jas 5:3) |
 | Capitals in 1556 | `docs/editions.md`, "Capitals for God in 1556" |
 | *Quod sicubi errorem …* | 1573 *Admonitio*, canvas 17; *Defensio* p. 10 (quoting the 1551 preface) |
 
 ## Decided
 
-- **The Apocrypha** stand in a section of their own between the Testaments, in the order Castellio printed them
-  (Nathan, 2026-11-13; decision 55). In 1573 most of them are interspersed in the Old Testament, in roughly the
-  Vulgate's order; taken in that sequence the section runs Tobit, Judith, Wisdom, Ecclesiasticus, Baruch, the
-  additions to Daniel (Susanna etc.), 3–4 Esdras, Maccabees (MDZ search; to be checked page by page at M7, and
-  against 1551). The convention is the NRSV's and most English Bibles'; the order inside the section is Castellio's.
+- **The Apocrypha** stand in a section of their own between the Testaments (Nathan, 2026-11-13; decision 55), **in the
+  King James Version's order** (Nathan, 2026-12-18, decision 152; `data/review/apocrypha-order-and-additions.md`),
+  which replaced Castellio's order (decision 93): 3 Esdras, 4 Esdras, Tobit, Judith, Wisdom, Sirach, Baruch, the
+  Letter of Jeremiah, Susanna, Bel, 1–2 Maccabees. The *Ratiō* names the order and where Castellio set the books,
+  and why the Apocrypha's Esdras are the third and fourth (Ezra and Nehemiah are Castellio's first and second, as the
+  Vulgate's; the KJV calls III and IV 1 and 2 Esdras; Nathan, 2026-12-18, `data/review/esdras-numbering.md`).
+  The longer Greek and Vulgate passages inside canonical books (2 Chronicles 33:13, Esther, Daniel 3:23) are enclosed
+  in ⸢ ⸣, explained in the *Ratiō* and the *Notæ*, and listed in the Apocrypha's contents at the KJV's places.
 - **Signed** (Nathan, 2026-11-13, reversing the earlier "no signature"): *Nathan Anderson, mēnse Novembrī 2026*,
   flush right under the closing request, in italics; no place. The month is the draft's; update it at release.
 - **First person singular** throughout.

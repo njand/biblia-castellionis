@@ -182,6 +182,7 @@ def document(selected, title, version, gutter=None):
     if len(sections) == 1:       # the books grouped under their section in the contents, as the front matter is
         parts.append(f"\\IndexTitulus{{{books.SECTIONS[next(iter(sections))]}}}\n")
     current = None
+    partes = books.partes(selected)
     for book in selected:       # the Apocrypha a section of their own between the Testaments (decision 55)
         if len(sections) > 1 and book.info.section != current:
             current = book.info.section
@@ -190,6 +191,9 @@ def document(selected, title, version, gutter=None):
         parts.append(f"\n% ---- {book.info.osis}: generated from text/{book.info.usfm}.usfm\n")
         parts.append(latex.to_latex(usfm))
         parts.append("\\FinisLibri\n")                  # closes the book's columns (preamble.tex)
+        for pars, host in partes.get(book.info.osis, ()):   # the KJV's Apocrypha passages, a pointer (decision 152)
+            parts.append(f"\\addtocontents{{toc}}{{\\protect\\ParsApocrypha{{{latex.unicode_to_latex(pars.title)}}}"
+                         f"{{{latex.unicode_to_latex(host.short)} {pars.places()}}}}}\n")
     parts.append("\n\\end{document}\n")
     return "".join(parts)
 

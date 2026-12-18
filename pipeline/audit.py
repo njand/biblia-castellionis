@@ -205,9 +205,10 @@ def check_quotes(row, chapter, open_quotes, found, carried=None):
 
 
 def check_stops(row, chapter, found, colons):
-    """Capitals after stops, doubled words, spacing, parentheses; colons before a lowercase word counted."""
+    """Capitals after stops, doubled words, spacing, parentheses; colons before a lowercase word counted. ⸢ ⸣ (the
+    longer Greek additions, decision 152) stand with the quotation marks and brackets."""
     vid, text = row["id"], row["text"]
-    for m in re.finditer(r"([.?!])[’”)\]]*\s+[“‘(\[]*([^\W\d_]+)", text):
+    for m in re.finditer(r"([.?!])[’”)\]⸣]*\s+[“‘(\[⸢]*([^\W\d_]+)", text):
         stop, word = m.group(1), m.group(2)
         if word[0].islower():
             if stop == "." and word not in ("inquit", "inquiunt"):
@@ -217,7 +218,7 @@ def check_stops(row, chapter, found, colons):
     for m in re.finditer(r"\b([^\W\d_]+)\s+\1\b", text, re.I):
         if m.group(1).lower() not in ("quam", "quis", "quid", "sanctus", "vae", "heu"):
             found[chapter].append((vid, "doubled", m.group(0)))
-    for m in re.finditer(r"\s[,.;:?!]|[,;:?!][^\s”’)\]…]|\(|  ", text):
+    for m in re.finditer(r"\s[,.;:?!]|[,;:?!][^\s”’)\]…⸣]|\(|  ", text):
         kind = "paren" if m.group(0) == "(" else "spacing"
         found[chapter].append((vid, kind, f"…{text[max(0, m.start() - 20):m.end() + 20]}…"))
     colons[chapter] += len(re.findall(r":\s+[a-zāēīōūȳæœ]", text))

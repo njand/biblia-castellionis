@@ -46,8 +46,12 @@ class Conditions(unittest.TestCase):
         self.assertIn("In utrōque Fœdere vocābula ecclēsiastica", out)
         self.assertIn("Novī Fœderis textum dedit Basiliēnsis", out)       # ēditiō only once, with the Old
         self.assertIn("Hebræō aut Græcō", out)
-        self.assertNotIn("apocryphōs", out)                               # no Apocrypha built yet
-        self.assertIn("apocryphōs", text([VETUS, APOC, NOVUM]))
+        self.assertNotIn("Librōs apocryphōs", out)                        # the order's sentence only with the Apocrypha
+        self.assertIn("Librōs apocryphōs, quōs Hebræī nōn habent, inter duo Fœdera posuī, eōdem ōrdine quō in versiōne "
+                      "Anglicā Jācōbī rēgis jussū factā (1611) leguntur", text([VETUS, APOC, NOVUM]))
+        self.assertIn("⸢ ⸣ inclūsī", out)                                 # the Greek additions' brackets: with the Old
+        self.assertIn("⸢ ⸣  Longiōra quæ Hebræī nōn habent", out)
+        self.assertNotIn("⸢", text([NOVUM]))
 
     def test_the_song(self):
         """The sentence on the Song's speakers (Castellio's labels of 1554) only with the Song."""
