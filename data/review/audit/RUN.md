@@ -729,3 +729,6 @@ save after each chapter; three-line reply).
 
 - 2026-12-17: `pipeline/quantity.py` extended with §6's pairs (*hic*, *occidō*, *cædō*, *jacēre*, *sōlum*, *lātus*, *mālus*, *līber*, *comedit*, the first persons plural); tests 18, all pass. 147 candidates in 47 books, read by Claude: 33 changes in 19 books (`data/review/<osis>-quantity.md`, 33 Apply lines ok), waiting for Nathan (decision 146 on acceptance). 1 Maccabees' three *Hoc audītō* (10:2, 10:77, 11:23) left to its workstation.
 - 2026-12-17: Nathan: "Apply these changes". 33 Apply lines applied (decision 146; Decision lines filled), gold rebuilt for the 19 books, tests OK, `build … --only site` OK. The finder now gives 116: the 114 left as they are, and Matthew 11:19 *Vēnit, comēdit* and Proverbs 25:11 *māla* flagged the other way, as expected.
+- 00:31 UTC: new window, usage 0%. Reader for Zechariah launched.
+- 00:43 UTC: Zechariah (145 items, 236 ok) applied; edges 11 accepted; 1:3 Apply made unique, 5:3 sōlum dropped (solum, soil); doubled 0; tests OK; site OK; HUMAN 147. The Old Testament's audit is done.
+- 00:43 UTC: Apocrypha begun: 3 Esdras flags (name 4, note 6, note opening 2, paren 12, trace 1), brief written. Usage 12% (line ~4): reader waits.
