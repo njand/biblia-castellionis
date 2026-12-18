@@ -302,7 +302,7 @@ at the cost of clarity.
 | His French name | Added | *Castelliō, Gallicē Sébastien Châteillon* (Buisson I:1–2: Chatillon, Chateillon) |
 | How he learned Hebrew | Unknown: Buisson says "on ne sait comment" (I:246); Renan, in a letter Buisson prints, says he knew it "très bien" (I:316) | *Hebræam linguam quō modō didicerit nescītur, sed eam bene scīvit.* |
 | Who Servetus was | Added | *medicus Hispānus quī Trīnitātem negābat, … Calvīnō īnstante vīvus combustus est* |
-| Book titles | Italics, sentence case (capital only on the first word and proper names), the convention of modern Latin and of Gaffiot. Title case is an English habit and would look foreign in Latin. Inflected titles keep their italics | All titles in italics |
+| Book titles | Italics, sentence case (capital only on the first word and proper names), the convention of modern Latin and of Gaffiot. The Bible's own book names are names, not cited titles: roman, with their nouns capitalized, as the edition's headings and the Nova Vulgata (*Canticum Canticorum*, *Liber Psalmorum*; `data/review/titles-2026-12-18.md`). Inflected titles keep their italics | All titles in italics |
 | *nōn nisi annō 1612 ēditō*: published posthumously? Did Calvin read it? | Yes: 49 years after Castellio's death, 48 after Calvin's (1564). It circulated in manuscript (Zahnd 377 n. 33), but no source says Calvin saw it | *quem manū scrīptum quidem legēbant, sed vīvus ēdere nōn potuit (prīmum excūsus est annō 1612)* |
 | *Bēza* or *Beza* | Short. No dictionary marks it, and French *Bèze* has a short open e. The draft mixed the two | *Beza* throughout |
 | Who Calvin and Beza were | Added in apposition at first mention | Calvin *quī tum Genāvā expulsus ibi vīvēbat*; Beza *Calvīnī discipulum et posteā successōrem* |

@@ -165,7 +165,8 @@ for it; the sentence on the Apocrypha appears only once they are built.
 >   Vandenhoeck & Ruprecht, 2018.
 
 About 1,480 words, about five A5 pages. Book titles are in italics and in sentence case (a capital only for the first
-word and proper names), the convention of modern Latin; a title inflected in a Latin sentence keeps its italics.
+word and proper names), the convention of modern Latin; the Bible's book names, used as names, are roman, their nouns
+capitalized, as the headings (*Canticum Canticōrum*); a title inflected in a Latin sentence keeps its italics.
 Words cited as words (*genium*, *lōtiōnem*, *venit*) are in italics too. *Librī legendī* is a list, one book to a line
 with a hanging indent, in two groups: Castellio's works in modern editions, in the order he wrote them, then
 studies of him, by date. Places of publication as the title pages give them (not Latinized), and modern titles

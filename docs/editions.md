@@ -1267,6 +1267,7 @@ search API's hits (canvas 322). **No page image seen**: everything below is from
   words; and numbers the verses as 1738 does where looked at (4:58–63, 5:23–38, 8:5–9, 9:13–52). So 1738's numbering of 3 Esdras is at
   least 1573's. 1554's hOCR of canvases 273–274 shows no verse numbers (as in Tobit), only marginal line numbers.
 - **Margins 1738 drops**: summaries (1554 *Iosias agit Pascha*) and cross-references (1573 *1. Esdr.2.61* at 5:38, canvas 324).
+- **Two numbers against the Greek, Castellio's own (final audit, 2026-12-18)**: 5:25 *A Merutho 1502* (the Greek and Ezra 2:37 have 1052) and 5:41 *serui & ancillæ 7347* (the Greek and Ezra 2:65 have 7337) are in 1554 (canvas 277, search API: *A' Meru. tho 1502.*, *horum ferui & ancillæ 7347.*) as in 1573, 1738 and 1750 (OCR). Kept, not corrected.
 
 ### 4 Esdras in 1554, 1573 and 1738 (phase 2 notes search, 2026-12-16)
 
@@ -1282,11 +1283,14 @@ the hOCR, unverified on the page.
     1245 ff.); then on 661 *HISTORIAE CONTINVATIO EX IOSEPHO. EX FLAVII IOSEPHI LIBRO IVDAICARVM ANTIQVITATVM Vndecimo: CAPVT vii.* So
     1573's 645–661 is 4 Esdras alone: the "3–4 Esdras (645–660)" of the 2026-11-13 list below is wrong for 3 Esdras, which is at 320–329.
   - **1738**: on the leaf where Malachi ends (1068), as the Malachi section above records.
-- **The *Admonitio*** (the same text in 1554 and 1573, hOCR) says four things:
+- **The *Admonitio*** (the same text in 1554 and 1573; read on the page images 2026-12-18: 1554 canvas 553, 1573 canvas 644)
+  says four things:
   - *Hic liber Latinè tantùm extat*, but in a diction that makes him suspect it went from Hebrew into Greek and then into Latin, or was
     written in Greek *ab Hebraizante*, as the New Testament was;
   - he made it more Latin than the Latin he had (*ne quem hic sermonis dissimilitudo offenderet, & simul vt alicubi esset clarior*);
-  - he joined it to the prophets, *quippe vatem*, so that all are in one body;
+  - he joined it to the prophets, *quippe vatem*, so that all are in one body (1573: *Eum nos … & cum cæteris vatibus,
+    quippe vatem, coniunximus, vt omnes in vno corpore habeantur*; 1554 the same but *cęteris Vatibus*, *uatem*, *ut*,
+    *uno*; *eum* is the book, *hic liber*, so the prophet he means is its author);
   - its author calls it the second, but it is to be called the fourth, as is usual.
 
   **1738 does not print the *Admonitio***: its read lines run from Malachi to *\c 1*. Neither 1738's nor 1750's OCR has *suspicer* or
