@@ -53,6 +53,16 @@ class Conditions(unittest.TestCase):
         self.assertIn("⸢ ⸣  Longiōra quæ Hebræī nōn habent", out)
         self.assertNotIn("⸢", text([NOVUM]))
 
+    def test_the_apocrypha_alone(self):
+        """The Apocrypha's own edition: its marks and notes named, no word left out (2026-12-19,
+        data/review/frt-apocrypha-alone.md); the editions with a Testament keep their own wording."""
+        out = text([APOC])
+        self.assertIn("notās quibus verba ex Græcō aut Vulgātā addita indicāvit", out)
+        self.assertIn("ā textū Græcō discēdunt. Ubi sōla verba Græca adnotantur", out)
+        for selection in ([VETUS, APOC, NOVUM], [VETUS], [NOVUM]):
+            self.assertNotIn("Græcō aut Vulgātā addita", text(selection))
+        self.assertIn("ex Septuāgintā interpretibus aut ex Vulgātā addita", text([VETUS, APOC, NOVUM]))
+
     def test_the_song(self):
         """The sentence on the Song's speakers (Castellio's labels of 1554) only with the Song."""
         song = SimpleNamespace(info=SimpleNamespace(testament="vetus", apocrypha=False, osis="Song"))
@@ -94,6 +104,14 @@ class Markers(unittest.TestCase):
         self.assertIn("\\textsuperscript{a}", tex)
         self.assertIn("{@{}l@{\\hspace{1.2em}}X@{}}", tex)          # the signs never wrap (oblīquæ, 2026-11-16)
         self.assertIn('<h2 id="notae">Notæ</h2>', frontmatter.to_html(blocks))
+
+    def test_reading_list_and_marks_kept_together(self):
+        blocks = self.load("\\id FRT\n\\ip inter “ ” posuī\n\\is2 Opera\n\\ili A\n\\ili B\n\\ili C\n\\ili D\n")
+        tex = frontmatter.to_tex(blocks)
+        self.assertIn("inter ``~'' posuī", tex)                            # the marks never part at a line's end
+        # no break after the first entry or before the last: no entry alone on a page (2026-12-19)
+        self.assertIn("\\LiberLegendus{A}\n\\nopagebreak\\LiberLegendus{B}\n\\LiberLegendus{C}\n"
+                      "\\nopagebreak\\LiberLegendus{D}", tex)
 
 
 class Layout(unittest.TestCase):

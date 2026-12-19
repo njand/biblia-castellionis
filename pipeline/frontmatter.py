@@ -4,7 +4,7 @@ and the reading list, rendered for every format (PDF, EPUB, site, plain text).
 The master uses the USFM introduction markers (\\is1 and \\is2 headings, \\ip paragraphs, \\ipr the signature, \\ili
 the reading list, \\tr \\tc1 \\tc2 the table of signs) with \\it …\\it* for italics, and user markers (USFM's \\z…)
 for what depends on the edition: \\zvt …\\zvt* is kept only when the selection holds Old Testament books, \\znt
-only with the New, \\zboth with both, \\zntonly with the New alone, \\zapoc with the Apocrypha and \\zsong with the Song of Songs (its speakers).
+only with the New, \\zboth with both, \\zntonly with the New alone, \\zaponly with the Apocrypha alone (2026-12-19), \\zapoc with the Apocrypha and \\zsong with the Song of Songs (its speakers).
 Any other marker stops the build, as in publish.parse."""
 
 import html
@@ -16,7 +16,7 @@ from pipeline import latex, paths, publish
 
 PATH = paths.ROOT / "text" / "FRT.usfm"
 MARKERS = {"id", "rem", "is1", "is2", "ip", "ipr", "ili", "tr"}
-CONDITION = re.compile(r"\\z(vt|nt|both|ntonly|apoc|song) (.*?)\\z\1\*", re.S)
+CONDITION = re.compile(r"\\z(vt|nt|both|ntonly|aponly|apoc|song) (.*?)\\z\1\*", re.S)
 ITALIC = re.compile(r"\\it (.*?)\\it\*", re.S)
 
 
@@ -30,8 +30,9 @@ class Block:
 def flags(selected):
     vetus = any(book.info.testament == "vetus" and not book.info.apocrypha for book in selected)
     novum = any(book.info.testament == "novum" for book in selected)
+    apocrypha = any(book.info.apocrypha for book in selected)
     return {"vt": vetus, "nt": novum, "both": vetus and novum, "ntonly": novum and not vetus,
-            "apoc": any(book.info.apocrypha for book in selected),
+            "aponly": apocrypha and not vetus and not novum, "apoc": apocrypha,
             "song": any(getattr(book.info, "osis", "") == "Song" for book in selected)}
 
 
@@ -106,8 +107,9 @@ def sections(blocks):
 # ---------------------------------------------------------------- HTML (site and EPUB)
 
 def html_runs(pieces):
+    # the marks shown alone ("inter “ ” posuī"): a no-break space, so they never part at a line's end (2026-12-19)
     return "".join(f"<i>{html.escape(t, quote=False)}</i>" if italic else html.escape(t, quote=False)
-                   for t, italic in pieces)
+                   for t, italic in pieces).replace("“ ”", "“\u00a0”")
 
 
 def contents_html(blocks, href="", filt=lambda text: text):
@@ -158,7 +160,9 @@ TEX_COMMANDS = r"""
 % books' own title (\LiberTitulus), that page without a running head, one entry in the contents. The sections run
 % on as a book's chapters do, each under a centred heading in small caps, with nothing held back for them: a
 % heading is kept with its paragraph's first two lines (\nopagebreak, \clubpenalty), and the signature with the
-% paragraph before it. The running heads give the front matter's name on every page (Nathan, 2026-11-13).
+% paragraph before it. A reading list's subheading needs room for itself and two entries, and no entry stands alone
+% at a list's start or end (to_tex; 2026-12-19, a book of the list alone on a page; Nathan). The running heads give
+% the front matter's name on every page (Nathan, 2026-11-13).
 \newcommand{\PraefatioNomen}{}
 \makepagestyle{praefatio}
 \makeevenhead{praefatio}{\thepage\hspace{1em}|\hspace{1em}\textsc{\PraefatioNomen}}{}{}
@@ -167,16 +171,18 @@ TEX_COMMANDS = r"""
   \renewcommand{\PraefatioNomen}{#1}\renewcommand{\libernamelong}{#1}\LiberTitulus}
 \newcommand{\Praefatio}[1]{\par\vspace{1.25\baselineskip}%
   {\centering\large\scshape #1\par}\nopagebreak\vspace{.6\baselineskip}\noindent\ignorespaces}
-\newcommand{\PraefatioMinor}[1]{\par\medskip{\centering\itshape #1\par}\nopagebreak\smallskip}
+\newcommand{\PraefatioMinor}[1]{\par\needspace{4\baselineskip}\medskip{\centering\itshape #1\par}\nopagebreak\smallskip}
 \newcommand{\SubscriptioEditoris}[1]{\par\nopagebreak\medskip{\raggedleft\itshape #1\par}}
 \newcommand{\LiberLegendus}[1]{\par{\noindent\hangindent=1.5em\hangafter=1 #1\par}}
-\newcommand{\IndexTitulus}[1]{\addtocontents{toc}{\begin{center}\Large\bfseries #1\end{center}}}
+\newcommand{\IndexTitulus}[1]{\addtocontents{toc}{\protect\IndexSectio{#1}}}
 """
 
 
 def tex_text(text):
     text = re.sub(r"([&%$#_{}])", r"\\\1", text)
     text = latex.unicode_to_latex(text.replace("~", r"\textasciitilde{}").replace("^", r"\textasciicircum{}"))
+    # the marks shown alone ("inter “ ” posuī"): a no-break space between them, so they never part at a line's end
+    text = text.replace("`` ''", "``~''")
     return text.replace("ᵃ", r"\textsuperscript{a}")
 
 
@@ -211,7 +217,11 @@ def to_tex(blocks):
         elif block.kind == "ipr":
             out.append(f"\\SubscriptioEditoris{{{text}}}")
         elif block.kind == "ili":
-            out.append(f"\\LiberLegendus{{{text}}}")
+            # no page break after a list's first entry or before its last: none is left alone on a page
+            runs_on = i > 0 and blocks[i - 1].kind == "ili"
+            second = runs_on and (i < 2 or blocks[i - 2].kind != "ili")
+            last = i + 1 == len(blocks) or blocks[i + 1].kind != "ili"
+            out.append(("\\nopagebreak" if runs_on and (second or last) else "") + f"\\LiberLegendus{{{text}}}")
         else:
             out.append(text + "\n")
         i += 1

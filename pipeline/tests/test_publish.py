@@ -53,6 +53,14 @@ class Model(unittest.TestCase):
         self.assertEqual([b.kind for b in first.blocks], ["p", "q1", "q2", "m", "q1", "b", "q2"])
         self.assertEqual([b.kind for b in second.blocks], ["nb"])
 
+    def test_chapter_zero(self):
+        # Sirach's preface (\c 0) takes no numeral, so its chapter 1 is numbered 1, not 2
+        usfm = ("\\id SIR x\n\\h Ecclesiasticus\n\\mt1 Ecclesiasticus\n\\ms Praefatio\n\\c 0\n\\p\n\\v 1 Cum.\n"
+                "\\c 1\n\\p\n\\v 1 Omnis.\n")
+        tex = latex.to_latex(usfm)
+        self.assertIn("\\Pars{Praefatio}\n\n\\CaputNullum\n\\Versus Cum.\n\n\\Caput\n\\Versus Omnis.", tex)
+        self.assertEqual(tex.count("\\Caput\n"), 1)
+
     def test_part_heading(self):
         # \ms before a \c heads that chapter (the Psalms' PSALMORVM LIBER II.), in every format
         usfm = ("\\id PSA x\n\\h Psalterium\n\\mt1 PSALMORVM\n\\c 1\n\\p\n\\v 1 Beatus.\n"
@@ -281,6 +289,25 @@ class Latex(unittest.TestCase):
         self.assertEqual(document.count("\\begin{document}"), 1)
         self.assertEqual(pdf.tex_escape("50% & _x_"), "50\\% \\& \\_x\\_")
 
+    def test_opening_quote_before_a_verse_number_in_html(self):
+        """Lev 4:1 ends "inquit, “": on the site and in the EPUB a no-break space before 4:2's number (2026-12-19)."""
+        chapter = next(c for c in publish.load(["Lev"])[0].chapters if c.number == 4)
+        for link in (True, False):
+            page = site.chapter_html(chapter, lambda n: f"v{n}", "c4", link)
+            self.assertIn("inquit, “\u00a0<", page)
+            self.assertNotIn("inquit, “ <", page)
+
+    def test_book_latex(self):
+        body = "\\Liber[A]{A}\n\n\n\\Caput\n\\Versus ``Ego,'' inquit, ``\n\\Versus quī" + "\n\nx" * 3000
+        out = pdf.book_latex(body)
+        self.assertIn("inquit, ``\\nobreak\\ \\Versus quī", out)     # never a line ending in “ (Lev 4:1, 2026-12-19)
+        start, stop = out.index("\\FinisPrope"), out.index("\\FinisDesine")
+        self.assertTrue(start < stop)
+        self.assertAlmostEqual(len(out) - start, pdf.TAIL[0], delta=40)   # loosening about a page from the end ...
+        self.assertAlmostEqual(len(out) - stop, pdf.TAIL[1], delta=40)    # ... the last paragraphs left alone
+        short = pdf.book_latex("\\Liber[A]{A}\n\n\n\\Caput\n\\Versus x")
+        self.assertTrue(short.index("\\Liber") < short.index("\\FinisPrope"))   # after \Liber, in a short book
+
     def test_engine_prefers_lualatex(self):
         """LuaLaTeX first (font expansion), then Tectonic, then pdfLaTeX; nothing when no TeX is installed."""
         def which(available):
@@ -300,6 +327,8 @@ class Latex(unittest.TestCase):
         self.assertIn("\\renewcommand{\\Graece}[1]{{\\GraecaFont #1}}", pdf.ADDITIONS)
         self.assertEqual(latex.note_to_latex("Græcē ἀγάπη τῷ"), "Græcē \\Graece{ἀγάπη τῷ}")
         self.assertEqual(latex.note_to_latex("Hebraicē הָאָרֹן, ‘arcæ’"), "Hebraicē \\Hebraice{הָאָרֹן}, `arcæ'")
+        # the elision mark, which neither font has, set as ’ (Heb 3:16; 2026-12-19)
+        self.assertEqual(latex.note_to_latex("ἀλλʼ οὐ"), "\\Graece{ἀλλ’ οὐ}")
 
     def test_document_closes_each_book_without_a_list_of_pages(self):
         selected = publish.load(["Mark", "Rom"])

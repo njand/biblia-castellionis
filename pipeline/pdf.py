@@ -165,9 +165,34 @@ def page_name(url):
     return "…/" + url.rsplit("/", 1)[-1].replace("_", " ")
 
 
-def document(selected, title, version, gutter=None):
-    """The whole .tex file; with `gutter` (an inside margin, e.g. "0.875in"), the print edition."""
+# Where a book's loosening (preamble.tex, \FinisPrope … \FinisDesine) begins and ends, as letters of its LaTeX before
+# the end (a page of two columns holds some 3,800): from about two pages before it to a third of a page,
+# so a last page that would hold only a few lines gets more, and its own paragraphs keep their spacing.
+TAIL = (8000, 1500)
+# An opening quotation mark that ends a verse, before the next verse's number (Lev 4:1 "inquit, “"): TeX could break
+# the line there and leave the mark at its end (Nathan, 2026-12-19). It stays where the USFM puts it, the space after
+# it unbreakable.
+OPENING_QUOTE = re.compile(r"(``|`)\n(?=\\Versus)")
+
+
+def book_latex(body):
+    """A book's LaTeX (latex.to_latex) for the PDF: no line ends with an opening quotation mark, and \\FinisPrope and
+    \\FinisDesine at the paragraph breaks TAIL before its end (or its first, after \\Liber, in a short book)."""
+    body = OPENING_QUOTE.sub(r"\1\\nobreak\\ ", body)
+    breaks = [match.start() for match in re.finditer(r"\n\n", body)]
+
+    def before(letters):
+        return next((at for at in reversed(breaks) if len(body) - at >= letters), breaks[0] if breaks else len(body))
+
+    start, stop = before(TAIL[0]), before(TAIL[1])
+    return body[:start] + "\n\\FinisPrope" + body[start:stop] + "\n\\FinisDesine" + body[stop:]
+
+
+def document(selected, title, version, gutter=None, loosen=()):
+    """The whole .tex file; with `gutter` (an inside margin, e.g. "0.875in"), the print edition. `loosen`: the numbers
+    (in order, from 1) of the books whose last page is to be given more lines (preamble.tex, \\LiberLaxandus)."""
     parts = [preamble(), ADDITIONS, print_layout(gutter) if gutter else "", frontmatter.TEX_COMMANDS,
+             "".join(f"\\LiberLaxandus{{{number}}}\n" for number in sorted(loosen)),
              "\\begin{document}\n\\frontmatter\n\n\\begin{titlingpage}\n\\titleM\n",
              "{\\centering"                       # the selection's name, unless it is the title proper again
              + ("" if title == "Biblia Sacra" else f"\\Large {tex_escape(title)}\\par\\medskip")
@@ -189,7 +214,7 @@ def document(selected, title, version, gutter=None):
             parts.append("\n\\book{" + books.SECTIONS[current] + "}\n")
         usfm = latex.usfm_path(book.info).read_text(encoding="utf-8")
         parts.append(f"\n% ---- {book.info.osis}: generated from text/{book.info.usfm}.usfm\n")
-        parts.append(latex.to_latex(usfm))
+        parts.append(book_latex(latex.to_latex(usfm)))
         parts.append("\\FinisLibri\n")                  # closes the book's columns (preamble.tex)
         for pars, host in partes.get(book.info.osis, ()):   # the KJV's Apocrypha passages, a pointer (decision 152)
             parts.append(f"\\addtocontents{{toc}}{{\\protect\\ParsApocrypha{{{latex.unicode_to_latex(pars.title)}}}"
@@ -232,9 +257,32 @@ def engine(name):
     return []
 
 
+SHORT_END = re.compile(r"^Finis brevis: (\d+) (.*?) \((not )?loosened\)", re.MULTILINE)
+
+
+def compile_tex(commands, folder, stem):
+    """Run TeX until the contents settle (at most four runs): the first run's contents are empty, so its page is
+    shorter, and the front matter's roman page numbers would stay one short (found 2026-11-13: "ii" for "iii").
+    Returns an error message, or None."""
+    toc, previous, runs = folder / f"{stem}.toc", None, 0
+    while True:
+        command = commands[0] if runs < len(commands) else commands[-1]
+        result = subprocess.run(command, cwd=folder, capture_output=True, text=True, encoding="utf-8",
+                                errors="replace")
+        runs += 1
+        if result.returncode:
+            return (f"TeX failed (exit {result.returncode}); see {folder / (stem + '.log')}\n"
+                    + tex_errors(folder / f"{stem}.log", result.stdout + result.stderr))
+        current = toc.read_text(encoding="utf-8", errors="replace") if toc.exists() else None
+        if (runs >= len(commands) and current == previous) or runs >= 4 or len(commands) == 1 and runs == 1:
+            return None
+        previous = current
+
+
 def write(selected, folder, stem, title, version, compile_pdf=True, gutter=None):
     """Write <stem>.tex; compile it if TeX is installed. Returns [paths and messages]. `gutter`: the print edition,
-    with that inside margin (build/print/)."""
+    with that inside margin (build/print/). A book whose last page holds only a few lines once the runs have settled
+    is loosened, and the file compiled again (preamble.tex, \\FinisMetire); one still short is reported."""
     folder.mkdir(parents=True, exist_ok=True)
     tex = folder / f"{stem}.tex"
     tex.write_text(document(selected, title, version, gutter), encoding="utf-8", newline="\n")
@@ -245,28 +293,29 @@ def write(selected, folder, stem, title, version, compile_pdf=True, gutter=None)
     commands = engine(tex.name)
     if not commands:
         return made + ["no TeX install found (lualatex, tectonic or pdflatex): the LaTeX is written, the PDF is not"]
-    # Run again until the contents settle (at most four runs): the first run's contents are empty, so its page is
-    # shorter, and the front matter's roman page numbers would stay one short (found 2026-11-13: "ii" for "iii").
-    toc, previous, runs = folder / f"{stem}.toc", None, 0
-    while commands:
-        command = commands[0] if runs < len(commands) else commands[-1]
-        result = subprocess.run(command, cwd=folder, capture_output=True, text=True, encoding="utf-8",
-                                errors="replace")
-        runs += 1
-        if result.returncode:
-            return made + [f"TeX failed (exit {result.returncode}); see {folder / (stem + '.log')}\n"
-                           + tex_errors(folder / f"{stem}.log", result.stdout + result.stderr)]
-        current = toc.read_text(encoding="utf-8", errors="replace") if toc.exists() else None
-        if (runs >= len(commands) and current == previous) or runs >= 4 or len(commands) == 1 and runs == 1:
-            break
-        previous = current
+    log_path = folder / f"{stem}.log"
+    error = compile_tex(commands, folder, stem)
+    if error:
+        return made + [error]
+    short = SHORT_END.findall(log_path.read_text(encoding="utf-8", errors="replace"))
+    if short:       # the same pages, but for the loosened books' last ones: the contents stay as they are
+        tex.write_text(document(selected, title, version, gutter, {int(number) for number, _, _ in short}),
+                       encoding="utf-8", newline="\n")
+        error = compile_tex(commands[-1:], folder, stem)
+        if error:
+            return made + [error]
     made.append(folder / f"{stem}.pdf")
-    log = (folder / f"{stem}.log").read_text(encoding="utf-8", errors="replace")
+    log = log_path.read_text(encoding="utf-8", errors="replace")
     overfull = len(re.findall(r"^Overfull \\hbox", log, re.MULTILINE))
     underfull = len(re.findall(r"^Underfull \\hbox", log, re.MULTILINE))
     missing = len(re.findall(r"Missing character", log))
     made.append(f"{overfull} overfull lines, {underfull} underfull, {missing} missing characters (from {stem}.log; "
                 f"{pathlib.Path(commands[0][0]).stem})")
+    if short:
+        made.append("last page loosened, being short: " + ", ".join(name for _, name, _ in short))
+    still = [name for _, name, _ in SHORT_END.findall(log)]
+    if still:       # a book's last page still holding only a few lines (preamble.tex, \FinisMetire)
+        made.append("last page still short: " + ", ".join(still))
     pages = re.search(r"Output written on .*?\((\d+) pages?", log, re.DOTALL)
     if gutter and pages:
         count = int(pages.group(1))

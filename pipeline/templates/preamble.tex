@@ -46,6 +46,48 @@
 % whose last page has the note on 15:29; Nathan, 2026-11-20). \clearpage now voids an empty note box first.
 \pretocmd{\@doclearpage}{\ifvoid\footins\else\ifdim\dimexpr\ht\footins+\dp\footins\relax=\z@
     \global\setbox\footins\box\voidb@x\fi\fi}{}{\PackageWarning{castellio}{\string\clearpage\space not patched}}
+% A note goes with its verse (2026-12-19). multicol gathers a page's lines and its notes, splits the lines into the
+% two columns and, when they do not all fit (a column ending a line short for a widow or a chapter's numeral), carries
+% the last lines over to the next page; their notes, already in the page's \footins, stayed behind, at the foot of
+% the page before their verse (18 notes in the whole Bible, found by comparing each page's note letters). Each note's
+% anchor now sets a mark numbering the notes (\Castellio@marks, beside the line it stands in). When lines are carried
+% over, the marks among them say how many of the page's last notes are theirs: those are taken out of \footins and
+% inserted again after the lines, so they are set on the page that has their verse. The columns keep the height
+% they were split to, so that page ends a little short of its foot.
+\newmarks\Castellio@marks
+\newcount\Castellio@nota
+\newbox\Castellio@motae
+\AtBeginDocument{%
+  \let\Castellio@footnote\footnote
+  \renewcommand{\footnote}[1]{\Castellio@footnote{#1}%
+    \global\advance\Castellio@nota\@ne \marks\Castellio@marks{\the\Castellio@nota}}}
+\def\Castellio@notaemotae{%
+  \ifvoid\footins\else
+    \begingroup   % (the whole of the carried lines split off a copy, to read the first and last of their marks)
+      \setbox\z@\copy\@cclv \splitmaxdepth\maxdimen \setbox\tw@\vsplit\z@ to\maxdimen
+      \xdef\Castellio@prima{\splitfirstmarks\Castellio@marks}\xdef\Castellio@ultima{\splitbotmarks\Castellio@marks}%
+    \endgroup
+    \ifx\Castellio@prima\@empty\else
+      \count@\numexpr\Castellio@ultima-\Castellio@prima+\@ne\relax
+      \typeout{Notae motae: \the\count@\space\space(page \thepage)}%
+      \global\setbox\footins\vbox{\unvbox\footins
+        \loop\ifnum\count@>\z@
+          \setbox\z@\lastbox
+          \ifvoid\z@ \count@\z@ \else
+            \global\setbox\Castellio@motae\vbox{\box\z@\unvbox\Castellio@motae}\advance\count@\m@ne \fi
+        \repeat}%
+      \ifdim\dimexpr\ht\footins+\dp\footins\relax=\z@ \global\setbox\footins\box\voidb@x \fi
+    \fi
+  \fi}
+\def\Castellio@notaereinsertae{%
+  \ifvoid\Castellio@motae\else
+    \insert\footins{\floatingpenalty\@MM \splittopskip\footnotesep \splitmaxdepth\dp\strutbox
+      \unvbox\Castellio@motae}%
+  \fi}
+\AtBeginDocument{%   % (multicol is loaded by now)
+  \patchcmd{\multi@column@out}{\ifvoid\@cclv \else \unvbox\@cclv}
+    {\ifvoid\@cclv \else \Castellio@notaemotae \unvbox\@cclv \Castellio@notaereinsertae}{}
+    {\PackageWarning{castellio}{multicol's carried-over lines not patched: their notes may stay behind}}}
 \makeatother
 \usepackage{graphicx}   % \scalebox, for \TitulusMinor
 
@@ -66,7 +108,16 @@
 \newcommand{\GraecumDesinit}{\ensuremath{\urcorner}}
 % In the contents, after a book of the Apocrypha: a passage of a canonical book that the KJV prints there, in italics,
 % with where Castellio set it in place of a page number (pipeline/pdf.py; decision 152).
-\newcommand{\ParsApocrypha}[2]{\par\noindent\hspace*{1.5em}\textit{#1}\hfill{\small #2}\par}
+\newcommand{\ParsApocrypha}[2]{\par\nopagebreak\noindent\hspace*{1.5em}\textit{#1}\hfill{\small #2}\par}
+% A section's heading in the contents (Vetus Fœdus, Librī Apocryphī, Novum Fœdus): never the last thing on a page,
+% but kept with at least two of its books' entries (2026-12-19: Librī Apocryphī alone at the foot of the
+% contents' second page, its books overleaf; Nathan).
+\newcommand{\IndexSectio}[1]{\par\needspace{6\baselineskip}%
+  \begin{center}\Large\bfseries #1\end{center}\nopagebreak}
+% Room in the contents for four-digit page numbers: memoir's 1.55em left the whole Bible's 1000–1557 4pt into the
+% margin (an overfull line each, 2026-12-19).
+\setpnumwidth{2.2em}
+\setrmarg{3.2em}
 
 \setlrmarginsandblock{0.5in}{0.6in}{*}
 \setulmarginsandblock{0.8in}{0.6in}{*}
@@ -112,6 +163,7 @@
     \renewcommand{\libernamelong}{#1}%
     \renewcommand{\libernameshort}{#2}%
     \stepcounter{libercount}%
+    \global\LiberInitium=\value{page}%
     \phantomsection
     \addcontentsline{toc}{chapter}{#2}%
     \thispagestyle{empty}%
@@ -136,7 +188,49 @@
         \end{minipage}}\par
     \end{center}
     \vspace{1.5\baselineskip}}
-\newcommand{\FinisLibri}{\par\end{multicols}}
+\newcommand{\FinisLibri}{\par\end{multicols}\FinisMetire}
+
+% A book's last page holding only a few lines (2026-12-19, Nathan: Joshua 24:33's last two lines alone on a page,
+% the Apocalypse's last three). multicol balances the last page's columns; when the book's tail is a little more than
+% a page, it either took columns up to \maxbalancingoverflow (12pt) too tall, a line into the bottom margin
+% (2 Maccabees 15), or cut a full page and left the rest alone overleaf (Joshua: columns 22pt too tall). No column is
+% now let past the text block, so such a tail always ends on a page of its own; \FinisLibri measures that page and,
+% where its columns hold at most four lines, names the book in the log ("Finis brevis"). pipeline/pdf.py, once the
+% runs have settled, compiles again with those books loosened (\LiberLaxandus): some of the book's last prose (between
+% \FinisPrope and \FinisDesine, which pdf.py sets about two pages, and a third of a page, from its end) is set with
+% \looseness=1, each paragraph a line longer where the spacing allows, which brings lines over to the last page until
+% it is an ordinary short one. Every page before the last is full, so lines added anywhere there go forward; the
+% book's last paragraphs are not loosened, so the last page keeps its usual spacing. (Not \looseness=-1: Joshua 22–24
+% could not give up the three lines it needed. Nor a lower \tolerance for the loosened paragraphs, against multicol's
+% 9999: those that could not meet it were set by the emergency pass, looser still. Nor decided by TeX from its own
+% .aux: the first run, its note letters not yet known, can break a book's pages otherwise than the last, and a book
+% loosened for nothing ran over onto a page of its own: Numbers, Romans.) Poems, a chapter's heads and centred lines
+% are left alone: a line of verse or a heading is never turned over. A book whose last page is still short is named
+% again ("loosened"), and the build reports it.
+\maxbalancingoverflow=0pt
+\newcount\LiberInitium
+\newif\ifFinisLaxus               % paragraphs are being loosened
+\newif\ifFinisLaxatus             % this book is loosened
+\makeatletter
+\newcommand{\LiberLaxandus}[1]{\@namedef{Castellio@laxus@#1}{}}   % (pdf.py: the books' numbers, \libercount)
+\newcommand{\FinisPrope}{\ifcsname Castellio@laxus@\the\c@libercount\endcsname
+    \global\FinisLaxatustrue \global\FinisLaxustrue \fi}
+\newcommand{\FinisDesine}{\global\FinisLaxusfalse}
+\AddToHook{para/begin}{\ifFinisLaxus \ifdim\hsize<\textwidth \ifnum\@listdepth=\z@ \ifInCapite\else
+    \ifdim\gluestretch\rightskip=\z@ \looseness=\@ne \fi\fi\fi\fi\fi}
+% (A page that the book's end left empty measures 0pt: the book filled its last page to the foot.)
+\newcommand{\FinisMetire}{%
+    \penalty\@M      % (the page builder takes the balanced columns in, so \pagetotal measures them)
+    \typeout{Finis libri: \the\c@libercount\space\libernameshort, page \the\c@page\space(from \the\LiberInitium),
+      \the\pagetotal}%
+    \ifnum\c@page>\LiberInitium \ifdim\pagetotal>\z@
+        \ifdim\pagetotal<\dimexpr\topskip+5\baselineskip\relax
+            \typeout{Finis brevis: \the\c@libercount\space\libernameshort\space
+              (\ifFinisLaxatus loosened\else not loosened\fi)}%
+        \fi
+    \fi\fi
+    \global\FinisLaxusfalse \global\FinisLaxatusfalse}
+\makeatother
 
 % A chapter: one blank line before it (none at a book's start), then the drop numeral. Its first paragraph never
 % leaves fewer than three lines at the foot of a column (\clubpenalties, for that paragraph only); a column may
@@ -157,13 +251,19 @@
 \newif\ifInCapite                 % a chapter's head is being set (\Loquens, pdf.py, sets itself accordingly)
 \newif\ifPostPartem               % a \Pars has just been set (\Pars, pdf.py)
 \newif\ifCaput@carmen             % the next poem opens the chapter
+% \CaputNullum (2026-12-19): a chapter 0, Sirach's translator's preface under its \Pars. It has no numeral, so its
+% verse 1 is numbered, and its chapter 1 opens as a book's later chapters do. (Set by \Caput, it had taken the
+% numeral 1, and every chapter of Sirach was set and headed one too high, 51 as "52".)
+\newif\ifCaput@nullum
+\newcommand{\CaputNullum}{\par\global\PostPartemfalse\global\Caput@nullumtrue\setcounter{versuscount}{0}}
 \NewDocumentCommand{\Caput}{s o}{%
     \stepcounter{caputcount}%
     \par
     \ifPostPartem \global\PostPartemfalse
-    \else\ifnum\value{caputcount}>1
+    \else\ifnum\numexpr\value{caputcount}\ifCaput@nullum+1\fi\relax>1
         \vskip 0pt plus 2\baselineskip \penalty0 \vskip 0pt plus -2\baselineskip
         \vspace{\baselineskip}\fi\fi
+    \global\Caput@nullumfalse
     \IfValueT{#2}{{\InCapitetrue \clubpenalties 1 10000 \widowpenalties 1 10000 #2\par}%
         \nobreak\vskip\dimexpr\smallskipamount\relax \global\Caput@caputtrue}%
     \IfBooleanTF{#1}{\global\Caput@carmentrue}{\NumerusCapitis}%
@@ -316,9 +416,11 @@
     \stepcounter{versuscount}%
     \protected@edef\@tempa{\noexpand\CastellioRef{\libernameshort}{\arabic{caputcount}}{\arabic{versuscount}}}%
     \InsertMark{versus}{\unexpanded\expandafter{\@tempa}}%   % \InsertMark expands its text: keep \CastellioRef
-    \ifnum\value{versuscount}=1 \expandafter\ignorespaces\else
-      {\textsuperscript{\theversuscount}}\nobreak\hskip\z@skip\fi%
+    \let\Versus@post\Versus@numerus
+    \ifnum\value{versuscount}=1 \ifCaput@nullum\else\let\Versus@post\ignorespaces\fi\fi
+    \Versus@post
 }
+\def\Versus@numerus{{\textsuperscript{\theversuscount}}\nobreak\hskip\z@skip}
 % (The zero glue after the number lets TeX hyphenate the verse's first word: it hyphenates only a word that follows
 % glue, and Heb 13:2's *Hospitālitātem*, unbroken, ran 10pt into the margin; 2026-11-16.)
 % A verse that stands for a range of the KJV's (\v 12-83: Num 7, the princes' offering given once): numbered
@@ -402,7 +504,7 @@
 \begin{center}
 \printbooktitle{#1}
 \end{center}
-\addtocontents{toc}{\begin{center}\Large\bfseries #1\end{center}}%
+\addtocontents{toc}{\protect\IndexSectio{#1}}%
 \ClearToRecto}
 
 % Poetry: no space above or below a poem, so prose and verse share one line grid; no hyphens inside a line.

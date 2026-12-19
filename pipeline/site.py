@@ -25,6 +25,7 @@ also reads from the file system."""
 import hashlib
 import html
 import json
+import re
 import shutil
 from dataclasses import dataclass
 
@@ -82,6 +83,9 @@ def printed_title(printed, chapter):
     run_on = "" if chapter.number == 1 else " run-on"
     return (f'<span class="as-printed{run_on}" lang="la">{("" if chapter.number == 1 else " ").join(spans)}</span>'
             f'<small class="caput">Caput {chapter.number}</small>')
+
+
+OPENING_QUOTE = re.compile(r"([“‘]) (?=<(?:a|sup|span) (?:class=\"v|id=))")
 
 
 def chapter_html(chapter, verse_id, chapter_id, verse_link=True):
@@ -151,7 +155,9 @@ def chapter_html(chapter, verse_id, chapter_id, verse_link=True):
                 parts.append(esc(value))
         if italic:
             parts.append("</i>")
-        inner = "".join(parts).strip()
+        # an opening quotation mark that ends a verse (Lev 4:1 "inquit, “"): a no-break space before the next verse's
+        # number, so that a line never ends with the mark (as in the PDF, pdf.OPENING_QUOTE; 2026-12-19)
+        inner = OPENING_QUOTE.sub("\\1\u00a0", "".join(parts).strip())
         if block.kind.startswith("q"):
             poem.append(f'<div class="{block.kind}">{inner}</div>')
         else:

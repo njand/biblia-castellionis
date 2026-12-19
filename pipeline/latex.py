@@ -261,7 +261,9 @@ def unicode_to_latex(text):
     return text.replace("⟦", "{[\\kern-.18em[}").replace("⟧", "{]\\kern-.18em]}")
 
 
-GREEK_RUN = re.compile(r"[Ͱ-Ͽἀ-῿]+(?:\s+[Ͱ-Ͽἀ-῿]+)*")
+# (with the elision mark ʼ, U+02BC, Heb 3:16's ἀλλʼ: neither Pagella nor GFS Didot has the glyph, and it went missing;
+# note_to_latex sets it as ’, its usual form in print, which Didot has; 2026-12-19)
+GREEK_RUN = re.compile(r"[Ͱ-Ͽἀ-῿ʼ]+(?:\s+[Ͱ-Ͽἀ-῿ʼ]+)*")
 HEBREW_RUN = re.compile(r"[֐-׿יִ-ﭏ]+(?:\s+[֐-׿יִ-ﭏ]+)*")
 FOREIGN_RUN = re.compile(f"(?P<grc>{GREEK_RUN.pattern})|(?P<he>{HEBREW_RUN.pattern})")
 
@@ -272,7 +274,7 @@ def note_to_latex(text):
     out, at = [], 0
     for match in FOREIGN_RUN.finditer(text):
         out.append(unicode_to_latex(text[at:match.start()]))
-        out.append(f"\\{'Graece' if match.group('grc') else 'Hebraice'}{{{match.group()}}}")
+        out.append(f"\\{'Graece' if match.group('grc') else 'Hebraice'}{{{match.group().replace('ʼ', '’')}}}")
         at = match.end()
     out.append(unicode_to_latex(text[at:]))
     return "".join(out)
@@ -370,6 +372,10 @@ def to_latex(usfm):
         if marker == "c":
             close_poem()
             head = ""
+            if content.strip() == "0":           # Sirach's preface: no numeral (\CaputNullum, preamble.tex)
+                out.append("\n\n\\CaputNullum\n")
+                caput_at, verse, start = None, 0, True
+                continue
             out.append(caput())
             caput_at = len(out) - 1
             verse, start = 0, True
