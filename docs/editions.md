@@ -2160,6 +2160,24 @@ images seen, canvases 519 and 525).
 - **Numbering.** 1573 has four chapters (*CAPVT IIII.* at *Aduentat enim dies*, canvas 644) and sets 1:3 at *Atqui Iacobum amaui* (canvas 643), as 1738. 1554 has *CAPVT III* at *Ego mittam* (canvas 552) and the OCR reads *CAPVT III.* again before *Aduentat enim dies* (canvas 553), presumably IIII (not seen on the page).
 - No *G.*, *L.* or *H.* marks in Malachi (1738; none seen in 1573's OCR).
 
+### 1738's long ſ read again, and names spelled two ways (seen 2026-12-19)
+
+- **1738 prints ſ where the read lines had f** (`data/review/longs-orig-fixes.md`; each word enlarged from
+  `sources/archive/crops/1738-page-<leaf>.jpg`, compared with a sure ſ and f nearby): Ezekiel 22:15 *ſordibus* (leaf 967),
+  24:6 *ſorte* (970), 30:23 *ſauciorum* (977), 35:8 *ſauciis* (982); Sirach 36:28 *conſidenti* (805); 4 Esdras 14:31 *ſorte*
+  (1091); 1 Maccabees 1:7 *adſectatores* (1096); 1 Samuel 16:15 *adſectatores* (339). So 1738 agrees with 1554 and 1573 at each
+  place checked there (Sirach 36:28, 4 Esdras 14:31, 1 Maccabees 1:7): these were the readers' slips, not 1738's.
+- **And ff where the read lines had ſſ**: Ezekiel 24:4 *offas* twice (leaf 970), the ligature's crossbar through both stems.
+- **Not decidable on this scan**: Ezekiel 35:15 *ſias* or *fias* (leaf 982, the letter joined to the i); `text/orig/` keeps
+  *sias* until another copy is seen.
+- **Names in two forms, in Castellio's own editions** (MDZ hOCR, searched 2026-12-19; not seen as images): 1573 has 1 Macc
+  *Ioppem* (canvas 687) beside *Ioppen*, *Iaribi* at 14:29 (canvas 686) beside *Ioaribo* at 2:1 (670), *Chasleu* in 2 Macc 1
+  (688) beside *Casleu* (696), and 2 Macc 14:19 *Matthathiam* (canvas 700, divided *Mattha-thiam*) where 1554 has *Mattathiam*
+  (canvas 605): there 1738 follows 1573. 1554 has 1 Macc *Carnaim* (580) and *Carnai* (581), and *Chasleu* (593–594). Judith
+  4:5 *Betomæſtæ* (1554 canvas 292, 1573 canvas 340) beside 15:5 *Batomaſthaim* (1554 canvas 299) or *Betomaſthaim* (1573
+  canvas 347; 1738 *Bætomasthaim*). Ezekiel 47:17 *Hazarenon* and 48:1 *Hazerenane* in both (1573 canvases 599–600, 1554
+  515–516). The edition keeps every form (`data/review/audit-open-questions.md`).
+
 ### What the 1573 edition says about itself
 
 Read 2026-11-06 in the BSB copy (MDZ bsb10141277: OCR of canvases 1–24, 740–750 and 961–1026; canvas 8 on the page image).
