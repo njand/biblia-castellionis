@@ -732,3 +732,54 @@ save after each chapter; three-line reply).
 - 00:31 UTC: new window, usage 0%. Reader for Zechariah launched.
 - 00:43 UTC: Zechariah (145 items, 236 ok) applied; edges 11 accepted; 1:3 Apply made unique, 5:3 sōlum dropped (solum, soil); doubled 0; tests OK; site OK; HUMAN 147. The Old Testament's audit is done.
 - 00:43 UTC: Apocrypha begun: 3 Esdras flags (name 4, note 6, note opening 2, paren 12, trace 1), brief written. Usage 12% (line ~4): reader waits.
+- 01:25 UTC: usage 27% (line 17; other sessions). 3 Esdras waits; hourly checks.
+- 02:25 UTC: usage 47% (line 36; other sessions). 3 Esdras waits for the 05:30 reset.
+- 05:30 UTC: new window, usage 0%. Reader for 3 Esdras launched.
+- 05:43 UTC: 3 Esdras (35 items, 44 ok) applied; edges 21 accepted (new note 5:52); 1554 canvas 277 has 1502 and 7347 (kept, editions.md); doubled 0; tests OK; site OK; HUMAN 148.
+- 05:44 UTC: Tobit flags (name 3, note 5, note opening 1, paren 13, trace 7), brief written (decision 93's parentheses kept). Usage 20% (line ~4): reader waits.
+- 06:45 UTC: usage 48% (line 24; other sessions). Tobit waits for the 10:30 reset.
+- 10:30 UTC: new window, usage 0%. Reader for Tobit launched.
+- 10:43 UTC: Tobit (82 items, 99 ok) applied; edges 7 accepted; rz 2:1 apparāvissem (its dropped \p restored, tob-audit-p2-1.md); adp-assimilation.md 17 forms in 13 books applied (Num 22:25 adpressit changed in error and restored, decision 89); doubled 0; tests OK; site OK; HUMAN 149.
+- 10:46 UTC: usage 17% (line ~5). Judith next; check at ~11:50.
+- 11:47 UTC: usage 44% (line 24; other sessions). Judith flags (note 2, paren 7, trace 4), brief written; reader waits for the 15:30 reset.
+- 15:29 UTC: Nathan: "Continue now". Judith reader launched (5-hour window at 97%, resetting 15:30).
+- 15:50 UTC: Judith done: 39 items (34 high, 5 edge, all accepted), applied; 1:1 count 103 → 128; checks 0, tests OK, site built. HUMAN row 151.
+- 15:52 UTC: usage 10% (line 7%). Wisdom flags (note 2, paren 5, trace 2), brief written; reader waits for the line (about 16:15).
+- 16:04 UTC: usage 34% (line 11%; other sessions). Wisdom's reader waits until about 17:30.
+- 17:30 UTC: usage 82% (line 38%; other sessions). Wisdom's reader waits for the 20:30 reset.
+- 20:25 UTC: Nathan: "Continue now". Wisdom reader launched (window at 93%, resetting 20:30).
+- 20:50 UTC: Wisdom done: 24 items (8 high + 19:2 Claude's, 15 edge, all accepted), applied; 19:2 eōsdem from 1554 canvas 395; checks 0, tests OK, site built. HUMAN row 153.
+- 20:58 UTC: Wisdom committed to the log; Sirach flags (after ? 2, name 1, note 2, paren 60, trace 14), one brief for three readers in turn (0–17, 18–34, 35–51). Usage 6% at 20:35.
+- 21:05 UTC: usage 23% (line 11%; other sessions). Sirach reader 1 waits until about 22:00.
+- 22:00 UTC: usage 47% (line 28%; other sessions). Sirach reader 1 waits until about 23:15.
+- 23:15 UTC: usage 67% (line 52%; other sessions). Sirach reader 1 waits until about 00:20.
+- 00:20 UTC: usage 88% (line 73%; other sessions). Sirach reader 1 waits for the 01:30 reset.
+- 01:27 UTC: Nathan: "Continue now". Sirach reader 1 (0–17) launched.
+- 01:37 UTC: Sirach reader 1 done (8 rows; 1:1 count 234 → 266); Claude's rows 8:4 lignīs and 11:11 labōret, 1554 canvases 399 and 401 seen. Usage 5%; reader 2 (18–34) at about 02:02.
+- 02:02 UTC: usage 13% (line 10%). Reader 2 at about 02:27.
+- 02:27 UTC: usage 18% (line 18%). Reader 2 at about 02:43.
+- 02:36 UTC: Nathan: "Continue now". Sirach reader 2 (18–34) launched.
+- 02:46 UTC: Sirach reader 2 done (19 rows: 16 slips, 3 edge; 30:10 īnfrendeās kept, the collateral īnfrendeō; fidēj- unmarked in 12 settled places, for Nathan). Usage 29% (line 24%); reader 3 (35–51) at about 03:17.
+- 03:17 UTC: usage 43% (line 34%; other sessions). Reader 3 at about 04:02.
+- 04:02 UTC: usage 62% (line 48%; other sessions). Reader 3 at about 05:02, else after the 06:30 reset.
+- 05:03 UTC: hold; usage 80% (line 67%; other sessions). Sirach reader 3 after the 06:30 reset.
+- 06:31 UTC: window reset (usage 0%); Sirach reader 3 (chapters 35–51) launched.
+- 06:55 UTC: Sirach done: sir-audit.md 33 items applied (7 edges accepted); 36:28 cōnsīdentī checked on 1554 canvas 413. HUMAN row 154. Next: Letter of Jeremiah and Baruch.
+- 06:40 UTC: Letter of Jeremiah and Baruch prepared (flags: EpJer after ? 3, note 2; Bar after ? 1, note 3, paren 2, trace 1; brief_epjer_bar.md, one reader). Hold: usage 11% at 06:38 (window 06:30–11:30; other sessions). Launch when the line allows.
+- 07:19 UTC: hold; usage 21% (line 16%; other sessions). Check again at about 08:20.
+- 12:53 UTC: Nathan: "Continue"; Letter of Jeremiah and Baruch reader launched.
+- 13:00 UTC: Letter of Jeremiah and Baruch done: epjer-audit.md 4, bar-audit.md 11 items applied (13 edges accepted). Next: Susanna and Bel.
+- 13:01 UTC: Susanna and Bel prepared (flags: Sus note 2, paren 1; Bel note 1, paren 3; brief_sus_bel.md, one reader). Hold: usage 8% at 13:01 (window 12:50–17:50). Launch at about 13:35.
+- 13:32 UTC: hold; usage 14% (line 13%). Launch at about 13:55.
+- 13:55 UTC: usage 14% (line 21%); Susanna and Bel reader launched.
+- 14:00 UTC: Susanna and Bel done: sus-audit.md 12, bel-audit.md 12 items applied (5 edges accepted). Next: 4 Esdras.
+- 14:01 UTC: 4 Esdras prepared (flags: after ? 2, note 8, paren 10, trace 12; brief_2esd.md, two readers 1–8, 9–16); usage 17% at 14:01 (line 22%); reader 1 launched.
+- 14:10 UTC: 4 Esdras reader 1 done (24 rows: 14 high, 10 edge; 1:40 Aggæī kept, decided in phase 2). Usage 20% (line 25%); reader 2 (9–16) launched.
+- 14:21 UTC: 4 Esdras done: 2esd-audit.md 41 items applied (19 edges accepted); 14:31 sorte seen on 1573 canvas 658. Next: 1 Maccabees.
+- 14:21 UTC: 1 Maccabees prepared (flags: name 15, note 7, note opening 1, paren 13, trace 14; brief_1macc.md, two readers 1–8, 9–16); usage 24% at 14:22 (line 29%); reader 1 launched.
+- 14:36 UTC: 1 Maccabees reader 1 done (19 rows); 1:7 adsectātōrēs seen on 1573 canvas 669 (1554 hOCR canvas 575 the same); 4:10 memores este kept (1573 hOCR). Hold: usage 30% (line 33%). Reader 2 at about 14:52.
+- 14:51 UTC: usage 30% (line 35%); 1 Maccabees reader 2 (9–16) launched.
+- 15:01 UTC: 1 Maccabees done: 1macc-audit.md 29 items applied (16 edges accepted); 9:36 Medaba ingreſsi kept (1573 hOCR canvas 679). Next: 2 Maccabees, the last book.
+- 15:01 UTC: 2 Maccabees prepared (flags: name 5, note 4, note opening 1, paren 18, trace 24; brief_2macc.md, two readers 1–7, 8–15); usage 34% at 15:02 (line 42%); reader 1 launched.
+- 15:10 UTC: 2 Maccabees reader 1 done (21 rows: 11 high, 10 edge). Usage 38% (line 45%); reader 2 (8–15) launched.
+- 15:20 UTC: 2 Maccabees done: 2macc-audit.md 43 items applied (18 edges accepted); 8:6 and 10:35 kept (1573/1554 hOCR). The Apocrypha's audit complete.

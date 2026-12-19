@@ -1,0 +1,20 @@
+id	kinds	confidence	usfm	reason
+Sir.19.25	punct	high	\q1 \v 25 Est improbitāte præditus dēmissus ac trīstis, \q2 cujus pectus fraude refertum est, \q2 faciem tegēns et surdum sē simulāns;	2.4 no comma before et joining two participle phrases of one subject
+Sir.23.9	form	high	\q1 \v 9 Jūrījūrandō tuum ōs nē adsuēfacitō; \q2 nam multī cāsus in eō sunt;	S: dative jūrī (W iūrīiūrandō); 1738 Iuriiurando (leaf 792 col 1 line 94)
+Sir.23.11	form	high	\q1 \v 11 Ut enim vāpulāns adsiduē servus nōn caret vībīcibus, \q2 ita quī semper dējerat, et Deum nōminat, nōn est ā peccātō pūrus.	S: Gaffiot dējĕrō; 1738 deierat (leaf 793 col 0 line 6)
+Sir.24.1	form	high	\q1 \v 1 Sapientia sē ipsam commendat, \q2 et inter suōs glōriātur.	S: 1738 seipsam joined; the text elsewhere sē ipsum (68), mē ipsam
+Sir.24.20	form	edge	\q1 \v 20 Ut cinnamōmum et aspalathus arōmaticum odōrem dedī, \q2 et ut eximia myrrha suāvī odōre fragrāvī,	Gaffiot cinnamōmum; the settled text has cinnamōm- in Exod, Prov, Song, Rev; edge (1738 spelling, W knows cinamōmum)
+Sir.25.33	form	high	\q1 \v 33 abscinde eam ā tuō corpore, \q2 āmandā ac repudiā, \q2 nē tē semper abūtātur.	S: imperative repudiā beside āmandā
+Sir.26.19	form	high	\q1 \v 19 Multiplex grātia est mulier pudīca et fidēlis, \q2 nec ūllā rē dignē rependī potest ejus animī continentia.	S: ūllus, as ūllīus 18:8
+Sir.28.28	form	high	\q1 \v 28 Spīnīs aurēs tuās circumsæpītō, \q2 et linguam nēquam audīre nōlī, \q2 et ōrī tuō forēs et auribus serās facitō.	S: sæpiō (decision 18), as circumsæptus 23:26; 1738 circumsepito (leaf 798 col 0 line 41)
+Sir.29.6	punct	high	\q1 \v 6 Īdem, dum solvendum erit, diem extrahet, \q2 et ægrō sermōne fremēns respondēbit, tempusque causābitur.	2.4 dum clause marked off both sides
+Sir.29.7	form	edge	\q1 \v 7 Quod sī solvendō sit, tergiversābitur sēdulō; \q2 dīmidium vix adferet, idque prō repertīciō dūcet.	S?: 1738 repertitio, no source knows it; Gaffiot rĕpertīcĭus (windfall, Greek εὕρεμα); unmacronized in the text; edge (or keep -titio and mark repertītiō)
+Sir.29.25	punct	edge	\q1 \v 25 Improbus, contrā Dominī præcepta faciēns, ad malās fidejussiōnēs dēlābitur,	2.4 participle phrase marked off both sides; edge (Improbus … faciēns may be read as one noun phrase)
+Sir.29.35	form	high	\q1 \v 35 Gravia sunt hæc hominī cordātō: \q2 objectātiō domūs et crēditōris convīcium.	S: genitive domūs (Greek ὀνειδισμὸς οἰκίας)
+Sir.30.9	form	high	\q1 \v 9 Lactā fīlium, tē stupefaciet; \q2 collūde cum eō, tē torquēbit.	S: imperative lactā (Gaffiot lactō)
+Sir.30.16	form	high	\q1 \v 16 Nūllæ meliōrēs sunt dīvitiæ quam sānitās corporis; \q2 nec ūlla voluptās major quam animī lætitia.	S: ūllus
+Sir.30.24	form	high	\q1 \v 24 Amā tuam ipsīus animam, acceptus Deō, \q2 ejusque sānctimōniā sōlāre tuum animum, \q2 et mærōrem ā tē procul āmovē.	S: imperative amā
+Sir.30.25	form	high	\q2 \v 25 Multōs enim mæror interēmit, \q2 nec ūlla in eō ūtilitās est.	S: ūllus
+Sir.32.23	form	high	\q1 \v 23 Neque per impedītam viam ingredere, \q2 nē in petricōsīs offendās; \q1 neque plānæ viæ cōnfīde, \q2 et ā tuīs līberīs cavē, \q2 et tuōs famulōs observā.	S: unmacronized; Castellio's -ōsus adjective, ablative plural -īs (no source knows the word)
+Sir.33.17	form	high	\q1 \v 17 Cōnsīderāte nōn sōlī mihi labōrāsse mē, \q2 sed omnibus discendī cupidīs.	S: sōlus, as 24:47 nōn sōlī mihi
+Sir.34.20	form	high	\q2 \v 20 sed sōlīs integritātis jūstitiæque viam tenentibus adest Dominus.	S: dative plural of sōlus with tenentibus (sōlis is of sōl)

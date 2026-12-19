@@ -1,0 +1,4 @@
+id	kinds	confidence	usfm	reason
+Sir.8.4	form	high	\q1 \v 4 Nē pugnā cum homine linguācī, \q2 nēve ejus ignem lignīs cōnfercītō.	slip: 1738 linguis (leaf 779, col 1, line 42; 1750 the same) for lignis; 1554 prints ignē lignis confercito (canvas 399, image seen), the Greek ξύλα, the Vulgate ligna
+Sir.11.11	form	high	\q1 \v 11 Est, quī labōret et mōliātur et satagat, \q2 quī tamen tantō magis indiget.	slip: 1738 laborat (leaf 782, col 0, line 26) among subjunctives; 1554 prints Est qui laboret, & moliat, & satagat (canvas 401, image seen)
+Sir.36.28	form	high	\q2 \v 28 Quis item hominī nōn habentī nīdum et ubicumque advesperāverit, cōnsīdentī?	slip: long s read as f; 1738 confidenti in the read lines (leaf 805, col 0, line 22; page not re-read); 1554 prints conſidenti (canvas 413, image seen), the Greek καταλύοντι, lodging

@@ -1327,6 +1327,10 @@ the hOCR, unverified on the page.
   - **1554** has no verse numbers, only marginal line counts.
 - **Margins 1738 drops**: cross-references (1573 *1. Esdr. 7.1.*, *Exod. 16.13.*, *Psal.105.39*; 1554 *Esd.7*, *Exo.14*) and
   side-heads (1573 *Exprobrat Dominus Iudæis sua in eos beneficia*, *Decem tribus à Salmanasare in Assyriam translatæ*).
+- **14:31 *sorte* and 9:7 *credideritis* (final audit, 2026-12-19).** 14:31: 1573 (canvas 658, **image seen**) prints *Sionia terra
+  ſorte data*, a long s with no crossbar beside the f of *fo-/ret* on the same line; 1738's read lines have *forte* (leaf 1091; the page
+  not re-read); the edited text takes *sorte*, "by lot" (the old Latin *in sortem*). 9:7: 1573 (canvas 653, hOCR only) prints *fide, qua
+  credideritis*, as 1738; kept (`data/review/2esd-audit.md`).
 
 ### 2 Maccabees in 1738 (phase 1, 2026-12-17)
 
@@ -1395,6 +1399,10 @@ head.
   own 14:9, kept (decision 90; `2macc1-15-edition.md`).
 - **The BSB copy of 1573** has a later owner's handwriting in the margins of canvas 698 at 12:43–46 (*An sit orandum pro Mortuis?* and a
   Protestant answer, *De Oratione verò pro defunctis verbum & mandatum Dei non extat …*; image): not Castellio's.
+- **8:6 and 10:35 (final audit, 2026-12-19; hOCR only, not seen on the page).** 8:6 *& oppida, viroſq; de improuiſo aggrediens* (1573
+  canvas 694; 1554 canvas 599 *oppida uiros*), as 1738, where the Greek has towns and villages. 10:35 *illuceſcente vigeſimo quinto die*
+  (1573 canvas 696; 1554 canvas 602), as 1738: the Greek's twenty young men at dawn of the fifth day read as a date, against his own
+  four days in 10:33. Both kept (`data/review/2macc-audit.md`).
 
 ### Tobit in 1738 (phase 1, 2026-12-09)
 
@@ -1538,6 +1546,7 @@ From the notes reader (`data/review/wis1-19-phase2/notes.md` §A, §D). 1554 = M
 - **Verse numbers and the chapter seam.** 1573's are 1738's where looked at (1:9–16, 2:5–9, 2:23, 4:3–4, 5:14–15, 6:2, 6:10, 7:24–30,
   8:13–17, 11:4, 17:6–7); 1573 too ends chapter 7 with the Vulgate's and the Greek's 8:1 (*quin ea ab extremo ad extremum valentior
   pertingat*, its 7:30; canvas 451).
+- **19:2 *eosdem*** (final audit, 2026-12-18; page image seen): 1554 prints *& ſtudiosè deduxiſſent, eoſdem pœnitentes perſequerent.* (canvas 395); 1738 *eodem pœni-/tentes persequerentur.* (leaf 771, column 1, line 61), a dropped *s*, corrected in the edited text to *eōsdem*. Wikisource also reads *eosdem*. 1554's *persequerent* against 1738's *persequerentur* not looked into.
 
 ### Sirach in 1738 (phase 1 transcription, 2026-12-13)
 
@@ -1685,6 +1694,10 @@ from 1554 and 1573 is from the hOCR, unverified on the page.
 - **Verse numbers**: **1573** numbers the verses as 1738 where looked at (1:12–25, 1:62–64, 8:3–11, 9:34–39, 12:48–52, 13:52–54, 14:28),
   except that it begins 3:50 at *Quid his faciemus?* (canvas 672), where 1738's read lines begin it at *conquerebantur*. **1554** has none,
   only marginal line counts.
+- **1:7, 4:10, 9:36 (final audit, 2026-12-19).** 1:7: 1573 (canvas 669, **image seen**) prints *aſſectatores ſuos*, the doubled
+  long s without a crossbar; 1554's hOCR has *aſſectatores* (canvas 575); 1738's read lines have *adfectatores* (leaf 1096; the page not
+  re-read); the edited text takes *adsectātōrēs*. 4:10 *memores eſte* (1573 canvas 673) and 9:36 *Medaba ingreſsi* (canvas 679), hOCR
+  only, are Castellio's, as 1738, against the Greek; kept (`data/review/1macc-audit.md`).
 
 ### Susanna and Bel in 1554, 1573 and 1738 (phase 2 notes search, 2026-12-14)
 
@@ -1759,6 +1772,12 @@ From the notes reader (`data/review/sir1-51-phase2/notes.md` §A, §C–§E). 15
   it on in lower case.
 - **Verse numbers**: 1573's are 1738's where looked at (1:2–13, 3:4–7, 17:29–31, 24:39–43, 29:14–16, 38:34–38, 50:27–32); 1554 prints
   none in the text.
+- **8:4, 11:11 and 36:28 (final audit, 2026-12-18; images seen).** 8:4: 1554 (canvas 399) prints *ignē lignis confercito* (margin *b.
+  loquacitatem*; the Greek *ξύλα*), where 1738 (leaf 779) and 1750 print *linguis*, a printer's slip; the edited text takes *lignīs*.
+  11:11: 1554 (canvas 401) prints *Est qui laboret, & moliat, & sat-agat*, the subjunctive, where 1738 (leaf 782) prints *laborat*
+  among the subjunctives; the edited text takes *labōret*. 36:28: 1554 (canvas 413) prints *conſidenti* (Greek *καταλύοντι*,
+  lodging), where 1738's read lines have *confidenti* (leaf 805; the page not re-read); the edited text takes *cōnsīdentī*
+  (`data/review/sir-audit.md`).
 
 ### Proverbs in 1738, 1554 and 1573 (phase 2 notes search, 2026-12-02)
 

@@ -1,0 +1,13 @@
+id	kinds	confidence	usfm	reason
+Sus.1.5	para	edge	\p \v 5 Quōdam autem annō creātī sunt jūdicēs duo dē populō seniōrēs, dē quibus locūtus est Dominus, cum ait injūstitiam Babylōne ortam esse ā seniōribus jūdicibus, quī populum regere vidērentur.	2.7 the story turns from Joakim's household to the two judges; NRSVue breaks here (edge)
+Sus.1.10	punct	high	\v 10 Cumque ambō eam dēperīrent, suam tamen ægritūdinem inter sēsē nōn indicābant,	2.2/2.3 verse-final colon before the dependent quippe quōs pudēret (11) → comma
+Sus.1.16	punct	high	\v 16 et cum illīc nūllus esset præter duōs seniōrēs latentēs et eam observantēs,	2.4 no comma before et joining two participles of one noun
+Sus.1.18	punct	high	\v 18 Illæ dictō ejus pārēbant, et clausō hortōrum ōstiō, per postīcum, quod erat ad latus, ad petenda ea, quæ erant jussæ, exiērunt, neque seniōrēs advertērunt, quippe occultōs.	2.4 no comma after et before the ablative absolute
+Sus.1.28	punct	high	\p \v 28 Postrīdiē cum convēnisset populus ad virum ejus Jōācimum, præstō fuērunt duo illī seniōrēs, nefāria mente plēnī et mortem Sūsannæ studentēs,	2.4 no comma before et joining the two phrases of one apposition
+Sus.1.36	slip	high	\v 36 “Cum nōs in hortīs solī deambulārēmus, hæc cum duābus ancillīs ingressa est, iīsque, clausā hortōrum jānuā, āmandātīs,	S: ablative absolute iīs … āmandātīs, ablative plural -īs (āmandātis is only the 2nd pl. present); macron slip from phase 2
+Sus.1.46	slip	high	\v 46 quī magnā vōce exclāmāvit in hunc modum: “In hujus sanguine ego mē extrā omnem culpam pōnō.”	S: ablative magnā vōce (42× so in the settled text; here and Bel 17 the only magna vōce)
+Sus.1.47	punct	high	\p \v 47 Ad eum cum ūniversus populus sēsē convertisset, et quidnam dīceret, rogāvisset, ipse, in mediō eōrum stāns, ita fātus est:	2.4 no comma after et before the nested indirect question
+Sus.1.48	punct	high	\v 48 “Itane stultī estis, Isrāēlītæ, ut neque quæstiōne habitā neque vēritāte compertā, condemnāveritis Isrāēlītidem?	2.4 no comma after ut before the ablative absolutes; ruling 4B neque … neque short phrases
+Sus.1.52	para	edge	\p \v 52 Deinde, illīs disjūnctīs, alterum ēvocat, et sīc adloquitur: “Vetule veterātor, nunc tua tē scelera petunt, quæ faciēbās anteā,	2.7 Daniel's examination begins (Deinde); NRSVue breaks here (edge)
+Sus.1.53	punct	high	\v 53 cum īnsontibus condemnandīs et sontibus absolvendīs, inīqua jūdicia facerēs, Dominō īnsontem et jūstum interficī vetante.	2.4 no comma after cum before the nested ablative phrase
+Sus.1.63	punct	high	\p \v 63 Helcīās autem et ejus uxor Deum dē fīliā suā Sūsannā laudāvērunt, ūnā cum ejus virō Jōācimō et cognātīs omnibus, quod in eā nūllīus reī fuisset dēprehēnsa turpitūdō.	2.4 no comma between the compound subject (A et B) and its verb
