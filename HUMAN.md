@@ -2,6 +2,33 @@
 
 ## Now
 
+- **Every footnote audited again** (2026-12-19, your request, the Latin read for calques): `data/review/notes-audit-2.md`,
+  138 items, **all accepted and applied** (your "Accept all", 2026-12-19; 38 books' `text/` and gold changed, tests
+  pass). All 483 notes; claims checked by two readers
+  (`notes-audit-2/claims-*.md`), the quoted Hebrew and Greek against the WLC, LXX, SBLGNT and TR. §1 nine claims
+  corrected (1 Chr 4:41 *ut Vulgāta*, Hos 13:14's "Greek" that was Castellio's, Tobit's and Judith's mark counts …);
+  §2–3 errors and calques (*Castelliō est* for "is Castellio's", *Syrus*, *nōtat*, *Ītalicē* …); §4 the 97 *Hebraicē nōn
+  est* → *in Hebræō nōn est*; §5 one form for one thing; §6 Gen 44:2's note restored, and Matt 1:8 *Ozīās est
+  Āzarīās* added. Uncommitted.
+
+- **The PDFs' layout audited and fixed** (2026-12-19, your request): every line of the four PDFs checked from the
+  words' positions (`pdftotext -bbox`). Fixed in `pipeline/pdf.py`, `templates/preamble.tex`, `frontmatter.py`, `latex.py`:
+  an opening “ at a line's end (19 verses end with one before the next verse's number; Lev 4:1 and Exod 31:1 broke there);
+  a section's heading alone at the foot of the contents (*Librī Apocryphī*); the contents' four-digit page numbers 4pt into
+  the margin (41 overfull lines); the reading list (an entry can no longer stand alone on a page); 18 footnotes set on the
+  page before their verse (multicol carried the lines over and left the note); books' last pages of two or three lines
+  (Joshua, 3 Esdras, Colossians, the Apocalypse) or with a line in the bottom margin (2 Maccabees), now given more
+  lines by loosening some paragraphs before them; Heb 3:16's Greek elision mark ʼ, missing from both fonts, set as ’.
+  The Apocrypha's own edition lost a word in two sentences of the front matter (`text/FRT.usfm` had wording for the
+  Old and New only): now *ex Græcō aut Vulgātā*, *ā textū Græcō*, *verba Græca* under a new `\zaponly` marker, the
+  other three editions unchanged (your "Apply as drafted"; `data/review/frt-apocrypha-alone.md`). Then (your "Go
+  ahead"): the same opening “ kept with its verse on the site and in the EPUBs (`site.py`; 19 verses, none left); Sirach's
+  chapter numerals and running heads in the PDFs one too high, the preface (`\c 0`) having taken the numeral 1 (now
+  `\CaputNullum`, no numeral; 51:32, not "52:32"). Everything rebuilt (site, EPUBs, PDFs, TXT, the PDFs for binding):
+  0 overfull lines, 0 missing characters. **Left:** in the PDF for binding Sirach's last verse line (51:32b) stands
+  alone on p. 1344. Its tail is verse, which is never turned over; tightening its lines gained nothing, and the only fix
+  found, `\enlargethispage` on p. 1343, runs that page two lines into the bottom margin. Yours to choose. Not committed.
+
 - **The audit's second pass applied** (2026-12-17, your "Apply these changes"; decision 146): 33 macron changes in 19
   books from the length-only homograph finder (`docs/audit-plan.md` §6, `data/review/<osis>-quantity.md`); gold rebuilt,
   tests OK, the site builds. 1 Maccabees is the other workstation's and was not touched: its 10:2, 10:77, 11:23 *Hoc audītō*
