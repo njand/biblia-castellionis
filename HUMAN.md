@@ -27,9 +27,10 @@
   `\CaputNullum`, no numeral; 51:32, not "52:32"). Everything rebuilt (site, EPUBs, PDFs, TXT, the PDFs for binding):
   0 overfull lines, 0 missing characters. In the PDF for binding Sirach's last verse line (51:32b) stood alone on a
   page: its tail is verse, never turned over, and tightening its lines or its preface gained nothing. Now (your "Add the
-  fallback") a book still short once loosened is compiled again with `\LiberFindendus`: in its last pages a wrapped
-  verse line may split between columns. Sirach now ends full on p. 1331 (1,714 pages, contents settled), at the cost of
-  four such splits on pp. 1328–1331 (49:16, 50:15, 50:22, 51:22). Not committed.
+  fallback", then "Ok" to narrowing it) a book still short once loosened is compiled again with `\LiberFindendus`: in
+  about its last page (`\FinisFinde`, `pdf.SPLIT`) a wrapped verse line may split between columns; if still short, the
+  same over its loosened stretch (`\LiberLateFindendus`). Sirach now ends full on p. 1331 (1,714 pages, contents
+  settled), with one such split: 50:29's second half opens p. 1330 (the wide stretch alone had made four). Committed (edcb7db, 77b36bb).
 
 - **The audit's second pass applied** (2026-12-17, your "Apply these changes"; decision 146): 33 macron changes in 19
   books from the length-only homograph finder (`docs/audit-plan.md` §6, `data/review/<osis>-quantity.md`); gold rebuilt,
