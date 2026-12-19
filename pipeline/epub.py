@@ -182,12 +182,16 @@ def nav_xhtml(selected, front=()):
 
 
 def ncx(selected, uid, title, front=()):
-    points, order = [], 0
+    points, order, ids = [], 0, 0
+    played = {}         # a target already listed keeps its playOrder (epubcheck RSC-005: a section and its first book)
 
     def point(label, src, children=""):
-        nonlocal order
-        order += 1
-        return (f'<navPoint id="np{order}" playOrder="{order}"><navLabel><text>{site.esc(label)}</text></navLabel>'
+        nonlocal order, ids
+        ids += 1
+        if src not in played:
+            order += 1
+            played[src] = order
+        return (f'<navPoint id="np{ids}" playOrder="{played[src]}"><navLabel><text>{site.esc(label)}</text></navLabel>'
                 f'<content src="{src}"/>{children}</navPoint>')
 
     points.append(point("Titulus", "title.xhtml"))

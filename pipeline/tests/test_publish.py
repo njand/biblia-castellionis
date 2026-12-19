@@ -374,6 +374,22 @@ class Latex(unittest.TestCase):
         self.assertNotIn("SBL Greek", pdf.colophon(publish.load(["Gen"])))
 
 
+class Ncx(unittest.TestCase):
+    def test_a_section_and_its_first_book_share_a_play_order(self):
+        # epubcheck RSC-005: navPoints to the same target must have the same playOrder (the v3.0 release failed on it)
+        selected = publish.load(["Ruth", "Tob", "Phlm"])
+        tree = ET.fromstring(epub.ncx(selected, "uid", "Biblia Sacra"))
+        ns = {"n": "http://www.daisy.org/z3986/2005/ncx/"}
+        orders = {}
+        for point in tree.iter("{http://www.daisy.org/z3986/2005/ncx/}navPoint"):
+            src = point.find("n:content", ns).get("src")
+            orders.setdefault(src, set()).add(point.get("playOrder"))
+        self.assertTrue(all(len(found) == 1 for found in orders.values()), orders)
+        self.assertEqual(len({next(iter(found)) for found in orders.values()}), len(orders))   # one target each
+        ids = [point.get("id") for point in tree.iter("{http://www.daisy.org/z3986/2005/ncx/}navPoint")]
+        self.assertEqual(len(ids), len(set(ids)))
+
+
 class Build(unittest.TestCase):
     def test_print_edition_kept_apart(self):
         """build/print/ only when asked, and never among the site's downloads."""
