@@ -285,6 +285,9 @@ class Latex(unittest.TestCase):
         self.assertIn("\\documentclass[9pt,a5paper,twoside,openany]{memoir}", document)
         self.assertIn("\\newcommand*\\titleM", document)                 # title.tex inlined
         self.assertNotIn("\\input{", document)
+        self.assertNotIn("\\LiberFindendus{", document)
+        short = pdf.document(mark, "Mārcus", "v0", loosen={1}, split={1})   # a short last page, loosened, then split
+        self.assertIn("\\LiberLaxandus{1}\n\\LiberFindendus{1}\n\\begin{document}", short)
         self.assertIn(r"\href{https://njand.github.io/biblia-castellionis/colophon.html}{\nolinkurl{njand.github.io/biblia-castellionis/colophon.html}}", document)  # the list, linked on its own line
         self.assertEqual(document.count("\\begin{document}"), 1)
         self.assertEqual(pdf.tex_escape("50% & _x_"), "50\\% \\& \\_x\\_")
@@ -305,6 +308,9 @@ class Latex(unittest.TestCase):
         self.assertTrue(start < stop)
         self.assertAlmostEqual(len(out) - start, pdf.TAIL[0], delta=40)   # loosening about a page from the end ...
         self.assertAlmostEqual(len(out) - stop, pdf.TAIL[1], delta=40)    # ... the last paragraphs left alone
+        split = out.index("\\FinisFinde")
+        self.assertTrue(start < split < stop)
+        self.assertAlmostEqual(len(out) - split, pdf.SPLIT, delta=40)    # verse lines split, if need be, from here
         short = pdf.book_latex("\\Liber[A]{A}\n\n\n\\Caput\n\\Versus x")
         self.assertTrue(short.index("\\Liber") < short.index("\\FinisPrope"))   # after \Liber, in a short book
 

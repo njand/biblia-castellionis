@@ -169,6 +169,9 @@ def page_name(url):
 # the end (a page of two columns holds some 3,800): from about two pages before it to a third of a page,
 # so a last page that would hold only a few lines gets more, and its own paragraphs keep their spacing.
 TAIL = (8000, 1500)
+# Where a book still short once loosened may first have its verse lines split between columns (\FinisFinde): about a
+# page before its end, to the end.
+SPLIT = 3800
 # An opening quotation mark that ends a verse, before the next verse's number (Lev 4:1 "inquit, “"): TeX could break
 # the line there and leave the mark at its end (Nathan, 2026-12-19). It stays where the USFM puts it, the space after
 # it unbreakable.
@@ -177,22 +180,32 @@ OPENING_QUOTE = re.compile(r"(``|`)\n(?=\\Versus)")
 
 def book_latex(body):
     """A book's LaTeX (latex.to_latex) for the PDF: no line ends with an opening quotation mark, and \\FinisPrope and
-    \\FinisDesine at the paragraph breaks TAIL before its end (or its first, after \\Liber, in a short book)."""
+    \\FinisDesine at the paragraph breaks TAIL before its end, \\FinisFinde at the one SPLIT before it (or its
+    first, after \\Liber, in a short book)."""
     body = OPENING_QUOTE.sub(r"\1\\nobreak\\ ", body)
     breaks = [match.start() for match in re.finditer(r"\n\n", body)]
 
     def before(letters):
         return next((at for at in reversed(breaks) if len(body) - at >= letters), breaks[0] if breaks else len(body))
 
-    start, stop = before(TAIL[0]), before(TAIL[1])
-    return body[:start] + "\n\\FinisPrope" + body[start:stop] + "\n\\FinisDesine" + body[stop:]
+    marks = sorted([(before(TAIL[0]), 0, "\\FinisPrope"), (before(SPLIT), 1, "\\FinisFinde"),
+                    (before(TAIL[1]), 2, "\\FinisDesine")])
+    out, at = [], 0
+    for position, _, mark in marks:
+        out += [body[at:position], "\n" + mark]
+        at = position
+    return "".join(out) + body[at:]
 
 
-def document(selected, title, version, gutter=None, loosen=()):
+def document(selected, title, version, gutter=None, loosen=(), split=(), split_wide=()):
     """The whole .tex file; with `gutter` (an inside margin, e.g. "0.875in"), the print edition. `loosen`: the numbers
-    (in order, from 1) of the books whose last page is to be given more lines (preamble.tex, \\LiberLaxandus)."""
+    (in order, from 1) of the books whose last page is to be given more lines (preamble.tex, \\LiberLaxandus);
+    `split`: those, still short once loosened, whose last verse lines may be split between columns (\\LiberFindendus);
+    `split_wide`: those still short even so, the same over their loosened stretch (\\LiberLateFindendus)."""
     parts = [preamble(), ADDITIONS, print_layout(gutter) if gutter else "", frontmatter.TEX_COMMANDS,
              "".join(f"\\LiberLaxandus{{{number}}}\n" for number in sorted(loosen)),
+             "".join(f"\\LiberFindendus{{{number}}}\n" for number in sorted(split)),
+             "".join(f"\\LiberLateFindendus{{{number}}}\n" for number in sorted(split_wide)),
              "\\begin{document}\n\\frontmatter\n\n\\begin{titlingpage}\n\\titleM\n",
              "{\\centering"                       # the selection's name, unless it is the title proper again
              + ("" if title == "Biblia Sacra" else f"\\Large {tex_escape(title)}\\par\\medskip")
@@ -282,7 +295,10 @@ def compile_tex(commands, folder, stem):
 def write(selected, folder, stem, title, version, compile_pdf=True, gutter=None):
     """Write <stem>.tex; compile it if TeX is installed. Returns [paths and messages]. `gutter`: the print edition,
     with that inside margin (build/print/). A book whose last page holds only a few lines once the runs have settled
-    is loosened, and the file compiled again (preamble.tex, \\FinisMetire); one still short is reported."""
+    is loosened, and the file compiled again (preamble.tex, \\FinisMetire); one still short then has its last verse
+    lines (about a page's) let split between columns, and the file is compiled until its contents settle (the book
+    may lose its last page, and the books after it move up); one short even so, those of its loosened stretch; one
+    short after that is reported."""
     folder.mkdir(parents=True, exist_ok=True)
     tex = folder / f"{stem}.tex"
     tex.write_text(document(selected, title, version, gutter), encoding="utf-8", newline="\n")
@@ -304,6 +320,22 @@ def write(selected, folder, stem, title, version, compile_pdf=True, gutter=None)
         error = compile_tex(commands[-1:], folder, stem)
         if error:
             return made + [error]
+    loosened = {int(number) for number, _, _ in short}
+    split = SHORT_END.findall(log_path.read_text(encoding="utf-8", errors="replace"))
+    wide = []
+    if split:
+        numbers = {int(number) for number, _, _ in split}
+        tex.write_text(document(selected, title, version, gutter, loosened, numbers), encoding="utf-8", newline="\n")
+        error = compile_tex(commands[-1:] * 2, folder, stem)
+        if error:
+            return made + [error]
+        wide = SHORT_END.findall(log_path.read_text(encoding="utf-8", errors="replace"))
+        if wide:
+            tex.write_text(document(selected, title, version, gutter, loosened, numbers,
+                                    {int(number) for number, _, _ in wide}), encoding="utf-8", newline="\n")
+            error = compile_tex(commands[-1:] * 2, folder, stem)
+            if error:
+                return made + [error]
     made.append(folder / f"{stem}.pdf")
     log = log_path.read_text(encoding="utf-8", errors="replace")
     overfull = len(re.findall(r"^Overfull \\hbox", log, re.MULTILINE))
@@ -313,6 +345,11 @@ def write(selected, folder, stem, title, version, compile_pdf=True, gutter=None)
                 f"{pathlib.Path(commands[0][0]).stem})")
     if short:
         made.append("last page loosened, being short: " + ", ".join(name for _, name, _ in short))
+    if split:
+        made.append("last verse lines let split between columns, being short still: "
+                    + ", ".join(name for _, name, _ in split))
+    if wide:
+        made.append("... over the whole loosened stretch, being short even so: " + ", ".join(name for _, name, _ in wide))
     still = [name for _, name, _ in SHORT_END.findall(log)]
     if still:       # a book's last page still holding only a few lines (preamble.tex, \FinisMetire)
         made.append("last page still short: " + ", ".join(still))

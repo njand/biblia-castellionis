@@ -207,17 +207,33 @@
 % loosened for nothing ran over onto a page of its own: Numbers, Romans.) Poems, a chapter's heads and centred lines
 % are left alone: a line of verse or a heading is never turned over. A book whose last page is still short is named
 % again ("loosened"), and the build reports it.
+% Such a book (2026-12-19: Sirach, in the PDF for binding, its last verse line alone on a page; its tail is verse,
+% which loosening leaves alone, and \looseness=-1 on its lines, on its prose preface, or \maxbalancingoverflow gained
+% nothing) is compiled once more with \LiberFindendus: from \FinisFinde, which pdf.py sets about a page from its end,
+% to its end, a verse line that runs onto a second line may be split between columns (club, widow and interline
+% penalties 0), so that no column ends a line short for want of room for a whole one. A book still short even so is
+% compiled again with \LiberLateFindendus, the same from \FinisPrope. (From \FinisPrope at once, Sirach's last two
+% lines came back onto the page before, but at the cost of four half-lines opening columns, 49:16–51:22: TeX splits
+% wherever a column would otherwise end short. Keeping a lone last line in place, \widowpenalties left as they were,
+% split more, not fewer.)
 \maxbalancingoverflow=0pt
 \newcount\LiberInitium
 \newif\ifFinisLaxus               % paragraphs are being loosened
 \newif\ifFinisLaxatus             % this book is loosened
+\newif\ifFinisFissus              % verse lines may be split between columns, to the book's end
 \makeatletter
-\newcommand{\LiberLaxandus}[1]{\@namedef{Castellio@laxus@#1}{}}   % (pdf.py: the books' numbers, \libercount)
+\newcommand{\LiberLaxandus}[1]{\@namedef{Castellio@laxus@#1}{}}
+\newcommand{\LiberFindendus}[1]{\@namedef{Castellio@fissus@#1}{}}   % (pdf.py: the books' numbers, \libercount)
+\newcommand{\LiberLateFindendus}[1]{\@namedef{Castellio@late@#1}{}}
 \newcommand{\FinisPrope}{\ifcsname Castellio@laxus@\the\c@libercount\endcsname
-    \global\FinisLaxatustrue \global\FinisLaxustrue \fi}
+    \global\FinisLaxatustrue \global\FinisLaxustrue \fi
+    \ifcsname Castellio@late@\the\c@libercount\endcsname \global\FinisFissustrue \fi}
+\newcommand{\FinisFinde}{\ifcsname Castellio@fissus@\the\c@libercount\endcsname \global\FinisFissustrue \fi}
 \newcommand{\FinisDesine}{\global\FinisLaxusfalse}
 \AddToHook{para/begin}{\ifFinisLaxus \ifdim\hsize<\textwidth \ifnum\@listdepth=\z@ \ifInCapite\else
     \ifdim\gluestretch\rightskip=\z@ \looseness=\@ne \fi\fi\fi\fi\fi}
+\AddToHook{para/begin}{\ifFinisFissus \ifdim\hsize<\textwidth \ifnum\@listdepth>\z@
+    \clubpenalties 1 0 \widowpenalties 1 0 \clubpenalty\z@ \widowpenalty\z@ \interlinepenalty\z@ \fi\fi\fi}
 % (A page that the book's end left empty measures 0pt: the book filled its last page to the foot.)
 \newcommand{\FinisMetire}{%
     \penalty\@M      % (the page builder takes the balanced columns in, so \pagetotal measures them)
@@ -229,7 +245,7 @@
               (\ifFinisLaxatus loosened\else not loosened\fi)}%
         \fi
     \fi\fi
-    \global\FinisLaxusfalse \global\FinisLaxatusfalse}
+    \global\FinisLaxusfalse \global\FinisLaxatusfalse \global\FinisFissusfalse}
 \makeatother
 
 % A chapter: one blank line before it (none at a book's start), then the drop numeral. Its first paragraph never

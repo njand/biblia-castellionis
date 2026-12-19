@@ -2,20 +2,23 @@ Sebastian Castellio's Latin Bible (Basel, 1551) in a reader's edition: Gaffiot 2
 modern paragraphs, poetry set as verse, quotation marks, and verses numbered as in the King James Version. Edited by
 Nathan Anderson.
 
-**This release**: the complete New Testament, Genesis and Exodus. New since v2.0:
+**This release**: the whole Bible, with the Apocrypha. New since v2.1:
 
-- Exodus 21–40. Wikisource has no Exodus 31–40, so those chapters were read line by line from the pages of the
-  1738 Leipzig edition. At Exod 40:20 every printing has the bars fitted to the altar (*āræ*) where the Hebrew has
-  the ark; the text keeps Castellio's word, and a footnote gives the Hebrew.
-- Castellio's text as printed. On the website, any chapter of the New Testament, Genesis or Exodus can be switched
-  to the text as his printer set it, with its own spelling, punctuation and paragraphs: Basel 1573 for the New
-  Testament, Leipzig 1738 for the Old. Every word the OCR could not read was read on the page images, and each
-  verse links to its page.
-- Corrections. Readings checked on the pages of Castellio's own editions (Exod 8:19 *occalluit*, 21:6 *sūbulā*,
-  John 4:29 *fortassis* and others); spellings brought into line with Gaffiot (*ānulus*, *Ismaēl*, *sēdecim*,
-  *sēmet ipsum*); the classical number forms (*duodēvīgintī*); and *inquit* set off by commas throughout.
-- On the website, verse 1 now has a number, the preface is left-aligned on a phone like the chapters, and the
-  italic *æ* no longer looks like *œ*. The PDF can now print Hebrew in the footnotes.
+- The rest of the Old Testament, Leviticus to Malachi. Where Wikisource has no text for a book, or only a loose
+  one, the chapters were read line by line from the pages of the 1738 Leipzig edition.
+- The Apocrypha, in a section of their own and in the King James Version's order: 3 and 4 Esdras, Tobit, Judith,
+  Wisdom, Sirach, Baruch, the Letter of Jeremiah, Susanna, Bel and the Dragon, and 1 and 2 Maccabees. They mostly
+  keep the 1738 edition's verse numbers, which follow neither the Vulgate nor the Greek. Castellio set some passages
+  that the King James Version prints in its Apocrypha inside the canonical books: the Prayer of Manasses in
+  2 Chronicles 33, the Greek additions to Esther, and the Song of the Three in Daniel 3. They stay where he put them,
+  marked ⸢ ⸣. Psalm 151 is included.
+- A final audit of every book. Paragraphs break at each change of speaker, and punctuation and capitals are modern,
+  with the NRSVue as the guide for paragraphs and quotation marks. Slips are fixed (misprints, long s misread as f,
+  missing macrons), many of them checked on the pages of Castellio's 1554 and 1573 editions. His own readings stay
+  where they differ from the Hebrew or the Greek, and a short footnote gives the original where the difference
+  matters.
+- Castellio's text as printed, for every book, on the website and as plain text, TSV and JSON downloads.
+- The edition without macrons is no longer built.
 
 The New Testament follows the Basel edition of 1573, with Castellio's last lifetime edition (1556) as the reference;
 the Old Testament follows the Leipzig edition of 1738. The chapters taken through the pipeline since November 2026
@@ -27,7 +30,7 @@ verse); `castellio-printed.txt`, `.tsv` and `.json` (Castellio's text as the 157
 as they number it in a few chapters); `castellio-site.zip` (the website, also at
 https://njand.github.io/biblia-castellionis/).
 
-Licensed CC BY-SA 4.0. The text of Genesis 1–35 and the Gospels began as the editor's own transcription (2019); the
-other books draw on the transcription by the contributors to Latin Wikisource, used under
+Licensed CC BY-SA 4.0. The text of Genesis 1–35 and the Gospels began as the editor's own transcription (2019); many
+of the other books draw on the transcription by the contributors to Latin Wikisource, used under
 CC BY-SA 4.0 (the pages and revisions used: data/witnesses/wikisource/MANIFEST.tsv). Source files, data and the record of every
 editorial decision: https://github.com/njand/biblia-castellionis
