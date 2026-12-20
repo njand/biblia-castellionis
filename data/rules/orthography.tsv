@@ -1,7 +1,7 @@
 old	new	scope	status	note
 ae	æ	pattern	approved	diphthong ae → æ: 1260 words in the gold follow it; gold keeps ae/oe in 72 (foedus 13×, israelitis 6×, israelitarum 6×, foederis 5×, foedere 4×, israelitas 3×, nathanael 3×, poena 2×)
 oe	œ	pattern	approved	diphthong oe → œ, with the same exceptions list (aër, poëta …)
-i	j	pattern	approved	consonantal i → j (epub-kit's orthography.jv rules): 16 gold words differ from Wikisource only in i/j or u/v, e.g. Eiice→Ejice, Goiorum→Gojorum, Mahuiaelem→Mahujælem, Mahuiael→Mahujæl, abiicit→abjicit, adiumentum→adjumentum; j wherever pronounced, so always in compounds of jaciō (abjiciō, ējiciō, prōjiciō), not Gaffiot's abiciō (decision 17)
+i	j	pattern	approved	consonantal i → j (the orthography.jv rules): 16 gold words differ from Wikisource only in i/j or u/v, e.g. Eiice→Ejice, Goiorum→Gojorum, Mahuiaelem→Mahujælem, Mahuiael→Mahujæl, abiicit→abjicit, adiumentum→adjumentum; j wherever pronounced, so always in compounds of jaciō (abjiciō, ējiciō, prōjiciō), not Gaffiot's abiciō (decision 17)
 eis	iis	word	approved	8× (Gen.17.8, Gen.18.8, Gen.19.1, Gen.20.17, …); Gaffiot headword: old
 trigesimo	tricesimo	word	approved	6× (Gen.11.12, Gen.11.16, Gen.11.18, Gen.11.20, …); Gaffiot headword: both; but trigesimo kept 2× (Matt.13.8, Mark.4.8): inconsistent
 æreæ	aeriæ	word	rejected	5× (Matt.8.20, Mark.4.4, Mark.4.32, Luke.9.58, …); Gaffiot headword: no headword found; rejected 2026-11-14: also respells æreus, of bronze (Exod 27:10, 17, 18); replaced by phrase rules beside volucris

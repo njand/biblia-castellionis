@@ -58,9 +58,8 @@ A New Testament verse will typically have **5–6 independent readings**, and an
 | Tool | Where | What it gives us | Gap |
 |---|---|---|---|
 | `lrl macron`, `macron-check --text`, `macron-triage`, `ls`, `attest` | `../latin-ref/tools/lrl` (databases in `latin-ref/data/`, about 900 MB, git-ignored) | Macron lookup from three sources (W, M, **G = Gaffiot 2016**); triage into auto-fix (A1), hidden quantity (A2), your call (B), names (C), Gaffiot differs (G); Lewis & Short; corpus attestation | Checks and triages macrons but **does not insert them** |
-| `tools/latin.py` | `../epub-kit` | A read-only bridge to `lrl` from another repo (set `LATIN_REF_HOME`); copy this pattern | — |
-| `epubkit orthography` (`orthography.jv`, `choose`, contractions, enclitics) | `../epub-kit/src/epubkit/orthography.py` | Inserts macrons when a form has exactly one known answer; consonantal j/v by rule; lists homographs and unknown words for Claude to decide in a `forms:` YAML (book-wide or per verse); a `settled:` list protects reviewed blocks | Hard-coded to epub-kit's paths; prefers Wiktionary over Gaffiot on hidden quantities (we want **Gaffiot first**); folds æ/œ to ae/oe (we want ligatures) |
-| epubcheck + portable JRE | `../epub-kit/.tools/` | EPUB validation | — |
+| A read-only bridge to `lrl` | an earlier EPUB project | Lookups from another repo (set `LATIN_REF_HOME`); copy this pattern | — |
+| An orthography module (`orthography.jv`, `choose`, contractions, enclitics) | the same EPUB project | Inserts macrons when a form has exactly one known answer; consonantal j/v by rule; lists homographs and unknown words for Claude to decide in a `forms:` YAML (book-wide or per verse); a `settled:` list protects reviewed blocks | Hard-coded to that project's paths; prefers Wiktionary over Gaffiot on hidden quantities (we want **Gaffiot first**); folds æ/œ to ae/oe (we want ligatures) |
 | `it extract`, proposals format, `review-by-confidence` | an earlier edition project | One structured master file (TSV, stable IDs); proposals with **exact `Apply:` lines checked to match once**; queue sorted by confidence; "decide once, apply book-wide" recorded spellings | No auto-apply tier (every item is reviewed) |
 | `late-screen`, `syntax-screen` | the same project | Flags non-classical vocabulary and syntax | Probably little needed: Castellio already writes classical Latin |
 | Workflow pattern: `CLAUDE.md` / `brief.md` / `HUMAN.md`, chunk ledger, independent **critic** agent, `/distill` | `../latin-ref/.claude/` | The skeleton for our own skills | The skills themselves are translation-specific |
@@ -81,7 +80,7 @@ Matt.14.3  Ceperat enim Joannem…   ws,26,58…   …           …            
 
 - **IDs** are OSIS (`Matt.14.3`), numbered by the **KJV** (`data/versification/kjv.tsv`). Where an edition numbers verses differently, a mapping file records it. Verse 0 holds a chapter's summary or a psalm title.
 - **Witnesses** are stored separately (`data/witnesses/<source>/<osis>.tsv`, built in M0), with the same IDs.
-- **Decisions** live in reviewable YAML (`data/decisions/<osis>.yaml`): per-verse homograph choices, variant readings chosen, structure overrides. Rebuilds never overwrite them (epub-kit's rule).
+- **Decisions** live in reviewable YAML (`data/decisions/<osis>.yaml`): per-verse homograph choices, variant readings chosen, structure overrides. Rebuilds never overwrite them.
 - **USFM is the master copy** (decided 2026-11-05; §8, decision 9): one file per book, `text/<USFM code>.usfm` (e.g. `text/MAT.usfm`). The pipeline writes a chapter's USFM once, when the chapter is approved. After that the chapter is `settled`, and the pipeline only *checks* it and never rewrites it. You can still edit it by hand: it is plain text and diffs cleanly. Every published format is generated from it (§4a), so LaTeX is no longer edited, and Overleaf is no longer part of the workflow.
 - **A chapter ledger** (`data/status.tsv`, as in latin-ref) records each chapter's stage: `pending → fetched → aligned → corrected → normalized → macronized → structured → in-review → approved → settled`.
 
@@ -236,7 +235,7 @@ One master (`text/*.usfm`), several outputs, all generated:
 | Output | How | For |
 |---|---|---|
 | **Website** | Static HTML from the USFM, published with GitHub Pages; replaces the WordPress site (which then points to it) | Reading online: a page per chapter, linkable verses (`…/matthaeus/14#3`), a button to show or hide macrons, and an optional public-domain English column (BSB or KJV) beside the Latin, already aligned by verse id |
-| **EPUB** | Generated from the USFM (one edition, with macrons; the one without was dropped 2026-12-16), checked with epubcheck; markup kept Kindle-friendly, following epub-kit | E-readers; Kindle via Send-to-Kindle or KDP |
+| **EPUB** | Generated from the USFM (one edition, with macrons; the one without was dropped 2026-12-16), checked with epubcheck; markup kept Kindle-friendly | E-readers; Kindle via Send-to-Kindle or KDP |
 | **Print PDF** | USFM → generated LaTeX using your current memoir layout (A5, drop-cap chapter numbers, running heads, verse numbers), built with `latexmk`. Never edited by hand. SIL's **PTXprint**, which typesets USFM directly, is the fallback if the LaTeX route becomes a burden | Print-on-demand (Lulu, KDP paperback) and download |
 | **Plain text and data** | TXT and per-verse TSV/JSON; the same of the text as printed (`text/orig/`, its own numbering; 2026-12-16) | Readers, researchers, other tools |
 | **ebible.org** | Submit the USFM (CC BY-SA 4.0 qualifies) once the New Testament is complete | ebible.org generates its own HTML, EPUB and PDF and the formats Bible apps use (e.g. SWORD modules for AndBible and Xiphos), where readers can show this text beside other translations |

@@ -250,7 +250,7 @@ def rule_rows(learned):
     rows.append(("oe", "œ", "pattern", "proposed", "diphthong oe → œ, with the same exceptions list (aër, poëta …)"))
     jv = [p for p in pairs if p.kind == "j/v"]
     rows.append(("i", "j", "pattern", "proposed",
-                 f"consonantal i → j (epub-kit's orthography.jv rules): {len(jv)} gold words differ from Wikisource "
+                 f"consonantal i → j (the orthography.jv rules): {len(jv)} gold words differ from Wikisource "
                  f"only in i/j or u/v, e.g. " + ", ".join(sorted({f"{p.old}→{p.new}" for p in jv})[:6])))
     respell = collections.defaultdict(list)
     for p in pairs:
@@ -444,7 +444,7 @@ def review(learned, names=()):
         "## 2. Consonantal i → j", "",
         f"{counts['j/v']} gold words differ from Wikisource only in i/j (its Genesis writes *iniuria, adiumentum*): "
         + ", ".join(jv) + ".", "",
-        "Rule: j for consonantal i, by epub-kit's `orthography.jv` rules. **Decision:** ", "",
+        "Rule: j for consonantal i, by the `orthography.jv` rules (initial i before a vowel, i between vowels). **Decision:** ", "",
         "## 3. Word respellings", "",
         "Wikisource → your text, how often, and which spelling Gaffiot's headwords use (`both`: it has an entry "
         "for each). The Gaffiot column compares headwords, so it says little about inflected forms (*eīs* and "

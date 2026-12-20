@@ -3,7 +3,7 @@ the candidate forms; Gaffiot's headword decides the stem and hidden quantities w
 decide endings. A form with more than one candidate left is a homograph, decided by `prefer` (settled forms,
 or the WordPress witness in context) or left to review.
 
-Also here: consonantal j/v (after epub-kit's `orthography.jv`), the vowel before j left unmarked (*ejus*), and
+Also here: consonantal j/v (the `orthography.jv` rules), the vowel before j left unmarked (*ejus*), and
 the ligatures æ/œ, written only where the chosen macrons show a diphthong (not *āēr*, *Isrāēl*).
 
 Lookups are cached in sources/cache/lexicon.json (git-ignored): Gaffiot's headwords are used, never stored in
@@ -251,7 +251,7 @@ def ligatures(word):
 
 
 def jv(word):
-    """Consonantal i → j and u → v, after epub-kit's rules (initial i before a vowel, i between vowels, u
+    """Consonantal i → j and u → v, by rule (initial i before a vowel, i between vowels, u
     between vowels or initial before a vowel; not after q/g)."""
     letters = plain(word)
     if letters in JV_KEEP or word.translate(UNMARK) in JV_KEEP_NAMES:
@@ -266,7 +266,7 @@ def jv(word):
     for i, c in enumerate(letters):
         if c == "i" and vowel(i + 1) and (i == 0 or vowel(i - 1)) and (i + 1 >= len(letters) or letters[i + 1] != "i"):
             if i == 0 and letters.startswith(("iamb", "ion", "iasp", "iap", "iacch")):
-                continue                                  # Greek initial i (epub-kit's list; iasp, not ias: Hebrew Jaser, Jasubus)
+                continue                                  # Greek initial i (a fixed list; iasp, not ias: Hebrew Jaser, Jasubus)
             out[i] = "J" if word[i].isupper() else "j"
         elif c == "i" and letters[:i] in PREFIXES and re.match(r"i(ac|ec|ic|un|ur|us|um|uv|oc)", letters[i:]):
             out[i] = "J" if word[i].isupper() else "j"    # dis|jungeret, ad|jumentum, in|juria, ob|jecit
@@ -303,7 +303,7 @@ UNMARK = str.maketrans("āēīōūȳĀĒĪŌŪȲ", "aeiouyAEIOUY")
 # and its compounds is short, with Wiktionary and Macronizer (hūcusque keeps hūc's ū).
 NOT_GAFFIOT = {"usque", "adusque", "abusque", "hucusque", "quousque"}
 ENCLITICS = ("que", "ne", "ve")
-# Words that only end like an enclitic (epub-kit's list, the forms met here).
+# Words that only end like an enclitic (the forms met here).
 NEVER_SPLIT = {"atque", "neque", "quisque", "quaeque", "quodque", "quidque", "quoque", "ubique", "undique",
                "usque", "denique", "plerumque", "namque", "uterque", "utraque", "utrumque", "quicumque",
                "quaecumque", "quodcumque", "cumque", "itaque", "bene", "sine", "nomine", "homine", "sive", "seu",

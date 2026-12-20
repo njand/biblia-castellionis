@@ -1,4 +1,4 @@
-"""Read-only Latin lookups, borrowed from the latin-ref project (as epub-kit's tools/latin.py does).
+"""Read-only Latin lookups, borrowed from the latin-ref project.
 
 Forwards a few `lrl` subcommands to ../latin-ref/tools/lrl (or $LATIN_REF_HOME/tools/lrl), which reads its
 own data/ folder: the macron database (W = Wiktionary, M = Macronizer, G = Gaffiot 2016), Lewis & Short, the

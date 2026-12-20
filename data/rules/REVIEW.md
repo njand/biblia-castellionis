@@ -30,7 +30,7 @@ These are diphthongs (no macron on either vowel; Gaffiot writes œ), yet your te
 
 16 gold words differ from Wikisource only in i/j (its Genesis writes *iniuria, adiumentum*): *Eiice* → *Ejice*, *Goiorum* → *Gojorum*, *Mahuiael* → *Mahujæl*, *Mahuiaelem* → *Mahujælem*, *abiicit* → *abjicit*, *adiumentum* → *adjumentum*, *disiecit* → *disjecit*, *disiungeret* → *disjungeret*, *erve* → *erue*, *iniecerunt* → *injecerunt*, *iniuria* → *injuria*, *iniurias* → *injurias*, *iniustitia* → *injustitia*, *iniustitiae* → *injustitiæ*, *obiecit* → *objecit*.
 
-Rule: j for consonantal i, by epub-kit's `orthography.jv` rules. **Decision:** **approved; j wherever it is pronounced, so always in compounds of jaciō** (*abjiciō, ējicere, prōjiciō*; Nathan, 2026-11-06). Settles §3 *abicient → abjicient* (approved) and *ejicere → eicere* (rejected), and §5 *ejicere/eicere* (→ *ējicere*).
+Rule: j for consonantal i, by the `orthography.jv` rules (initial i before a vowel, i between vowels). **Decision:** **approved; j wherever it is pronounced, so always in compounds of jaciō** (*abjiciō, ējicere, prōjiciō*; Nathan, 2026-11-06). Settles §3 *abicient → abjicient* (approved) and *ejicere → eicere* (rejected), and §5 *ejicere/eicere* (→ *ējicere*).
 
 ## 3. Word respellings
 

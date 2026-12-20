@@ -1,4 +1,4 @@
-"""EPUB 3 (with an NCX for older readers and Kindle), following epub-kit's package layout: a title page, the
+"""EPUB 3 (with an NCX for older readers and Kindle), laid out as a title page, the
 front matter (text/FRT.usfm, pipeline/frontmatter.py), one XHTML file per book with an anchor at each chapter's
 drop cap, a colophon, nav.xhtml and toc.ncx nested book → chapter. Plain CSS, no script, no web fonts: Kindle-friendly.
 
