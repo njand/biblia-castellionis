@@ -3,7 +3,7 @@
 Approved 2026-11-17 (Nathan: "Approve the printed text for now"), decision 58's layer: `text/orig/NUM.usfm`, never
 rewritten by code after this, like `text/`. Built by `python -m pipeline orig Num 1-36 --read-lines`
 (`orig.from_read_lines`) from the lines read on 1738's pages, rebuilt 2026-11-17 on the settled versification and
-identical to the draft committed with Numbers (bc3ce3b); the header (*Numerī*) added as the other books have it.
+identical to the draft committed with Numbers (c6934c9); the header (*Numerī*) added as the other books have it.
 
 **What has been read on the page.** Every word and mark: stage 2 read all 3,849 printed lines of leaves 187–227 on
 the page images, and the 91 lines the OCR had lost (`data/review/num1-36-stage2.md`); the words follow the page (s for

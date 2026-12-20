@@ -7,7 +7,7 @@ source's own form of the name: 2 Kgs 24 *Ioachin* (Hebrew יְהוֹיָכִין
 `text/orig/` prints them. Two Hebrew forms of one name, not two spellings; modern translations keep "Jeconiah" in
 Matthew, and the edition keeps Castellio's form with a note naming the man, as for *Esbaal* and *Merībbaal*. The
 spelling rule of decision 88 stays for real spelling variants. The settled forms before the screen were *Jechoniās,
-Jechoniam* (Matthew, commit 3b73ba5) and *Jechoniās, Jechoniæ* (1 Chronicles' preview); one note at each book's first
+Jechoniam* (Matthew, commit f23a187) and *Jechoniās, Jechoniæ* (1 Chronicles' preview); one note at each book's first
 mention.
 
 **Decision:** accept all (Nathan, 2026-11-28, "Restore with notes")

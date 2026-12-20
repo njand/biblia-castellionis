@@ -50,7 +50,7 @@
   fallback", then "Ok" to narrowing it) a book still short once loosened is compiled again with `\LiberFindendus`: in
   about its last page (`\FinisFinde`, `pdf.SPLIT`) a wrapped verse line may split between columns; if still short, the
   same over its loosened stretch (`\LiberLateFindendus`). Sirach now ends full on p. 1331 (1,714 pages, contents
-  settled), with one such split: 50:29's second half opens p. 1330 (the wide stretch alone had made four). Committed (edcb7db, 77b36bb).
+  settled), with one such split: 50:29's second half opens p. 1330 (the wide stretch alone had made four). Committed (a80c414, 8d73522).
 
 - **The audit's second pass applied** (2026-12-17, your "Apply these changes"; decision 146): 33 macron changes in 19
   books from the length-only homograph finder (`docs/audit-plan.md` §6, `data/review/<osis>-quantity.md`); gold rebuilt,
@@ -467,15 +467,15 @@
   decision 88's unified spellings (about 60 forms: *Semeiās*, *Ēsāiās*, *Jedūthūn* …), the notes read again under its
   bar (the other side of Kings' notes in 2 Chronicles; Neh 10:26, 12:36, 13:28; Ezra 2 and Nehemiah 7), then
   settling. **For you**: `data/review/1chr-orig-lineends.md`, 1 Chronicles' printed *Iezrae litide*, *Some rum* joined
-  by the same rule: accepted 2026-11-30 ("Yes, settle all three") and applied. Committed (dc9a3ed).
+  by the same rule: accepted 2026-11-30 ("Yes, settle all three") and applied. Committed (db74f6e).
 - **Esther: the Greek additions stay where Castellio set them** (2026-11-28, option (a), with the Prayer of Manasses;
-  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Committed (dc9a3ed). Second round
+  `esth1-10-transcription.md`): the aligner, then phase 2, after the weekly reset. Committed (db74f6e). Second round
   (2026-11-30, "Accept all seven"; points 4–10 there): E closes 8:12; 5:1–3 divided; the notice before the dream a
   paragraph of the edited text; five notes on the additions and one at 8:9; *Hadassæ*, *Ptolemæī* restored; *Estēra*.
   The notes' wording comes with the edition summary. Then, on your "Run it now" (2026-11-30), the aligner: 132 edits,
   applied to the draft and the printed draft, 165 verse ids (1:9–11 one verse). Printed text approved for now (2026-11-30,
   "Approve the printed text"): moved unchanged to `text/orig/EST.usfm`. Its title then set to 1738's
-  *ESTERA.* ("Yes, set it"; `data/review/esth-orig-title.md`). Committed (c5dba47).
+  *ESTERA.* ("Yes, set it"; `data/review/esth-orig-title.md`). Committed (74ce421).
   Phase 2 made the same day, independently proofread ("Yes, run it").
 - **Esther 1–10 settled for now, with ten notes** (2026-11-30, "Accept all, settle": the nine points of
   `data/review/esth1-10-edition.md`): `text/EST.usfm` from the 165 items, titled *Estēra*; four draft words (*Bazathæ*,
@@ -490,18 +490,18 @@
   1 Chr 2:6 *Calchōl* as 1 Kgs 4:31. Kept: the letters of a name shared by different people or places (*Adad-*/*Hadad-*
   …), and *Arauna*, *Sema-*. Then *Jechoniās* restored in 1 Chr 3:16–17 and Matt 1:11–12, with a note naming
   *Jōāchin* in each ("Restore with notes"; `data/review/jechonias-2026-11-28.md`): Castellio follows each source's
-  Hebrew or Greek form. Gold rebuilt; tests pass. Committed (611b417).
+  Hebrew or Greek form. Gold rebuilt; tests pass. Committed (90b4f36).
 - **1 Sam 13:17 emended to *Sūālis*** (2026-11-28, "Yes, emend"; `data/review/1sam-saulis.md`), with a note that every
-  edition prints *Saulis*; the printed text keeps *Saulis*. Committed (8d5ae69).
+  edition prints *Saulis*; the printed text keeps *Saulis*. Committed (2e1d921).
 - **Samuel and Kings: 31 notes applied** (2026-11-28, "Accept other recommendations"; `samkgs-notes88/SUMMARY.md`):
-  1 Samuel 7, 2 Samuel 13, 1 Kings 5, 2 Kings 6; gold rebuilt. Committed (8d5ae69).
+  1 Samuel 7, 2 Samuel 13, 1 Kings 5, 2 Kings 6; gold rebuilt. Committed (2e1d921).
 - **1 Chronicles 1–29 settled for now, with 24 notes** (2026-11-28, your "Accept all 22"; phase 2 begun 2026-11-25):
   `text/1CH.usfm`, titled *Paralīpomenōn / Liber Prior*; `data/review/1chr1-29-edition.md`. 942 verses (937 items
   `ok`, 5 `already`); the psalm 16:8–36 as verse; 21:30 *Dei* restored; the printed text's 21:16 *in Hierosolymam*.
   The notes under decision 88's bar (`1chr1-29-phase2/notes-a2.md`, `notes-b2.md`): ten where Castellio's text drops
   a name or contradicts itself, twelve on contradictions the Hebrew itself has, 24:23 and the town counts (6:60).
   Names unified across the Bible (decision 88; settled books edited through `unify1–3.md`, `screen1–3.md`). Committed
-  (b8c4552). Its open name questions were decided 2026-11-28 (above), and the notes pass on Samuel and
+  (e8a56ae). Its open name questions were decided 2026-11-28 (above), and the notes pass on Samuel and
   Kings is done.
 - **2 Sam 12:31 *serris*** applied to the printed and edited texts and the read line (2026-11-28, "Accept serris";
   `data/review/2sam-orig-serris.md`).
@@ -889,21 +889,21 @@
   every item. Among them: 1 Tim 3:16 *Deus* (the modern text ὅς), Col 2:2 and 4:8, 2 Thess 2:13 *prīncipiō*
   (ἀπαρχήν), 1 Thess 2:14 *nōs* (in every printing from 1556), 2 Tim 2:6. Philemon 12 has a new form, *Cōdicēs
   antīquiōrēs nōn habent προσλαβοῦ*, since a bracket would leave the sentence without a verb. Committed 2026-11-17
-  (72b8d54).
+  (ee18154).
 - **Notes for 1–2 Corinthians, Galatians and Ephesians: accepted and applied 2026-11-17** ("Apply them"; your "Run the next round of
   notes"): `data/review/1cor-notes.md` (21 items: 4 notes on the Greek text, 2 on Castellio's readings, 13 brackets,
   2 corrections), `2cor-notes.md` (12: 4, 2, 5, 1), `gal-notes.md` (9: 2, 1, 6) and `eph-notes.md` (8: 3, 0, 5). Read by
   four readers, with the NRSVue for every item. Among them: 1 Cor 9:20 ("though I myself am not under the law"),
   14:38, 15:55 *ō orce*; 2 Cor 8:7 ("our love for you"); Gal 4:7; Eph 5:21 ("reverence for Christ"); person slips in
   every printing seen (1 Cor 6:14, 15:31; 2 Cor 13:4). The corrections are two question marks (1 Cor 9:2, 11:22) and
-  the cases at 2 Cor 10:10. Committed 2026-11-17 (72b8d54).
-- **Notes for Acts and Romans: accepted and applied 2026-11-17** ("Apply them"; `text/` and gold updated; committed 2026-11-17, 72b8d54):
+  the cases at 2 Cor 10:10. Committed 2026-11-17 (ee18154).
+- **Notes for Acts and Romans: accepted and applied 2026-11-17** ("Apply them"; `text/` and gold updated; committed 2026-11-17, ee18154):
   `data/review/acts-notes.md` (65 items: 13 notes on the Greek text, 4 on Castellio's readings, 43 brackets, 5
   corrections) and `rom-notes.md` (21 items: 6, 3, 12). Read as the Gospels were, by six readers, with the NRSVue for
   every item. Among them: Rom 4:19 (the modern text has no "not"), Acts 13:20 (the 450 years), Rom 12:11 *temporī
   servientēs*, Acts 27:1 *duo* (in 1556 and 1573, in no Greek: bracketed). The corrections are commas and one Wikisource
   slip (Acts 16:15 *dīverterēmus*); `text/orig` needs nothing.
-- **Notes for Matthew–John, the new wording, the front matter's signs**: applied and committed 2026-11-17 (2b8fcac);
+- **Notes for Matthew–John, the new wording, the front matter's signs**: applied and committed 2026-11-17 (a335b28);
   `nt-notes-form.md` and `nt-notes-settled.md` record the decisions.
 - **Your spot checks of 2026-11-16, answered.** Done: *Melchisedech* (11 places, your instruction; Gen 14:18 and
   Hebrews, gold rebuilt); the preface's *iī quoque legerent*. In the PDF: the chapter numeral now reaches the first
@@ -911,7 +911,7 @@
   space is gone), the notae table no longer wraps *oblīquæ*, widows are forbidden (about 70 in the whole Bible
   before, none now, same page count), and a verse's first word can now be hyphenated (0 overfull lines, 273
   underfull, from 286). The bottom-of-page gaps (Gen 9, Lev 20) and the head errors were in release v2.1 and were
-  already fixed by commit 5c68121 (every page's head checked against the next: 326 boundaries, none wrong).
+  already fixed by commit b332c7e (every page's head checked against the next: 326 boundaries, none wrong).
   **Your decisions applied** (2026-11-16): `names-macrons.md` (all of B, and Galaād-, Nephthāl-, Bala/Balā; Dodan
   left), `rom3-stanza.md` and `paragraphs-long.md` (69 breaks): 244 changes, gold rebuilt for 12 books, PDF rebuilt
   (396 pages, 0 overfull). `nt-notes-process.md` decided (four editions; text notes only where the sense changes;
@@ -1078,7 +1078,7 @@
   them"): the 27 drafts are now `text/orig/<book>.usfm`. Nothing left to decide here.
 
 - **The Old Testament printed text works as the New's; Exodus 21–30 settled; Exodus 31–40 drafted** (2026-11-14,
-  your request; committed 2026-11-15 in fc5e64a).
+  your request; committed 2026-11-15 in 2ec1b38).
   - **Genesis and Exodus 1–30 as printed (1738), drafts**: `data/review/ot-orig-gen-exod1-20.md` (start there),
     with `gen1-50-orig.md` and `exod1-30-orig.md`. 1738 is read from its hOCR, so each word has its leaf; **1738's
     own paragraphs** are read from its indents (every one checked on the page); **each verse's leaf** is recorded
@@ -1292,7 +1292,7 @@
   report (`data/calibration/acts1573.md`). Nothing committed.
 - **2026-11-05: all nine plan decisions taken** (below); `brief.md`, `PLAN.md` and `CLAUDE.md` updated to match.
   Decision 9 makes USFM the master copy: LaTeX becomes a generated print output and Overleaf editing ends.
-- **M0 (groundwork) is done** (commit 3badc59). `python -m pipeline` fetches every witness and keeps the chapter
+- **M0 (groundwork) is done** (commit f8367eb). `python -m pipeline` fetches every witness and keeps the chapter
   ledger.
 - **M1 (calibration) is in progress** in its own session. Step 1 (migration) is done and accepted, not yet committed:
   the 62 finished chapters (2,244 verses) are migrated to `text/GEN|MAT|MRK|LUK|JHN.usfm`, and Matthew 14–28
@@ -1433,7 +1433,7 @@
 - **The fixes they imply are applied** (2026-11-06; `data/review/spelling-fixes.md`, all accepted): 128
   replacements in `text/*.usfm` (36 œ, 7 spellings, 27 perfects, 7 word divisions, 23 single fixes and Egypt
   capitals, 28 capitals for God); `data/gold/` rebuilt. The legacy LaTeX now differs from the USFM in these too.
-- **Committed** (2026-11-07, 7083d31): the names, wording, 1573 and quotation-mark work. Next: the Matthew 14–28
+- **Committed** (2026-11-07, 005bd8e): the names, wording, 1573 and quotation-mark work. Next: the Matthew 14–28
   pilot's stage 2 (collation against 1573) and a review/apply tool.
 
 ## Decided

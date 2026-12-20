@@ -4,7 +4,7 @@ Approved 2026-11-18 (Nathan: "Yes, go ahead", to approving it for now as Numbers
 `text/orig/DEU.usfm`, never rewritten by code after this, like `text/`. Built by `python -m pipeline
 orig Deut 1-34 --read-lines` (`orig.from_read_lines`) from the lines read on 1738's pages, on the settled
 versification (`data/versification/Deut1-34.draft.edits.tsv`); rebuilt 2026-11-18 and identical to the draft committed
-with Deuteronomy (731ac2a) but for the header (*Deuteronomium*, added as the other books have it, 7056330).
+with Deuteronomy (4ea4b6d) but for the header (*Deuteronomium*, added as the other books have it, 6eb68b4).
 `data/orig/Deut.pages.tsv` gives each verse's leaf.
 
 **What has been read on the page.** Every word and mark: stage 2 read all 3,658 printed lines of leaves 227–264 and 267

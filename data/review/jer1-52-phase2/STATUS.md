@@ -1,6 +1,6 @@
 # Jeremiah phase 2: where it stands
 
-Begun 2026-12-05, after phase 1's approval and commit 350a426, on Nathan's 2026-12-04 "Set a timer so you continue
+Begun 2026-12-05, after phase 1's approval and commit f9e4422, on Nathan's 2026-12-04 "Set a timer so you continue
 after the quota resets. Continue all the way through the end of the book, applying your recommendations at each step.
 Then commit and push your work." Modelled on Isaiah (`isa1-66-phase2/`, `isa1-66-edition.md`).
 

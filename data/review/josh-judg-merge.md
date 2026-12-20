@@ -1,6 +1,6 @@
 # Joshua and Judges brought into line after the two were settled in parallel (2026-11-19)
 
-Judges (settled on another workstation, origin/main c562f04) and Joshua (this one) were settled the same day, each
+Judges (settled on another workstation, origin/main 0dea03a) and Joshua (this one) were settled the same day, each
 under the decisions its own session knew. On merging, each book takes the other's approved decisions for the
 settled text:
 
