@@ -106,9 +106,10 @@
 \usepackage{amssymb}
 \newcommand{\GraecumIncipit}{\ensuremath{\ulcorner}}
 \newcommand{\GraecumDesinit}{\ensuremath{\urcorner}}
-% In the contents, after a book of the Apocrypha: a passage of a canonical book that the KJV prints there, in italics,
-% with where Castellio set it in place of a page number (pipeline/pdf.py; decision 152).
-\newcommand{\ParsApocrypha}[2]{\par\nopagebreak\noindent\hspace*{1.5em}\textit{#1}\hfill{\small #2}\par}
+% (The contents once listed, after a book of the Apocrypha, a canonical book's passage that the KJV prints there,
+% decision 152; Nathan took them out of the PDF on 2026-12-20, as entries read as part of the book above them and
+% pointing to nothing at that place. Kept empty for a .toc written before then, which the next run still reads.)
+\newcommand{\ParsApocrypha}[2]{}
 % A section's heading in the contents (Vetus Fœdus, Librī Apocryphī, Novum Fœdus): never the last thing on a page,
 % but kept with at least two of its books' entries (2026-12-19: Librī Apocryphī alone at the foot of the
 % contents' second page, its books overleaf; Nathan).

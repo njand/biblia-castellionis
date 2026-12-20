@@ -173,16 +173,17 @@ TAIL = (8000, 1500)
 # page before its end, to the end.
 SPLIT = 3800
 # An opening quotation mark that ends a verse, before the next verse's number (Lev 4:1 "inquit, “"): TeX could break
-# the line there and leave the mark at its end (Nathan, 2026-12-19). It stays where the USFM puts it, the space after
-# it unbreakable.
-OPENING_QUOTE = re.compile(r"(``|`)\n(?=\\Versus)")
+# the line there and leave the mark at its end (Nathan, 2026-12-19). It is set after that number, against the word it
+# opens ("inquit, ²“sī quis"), as Bibles set it: kept where the USFM puts it, with the space unbreakable, it stood
+# apart from its word ("inquit, “ ²sī"; Nathan, 2026-12-20).
+OPENING_QUOTE = re.compile(r"(``|`)\n(\\Versus(?:Usque\{[^}]*\})?) ?")
 
 
 def book_latex(body):
     """A book's LaTeX (latex.to_latex) for the PDF: no line ends with an opening quotation mark, and \\FinisPrope and
     \\FinisDesine at the paragraph breaks TAIL before its end, \\FinisFinde at the one SPLIT before it (or its
     first, after \\Liber, in a short book)."""
-    body = OPENING_QUOTE.sub(r"\1\\nobreak\\ ", body)
+    body = OPENING_QUOTE.sub(r"\n\2\1", body)
     breaks = [match.start() for match in re.finditer(r"\n\n", body)]
 
     def before(letters):
@@ -220,7 +221,6 @@ def document(selected, title, version, gutter=None, loosen=(), split=(), split_w
     if len(sections) == 1:       # the books grouped under their section in the contents, as the front matter is
         parts.append(f"\\IndexTitulus{{{books.SECTIONS[next(iter(sections))]}}}\n")
     current = None
-    partes = books.partes(selected)
     for book in selected:       # the Apocrypha a section of their own between the Testaments (decision 55)
         if len(sections) > 1 and book.info.section != current:
             current = book.info.section
@@ -229,9 +229,8 @@ def document(selected, title, version, gutter=None, loosen=(), split=(), split_w
         parts.append(f"\n% ---- {book.info.osis}: generated from text/{book.info.usfm}.usfm\n")
         parts.append(book_latex(latex.to_latex(usfm)))
         parts.append("\\FinisLibri\n")                  # closes the book's columns (preamble.tex)
-        for pars, host in partes.get(book.info.osis, ()):   # the KJV's Apocrypha passages, a pointer (decision 152)
-            parts.append(f"\\addtocontents{{toc}}{{\\protect\\ParsApocrypha{{{latex.unicode_to_latex(pars.title)}}}"
-                         f"{{{latex.unicode_to_latex(host.short)} {pars.places()}}}}}\n")
+        # (no pointers to the KJV's Apocrypha passages, as on the site and in the EPUB: the contents list what the
+        # volume holds, in order, and such an entry read as part of the book above it; Nathan, 2026-12-20)
     parts.append("\n\\end{document}\n")
     return "".join(parts)
 

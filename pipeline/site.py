@@ -85,7 +85,7 @@ def printed_title(printed, chapter):
             f'<small class="caput">Caput {chapter.number}</small>')
 
 
-OPENING_QUOTE = re.compile(r"([“‘]) (?=<(?:a|sup|span) (?:class=\"v|id=))")
+OPENING_QUOTE = re.compile(r'([“‘]) (<(?:a|sup) class="v[^"]*"[^>]*>[^<]*</(?:a|sup)>|<span id="[^"]*"></span>)')
 
 
 def chapter_html(chapter, verse_id, chapter_id, verse_link=True):
@@ -155,9 +155,9 @@ def chapter_html(chapter, verse_id, chapter_id, verse_link=True):
                 parts.append(esc(value))
         if italic:
             parts.append("</i>")
-        # an opening quotation mark that ends a verse (Lev 4:1 "inquit, “"): a no-break space before the next verse's
-        # number, so that a line never ends with the mark (as in the PDF, pdf.OPENING_QUOTE; 2026-12-19)
-        inner = OPENING_QUOTE.sub("\\1\u00a0", "".join(parts).strip())
+        # an opening quotation mark that ends a verse (Lev 4:1 "inquit, “"): set after the next verse's number, against
+        # the word it opens, so that a line never ends with the mark (as in the PDF, pdf.OPENING_QUOTE; 2026-12-20)
+        inner = OPENING_QUOTE.sub("\\2\\1", "".join(parts).strip())
         if block.kind.startswith("q"):
             poem.append(f'<div class="{block.kind}">{inner}</div>')
         else:

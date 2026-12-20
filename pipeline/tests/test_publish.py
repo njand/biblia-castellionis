@@ -292,18 +292,25 @@ class Latex(unittest.TestCase):
         self.assertEqual(document.count("\\begin{document}"), 1)
         self.assertEqual(pdf.tex_escape("50% & _x_"), "50\\% \\& \\_x\\_")
 
+    def test_apocrypha_pointers_not_in_the_pdf_contents(self):
+        # the KJV's Rest of Esther, after Judith: a link on the site and in the EPUB, not in the PDF (2026-12-20)
+        selected = publish.load(["Esth", "Jdt"])
+        self.assertEqual([pars.title for pars, _ in books.partes(selected)["Jdt"]], ["Reliqua Estēræ"])
+        self.assertNotIn("\\ParsApocrypha{", pdf.document(selected, "x", "v0").split("\\begin{document}", 1)[1])
+
     def test_opening_quote_before_a_verse_number_in_html(self):
-        """Lev 4:1 ends "inquit, “": on the site and in the EPUB a no-break space before 4:2's number (2026-12-19)."""
+        """Lev 4:1 ends "inquit, “": on the site and in the EPUB the mark follows 4:2's number (2026-12-20)."""
         chapter = next(c for c in publish.load(["Lev"])[0].chapters if c.number == 4)
         for link in (True, False):
             page = site.chapter_html(chapter, lambda n: f"v{n}", "c4", link)
-            self.assertIn("inquit, “\u00a0<", page)
-            self.assertNotIn("inquit, “ <", page)
+            self.assertRegex(page, r'inquit, <(a|sup) class="v"[^>]*>2</\1>“sī quis')
+            self.assertNotIn("“ <", page)
 
     def test_book_latex(self):
         body = "\\Liber[A]{A}\n\n\n\\Caput\n\\Versus ``Ego,'' inquit, ``\n\\Versus quī" + "\n\nx" * 3000
         out = pdf.book_latex(body)
-        self.assertIn("inquit, ``\\nobreak\\ \\Versus quī", out)     # never a line ending in “ (Lev 4:1, 2026-12-19)
+        self.assertIn("inquit, \n\\Versus``quī", out)     # never a line ending in “, nor “ apart from its word (Lev 4:1)
+        self.assertIn("a\n\\VersusUsque{3}``b", pdf.book_latex("a``\n\\VersusUsque{3}b"))
         start, stop = out.index("\\FinisPrope"), out.index("\\FinisDesine")
         self.assertTrue(start < stop)
         self.assertAlmostEqual(len(out) - start, pdf.TAIL[0], delta=40)   # loosening about a page from the end ...

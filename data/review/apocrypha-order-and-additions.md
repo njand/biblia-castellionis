@@ -211,6 +211,12 @@ ex Hebræō. Quod sequitur carmen, apud Græcōs exstat …*) already marks it. 
 
 **Decision:** accept all (Nathan, 2026-12-18, "Accept all")
 
+**Amended** (Nathan, 2026-12-20, "Apply both"): the entries are taken out of the PDF's contents. Set tight under the
+book above them, with a reference where every other entry has a page, they read as part of that book (*Reliqua
+Estēræ* under Judith), and nothing stands at that place in the volume: a printed contents lists what the volume holds,
+in order. The site's index and the EPUB's navigation keep them, as links that go straight to the passage.
+(`pipeline/pdf.py`; `\ParsApocrypha` kept, empty, for a `.toc` written before.)
+
 ## 5. Build and tools (Claude, on acceptance)
 
 Neither part is checked yet. Both are to be done and tested before rebuilding:

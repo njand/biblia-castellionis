@@ -31,6 +31,12 @@
   est* → *in Hebræō nōn est*; §5 one form for one thing; §6 Gen 44:2's note restored, and Matt 1:8 *Ozīās est
   Āzarīās* added. Uncommitted.
 
+- **A verse's opening quotation mark, and the Apocrypha's pointers** (2026-12-20, your "Apply both"): where a verse
+  ends with the “ that opens the next (19 verses, Lev 4:1 "inquit, “"), the mark is now set after the next verse's
+  number, against its word ("inquit, ²“sī quis"), in the PDFs, on the site and in the EPUBs; the fix of 2026-12-19 had
+  kept the space between them ("“ ²sī"). The USFM and TXT/TSV/JSON are unchanged. The pointers of decision 152 (*Reliqua
+  Estēræ*, *Precātiō Āzarīæ…*, *Manassis Precātiō*) are out of the PDFs' contents, kept on the site and in the EPUBs
+  (`data/review/apocrypha-order-and-additions.md`, part 4 amended). Committed.
 - **The PDFs' layout audited and fixed** (2026-12-19, your request): every line of the four PDFs checked from the
   words' positions (`pdftotext -bbox`). Fixed in `pipeline/pdf.py`, `templates/preamble.tex`, `frontmatter.py`, `latex.py`:
   an opening “ at a line's end (19 verses end with one before the next verse's number; Lev 4:1 and Exod 31:1 broke there);
