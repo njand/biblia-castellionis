@@ -405,7 +405,7 @@ Ideas Nathan has raised. None is started; each needs a decision on scope before 
 ## 10. First steps
 
 1. ~~Settle the decisions in §8.~~ Done 2026-11-05.
-2. ~~M0: scaffold `pipeline/`, write the Wikisource/WordPress/archive.org fetchers, and connect to `lrl`.~~ Done (f8367eb).
+2. ~~M0: scaffold `pipeline/`, write the Wikisource/WordPress/archive.org fetchers, and connect to `lrl`.~~ Done (f6d7ad0).
 3. M1 (in progress): migrate the finished chapters to USFM, learn the respelling and macron rules from them, and build the test harness.
 4. Pilot on Matthew 14–28.
 5. M2: the publishing builds (§4a) and release v1.0 *Evangelia*.

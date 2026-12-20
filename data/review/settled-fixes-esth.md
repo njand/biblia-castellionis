@@ -1,7 +1,7 @@
 # Slips in settled books found during Esther's phase 2
 
 *2026-11-30.* Found by Claude looking at how the settled books set words in capitals (for Esther's *RĒX MAGNUS
-ARTAXERXĒS*). Decision 89's respelling (f10831b) wrote lower-case letters into two words set in capitals: the only two
+ARTAXERXĒS*). Decision 89's respelling (719453c) wrote lower-case letters into two words set in capitals: the only two
 words of `text/` with a lower-case letter before two capitals (searched). Proposals only. Item 2 was found otherwise.
 
 **Decision:** accept all (Nathan, 2026-11-30, "Accept all, settle")

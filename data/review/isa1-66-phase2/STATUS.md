@@ -1,6 +1,6 @@
 # Isaiah phase 2: where it stands
 
-Begun 2026-12-04, after phase 1's approval and commit bc1bbfc (Nathan: "Start phase 2").
+Begun 2026-12-04, after phase 1's approval and commit 979f0b7 (Nathan: "Start phase 2").
 
 Done:
 - **The parallel numbering checked** (2026-12-04). The Vulgate (`data/versification/vulgate.map.tsv`, row `Isa`) has

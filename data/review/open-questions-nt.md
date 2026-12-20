@@ -104,7 +104,7 @@ under each chapter number. None of the settled books has one: `text/*.usfm` has 
 
 ## E. A release with the complete New Testament
 
-v1.0 (tag of 2026-11-10, commit 348c48d) holds Genesis, Exodus 1–20, the Gospels, Acts, Romans and 1–2 Corinthians.
+v1.0 (tag of 2026-11-10, commit 68d905b) holds Genesis, Exodus 1–20, the Gospels, Acts, Romans and 1–2 Corinthians.
 There have been 18 commits since, including the rest of the New Testament and decisions 40–49. The site on GitHub Pages
 already shows everything (it rebuilds on every push to `main` and labels itself "v1.0+ (date)"), but the downloadable
 release is still v1.0, and `RELEASE.md` describes it.
