@@ -119,8 +119,8 @@ for it.
 > mūtāverit an alius; ubi typographus annī 1573 manifestō errāvit, ēditiōnem annī 1556 secūtus sum. In utrōque
 > Fœdere vocābula ecclēsiastica quæ Castelliō restituit leguntur. Librōs apocryphōs, quōs Hebræī nōn habent, inter
 > duo Fœdera posuī, eōdem ōrdine quō in versiōne Anglicā Jācōbī rēgis jussū factā (1611) leguntur. Castelliō eōs Veteris Fœderis librīs
-> interposuerat, Esdræ librum tertium post Nehemīam, quārtum post Malāchīam, quod ejus auctōrem vātem dūceret.
-> Esdrās et Nehemīās apud Castelliōnem, ut in Vulgātā, Esdræ librī prīmus et secundus īnscrībuntur; itaque quī
+> interposuerat, Esdræ librum tertium post Nehemiam, quārtum post Malāchīam, quod ejus auctōrem vātem dūceret.
+> Esdrās et Nehemiās apud Castelliōnem, ut in Vulgātā, Esdræ librī prīmus et secundus īnscrībuntur; itaque quī
 > inter apocryphōs sunt tertius et quārtus dīcuntur, quōs Biblia Anglica prīmum et secundum appellant.
 >
 > Orthographiam ad lexicon Fēlīcis Gaffiot accommodāvī, et vōcālēs longās omnēs macrō notāvī, ut verba rēctē

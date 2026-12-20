@@ -87,10 +87,14 @@ them are dated in `HUMAN.md` § Decided.
   *adusque*, *hūcusque*, *quousque* (joined, no macron); *eō usque* written apart.
 - **Names** (decision 52): Gaffiot's marks first; then the Greek's long letters (η, ω, ει); then another dictionary
   that marks the word (Wiktionary's bare vowel counts as short); then the Hebrew vowel, as *Abrāhām*, *Dāvīd*.
-- **Names in *-ias*** from Hebrew *-yāh*/*-yāhû* with a consonant before the *i*: the *i* is long, *-īās*, *-īæ*,
-  *-īam*, *-īā* (*Ezechīās*, *Jēremīās*, *Abdīās*, *Sophonīās*, *Tōbīās*), above decision 52's order, so the stress
-  falls where the Greek, the church and the Romance languages put it (Nathan, 2026-12-09,
-  `data/review/ias-names.md`). Not the *-aiās*/*-eiās* names (*Ēsāiās*, *Banaiās*, *Semeiās*), which stay short.
+- **Names in *-ias*** from Hebrew *-yāh*/*-yāhû*, as the Christian Latin poets scan them, above decision 52's order:
+  the *i* is long where the Hebrew has *-iyyāh(û)* (*Ēlīās*, *Jōsīās*, *Ozīās*, *Sedecīās*, *Tōbīās*), short where it
+  has a shewa or a full vowel before *-yāh* (*Jēremiās*, *Zachariās*, *Abdiās*, *Ēsāiās*, *Semeiās*)
+  (`data/review/ias-verse-survey.md`). *Ezechiās* is short: the poets scan it so from Paulinus on. A name in the
+  Apocrypha or the New Testament follows the Hebrew name it renders; one that renders no *-yāh* name follows decision
+  52 (*Attariās*). Kept long by Nathan's call: *Matthīās*, *Mattathīās* (*Matthathīās*), *Malāchīās*,
+  *Bethzacharīa* (Nathan, 2026-12-19, `data/review/ias-poets.md`, replacing the stress rule of 2026-12-09,
+  `ias-names.md`).
 - Homographs (*venit/vēnit*, *-a/-ā*, *hic/hīc*) are decided per verse from the syntax, with the Greek/Hebrew tense
   or case as evidence.
 

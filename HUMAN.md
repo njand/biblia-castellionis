@@ -2,6 +2,26 @@
 
 ## Now
 
+- **The -ias names as the poets scanned them: applied** (2026-12-19, your "Apply 1–5, keep 6 long"):
+  `data/review/ias-poets.md`, 946 words in 32 books (gold rebuilt, tests pass). The *i* is now short in every name
+  whose Hebrew has a shewa or full vowel before *-yāh* (*Jēremiās*, *Zachariās*, *Āzariās*, *Ananiās*, *Nehemiās*,
+  *Sophoniās*, *Abdiās*…) and in *Ezechiās*; long where the Hebrew has *-iyyāh* (*Ēlīās*, *Jōsīās*, *Ozīās*,
+  *Sedecīās*, *Tōbīās*…). *Matthīās*, *Mattathīās*, *Malāchīās* and *Bethzacharīa* kept long (section 6). By hand: the
+  titles of Jeremiah, Zechariah, Nehemiah, Obadiah, Zephaniah, Lamentations (`\mt2`, `\toc1`) and the Letter of
+  Jeremiah, and *Nehemiam*/*Nehemiās* in `FRT.usfm` (and its copy in `docs/front-matter.md`); `brief.md`'s *-ias*
+  rule rewritten; 241 `forms.tsv` rows changed to match. Left as they are: 1 Esd 9:26 *Asibīās*, 9:34 *Pædīās*,
+  9:44 *Nabarīā* (no sure Hebrew counterpart).
+- **The -ias names the 12-09 rule missed: applied** (2026-12-19, your "Apply both sections"):
+  `data/review/ias-stragglers.md`, 35 items, 76 words in 11 books (gold rebuilt, tests pass), with the 17 `forms.tsv`
+  rows lengthened to match. A re-scan of `text/` leaves only *Baaliam* (Judg 6:25, the adjective) and 2 Esd 14:24
+  *Selemia* (left out) in both lengths. Section
+  1 applies the approved rule to 30 Hebrew *-yāh* names still short (*Romeliæ* ×13, *Neriæ* ×11, *Gamariam* ×5,
+  *Sephatiā*, which is already *Saphatīās* elsewhere, *Samariās* in Ezra…), each checked against the WLC, or the Greek
+  for 3 Esdras and Baruch. Section 2 has five where the rule's wording decides, each its own item: *Ōdaviæ* (Neh 7:43's
+  Hebrew is Hodevah), *Aniā*, *Maasiæ*, *Reēliā* (a vowel before the yod in the Hebrew), *Matthiās* (Acts; no Hebrew
+  in the Bible). Two of the forms rows had been left over from 12-09. Not proposed, with
+  reasons: four *-yāʾ* names, the uncertain 3 and 4 Esdras names, *Oniās*. Still open: the *-aiās*/*-eiās* names
+  (*Ēsāiās*…), where a survey of the Christian Latin poets could settle the question.
 - **Every footnote audited again** (2026-12-19, your request, the Latin read for calques): `data/review/notes-audit-2.md`,
   138 items, **all accepted and applied** (your "Accept all", 2026-12-19; 38 books' `text/` and gold changed, tests
   pass). All 483 notes; claims checked by two readers
