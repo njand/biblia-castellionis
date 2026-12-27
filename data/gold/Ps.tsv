@@ -781,7 +781,7 @@ Ps.50.3	veniet Deus noster sine dubiō, igne ante eum vorante, vehementī circum
 Ps.50.4	Vocābit supernē cælōs atque terrās, ad suōs jūdicandōs:	q1	Vocābit supernē cælōs atque terrās, \\q2 ad suōs jūdicandōs:
 Ps.50.5	“Convocentur ad mē piī meī, cum quibus mihi fœdus ictum est per sacrificium.”	q1	“Convocentur ad mē piī meī, \\q2 cum quibus mihi fœdus ictum est per sacrificium.”
 Ps.50.6	Tum cælīs ipsīs jūstitiam ejus ostendentibus, quī Deus jūdex sit. Sēla.	q1	Tum cælīs ipsīs jūstitiam ejus ostendentibus, \\q2 quī Deus jūdex sit. Sēla.
-Ps.50.7	“Audī, mī populus, inquiet, dum loquor, Isrāēlīta, dum tē commonefaciō, Deus, Deus ego tuus.	b q1	“Audī, mī populus, inquiet, dum loquor, \\q2 Isrāēlīta, dum tē commonefaciō, \\q2 Deus, Deus ego tuus.
+Ps.50.7	“Audī, mī populus,” inquiet, “dum loquor, Isrāēlīta, dum tē commonefaciō, Deus, Deus ego tuus.	b q1	“Audī, mī populus,” inquiet, “dum loquor, \\q2 Isrāēlīta, dum tē commonefaciō, \\q2 Deus, Deus ego tuus.
 Ps.50.8	Nōn equidem tē propter sacrificia tua, propter tuās solidās hostiās apud mē perpetuandās reprehendam.	q1	Nōn equidem tē propter sacrificia tua, \\q2 propter tuās solidās hostiās apud mē perpetuandās reprehendam.
 Ps.50.9	Nōn taurōs ex tuā domō, nōn hircōs ex tuīs accipiam caulīs.	q1	Nōn taurōs ex tuā domō, \\q2 nōn hircōs ex tuīs accipiam caulīs.
 Ps.50.10	Nam mea sunt omnia silvestria animālia, omnēs in mīlle montibus bēstiæ.	q1	Nam mea sunt omnia silvestria animālia, \\q2 omnēs in mīlle montibus bēstiæ.
@@ -1212,7 +1212,7 @@ Ps.75.6	Nam nec ab ortū occāsūve nec ā merīdiē proficīscitur excellentia.
 Ps.75.7	Sed rērum Deus arbiter hunc dēprimit, illum extollit.	q1	Sed rērum Deus arbiter \\q2 hunc dēprimit, illum extollit.
 Ps.75.8	Habet enim in manū Jōva calicem, rubente vīnō plēnum turbidō, unde fundit ille quidem, sed ita, ut ejus expressam fæcem bibant omnēs terrārum impiī.	q1	Habet enim in manū Jōva calicem, \\q2 rubente vīnō plēnum turbidō, \\q1 unde fundit ille quidem, \\q2 sed ita, ut ejus expressam fæcem bibant omnēs terrārum impiī.
 Ps.75.9	At ego Jācōbidārum Deum in æternum cantāns prædicābō.	b q1	At ego Jācōbidārum Deum in æternum cantāns prædicābō.
-Ps.75.10	Et impiōrum omnia rumpam cornua, bonōrum cornibus extollendīs.	b q1	Et impiōrum omnia rumpam cornua, \\q2 bonōrum cornibus extollendīs.
+Ps.75.10	“Et impiōrum omnia rumpam cornua, bonōrum cornibus extollendīs.”	b q1	“Et impiōrum omnia rumpam cornua, \\q2 bonōrum cornibus extollendīs.”
 Ps.76.0	Præcinenda fidibus Āsāphī mūsica cantiō in Assyriōs.		Præcinenda fidibus Āsāphī mūsica cantiō in Assyriōs.
 Ps.76.1	Nōtus est in Jūdæā Deus, magnī apud Isrāēlītās nōminis.	q1	Nōtus est in Jūdæā Deus, \\q2 magnī apud Isrāēlītās nōminis.
 Ps.76.2	Estque in Solymīs ejus tentōrium, et in Sīōne domicilium.	q1	Estque in Solymīs ejus tentōrium, \\q2 et in Sīōne domicilium.
@@ -1613,10 +1613,10 @@ Ps.95.4	Cujus in manū terræ penetrālia, cujus sunt montium altitūdinēs.	q1	
 Ps.95.5	Cujus est mare, quod ipse fēcit, siccumque, suīs quod manibus fōrmāvit.	q1	Cujus est mare, quod ipse fēcit, \\q2 siccumque, suīs quod manibus fōrmāvit.
 Ps.95.6	Agite venerēmur supplicēs, flexīs ante Jōvam creātōrem nostrum genibus.	b q1	Agite venerēmur supplicēs, \\q2 flexīs ante Jōvam creātōrem nostrum genibus.
 Ps.95.7	Is enim Deus noster est, et nōs ejus gubernātiōnis populus, ejusque prōcūrātiōnis ovēs. Cujus vōcem sī hodiē audieritis,	q1	Is enim Deus noster est, \\q2 et nōs ejus gubernātiōnis populus, \\q2 ejusque prōcūrātiōnis ovēs. \\b  \\q1 Cujus vōcem sī hodiē audieritis,
-Ps.95.8	nōlīte indūrāre corda vestra, ut in illō jūrgiō, ut in diē temptātiōnis in sōlitūdine,	q2	nōlīte indūrāre corda vestra, \\q1 ut in illō jūrgiō, \\q2 ut in diē temptātiōnis in sōlitūdine,
+Ps.95.8	“nōlīte indūrāre corda vestra, ut in illō jūrgiō, ut in diē temptātiōnis in sōlitūdine,	q2	“nōlīte indūrāre corda vestra, \\q1 ut in illō jūrgiō, \\q2 ut in diē temptātiōnis in sōlitūdine,
 Ps.95.9	cum mē temptāvēre majōrēs vestrī, cum mē probāvēre, quamvīs meum vīdissent opus.	q1	cum mē temptāvēre majōrēs vestrī, cum mē probāvēre, \\q2 quamvīs meum vīdissent opus.
 Ps.95.10	Quōrum generis ego quadrāgintā pertæsus annōs, cōgitāns hominēs esse socordēs meæque ignārōs viæ,	q1	Quōrum generis ego quadrāgintā pertæsus annōs, \\q2 cōgitāns hominēs esse socordēs \\q2 meæque ignārōs viæ,
-Ps.95.11	īrātus jūrāvī nōn esse in meam requiētem perventūrōs.	q1	īrātus jūrāvī \\q2 nōn esse in meam requiētem perventūrōs.
+Ps.95.11	īrātus jūrāvī nōn esse in meam requiētem perventūrōs.”	q1	īrātus jūrāvī \\q2 nōn esse in meam requiētem perventūrōs.”
 Ps.96.0	Laudātōrium carmen Dāvīdicum, cum templum ædificātum esset post captīvitātem.		Laudātōrium carmen Dāvīdicum, cum templum ædificātum esset post captīvitātem.
 Ps.96.1	Cantāte Jōvam novō carmine, cantāte Jōvam, tōtus orbis terrārum.	q1	Cantāte Jōvam novō carmine, \\q2 cantāte Jōvam, tōtus orbis terrārum.
 Ps.96.2	Cantāte Jōvam, ejus nōmen commendantēs, ejusque tūtēlam cotīdiē prædicantēs.	q1	Cantāte Jōvam, ejus nōmen commendantēs, \\q2 ejusque tūtēlam cotīdiē prædicantēs.

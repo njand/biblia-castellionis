@@ -46,9 +46,11 @@ there too, in the same turn.
 Kept where it announces what follows:
 
 - **before direct speech** or a quotation: Mark 1:7 *pūblicē docēbat: “Venit quīdam…”*; also at a verse's end when the
-  speech opens the next verse (Mark 1:23 *sīc exclāmāvit:*). A speech that no *inquit*/*ait* introduces always takes
-  the colon, never a comma (*Et ille: “…”*, Exod 3:7 *Jōva sīc loquitur: “…”*, where 1738 prints it; Nathan's ruling,
-  2026-12-12, decision 101); the comma stays only around an *inquit* phrase (*inquit ille, “…”*);
+  speech opens the next verse (Mark 1:23 *sīc exclāmāvit:*). Always the colon, never a comma, whether or not *inquit*/*ait*
+  follows inside the speech (*Et ille: “…”*, Exod 3:7 *Jōva sīc loquitur: “…”*, Exod 5:2 *Quibus Pharaō: “Quis est iste
+  Jōva,” inquit, “…”*; Nathan's rulings, decisions 101 and 161, `data/review/speech-colons.md`); commas stand only around
+  the *inquit* phrase itself (*inquit ille, “…”*). Speech that is the object of a later verb keeps the comma (1 Kgs 18:39
+  *et, “Jōva Deus est,” dīcunt*);
 - **before an explanation, a reason or a result** that the clause before leads up to: Mark 2:9 *Utrum facilius est:
   dīcere sīderātō…*; Mark 6:16 *eum esse: ex mortuīs surrēxisse* (the second clause says what the first meant).
   Not before a reason given by *nam* or *enim*, where the conjunction carries the logic: a semicolon, or a full stop
@@ -140,10 +142,13 @@ ejus manū prehēnsā, adlevāvit*.
 
 ### 2.6 Quotation marks
 
-As `brief.md` has them (“…” for direct speech, ‘…’ inside it, reported discourse unmarked) and the books' settled
-conventions for oracles (the oracle unquoted in the prophets, *inquit Jōva* inside it). The reader checks that every
-quotation opens and closes, at the right words, and is nested right; a message formula's quotation (Ezek 37:4, 37:9,
-37:12, the message to the bones unquoted) is decided with the book's convention.
+As `brief.md` has them (“…” for direct speech, ‘…’ inside it, reported discourse unmarked). **God's words are quoted
+everywhere, the prophets' oracles included** (Nathan, 2026-12-27, decisions 161 and 162; the full rule in
+`data/review/oracle-quotes.md` and `oracle-quotes/BRIEF.md`): *inquit Jōva*
+closes the quotation and reopens it, a formula (*sīc dīcit Jōva:*) stays outside, the prophet's own words and indirect
+speech stay unmarked. A message God gives the prophet to deliver is ‘…’ inside God's “…” (Ezek 37:4 *“…dīcitō: ‘Ō ārida
+ossa…’”*). A quotation running on over a paragraph reopens at `\p`, not at `\m`. The reader checks that every quotation opens
+and closes, at the right words, and is nested right (`data/review/oracle-quotes/check.py` has the test).
 
 ### 2.7 Paragraphs
 

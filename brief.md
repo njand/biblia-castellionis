@@ -95,6 +95,8 @@ them are dated in `HUMAN.md` § Decided.
   52 (*Attariās*). Kept long by Nathan's call: *Matthīās*, *Mattathīās* (*Matthathīās*), *Malāchīās*,
   *Bethzacharīa* (Nathan, 2026-12-19, `data/review/ias-poets.md`, replacing the stress rule of 2026-12-09,
   `ias-names.md`).
+- ***Maria*** (Mary, Miriam) has a short *i*, as the poets before Sedulius, the Greek and the Hebrew have it (Nathan,
+  2026-12-27, decision 161, `data/review/maria-short-i.md`).
 - Homographs (*venit/vēnit*, *-a/-ā*, *hic/hīc*) are decided per verse from the syntax, with the Greek/Hebrew tense
   or case as evidence.
 
@@ -106,7 +108,8 @@ Written in the USFM master (markers listed in PLAN.md §3); every output renders
   where SBLGNT, or the BSB and WEB together, break and the Latin's sentence ends (decision 52).
 - Poetry, including quoted Scripture set as verse, as indented lines (`\q1`, `\q2`, `\q3`).
 - Quotations of earlier Scripture in italics (`\qt …\qt*`).
-- **Quotation marks**: “…” for direct speech; ‘…’ only for quotes within direct speech.
+- **Quotation marks**: “…” for direct speech, God's words in the prophets included (decision 161,
+  `data/review/oracle-quotes.md`); ‘…’ only for quotes within direct speech.
   **Reported discourse is not marked**: indirect statements, questions and commands stand as plain Latin
   (decided 2026-11-05). About 33 reported passages in the finished chapters are still in ‘…’ (John 17,
   Luke 10, Mark 6); the pipeline proposes removing them.

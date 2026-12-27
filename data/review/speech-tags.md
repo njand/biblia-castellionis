@@ -1,5 +1,8 @@
 # Speech tags in parentheses: quotation marks instead
 
+**Amended 2026-12-27** (decision 161, `oracle-quotes.md`): a tag inside God's own message now closes and reopens the
+quotation, instead of standing between commas; done in all the prophets (decision 162).
+
 Proposed 2026-12-09, from Nathan's spot check of Ezekiel 37:4 (*“Vāticināre, (inquit mihi,) ad hæc ossa…”*). 1738
 sets a speech tag inside a quotation in parentheses (`text/orig/EZK.usfm`: *vaticinare,(inquit mihi,) ad hæc ossa*),
 and the edited text kept them, though its quotation marks now do that work. Where 1738 has no parentheses the edited
