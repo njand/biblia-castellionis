@@ -2,23 +2,24 @@ Sebastian Castellio's Latin Bible (Basel, 1551) in a reader's edition: Gaffiot 2
 modern paragraphs, poetry set as verse, quotation marks, and verses numbered as in the King James Version. Edited by
 Nathan Anderson.
 
-**This release**: the whole Bible, with the Apocrypha. New since v2.1:
+**This release**: corrections to the whole Bible with the Apocrypha, first released as v3.0. New since v3.0:
 
-- The rest of the Old Testament, Leviticus to Malachi. Where Wikisource has no text for a book, or only a loose
-  one, the chapters were read line by line from the pages of the 1738 Leipzig edition.
-- The Apocrypha, in a section of their own and in the King James Version's order: 3 and 4 Esdras, Tobit, Judith,
-  Wisdom, Sirach, Baruch, the Letter of Jeremiah, Susanna, Bel and the Dragon, and 1 and 2 Maccabees. They mostly
-  keep the 1738 edition's verse numbers, which follow neither the Vulgate nor the Greek. Castellio set some passages
-  that the King James Version prints in its Apocrypha inside the canonical books: the Prayer of Manasses in
-  2 Chronicles 33, the Greek additions to Esther, and the Song of the Three in Daniel 3. They stay where he put them,
-  marked ⸢ ⸣. Psalm 151 is included.
-- A final audit of every book. Paragraphs break at each change of speaker, and punctuation and capitals are modern,
-  with the NRSVue as the guide for paragraphs and quotation marks. Slips are fixed (misprints, long s misread as f,
-  missing macrons), many of them checked on the pages of Castellio's 1554 and 1573 editions. His own readings stay
-  where they differ from the Hebrew or the Greek, and a short footnote gives the original where the difference
-  matters.
-- Castellio's text as printed, for every book, on the website and as plain text, TSV and JSON downloads.
-- The edition without macrons is no longer built.
+- God's direct words stand in quotation marks everywhere, including the prophets' oracles, which v3.0 left unquoted. A
+  message the prophet is told to deliver is a quotation inside God's own.
+- Speech that *inquit* follows is introduced by a colon in every book: *Quibus Pharaō: “Quis est iste Jōva,” inquit*
+  (Exodus 5:2).
+- Compounds are spelled as classical authors mostly spell them, and Gaffiot's headword now settles the close cases:
+  *colloquium*, *collātus*, *irrigō* and *submergō*, but *adrogāns*. With *alligō* and a few others whose evidence was
+  counted again, 241 words change.
+- Names have the vowel lengths the Latin poets gave them. The *i* is now short in *Maria* and in many
+  names in *-iās*, such as *Jēremiās* and *Zachariās*.
+- When a verse ends with the quotation mark that opens the next one, the PDF, the EPUB and the website print the mark
+  after the verse number, beside the word it opens.
+- The PDF's contents no longer list the Greek additions to Esther, the Prayer of Azariah and the Prayer of Manasses among
+  the Apocrypha, since they are printed inside the canonical books.
+- Small slips are fixed, among them *regiō* for *rēgiō* in seven places and three missing closing quotation marks.
+
+Castellio's text as printed is unchanged.
 
 The New Testament follows the Basel edition of 1573, with Castellio's last lifetime edition (1556) as the reference;
 the Old Testament follows the Leipzig edition of 1738. The chapters taken through the pipeline since November 2026
