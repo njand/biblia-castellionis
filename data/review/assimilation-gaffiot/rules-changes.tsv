@@ -1,0 +1,23 @@
+section	action	old	new	scope	reason
+A	reject	colloq	conloq		near tie, Gaffiot's headword
+A	reject	collat	conlat		near tie, Gaffiot's headword
+A	reject	collid	conlid		near tie, Gaffiot's headword
+A	reject	irrig	inrig		near tie, Gaffiot's headword
+A	reject	submer	summer		near tie, Gaffiot's headword
+A	add	arrog	adrog	stem	near tie, Gaffiot's headword; classical 126 : 73
+A	add	attrect	adtrect	stem	near tie, Gaffiot's headword; classical 8 : 11
+A	add	summerg	submerg	stem	near tie, Gaffiot's headword (1738 prints summerg- three times)
+A	add	summers	submers	stem	near tie, Gaffiot's headword
+A	add	collocut	collocut	stem	keeps collocut- (colloquor) from the stem rule colloc → conloc
+B	reject	allig	adlig		corrected counts
+B	add	adlig	allig	stem	classical 265 : 44
+B	reject	adnex	annex		corrected counts
+B	add	annex	adnex	stem	classical 28 : 2
+B	add	irrui	inrui	stem	classical 50 : 10
+B	add	irrequiet	inrequiet	stem	14 : 2, pattern
+B	add	irror	inror	stem	19 : 0, pattern
+B	add	illacrim	inlacrim	stem	classical 35 : 4
+C	reject	irrem	inrem		no evidence, Gaffiot's headword
+C	reject	submoneo	summoneo		no evidence, Gaffiot's headword
+C	add	summon	submon	stem	no evidence, Gaffiot's headword
+D	exception	allegoria			not an ad- compound; keep it out of alleg → adleg

@@ -6,6 +6,9 @@ evidence by context: `assimilation-survey.md`. This file widens decision 81 (fiv
 *con-*, *in-*, *ob-* and *sub-* in the edition, and replaces decision 37's *ad-* assimilated (which followed Nathan's
 2019 chapters, not classical usage). The printed texts (`text/orig/`) keep Castellio's spelling (decision 58).*
 
+*Amended 2026-12-28 by `assimilation-gaffiot.md` (decision 163): near ties go to Gaffiot's headword, and some classical and
+Cicero counts below are faulty; the corrected ones are in `assimilation-gaffiot/stems-corrected.tsv`.*
+
 **Decision:** accept (Nathan, 2026-11-30, in the side session: "No, let's just go with your proposals based on the corpus evidence. Can you send the request back to the main chat, so that it can update these spellings in Job, and the rest of the Bible, and save these standards for future readings?"; confirmed in the Job session: "Apply it all, then settle"); applied 2026-11-30
 
 ## Method

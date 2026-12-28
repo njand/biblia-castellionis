@@ -58,13 +58,16 @@ them are dated in `HUMAN.md` § Decided.
   *quidquid* (not *quicquid*), *quattuor* (not *quatuor*), *iīs* (not *eīs*), *multō* (not *mulctō*),
   *subolēs* (not *sobolēs*), *mēcum* (not *mē cum*), *quænam* (not *quæ nam*), *septimō decimō* (two words).
   Not yet consistent: *ējiciō* (5×) against *ēiciō* (1×); M1 will list such cases for a decision.
-- **Prefixes by the classical evidence** (decision 89, 2026-11-30, `data/review/assimilation-classical.md`): each
+- **Prefixes by the classical evidence** (decision 89, 2026-11-30, `data/review/assimilation-classical.md`;
+  amended by decision 163, 2026-12-28, `assimilation-gaffiot.md`): each
   compound of *ad-*, *con-*, *in-*, *ob-*, *sub-* as the classical authors mostly spell it (a clear classical majority,
-  else Cicero's, else the pattern: *ad-* kept before *f, g, l, n, q, s* + vowel, *st*, assimilated before *c, p, r, sp,
+  else Cicero's; else, where both spellings are really attested, under two to one, Gaffiot's headword:
+  *colloquium*, *collātus*, *irrigō*, *submergō*, *adrogāns*; else, where the evidence is sparse but one-sided, the pattern, and
+  with no real evidence Gaffiot's headword again; a verb is judged with all its forms together. The pattern: *ad-* kept before *f, g, l, n, q, s* + vowel, *st*, assimilated before *c, p, r, sp,
   sc, t*; *con-* kept before *l*, assimilated before *m, p, b, r*; *in-* kept before *l, r*, assimilated before *m, p,
   b*; *ob-* assimilated; *sub-* assimilated but before *r*): *adloquor*, *adferō*, *adsum*, *conlocō*, *inlūstrō*,
   *inritus*, *summittō*, *accipiō*, *appellō*, *aspiciō*. The stem rules in `data/rules/orthography.tsv` carry it; a
-  new word follows the pattern of its stem's row in `assimilation-classical/decisions.tsv`. Replaces decision 37's
+  new word follows its stem's row in `assimilation-classical/decisions.tsv` as amended by `assimilation-gaffiot/rules-changes.tsv`. Replaces decision 37's
   *ad-*.
 - Capitals for the persons of God (*Pater*, *Fīlius*, *Spīritus Sānctus*).
 - Proper names: as in the finished chapters (*Capharnaum*, *Jēsūs*, *Jācōbus*); a names list will be kept.
