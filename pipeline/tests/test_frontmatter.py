@@ -26,7 +26,7 @@ class Conditions(unittest.TestCase):
         self.assertNotIn("Lipsiēnsis", out)
         self.assertNotIn("cujus ēditiōnem Veteris Fœderis", out)
         self.assertIn("ex Vulgātā addita", out)
-        self.assertIn("ā textū Græcō discēdunt. Ubi sōla verba Græca adnotantur, Castelliō aliter vertit, nec ejus "
+        self.assertIn("ā textū Græcō discēdunt. Ubi sōla verba Græca annotantur, Castelliō aliter vertit, nec ejus "
                       "verba mūtāvī. Cōdicēs antīquiōrēs eōs dīcō", out)
         self.assertNotIn("vōcēs explicantur", out)                        # the coinages: OT only
         self.assertIn("⟦ ⟧", out)
@@ -36,7 +36,7 @@ class Conditions(unittest.TestCase):
         self.assertIn("Veteris Fœderis textum dedit ēditiō Lipsiēnsis", out)
         self.assertNotIn("Basiliēnsis annī 1573", out)
         self.assertNotIn("⟦ ⟧", out)
-        self.assertIn("ā textū Hebræō discēdunt. Ubi sōla verba Hebræa adnotantur", out)
+        self.assertIn("ā textū Hebræō discēdunt. Ubi sōla verba Hebræa annotantur", out)
         self.assertIn("Paucæ etiam vōcēs explicantur quās ipse fīnxit aut Hebræās retinuit. Versiōnēs antīquās, Græcam", out)
         self.assertNotIn("Cōdicēs antīquiōrēs", out)                    # the NT editions only
         self.assertNotIn("Nōa", out)
@@ -58,7 +58,7 @@ class Conditions(unittest.TestCase):
         data/review/frt-apocrypha-alone.md); the editions with a Testament keep their own wording."""
         out = text([APOC])
         self.assertIn("notās quibus verba ex Græcō aut Vulgātā addita indicāvit", out)
-        self.assertIn("ā textū Græcō discēdunt. Ubi sōla verba Græca adnotantur", out)
+        self.assertIn("ā textū Græcō discēdunt. Ubi sōla verba Græca annotantur", out)
         for selection in ([VETUS, APOC, NOVUM], [VETUS], [NOVUM]):
             self.assertNotIn("Græcō aut Vulgātā addita", text(selection))
         self.assertIn("ex Septuāgintā interpretibus aut ex Vulgātā addita", text([VETUS, APOC, NOVUM]))

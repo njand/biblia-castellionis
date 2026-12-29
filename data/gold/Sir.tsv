@@ -3,7 +3,7 @@ Sir.0.1	Cum multa nōbīs et magna per lēgem atque vātēs aliōsque, quī ill�
 Sir.0.2	cumque nōn sōlum lēctōrēs ipsōs oporteat doctōs ēvādere, sed etiam externīs posse studiōsōs et dīcendō et scrībendō ūtilēs esse,		cumque nōn sōlum lēctōrēs ipsōs oporteat doctōs ēvādere, sed etiam externīs posse studiōsōs et dīcendō et scrībendō ūtilēs esse,
 Sir.0.3	avus meus Jōsua, cum sē lēgis et vātum aliōrumque patriōrum librōrum lēctiōnī multum addīxisset, et in hīs magnum prōgressum fēcisset, adductus est et ipse, ut aliquid eōrum, quæ ad ērudītiōnem ac sapientiam pertinērent, cōnscrīberet,		avus meus Jōsua, cum sē lēgis et vātum aliōrumque patriōrum librōrum lēctiōnī multum addīxisset, et in hīs magnum prōgressum fēcisset, adductus est et ipse, ut aliquid eōrum, quæ ad ērudītiōnem ac sapientiam pertinērent, cōnscrīberet,
 Sir.0.4	ut studiōsī et quī sē hīs dēdidissent, multō plūs ad lēgitimē vīvendum prōficerent.		ut studiōsī et quī sē hīs dēdidissent, multō plūs ad lēgitimē vīvendum prōficerent.
-Sir.0.5	Vōs igitur exhortor, ut cum benevolentiā et attentiōne legātis, ac veniam dētis, sīcubi vidēbimur circā interpretātiōnem ēlabōrandō, vim quōrumdam verbōrum nōn adsecūtī.	p	Vōs igitur exhortor, ut cum benevolentiā et attentiōne legātis, ac veniam dētis, sīcubi vidēbimur circā interpretātiōnem ēlabōrandō, vim quōrumdam verbōrum nōn adsecūtī.
+Sir.0.5	Vōs igitur exhortor, ut cum benevolentiā et attentiōne legātis, ac veniam dētis, sīcubi vidēbimur circā interpretātiōnem ēlabōrandō, vim quōrumdam verbōrum nōn assecūtī.	p	Vōs igitur exhortor, ut cum benevolentiā et attentiōne legātis, ac veniam dētis, sīcubi vidēbimur circā interpretātiōnem ēlabōrandō, vim quōrumdam verbōrum nōn assecūtī.
 Sir.0.6	Nōn enim eandem vim habent eadem, quæ suō modō Hebraicē dīcuntur, cum in aliēnam linguam trānslāta fuerint.		Nōn enim eandem vim habent eadem, quæ suō modō Hebraicē dīcuntur, cum in aliēnam linguam trānslāta fuerint.
 Sir.0.7	Neque vērō sōlum hæc, sed alia quoque, ut ipsa lēx et ōrācula cēterīque librī, nōn parum interest, utrum suā linguā dīcantur.		Neque vērō sōlum hæc, sed alia quoque, ut ipsa lēx et ōrācula cēterīque librī, nōn parum interest, utrum suā linguā dīcantur.
 Sir.0.8	Igitur annō rēgis Ptolemæī Euergetæ duodēquadrāgēsimō cum vēnissem in Ægyptum, ibīque commorātus, nōn mediocris ērudītiōnis exemplar reperissem, in prīmīs operæ pretium dūxī studium aliquod et labōrem ad interpretandum hunc librum adhibēre.	p	Igitur annō rēgis Ptolemæī Euergetæ duodēquadrāgēsimō cum vēnissem in Ægyptum, ibīque commorātus, nōn mediocris ērudītiōnis exemplar reperissem, in prīmīs operæ pretium dūxī studium aliquod et labōrem ad interpretandum hunc librum adhibēre.
@@ -46,17 +46,17 @@ Sir.1.35	Nē simulātor estō apud ōra hominum,	q1	Nē simulātor estō apud ō
 Sir.1.36	et dā operam, nē tē ipsum tuīs labrīs extollās, nē cadās, et tibi ipsī dēdecus cōnflēs,	q2	et dā operam, nē tē ipsum tuīs labrīs extollās, \\q2 nē cadās, et tibi ipsī dēdecus cōnflēs,
 Sir.1.37	dētegatque arcāna tua Dominus, et tē palam vulgō dējiciat,	q1	dētegatque arcāna tua Dominus, \\q2 et tē palam vulgō dējiciat,
 Sir.1.38	quod Dominī metum vērē nōn suscēperīs, sed animum fraudis plēnum habuerīs.	q2	quod Dominī metum vērē nōn suscēperīs, \\q2 sed animum fraudis plēnum habuerīs.
-Sir.2.1	Fīlī, sī Dominō Deō servīre adgrederis, retinē jūstitiam ac religiōnem, et animum tuum ad rēs adversās parā.	q1	Fīlī, sī Dominō Deō servīre adgrederis, \\q2 retinē jūstitiam ac religiōnem, \\q2 et animum tuum ad rēs adversās parā.
+Sir.2.1	Fīlī, sī Dominō Deō servīre aggrederis, retinē jūstitiam ac religiōnem, et animum tuum ad rēs adversās parā.	q1	Fīlī, sī Dominō Deō servīre aggrederis, \\q2 retinē jūstitiam ac religiōnem, \\q2 et animum tuum ad rēs adversās parā.
 Sir.2.2	Habē rēctam mentem, et dūrā. Præbē aurem, scītaque verba percipe.	q1	Habē rēctam mentem, et dūrā. \\q2 Præbē aurem, scītaque verba percipe.
 Sir.2.3	Et nē incursiōnis tempore trepidātō. Sustinē patienter Deum, eī adhærētō, nēve dēscīscitō, ut ad extrēmum amplificēris.	q2	Et nē incursiōnis tempore trepidātō. \\q1 Sustinē patienter Deum, eī adhærētō, \\q2 nēve dēscīscitō, ut ad extrēmum amplificēris.
-Sir.2.4	Quidquid tibi contigerit, libenter accipe. Dolōrem tolerā, et in adflīctiōnis tuæ vicissitūdine patiēns estō.	q1	Quidquid tibi contigerit, libenter accipe. \\q2 Dolōrem tolerā, et in adflīctiōnis tuæ vicissitūdine patiēns estō.
-Sir.2.5	Nam et aurum igne, et hominēs acceptī adflīctiōnis fornāce probantur.	q1	Nam et aurum igne, \\q2 et hominēs acceptī adflīctiōnis fornāce probantur.
+Sir.2.4	Quidquid tibi contigerit, libenter accipe. Dolōrem tolerā, et in afflīctiōnis tuæ vicissitūdine patiēns estō.	q1	Quidquid tibi contigerit, libenter accipe. \\q2 Dolōrem tolerā, et in afflīctiōnis tuæ vicissitūdine patiēns estō.
+Sir.2.5	Nam et aurum igne, et hominēs acceptī afflīctiōnis fornāce probantur.	q1	Nam et aurum igne, \\q2 et hominēs acceptī afflīctiōnis fornāce probantur.
 Sir.2.6	Fidem habē Deō, et tibi subveniet; rēctīs īnsiste viīs, et in illō spem habētō.	q1	Fidem habē Deō, et tibi subveniet; \\q2 rēctīs īnsiste viīs, et in illō spem habētō.
 Sir.2.7	Ejus metum retinē, et in eō cōnsenēsce.	q1	Ejus metum retinē, \\q2 et in eō cōnsenēsce.
 Sir.2.8	Quī Dominum reverēminī, exspectāte ejus misericordiam, et nē dēflectite, nē cadātis.	b q1	Quī Dominum reverēminī, exspectāte ejus misericordiam, \\q2 et nē dēflectite, nē cadātis.
 Sir.2.9	Quī Dominum reverēminī, eī fidem habēte, et mercēs vestra nōn intercidet.	q1	Quī Dominum reverēminī, eī fidem habēte, \\q2 et mercēs vestra nōn intercidet.
 Sir.2.10	Quī Dominum reverēminī, spērāte bona et æternam voluptātem ac misericordiam.	q1	Quī Dominum reverēminī, spērāte bona \\q2 et æternam voluptātem ac misericordiam.
-Sir.2.11	Quī Dominum reverēminī, eum dīligite, et vōbīs inlūstrābuntur animī.	q1	Quī Dominum reverēminī, eum dīligite, \\q2 et vōbīs inlūstrābuntur animī.
+Sir.2.11	Quī Dominum reverēminī, eum dīligite, et vōbīs illūstrābuntur animī.	q1	Quī Dominum reverēminī, eum dīligite, \\q2 et vōbīs illūstrābuntur animī.
 Sir.2.12	Contemplāminī prīsca sæcula, et cōnsīderāte, ecquis Dominō fidem habuerit, et fuerit frūstrātus, aut quis in ejus metū perstiterit, et dēsertus fuerit, aut quis eum invocāverit, quem ille dēspexerit.	q1	Contemplāminī prīsca sæcula, et cōnsīderāte, \\q2 ecquis Dominō fidem habuerit, et fuerit frūstrātus, \\q2 aut quis in ejus metū perstiterit, et dēsertus fuerit, \\q2 aut quis eum invocāverit, quem ille dēspexerit.
 Sir.2.13	Nam clēmēns et misericors Dominus peccāta condōnat, et adversō tempore dēfendit, omniumque tūtātor est, quī eī vērē student.	q1	Nam clēmēns et misericors Dominus peccāta condōnat, \\q2 et adversō tempore dēfendit, \\q2 omniumque tūtātor est, quī eī vērē student.
 Sir.2.14	Væ mentibus ignāvīs scelestīsque labrīs et manibus remissīs et improbō, duābus in terrā viīs gradientī!	b q1	Væ mentibus ignāvīs scelestīsque labrīs et manibus remissīs \\q2 et improbō, duābus in terrā viīs gradientī!
@@ -65,7 +65,7 @@ Sir.2.16	Væ vōbīs, quī āmīsistis patientiam, relictīsque rēctīs viīs, 
 Sir.2.17	Ecquid faciētis, cum Dominus in hominēs inquīret?	q2	Ecquid faciētis, cum Dominus in hominēs inquīret?
 Sir.2.18	Quī Dominum reverentur, nōn sunt in ejus dicta contumācēs; et quī eum amant, ejus viās tenent.	b q1	Quī Dominum reverentur, nōn sunt in ejus dicta contumācēs; \\q2 et quī eum amant, ejus viās tenent.
 Sir.2.19	Quī Dominum reverentur, ejus favōrem quærunt; et quī eum amant, ejus lēge complentur.	q1	Quī Dominum reverentur, ejus favōrem quærunt; \\q2 et quī eum amant, ejus lēge complentur.
-Sir.2.20	Quī Dominum reverentur, mentēs suās compōnunt, et animōs illī summittunt.	q1	Quī Dominum reverentur, mentēs suās compōnunt, \\q2 et animōs illī summittunt.
+Sir.2.20	Quī Dominum reverentur, mentēs suās compōnunt, et animōs illī submittunt.	q1	Quī Dominum reverentur, mentēs suās compōnunt, \\q2 et animōs illī submittunt.
 Sir.2.21	Quī Dominum reverentur, ejus præcepta exsequuntur, et dōnec ipsōrum ille ratiōnem habeat, tolerant,	q1	Quī Dominum reverentur, ejus præcepta exsequuntur, \\q2 et dōnec ipsōrum ille ratiōnem habeat, tolerant,
 Sir.2.22	dīcentēs: “Nisi resipuerimus, incidēmus in manūs Dominī, nōn in manūs hominum.	q1	dīcentēs: “Nisi resipuerimus, incidēmus in manūs Dominī, \\q2 nōn in manūs hominum.
 Sir.2.23	Quanta enim ejus est majestās, tanta est et misericordia.”	q1	Quanta enim ejus est majestās, \\q2 tanta est et misericordia.”
@@ -86,9 +86,9 @@ Sir.3.14	Fīlī, subvenī tuō patrī in ejus senectūte, nēve eī acerbam vīt
 Sir.3.15	et sī sēnsibus fuerit aliēnātus, ignōsce, et nē eum nōn honōrēs, summā ope cavētō.	q1	et sī sēnsibus fuerit aliēnātus, ignōsce, \\q2 et nē eum nōn honōrēs, summā ope cavētō.
 Sir.3.16	Nam adhibita in patrem beneficentia nōn trādētur oblīviōnī, quīn tibi adversum peccāta cōnstruētur.	q1	Nam adhibita in patrem beneficentia nōn trādētur oblīviōnī, \\q2 quīn tibi adversum peccāta cōnstruētur.
 Sir.3.17	In tuīs rēbus adversīs recordābitur tuī, ut per serēnitātem gelū, sīc resolventur tua peccāta.	q1	In tuīs rēbus adversīs recordābitur tuī, \\q2 ut per serēnitātem gelū, \\q2 sīc resolventur tua peccāta.
-Sir.3.18	Ō quam impius est, quī patrem dēserit, et Dominō exsecrātus, quī mātrem suam inrītat!	q1	Ō quam impius est, quī patrem dēserit, \\q2 et Dominō exsecrātus, quī mātrem suam inrītat!
+Sir.3.18	Ō quam impius est, quī patrem dēserit, et Dominō exsecrātus, quī mātrem suam irrītat!	q1	Ō quam impius est, quī patrem dēserit, \\q2 et Dominō exsecrātus, quī mātrem suam irrītat!
 Sir.3.19	Fīlī, rēs tuās cōmiter trānsige, et hominibus probīs cārus eris.	b q1	Fīlī, rēs tuās cōmiter trānsige, \\q2 et hominibus probīs cārus eris.
-Sir.3.20	Quantō major es, tantō tē magis summitte, et ā Dominō grātiam inībis. Multī quidem præstantēs sunt et inlūstrēs; sed modestīs patefīunt arcāna.	q1	Quantō major es, tantō tē magis summitte, \\q2 et ā Dominō grātiam inībis. \\q1 Multī quidem præstantēs sunt et inlūstrēs; \\q2 sed modestīs patefīunt arcāna.
+Sir.3.20	Quantō major es, tantō tē magis submitte, et ā Dominō grātiam inībis. Multī quidem præstantēs sunt et illūstrēs; sed modestīs patefīunt arcāna.	q1	Quantō major es, tantō tē magis submitte, \\q2 et ā Dominō grātiam inībis. \\q1 Multī quidem præstantēs sunt et illūstrēs; \\q2 sed modestīs patefīunt arcāna.
 Sir.3.21	Nam magna est Dominī potentia, et ā modestīs honōrātur.	q1	Nam magna est Dominī potentia, \\q2 et ā modestīs honōrātur.
 Sir.3.22	Majōra ac difficiliōra tuīs vīribus nē quære aut scrūtāre.	q1	Majōra ac difficiliōra tuīs vīribus \\q2 nē quære aut scrūtāre.
 Sir.3.23	Quæ tibi ā Deō præcepta sunt, ea sānctē meditāre, nec in multīs ejus operibus estō cūriōsus. Nōn enim tibi opus est, ut oculīs tuīs arcāna spectēs.	q1	Quæ tibi ā Deō præcepta sunt, ea sānctē meditāre, \\q2 nec in multīs ejus operibus estō cūriōsus. \\q2 Nōn enim tibi opus est, ut oculīs tuīs arcāna spectēs.
@@ -104,12 +104,12 @@ Sir.3.32	Sapiēns et intellegēns animus ā peccātīs sē abstinet et in jūst�
 Sir.3.33	Ut ārdentem ignem restinguit aqua, ita peccāta expiat beneficentia.	b q1	Ut ārdentem ignem restinguit aqua, \\q2 ita peccāta expiat beneficentia.
 Sir.3.34	Quī grātiam refert, memor est futūrī, ita ut sī quandō lābātur, adminiculum inveniat.	q1	Quī grātiam refert, memor est futūrī, \\q2 ita ut sī quandō lābātur, adminiculum inveniat.
 Sir.4.1	Fīlī, pauperem vīctū nē dēfraudātō, nēve oculōs egēnōs differtō.	q1	Fīlī, pauperem vīctū nē dēfraudātō, \\q2 nēve oculōs egēnōs differtō.
-Sir.4.2	Ēsurientem hominem nē contrīstātō, nēve quemquam in ejus inopiā inrītāverīs.	q1	Ēsurientem hominem nē contrīstātō, \\q2 nēve quemquam in ejus inopiā inrītāverīs.
-Sir.4.3	Inrītātum animum nē īnsuper turbātō, nēve indigentī dōnāre differtō.	q1	Inrītātum animum nē īnsuper turbātō, \\q2 nēve indigentī dōnāre differtō.
-Sir.4.4	Supplicem adflīctum nē repudiātō, nēve ā paupere vultum āverterīs.	q1	Supplicem adflīctum nē repudiātō, \\q2 nēve ā paupere vultum āverterīs.
+Sir.4.2	Ēsurientem hominem nē contrīstātō, nēve quemquam in ejus inopiā irrītāverīs.	q1	Ēsurientem hominem nē contrīstātō, \\q2 nēve quemquam in ejus inopiā irrītāverīs.
+Sir.4.3	Irrītātum animum nē īnsuper turbātō, nēve indigentī dōnāre differtō.	q1	Irrītātum animum nē īnsuper turbātō, \\q2 nēve indigentī dōnāre differtō.
+Sir.4.4	Supplicem afflīctum nē repudiātō, nēve ā paupere vultum āverterīs.	q1	Supplicem afflīctum nē repudiātō, \\q2 nēve ā paupere vultum āverterīs.
 Sir.4.5	Ab egente oculōs nē āverterīs, nēve locum hominī dederīs dētestandī tē.	q1	Ab egente oculōs nē āverterīs, \\q2 nēve locum hominī dederīs dētestandī tē.
 Sir.4.6	Nam sī tē ille exacerbātō animō dētestātus fuerit, exaudiet ejus precēs ejus creātor.	q1	Nam sī tē ille exacerbātō animō dētestātus fuerit, \\q2 exaudiet ejus precēs ejus creātor.
-Sir.4.7	Præbē tē pauperum cœtuī amābilem, animumque tuum seniōrī, et optimātī caput summitte.	b q1	Præbē tē pauperum cœtuī amābilem, \\q2 animumque tuum seniōrī, et optimātī caput summitte.
+Sir.4.7	Præbē tē pauperum cœtuī amābilem, animumque tuum seniōrī, et optimātī caput submitte.	b q1	Præbē tē pauperum cœtuī amābilem, \\q2 animumque tuum seniōrī, et optimātī caput submitte.
 Sir.4.8	Præbē aurem pauperī nōn gravātē, fungere officiō tuō, eīque amīcē et cōmiter respondē.	q1	Præbē aurem pauperī nōn gravātē, \\q2 fungere officiō tuō, eīque amīcē et cōmiter respondē.
 Sir.4.9	Līberā eum, cui fit injūria ab eō, quī īnfert injūriam; nēve parvum animum habeās in jūdicandō.	q1	Līberā eum, cui fit injūria ab eō, quī īnfert injūriam; \\q2 nēve parvum animum habeās in jūdicandō.
 Sir.4.10	Estō pūpillīs ut pater, et eōrum mātrī prō virō;	q1	Estō pūpillīs ut pater, \\q2 et eōrum mātrī prō virō;
@@ -122,14 +122,14 @@ Sir.4.16	Sapientiæ quī obœdiet, gentēs jūdicābit; quīque eī operam deder
 Sir.4.17	Sī sē fīdum præstiterit, eam possidēbit, suīsque posterīs hērēditāriam relinquet.	q1	Sī sē fīdum præstiterit, eam possidēbit, \\q2 suīsque posterīs hērēditāriam relinquet.
 Sir.4.18	Ea quidem prīmum cum eō aget oblīquē,	q1	Ea quidem prīmum cum eō aget oblīquē,
 Sir.4.19	eīque metum ac formīdinem incutiet, et eum suā disciplīnā torquēbit, dōnec ejus animō fidem habeat.	q2	eīque metum ac formīdinem incutiet, \\q2 et eum suā disciplīnā torquēbit, \\q2 dōnec ejus animō fidem habeat.
-Sir.4.20	Deinde ubi eum suō jūre temptāverit, rūrsus rēctā adgrediētur viā, exhilarābitque,	q1	Deinde ubi eum suō jūre temptāverit, \\q2 rūrsus rēctā adgrediētur viā, exhilarābitque,
+Sir.4.20	Deinde ubi eum suō jūre temptāverit, rūrsus rēctā aggrediētur viā, exhilarābitque,	q1	Deinde ubi eum suō jūre temptāverit, \\q2 rūrsus rēctā aggrediētur viā, exhilarābitque,
 Sir.4.21	et eī arcāna sua dēteget, eumque scientiā et jūstitiæ prūdentiā locuplētābit.	q2	et eī arcāna sua dēteget, \\q2 eumque scientiā et jūstitiæ prūdentiā locuplētābit.
 Sir.4.22	Quod sī aberrāverit, eum dēseret, et in cāsum permittet. Fīlī, observā tempus, et cavē malum,	q1	Quod sī aberrāverit, eum dēseret, \\q2 et in cāsum permittet. \\b  \\q1 Fīlī, observā tempus, et cavē malum,
 Sir.4.23	nēve tē dē tēmetipsō vērum dīcere pudeat.	q2	nēve tē dē tēmetipsō vērum dīcere pudeat.
-Sir.4.24	Nam alius pudor peccātum adfert, alius glōriam grātiamque conciliat.	q1	Nam alius pudor peccātum adfert, \\q2 alius glōriam grātiamque conciliat.
+Sir.4.24	Nam alius pudor peccātum affert, alius glōriam grātiamque conciliat.	q1	Nam alius pudor peccātum affert, \\q2 alius glōriam grātiamque conciliat.
 Sir.4.25	Nē persōnārum habētō ratiōnem, sī tuam salūtem amās;	q1	Nē persōnārum habētō ratiōnem, sī tuam salūtem amās;
-Sir.4.26	nēve alterum ita vereāris, ut ea rēs tibi dētrīmentum adferat.	q2	nēve alterum ita vereāris, ut ea rēs tibi dētrīmentum adferat.
-Sir.4.27	Cum est aliquis dēfendendus, ōrātiōnem nē cohibuerīs (nēve tuam cēlāverīs sapientiam, cum sit inlūstranda).	q1	Cum est aliquis dēfendendus, ōrātiōnem nē cohibuerīs \\q2 (nēve tuam cēlāverīs sapientiam, cum sit inlūstranda).
+Sir.4.26	nēve alterum ita vereāris, ut ea rēs tibi dētrīmentum afferat.	q2	nēve alterum ita vereāris, ut ea rēs tibi dētrīmentum afferat.
+Sir.4.27	Cum est aliquis dēfendendus, ōrātiōnem nē cohibuerīs (nēve tuam cēlāverīs sapientiam, cum sit illūstranda).	q1	Cum est aliquis dēfendendus, ōrātiōnem nē cohibuerīs \\q2 (nēve tuam cēlāverīs sapientiam, cum sit illūstranda).
 Sir.4.28	Nam ex sermōne verbīsque linguæ cognōscitur sapientia ac ērudītiō, et prūdentia et scientia et doctrīna ex ōrātiōne prūdentis, et ex jūstīs operibus firmitās.	q1	Nam ex sermōne verbīsque linguæ cognōscitur sapientia ac ērudītiō, \\q2 et prūdentia et scientia et doctrīna ex ōrātiōne prūdentis, \\q2 et ex jūstīs operibus firmitās.
 Sir.4.29	Nōlī ūllō modō contrādīcere vēritātī, quīn tē, sī quid per imprūdentiam falsum dīxeris, pudeat.	q1	Nōlī ūllō modō contrādīcere vēritātī, \\q2 quīn tē, sī quid per imprūdentiam falsum dīxeris, pudeat.
 Sir.4.30	Nē verēcundāre tuum peccātum cōnfitērī.	q1	Nē verēcundāre tuum peccātum cōnfitērī.
@@ -160,7 +160,7 @@ Sir.6.1	Nōlī ex amīcō inimīcus fierī. Nōmen enim malum, probrum et dēdec
 Sir.6.2	Nē tē ipsum extollitō in animī tuī cōnsiliō, nē tē tuus animus quasi taurus quīdam discerpat,	b q1	Nē tē ipsum extollitō in animī tuī cōnsiliō, \\q2 nē tē tuus animus quasi taurus quīdam discerpat,
 Sir.6.3	tuaque folia dēpāscat, et frūctūs perdat, tēque tamquam āridam in silvīs arborem relinquat.	q1	tuaque folia dēpāscat, et frūctūs perdat, \\q2 tēque tamquam āridam in silvīs arborem relinquat.
 Sir.6.4	Nam improbus animus eum perdit, ā quō habētur, et inimīcōrum lūdibriō expōnit, ac in impiōrum sortem dēdūcit.	q1	Nam improbus animus eum perdit, ā quō habētur, \\q2 et inimīcōrum lūdibriō expōnit, \\q2 ac in impiōrum sortem dēdūcit.
-Sir.6.5	Suāve guttur multōs sibi conciliat amīcōs, et mītigat inimīcōs, linguaque diserta multum parat adfābilitātis.	b q1	Suāve guttur multōs sibi conciliat amīcōs, et mītigat inimīcōs, \\q2 linguaque diserta multum parat adfābilitātis.
+Sir.6.5	Suāve guttur multōs sibi conciliat amīcōs, et mītigat inimīcōs, linguaque diserta multum parat affābilitātis.	b q1	Suāve guttur multōs sibi conciliat amīcōs, et mītigat inimīcōs, \\q2 linguaque diserta multum parat affābilitātis.
 Sir.6.6	Pācātōs habētō multōs, cōnsiliāriōs vērō ūnum dē mīlle.	q1	Pācātōs habētō multōs, \\q2 cōnsiliāriōs vērō ūnum dē mīlle.
 Sir.6.7	Sī amīcum parās, perīclitātiōne parātō, et nē eī citō crēdiderīs.	q1	Sī amīcum parās, perīclitātiōne parātō, \\q2 et nē eī citō crēdiderīs.
 Sir.6.8	Est enim aliquis amīcus, dum ipsī opportūnum est, quī in tuīs rēbus adversīs nōn persevēret.	q1	Est enim aliquis amīcus, dum ipsī opportūnum est, \\q2 quī in tuīs rēbus adversīs nōn persevēret.
@@ -192,7 +192,7 @@ Sir.6.33	Sī libenter audieris, adipīscēre prūdentiam; et sī aurem præbueri
 Sir.6.34	In seniōrum cœtū versāre, et sī quis sapiēns est, huic tē adjunge.	q1	In seniōrum cœtū versāre, \\q2 et sī quis sapiēns est, huic tē adjunge.
 Sir.6.35	Omnem dīvīnum sermōnem audīre velīs, nec tē scīta dicta fugiant.	q1	Omnem dīvīnum sermōnem audīre velīs, \\q2 nec tē scīta dicta fugiant.
 Sir.6.36	Sī quem vīderis intellegentem, eī invigilātō, ejusque forium gradūs tuō pede teritō.	q1	Sī quem vīderis intellegentem, eī invigilātō, \\q2 ejusque forium gradūs tuō pede teritō.
-Sir.6.37	Dē Dominī præceptīs prōrsus cōgitā, ejusque mandāta adsiduē meditāre.	q1	Dē Dominī præceptīs prōrsus cōgitā, \\q2 ejusque mandāta adsiduē meditāre.
+Sir.6.37	Dē Dominī præceptīs prōrsus cōgitā, ejusque mandāta assiduē meditāre.	q1	Dē Dominī præceptīs prōrsus cōgitā, \\q2 ejusque mandāta assiduē meditāre.
 Sir.6.38	Is tibi mentem cōnfirmābit, cupientīque tibi sapientia dabitur.	q1	Is tibi mentem cōnfirmābit, \\q2 cupientīque tibi sapientia dabitur.
 Sir.7.1	Mala nē facitō, nē tē malum invādat;	q1	Mala nē facitō, \\q2 nē tē malum invādat;
 Sir.7.2	abstinē ab injūstitiā, et recēdent ā tē mala.	q1	abstinē ab injūstitiā, \\q2 et recēdent ā tē mala.
@@ -206,10 +206,10 @@ Sir.7.9	Nē cōgitāverīs suprēmum Deum tua quamlibet multa mūnera respectūr
 Sir.7.10	Nē sīs animī pusillī in tuīs precibus, nēve benignē facere omīserīs.	q1	Nē sīs animī pusillī in tuīs precibus, \\q2 nēve benignē facere omīserīs.
 Sir.7.11	Hominem animī ægritūdine labōrantem nē dērīdētō; est enim, quī et dēprimat et ēvehat, Deus animadversor.	b q1	Hominem animī ægritūdine labōrantem nē dērīdētō; \\q2 est enim, quī et dēprimat et ēvehat, Deus animadversor.
 Sir.7.12	Nē quid falsum māchināre contrā frātrem tuum, nēve quid tāle facitō in amīcum.	q1	Nē quid falsum māchināre contrā frātrem tuum, \\q2 nēve quid tāle facitō in amīcum.
-Sir.7.13	Nōlī ūllō modō mentīrī; nam mendāciī frequentātiō nihil adfert bonī.	q1	Nōlī ūllō modō mentīrī; \\q2 nam mendāciī frequentātiō nihil adfert bonī.
+Sir.7.13	Nōlī ūllō modō mentīrī; nam mendāciī frequentātiō nihil affert bonī.	q1	Nōlī ūllō modō mentīrī; \\q2 nam mendāciī frequentātiō nihil affert bonī.
 Sir.7.14	In seniōrum cœtū nē garrītō, nec eandem rem in tuīs precibus iterātō.	q1	In seniōrum cœtū nē garrītō, \\q2 nec eandem rem in tuīs precibus iterātō.
 Sir.7.15	Labōriōsum opus et conditam ā Suprēmō agricultūram nē ōderīs.	b q1	Labōriōsum opus \\q2 et conditam ā Suprēmō agricultūram nē ōderīs.
-Sir.7.16	Nē tē ipsum ad improbōrum cœtum adgregā; animum tuum multum summitte;	q1	Nē tē ipsum ad improbōrum cœtum adgregā; \\q2 animum tuum multum summitte;
+Sir.7.16	Nē tē ipsum ad improbōrum cœtum aggregā; animum tuum multum submitte;	q1	Nē tē ipsum ad improbōrum cœtum aggregā; \\q2 animum tuum multum submitte;
 Sir.7.17	mementō pœnam nōn abfutūram diū; nam impiōrum supplicium ignis est atque vermēs.	q1	mementō pœnam nōn abfutūram diū; \\q2 nam impiōrum supplicium ignis est atque vermēs.
 Sir.7.18	Amīcum reī quamvīs excellentis causā nē permūtātō, nec germānum frātrem vel aurō Ophīriō.	b q1	Amīcum reī quamvīs excellentis causā nē permūtātō, \\q2 nec germānum frātrem vel aurō Ophīriō.
 Sir.7.19	Sapiente bonāque uxōre nē excide, quam Dominī metuentem sortītus sīs; nam ejus pudīcitiæ grātia plūris est quam aurum.	q1	Sapiente bonāque uxōre nē excide, \\q2 quam Dominī metuentem sortītus sīs; \\q2 nam ejus pudīcitiæ grātia plūris est quam aurum.
@@ -244,7 +244,7 @@ Sir.8.10	Nam ab iīs discēs sapientiam scītamque doctrīnam et commodē minist
 Sir.8.11	Senum sermōnēs nē prætermitte; didicērunt enim ipsī ā patribus suīs.	q1	Senum sermōnēs nē prætermitte; \\q2 didicērunt enim ipsī ā patribus suīs.
 Sir.8.12	Itaque ab iīs prūdentiam discēs et tempestīvē respōnsum dare.	q2	Itaque ab iīs prūdentiam discēs \\q2 et tempestīvē respōnsum dare.
 Sir.8.13	Nē incende carbōnēs improbī, eum arguēns, nē ejus peccātōrum igneā flammā cōnflagrēs.	b q1	Nē incende carbōnēs improbī, eum arguēns, \\q2 nē ejus peccātōrum igneā flammā cōnflagrēs.
-Sir.8.14	Nōlī contumēliōsō nōn adsurgere, nē quasi īnsidiātōrem corporī tuō conlocēs.	q1	Nōlī contumēliōsō nōn adsurgere, \\q2 nē quasi īnsidiātōrem corporī tuō conlocēs.
+Sir.8.14	Nōlī contumēliōsō nōn assurgere, nē quasi īnsidiātōrem corporī tuō collocēs.	q1	Nōlī contumēliōsō nōn assurgere, \\q2 nē quasi īnsidiātōrem corporī tuō collocēs.
 Sir.8.15	Nē mūtuātō hominī tē potentiōrī; quod sī mūtuāveris, prō āmissō habētō.	q1	Nē mūtuātō hominī tē potentiōrī; \\q2 quod sī mūtuāveris, prō āmissō habētō.
 Sir.8.16	Nē fidējubētō suprā vīrēs tuās; quod sī fidējusseris, estō sollicitus perinde ac solūtūrus.	q1	Nē fidējubētō suprā vīrēs tuās; \\q2 quod sī fidējusseris, estō sollicitus perinde ac solūtūrus.
 Sir.8.17	Cum jūdice nē lītigā; nam secundum eum fīet jūdicium.	q1	Cum jūdice nē lītigā; \\q2 nam secundum eum fīet jūdicium.
@@ -265,7 +265,7 @@ Sir.9.9	Mulieris pulchritūdine multī dēceptī sunt, atque ex eā amor ut igni
 Sir.9.10	Omnis impudīca mulier, quasi stercus in viā, ab omnibus prætereuntibus conculcābitur.	q1	Omnis impudīca mulier, quasi stercus in viā, \\q2 ab omnibus prætereuntibus conculcābitur.
 Sir.9.11	Multī, mulieris aliēnæ faciem admīrātī, nēquam factī sunt; colloquium enim illīus quasi ignis exārdēscit.	q1	Multī, mulieris aliēnæ faciem admīrātī, nēquam factī sunt; \\q2 colloquium enim illīus quasi ignis exārdēscit.
 Sir.9.12	Cum marīta muliere omnīnō nē sedētō,	q1	Cum marīta muliere omnīnō nē sedētō,
-Sir.9.13	nēve cum eā in convīviō accumbitō, nēve vīnō commercium cum eā habētō, nē forte ad eam tuus inclīnet animus, atque ita adfectū tuō prōlābāris in perniciem.	q2	nēve cum eā in convīviō accumbitō, \\q2 nēve vīnō commercium cum eā habētō, \\q2 nē forte ad eam tuus inclīnet animus, \\q2 atque ita adfectū tuō prōlābāris in perniciem.
+Sir.9.13	nēve cum eā in convīviō accumbitō, nēve vīnō commercium cum eā habētō, nē forte ad eam tuus inclīnet animus, atque ita affectū tuō prōlābāris in perniciem.	q2	nēve cum eā in convīviō accumbitō, \\q2 nēve vīnō commercium cum eā habētō, \\q2 nē forte ad eam tuus inclīnet animus, \\q2 atque ita affectū tuō prōlābāris in perniciem.
 Sir.9.14	Amīcum veterem nē dēseritō; nam recēns eī pār nōn est.	b q1	Amīcum veterem nē dēseritō; \\q2 nam recēns eī pār nōn est.
 Sir.9.15	Vīnum novum, amīcus novus: sī inveterāverit, id cum voluptāte bibēs.	q1	Vīnum novum, amīcus novus: \\q2 sī inveterāverit, id cum voluptāte bibēs.
 Sir.9.16	Improbī glōriæ et opibus nē invidētō; nescīs enim, quis sit futūrus ejus exitus.	b q1	Improbī glōriæ et opibus nē invidētō; \\q2 nescīs enim, quis sit futūrus ejus exitus.
@@ -286,14 +286,14 @@ Sir.10.6	Ūllam ob inīquitātem alterī nē īrāscere, nēve quidquam per inj�
 Sir.10.7	Invīsa et Dominō et hominibus est superbia, et utrīque injūsta facinora āversantur.	q1	Invīsa et Dominō et hominibus est superbia, \\q2 et utrīque injūsta facinora āversantur.
 Sir.10.8	Propter injūriās enim et contumēliās et fraude partās opēs rēgnum ab aliā ad aliam gentem trānsfertur.	q1	Propter injūriās enim et contumēliās et fraude partās opēs \\q2 rēgnum ab aliā ad aliam gentem trānsfertur.
 Sir.10.9	Nam avārō nihil est scelestius, nihil est inīquius quam amāre pecūniam;	q1	Nam avārō nihil est scelestius, \\q2 nihil est inīquius quam amāre pecūniam;
-Sir.10.10	is enim etiam animam vēnālem habet, quippe quī in vītā omnem hūmānitātis adfectum abjēcerit.	q1	is enim etiam animam vēnālem habet, \\q2 quippe quī in vītā omnem hūmānitātis adfectum abjēcerit.
+Sir.10.10	is enim etiam animam vēnālem habet, quippe quī in vītā omnem hūmānitātis affectum abjēcerit.	q1	is enim etiam animam vēnālem habet, \\q2 quippe quī in vītā omnem hūmānitātis affectum abjēcerit.
 Sir.10.11	Omnis potentātus brevis vīta est; languor prōlixior gravat medicum.	q1	Omnis potentātus brevis vīta est; \\q2 languor prōlixior gravat medicum.
 Sir.10.12	Longum morbum præcīdit medicus, et hodiē rēx, crās moriētur.	q1	Longum morbum præcīdit medicus, \\q2 et hodiē rēx, crās moriētur.
 Sir.10.13	Quid terra superbit et cinis, cum mortuī hominis hērēditās serpentēs sint et bēstiæ et vermēs?	q1	Quid terra superbit et cinis, \\q2 cum mortuī hominis hērēditās serpentēs sint et bēstiæ et vermēs?
 Sir.10.14	Superbiæ caput est hominem ā Dominō dēficere et animum ā creātōre suō āvocāre;	q1	Superbiæ caput est hominem ā Dominō dēficere \\q2 et animum ā creātōre suō āvocāre;
 Sir.10.15	nam peccātī caput est superbia, et quī eā præditus est, nefāria dēsignat, dōnec tandem ēvertātur.	q1	nam peccātī caput est superbia, \\q2 et quī eā præditus est, nefāria dēsignat, \\q2 dōnec tandem ēvertātur.
 Sir.10.16	Proptereā dēturpat Dominus fastūs malōrum, eōsque ēvertit ad extrēmum.	q1	Proptereā dēturpat Dominus fastūs malōrum, \\q2 eōsque ēvertit ad extrēmum.
-Sir.10.17	Solia superbōrum prīncipum dēturbat Dominus, eōrumque locō mānsuētōs conlocat.	q1	Solia superbōrum prīncipum dēturbat Dominus, \\q2 eōrumque locō mānsuētōs conlocat.
+Sir.10.17	Solia superbōrum prīncipum dēturbat Dominus, eōrumque locō mānsuētōs collocat.	q1	Solia superbōrum prīncipum dēturbat Dominus, \\q2 eōrumque locō mānsuētōs collocat.
 Sir.10.18	Superbārum gentium stirpem exstirpat Dominus, et prō iīs humilēs glōriōsē plantat.	q1	Superbārum gentium stirpem exstirpat Dominus, \\q2 et prō iīs humilēs glōriōsē plantat.
 Sir.10.19	Gentium regiōnēs ēvertit Dominus, et eās ex terrā funditus abolet.	q1	Gentium regiōnēs ēvertit Dominus, \\q2 et eās ex terrā funditus abolet.
 Sir.10.20	Eōs tollit atque perdit, et eōrum memoriam ex terrīs aufert.	q1	Eōs tollit atque perdit, \\q2 et eōrum memoriam ex terrīs aufert.
@@ -301,7 +301,7 @@ Sir.10.21	Superbōrum memoriam Deus abolet, et memoriam relinquit eōrum, quī s
 Sir.10.22	Nec hominibus superbia, nec furiōsa īra generī mulierum creāta est.	q1	Nec hominibus superbia, \\q2 nec furiōsa īra generī mulierum creāta est.
 Sir.10.23	Honesta prōgeniēs est, scīlicet hominis prōgeniēs; honesta prōgeniēs est, scīlicet Dominum reverentēs. Turpis prōgeniēs est, scīlicet hominis prōgeniēs; turpis prōgeniēs est, scīlicet quī præcepta violant. Certa prōgeniēs sunt, quī reverentur Dominum, et honesta planta, quī eum amant. (Turpis prōgeniēs sunt, quī lēgem negligunt; vāna prōgeniēs, quī præcepta violant.)	b q1	Honesta prōgeniēs est, scīlicet hominis prōgeniēs; \\q2 honesta prōgeniēs est, scīlicet Dominum reverentēs. \\q1 Turpis prōgeniēs est, scīlicet hominis prōgeniēs; \\q2 turpis prōgeniēs est, scīlicet quī præcepta violant. \\q1 Certa prōgeniēs sunt, quī reverentur Dominum, \\q2 et honesta planta, quī eum amant. \\q1 (Turpis prōgeniēs sunt, quī lēgem negligunt; \\q2 vāna prōgeniēs, quī præcepta violant.)
 Sir.10.24	Inter frātrēs, quī iīs præest, honōrābilis est; et quī Dominum reverētur, apud ipsum. Nē dēficiat imperium, obstat Dominī metus; dūritiā vērō et superbiā imperium āmittitur.	q1	Inter frātrēs, quī iīs præest, honōrābilis est; \\q2 et quī Dominum reverētur, apud ipsum. \\q1 Nē dēficiat imperium, obstat Dominī metus; \\q2 dūritiā vērō et superbiā imperium āmittitur.
-Sir.10.25	Et dīvitis et inlūstris et pauperis glōriātiō esse dēbet Dominī metus.	q1	Et dīvitis et inlūstris et pauperis glōriātiō \\q2 esse dēbet Dominī metus.
+Sir.10.25	Et dīvitis et illūstris et pauperis glōriātiō esse dēbet Dominī metus.	q1	Et dīvitis et illūstris et pauperis glōriātiō \\q2 esse dēbet Dominī metus.
 Sir.10.26	Nec prūdentem pauperem nōn honōrārī, nec dīvitem improbum honōrārī æquum est.	q1	Nec prūdentem pauperem nōn honōrārī, \\q2 nec dīvitem improbum honōrārī æquum est.
 Sir.10.27	Summātēs et gubernātōrēs et potentēs honōrantur; sed eōrum nūllus major est reverente Dominum.	q1	Summātēs et gubernātōrēs et potentēs honōrantur; \\q2 sed eōrum nūllus major est reverente Dominum.
 Sir.10.28	Sapientī servō līberī serviunt, et vir prūdēns ac docilis, cum docētur, nōn fremit; et imperītus nōn honōrābitur.	q1	Sapientī servō līberī serviunt, \\q2 et vir prūdēns ac docilis, cum docētur, nōn fremit; \\q2 et imperītus nōn honōrābitur.
@@ -311,7 +311,7 @@ Sir.10.31	Fīlī, mānsuētūdine persōnam tuam honestātō, et eī prō ejus d
 Sir.10.32	Peccantem contrā suam ipsīus persōnam quis excūset? aut quis suam ipsīus vītam īnfāmantem honōret?	q1	Peccantem contrā suam ipsīus persōnam quis excūset? \\q2 aut quis suam ipsīus vītam īnfāmantem honōret?
 Sir.10.33	Pauper ob scientiam religiōnemque suam, dīves ob suās dīvitiās honōrātur.	b q1	Pauper ob scientiam religiōnemque suam, \\q2 dīves ob suās dīvitiās honōrātur.
 Sir.10.34	Quī vērō honōrātur in paupertāte, quantō magis, sī esset in dīvitiīs? Et quī īnfāmis est in dīvitiīs, quantō foret in paupertāte magis?	q1	Quī vērō honōrātur in paupertāte, quantō magis, sī esset in dīvitiīs? \\q2 Et quī īnfāmis est in dīvitiīs, quantō foret in paupertāte magis?
-Sir.11.1	Sapientia humilium caput extollit, et eōs inter optimātēs conlocat.	q1	Sapientia humilium caput extollit, \\q2 et eōs inter optimātēs conlocat.
+Sir.11.1	Sapientia humilium caput extollit, et eōs inter optimātēs collocat.	q1	Sapientia humilium caput extollit, \\q2 et eōs inter optimātēs collocat.
 Sir.11.2	Nē virum ob ejus pulchritūdinem laudāverīs; nē hominem ob ejus fōrmam abhorruerīs.	b q1	Nē virum ob ejus pulchritūdinem laudāverīs; \\q2 nē hominem ob ejus fōrmam abhorruerīs.
 Sir.11.3	Cum volucrum minima sit apis, ejus frūctus dulcēdinis prīmās tenet.	q1	Cum volucrum minima sit apis, \\q2 ejus frūctus dulcēdinis prīmās tenet.
 Sir.11.4	In amictū vestium nē glōriāre, nec cum in honōre es, efferāris; nam sōlīus Suprēmī Dominī opera mīrābilia sunt et glōriōsa et occulta, ignōtāque ejus facta apud hominēs.	q1	In amictū vestium nē glōriāre, \\q2 nec cum in honōre es, efferāris; \\q1 nam sōlīus Suprēmī Dominī opera mīrābilia sunt et glōriōsa et occulta, \\q2 ignōtāque ejus facta apud hominēs.
@@ -320,7 +320,7 @@ Sir.11.6	Multī potentēs magnam subiērunt īnfāmiam, et honōrātī in aliōr
 Sir.11.7	Priusquam explōrāveris, nē reprehende; cognōsce prius, deinde jūre objūrgātō.	b q1	Priusquam explōrāveris, nē reprehende; \\q2 cognōsce prius, deinde jūre objūrgātō.
 Sir.11.8	Antequam audieris, nē respondē, nēve mediōs sermōnēs interpellā.	q1	Antequam audieris, nē respondē, \\q2 nēve mediōs sermōnēs interpellā.
 Sir.11.9	Dē rē, quæ tua nihil interest, nē contende, nēve in improbōrum jūdiciō cōnsīde.	q1	Dē rē, quæ tua nihil interest, nē contende, \\q2 nēve in improbōrum jūdiciō cōnsīde.
-Sir.11.10	Fīlī, nē labōrēs multa congerere; sī enim abundāveris, nōn eris innocēns; et sī persecūtus fueris, nōn adsequēris, neque sī aufūgeris, effugiēs.	b q1	Fīlī, nē labōrēs multa congerere; \\q2 sī enim abundāveris, nōn eris innocēns; \\q1 et sī persecūtus fueris, nōn adsequēris, \\q2 neque sī aufūgeris, effugiēs.
+Sir.11.10	Fīlī, nē labōrēs multa congerere; sī enim abundāveris, nōn eris innocēns; et sī persecūtus fueris, nōn assequēris, neque sī aufūgeris, effugiēs.	b q1	Fīlī, nē labōrēs multa congerere; \\q2 sī enim abundāveris, nōn eris innocēns; \\q1 et sī persecūtus fueris, nōn assequēris, \\q2 neque sī aufūgeris, effugiēs.
 Sir.11.11	Est, quī labōret et mōliātur et satagat, quī tamen tantō magis indiget.	q1	Est, quī labōret et mōliātur et satagat, \\q2 quī tamen tantō magis indiget.
 Sir.11.12	Est tardus et opis indigus vīribusque dēstitūtus, quī tamen in paupertāte abundat,	q1	Est tardus et opis indigus vīribusque dēstitūtus, \\q2 quī tamen in paupertāte abundat,
 Sir.11.13	eumque Dominus benignīs respicit oculīs, et ex humilitāte attollit et ejus caput ex calamitāte ēvehit, ita ut eum spectantēs admīrentur multī, Deumque prædicent.	q1	eumque Dominus benignīs respicit oculīs, \\q2 et ex humilitāte attollit \\q1 et ejus caput ex calamitāte ēvehit, \\q2 ita ut eum spectantēs admīrentur multī, Deumque prædicent.
@@ -339,7 +339,7 @@ Sir.11.25	Nē dīxerīs: “Quis est ūsus meī, aut quænam mihi deinceps erunt
 Sir.11.26	Nēve dīxerīs: “Satis habeō, multaque possideō, et quid deinceps in vītā malī patiar?”	q1	Nēve dīxerīs: “Satis habeō, multaque possideō, \\q2 et quid deinceps in vītā malī patiar?”
 Sir.11.27	Bonōrum tempore nē immemor estō malōrum, et malōrum tempore mementō bonōrum.	q1	Bonōrum tempore nē immemor estō malōrum, \\q2 et malōrum tempore mementō bonōrum.
 Sir.11.28	Facile est enim Dominō obitūs tempore hominī digna factīs præmia solvere.	q1	Facile est enim Dominō obitūs tempore \\q2 hominī digna factīs præmia solvere.
-Sir.11.29	Temporis difficultās oblīviōnem adfert dēliciārum, et in hominis interitū est ejus operum patefactiō.	q1	Temporis difficultās oblīviōnem adfert dēliciārum, \\q2 et in hominis interitū est ejus operum patefactiō.
+Sir.11.29	Temporis difficultās oblīviōnem affert dēliciārum, et in hominis interitū est ejus operum patefactiō.	q1	Temporis difficultās oblīviōnem affert dēliciārum, \\q2 et in hominis interitū est ejus operum patefactiō.
 Sir.11.30	Ante obitum nēminem beātum dīxerīs, atque ex suīs nātīs cognōscitur vir.	q1	Ante obitum nēminem beātum dīxerīs, \\q2 atque ex suīs nātīs cognōscitur vir.
 Sir.11.31	Nē quemvīs hominem domum tuam intrōdūcitō; nam multæ sunt malitiōsōrum īnsidiæ.	b q1	Nē quemvīs hominem domum tuam intrōdūcitō; \\q2 nam multæ sunt malitiōsōrum īnsidiæ.
 Sir.11.32	Ut enim ērūctant præcordia fœtidōrum, utque capta perdīx conjicitur in caveam, et ut caprea in laqueum, ita superbī animus, tamquam speculātor, cāsum observat.	q1	Ut enim ērūctant præcordia fœtidōrum, \\q2 utque capta perdīx conjicitur in caveam, \\q2 et ut caprea in laqueum, \\q1 ita superbī animus, tamquam speculātor, cāsum observat.
@@ -352,17 +352,17 @@ Sir.12.2	Piīs benefacitō, et magnum cōnsequēre præmium, sī nōn ab ipsīs,
 Sir.12.3	Nōn sunt bona persevērantī in malīs et egentibus nōn largientī; cum Suprēmus improbōs odiō habeat, et resipīscentium misereātur,	q1	Nōn sunt bona persevērantī in malīs \\q2 et egentibus nōn largientī; \\q1 cum Suprēmus improbōs odiō habeat, et resipīscentium misereātur,
 Sir.12.4	largīre piō, et nē subvenī improbō; benefac inopī, et nē impiō largīre; quīn eum vīctū prohibē, nēve eī largīre, nē tē per ea opprimat.	q2	largīre piō, et nē subvenī improbō; \\q1 benefac inopī, et nē impiō largīre; \\q2 quīn eum vīctū prohibē, nēve eī largīre, \\q2 nē tē per ea opprimat.
 Sir.12.5	Nam bis tantum malōrum cōnsequēre, quantumcumque bonōrum in eum contuleris,	q1	Nam bis tantum malōrum cōnsequēre, \\q2 quantumcumque bonōrum in eum contuleris,
-Sir.12.6	sīquidem Suprēmus improbōs ōdit, et impiīs pœnās inrogābit, quōs in gravissimī suppliciī diem reservat.	q1	sīquidem Suprēmus improbōs ōdit, \\q2 et impiīs pœnās inrogābit, \\q2 quōs in gravissimī suppliciī diem reservat.
+Sir.12.6	sīquidem Suprēmus improbōs ōdit, et impiīs pœnās irrogābit, quōs in gravissimī suppliciī diem reservat.	q1	sīquidem Suprēmus improbōs ōdit, \\q2 et impiīs pœnās irrogābit, \\q2 quōs in gravissimī suppliciī diem reservat.
 Sir.12.7	Largīre bonīs, nēve improbīs succurre.	q1	Largīre bonīs, \\q2 nēve improbīs succurre.
 Sir.12.8	Nec secundīs rēbus dīgnōscitur amīcus, nec adversīs latet inimīcus.	b q1	Nec secundīs rēbus dīgnōscitur amīcus, \\q2 nec adversīs latet inimīcus.
 Sir.12.9	Secundā hominis fortūnā ejus inimīcī dolent; adversā etiam amīcus abscēdit.	q1	Secundā hominis fortūnā ejus inimīcī dolent; \\q2 adversā etiam amīcus abscēdit.
 Sir.12.10	Inimīcō tuō numquam crēdiderīs; nam quāle ærūginōsum æs, tālis est ejus malitia.	q1	Inimīcō tuō numquam crēdiderīs; \\q2 nam quāle ærūginōsum æs, tālis est ejus malitia.
-Sir.12.11	Et quamvīs sēsē dējiciat, ac summissē gerat, adverte animum, et ab illō cavē, et eris eī perinde, ac quī speculum exterseris, cognōscēsque eum tandem nōn ærūginōsum.	q1	Et quamvīs sēsē dējiciat, ac summissē gerat, \\q2 adverte animum, et ab illō cavē, \\q1 et eris eī perinde, ac quī speculum exterseris, \\q2 cognōscēsque eum tandem nōn ærūginōsum.
-Sir.12.12	Eum apud tē ipsum nē statuerīs, nē tē ēversō, in locum tuum subeat. Eum tibi ad dextram nē conlocāverīs, nē tuam cōnētur occupāre sēdem, tandemque dicta mea recognōscās, et tē mea verba remordeant.	q1	Eum apud tē ipsum nē statuerīs, \\q2 nē tē ēversō, in locum tuum subeat. \\q1 Eum tibi ad dextram nē conlocāverīs, \\q2 nē tuam cōnētur occupāre sēdem, \\q1 tandemque dicta mea recognōscās, \\q2 et tē mea verba remordeant.
+Sir.12.11	Et quamvīs sēsē dējiciat, ac submissē gerat, adverte animum, et ab illō cavē, et eris eī perinde, ac quī speculum exterseris, cognōscēsque eum tandem nōn ærūginōsum.	q1	Et quamvīs sēsē dējiciat, ac submissē gerat, \\q2 adverte animum, et ab illō cavē, \\q1 et eris eī perinde, ac quī speculum exterseris, \\q2 cognōscēsque eum tandem nōn ærūginōsum.
+Sir.12.12	Eum apud tē ipsum nē statuerīs, nē tē ēversō, in locum tuum subeat. Eum tibi ad dextram nē collocāverīs, nē tuam cōnētur occupāre sēdem, tandemque dicta mea recognōscās, et tē mea verba remordeant.	q1	Eum apud tē ipsum nē statuerīs, \\q2 nē tē ēversō, in locum tuum subeat. \\q1 Eum tibi ad dextram nē collocāverīs, \\q2 nē tuam cōnētur occupāre sēdem, \\q1 tandemque dicta mea recognōscās, \\q2 et tē mea verba remordeant.
 Sir.12.13	Quis misereātur incantātōris ā serpente ictī? aut ūllīus, quī ad bēstiās accesserit? Itidem etiam ejus, quī hominem improbum adierit, sēque ejus peccātīs admiscuerit?	b q1	Quis misereātur incantātōris ā serpente ictī? \\q2 aut ūllīus, quī ad bēstiās accesserit? \\q1 Itidem etiam ejus, quī hominem improbum adierit, \\q2 sēque ejus peccātīs admiscuerit?
 Sir.12.14	Ūnam hōram tēcum in statū jūstō permanēbit; quod sī nūtāveris, nōn dūrābit.	q1	Ūnam hōram tēcum in statū jūstō permanēbit; \\q2 quod sī nūtāveris, nōn dūrābit.
 Sir.12.15	Labrīs quidem suāvibus ūtētur inimīcus, et multum garriet, et tēcum bellā ōrātiōne aget,	q1	Labrīs quidem suāvibus ūtētur inimīcus, \\q2 et multum garriet, et tēcum bellā ōrātiōne aget,
-Sir.12.16	et oculīs inlacrimābit; sed mente dēlīberābit dē tē in foveam præcipitandō; quod sī tempus fuerit nactus, nōn explēbitur sanguine.	q2	et oculīs inlacrimābit; \\q1 sed mente dēlīberābit dē tē in foveam præcipitandō; \\q2 quod sī tempus fuerit nactus, nōn explēbitur sanguine.
+Sir.12.16	et oculīs illacrimābit; sed mente dēlīberābit dē tē in foveam præcipitandō; quod sī tempus fuerit nactus, nōn explēbitur sanguine.	q2	et oculīs illacrimābit; \\q1 sed mente dēlīberābit dē tē in foveam præcipitandō; \\q2 quod sī tempus fuerit nactus, nōn explēbitur sanguine.
 Sir.12.17	Mala sī tibi acciderint, eum ibi priōrem tē reperiēs,	q1	Mala sī tibi acciderint, eum ibi priōrem tē reperiēs,
 Sir.12.18	atque is, opitulārī sē simulāns, tibi calcem supplantābit.	q2	atque is, opitulārī sē simulāns, tibi calcem supplantābit.
 Sir.12.19	Caput suum quassābit, et manibus plaudet, et multa garriet, et persōnam suam mūtābit.	q1	Caput suum quassābit, et manibus plaudet, \\q2 et multa garriet, et persōnam suam mūtābit.
@@ -372,14 +372,14 @@ Sir.13.3	Quid commūnicet olla cum ahēnō? In quod sī offenderit ea, cōnfring
 Sir.13.4	Dīves etiam, cum fēcit injūriam, minātur; pauper etiam, cum passus est injūriam, supplicet oportet.	q1	Dīves etiam, cum fēcit injūriam, minātur; \\q2 pauper etiam, cum passus est injūriam, supplicet oportet.
 Sir.13.5	Sī ūtilis eris, īnserviet tibi; sīn egēbis, dēseret tē.	q1	Sī ūtilis eris, īnserviet tibi; \\q2 sīn egēbis, dēseret tē.
 Sir.13.6	Sī habēbis, vīvet tēcum, tēque exināniet, nec ipse labōrābit.	q1	Sī habēbis, vīvet tēcum, \\q2 tēque exināniet, nec ipse labōrābit.
-Sir.13.7	Egēns tuī tē dēcipiet, tibi adrīdēbit, spemque dabit, et pulchrē adloquētur.	q1	Egēns tuī tē dēcipiet, \\q2 tibi adrīdēbit, spemque dabit, \\q2 et pulchrē adloquētur.
+Sir.13.7	Egēns tuī tē dēcipiet, tibi arrīdēbit, spemque dabit, et pulchrē alloquētur.	q1	Egēns tuī tē dēcipiet, \\q2 tibi arrīdēbit, spemque dabit, \\q2 et pulchrē alloquētur.
 Sir.13.8	“Ecquā tibi rē opus est?” inquiet; sed tē parasītandō turpiter illūdet, dōnec tē bisque terque exināniat, et ad extrēmum etiam irrīdeat. Posteā tē spectābit, et dēseret, et caput suum adversum tē quassābit.	q1	“Ecquā tibi rē opus est?” inquiet; \\q2 sed tē parasītandō turpiter illūdet, \\q2 dōnec tē bisque terque exināniat, \\q2 et ad extrēmum etiam irrīdeat. \\q1 Posteā tē spectābit, et dēseret, \\q2 et caput suum adversum tē quassābit.
-Sir.13.9	Summitte tē Deō, et ejus manūs exspectā.	q1	Summitte tē Deō, \\q2 et ejus manūs exspectā.
-Sir.13.10	Cavē, nē mente fallāris, aut āmentiā tuā adflīgāris.	b q1	Cavē, nē mente fallāris, \\q2 aut āmentiā tuā adflīgāris.
+Sir.13.9	Submitte tē Deō, et ejus manūs exspectā.	q1	Submitte tē Deō, \\q2 et ejus manūs exspectā.
+Sir.13.10	Cavē, nē mente fallāris, aut āmentiā tuā afflīgāris.	b q1	Cavē, nē mente fallāris, \\q2 aut āmentiā tuā afflīgāris.
 Sir.13.11	Nōlī humilis esse in sapientiā tuā, nē dēpressus in stultitiam, sēdūcāris.	q1	Nōlī humilis esse in sapientiā tuā, \\q2 nē dēpressus in stultitiam, sēdūcāris.
 Sir.13.12	Advocātus ā potente, fac, ut refugiās, et tantō tē magis advocābit.	q1	Advocātus ā potente, fac, ut refugiās, \\q2 et tantō tē magis advocābit.
 Sir.13.13	Nē ingere tē, nē repellāris; nēve procul absiste, nē trādāris oblīviōnī.	q1	Nē ingere tē, nē repellāris; \\q2 nēve procul absiste, nē trādāris oblīviōnī.
-Sir.13.14	Nē studē cum eō colloquī, nēve plūribus ejus verbīs crēde; multō enim sermōne temptābit tē, et quasi adrīdēns arcāna tua rīmābitur.	q1	Nē studē cum eō colloquī, \\q2 nēve plūribus ejus verbīs crēde; \\q1 multō enim sermōne temptābit tē, \\q2 et quasi adrīdēns arcāna tua rīmābitur.
+Sir.13.14	Nē studē cum eō colloquī, nēve plūribus ejus verbīs crēde; multō enim sermōne temptābit tē, et quasi arrīdēns arcāna tua rīmābitur.	q1	Nē studē cum eō colloquī, \\q2 nēve plūribus ejus verbīs crēde; \\q1 multō enim sermōne temptābit tē, \\q2 et quasi arrīdēns arcāna tua rīmābitur.
 Sir.13.15	Immisericors observābit tua verba, nec ā lædendō et vinculīs abstinēbit.	q1	Immisericors observābit tua verba, \\q2 nec ā lædendō et vinculīs abstinēbit.
 Sir.13.16	Observā, et dīligenter operam dā, ut audiās; nam in perīculō versāris.	q1	Observā, et dīligenter operam dā, ut audiās; \\q2 nam in perīculō versāris.
 Sir.13.17	Atque illīs audītis verbīs, simulā somnum, et tamen vidē et vigilā.	q1	Atque illīs audītis verbīs, simulā somnum, \\q2 et tamen vidē et vigilā.
@@ -422,7 +422,7 @@ Sir.14.21	Omne vērō ēgregium opus ēvādet, et ejus auctor per id decorābitu
 Sir.14.22	Beātus homō, quī sapienter honesta meditātur, quī prūdenter et sānctē disputat,	b q1	Beātus homō, quī sapienter honesta meditātur, \\q2 quī prūdenter et sānctē disputat,
 Sir.14.23	quī sapientiæ viās mente cōgitat, et arcāna perpendit. Īnsequere eam ā tergō tamquam explōrātor, et in ejus īnsidiāre dīverticulīs.	q1	quī sapientiæ viās mente cōgitat, \\q2 et arcāna perpendit. \\q1 Īnsequere eam ā tergō tamquam explōrātor, \\q2 et in ejus īnsidiāre dīverticulīs.
 Sir.14.24	Quī per ejus fenestrās īnspicit, et prō foribus ejus auscultat,	q1	Quī per ejus fenestrās īnspicit, \\q2 et prō foribus ejus auscultat,
-Sir.14.25	quī juxtā ejus domum dīversātur, et fīxō in ejus parietibus pālō, propter eam tabernāculum suum conlocat,	q1	quī juxtā ejus domum dīversātur, \\q2 et fīxō in ejus parietibus pālō, propter eam tabernāculum suum conlocat,
+Sir.14.25	quī juxtā ejus domum dīversātur, et fīxō in ejus parietibus pālō, propter eam tabernāculum suum collocat,	q1	quī juxtā ejus domum dīversātur, \\q2 et fīxō in ejus parietibus pālō, propter eam tabernāculum suum collocat,
 Sir.14.26	is perpetuō versābitur in dēversōriō bonōrum; suōs nātōs illīus tūtēlæ committet, sub ejusque rāmīs dēget;	q2	is perpetuō versābitur in dēversōriō bonōrum; \\q1 suōs nātōs illīus tūtēlæ committet, \\q2 sub ejusque rāmīs dēget;
 Sir.14.27	per eam ab ārdōre prōtegētur, et in ejus glōriā versābitur.	q1	per eam ab ārdōre prōtegētur, \\q2 et in ejus glōriā versābitur.
 Sir.15.1	Quī Dominum metuit, rēctē facit; et quī lēgem tenet, sapientiam comprehendit,	q1	Quī Dominum metuit, rēctē facit; \\q2 et quī lēgem tenet, sapientiam comprehendit,
@@ -468,7 +468,7 @@ Sir.16.18	simulque montēs et terræ fundāmenta, eō intuente, tremōre concuti
 Sir.16.19	quæ omnia nūllā mente dignē perspicī queunt, cum illī perspicuæ sint mentēs omnium.	q1	quæ omnia nūllā mente dignē perspicī queunt, \\q2 cum illī perspicuæ sint mentēs omnium.
 Sir.16.20	Ejus quidem ratiōnēs et impetūs nē animō quidem comprehendī possunt, nēdum oculīs cernī hūmānīs,	q1	Ejus quidem ratiōnēs et impetūs nē animō quidem comprehendī possunt, \\q2 nēdum oculīs cernī hūmānīs,
 Sir.16.21	et major ejus operum pars occulta est. Jūstitiæ opera quis ēnūntiet? aut quis sustineat? Nam ita remōtum est fātum, ut omnium inquīsītiō fatīscat.	q2	et major ejus operum pars occulta est. \\q1 Jūstitiæ opera quis ēnūntiet? \\q2 aut quis sustineat? \\q2 Nam ita remōtum est fātum, ut omnium inquīsītiō fatīscat.
-Sir.16.22	Hæc summissa mēns cōgitat; at īnsānus homō et errāns stulta cōgitat.	q1	Hæc summissa mēns cōgitat; \\q2 at īnsānus homō et errāns stulta cōgitat.
+Sir.16.22	Hæc submissa mēns cōgitat; at īnsānus homō et errāns stulta cōgitat.	q1	Hæc submissa mēns cōgitat; \\q2 at īnsānus homō et errāns stulta cōgitat.
 Sir.16.23	Audī mē, nāte, et scientiam disce, et mea dicta animadverte:	b q1	Audī mē, nāte, et scientiam disce, \\q2 et mea dicta animadverte:
 Sir.16.24	explicābō perpēnsam doctrīnam, exāctēque scientiam indicābō.	q1	explicābō perpēnsam doctrīnam, \\q2 exāctēque scientiam indicābō.
 Sir.16.25	Cum ratiōne fēcit Dominus prīncipiō opera sua, et iīs conditīs, eōrum partēs distribuit.	b q1	Cum ratiōne fēcit Dominus prīncipiō opera sua, \\q2 et iīs conditīs, eōrum partēs distribuit.
@@ -483,7 +483,7 @@ Sir.17.4	Iīs jūdicium et linguam et oculōs et aurēs et cor dedit ad cōgitan
 Sir.17.5	(Sextō locō mentem quoque impertīvit, et septimō sermōnem operibus suīs explicandīs.)	q1	(Sextō locō mentem quoque impertīvit, \\q2 et septimō sermōnem operibus suīs explicandīs.)
 Sir.17.6	Eōs prūdentī scientiā replēvit, et iīs bona malaque dēmōnstrāvit.	q1	Eōs prūdentī scientiā replēvit, \\q2 et iīs bona malaque dēmōnstrāvit.
 Sir.17.7	Adjēcit ad eōrum corda suōs oculōs, iīs operum suōrum magnificentiam ostendēns.	q1	Adjēcit ad eōrum corda suōs oculōs, \\q2 iīs operum suōrum magnificentiam ostendēns.
-Sir.17.8	(Iīs dedit mīrāculīs suīs glōriārī perpetuō, ut prūdenter ēnarrent ejus opera, et ēlēctī nōmen ejus sānctum conlaudent.)	q1	(Iīs dedit mīrāculīs suīs glōriārī perpetuō, \\q2 ut prūdenter ēnarrent ejus opera, \\q2 et ēlēctī nōmen ejus sānctum conlaudent.)
+Sir.17.8	(Iīs dedit mīrāculīs suīs glōriārī perpetuō, ut prūdenter ēnarrent ejus opera, et ēlēctī nōmen ejus sānctum collaudent.)	q1	(Iīs dedit mīrāculīs suīs glōriārī perpetuō, \\q2 ut prūdenter ēnarrent ejus opera, \\q2 et ēlēctī nōmen ejus sānctum collaudent.)
 Sir.17.9	Addidit scientiam, lēgemque vītæ possidendam dedit (ut sē mortālēs esse cognōscerent).	q1	Addidit scientiam, \\q2 lēgemque vītæ possidendam dedit \\q2 (ut sē mortālēs esse cognōscerent).
 Sir.17.10	Cum iīs fœdus iniit æternum, et iīs sua jūra mōnstrāvit.	q1	Cum iīs fœdus iniit æternum, \\q2 et iīs sua jūra mōnstrāvit.
 Sir.17.11	Ejus et glōriæ magnificentiam suīs vīdērunt oculīs, et vōcis glōriam audiērunt auribus,	q1	Ejus et glōriæ magnificentiam suīs vīdērunt oculīs, \\q2 et vōcis glōriam audiērunt auribus,
@@ -491,7 +491,7 @@ Sir.17.12	jussitque, ut omne nefās cavērent, et dē cujusque ergā aliōs offi
 Sir.17.13	Eī semper patent eōrum mōrēs, nec ejus oculōs latent. (Sed omnēs hominēs ab ineunte ætāte malīs dēditī sunt, nec potest eōrum cor ex lapideō fierī carneum.	b q1	Eī semper patent eōrum mōrēs, \\q2 nec ejus oculōs latent. \\q1 (Sed omnēs hominēs ab ineunte ætāte malīs dēditī sunt, \\q2 nec potest eōrum cor ex lapideō fierī carneum.
 Sir.17.14	Igitur in distribuendīs tōtīus terræ gentibus) suum cuique gentī ducem præfēcit;	q1	Igitur in distribuendīs tōtīus terræ gentibus) suum cuique gentī ducem præfēcit;
 Sir.17.15	sed Isrāēlītam sibi pecūliāriter dēsūmpsit (quem ut prīmōgenitum disciplīnā ēducat, et lūmen cāritātis impertiēns nōn dēserit).	q2	sed Isrāēlītam sibi pecūliāriter dēsūmpsit \\q2 (quem ut prīmōgenitum disciplīnā ēducat, \\q2 et lūmen cāritātis impertiēns nōn dēserit).
-Sir.17.16	Ergō omnia eōrum facta tam eī perspicua sunt quam sōl; in eōrumque mōrēs oculōs habet adsiduōs.	q1	Ergō omnia eōrum facta tam eī perspicua sunt quam sōl; \\q2 in eōrumque mōrēs oculōs habet adsiduōs.
+Sir.17.16	Ergō omnia eōrum facta tam eī perspicua sunt quam sōl; in eōrumque mōrēs oculōs habet assiduōs.	q1	Ergō omnia eōrum facta tam eī perspicua sunt quam sōl; \\q2 in eōrumque mōrēs oculōs habet assiduōs.
 Sir.17.17	Nōn eum prætereunt eōrum injūstē facta, suntque omnia eōrum peccāta Dominō perspicua. (Vērum ipse, cum benignus sit, et opificium suum habeat cognitum, nec abjicit hominēs, nec dēserit, ut quī parcat iīs.)	q1	Nōn eum prætereunt eōrum injūstē facta, \\q2 suntque omnia eōrum peccāta Dominō perspicua. \\q1 (Vērum ipse, cum benignus sit, et opificium suum habeat cognitum, \\q2 nec abjicit hominēs, nec dēserit, ut quī parcat iīs.)
 Sir.17.18	Apud eum hominis beneficentia quasi cōnsignāta est, cōnservatque cujusque benignē factum tamquam pūpillam (ejus fīliīs ac fīliābus dāns locum pænitentiæ).	q1	Apud eum hominis beneficentia quasi cōnsignāta est, \\q2 cōnservatque cujusque benignē factum tamquam pūpillam \\q2 (ejus fīliīs ac fīliābus dāns locum pænitentiæ).
 Sir.17.19	Posteā exsurget, iīsque præmia solvet, et in suum cujusque caput meritum rependet.	q1	Posteā exsurget, iīsque præmia solvet, \\q2 et in suum cujusque caput meritum rependet.
@@ -510,13 +510,13 @@ Sir.17.31	cum ille sublīmitātis cælī virtūtem perlūstret, et hominēs omn�
 Sir.18.1	Quī sempiternus vīvit, omnia pariter condidit Dominus, sōlus jūstus habendus, et manēns invictus rēx in perpetuum. (Is mundum suæ manūs palmō condidit, cūnctaque pārent ejus voluntātī, quippe quī suā potentiā regat omnia, quæ in iīs sunt, sacra disjungēns ā profānīs.)	q1	Quī sempiternus vīvit, omnia pariter condidit Dominus, \\q2 sōlus jūstus habendus, et manēns invictus rēx in perpetuum. \\q1 (Is mundum suæ manūs palmō condidit, \\q2 cūnctaque pārent ejus voluntātī, \\q1 quippe quī suā potentiā regat omnia, quæ in iīs sunt, \\q2 sacra disjungēns ā profānīs.)
 Sir.18.2	Cui hoc dedit, ut ejus opera expōnat?	q1	Cui hoc dedit, ut ejus opera expōnat?
 Sir.18.3	aut quis ejus magnificentiam pervestīget? Ejus magnitūdinis imperium quis dēclāret?	q2	aut quis ejus magnificentiam pervestīget? \\q1 Ejus magnitūdinis imperium quis dēclāret?
-Sir.18.4	aut quis ejus clēmentiam expōnere adgrediātur?	q2	aut quis ejus clēmentiam expōnere adgrediātur?
+Sir.18.4	aut quis ejus clēmentiam expōnere aggrediātur?	q2	aut quis ejus clēmentiam expōnere aggrediātur?
 Sir.18.5	Nōn est minuere aut augēre, sed neque pervestīgāre Dominī mīrācula.	q1	Nōn est minuere aut augēre, \\q2 sed neque pervestīgāre Dominī mīrācula.
 Sir.18.6	Cum absolverit homō, tum incipiendum erit; et cum dēstiterit, tum dubitābit.	q1	Cum absolverit homō, tum incipiendum erit; \\q2 et cum dēstiterit, tum dubitābit.
 Sir.18.7	Quid homō, aut quis ejus ūsus est? Quod bonum, quodve ejus malum est?	q1	Quid homō, aut quis ejus ūsus est? \\q2 Quod bonum, quodve ejus malum est?
 Sir.18.8	Ætātis hominis numerus est, ut multum, centum annōrum (nec ūllīus ex omnibus certus est obeundī modus). Quantula est aquæ gutta ē marī aut ex arēnā calculus, tantīllum sunt annī mīlle in īnfīnitāte temporis.	q1	Ætātis hominis numerus est, ut multum, centum annōrum \\q2 (nec ūllīus ex omnibus certus est obeundī modus). \\q1 Quantula est aquæ gutta ē marī aut ex arēnā calculus, \\q2 tantīllum sunt annī mīlle in īnfīnitāte temporis.
 Sir.18.9	Proptereā tolerat eōs Dominus, et misericordiā suā perfundit.	q1	Proptereā tolerat eōs Dominus, \\q2 et misericordiā suā perfundit.
-Sir.18.10	Videt et intellegit eōrum animī adrogantiam ac perversitātem esse malam;	q1	Videt et intellegit eōrum animī adrogantiam ac perversitātem esse malam;
+Sir.18.10	Videt et intellegit eōrum animī arrogantiam ac perversitātem esse malam;	q1	Videt et intellegit eōrum animī arrogantiam ac perversitātem esse malam;
 Sir.18.11	ideō multā ūtitur plācābilitāte, et iīs viam æquitātis ostendit.	q2	ideō multā ūtitur plācābilitāte, \\q2 et iīs viam æquitātis ostendit.
 Sir.18.12	Hominum misericordia est aliōrum in aliōs;	q1	Hominum misericordia est aliōrum in aliōs;
 Sir.18.13	Dominī vērō misericordia est in omne corporeum genus:	q2	Dominī vērō misericordia est in omne corporeum genus:
@@ -530,7 +530,7 @@ Sir.18.20	Ante jūdicium explōrā tē ipsum, et animadversiōnis hōrā veniam 
 Sir.18.21	Antequam ægrōtēs, tē ipsum continentiā domātō, et tempore peccātōrum ostende vītæ corrēctiōnem.	q1	Antequam ægrōtēs, tē ipsum continentiā domātō, \\q2 et tempore peccātōrum ostende vītæ corrēctiōnem.
 Sir.18.22	Nōlī impedīrī, quō minus vōtum tempestīvē exsolvās, nēve tuī absolūtiōnem ad mortem usque differtō, quoniam dīvīna mercēs æterna manet.	q1	Nōlī impedīrī, quō minus vōtum tempestīvē exsolvās, \\q2 nēve tuī absolūtiōnem ad mortem usque differtō, \\q2 quoniam dīvīna mercēs æterna manet.
 Sir.18.23	Priusquam vōta faciās, præparā tē ipsum, et nē estō, quasi quī homō temptet Deum.	q1	Priusquam vōta faciās, præparā tē ipsum, \\q2 et nē estō, quasi quī homō temptet Deum.
-Sir.18.24	Mementō īræ extrēmō tempore futūræ et temporis suppliciī, quod āversō vultū inrogābitur.	q1	Mementō īræ extrēmō tempore futūræ \\q2 et temporis suppliciī, quod āversō vultū inrogābitur.
+Sir.18.24	Mementō īræ extrēmō tempore futūræ et temporis suppliciī, quod āversō vultū irrogābitur.	q1	Mementō īræ extrēmō tempore futūræ \\q2 et temporis suppliciī, quod āversō vultū irrogābitur.
 Sir.18.25	Recordāre tempus famis tempore ūbertātis; pauperiem ac pēnūriam tempore dīvitiārum.	q1	Recordāre tempus famis tempore ūbertātis; \\q2 pauperiem ac pēnūriam tempore dīvitiārum.
 Sir.18.26	Ā māne ad vesperam mūtātur tempus, et apud Dominum subita sunt omnia.	q1	Ā māne ad vesperam mūtātur tempus, \\q2 et apud Dominum subita sunt omnia.
 Sir.18.27	Vir sapiēns semper metuit, et peccātōrum tempore dēlicta cavet (at īnsipiēns nōn explōrat tempora).	q1	Vir sapiēns semper metuit, \\q2 et peccātōrum tempore dēlicta cavet \\q2 (at īnsipiēns nōn explōrat tempora).
@@ -551,7 +551,7 @@ Sir.19.8	Cujus tibi cōnscius es, id nec apud amīcum nec apud inimīcum ēnūnt
 Sir.19.9	Nam ille, audītō tē, observābit, et aliquandō ōderit tē.	q1	Nam ille, audītō tē, observābit, \\q2 et aliquandō ōderit tē.
 Sir.19.10	Sīquid adversus alterum audīstī, id ūnā tēcum moriātur, neu metue, nē tē rumpat.	q1	Sīquid adversus alterum audīstī, id ūnā tēcum moriātur, \\q2 neu metue, nē tē rumpat.
 Sir.19.11	Ōrātiōnem ēnītitur stultus, ut fētum, quæ parit.	q1	Ōrātiōnem ēnītitur stultus, \\q2 ut fētum, quæ parit.
-Sir.19.12	Quāle est corporis femorī adfīxum tēlum, tālis est in stultī pectore ōrātiō.	q1	Quāle est corporis femorī adfīxum tēlum, \\q2 tālis est in stultī pectore ōrātiō.
+Sir.19.12	Quāle est corporis femorī affīxum tēlum, tālis est in stultī pectore ōrātiō.	q1	Quāle est corporis femorī affīxum tēlum, \\q2 tālis est in stultī pectore ōrātiō.
 Sir.19.13	Amīcum reprehende, nē forte faciat; et sī quid fēcit, nē amplius faciat.	b q1	Amīcum reprehende, nē forte faciat; \\q2 et sī quid fēcit, nē amplius faciat.
 Sir.19.14	Amīcum reprehende, nē forte dīcat; et sī semel dīxit, nē iteret.	q1	Amīcum reprehende, nē forte dīcat; \\q2 et sī semel dīxit, nē iteret.
 Sir.19.15	Amīcum reprehende, sed nē cuivīs ōrātiōnī crēde; sæpe enim exsistit calumnia.	q1	Amīcum reprehende, sed nē cuivīs ōrātiōnī crēde; \\q2 sæpe enim exsistit calumnia.
@@ -591,9 +591,9 @@ Sir.20.20	In ōre stultī displicet sententia, quod eam parum tempestīvē prōn
 Sir.20.21	Est, quī inopiā peccāre prohibeātur, quī in quiētē suā nōn stimulātur.	b q1	Est, quī inopiā peccāre prohibeātur, \\q2 quī in quiētē suā nōn stimulātur.
 Sir.20.22	Est, quī animam suam verēcundiā perdat, et ob dēmentem persōnam pereat, ac persōnæ alicui indulgendō, perdat sē ipsum.	q1	Est, quī animam suam verēcundiā perdat, \\q2 et ob dēmentem persōnam pereat, \\q2 ac persōnæ alicui indulgendō, perdat sē ipsum.
 Sir.20.23	Est, quī præ verēcundiā prōmittat amīcō, et eum sibi nēquidquam inimīcum faciat.	q1	Est, quī præ verēcundiā prōmittat amīcō, \\q2 et eum sibi nēquidquam inimīcum faciat.
-Sir.20.24	Malum vitium est in homine mendācium, in indoctō ōre adsiduum.	b q1	Malum vitium est in homine mendācium, \\q2 in indoctō ōre adsiduum.
-Sir.20.25	Tolerābilior est fūr quam mendāciīs adsuētus, tametsī in perniciem uterque incurret.	q1	Tolerābilior est fūr quam mendāciīs adsuētus, \\q2 tametsī in perniciem uterque incurret.
-Sir.20.26	Familiāris est hominī mendācī ignōminia, suumque dēdecus eum comitātur adsiduē.	q1	Familiāris est hominī mendācī ignōminia, \\q2 suumque dēdecus eum comitātur adsiduē.
+Sir.20.24	Malum vitium est in homine mendācium, in indoctō ōre assiduum.	b q1	Malum vitium est in homine mendācium, \\q2 in indoctō ōre assiduum.
+Sir.20.25	Tolerābilior est fūr quam mendāciīs assuētus, tametsī in perniciem uterque incurret.	q1	Tolerābilior est fūr quam mendāciīs assuētus, \\q2 tametsī in perniciem uterque incurret.
+Sir.20.26	Familiāris est hominī mendācī ignōminia, suumque dēdecus eum comitātur assiduē.	q1	Familiāris est hominī mendācī ignōminia, \\q2 suumque dēdecus eum comitātur assiduē.
 Sir.20.27	Sapiēns sē ipsum dictīs prōvehit, placetque prīmōribus vir prūdēns.	b q1	Sapiēns sē ipsum dictīs prōvehit, \\q2 placetque prīmōribus vir prūdēns.
 Sir.20.28	Quī terram colit, altum sibi facit acervum, et quī jūstitiam colit, sē ipsum ēvehit; et quī prīmātibus placet, ēvītat injūriam.	q1	Quī terram colit, altum sibi facit acervum, \\q2 et quī jūstitiam colit, sē ipsum ēvehit; \\q2 et quī prīmātibus placet, ēvītat injūriam.
 Sir.20.29	Largītiōnēs dōnaque excæcant oculōs sapientum, et tamquam ōris obstrūctiō reprehēnsiōnēs impediunt.	q1	Largītiōnēs dōnaque excæcant oculōs sapientum, \\q2 et tamquam ōris obstrūctiō reprehēnsiōnēs impediunt.
@@ -639,7 +639,7 @@ Sir.22.7	Carmen in lūctū est intempestīvus sermō; at flagra et doctrīna qu�
 Sir.22.8	Līberī, sī cum probā vītā vīctum habent, ignōbilitātem parentum oblitterant.	q1	Līberī, sī cum probā vītā vīctum habent, \\q2 ignōbilitātem parentum oblitterant.
 Sir.22.9	(Līberī, sī cum contumāciā imperītiāque fastuōsī sunt, fœdant suæ cognātiōnis nōbilitātem.)	q1	(Līberī, sī cum contumāciā imperītiāque fastuōsī sunt, \\q2 fœdant suæ cognātiōnis nōbilitātem.)
 Sir.22.10	Testam conglūtinat, quī stultum docet, et veternō sōpītum expergēfacere cōnātur.	b q1	Testam conglūtinat, quī stultum docet, \\q2 et veternō sōpītum expergēfacere cōnātur.
-Sir.22.11	Ōscitantem adloquitur, quī stultum adloquitur, quī fīnītō sermōne quærat, quidnam id sit.	q1	Ōscitantem adloquitur, quī stultum adloquitur, \\q2 quī fīnītō sermōne quærat, quidnam id sit.
+Sir.22.11	Ōscitantem alloquitur, quī stultum alloquitur, quī fīnītō sermōne quærat, quidnam id sit.	q1	Ōscitantem alloquitur, quī stultum alloquitur, \\q2 quī fīnītō sermōne quærat, quidnam id sit.
 Sir.22.12	Mortuum dēplōrā, quī lūce careat; et stultum dēplōrā, quī prūdentiā careat.	q1	Mortuum dēplōrā, quī lūce careat; \\q2 et stultum dēplōrā, quī prūdentiā careat.
 Sir.22.13	Mītius dēplōrā mortuum, quī requiēscat; at stultī vīta morte dēterior est.	q1	Mītius dēplōrā mortuum, quī requiēscat; \\q2 at stultī vīta morte dēterior est.
 Sir.22.14	Mortuī lūctus septem diērum est; at stultī et impiī tōtīus ævī ejus vītæ.	q1	Mortuī lūctus septem diērum est; \\q2 at stultī et impiī tōtīus ævī ejus vītæ.
@@ -651,7 +651,7 @@ Sir.22.19	Arēnam et salem et ferrī massam ferre facilius est quam hominem stup
 Sir.22.20	Ut lignea compāgēs in ædificiō connexa concussū nōn dissolvitur, sīc animus meditātō cōnsiliō firmātus nūllō tempore pertimēscit.	b q1	Ut lignea compāgēs in ædificiō connexa concussū nōn dissolvitur, \\q2 sīc animus meditātō cōnsiliō firmātus nūllō tempore pertimēscit.
 Sir.22.21	Animus, prūdentī sēnsū nīxus, perinde est ac polītus pariēs arēnāceō tēctōriō.	q1	Animus, prūdentī sēnsū nīxus, \\q2 perinde est ac polītus pariēs arēnāceō tēctōriō.
 Sir.22.22	Ut positī sublīmiter vallī et cæmenta sine impēnsā posita ventum nōn sustinent, ita timidus animus in cōgitātiōne stultā nūllum metum subsistere potest.	q1	Ut positī sublīmiter vallī \\q2 et cæmenta sine impēnsā posita ventum nōn sustinent, \\q2 ita timidus animus in cōgitātiōne stultā nūllum metum subsistere potest.
-Sir.22.23	Quī pungit oculum, lacrimās ēlicit; quī pungit animum, patefacit adfectum.	b q1	Quī pungit oculum, lacrimās ēlicit; \\q2 quī pungit animum, patefacit adfectum.
+Sir.22.23	Quī pungit oculum, lacrimās ēlicit; quī pungit animum, patefacit affectum.	b q1	Quī pungit oculum, lacrimās ēlicit; \\q2 quī pungit animum, patefacit affectum.
 Sir.22.24	Quī volucrēs lapide petit, eās abigit; et quī amīcō facit convīcium, dissolvit amīcitiam.	q1	Quī volucrēs lapide petit, eās abigit; \\q2 et quī amīcō facit convīcium, dissolvit amīcitiam.
 Sir.22.25	In amīcum sī gladium strīnxeris, nē dēspērā; est enim regressus.	q1	In amīcum sī gladium strīnxeris, nē dēspērā; \\q2 est enim regressus.
 Sir.22.26	In amīcum sī verbīs invectus fueris, bonō es animō; est enim reconciliātiō.	q1	In amīcum sī verbīs invectus fueris, bonō es animō; \\q2 est enim reconciliātiō.
@@ -660,7 +660,7 @@ Sir.22.28	Fidem retinē in paupertāte ergā aliōs, ut eōrum bonīs pariter fr
 Sir.22.29	Adversō tempore perge in eōs fidēlis esse, ut eōrum facultātum sīs particeps.	q1	Adversō tempore perge in eōs fidēlis esse, \\q2 ut eōrum facultātum sīs particeps.
 Sir.22.30	(Nec enim spernenda semper angusta rēs est, nec dīves mentis inops admīrandus.)	q1	(Nec enim spernenda semper angusta rēs est, \\q2 nec dīves mentis inops admīrandus.)
 Sir.22.31	Ut ignem camīnī vapor fūmusque, sīc sanguinem convīcia, contumēliæ, minæque præcēdunt.	q1	Ut ignem camīnī vapor fūmusque, \\q2 sīc sanguinem convīcia, contumēliæ, minæque præcēdunt.
-Sir.22.32	Amīcum tuērī nōn mē pudēbit, nec mē ejus cōnspectuī subripiam; quod sī malum mihi propter eum acciderit, quisquis audierit, ab eō sibi cavēbit.	q1	Amīcum tuērī nōn mē pudēbit, \\q2 nec mē ejus cōnspectuī subripiam; \\q1 quod sī malum mihi propter eum acciderit, \\q2 quisquis audierit, ab eō sibi cavēbit.
+Sir.22.32	Amīcum tuērī nōn mē pudēbit, nec mē ejus cōnspectuī surripiam; quod sī malum mihi propter eum acciderit, quisquis audierit, ab eō sibi cavēbit.	q1	Amīcum tuērī nōn mē pudēbit, \\q2 nec mē ejus cōnspectuī surripiam; \\q1 quod sī malum mihi propter eum acciderit, \\q2 quisquis audierit, ab eō sibi cavēbit.
 Sir.22.33	Utinam habeam præfectam ōrī meō custōdiam et labrīs cautum sigillum, nē hīs dēlinquam, et mē mea lingua perdat.	b q1	Utinam habeam præfectam ōrī meō custōdiam \\q2 et labrīs cautum sigillum, \\q2 nē hīs dēlinquam, et mē mea lingua perdat.
 Sir.23.1	Domine, vītæ meæ pater et domine, nē mē in eōrum arbitriō dēsere, nē mē sine apud eōs lābī.	q1	Domine, vītæ meæ pater et domine, \\q2 nē mē in eōrum arbitriō dēsere, \\q2 nē mē sine apud eōs lābī.
 Sir.23.2	Utinam præficiantur mentī meæ stimulī et cordī meō sapientiæ disciplīna, quæ neque meīs parcant errōribus, neque peccāta prætereant,	q1	Utinam præficiantur mentī meæ stimulī \\q2 et cordī meō sapientiæ disciplīna, \\q2 quæ neque meīs parcant errōribus, \\q2 neque peccāta prætereant,
@@ -670,18 +670,18 @@ Sir.23.5	Āverte ā mē (spēs vānās et) cupiditātēs (tibique perpetuō serv
 Sir.23.6	Nē mē ventris et coitūs invādat appetentia, nēve mē tuum impudentibus et vēsānīs addīxerīs hominibus.	q1	Nē mē ventris et coitūs invādat appetentia, \\q2 nēve mē tuum impudentibus et vēsānīs addīxerīs hominibus.
 Sir.23.7	Vērācis ōris disciplīnam audīte, nātī, quam quī servāverit, nōn capiātur suīs ipse labrīs, nec nēquiter factīs lædātur.	b q1	Vērācis ōris disciplīnam audīte, nātī, \\q2 quam quī servāverit, nōn capiātur suīs ipse labrīs, \\q2 nec nēquiter factīs lædātur.
 Sir.23.8	Hīs capientur improbī; hīs maledicī et superbī lædentur.	q1	Hīs capientur improbī; \\q2 hīs maledicī et superbī lædentur.
-Sir.23.9	Jūrījūrandō tuum ōs nē adsuēfacitō; nam multī cāsus in eō sunt;	q1	Jūrījūrandō tuum ōs nē adsuēfacitō; \\q2 nam multī cāsus in eō sunt;
+Sir.23.9	Jūrījūrandō tuum ōs nē assuēfacitō; nam multī cāsus in eō sunt;	q1	Jūrījūrandō tuum ōs nē assuēfacitō; \\q2 nam multī cāsus in eō sunt;
 Sir.23.10	nēve sānctum nōmināre cōnsuēsce aut sacrīs ūtī nōminibus; nam ea impūne nōn ferēs.	q2	nēve sānctum nōmināre cōnsuēsce \\q2 aut sacrīs ūtī nōminibus; \\q2 nam ea impūne nōn ferēs.
-Sir.23.11	Ut enim vāpulāns adsiduē servus nōn caret vībīcibus, ita quī semper dējerat, et Deum nōminat, nōn est ā peccātō pūrus.	q1	Ut enim vāpulāns adsiduē servus nōn caret vībīcibus, \\q2 ita quī semper dējerat, et Deum nōminat, nōn est ā peccātō pūrus.
+Sir.23.11	Ut enim vāpulāns assiduē servus nōn caret vībīcibus, ita quī semper dējerat, et Deum nōminat, nōn est ā peccātō pūrus.	q1	Ut enim vāpulāns assiduē servus nōn caret vībīcibus, \\q2 ita quī semper dējerat, et Deum nōminat, nōn est ā peccātō pūrus.
 Sir.23.12	Jūrātor homō nēquitiæ plēnus est, nec facesset ab ejus domō calamitās.	q1	Jūrātor homō nēquitiæ plēnus est, \\q2 nec facesset ab ejus domō calamitās.
 Sir.23.13	Sī dēlīquerit, dabit pœnās; sī contemptim fēcit, dupliciter peccāvit.	q1	Sī dēlīquerit, dabit pœnās; \\q2 sī contemptim fēcit, dupliciter peccāvit.
 Sir.23.14	Quod sī ināniter jūrāvit, nōn ēvādet, quīn ejus domus calamitātibus impleātur.	q1	Quod sī ināniter jūrāvit, nōn ēvādet, \\q2 quīn ejus domus calamitātibus impleātur.
 Sir.23.15	Est quædam vestīta morte locūtiō; ea nē inveniātur in Jācōbidārum patrimōniō;	b q1	Est quædam vestīta morte locūtiō; \\q2 ea nē inveniātur in Jācōbidārum patrimōniō;
 Sir.23.16	nam ā piīs hæc omnia facessunt, nec iī in peccātīs volūtantur.	q2	nam ā piīs hæc omnia facessunt, \\q2 nec iī in peccātīs volūtantur.
-Sir.23.17	Imperītæ temeritātī ōs tuum nē adsuēfacitō; est enim in eā peccātī meditātiō.	q1	Imperītæ temeritātī ōs tuum nē adsuēfacitō; \\q2 est enim in eā peccātī meditātiō.
+Sir.23.17	Imperītæ temeritātī ōs tuum nē assuēfacitō; est enim in eā peccātī meditātiō.	q1	Imperītæ temeritātī ōs tuum nē assuēfacitō; \\q2 est enim in eā peccātī meditātiō.
 Sir.23.18	Mementō tuī patris atque mātris, dum inter optimātēs sedēs,	q1	Mementō tuī patris atque mātris, \\q2 dum inter optimātēs sedēs,
 Sir.23.19	nē Deō apud eōs veniās in oblīviōnem, et tuā cōnsuētūdine īnfatuēris, ita ut cupiās tē numquam fuisse nātum, et nātālem tuum exsecrēre diem.	q2	nē Deō apud eōs veniās in oblīviōnem, \\q2 et tuā cōnsuētūdine īnfatuēris, \\q1 ita ut cupiās tē numquam fuisse nātum, \\q2 et nātālem tuum exsecrēre diem.
-Sir.23.20	Homō, verbīs probrōsīs adsuēscēns, numquam per omnem vītam suam docēbitur.	q1	Homō, verbīs probrōsīs adsuēscēns, \\q2 numquam per omnem vītam suam docēbitur.
+Sir.23.20	Homō, verbīs probrōsīs assuēscēns, numquam per omnem vītam suam docēbitur.	q1	Homō, verbīs probrōsīs assuēscēns, \\q2 numquam per omnem vītam suam docēbitur.
 Sir.23.21	Duo sunt, quæ multa peccāta committunt, et tertium addūcit pœnās:	b q1	Duo sunt, quæ multa peccāta committunt, \\q2 et tertium addūcit pœnās:
 Sir.23.22	animus in modum ārdentis ignis æstuāns, nōn ante exstinguendus, quam cōnsūmātur;	q2	animus in modum ārdentis ignis æstuāns, \\q2 nōn ante exstinguendus, quam cōnsūmātur;
 Sir.23.23	libīdinōsus homō, quī suī corporis membrō nōn nisi incēnsō igne conquiēscit.	q2	libīdinōsus homō, quī suī corporis membrō nōn nisi incēnsō igne conquiēscit.
@@ -692,7 +692,7 @@ Sir.23.27	Quid metuam? Peccāta mea nōn meminit Suprēmus.”	q2	Quid metuam? \
 Sir.23.28	Hūmānōs metuit oculōs, nec intellegit oculōs Dominī mīlliēs sōle splendidiōrēs intuērī mōrēs hominum omnēs et īma profundī et hominum corda et abstrūsās contemplārī partēs.	q1	Hūmānōs metuit oculōs, \\q2 nec intellegit oculōs Dominī mīlliēs sōle splendidiōrēs \\q2 intuērī mōrēs hominum omnēs et īma profundī et hominum corda \\q2 et abstrūsās contemplārī partēs.
 Sir.23.29	Omnia eī cognita sunt et antequam condita et postquam perfecta.	q1	Omnia eī cognita sunt \\q2 et antequam condita et postquam perfecta.
 Sir.23.30	Is per urbis fora pūniētur, et quasi pullus equīnus fugābitur, ac dē imprōvīsō comprehendētur; eritque turpis omnibus, quod Dominī metum nescierit.	q1	Is per urbis fora pūniētur, \\q2 et quasi pullus equīnus fugābitur, \\q2 ac dē imprōvīsō comprehendētur; \\q1 eritque turpis omnibus, \\q2 quod Dominī metum nescierit.
-Sir.23.31	Itidem et mulier, quæ virum suum relinquit, et hērēdēs summittit ex aliēnō.	b q1	Itidem et mulier, quæ virum suum relinquit, \\q2 et hērēdēs summittit ex aliēnō.
+Sir.23.31	Itidem et mulier, quæ virum suum relinquit, et hērēdēs submittit ex aliēnō.	b q1	Itidem et mulier, quæ virum suum relinquit, \\q2 et hērēdēs submittit ex aliēnō.
 Sir.23.32	Etenim prīmum est in Suprēmī lēgem contumāx; deinde in virum suum dēlinquit; tertiō stuprātur adulteriō, et nātōs ex aliēnō virō suppōnit.	q1	Etenim prīmum est in Suprēmī lēgem contumāx; \\q2 deinde in virum suum dēlinquit; \\q2 tertiō stuprātur adulteriō, \\q2 et nātōs ex aliēnō virō suppōnit.
 Sir.23.33	Hæc in cōntiōnem prōdūcētur, et in ejus nātōs animadvertētur.	q1	Hæc in cōntiōnem prōdūcētur, \\q2 et in ejus nātōs animadvertētur.
 Sir.23.34	Nōn agent ejus nātī rādīcēs, nec rāmī frūctum ferent; suīque memoriam relinquet īnfāmem, nec umquam abolēbitur ejus probrum, scientque minōrēs	q1	Nōn agent ejus nātī rādīcēs, \\q2 nec rāmī frūctum ferent; \\q1 suīque memoriam relinquet īnfāmem, \\q2 nec umquam abolēbitur ejus probrum, \\q1 scientque minōrēs
@@ -742,8 +742,8 @@ Sir.24.40	nec ultimus item pervestīgāvit, quippe cujus mēns et cōnsilium mar
 Sir.24.41	“Ego vērō (sapientia) quasi immēnsæ aquæ corrūgus ā flūmine,	b q1	“Ego vērō (sapientia) quasi immēnsæ aquæ corrūgus ā flūmine,
 Sir.24.42	quasique aquæ ductus in pōmārium exīvī, statuēns meum præstantissimum hortum irrigāre, meumque jūstum pulvīnum perfundere;	q2	quasique aquæ ductus in pōmārium exīvī, \\q1 statuēns meum præstantissimum hortum irrigāre, \\q2 meumque jūstum pulvīnum perfundere;
 Sir.24.43	et ecce meus corrūgus factus est fluvius, meusque fluvius ēvāsit in mare.	q1	et ecce meus corrūgus factus est fluvius, \\q2 meusque fluvius ēvāsit in mare.
-Sir.24.44	Nam disciplīnam ceu dīlūculum inlūstrō ac procul ostendō.	q1	Nam disciplīnam ceu dīlūculum inlūstrō \\q2 ac procul ostendō.
-Sir.24.45	Omnēs īmās terræ partēs penetrō, omnēs dormientēs īnspiciō, et omnēs Dominum spērantēs conlūstrō.	q1	Omnēs īmās terræ partēs penetrō, \\q2 omnēs dormientēs īnspiciō, \\q2 et omnēs Dominum spērantēs conlūstrō.
+Sir.24.44	Nam disciplīnam ceu dīlūculum illūstrō ac procul ostendō.	q1	Nam disciplīnam ceu dīlūculum illūstrō \\q2 ac procul ostendō.
+Sir.24.45	Omnēs īmās terræ partēs penetrō, omnēs dormientēs īnspiciō, et omnēs Dominum spērantēs collūstrō.	q1	Omnēs īmās terræ partēs penetrō, \\q2 omnēs dormientēs īnspiciō, \\q2 et omnēs Dominum spērantēs collūstrō.
 Sir.24.46	Item doctrīnam ut ōrāculum effundō, ac in omnem sæculōrum perpetuitātem relinquō quærentibus sapientiam, neque per eōrum ætātēs dēsinam usque in ævum sānctum.	q1	Item doctrīnam ut ōrāculum effundō, \\q2 ac in omnem sæculōrum perpetuitātem relinquō quærentibus sapientiam, \\q2 neque per eōrum ætātēs dēsinam usque in ævum sānctum.
 Sir.24.47	Vidēte nōn sōlī mihi labōrāsse mē, sed omnibus ipsam quærentibus vēritātem.”	q1	Vidēte nōn sōlī mihi labōrāsse mē, \\q2 sed omnibus ipsam quærentibus vēritātem.”
 Sir.25.1	Tribus rēbus exōrnor, et apud Dominum et apud hominēs venusta efficior:	q1	Tribus rēbus exōrnor, \\q2 et apud Dominum et apud hominēs venusta efficior:
@@ -756,7 +756,7 @@ Sir.25.7	Senum corōna et glōria est multa experientia Dominīque metus.	q1	Sen
 Sir.25.8	Novem decemve sunt, quæ et animō beāta jūdicō, et linguā hominibus ēloquar:	b q1	Novem decemve sunt, quæ et animō beāta jūdicō, \\q2 et linguā hominibus ēloquar:
 Sir.25.9	homō, quī et līberīs vīvēns fruitur, et inimīcōrum suōrum ruīnam videt.	q2	homō, quī et līberīs vīvēns fruitur, \\q2 et inimīcōrum suōrum ruīnam videt.
 Sir.25.10	Beātus, quī cum prūdentī uxōre dēgit, quīque nec linguā dēlinquit, nec indignō sē servit.	q1	Beātus, quī cum prūdentī uxōre dēgit, \\q2 quīque nec linguā dēlinquit, \\q2 nec indignō sē servit.
-Sir.25.11	Beātus, quī, prūdentiam adsecūtus, dē virtūte disserit in auribus audientium.	q1	Beātus, quī, prūdentiam adsecūtus, \\q2 dē virtūte disserit in auribus audientium.
+Sir.25.11	Beātus, quī, prūdentiam assecūtus, dē virtūte disserit in auribus audientium.	q1	Beātus, quī, prūdentiam assecūtus, \\q2 dē virtūte disserit in auribus audientium.
 Sir.25.12	Permagnus est, quī sapientiam est adeptus; sed Dominī metuentem nūllus antecellit.	q1	Permagnus est, quī sapientiam est adeptus; \\q2 sed Dominī metuentem nūllus antecellit.
 Sir.25.13	Dominī metus clāritāte superat omnia.	q1	Dominī metus clāritāte superat omnia.
 Sir.25.14	Beātus homō, cui datum est, ut Dominum revereātur,	q1	Beātus homō, cui datum est, ut Dominum revereātur,
@@ -765,7 +765,7 @@ Sir.25.16	(Dominī metus est ejus amōris initium, et fidēs orīgō conjūncti�
 Sir.25.17	Summum vulnus est animī trīstitia, summāque malitia est mulieris nēquitia.	b q1	Summum vulnus est animī trīstitia, \\q2 summāque malitia est mulieris nēquitia.
 Sir.25.18	Quodvīs estō vulnus, dum nē sit vulnus animī; quævīs nēquitia, dum nē fēminæ nēquitia;	q1	Quodvīs estō vulnus, dum nē sit vulnus animī; \\q2 quævīs nēquitia, dum nē fēminæ nēquitia;
 Sir.25.19	quævīs invectiō, dum nē malevolōrum invectiō;	q1	quævīs invectiō, dum nē malevolōrum invectiō;
-Sir.25.20	quævīs pœna, dum nē ab inimīcīs inrogāta pœna.	q2	quævīs pœna, dum nē ab inimīcīs inrogāta pœna.
+Sir.25.20	quævīs pœna, dum nē ab inimīcīs irrogāta pœna.	q2	quævīs pœna, dum nē ab inimīcīs irrogāta pœna.
 Sir.25.21	Nūllum caput serpentis capite nocentius est; nūlla īra mulieris īram superat.	q1	Nūllum caput serpentis capite nocentius est; \\q2 nūlla īra mulieris īram superat.
 Sir.25.22	Cum leōne mālim et dracōne dēgere quam cum malā muliere habitāre.	b q1	Cum leōne mālim et dracōne dēgere \\q2 quam cum malā muliere habitāre.
 Sir.25.23	Mulieris nēquitia ejus aspectum immūtat, et vultum tamquam saccum īnfuscat.	q1	Mulieris nēquitia ejus aspectum immūtat, \\q2 et vultum tamquam saccum īnfuscat.
@@ -774,10 +774,10 @@ Sir.25.25	Parva est quævīs prāvitās præ mulieris prāvitāte, in quam, prec
 Sir.25.26	Quod scrūpulōsus ascēnsus est pedibus senis, id est linguāx mulier quiētō virō.	q1	Quod scrūpulōsus ascēnsus est pedibus senis, \\q2 id est linguāx mulier quiētō virō.
 Sir.25.27	In fēminæ pulchritūdinem nē offenditō, nēve mulierem voluptātis causā concupīscitō.	q1	In fēminæ pulchritūdinem nē offenditō, \\q2 nēve mulierem voluptātis causā concupīscitō.
 Sir.25.28	Ingēns pœna et impudentia et turpitūdō est mulier, sī suō virō imperat.	q1	Ingēns pœna et impudentia et turpitūdō est mulier, \\q2 sī suō virō imperat.
-Sir.25.29	Adflīcta mēns et mæsta faciēs et animī vulnus est et remissæ manūs resolūtaque genua, ubi mala mulier est, quæ virum suum nēquāquam beat.	q1	Adflīcta mēns et mæsta faciēs et animī vulnus est \\q2 et remissæ manūs resolūtaque genua, \\q2 ubi mala mulier est, \\q2 quæ virum suum nēquāquam beat.
+Sir.25.29	Afflīcta mēns et mæsta faciēs et animī vulnus est et remissæ manūs resolūtaque genua, ubi mala mulier est, quæ virum suum nēquāquam beat.	q1	Afflīcta mēns et mæsta faciēs et animī vulnus est \\q2 et remissæ manūs resolūtaque genua, \\q2 ubi mala mulier est, \\q2 quæ virum suum nēquāquam beat.
 Sir.25.30	Ā fēminā initium peccātī, per eamque morimur omnēs.	q1	Ā fēminā initium peccātī, \\q2 per eamque morimur omnēs.
 Sir.25.31	Nec aquæ vel tantīllum exitum dederīs, nec malæ mulierī potestātem.	q1	Nec aquæ vel tantīllum exitum dederīs, \\q2 nec malæ mulierī potestātem.
-Sir.25.32	Nisi tibi sub manū obsequitur, tē in inimīcōrum cōnspectū pudōre adficiet;	q1	Nisi tibi sub manū obsequitur, \\q2 tē in inimīcōrum cōnspectū pudōre adficiet;
+Sir.25.32	Nisi tibi sub manū obsequitur, tē in inimīcōrum cōnspectū pudōre afficiet;	q1	Nisi tibi sub manū obsequitur, \\q2 tē in inimīcōrum cōnspectū pudōre afficiet;
 Sir.25.33	abscinde eam ā tuō corpore, āmandā ac repudiā, nē tē semper abūtātur.	q1	abscinde eam ā tuō corpore, \\q2 āmandā ac repudiā, \\q2 nē tē semper abūtātur.
 Sir.26.1	Bonæ fēminæ vir beātus est, et duplicem vīvit ætātem.	q1	Bonæ fēminæ vir beātus est, \\q2 et duplicem vīvit ætātem.
 Sir.26.2	Strēnua mulier virum suum exhilarat; et ejus annōs cum pāce complet.	q1	Strēnua mulier virum suum exhilarat; \\q2 et ejus annōs cum pāce complet.
@@ -822,7 +822,7 @@ Sir.27.5	Ut excutiendō crībrō remanent sordēs, ita in hominis ōrātiōne su
 Sir.27.6	Ut fictilia vāsa explōrat fornāx, ita hominis explōrātiō in ipsīus ōrātiōne posita est.	q1	Ut fictilia vāsa explōrat fornāx, \\q2 ita hominis explōrātiō in ipsīus ōrātiōne posita est.
 Sir.27.7	Ut suus cultam arborem frūctus dēclārat, sīc hominem sermō ab ejus mente dictātus.	q1	Ut suus cultam arborem frūctus dēclārat, \\q2 sīc hominem sermō ab ejus mente dictātus.
 Sir.27.8	Ante locūtiōnem nē quemquam laudāverīs; nam ea est hominum explōrātiō.	q1	Ante locūtiōnem nē quemquam laudāverīs; \\q2 nam ea est hominum explōrātiō.
-Sir.27.9	Sī sectābere jūstitiam, adsequēris, et eam quasi honōrificam togam induēs, et cum eā habitābis, eaque tē perpetuō prōteget; et cum animadvertētur, inveniēs præsidium.	b q1	Sī sectābere jūstitiam, adsequēris, \\q2 et eam quasi honōrificam togam induēs, \\q1 et cum eā habitābis, eaque tē perpetuō prōteget; \\q2 et cum animadvertētur, inveniēs præsidium.
+Sir.27.9	Sī sectābere jūstitiam, assequēris, et eam quasi honōrificam togam induēs, et cum eā habitābis, eaque tē perpetuō prōteget; et cum animadvertētur, inveniēs præsidium.	b q1	Sī sectābere jūstitiam, assequēris, \\q2 et eam quasi honōrificam togam induēs, \\q1 et cum eā habitābis, eaque tē perpetuō prōteget; \\q2 et cum animadvertētur, inveniēs præsidium.
 Sir.27.10	Ut volucrēs ad suī similēs dīvertunt, ita vēritās ad eōs, quī eī dant operam, sē cōnfert.	q1	Ut volucrēs ad suī similēs dīvertunt, \\q2 ita vēritās ad eōs, quī eī dant operam, sē cōnfert.
 Sir.27.11	Ut leō ferīs, ita maleficīs īnsidiātur peccātum.	q1	Ut leō ferīs, \\q2 ita maleficīs īnsidiātur peccātum.
 Sir.27.12	Piī sermō, ut sōl, semper est cum sapientiā conjūnctus; at īnsipiēns mōre lūnæ mūtātur.	b q1	Piī sermō, ut sōl, semper est cum sapientiā conjūnctus; \\q2 at īnsipiēns mōre lūnæ mūtātur.
@@ -843,7 +843,7 @@ Sir.27.26	Multa ōdī, sed nihil æquē ac eum, quem etiam Dominus ōdit.	q1	Mul
 Sir.27.27	Quī lapidem in sublīme jacit, in suum ipsīus caput jacit, et fraudulentus ictus vulnus īnflīgit.	b q1	Quī lapidem in sublīme jacit, in suum ipsīus caput jacit, \\q2 et fraudulentus ictus vulnus īnflīgit.
 Sir.27.28	Quī foveam cavat, in eam cadet; et quī laqueum pōnit, eōdem capiētur.	q1	Quī foveam cavat, in eam cadet; \\q2 et quī laqueum pōnit, eōdem capiētur.
 Sir.27.29	Quī mala facit, ea in eum revolventur, neque sciet, unde ea sibi veniant.	q1	Quī mala facit, ea in eum revolventur, \\q2 neque sciet, unde ea sibi veniant.
-Sir.27.30	Inlūsiō et ignōminia superbōrum est, iīsque pœna mōre leōnis īnsidiātur.	q1	Inlūsiō et ignōminia superbōrum est, \\q2 iīsque pœna mōre leōnis īnsidiātur.
+Sir.27.30	Illūsiō et ignōminia superbōrum est, iīsque pœna mōre leōnis īnsidiātur.	q1	Illūsiō et ignōminia superbōrum est, \\q2 iīsque pœna mōre leōnis īnsidiātur.
 Sir.27.31	Laqueō capientur, quī piōrum cāsū dēlectantur, et ante mortem dolōre cōnficientur.	q1	Laqueō capientur, quī piōrum cāsū dēlectantur, \\q2 et ante mortem dolōre cōnficientur.
 Sir.27.32	Sævitia et pœna ejusmodī sunt, ut ab iīs abhorreātur; sed iīs obnoxiī sunt improbī.	b q1	Sævitia et pœna ejusmodī sunt, ut ab iīs abhorreātur; \\q2 sed iīs obnoxiī sunt improbī.
 Sir.28.1	Vindictæ cupidum manet ā Dominō supplicium, isque ācriter in ejus peccāta animadvertet.	q1	Vindictæ cupidum manet ā Dominō supplicium, \\q2 isque ācriter in ejus peccāta animadvertet.
@@ -860,7 +860,7 @@ Sir.28.11	nam īrācundus homō pugnam accendit.	q2	nam īrācundus homō pugnam
 Sir.28.12	Improbus homō turbat amīcōs, inter pācātōs calumniam injiciēns.	q1	Improbus homō turbat amīcōs, \\q2 inter pācātōs calumniam injiciēns.
 Sir.28.13	Prout est māteria, ita incenditur ignis; prō cujusque vīribus est ejus furor, et prō cujusque dīvitiīs intumēscit īra; et prō rixæ vehementiā glīscit ārdor.	q1	Prout est māteria, ita incenditur ignis; \\q1 prō cujusque vīribus est ejus furor, \\q2 et prō cujusque dīvitiīs intumēscit īra; \\q2 et prō rixæ vehementiā glīscit ārdor.
 Sir.28.14	Festīnāta līs incendit ignem, et festīnāta pugna effundit sanguinem.	q1	Festīnāta līs incendit ignem, \\q2 et festīnāta pugna effundit sanguinem.
-Sir.28.15	Scintillam sī adflēs, exārdēscit; sīn cōnspuās, exstinguitur; et tamen utrumque ex ōre tuō proficīscitur.	b q1	Scintillam sī adflēs, exārdēscit; \\q2 sīn cōnspuās, exstinguitur; \\q2 et tamen utrumque ex ōre tuō proficīscitur.
+Sir.28.15	Scintillam sī afflēs, exārdēscit; sīn cōnspuās, exstinguitur; et tamen utrumque ex ōre tuō proficīscitur.	b q1	Scintillam sī afflēs, exārdēscit; \\q2 sīn cōnspuās, exstinguitur; \\q2 et tamen utrumque ex ōre tuō proficīscitur.
 Sir.28.16	Sȳcophanta et bilinguis exsecrandī sunt; multōs enim aliōquī pācātōs perdunt.	b q1	Sȳcophanta et bilinguis exsecrandī sunt; \\q2 multōs enim aliōquī pācātōs perdunt.
 Sir.28.17	Lingua duplex multōs exagitāvit, et ex aliā in aliam gentem trānstulit, et validās urbēs dīruit, et potentum domōs ēvertit,	q1	Lingua duplex multōs exagitāvit, \\q2 et ex aliā in aliam gentem trānstulit, \\q1 et validās urbēs dīruit, \\q2 et potentum domōs ēvertit,
 Sir.28.18	et populōrum vīrēs excīdit, et potentēs dēlēvit gentēs.	q2	et populōrum vīrēs excīdit, \\q2 et potentēs dēlēvit gentēs.
@@ -882,15 +882,15 @@ Sir.29.3	Dictīs statō, et alterī tē fīdum præstātō, et omnī tempore tib
 Sir.29.4	Plērīque, quod mūtuō accēpērunt, prō rē inventā habent, et iīs, ā quibus adjūtī sunt, negōtium facessunt.	b q1	Plērīque, quod mūtuō accēpērunt, prō rē inventā habent, \\q2 et iīs, ā quibus adjūtī sunt, negōtium facessunt.
 Sir.29.5	Dum accipiat, ōsculābitur alterīus manum, et propter ejus pecūniās ūtētur vōce humilī.	q1	Dum accipiat, ōsculābitur alterīus manum, \\q2 et propter ejus pecūniās ūtētur vōce humilī.
 Sir.29.6	Īdem, dum solvendum erit, diem extrahet, et ægrō sermōne fremēns respondēbit, tempusque causābitur.	q1	Īdem, dum solvendum erit, diem extrahet, \\q2 et ægrō sermōne fremēns respondēbit, tempusque causābitur.
-Sir.29.7	Quod sī solvendō sit, tergiversābitur sēdulō; dīmidium vix adferet, idque prō repertīciō dūcet.	q1	Quod sī solvendō sit, tergiversābitur sēdulō; \\q2 dīmidium vix adferet, idque prō repertīciō dūcet.
+Sir.29.7	Quod sī solvendō sit, tergiversābitur sēdulō; dīmidium vix afferet, idque prō repertīciō dūcet.	q1	Quod sī solvendō sit, tergiversābitur sēdulō; \\q2 dīmidium vix afferet, idque prō repertīciō dūcet.
 Sir.29.8	Aut etiam crēditōrem suā pecūniā fraudābit, eumque sibi inimīcum sine causā faciet;	q1	Aut etiam crēditōrem suā pecūniā fraudābit, \\q2 eumque sibi inimīcum sine causā faciet;
 Sir.29.9	eī maledicta convīciaque reddet, et prō honōre ac beneficiō contumēliam rependet.	q1	eī maledicta convīciaque reddet, \\q2 et prō honōre ac beneficiō contumēliam rependet.
 Sir.29.10	Multī hominēs āversantur, nōn nēquitiā illī quidem, sed per injūriam fraudārī metuentēs.	q1	Multī hominēs āversantur, \\q2 nōn nēquitiā illī quidem, sed per injūriam fraudārī metuentēs.
 Sir.29.11	Vērumtamen inopī facilis estō, nec eī beneficium differtō.	b q1	Vērumtamen inopī facilis estō, \\q2 nec eī beneficium differtō.
 Sir.29.12	Ob præceptum subvenī pauperī, nec in ejus egestāte eum remitte vacuum.	q1	Ob præceptum subvenī pauperī, \\q2 nec in ejus egestāte eum remitte vacuum.
 Sir.29.13	Impende argentum propter frātrem et amīcum, nēve id sub saxō ad perniciem obdūcātur rūbīgine.	q1	Impende argentum propter frātrem et amīcum, \\q2 nēve id sub saxō ad perniciem obdūcātur rūbīgine.
-Sir.29.14	Thēsaurum tuum ex Suprēmī præceptīs conlocā, et tibi magis prōderit quam aurum.	q1	Thēsaurum tuum ex Suprēmī præceptīs conlocā, \\q2 et tibi magis prōderit quam aurum.
-Sir.29.15	In cellās tuās conclūde beneficentiam, et ea tē ab omnī malō adseret.	q1	In cellās tuās conclūde beneficentiam, \\q2 et ea tē ab omnī malō adseret.
+Sir.29.14	Thēsaurum tuum ex Suprēmī præceptīs collocā, et tibi magis prōderit quam aurum.	q1	Thēsaurum tuum ex Suprēmī præceptīs collocā, \\q2 et tibi magis prōderit quam aurum.
+Sir.29.15	In cellās tuās conclūde beneficentiam, et ea tē ab omnī malō asseret.	q1	In cellās tuās conclūde beneficentiam, \\q2 et ea tē ab omnī malō asseret.
 Sir.29.16	Hominis beneficentia ipsī prō loculīs est, quæ hominis grātiam quasi pūpillam cōnservet,	q1	Hominis beneficentia ipsī prō loculīs est, \\q2 quæ hominis grātiam quasi pūpillam cōnservet,
 Sir.29.17	et posteā resurgat, et in suum cujusque caput meritum rependat.	q2	et posteā resurgat, \\q2 et in suum cujusque caput meritum rependat.
 Sir.29.18	Ea magis quam prævalidus clipeus rōbustaque hasta adversus hostem prō tē prōpugnābit.	q1	Ea magis quam prævalidus clipeus rōbustaque hasta \\q2 adversus hostem prō tē prōpugnābit.
@@ -924,7 +924,7 @@ Sir.30.10	Nē cum eō rīdētō, nē etiam ūnā doleās, et aliquandō dentibus
 Sir.30.11	Nē dederīs eī in pueritiā licentiam;	q1	Nē dederīs eī in pueritiā licentiam;
 Sir.30.12	tunde ejus latera, dum puer est, nē dūrātus tibi nōn pāreat, animōque tuō dolōrem faciat.	q2	tunde ejus latera, dum puer est, \\q2 nē dūrātus tibi nōn pāreat, \\q2 animōque tuō dolōrem faciat.
 Sir.30.13	Castīgā tuum fīlium et in eō ēlabōrā, nē in ejus turpitūdinem offendās.	q1	Castīgā tuum fīlium et in eō ēlabōrā, \\q2 nē in ejus turpitūdinem offendās.
-Sir.30.14	Præstat pauperem esse sānum et firmā valētūdine quam dīvitem male adfectō corpore.	b q1	Præstat pauperem esse sānum et firmā valētūdine \\q2 quam dīvitem male adfectō corpore.
+Sir.30.14	Præstat pauperem esse sānum et firmā valētūdine quam dīvitem male affectō corpore.	b q1	Præstat pauperem esse sānum et firmā valētūdine \\q2 quam dīvitem male affectō corpore.
 Sir.30.15	Sānitās et bona habitūdō est omnī aurō præstantior, et valēns corpus immēnsīs opibus.	q1	Sānitās et bona habitūdō est omnī aurō præstantior, \\q2 et valēns corpus immēnsīs opibus.
 Sir.30.16	Nūllæ meliōrēs sunt dīvitiæ quam sānitās corporis; nec ūlla voluptās major quam animī lætitia.	q1	Nūllæ meliōrēs sunt dīvitiæ quam sānitās corporis; \\q2 nec ūlla voluptās major quam animī lætitia.
 Sir.30.17	Potior est mors quam acerba vīta; et æterna requiēs quam longus morbus.	q1	Potior est mors quam acerba vīta; \\q2 et æterna requiēs quam longus morbus.
@@ -936,7 +936,7 @@ Sir.30.22	Nōlī animum tuum dēdere dolōrī aut tē ipsum dēlīberātiōnibus
 Sir.30.23	Animī voluptās hominī vīta est thēsaurusque sānctitātis inexhaustus, et hominis lætitia est longævitās.	q1	Animī voluptās hominī vīta est \\q2 thēsaurusque sānctitātis inexhaustus, \\q2 et hominis lætitia est longævitās.
 Sir.30.24	Amā tuam ipsīus animam, acceptus Deō, ejusque sānctimōniā sōlāre tuum animum, et mærōrem ā tē procul āmovē.	q1	Amā tuam ipsīus animam, acceptus Deō, \\q2 ejusque sānctimōniā sōlāre tuum animum, \\q2 et mærōrem ā tē procul āmovē.
 Sir.30.25	Multōs enim mæror interēmit, nec ūlla in eō ūtilitās est.	q2	Multōs enim mæror interēmit, \\q2 nec ūlla in eō ūtilitās est.
-Sir.30.26	Invidia et īrācundia ætātem minuunt, et ante tempus senectam adfert sollicitūdō.	q1	Invidia et īrācundia ætātem minuunt, \\q2 et ante tempus senectam adfert sollicitūdō.
+Sir.30.26	Invidia et īrācundia ætātem minuunt, et ante tempus senectam affert sollicitūdō.	q1	Invidia et īrācundia ætātem minuunt, \\q2 et ante tempus senectam affert sollicitūdō.
 Sir.30.27	Lautus ac bonus animus cibōs sibi prōcūrat ad vēscendum.	q1	Lautus ac bonus animus \\q2 cibōs sibi prōcūrat ad vēscendum.
 Sir.31.1	Dīvitiīs invigilāre corpus tābefacit; eārumque sollicitūdō somnum abigit.	q1	Dīvitiīs invigilāre corpus tābefacit; \\q2 eārumque sollicitūdō somnum abigit.
 Sir.31.2	Sollicitūdō vigil sopōrem arcet, et gravis ægritūdō somnum excutit.	q1	Sollicitūdō vigil sopōrem arcet, \\q2 et gravis ægritūdō somnum excutit.
@@ -971,7 +971,7 @@ Sir.31.30	Vītāle est hominī vīnum, sī id temperātē bibās.	q1	Vītāle es
 Sir.31.31	Quæ vīta est eī, quī vīnō vincitur? Quod ad voluptātem hominibus, nōn ad ēbrietātem prīncipiō creātum est.	q1	Quæ vīta est eī, quī vīnō vincitur? \\q2 Quod ad voluptātem hominibus, nōn ad ēbrietātem prīncipiō creātum est.
 Sir.31.32	Lætitiam animī parit et hilaritātem vīnum tempestīvē modicēque pōtum.	q1	Lætitiam animī parit et hilaritātem \\q2 vīnum tempestīvē modicēque pōtum.
 Sir.31.33	Animō corporīque salūbris est pōtus sōbrius.	q1	Animō corporīque salūbris est pōtus sōbrius.
-Sir.31.34	Animō acerbitātī est vīnum adfatim pōtum cum rixīs ac dissidiīs.	q1	Animō acerbitātī est vīnum adfatim pōtum \\q2 cum rixīs ac dissidiīs.
+Sir.31.34	Animō acerbitātī est vīnum affatim pōtum cum rixīs ac dissidiīs.	q1	Animō acerbitātī est vīnum affatim pōtum \\q2 cum rixīs ac dissidiīs.
 Sir.31.35	Īnsānīs ēbrietās furōrem et multum parit et perniciōsum, vīrēs ēnervāns et item vulnera faciēns.	q1	Īnsānīs ēbrietās furōrem et multum parit et perniciōsum, \\q2 vīrēs ēnervāns et item vulnera faciēns.
 Sir.31.36	In vīnōsō convīviō alterum nē reprehende, nēve in ejus voluptāte vituperā.	b q1	In vīnōsō convīviō alterum nē reprehende, \\q2 nēve in ejus voluptāte vituperā.
 Sir.31.37	Eum probrōsō dictō nē pete, nēve adversandō preme.	q1	Eum probrōsō dictō nē pete, \\q2 nēve adversandō preme.
@@ -995,7 +995,7 @@ Sir.32.17	Quī lēgī studet, explēbitur eā; sed quī simulātē agit, per eam
 Sir.32.18	Quī Dominum reverentur, jūs obtinēbunt, et virtūtum quasi lūmine lūcēbunt.	q1	Quī Dominum reverentur, jūs obtinēbunt, \\q2 et virtūtum quasi lūmine lūcēbunt.
 Sir.32.19	Improbus homō reprehēnsiōnem dēclīnat, et arbitrātū suō dēfēnsiōnem comminīscitur.	q1	Improbus homō reprehēnsiōnem dēclīnat, \\q2 et arbitrātū suō dēfēnsiōnem comminīscitur.
 Sir.32.20	Cōnsultus homō dēlīberātiōnem nōn spernit;	b q1	Cōnsultus homō dēlīberātiōnem nōn spernit;
-Sir.32.21	at ineptus et superbus metū nōn adficitur, etiamsī agat incōnsultē.	q2	at ineptus et superbus metū nōn adficitur, \\q2 etiamsī agat incōnsultē.
+Sir.32.21	at ineptus et superbus metū nōn afficitur, etiamsī agat incōnsultē.	q2	at ineptus et superbus metū nōn afficitur, \\q2 etiamsī agat incōnsultē.
 Sir.32.22	Incōnsultē nihil facitō, sed ita facitō, ut tē nōn pæniteat.	q1	Incōnsultē nihil facitō, \\q2 sed ita facitō, ut tē nōn pæniteat.
 Sir.32.23	Neque per impedītam viam ingredere, nē in petricōsīs offendās; neque plānæ viæ cōnfīde, et ā tuīs līberīs cavē, et tuōs famulōs observā.	q1	Neque per impedītam viam ingredere, \\q2 nē in petricōsīs offendās; \\q1 neque plānæ viæ cōnfīde, \\q2 et ā tuīs līberīs cavē, \\q2 et tuōs famulōs observā.
 Sir.32.24	In omnī opere tuō animum fidēlem habētō; hoc est enim exsecūtiōnis præceptōrum.	q1	In omnī opere tuō animum fidēlem habētō; \\q2 hoc est enim exsecūtiōnis præceptōrum.
@@ -1050,7 +1050,7 @@ Sir.34.14	Quī Dominum reverētur, nihil timet aut formīdat, quippe cujus spēs
 Sir.34.15	Metuentis Dominum beāta est anima, quī ab illō pendeat, eōque nītātur.	q1	Metuentis Dominum beāta est anima, \\q2 quī ab illō pendeat, eōque nītātur.
 Sir.34.16	Oculīs observat amātōrēs suōs Dominus,	q1	Oculīs observat amātōrēs suōs Dominus,
 Sir.34.17	potēns præsidium firmāmentumque validum, tegumentum adversus æstum, umbrāculum contrā merīdiem, contrā offēnsiōnem custōdia auxiliumque contrā cāsum.	q2	potēns præsidium firmāmentumque validum, \\q2 tegumentum adversus æstum, umbrāculum contrā merīdiem, \\q2 contrā offēnsiōnem custōdia auxiliumque contrā cāsum.
-Sir.34.18	Is animum adlevat, conlūstrat oculōs, medicīnam dat vītamque et prosperitātem.	q1	Is animum adlevat, conlūstrat oculōs, \\q2 medicīnam dat vītamque et prosperitātem.
+Sir.34.18	Is animum allevat, collūstrat oculōs, medicīnam dat vītamque et prosperitātem.	q1	Is animum allevat, collūstrat oculōs, \\q2 medicīnam dat vītamque et prosperitātem.
 Sir.34.19	Sacrificium ex injūstē partīs nūgātōria est lībātiō, nec accepta sunt scelerātōrum dōnāria,	b q1	Sacrificium ex injūstē partīs nūgātōria est lībātiō, \\q2 nec accepta sunt scelerātōrum dōnāria,
 Sir.34.20	sed sōlīs integritātis jūstitiæque viam tenentibus adest Dominus.	q2	sed sōlīs integritātis jūstitiæque viam tenentibus adest Dominus.
 Sir.34.21	Nōn mactus fit Suprēmus impiōrum lībāminibus, nec injūstōrum dōnāria respicit, nec ob sacrificiōrum multitūdinem peccātīs dat veniam.	q1	Nōn mactus fit Suprēmus impiōrum lībāminibus, \\q2 nec injūstōrum dōnāria respicit, \\q2 nec ob sacrificiōrum multitūdinem peccātīs dat veniam.
@@ -1060,7 +1060,7 @@ Sir.34.24	Hominem interficit, quī vīctum aufert; et sanguinem fundit, quī mer
 Sir.34.25	Sī quod ūnus exstruit, alter dēstruit, quid præter labōrem cōnsequuntur?	b q1	Sī quod ūnus exstruit, alter dēstruit, \\q2 quid præter labōrem cōnsequuntur?
 Sir.34.26	Ūnō bene precante et alterō imprecante, utrīus vōcem exaudiet Dominus?	q1	Ūnō bene precante et alterō imprecante, \\q2 utrīus vōcem exaudiet Dominus?
 Sir.34.27	Quī, tāctō mortuō, lavat, rūrsumque tangit, quid lōtiōne prōfēcit?	q1	Quī, tāctō mortuō, lavat, rūrsumque tangit, \\q2 quid lōtiōne prōfēcit?
-Sir.34.28	Similiter homō, quī propter peccāta sua jejūnat, deinde rūrsus eadem commissum it, ejus precēs quis exaudiet? aut quid is sē ipsum adflīgendō prōficit?	q1	Similiter homō, quī propter peccāta sua jejūnat, \\q2 deinde rūrsus eadem commissum it, \\q2 ejus precēs quis exaudiet? \\q2 aut quid is sē ipsum adflīgendō prōficit?
+Sir.34.28	Similiter homō, quī propter peccāta sua jejūnat, deinde rūrsus eadem commissum it, ejus precēs quis exaudiet? aut quid is sē ipsum afflīgendō prōficit?	q1	Similiter homō, quī propter peccāta sua jejūnat, \\q2 deinde rūrsus eadem commissum it, \\q2 ejus precēs quis exaudiet? \\q2 aut quid is sē ipsum afflīgendō prōficit?
 Sir.35.1	Quī lēgem exsequitur, multum lībat;	q1	Quī lēgem exsequitur, multum lībat;
 Sir.35.2	salūtāriter sacrificat, quī studet præceptīs.	q2	salūtāriter sacrificat, quī studet præceptīs.
 Sir.35.3	Quī grātiam refert, similāgine supplicat;	q1	Quī grātiam refert, similāgine supplicat;
@@ -1139,7 +1139,7 @@ Sir.37.20	Omnis operis initium sit ratiō, et āctiōnem omnem præcēdat cōnsi
 Sir.37.21	Mūtātiōnis animī indicium est vultus.	q1	Mūtātiōnis animī indicium est vultus.
 Sir.37.22	Quattuor exsistunt rēs: bonum et malum, vīta et mors, quārum perpetuō dominātrīx est lingua.	q1	Quattuor exsistunt rēs: \\q2 bonum et malum, vīta et mors, \\q2 quārum perpetuō dominātrīx est lingua.
 Sir.37.23	Est, quī cautus sit multōrumque doctor, et īdem sibimet inūtilis.	q1	Est, quī cautus sit multōrumque doctor, \\q2 et īdem sibimet inūtilis.
-Sir.37.24	Est, quī sibi verbīs sapientiam adroget, quī sit invīsus.	q1	Est, quī sibi verbīs sapientiam adroget, quī sit invīsus.
+Sir.37.24	Est, quī sibi verbīs sapientiam arroget, quī sit invīsus.	q1	Est, quī sibi verbīs sapientiam arroget, quī sit invīsus.
 Sir.37.25	Is omnī alimentō carēre dēbet, quippe cui nōn ea sit ā Dominō concessa grātia, cum careat omnī sapientiā.	q2	Is omnī alimentō carēre dēbet, \\q1 quippe cui nōn ea sit ā Dominō concessa grātia, \\q2 cum careat omnī sapientiā.
 Sir.37.26	Est, quī sibi sit ipsī sapiēns, cujus in ōre certī sint frūctus prūdentiæ.	q1	Est, quī sibi sit ipsī sapiēns, \\q2 cujus in ōre certī sint frūctus prūdentiæ.
 Sir.37.27	Vir sapiēns docet suōs, ejusque prūdentiæ certī sunt frūctus.	q1	Vir sapiēns docet suōs, \\q2 ejusque prūdentiæ certī sunt frūctus.
@@ -1150,7 +1150,7 @@ Sir.37.31	Fīlī, dum vīvīs, fac animī tuī perīculum, et vidē, ecquid īns
 Sir.37.32	ut enim nōn omnia condūcunt omnibus, ita nōn omnis animus in omnī rē probātur.	q1	ut enim nōn omnia condūcunt omnibus, \\q2 ita nōn omnis animus in omnī rē probātur.
 Sir.37.33	Nōlī tē ūllīs ingurgitāre dēliciīs, nēve cibīs profūsus estō; nam nimiās epulās comitātur morbus, et in bīlem abit edācitās.	q1	Nōlī tē ūllīs ingurgitāre dēliciīs, \\q2 nēve cibīs profūsus estō; \\q1 nam nimiās epulās comitātur morbus, \\q2 et in bīlem abit edācitās.
 Sir.37.34	Per edācitātem multī interiērunt, cum temperantēs diūtius vīvant.	q1	Per edācitātem multī interiērunt, \\q2 cum temperantēs diūtius vīvant.
-Sir.38.1	Medicum suīs præmiīs adfice, ut habeat ea, quibus opus est; nam eum creāvit Dominus.	q1	Medicum suīs præmiīs adfice, ut habeat ea, quibus opus est; \\q2 nam eum creāvit Dominus.
+Sir.38.1	Medicum suīs præmiīs affice, ut habeat ea, quibus opus est; nam eum creāvit Dominus.	q1	Medicum suīs præmiīs affice, ut habeat ea, quibus opus est; \\q2 nam eum creāvit Dominus.
 Sir.38.2	Est enim ā Suprēmō medicīna, et ā rēge stīpendium accipit.	q1	Est enim ā Suprēmō medicīna, \\q2 et ā rēge stīpendium accipit.
 Sir.38.3	Medicī scientia ejus caput extollit, ita ut proceribus sit admīrātiōnī.	q1	Medicī scientia ejus caput extollit, \\q2 ita ut proceribus sit admīrātiōnī.
 Sir.38.4	Dominus creāvit ex terrā medicāmenta, quæ prūdēns homō nōn fastīdit.	q1	Dominus creāvit ex terrā medicāmenta, \\q2 quæ prūdēns homō nōn fastīdit.
@@ -1177,11 +1177,11 @@ Sir.38.24	Litterātōrum sapientia in ōtiī opportūnitāte est; et quō quisqu
 Sir.38.25	Quī fīat sapiēns, quī tenet arātrum, quī in stimulī hastīlī sibi placet, bovēs agēns et in eōrum operibus versāns, cujusque circā taurōrum genus versātur ōrātiō?	q1	Quī fīat sapiēns, quī tenet arātrum, \\q2 quī in stimulī hastīlī sibi placet, \\q2 bovēs agēns et in eōrum operibus versāns, \\q2 cujusque circā taurōrum genus versātur ōrātiō?
 Sir.38.26	Dūcendīs sulcīs intendit animum, vaccārumque pābulīs invigilat.	q1	Dūcendīs sulcīs intendit animum, \\q2 vaccārumque pābulīs invigilat.
 Sir.38.27	Itidem fabrī omnēs et fabrōrum magistrī, seu quis noctū seu agit interdiū.	q1	Itidem fabrī omnēs et fabrōrum magistrī, \\q2 seu quis noctū seu agit interdiū.
-Sir.38.28	Quī sigillōrum sculpunt cælātūrās, et quōrum adsiduitātis est multam adhibēre varietātem, iī animum ad exprimendam pictūram applicant, et operī perficiundō invigilant.	q1	Quī sigillōrum sculpunt cælātūrās, \\q2 et quōrum adsiduitātis est multam adhibēre varietātem, \\q1 iī animum ad exprimendam pictūram applicant, \\q2 et operī perficiundō invigilant.
+Sir.38.28	Quī sigillōrum sculpunt cælātūrās, et quōrum assiduitātis est multam adhibēre varietātem, iī animum ad exprimendam pictūram applicant, et operī perficiundō invigilant.	q1	Quī sigillōrum sculpunt cælātūrās, \\q2 et quōrum assiduitātis est multam adhibēre varietātem, \\q1 iī animum ad exprimendam pictūram applicant, \\q2 et operī perficiundō invigilant.
 Sir.38.29	Itidem faber ferrārius, ad incūdem manēns opusque ferreum cōnsīderāns, ignis vapōre ejus corpus exsiccante, fornācis æstū cōnflīctātur;	b q1	Itidem faber ferrārius, ad incūdem manēns \\q2 opusque ferreum cōnsīderāns, \\q1 ignis vapōre ejus corpus exsiccante, \\q2 fornācis æstū cōnflīctātur;
 Sir.38.30	et malleī sonitū ejus aurēs obtundente,	q1	et malleī sonitū ejus aurēs obtundente,
 Sir.38.31	oculīs in prōpositum operis exemplum intentīs, animum operis absolūtiōnī adjicit, et eī exāctē poliendō invigilat.	q2	oculīs in prōpositum operis exemplum intentīs, \\q1 animum operis absolūtiōnī adjicit, \\q2 et eī exāctē poliendō invigilat.
-Sir.38.32	Similiter manēns in opere suō figulus, rotamque suīs convertēns pedibus, in opus suum sollicitē adsiduus incumbit,	b q1	Similiter manēns in opere suō figulus, \\q2 rotamque suīs convertēns pedibus, \\q2 in opus suum sollicitē adsiduus incumbit,
+Sir.38.32	Similiter manēns in opere suō figulus, rotamque suīs convertēns pedibus, in opus suum sollicitē assiduus incumbit,	b q1	Similiter manēns in opere suō figulus, \\q2 rotamque suīs convertēns pedibus, \\q2 in opus suum sollicitē assiduus incumbit,
 Sir.38.33	et omnia ad numerum agēns, nunc lutum bracchiō figūrat, nunc pedibus vim ejus prōsubigit,	q2	et omnia ad numerum agēns, \\q1 nunc lutum bracchiō figūrat, \\q2 nunc pedibus vim ejus prōsubigit,
 Sir.38.34	nunc animō ad perliniendum opus incumbit, et fornācem vigilanter expūrgat.	q1	nunc animō ad perliniendum opus incumbit, \\q2 et fornācem vigilanter expūrgat.
 Sir.38.35	Omnēs hī, suīs frētī manibus, in suā quisque arte industriam exserunt,	b q1	Omnēs hī, suīs frētī manibus, \\q2 in suā quisque arte industriam exserunt,
@@ -1190,7 +1190,7 @@ Sir.38.37	vērum nec sententiam rogantur in cōnsultātiōne populī,	q1	vērum 
 Sir.38.38	nec in cōntiōne ēmicant, nec prō tribūnālibus sedent, nec jūdiciōrum ratiōnem tenent;	q2	nec in cōntiōne ēmicant, \\q2 nec prō tribūnālibus sedent, \\q2 nec jūdiciōrum ratiōnem tenent;
 Sir.38.39	sed neque dē jūre et æquō prōnūntiant, nec in sententiīs locum habent; sed opificium mundī tuentur, versanturque eōrum vōta circā artis exercitātiōnem.	q2	sed neque dē jūre et æquō prōnūntiant, \\q2 nec in sententiīs locum habent; \\q1 sed opificium mundī tuentur, \\q2 versanturque eōrum vōta circā artis exercitātiōnem.
 Sir.39.1	Quī vērō ad meditandam Suprēmī lēgem animum adjēcit, is antīquōrum omnium sapientiam exquīrit, vātibusque vacat;	q1	Quī vērō ad meditandam Suprēmī lēgem animum adjēcit, \\q1 is antīquōrum omnium sapientiam exquīrit, \\q2 vātibusque vacat;
-Sir.39.2	inlūstrium virōrum disputātiōnēs observat, et in sententiārum subtīlitātēs penetrat;	q1	inlūstrium virōrum disputātiōnēs observat, \\q2 et in sententiārum subtīlitātēs penetrat;
+Sir.39.2	illūstrium virōrum disputātiōnēs observat, et in sententiārum subtīlitātēs penetrat;	q1	illūstrium virōrum disputātiōnēs observat, \\q2 et in sententiārum subtīlitātēs penetrat;
 Sir.39.3	arcāna prōverbiōrum exquīrit, et in sententiārum ambāgibus versātur.	q1	arcāna prōverbiōrum exquīrit, \\q2 et in sententiārum ambāgibus versātur.
 Sir.39.4	Inter procerēs obit mūnia, et prīncipibus appāret.	q1	Inter procerēs obit mūnia, \\q2 et prīncipibus appāret.
 Sir.39.5	Aliēnārum gentium terrās peragrat, nempe bona simul et mala inter hominēs experītur.	q1	Aliēnārum gentium terrās peragrat, \\q2 nempe bona simul et mala inter hominēs experītur.
@@ -1201,7 +1201,7 @@ Sir.39.9	interque precēs Dominum celebrābit, ac per eum rēctō cōnsiliō sci
 Sir.39.10	Īdem illīus doctrīnæ disciplīnam dēclārābit, et in lēge fœderis dominicī sē jactābit.	q1	Īdem illīus doctrīnæ disciplīnam dēclārābit, \\q2 et in lēge fœderis dominicī sē jactābit.
 Sir.39.11	Ejus prūdentiam laudābunt multī, nec umquam dēlēbitur aut dēficiet ejus memoria, quīn ejus nōmen in perpetua vīvat sæcula.	q1	Ejus prūdentiam laudābunt multī, \\q2 nec umquam dēlēbitur aut dēficiet ejus memoria, \\q2 quīn ejus nōmen in perpetua vīvat sæcula.
 Sir.39.12	Ejus sapientiam prædicābunt gentēs, ejusque laus celebrābitur in circulīs.	q1	Ejus sapientiam prædicābunt gentēs, \\q2 ejusque laus celebrābitur in circulīs.
-Sir.39.13	Sīve vītā dēfungātur, mīlliēs celebrius nōmen relinquet quam aliī; sīve permaneat in vītā, adquīret.	q1	Sīve vītā dēfungātur, mīlliēs celebrius nōmen relinquet quam aliī; \\q2 sīve permaneat in vītā, adquīret.
+Sir.39.13	Sīve vītā dēfungātur, mīlliēs celebrius nōmen relinquet quam aliī; sīve permaneat in vītā, acquīret.	q1	Sīve vītā dēfungātur, mīlliēs celebrius nōmen relinquet quam aliī; \\q2 sīve permaneat in vītā, acquīret.
 Sir.39.14	Plūra commentātus ēdisseram, quandoquidem ut plēna lūna plēnus sum.	b q1	Plūra commentātus ēdisseram, \\q2 quandoquidem ut plēna lūna plēnus sum.
 Sir.39.15	Audīte mē, piī fīliī, et tamquam ad undōsum nāta fluvium rosa pullulāte, utque tūs odōre suāvī fragrāte, et līliī mōre flōrēs ēmittite.	q1	Audīte mē, piī fīliī, \\q2 et tamquam ad undōsum nāta fluvium rosa pullulāte, \\q2 utque tūs odōre suāvī fragrāte, \\q2 et līliī mōre flōrēs ēmittite.
 Sir.39.16	Spīrāte odōrem, et cantāte laudēs, Dominum dē tot ejus operibus celebrantēs.	q1	Spīrāte odōrem, et cantāte laudēs, \\q2 Dominum dē tot ejus operibus celebrantēs.
@@ -1220,14 +1220,14 @@ Sir.39.28	Ejus viæ ut piīs rēctæ, ita scelerātīs scrūpulōsæ sunt.	q1	Ej
 Sir.39.29	Ut bona bonīs prīncipiō creāta sunt, ita improbīs mala.	q1	Ut bona bonīs prīncipiō creāta sunt, \\q2 ita improbīs mala.
 Sir.39.30	Summa omnium ad hominis vītam necessāriōrum est aqua, ignis, ferrum, sāl, simila trīticī, mel, lac, sanguis ūvārum, oleum et vestītus.	q1	Summa omnium ad hominis vītam necessāriōrum est \\q2 aqua, ignis, ferrum, sāl, \\q2 simila trīticī, mel, lac, \\q2 sanguis ūvārum, oleum et vestītus.
 Sir.39.31	Hæc omnia ut piīs bona sunt, sīc improbīs vertuntur in mala.	q1	Hæc omnia ut piīs bona sunt, \\q2 sīc improbīs vertuntur in mala.
-Sir.39.32	“Sunt quīdam ad inrogandās pœnās conditī spīritus, quī sæviter verbera incutiunt.	b q1	“Sunt quīdam ad inrogandās pœnās conditī spīritus, \\q2 quī sæviter verbera incutiunt.
+Sir.39.32	“Sunt quīdam ad irrogandās pœnās conditī spīritus, quī sæviter verbera incutiunt.	b q1	“Sunt quīdam ad irrogandās pœnās conditī spīritus, \\q2 quī sæviter verbera incutiunt.
 Sir.39.33	Et interneciōnis tempore vīrēs effundunt, creātōrisque suī sævitiam explent.	q1	Et interneciōnis tempore vīrēs effundunt, \\q2 creātōrisque suī sævitiam explent.
 Sir.39.34	Ignis, grandō, famēs, lētum, hæc omnia ad pœnās condita sunt.	q1	Ignis, grandō, famēs, lētum, \\q2 hæc omnia ad pœnās condita sunt.
 Sir.39.35	Ferārum dentēs et scorpiī et serpentēs et gladiī, impiōs capitālī pœnā plectentēs, illīus præceptō gaudent,	q1	Ferārum dentēs et scorpiī et serpentēs et gladiī, \\q2 impiōs capitālī pœnā plectentēs, \\q1 illīus præceptō gaudent,
 Sir.39.36	et in terrīs, ubi opus est, præstō sunt, neque contrā jussa temporibus suīs faciunt.”	q2	et in terrīs, ubi opus est, præstō sunt, \\q2 neque contrā jussa temporibus suīs faciunt.”
 Sir.39.37	Hanc ob rem prīncipiō explōrātā meditātāque rē, litterīs mandāvī opera Dominī omnia esse bona,	b q1	Hanc ob rem prīncipiō explōrātā meditātāque rē, \\q2 litterīs mandāvī opera Dominī omnia esse bona,
 Sir.39.38	et eum omnia necessāria suō tempore subministrāre, nec dīcī posse aliud aliō dēterius esse; omnia enim tempore comprobātum īrī.	q2	et eum omnia necessāria suō tempore subministrāre, \\q1 nec dīcī posse aliud aliō dēterius esse; \\q2 omnia enim tempore comprobātum īrī.
-Sir.39.39	Quārē tōtō corde atque ōre nōmen Dominī cantāte atque conlaudāte.	q1	Quārē tōtō corde atque ōre nōmen Dominī \\q2 cantāte atque conlaudāte.
+Sir.39.39	Quārē tōtō corde atque ōre nōmen Dominī cantāte atque collaudāte.	q1	Quārē tōtō corde atque ōre nōmen Dominī \\q2 cantāte atque collaudāte.
 Sir.40.1	Ingēns negōtium et grave jugum omnibus Ādamō prōgnātīs hominibus impositum est ā diē eōrum ēgressiōnis ex suæ cujusque mātris uterō ad diem reversiōnis in omnium mātrem:	q1	Ingēns negōtium et grave jugum omnibus Ādamō prōgnātīs hominibus impositum est \\q2 ā diē eōrum ēgressiōnis ex suæ cujusque mātris uterō \\q2 ad diem reversiōnis in omnium mātrem:
 Sir.40.2	cōgitātiōnēs, timōrēs animī, exspectandārum rērum imāginātiōnēs et diēs obitūs.	q1	cōgitātiōnēs, timōrēs animī, exspectandārum rērum imāginātiōnēs et diēs obitūs.
 Sir.40.3	Tam eum, quī in soliō glōriōsē sedet, quam quī humī et in pædōre est,	q1	Tam eum, quī in soliō glōriōsē sedet, \\q2 quam quī humī et in pædōre est,
@@ -1314,12 +1314,12 @@ Sir.42.24	Omnia bīna, alterum alterī contrārium, neque quidquam fēcit mancum
 Sir.42.25	Alterum alterīus bona cōnfirmat. Et quis Deī spectandā glōriā satiētur?	q1	Alterum alterīus bona cōnfirmat. \\q2 Et quis Deī spectandā glōriā satiētur?
 Sir.43.1	Sublīmitātis ōrnāmentum, pūritās ætheris, speciēs cælī, glōriōsa vīsū.	q1	Sublīmitātis ōrnāmentum, pūritās ætheris, \\q2 speciēs cælī, glōriōsa vīsū.
 Sir.43.2	Sōl in exortū suō cōnspicuus exsistēns, īnstrūmentum mīrābile, opus Suprēmī,	q1	Sōl in exortū suō cōnspicuus exsistēns, \\q2 īnstrūmentum mīrābile, opus Suprēmī,
-Sir.43.3	quī merīdiānus agrōs ārdōre torret, vel iīs intolerābilī, quī fornācem adflant in ārdōris operibus.	q1	quī merīdiānus agrōs ārdōre torret, \\q2 vel iīs intolerābilī, quī fornācem adflant in ārdōris operibus.
+Sir.43.3	quī merīdiānus agrōs ārdōre torret, vel iīs intolerābilī, quī fornācem afflant in ārdōris operibus.	q1	quī merīdiānus agrōs ārdōre torret, \\q2 vel iīs intolerābilī, quī fornācem afflant in ārdōris operibus.
 Sir.43.4	Sōl triplō magis montēs exūrit, vapōrēs exhālāns igneōs, radiīsque coruscāns præstringit oculōs.	q1	Sōl triplō magis montēs exūrit, \\q2 vapōrēs exhālāns igneōs, \\q2 radiīsque coruscāns præstringit oculōs.
 Sir.43.5	Magnus est Dominus, quī eum fēcit, cujusque jussū accelerat iter.	q1	Magnus est Dominus, quī eum fēcit, \\q2 cujusque jussū accelerat iter.
 Sir.43.6	Fēcit et lūnam, ut suō tempore exsistat indicium temporis et sæculī signum.	b q1	Fēcit et lūnam, ut suō tempore exsistat \\q2 indicium temporis et sæculī signum.
 Sir.43.7	Ā lūnā fēsta dēsignantur, lūmine eō usque dēcrēscente, ut dēficiat.	q1	Ā lūnā fēsta dēsignantur, \\q2 lūmine eō usque dēcrēscente, ut dēficiat.
-Sir.43.8	Ab eādem dēnōminātur mēnsis, eaque adcrētiōne mīrābilī mūtātur.	q1	Ab eādem dēnōminātur mēnsis, \\q2 eaque adcrētiōne mīrābilī mūtātur.
+Sir.43.8	Ab eādem dēnōminātur mēnsis, eaque accrētiōne mīrābilī mūtātur.	q1	Ab eādem dēnōminātur mēnsis, \\q2 eaque accrētiōne mīrābilī mūtātur.
 Sir.43.9	In sublīmī apparātus est castrēnsis,	q1	In sublīmī apparātus est castrēnsis,
 Sir.43.10	in æthere cælestī refulgēns cælī pulchritūdō, sīderum splendor, lūcēns ōrnātus in suprēmīs Dominī locīs,	q2	in æthere cælestī refulgēns cælī pulchritūdō, \\q2 sīderum splendor, lūcēns ōrnātus in suprēmīs Dominī locīs,
 Sir.43.11	ad cujus sacra jussa stant illa continuō, nec in suīs statiōnibus fatīscunt.	q1	ad cujus sacra jussa stant illa continuō, \\q2 nec in suīs statiōnibus fatīscunt.
@@ -1331,7 +1331,7 @@ Sir.43.16	Ejus tonitruī fragor terram tremefacit, et aquilōnis procella,	q1	Ej
 Sir.43.17	et ventī turbō nivem quasi dēvolantēs spargit avēs, cujus lāpsus similis est lōcustārum sīdentium,	q2	et ventī turbō nivem quasi dēvolantēs spargit avēs, \\q2 cujus lāpsus similis est lōcustārum sīdentium,
 Sir.43.18	cujus et candōris pulchritūdinem mīrentur oculī, et imbrem stupeat animus.	q1	cujus et candōris pulchritūdinem mīrentur oculī, \\q2 et imbrem stupeat animus.
 Sir.43.19	Īdem pruīnam quasi salem fundit humī, quæ concrēta pālōs īnspīcat.	q1	Īdem pruīnam quasi salem fundit humī, \\q2 quæ concrēta pālōs īnspīcat.
-Sir.43.20	Tum frīgidus ventus boreās spīrāns cōgit aquam in glaciem, et in omnem aquæ adfluentiam sīdēns, quam quasi lōrīcā induit,	b q1	Tum frīgidus ventus boreās spīrāns \\q2 cōgit aquam in glaciem, \\q1 et in omnem aquæ adfluentiam sīdēns, \\q2 quam quasi lōrīcā induit,
+Sir.43.20	Tum frīgidus ventus boreās spīrāns cōgit aquam in glaciem, et in omnem aquæ affluentiam sīdēns, quam quasi lōrīcā induit,	b q1	Tum frīgidus ventus boreās spīrāns \\q2 cōgit aquam in glaciem, \\q1 et in omnem aquæ affluentiam sīdēns, \\q2 quam quasi lōrīcā induit,
 Sir.43.21	montēs dēpopulātur, silvās adūrit, et herbās, ut ignis, exstinguit.	q1	montēs dēpopulātur, silvās adūrit, \\q2 et herbās, ut ignis, exstinguit.
 Sir.43.22	Omnium præsēns remedium est nebula, et rōs occurrēns post ārdōrem exhilarat.	q1	Omnium præsēns remedium est nebula, \\q2 et rōs occurrēns post ārdōrem exhilarat.
 Sir.43.23	Ille æquor mente suā pācat, et in eō plantāvit īnsulās.	b q1	Ille æquor mente suā pācat, \\q2 et in eō plantāvit īnsulās.
@@ -1342,7 +1342,7 @@ Sir.43.27	Multa licet dīcāmus, nōn tamen rem expediēmus.	b q1	Multa licet d�
 Sir.43.28	Summa autem dictōrum hæc est: ipse est omnia.	q2	Summa autem dictōrum hæc est: ipse est omnia.
 Sir.43.29	Laudandō quidem quantulum valēmus, cum sit ipse major cūnctīs suīs operibus?	q1	Laudandō quidem quantulum valēmus, \\q2 cum sit ipse major cūnctīs suīs operibus?
 Sir.43.30	Terribilis est Dominus et permagnus et mīrābilī potestāte.	q1	Terribilis est Dominus et permagnus \\q2 et mīrābilī potestāte.
-Sir.43.31	Conlaudantēs Dominum, quantum potestis, extollite; tamen adhūc exsuperābit. In eō extollendō summās vīrēs indēfessī impendite,	q1	Conlaudantēs Dominum, quantum potestis, extollite; \\q2 tamen adhūc exsuperābit. \\q1 In eō extollendō summās vīrēs indēfessī impendite,
+Sir.43.31	Collaudantēs Dominum, quantum potestis, extollite; tamen adhūc exsuperābit. In eō extollendō summās vīrēs indēfessī impendite,	q1	Collaudantēs Dominum, quantum potestis, extollite; \\q2 tamen adhūc exsuperābit. \\q1 In eō extollendō summās vīrēs indēfessī impendite,
 Sir.43.32	nē sīc quidem satisfactūrī. Quis eum vīdit, ut expōnat?	q2	nē sīc quidem satisfactūrī. \\q1 Quis eum vīdit, ut expōnat?
 Sir.43.33	aut quis eum prō ejus nātūrā magnificet?	q2	aut quis eum prō ejus nātūrā magnificet?
 Sir.43.34	Multa occulta sunt hīs majōra; pauca enim ejus operum didicimus.	q1	Multa occulta sunt hīs majōra; \\q2 pauca enim ejus operum didicimus.
@@ -1385,12 +1385,12 @@ Sir.45.9	quem ōrnātū beāvit, et vestītū nōbilī amicīvit;	q1	quem ōrnā
 Sir.45.10	quem perfectō decōre vestīvit, et ēgregiō īnstrūxit apparātū, tībiālibus, togā et epomide,	q1	quem perfectō decōre vestīvit, \\q2 et ēgregiō īnstrūxit apparātū, \\q2 tībiālibus, togā et epomide,
 Sir.45.11	et globulīs succīnxit aureīs crēbrīsque per circuitum tintinnābulīs, quæ, eō incēdente, tinnīrent, et in æde sonitum redderent, quod esset generis ejus populārium monumentum.	q1	et globulīs succīnxit aureīs \\q2 crēbrīsque per circuitum tintinnābulīs, \\q2 quæ, eō incēdente, tinnīrent, \\q2 et in æde sonitum redderent, \\q2 quod esset generis ejus populārium monumentum.
 Sir.45.12	Vestis sacra aurō, hyacinthō, purpurā, opere variegāta, cum ōrāculō jūdiciī, CLĀRITĀS ET INTEGRITĀS,	q1	Vestis sacra aurō, hyacinthō, purpurā, opere variegāta, \\q2 cum ōrāculō jūdiciī, CLĀRITĀS ET INTEGRITĀS,
-Sir.45.13	opere coccinīs fīlīs artificiōsō, pretiōsīs lapidibus cælātūrā sigillārī aurō inligātīs, opere gemmāriī, quod monumentum esset, īnscrīptiōne prō Isrāēlīticārum tribuum numerō incīsā.	q2	opere coccinīs fīlīs artificiōsō, \\q2 pretiōsīs lapidibus cælātūrā sigillārī aurō inligātīs, opere gemmāriī, \\q2 quod monumentum esset, īnscrīptiōne prō Isrāēlīticārum tribuum numerō incīsā.
+Sir.45.13	opere coccinīs fīlīs artificiōsō, pretiōsīs lapidibus cælātūrā sigillārī aurō illigātīs, opere gemmāriī, quod monumentum esset, īnscrīptiōne prō Isrāēlīticārum tribuum numerō incīsā.	q2	opere coccinīs fīlīs artificiōsō, \\q2 pretiōsīs lapidibus cælātūrā sigillārī aurō illigātīs, opere gemmāriī, \\q2 quod monumentum esset, īnscrīptiōne prō Isrāēlīticārum tribuum numerō incīsā.
 Sir.45.14	Item aurea imposita cidarī corōna, sigillī sacrī figūra, honōrificum ōrnāmentum, opus eximium, ēlegāns et oculōrum aspectū ōrnātissimum,	q1	Item aurea imposita cidarī corōna, \\q2 sigillī sacrī figūra, \\q2 honōrificum ōrnāmentum, opus eximium, \\q2 ēlegāns et oculōrum aspectū ōrnātissimum,
 Sir.45.15	quāle ante id nūllum umquam factum est.	q2	quāle ante id nūllum umquam factum est.
 Sir.45.16	Nec ūllus extrāneus induit, sed solī ejus nātī et nepōtēs in perpetuum, hostiīs bis cotīdiē cōnsūmendīs perpetuō.	q1	Nec ūllus extrāneus induit, \\q2 sed solī ejus nātī et nepōtēs in perpetuum, \\q2 hostiīs bis cotīdiē cōnsūmendīs perpetuō.
 Sir.45.17	Ejus manūs initiāvit Mōsēs, eumque sacrō inūnxit oleō.	q1	Ejus manūs initiāvit Mōsēs, \\q2 eumque sacrō inūnxit oleō.
-Sir.45.18	Eī sempiternō fœdere adsignātum est ejusque posteritātī, quamdiū cælum dūrābit,	q1	Eī sempiternō fœdere adsignātum est \\q2 ejusque posteritātī, quamdiū cælum dūrābit,
+Sir.45.18	Eī sempiternō fœdere assignātum est ejusque posteritātī, quamdiū cælum dūrābit,	q1	Eī sempiternō fœdere assignātum est \\q2 ejusque posteritātī, quamdiū cælum dūrābit,
 Sir.45.19	ut Deō administrent simul et sacra faciant, ejusque populō fausta precentur per ejus nōmen.	q2	ut Deō administrent simul et sacra faciant, \\q2 ejusque populō fausta precentur per ejus nōmen.
 Sir.45.20	Eum ex omnibus ēlēgit mortālibus, quī Dominō lībāmen, suffītum et suāvēs odōrēs obmovēret monumentī ergō, ut suō populō propitiārētur.	q1	Eum ex omnibus ēlēgit mortālibus, \\q2 quī Dominō lībāmen, suffītum et suāvēs odōrēs obmovēret \\q2 monumentī ergō, \\q2 ut suō populō propitiārētur.
 Sir.45.21	Eī suīs præceptīs potestātem dedit in jūdiciōrum cōnstitūtiōnibus, docendī Jācōbēōs ōrācula et suam lēgem Isrāēlītīs dēclārandī.	q1	Eī suīs præceptīs potestātem dedit \\q2 in jūdiciōrum cōnstitūtiōnibus, \\q2 docendī Jācōbēōs ōrācula \\q2 et suam lēgem Isrāēlītīs dēclārandī.
@@ -1439,7 +1439,7 @@ Sir.47.8	Nam hostēs undique obtrīvit, et adversāriōs Palæstīnōs prōflīg
 Sir.47.9	In omnī opere suō grātiās suprēmō nūminī honōrificā ōrātiōne ēgit;	q1	In omnī opere suō grātiās suprēmō nūminī honōrificā ōrātiōne ēgit;
 Sir.47.10	creātōrem suum Deum, quī sibi adversus hostēs potestātem dedisset, tōtō pectore celebrāvit amāvitque,	q2	creātōrem suum Deum, \\q2 quī sibi adversus hostēs potestātem dedisset, \\q2 tōtō pectore celebrāvit amāvitque,
 Sir.47.11	et cantōrēs ante āram, suāvibus ad eōrum modōs carminibus compositīs, īnstituit (quī suīs cantibus laudēs cotīdiē dīcerent).	q1	et cantōrēs ante āram, suāvibus ad eōrum modōs carminibus compositīs, īnstituit \\q2 (quī suīs cantibus laudēs cotīdiē dīcerent).
-Sir.47.12	Fēstīs addidit decorem, et ad summum exōrnāvit sollemnia, quibus sānctum Deī nōmen conlaudārent, et usque ā māne sacrārium personārent.	q1	Fēstīs addidit decorem, \\q2 et ad summum exōrnāvit sollemnia, \\q2 quibus sānctum Deī nōmen conlaudārent, \\q2 et usque ā māne sacrārium personārent.
+Sir.47.12	Fēstīs addidit decorem, et ad summum exōrnāvit sollemnia, quibus sānctum Deī nōmen collaudārent, et usque ā māne sacrārium personārent.	q1	Fēstīs addidit decorem, \\q2 et ad summum exōrnāvit sollemnia, \\q2 quibus sānctum Deī nōmen collaudārent, \\q2 et usque ā māne sacrārium personārent.
 Sir.47.13	(Ejus peccāta dēlēvit Dominus, ejusque cornū in perpetuum ērēxit, et eī rēgnum et majestātis in Isrāēlītīs solium pactus est.)	q1	(Ejus peccāta dēlēvit Dominus, \\q2 ejusque cornū in perpetuum ērēxit, \\q1 et eī rēgnum et majestātis in Isrāēlītīs solium pactus est.)
 Sir.47.14	Huic successit prūdēns fīlius Solomō, quī per eum lātē viguit, et pācātō tempore, idque glōriōsē, rēgnāvit,	b q1	Huic successit prūdēns fīlius Solomō, \\q2 quī per eum lātē viguit, \\q1 et pācātō tempore, idque glōriōsē, rēgnāvit,
 Sir.47.15	cum Deus eī omnia undique pācāsset, ut ipsīus nōminī ædem statueret, et sacrārium parāret in perpetuum.	q2	cum Deus eī omnia undique pācāsset, \\q2 ut ipsīus nōminī ædem statueret, \\q2 et sacrārium parāret in perpetuum.
@@ -1448,7 +1448,7 @@ Sir.47.17	Tōtum orbem operuit animus tuus, et sententiārum ambāgibus implēvi
 Sir.47.18	Ad īnsulās procul tuum nōmen pervēnit, et pāce tuā cārus fuistī.	q1	Ad īnsulās procul tuum nōmen pervēnit, \\q2 et pāce tuā cārus fuistī.
 Sir.47.19	Tē in carminibus et prōverbiīs et sententiīs et interpretātiōnibus admīrātæ sunt nātiōnēs in Dominī Deī nōmine, quī Isrāēlītārum Deus vocātur.	q1	Tē in carminibus et prōverbiīs et sententiīs et interpretātiōnibus \\q2 admīrātæ sunt nātiōnēs in Dominī Deī nōmine, \\q2 quī Isrāēlītārum Deus vocātur.
 Sir.47.20	Tū aurum quasi stannum congessistī, et argentī quantum sī plumbum esset, comparāstī.	q1	Tū aurum quasi stannum congessistī, \\q2 et argentī quantum sī plumbum esset, comparāstī.
-Sir.47.21	Vērum dum latera ista mulieribus adclīnās, et istō corpore subigeris,	q1	Vērum dum latera ista mulieribus adclīnās, \\q2 et istō corpore subigeris,
+Sir.47.21	Vērum dum latera ista mulieribus acclīnās, et istō corpore subigeris,	q1	Vērum dum latera ista mulieribus acclīnās, \\q2 et istō corpore subigeris,
 Sir.47.22	inussistī glōriæ tuæ maculam, sēmenque tuum profānāstī, quō supplicium tuīs nātīs cōnflāstī, āmentiāque tuā causa fuistī,	q1	inussistī glōriæ tuæ maculam, \\q2 sēmenque tuum profānāstī, \\q2 quō supplicium tuīs nātīs cōnflāstī, \\q2 āmentiāque tuā causa fuistī,
 Sir.47.23	ut angerentur, dīvīsō imperiō et ex Ephrāimītīs exōrsō rēgnō contumācī.	q2	ut angerentur, dīvīsō imperiō \\q2 et ex Ephrāimītīs exōrsō rēgnō contumācī.
 Sir.47.24	Sed Dominus suam ergā opera sua clēmentiam numquam omīserit, aut perdiderit; numquam ēlēctī suī nepōtēs dēlēverit, aut amātōris suī prōgeniem sustulerit.	q1	Sed Dominus suam ergā opera sua clēmentiam numquam omīserit, aut perdiderit; \\q2 numquam ēlēctī suī nepōtēs dēlēverit, \\q2 aut amātōris suī prōgeniem sustulerit.
@@ -1492,7 +1492,7 @@ Sir.49.4	animō fuit bene ergā Dominum compositō, et scelerātōrum tempore pi
 Sir.49.5	Præter Dāvīdem, Ezechiam et Jōsīam omnēs, relictā Suprēmī lēge, dēlīquērunt.	b q1	Præter Dāvīdem, Ezechiam et Jōsīam \\q2 omnēs, relictā Suprēmī lēge, dēlīquērunt.
 Sir.49.6	Dēgenerēs Jūdææ rēgēs suum cornū aliīs, suam glōriam extrāneæ gentī prōdidērunt,	q1	Dēgenerēs Jūdææ rēgēs suum cornū aliīs, \\q2 suam glōriam extrāneæ gentī prōdidērunt,
 Sir.49.7	quæ lēctam urbem sacrāriī cremāvit, ejusque sēmitās dēsōlāvit, ut fuerat ā Jēremiā prædictum.	q1	quæ lēctam urbem sacrāriī cremāvit, \\q2 ejusque sēmitās dēsōlāvit, ut fuerat ā Jēremiā prædictum.
-Sir.49.8	Hunc enim læserant, cum ab uterō vātēs cōnsecrātus esset ad exstirpandum et adflīgendum et perdendum,	q1	Hunc enim læserant, \\q2 cum ab uterō vātēs cōnsecrātus esset \\q2 ad exstirpandum et adflīgendum et perdendum,
+Sir.49.8	Hunc enim læserant, cum ab uterō vātēs cōnsecrātus esset ad exstirpandum et afflīgendum et perdendum,	q1	Hunc enim læserant, \\q2 cum ab uterō vātēs cōnsecrātus esset \\q2 ad exstirpandum et afflīgendum et perdendum,
 Sir.49.9	itemque ad exstruendum ac plantandum.	q2	itemque ad exstruendum ac plantandum.
 Sir.49.10	Est et Ezechiēl is, quī splendōris vīsum vīdit, quod eī in cherūbōrum currū ostēnsum est.	b q1	Est et Ezechiēl is, quī splendōris vīsum vīdit, \\q2 quod eī in cherūbōrum currū ostēnsum est.
 Sir.49.11	Is enim et in nimbō memorāvit hostēs, et rēctā incēdentēs viā ērēxit.	q1	Is enim et in nimbō memorāvit hostēs, \\q2 et rēctā incēdentēs viā ērēxit.
@@ -1500,7 +1500,7 @@ Sir.49.12	Duodecim quoque vātum ossa ex suō locō revirēscant (eōrum fausta 
 Sir.49.13	Zorobabelem vērō quō pactō prædicem, quī fuerit quoddam quasi sigillum in Isrāēlis manū dextrā,	b q1	Zorobabelem vērō quō pactō prædicem, \\q2 quī fuerit quoddam quasi sigillum in Isrāēlis manū dextrā,
 Sir.49.14	item Jōsuam Jōsedecī fīlium, quī tempore suō īnstaurāvēre templum,	q1	item Jōsuam Jōsedecī fīlium, \\q2 quī tempore suō īnstaurāvēre templum,
 Sir.49.15	ædemque sacram Dominō exstrūxērunt, sempiternæ glōriæ dēstinātam?	q2	ædemque sacram Dominō exstrūxērunt, \\q2 sempiternæ glōriæ dēstinātam?
-Sir.49.16	Inter eximiōs est et Nehemiās, diūturnæ memoriæ, quī nōbīs conlāpsōs ērēxit mūrōs, portāsque et claustra posuit, et complānātās domōs nostrās ērēxit.	q1	Inter eximiōs est et Nehemiās, diūturnæ memoriæ, \\q2 quī nōbīs conlāpsōs ērēxit mūrōs, \\q2 portāsque et claustra posuit, \\q2 et complānātās domōs nostrās ērēxit.
+Sir.49.16	Inter eximiōs est et Nehemiās, diūturnæ memoriæ, quī nōbīs collāpsōs ērēxit mūrōs, portāsque et claustra posuit, et complānātās domōs nostrās ērēxit.	q1	Inter eximiōs est et Nehemiās, diūturnæ memoriæ, \\q2 quī nōbīs collāpsōs ērēxit mūrōs, \\q2 portāsque et claustra posuit, \\q2 et complānātās domōs nostrās ērēxit.
 Sir.49.17	Jam vērō Henōchō pār in terrīs exstitit nēmō, quippe quī sit sublātus ex terrīs;	b q1	Jam vērō Henōchō pār in terrīs exstitit nēmō, \\q2 quippe quī sit sublātus ex terrīs;
 Sir.49.18	nē Jōsēphō quidem, frātrum dūcī, populī præsidiō, cujus ossa reposita sunt.	q1	nē Jōsēphō quidem, \\q2 frātrum dūcī, populī præsidiō, \\q2 cujus ossa reposita sunt.
 Sir.49.19	Sēmus et Sēthus inter hominēs glōriā excelluērunt, sed omnium in rērum nātūrā animālium prīnceps exstitit Ādamus.	q1	Sēmus et Sēthus inter hominēs glōriā excelluērunt, \\q2 sed omnium in rērum nātūrā animālium prīnceps exstitit Ādamus.
@@ -1511,7 +1511,7 @@ Sir.50.4	Hic populārium suōrum cūram contrā cāsus adversōs gessit, urbemqu
 Sir.50.5	Quantō vērō erat in honōre, cum versārētur in populō, ēgressus extrā templī vēlum,	q1	Quantō vērō erat in honōre, \\q2 cum versārētur in populō, \\q2 ēgressus extrā templī vēlum,
 Sir.50.6	quasi stēlla mātūtīna per mediam nūbem,	q1	quasi stēlla mātūtīna per mediam nūbem,
 Sir.50.7	sīcuti suīs plēna diēbus lūna lūcet,	q2	sīcuti suīs plēna diēbus lūna lūcet,
-Sir.50.8	ut sōl Suprēmī templum conlūstrāns, utque īris in splendidīs refulgēns nūbibus;	q2	ut sōl Suprēmī templum conlūstrāns, \\q2 utque īris in splendidīs refulgēns nūbibus;
+Sir.50.8	ut sōl Suprēmī templum collūstrāns, utque īris in splendidīs refulgēns nūbibus;	q2	ut sōl Suprēmī templum collūstrāns, \\q2 utque īris in splendidīs refulgēns nūbibus;
 Sir.50.9	ut flōs rosārum vernō tempore, ut apud aquæ rīvōs līlia;	q2	ut flōs rosārum vernō tempore, \\q2 ut apud aquæ rīvōs līlia;
 Sir.50.10	ut tūris surculus æstīvō tempore, ut ignis et tūs in foculō;	q2	ut tūris surculus æstīvō tempore, \\q2 ut ignis et tūs in foculō;
 Sir.50.11	ut vās aurō solidum, omnī gemmārum genere exōrnātum,	q2	ut vās aurō solidum, omnī gemmārum genere exōrnātum,
@@ -1523,7 +1523,7 @@ Sir.50.16	Igitur rem dīvīnam ad āram faciēns, Suprēmō omnipotentī mūnus 
 Sir.50.17	fundēns ad āræ rādīcēs suāvem odōrem summō omnium rēgī.	q2	fundēns ad āræ rādīcēs suāvem odōrem summō omnium rēgī.
 Sir.50.18	Tunc exclāmāre Aharōniī, et ductilibus strepentēs tubīs, magnā vōce personāre, quod esset apud Suprēmum monumentō.	q1	Tunc exclāmāre Aharōniī, \\q2 et ductilibus strepentēs tubīs, \\q1 magnā vōce personāre, \\q2 quod esset apud Suprēmum monumentō.
 Sir.50.19	Tunc ūniversus populus, commūniter properāns, prōnus humī prōcidere, Dominum suum adōrandō, omnipotentem Deum suprēmum,	q1	Tunc ūniversus populus, commūniter properāns, \\q2 prōnus humī prōcidere, \\q2 Dominum suum adōrandō, omnipotentem Deum suprēmum,
-Sir.50.20	cum quidem cantōrēs Deum cum multō dulcissimī carminis sonōre conlaudārent,	q1	cum quidem cantōrēs Deum cum multō dulcissimī carminis sonōre conlaudārent,
+Sir.50.20	cum quidem cantōrēs Deum cum multō dulcissimī carminis sonōre collaudārent,	q1	cum quidem cantōrēs Deum cum multō dulcissimī carminis sonōre collaudārent,
 Sir.50.21	populō suprēmum clēmentem Dominum precibus interpellante, dōnec Dominī cultus perāctus esset, atque illī rem dīvīnam absolvissent.	q2	populō suprēmum clēmentem Dominum precibus interpellante, \\q2 dōnec Dominī cultus perāctus esset, \\q2 atque illī rem dīvīnam absolvissent.
 Sir.50.22	Tunc ille dēscendēbat, manūsque suās in tōtum Isrāēlītārum conventum extollēbat, Dominō suīs ipse labrīs grātiās agēns et in ejus nōmine glōriāns.	q1	Tunc ille dēscendēbat, \\q2 manūsque suās in tōtum Isrāēlītārum conventum extollēbat, \\q2 Dominō suīs ipse labrīs grātiās agēns \\q2 et in ejus nōmine glōriāns.
 Sir.50.23	Deinde precēs ad Suprēmī favōrem impetrandum iterābat.	q1	Deinde precēs ad Suprēmī favōrem impetrandum iterābat.
@@ -1548,7 +1548,7 @@ Sir.51.8	Ad mortem pæne vēnerat, et prope īmum orcum erat anima vītaque mea;
 Sir.51.9	tenēbar undique, nec erat, quī succurreret, et intuentī mihi in hūmānum auxilium, nūllum erat.	q1	tenēbar undique, \\q2 nec erat, quī succurreret, \\q1 et intuentī mihi in hūmānum auxilium, nūllum erat.
 Sir.51.10	Ergō tuæ clēmentiæ, Domine, prīscōrumque factōrum recordātus, quī tē frētōs līberēs, et ab hostium injūriā tueāre, supplex ā terrā sūrsum versus, ut ā morte dēfenderer, ōrāvī,	q1	Ergō tuæ clēmentiæ, Domine, prīscōrumque factōrum recordātus, \\q2 quī tē frētōs līberēs, \\q2 et ab hostium injūriā tueāre, \\q1 supplex ā terrā sūrsum versus, \\q2 ut ā morte dēfenderer, ōrāvī,
 Sir.51.11	Dominum, Dominī meī patrem, invocāns, nē mē adversō tempore dēsereret, cum nūllum esset contrā superbōs auxilium.	q1	Dominum, Dominī meī patrem, invocāns, \\q2 nē mē adversō tempore dēsereret, \\q2 cum nūllum esset contrā superbōs auxilium.
-Sir.51.12	Laudābō nōmen tuum adsiduē, agendīsque grātiīs cantābō.	q1	Laudābō nōmen tuum adsiduē, \\q2 agendīsque grātiīs cantābō.
+Sir.51.12	Laudābō nōmen tuum assiduē, agendīsque grātiīs cantābō.	q1	Laudābō nōmen tuum assiduē, \\q2 agendīsque grātiīs cantābō.
 Sir.51.13	Itaque audītæ sunt meæ precēs; cōnservāstī enim mē ab interitū, et perīculōsō tempore līberāstī.	q2	Itaque audītæ sunt meæ precēs; \\q1 cōnservāstī enim mē ab interitū, \\q2 et perīculōsō tempore līberāstī.
 Sir.51.14	Hanc ob rem tibi grātiās agō, tē laudō, tuumque nōmen, Domine, celebrō.	q1	Hanc ob rem tibi grātiās agō, tē laudō, \\q2 tuumque nōmen, Domine, celebrō.
 Sir.51.15	Juvenis adhūc, antequam errārem, sapientiam precibus apertē petiī;	b q1	Juvenis adhūc, antequam errārem, \\q2 sapientiam precibus apertē petiī;

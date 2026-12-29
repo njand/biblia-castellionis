@@ -10,7 +10,7 @@ Ps.2.1	Quid tumultuantur gentēs? Populī vāna cōnantur?	q1	Quid tumultuantur 
 Ps.2.2	Cōnspīrant orbis rēgēs? Coeunt optimātēs contrā Jōvam atque ejus ūnctum?	q1	Cōnspīrant orbis rēgēs? \\q2 Coeunt optimātēs contrā Jōvam atque ejus ūnctum?
 Ps.2.3	“Abrumpāmus eōrum nexūs; abjiciāmus eōrum vincula.”	q1	“Abrumpāmus eōrum nexūs; \\q2 abjiciāmus eōrum vincula.”
 Ps.2.4	Rīdet cælicola; lūdificātur eōs Dominus.	b q1	Rīdet cælicola; \\q2 lūdificātur eōs Dominus.
-Ps.2.5	Tandem eōs īrācundē adloquētur, et sīc incandēscēns perturbābit:	q1	Tandem eōs īrācundē adloquētur, \\q2 et sīc incandēscēns perturbābit:
+Ps.2.5	Tandem eōs īrācundē alloquētur, et sīc incandēscēns perturbābit:	q1	Tandem eōs īrācundē alloquētur, \\q2 et sīc incandēscēns perturbābit:
 Ps.2.6	“Ego vērō rēgem meum in Sīōnem meum sacrum montem creāvī.”	q1	“Ego vērō rēgem meum in Sīōnem meum sacrum montem creāvī.”
 Ps.2.7	Narrābō Jōvæ dēcrētum, quī mihi dīxit: “Tū fīlius meus es, ego tē hodiē genuī;	b q1	Narrābō Jōvæ dēcrētum, \\q2 quī mihi dīxit: \\q1 “Tū fīlius meus es, \\q2 ego tē hodiē genuī;
 Ps.2.8	postulā ā mē, et tibi gentēs in hērēditātem, orbis fīnēs in possessiōnem dabō,	q1	postulā ā mē, et tibi gentēs in hērēditātem, \\q2 orbis fīnēs in possessiōnem dabō,
@@ -33,9 +33,9 @@ Ps.4.2	Ō hominum genus, quousque meam glōriam in īnfāmiam? Quousque, falsa s
 Ps.4.3	At cognōscite, ut Jōva mē pium sibi, ut eximium, sēcrēverit, quem sē invocantem exaudiat.	q1	At cognōscite, ut Jōva mē pium sibi, ut eximium, sēcrēverit, \\q2 quem sē invocantem exaudiat.
 Ps.4.4	Horrēte peccāre, hæc cum animīs vestrīs cōgitantēs, in vestrīs cubīlibus, et silēte. Sēla.	b q1	Horrēte peccāre, \\q2 hæc cum animīs vestrīs cōgitantēs, in vestrīs cubīlibus, et silēte. Sēla.
 Ps.4.5	Facite sacrificia jūstitiæ, Jōvæ cōnfīdentēs.	q1	Facite sacrificia jūstitiæ, \\q2 Jōvæ cōnfīdentēs.
-Ps.4.6	“Vērum quis nōbīs exhibēbit bona?” inquiunt multī. Conlūstrā nōs lūce tuī vultūs, Jōva,	b q1	“Vērum quis nōbīs exhibēbit bona?” inquiunt multī. \\q2 Conlūstrā nōs lūce tuī vultūs, Jōva,
-Ps.4.7	quī meum animum voluptāte adficis ob annōnam frūmentī atque vīnī, quibus abundant,	q1	quī meum animum voluptāte adficis ob annōnam frūmentī atque vīnī, \\q2 quibus abundant,
-Ps.4.8	quīque mē sōlus ita in tūtō conlocās, ut quiētē cubem simul, atque dormiam.	q1	quīque mē sōlus ita in tūtō conlocās, \\q2 ut quiētē cubem simul, atque dormiam.
+Ps.4.6	“Vērum quis nōbīs exhibēbit bona?” inquiunt multī. Collūstrā nōs lūce tuī vultūs, Jōva,	b q1	“Vērum quis nōbīs exhibēbit bona?” inquiunt multī. \\q2 Collūstrā nōs lūce tuī vultūs, Jōva,
+Ps.4.7	quī meum animum voluptāte afficis ob annōnam frūmentī atque vīnī, quibus abundant,	q1	quī meum animum voluptāte afficis ob annōnam frūmentī atque vīnī, \\q2 quibus abundant,
+Ps.4.8	quīque mē sōlus ita in tūtō collocās, ut quiētē cubem simul, atque dormiam.	q1	quīque mē sōlus ita in tūtō collocās, \\q2 ut quiētē cubem simul, atque dormiam.
 Ps.5.0	Præcinenda ad lyram cantiō Dāvīdis.		Præcinenda ad lyram cantiō Dāvīdis.
 Ps.5.1	Verbīs meīs auscultā, Jōva; perpende cōgitātiōnem meam;	q1	Verbīs meīs auscultā, Jōva; \\q2 perpende cōgitātiōnem meam;
 Ps.5.2	attende meæ querēlæ vōcem, mī rēx atque Deus; tē enim ōrō.	q1	attende meæ querēlæ vōcem, \\q2 mī rēx atque Deus; \\q2 tē enim ōrō.
@@ -65,7 +65,7 @@ Ps.7.1	Jōva mī Deus, cui cōnfīdō, dēfende et līberā mē ā meīs tot īn
 Ps.7.2	nē ille quasi leō raptam meam vītam laceret indēfēnsam.	q1	nē ille quasi leō raptam meam vītam laceret indēfēnsam.
 Ps.7.3	Jōva mī Deus, sī id fēcī, sī sontēs manūs habeō,	b q1	Jōva mī Deus, sī id fēcī, \\q2 sī sontēs manūs habeō,
 Ps.7.4	sī malum malō rependī, aut mihi immeritō adversantem spoliāvī,	q1	sī malum malō rependī, \\q2 aut mihi immeritō adversantem spoliāvī,
-Ps.7.5	īnsectētur hostis hanc animam, adsecūtusque meam vītam ad terram prōculcet, et glōriam pessumdet humī. Sēla.	q1	īnsectētur hostis hanc animam, \\q2 adsecūtusque meam vītam ad terram prōculcet, \\q2 et glōriam pessumdet humī. Sēla.
+Ps.7.5	īnsectētur hostis hanc animam, assecūtusque meam vītam ad terram prōculcet, et glōriam pessumdet humī. Sēla.	q1	īnsectētur hostis hanc animam, \\q2 assecūtusque meam vītam ad terram prōculcet, \\q2 et glōriam pessumdet humī. Sēla.
 Ps.7.6	Īnsurge, Jōva, in īram; incitāre propter adversāriōrum meōrum sævitiam, et dē mē quod dēcrēvistī, jūdicium repræsentā,	q1	Īnsurge, Jōva, in īram; \\q2 incitāre propter adversāriōrum meōrum sævitiam, \\q2 et dē mē quod dēcrēvistī, jūdicium repræsentā,
 Ps.7.7	populōsāque stīpātus cōntiōne, eam ob causam in sublīmī sedētō.	q1	populōsāque stīpātus cōntiōne, \\q2 eam ob causam in sublīmī sedētō.
 Ps.7.8	Ō Jōva, populōrum arbiter, jūdicā dē mē ex innocentiā atque integritāte, quā sum præditus.	q1	Ō Jōva, populōrum arbiter, \\q2 jūdicā dē mē ex innocentiā atque integritāte, quā sum præditus.
@@ -79,7 +79,7 @@ Ps.7.15	Fossam exscindit, et cavat, cāsūrus in foveam ā sē factam.	q1	Fossam
 Ps.7.16	Retorquēbitur ejus cōnātus in caput ipsīus, ejus injūstitia in ipsīus verticem dēferētur.	q1	Retorquēbitur ejus cōnātus in caput ipsīus, \\q2 ejus injūstitia in ipsīus verticem dēferētur.
 Ps.7.17	At ego Jōvam, ut ejus jūstitiā dignum est, celebrābō, Jōvæ nōmen cantāns suprēmī.	b q1	At ego Jōvam, ut ejus jūstitiā dignum est, celebrābō, \\q2 Jōvæ nōmen cantāns suprēmī.
 Ps.8.0	Præcinenda ad Gittīth cantiō Dāvīdis.		Præcinenda ad Gittīth cantiō Dāvīdis.
-Ps.8.1	Ō Jōva Domine noster, quam nōbile tuum nōmen est in tōtō orbe terrārum! Quī cum tuam majestātem in cælīs conlocāverīs,	q1	Ō Jōva Domine noster, \\q2 quam nōbile tuum nōmen est in tōtō orbe terrārum! \\q1 Quī cum tuam majestātem in cælīs conlocāverīs,
+Ps.8.1	Ō Jōva Domine noster, quam nōbile tuum nōmen est in tōtō orbe terrārum! Quī cum tuam majestātem in cælīs collocāverīs,	q1	Ō Jōva Domine noster, \\q2 quam nōbile tuum nōmen est in tōtō orbe terrārum! \\q1 Quī cum tuam majestātem in cælīs collocāverīs,
 Ps.8.2	per ōs īnfantium et lactentium potentiam, propter adversāriōs tuōs, fundās in coercendīs hostibus et īnfestīs.	q1	per ōs īnfantium et lactentium potentiam, \\q2 propter adversāriōs tuōs, \\q2 fundās in coercendīs hostibus et īnfestīs.
 Ps.8.3	Equidem cum cælōs, opera digitōrum tuōrum, cum lūnam et stēllās ā tē conditās videō,	b q1	Equidem cum cælōs, \\q2 opera digitōrum tuōrum, \\q1 cum lūnam et stēllās ā tē conditās videō,
 Ps.8.4	quid est homō, ut ejus meminerīs? Quid est homine nātus, ut eum cūrēs?	q1	quid est homō, ut ejus meminerīs? \\q2 Quid est homine nātus, ut eum cūrēs?
@@ -104,15 +104,15 @@ Ps.9.12	quī eōrum, quōs cūrat, injūriās persequātur, haud immemor inopum 
 Ps.9.13	Miserēre meī, Jōva; aspice, ut ā meīs opprimar ōsōribus; retrahe mē dē jānuā lētī,	b q1	Miserēre meī, Jōva; \\q2 aspice, ut ā meīs opprimar ōsōribus; \\q1 retrahe mē dē jānuā lētī,
 Ps.9.14	ut in tuā exsultāns tūtēlā, tuās tot laudēs intrā puellæ Sīōnis portās sīc ēnarrem.	q2	ut in tuā exsultāns tūtēlā, \\q1 tuās tot laudēs intrā puellæ Sīōnis portās sīc ēnarrem.
 Ps.9.15	Dēmerguntur in factam ā sē foveam gentēs; capitur eārum pēs occultātō ab ipsīsmet rētī;	b q1	Dēmerguntur in factam ā sē foveam gentēs; \\q2 capitur eārum pēs occultātō ab ipsīsmet rētī;
-Ps.9.16	patet Jōvam jūs facere, impiīs suārum opere manuum inrētītīs. Higajōn Sēla.	q1	patet Jōvam jūs facere, \\q2 impiīs suārum opere manuum inrētītīs. Higajōn Sēla.
+Ps.9.16	patet Jōvam jūs facere, impiīs suārum opere manuum irrētītīs. Higajōn Sēla.	q1	patet Jōvam jūs facere, \\q2 impiīs suārum opere manuum irrētītīs. Higajōn Sēla.
 Ps.9.17	Retrō lābentur in tartara impiī, gentēs omnēs immemorēs Deī.	q1	Retrō lābentur in tartara impiī, \\q2 gentēs omnēs immemorēs Deī.
-Ps.9.18	Neque enim perpetuō erunt in oblīviōne pauperēs, nōn semper erit inrita spēs inopum.	q1	Neque enim perpetuō erunt in oblīviōne pauperēs, \\q2 nōn semper erit inrita spēs inopum.
+Ps.9.18	Neque enim perpetuō erunt in oblīviōne pauperēs, nōn semper erit irrita spēs inopum.	q1	Neque enim perpetuō erunt in oblīviōne pauperēs, \\q2 nōn semper erit irrita spēs inopum.
 Ps.9.19	Īnsurge, Jōva, nē corrōborentur hominēs; jūdicentur apud tē gentēs.	b q1	Īnsurge, Jōva, nē corrōborentur hominēs; \\q2 jūdicentur apud tē gentēs.
 Ps.9.20	Statue iīs, Jōva, documentum, quō sē hominēs esse gentēs intellegant. Sēla.	q1	Statue iīs, Jōva, documentum, \\q2 quō sē hominēs esse gentēs intellegant. Sēla.
 Ps.10.1	Cūr, Jōva, procul abes? Cūr latēs in temporibus adversīs?	q1	Cūr, Jōva, procul abes? \\q2 Cūr latēs in temporibus adversīs?
 Ps.10.2	Impiī superbē īnsectantur inopēs, suīs ipsī cōnātibus capiendī.	q1	Impiī superbē īnsectantur inopēs, \\q2 suīs ipsī cōnātibus capiendī.
 Ps.10.3	Nam sibi placet impius in suā libīdine, et sibi Jōvæ contemptor avārus grātulātur.	b q1	Nam sibi placet impius in suā libīdine, \\q2 et sibi Jōvæ contemptor avārus grātulātur.
-Ps.10.4	Impius, quā est adrogantiā, nōn sōlum Deō nōn studet, vērum etiam omnēs ejus cōnātūs eō spectant, nūllus ut Deus esse videātur.	q1	Impius, quā est adrogantiā, nōn sōlum Deō nōn studet, \\q2 vērum etiam omnēs ejus cōnātūs eō spectant, nūllus ut Deus esse videātur.
+Ps.10.4	Impius, quā est arrogantiā, nōn sōlum Deō nōn studet, vērum etiam omnēs ejus cōnātūs eō spectant, nūllus ut Deus esse videātur.	q1	Impius, quā est arrogantiā, nōn sōlum Deō nōn studet, \\q2 vērum etiam omnēs ejus cōnātūs eō spectant, nūllus ut Deus esse videātur.
 Ps.10.5	Ejus facta semper atrōcia sunt; et sublātīs ab ejus cōnspectū tuīs placitīs, omnēs īnfestōs suōs floccifacit.	q1	Ejus facta semper atrōcia sunt; \\q2 et sublātīs ab ejus cōnspectū tuīs placitīs, \\q2 omnēs īnfestōs suōs floccifacit.
 Ps.10.6	Et quoniam in malō nōn est, numquam sē convellendum cōgitat.	q1	Et quoniam in malō nōn est, \\q2 numquam sē convellendum cōgitat.
 Ps.10.7	Perjūriō plēnum ōs habet, fraudibusque et perfidiā; subest ejus linguæ facinus atque scelus.	b q1	Perjūriō plēnum ōs habet, fraudibusque et perfidiā; \\q2 subest ejus linguæ facinus atque scelus.
@@ -140,14 +140,14 @@ Ps.12.1	Succurre, Jōva; nam dēfēcēre piī, dēsiērunt fidēlēs esse in hom
 Ps.12.2	Nēquiter loquuntur inter sēsē blandīs labrīs, mente duplicī loquuntur.	q1	Nēquiter loquuntur inter sēsē blandīs labrīs, \\q2 mente duplicī loquuntur.
 Ps.12.3	Exscindat Jōva omnia blanda labra, linguam magniloquam,	b q1	Exscindat Jōva omnia blanda labra, \\q2 linguam magniloquam,
 Ps.12.4	ita dīcentium: “Nōs linguīs nostrīs pollēbimus; labra nostra penes nōs sunt. Quis noster est dominus?”	q1	ita dīcentium: “Nōs linguīs nostrīs pollēbimus; \\q2 labra nostra penes nōs sunt. Quis noster est dominus?”
-Ps.12.5	Propter inopum calamitātem, propter egēnōrum gemitum, jam jam sē subrēctūrum Jōva prōmittit, et iīs salūtem contrā illōs eōrum contemptōrēs adlātūrum.	b q1	Propter inopum calamitātem, \\q2 propter egēnōrum gemitum, \\q1 jam jam sē subrēctūrum Jōva prōmittit, \\q2 et iīs salūtem contrā illōs eōrum contemptōrēs adlātūrum.
+Ps.12.5	Propter inopum calamitātem, propter egēnōrum gemitum, jam jam sē subrēctūrum Jōva prōmittit, et iīs salūtem contrā illōs eōrum contemptōrēs allātūrum.	b q1	Propter inopum calamitātem, \\q2 propter egēnōrum gemitum, \\q1 jam jam sē subrēctūrum Jōva prōmittit, \\q2 et iīs salūtem contrā illōs eōrum contemptōrēs allātūrum.
 Ps.12.6	Prōmissa Jōvæ prōmissa pūra sunt, ut in argillāceā explōrātum fornāce argentum, septiēs perpūrgātum.	b q1	Prōmissa Jōvæ prōmissa pūra sunt, \\q2 ut in argillāceā explōrātum fornāce argentum, \\q2 septiēs perpūrgātum.
 Ps.12.7	Tū, Jōva, cōnservā eōs, tuēre nōs ab hāc nātiōne in perpetuum.	b q1	Tū, Jōva, cōnservā eōs, \\q2 tuēre nōs ab hāc nātiōne in perpetuum.
 Ps.12.8	Ubīque obversantur impiī, dum extollitur apud hominum genus nēquitia.	q1	Ubīque obversantur impiī, \\q2 dum extollitur apud hominum genus nēquitia.
 Ps.13.0	Præcinenda cantiō Dāvīdis.		Præcinenda cantiō Dāvīdis.
 Ps.13.1	Quousque tandem, Jōva, immemor eris meī? Quousque mihi tuum vultum subtrahēs?	q1	Quousque tandem, Jōva, immemor eris meī? \\q2 Quousque mihi tuum vultum subtrahēs?
 Ps.13.2	Quem ad fīnem interim animō sollicitus, mente ānxius erō? Quousque mihi meus īnsultābit hostis?	q1	Quem ad fīnem interim animō sollicitus, \\q2 mente ānxius erō? \\q2 Quousque mihi meus īnsultābit hostis?
-Ps.13.3	Respice, exaudī mē, Jōva mī Deus, inlūstrā meōs oculōs, nē mortem dormiam,	b q1	Respice, exaudī mē, Jōva mī Deus, \\q2 inlūstrā meōs oculōs, nē mortem dormiam,
+Ps.13.3	Respice, exaudī mē, Jōva mī Deus, illūstrā meōs oculōs, nē mortem dormiam,	b q1	Respice, exaudī mē, Jōva mī Deus, \\q2 illūstrā meōs oculōs, nē mortem dormiam,
 Ps.13.4	nē meus hostis mē ā sē victum jactet, nē mē labefactō, meī exsultent adversāriī.	q1	nē meus hostis mē ā sē victum jactet, \\q2 nē mē labefactō, meī exsultent adversāriī.
 Ps.13.5	Ego vērō, tuā frētus clēmentiā, in tuō præsidiō mente exsultābō,	b q1	Ego vērō, tuā frētus clēmentiā, \\q2 in tuō præsidiō mente exsultābō,
 Ps.13.6	Jōvam sīc dē mē prōmeritum canēns.	q1	Jōvam sīc dē mē prōmeritum canēns.
@@ -180,7 +180,7 @@ Ps.16.11	Sed mē vītæ viam docēbis tū, apud quem plēna gaudiōrum adest cō
 Ps.17.0	Dāvīdis precātiō.		Dāvīdis precātiō.
 Ps.17.1	Audī, Jōva, innocentiam, attende meæ querimōniæ; auscultā precibus, quās nōn fallācibus prōferō labiīs.	q1	Audī, Jōva, innocentiam, \\q2 attende meæ querimōniæ; \\q1 auscultā precibus, \\q2 quās nōn fallācibus prōferō labiīs.
 Ps.17.2	Ā tē meum jūs proficīscātur; spectent oculī tuī æquitātem.	q1	Ā tē meum jūs proficīscātur; \\q2 spectent oculī tuī æquitātem.
-Ps.17.3	Probēs licet meum cor, et mē nocte adgressus explōrēs, nōn dēprehendēs mē aliud in pectore, aliud in ōre habēre.	b q1	Probēs licet meum cor, \\q2 et mē nocte adgressus explōrēs, \\q1 nōn dēprehendēs mē aliud in pectore, aliud in ōre habēre.
+Ps.17.3	Probēs licet meum cor, et mē nocte aggressus explōrēs, nōn dēprehendēs mē aliud in pectore, aliud in ōre habēre.	b q1	Probēs licet meum cor, \\q2 et mē nocte aggressus explōrēs, \\q1 nōn dēprehendēs mē aliud in pectore, aliud in ōre habēre.
 Ps.17.4	Quod ad hominum facta attinet, ego ex tuōrum labiōrum sententiā inhūmānōrum viās ēvītō.	q1	Quod ad hominum facta attinet, \\q2 ego ex tuōrum labiōrum sententiā inhūmānōrum viās ēvītō.
 Ps.17.5	Sustinē gressūs meōs in tuīs orbitīs, nē mea labefīant vestīgia.	q1	Sustinē gressūs meōs in tuīs orbitīs, \\q2 nē mea labefīant vestīgia.
 Ps.17.6	Ego tē ideō invocō, quoniam tū mihi exōrāris, Deus; præbē mihi tuam aurem, et exaudī meam ōrātiōnem.	b q1	Ego tē ideō invocō, \\q2 quoniam tū mihi exōrāris, Deus; \\q1 præbē mihi tuam aurem, \\q2 et exaudī meam ōrātiōnem.
@@ -213,7 +213,7 @@ Ps.18.16	Tum ille mē dēsuper recipiendum et ex tam multīs aquīs cūrāvit ex
 Ps.18.17	mē līberāvit ab hoste meō tam validō, ab adversāriīs meīs, quī erant mē potentiōrēs.	q1	mē līberāvit ab hoste meō tam validō, \\q2 ab adversāriīs meīs, quī erant mē potentiōrēs.
 Ps.18.18	Illī quidem mē meō perīculōsissimō tempore invāserant; sed Jōva, mihi adminiculātus,	q1	Illī quidem mē meō perīculōsissimō tempore invāserant; \\q2 sed Jōva, mihi adminiculātus,
 Ps.18.19	mē in apertum ēdūxit, et prō suō ergā mē favōre tūtātus est.	q1	mē in apertum ēdūxit, \\q2 et prō suō ergā mē favōre tūtātus est.
-Ps.18.20	Remūnerātus est mē Jōva dignā meā innocentiā mercēde, et dignō meārum manuum pūritāte præmiō adfēcit.	b q1	Remūnerātus est mē Jōva dignā meā innocentiā mercēde, \\q2 et dignō meārum manuum pūritāte præmiō adfēcit.
+Ps.18.20	Remūnerātus est mē Jōva dignā meā innocentiā mercēde, et dignō meārum manuum pūritāte præmiō affēcit.	b q1	Remūnerātus est mē Jōva dignā meā innocentiā mercēde, \\q2 et dignō meārum manuum pūritāte præmiō affēcit.
 Ps.18.21	Nam Jōvæ præscrīpta cōnservāveram, nec impius ergā Deum meum fueram.	q1	Nam Jōvæ præscrīpta cōnservāveram, \\q2 nec impius ergā Deum meum fueram.
 Ps.18.22	Quīn ejus omnia jūra mihi habueram prōposita, nec ejus īnstitūta ā mē rejēceram;	q1	Quīn ejus omnia jūra mihi habueram prōposita, \\q2 nec ejus īnstitūta ā mē rejēceram;
 Ps.18.23	sed ergā eum integer, ā vitiō mē abstinueram.	q1	sed ergā eum integer, \\q2 ā vitiō mē abstinueram.
@@ -230,8 +230,8 @@ Ps.18.33	quī, meōs pedēs cervīnōs efficiēns, in ēdita mē loca sistit,	q1
 Ps.18.34	quī manūs meās ad bellum sīc ēdocet, ferreōs ut arcūs hīsce frangam lacertīs.	q1	quī manūs meās ad bellum sīc ēdocet, \\q2 ferreōs ut arcūs hīsce frangam lacertīs.
 Ps.18.35	Tū mihi dēfēnsiōnis tuæ clipeum subministrās. Tū mē tuā et dextrā sustentās, et mānsuētūdine augēs,	b q1	Tū mihi dēfēnsiōnis tuæ clipeum subministrās. \\q2 Tū mē tuā et dextrā sustentās, \\q2 et mānsuētūdine augēs,
 Ps.18.36	adeōque gressūs meōs sub mē explicās, ut mea nōn titubent vestīgia.	q1	adeōque gressūs meōs sub mē explicās, \\q2 ut mea nōn titubent vestīgia.
-Ps.18.37	Ergō meōs persequēns hostēs adsequor, nec nisi cōnfectīs illīs revertor;	q1	Ergō meōs persequēns hostēs adsequor, \\q2 nec nisi cōnfectīs illīs revertor;
-Ps.18.38	et eōs ita trucīdō, ut surgere nequeant, mihi sub pedēs conlāpsī.	q1	et eōs ita trucīdō, ut surgere nequeant, \\q2 mihi sub pedēs conlāpsī.
+Ps.18.37	Ergō meōs persequēns hostēs assequor, nec nisi cōnfectīs illīs revertor;	q1	Ergō meōs persequēns hostēs assequor, \\q2 nec nisi cōnfectīs illīs revertor;
+Ps.18.38	et eōs ita trucīdō, ut surgere nequeant, mihi sub pedēs collāpsī.	q1	et eōs ita trucīdō, ut surgere nequeant, \\q2 mihi sub pedēs collāpsī.
 Ps.18.39	Tū mihi, virtūte ad bellum accīnctō, meōs adversāriōs subjicis;	b q1	Tū mihi, virtūte ad bellum accīnctō, \\q2 meōs adversāriōs subjicis;
 Ps.18.40	mihi hostēs terga dare cōgis, ita ut īnfestōs meōs ēvertam,	q1	mihi hostēs terga dare cōgis, \\q2 ita ut īnfestōs meōs ēvertam,
 Ps.18.41	invocantēs illōs quidem, sed indēfēnsōs, Jōvam, sed nōn exaudientem,	q1	invocantēs illōs quidem, sed indēfēnsōs, \\q2 Jōvam, sed nōn exaudientem,
@@ -252,7 +252,7 @@ Ps.19.4	quōrum rēgula ad omnēs terrās, quōrum ōrātiō ad ultimum pertinga
 Ps.19.5	quī quasi spōnsus prōdit ex suō lectō geniālī, exsultāns ut āthlēta ad dēcurrendum curriculum.	q1	quī quasi spōnsus prōdit ex suō lectō geniālī, \\q2 exsultāns ut āthlēta ad dēcurrendum curriculum.
 Ps.19.6	Atque ab ultimīs cælī carceribus profectus, ad alterum pergit extrēmum, nec quidquam est, quod ejus lateat ārdōrem.	q1	Atque ab ultimīs cælī carceribus profectus, \\q2 ad alterum pergit extrēmum, \\q2 nec quidquam est, quod ejus lateat ārdōrem.
 Ps.19.7	Jōvæ lēx integra animum recreat; Jōvæ fīdum ōrāculum ex īnfante reddit sapientem.	b q1	Jōvæ lēx integra animum recreat; \\q2 Jōvæ fīdum ōrāculum ex īnfante reddit sapientem.
-Ps.19.8	Jōvæ mandāta rēcta mentem exhilarant; Jōvæ pūra disciplīna inlūstrat oculōs;	q1	Jōvæ mandāta rēcta mentem exhilarant; \\q2 Jōvæ pūra disciplīna inlūstrat oculōs;
+Ps.19.8	Jōvæ mandāta rēcta mentem exhilarant; Jōvæ pūra disciplīna illūstrat oculōs;	q1	Jōvæ mandāta rēcta mentem exhilarant; \\q2 Jōvæ pūra disciplīna illūstrat oculōs;
 Ps.19.9	Jōvæ castus metus perpetuō manet; Jōvæ sententiæ vēræ simul et æquæ sunt,	q1	Jōvæ castus metus perpetuō manet; \\q2 Jōvæ sententiæ vēræ simul et æquæ sunt,
 Ps.19.10	longē et aurō obrizōque jūcundiōrēs et favōrum dulciōrēs nectare.	q1	longē et aurō obrizōque jūcundiōrēs \\q2 et favōrum dulciōrēs nectare.
 Ps.19.11	Et quidem ego tuus iīs īnstrūctus sum, in quibus sānē obeundīs amplum quæritur præmium.	q1	Et quidem ego tuus iīs īnstrūctus sum, \\q2 in quibus sānē obeundīs amplum quæritur præmium.
@@ -272,16 +272,16 @@ Ps.20.9	Jōvā rēgem dēfendente et nōs invocantēs exaudiente.	q1	Jōvā rēg
 Ps.21.0	Præcinenda cantiō Dāvīdis.		Præcinenda cantiō Dāvīdis.
 Ps.21.1	Jōva, in tuā potentiā gaudet rēx, inque tuā dēfēnsiōne exsultat majōrem in modum,	q1	Jōva, in tuā potentiā gaudet rēx, \\q2 inque tuā dēfēnsiōne exsultat majōrem in modum,
 Ps.21.2	ut cui tū mentis optāta concesserīs, nec ōrātiōnis postulāta dēnegāverīs. Sēla.	q1	ut cui tū mentis optāta concesserīs, \\q2 nec ōrātiōnis postulāta dēnegāverīs. Sēla.
-Ps.21.3	Nam eum ēgregiīs adfēcistī beneficiīs, ejusque capitī auream imposuistī corōnam,	q1	Nam eum ēgregiīs adfēcistī beneficiīs, \\q2 ejusque capitī auream imposuistī corōnam,
+Ps.21.3	Nam eum ēgregiīs affēcistī beneficiīs, ejusque capitī auream imposuistī corōnam,	q1	Nam eum ēgregiīs affēcistī beneficiīs, \\q2 ejusque capitī auream imposuistī corōnam,
 Ps.21.4	et vītam ā tē rogantī ætātis longitūdinem dedistī perennem.	q1	et vītam ā tē rogantī \\q2 ætātis longitūdinem dedistī perennem.
 Ps.21.5	Magna ejus est tuō præsidiō glōria, quī præter decus et auctōritātem, quam eī tribuistī,	b q1	Magna ejus est tuō præsidiō glōria, \\q2 quī præter decus et auctōritātem, quam eī tribuistī,
 Ps.21.6	etiam faustitātem conciliēs æternam, eum tuī voluptāte vultūs lætificāns.	q1	etiam faustitātem conciliēs æternam, \\q2 eum tuī voluptāte vultūs lætificāns.
 Ps.21.7	Nam Jōvā suprēmīque clēmentiā frētus rēx nōn convellētur.	q1	Nam Jōvā suprēmīque clēmentiā frētus rēx \\q2 nōn convellētur.
-Ps.21.8	At hostēs tuōs omnēs adsequētur ista manus; istā dextrā tuōs adversāriōs dēprehendēs;	b q1	At hostēs tuōs omnēs adsequētur ista manus; \\q2 istā dextrā tuōs adversāriōs dēprehendēs;
+Ps.21.8	At hostēs tuōs omnēs assequētur ista manus; istā dextrā tuōs adversāriōs dēprehendēs;	b q1	At hostēs tuōs omnēs assequētur ista manus; \\q2 istā dextrā tuōs adversāriōs dēprehendēs;
 Ps.21.9	eōsque tum, cum īrāsceris, ō Jōva, quasi in ārdentem redāctōs fornācem, īrā tuā cōnficiēs, atque igne cōnsūmēs;	q1	eōsque tum, cum īrāsceris, ō Jōva, \\q2 quasi in ārdentem redāctōs fornācem, \\q1 īrā tuā cōnficiēs, \\q2 atque igne cōnsūmēs;
 Ps.21.10	eōrumque fētum ex orbe terrārum, eōrum stirpem ex hominum genere tollēs.	q1	eōrumque fētum ex orbe terrārum, \\q2 eōrum stirpem ex hominum genere tollēs.
 Ps.21.11	Mōliuntur enim tibi malum, cōnantur scelus, quod nōn poterunt.	b q1	Mōliuntur enim tibi malum, \\q2 cōnantur scelus, quod nōn poterunt.
-Ps.21.12	Nam tū, iīs prō scopō conlocātīs, rēctā in eōs tuīs nervīs collīneābis.	q1	Nam tū, iīs prō scopō conlocātīs, \\q2 rēctā in eōs tuīs nervīs collīneābis.
+Ps.21.12	Nam tū, iīs prō scopō collocātīs, rēctā in eōs tuīs nervīs collīneābis.	q1	Nam tū, iīs prō scopō collocātīs, \\q2 rēctā in eōs tuīs nervīs collīneābis.
 Ps.21.13	Īnsurge, Jōva, cum tuā potentiā; nōs tuam carminibus virtūtem cantābimus.	b q1	Īnsurge, Jōva, cum tuā potentiā; \\q2 nōs tuam carminibus virtūtem cantābimus.
 Ps.22.0	Præcinenda super aurōræ cervā, cantiō Dāvīdis.		Præcinenda super aurōræ cervā, cantiō Dāvīdis.
 Ps.22.1	Mī Deus, mī Deus, cūr mē dērelīquistī? Cūr ā meīs verbīs querulīs remōta salūs est?	q1	Mī Deus, mī Deus, \\q2 cūr mē dērelīquistī? \\q1 Cūr ā meīs verbīs querulīs remōta salūs est?
@@ -304,15 +304,15 @@ Ps.22.17	Ēnumerāre possem omnia ossa mea; ipsī mē intuentēs aspiciunt;	q1	�
 Ps.22.18	meaque inter sēsē vestīmenta partītī, super veste meā sortem jēcērunt.	q1	meaque inter sēsē vestīmenta partītī, \\q2 super veste meā sortem jēcērunt.
 Ps.22.19	Tū vērō, Jōva, abesse nōlī; ō meæ vīrēs, ad succurrendum mihi festīnā;	b q1	Tū vērō, Jōva, abesse nōlī; \\q2 ō meæ vīrēs, ad succurrendum mihi festīnā;
 Ps.22.20	ēripe animam meam ex gladiō, hanc ūnicam ex canīnīs unguibus.	q1	ēripe animam meam ex gladiō, \\q2 hanc ūnicam ex canīnīs unguibus.
-Ps.22.21	Dēfende mē ab ōre leōnis; adsere mē ā cornibus monocerōtiīs.	q1	Dēfende mē ab ōre leōnis; \\q2 adsere mē ā cornibus monocerōtiīs.
-Ps.22.22	Prædicābō nōmen tuum meīs frātribus, in mediō tē cœtū conlaudāns.	b q1	Prædicābō nōmen tuum meīs frātribus, \\q2 in mediō tē cœtū conlaudāns.
+Ps.22.21	Dēfende mē ab ōre leōnis; assere mē ā cornibus monocerōtiīs.	q1	Dēfende mē ab ōre leōnis; \\q2 assere mē ā cornibus monocerōtiīs.
+Ps.22.22	Prædicābō nōmen tuum meīs frātribus, in mediō tē cœtū collaudāns.	b q1	Prædicābō nōmen tuum meīs frātribus, \\q2 in mediō tē cœtū collaudāns.
 Ps.22.23	Quī Jōvam reverēminī, laudāte eum; hunc, omnēs Jācōbī posterī, honōrāte; hunc formīdā, omnis Isrāēlītica prōgeniēs,	q1	Quī Jōvam reverēminī, laudāte eum; \\q2 hunc, omnēs Jācōbī posterī, honōrāte; \\q2 hunc formīdā, omnis Isrāēlītica prōgeniēs,
 Ps.22.24	quī quidem inopum inopiam nōn dēspiciat aut abhorreat, nec eōs āversētur, sed clāmantēs exaudiat.	q1	quī quidem inopum inopiam nōn dēspiciat aut abhorreat, \\q1 nec eōs āversētur, \\q2 sed clāmantēs exaudiat.
 Ps.22.25	Ā tē mea laudātiō in frequentī conventū, dum mea vōta reddam apud tuī reverentēs.	b q1	Ā tē mea laudātiō in frequentī conventū, \\q2 dum mea vōta reddam apud tuī reverentēs.
 Ps.22.26	Comedent inopēs ad satietātem; Jōvam laudābunt ejus studiōsī, animīsque vīvent in perpetuum.	q1	Comedent inopēs ad satietātem; \\q2 Jōvam laudābunt ejus studiōsī, \\q2 animīsque vīvent in perpetuum.
 Ps.22.27	Jōvæ memorēs ad eum sē convertent omnēs orbis regiōnēs, et tē cōram omnēs gentium nātiōnēs adōrābunt,	b q1	Jōvæ memorēs ad eum sē convertent omnēs orbis regiōnēs, \\q2 et tē cōram omnēs gentium nātiōnēs adōrābunt,
 Ps.22.28	Jōvā rēgnum tenente et gentibus imperante.	q1	Jōvā rēgnum tenente \\q2 et gentibus imperante.
-Ps.22.29	Comedent, et adōrābunt omnēs orbis opulentī; eī sē summittent omnēs, quī in pulverem rediguntur;	q1	Comedent, et adōrābunt omnēs orbis opulentī; \\q2 eī sē summittent omnēs, quī in pulverem rediguntur;
+Ps.22.29	Comedent, et adōrābunt omnēs orbis opulentī; eī sē submittent omnēs, quī in pulverem rediguntur;	q1	Comedent, et adōrābunt omnēs orbis opulentī; \\q2 eī sē submittent omnēs, quī in pulverem rediguntur;
 Ps.22.30	eōrumque prōgeniēs, quōrum vīta nōn perdūrat, eum colent, et Dominī fīet in futūrum mentiō;	q1	eōrumque prōgeniēs, quōrum vīta nōn perdūrat, eum colent, \\q2 et Dominī fīet in futūrum mentiō;
 Ps.22.31	venientque, quī posterīs expōnant, quā sit ūsus jūstitiā.	q1	venientque, quī posterīs expōnant, \\q2 quā sit ūsus jūstitiā.
 Ps.23.0	Dāvīdis cantiō.		Dāvīdis cantiō.
@@ -367,7 +367,7 @@ Ps.26.7	ut laudēs vōce personem, et tua tot ēnarrem mīrācula.	q1	ut laudēs
 Ps.26.8	Jōva, amō tuī fānī domicilium, tuīque glōriōsī locum tabernāculī.	b q1	Jōva, amō tuī fānī domicilium, \\q2 tuīque glōriōsī locum tabernāculī.
 Ps.26.9	Nōlī meam animam ad improbōs, vītam ad sanguināriōs aggregāre,	q1	Nōlī meam animam ad improbōs, \\q2 vītam ad sanguināriōs aggregāre,
 Ps.26.10	quōrum manūs flāgitiīs, quōrum dextræ corruptēlīs refertæ sunt.	q1	quōrum manūs flāgitiīs, \\q2 quōrum dextræ corruptēlīs refertæ sunt.
-Ps.26.11	Ego mē gerō innocenter; adsere mē, et miserēre meī.	b q1	Ego mē gerō innocenter; \\q2 adsere mē, et miserēre meī.
+Ps.26.11	Ego mē gerō innocenter; assere mē, et miserēre meī.	b q1	Ego mē gerō innocenter; \\q2 assere mē, et miserēre meī.
 Ps.26.12	Pēs meus rēctē cōnstat, in cœtibus agam Jōvæ grātiās.	q1	Pēs meus rēctē cōnstat, \\q2 in cœtibus agam Jōvæ grātiās.
 Ps.27.0	Dāvīdis, cantiō priusquam ungerētur.		Dāvīdis, cantiō priusquam ungerētur.
 Ps.27.1	Jōva mea lūx et salūs est, ecquem metuam? Jōva meæ vītæ firmāmentum est, ecquem formīdem?	q1	Jōva mea lūx et salūs est, \\q2 ecquem metuam? \\q1 Jōva meæ vītæ firmāmentum est, \\q2 ecquem formīdem?
@@ -407,13 +407,13 @@ Ps.29.9	Jōvæ sonitus cervās parere facit, silvāsque nūdat, cujus glōriam i
 Ps.29.10	Jōva manet in nimbīs, et manet Jōva rēx in sempiternum.	b q1	Jōva manet in nimbīs, \\q2 et manet Jōva rēx in sempiternum.
 Ps.29.11	Jōva suīs potentiam dat, Jōva suōs pāce fēlīcitat.	q1	Jōva suīs potentiam dat, \\q2 Jōva suōs pāce fēlīcitat.
 Ps.30.0	Cantiō carminis dēdicātiōnis domūs Dāvīdis.		Cantiō carminis dēdicātiōnis domūs Dāvīdis.
-Ps.30.1	Extollam tē, Jōva, quī mē adlevāverīs, neque meōs hostēs dē mē lætificāverīs.	q1	Extollam tē, Jōva, \\q2 quī mē adlevāverīs, \\q1 neque meōs hostēs dē mē lætificāverīs.
+Ps.30.1	Extollam tē, Jōva, quī mē allevāverīs, neque meōs hostēs dē mē lætificāverīs.	q1	Extollam tē, Jōva, \\q2 quī mē allevāverīs, \\q1 neque meōs hostēs dē mē lætificāverīs.
 Ps.30.2	Jōva mī Deus, tū mē invocantem sānāstī;	q1	Jōva mī Deus, \\q2 tū mē invocantem sānāstī;
 Ps.30.3	tū, Jōva, meam animam revocāstī ab orcō, et mē ā fūnere vindicāstī.	q1	tū, Jōva, meam animam revocāstī ab orcō, \\q2 et mē ā fūnere vindicāstī.
 Ps.30.4	Cantāte Jōvam, vōs ejus piī, ejus sacram celebrantēs memoriam,	b q1	Cantāte Jōvam, vōs ejus piī, \\q2 ejus sacram celebrantēs memoriam,
 Ps.30.5	cujus ea est et īræ brevitās et favōris longinquitās, ut sī vespere flētus incumbat, adsit māne lætitia.	q1	cujus ea est et īræ brevitās \\q2 et favōris longinquitās, \\q1 ut sī vespere flētus incumbat, \\q2 adsit māne lætitia.
 Ps.30.6	Equidem cum in tantā fēlīcitāte fuissem, ut mihi numquam labefactandus vidērer,	b q1	Equidem cum in tantā fēlīcitāte fuissem, \\q2 ut mihi numquam labefactandus vidērer,
-Ps.30.7	(quandoquidem tū, Jōva, prō tuō favōre meum montem in tūtō conlocāverās) deinde, tē vultum tuum abscondente, perturbātus essem,	q1	(quandoquidem tū, Jōva, prō tuō favōre meum montem in tūtō conlocāverās) \\q1 deinde, tē vultum tuum abscondente, \\q2 perturbātus essem,
+Ps.30.7	(quandoquidem tū, Jōva, prō tuō favōre meum montem in tūtō collocāverās) deinde, tē vultum tuum abscondente, perturbātus essem,	q1	(quandoquidem tū, Jōva, prō tuō favōre meum montem in tūtō collocāverās) \\q1 deinde, tē vultum tuum abscondente, \\q2 perturbātus essem,
 Ps.30.8	invocāvī tē, Jōva, supplicāvī Dominō in hunc modum:	q1	invocāvī tē, Jōva, \\q2 supplicāvī Dominō in hunc modum:
 Ps.30.9	“Quodnam futūrum est in meō lucrum sanguine, sī ad interitum adāctus fuerō? Num quid tē pulvis celebrābit? Numquid tuam fidem prædicābit?	q1	“Quodnam futūrum est in meō lucrum sanguine, \\q2 sī ad interitum adāctus fuerō? \\q1 Num quid tē pulvis celebrābit? \\q2 Numquid tuam fidem prædicābit?
 Ps.30.10	Exaudī, Jōva, et miserēre meī, tēque mihi dēfēnsōrem præbē.”	q1	Exaudī, Jōva, et miserēre meī, \\q2 tēque mihi dēfēnsōrem præbē.”
@@ -435,10 +435,10 @@ Ps.31.12	Animī oblīviōnī trāditus, perinde ac mortuus, sum quasi vās perdi
 Ps.31.13	Nam ā multīs audiō contumēliās, terrōre circumsessus cōnspīrantium contrā mē, et mihi animam ēripere cōnantium.	q1	Nam ā multīs audiō contumēliās, \\q2 terrōre circumsessus cōnspīrantium contrā mē, \\q2 et mihi animam ēripere cōnantium.
 Ps.31.14	Ego vērō tē, Jōva, frētus, Deum meum appellō.	b q1	Ego vērō tē, Jōva, frētus, \\q2 Deum meum appellō.
 Ps.31.15	Cujus in manū tempora sunt mea; līberā mē ex hostium meōrum manū, et ex meīs īnfestīs.	q1	Cujus in manū tempora sunt mea; \\q2 līberā mē ex hostium meōrum manū, \\q2 et ex meīs īnfestīs.
-Ps.31.16	Inlūstrā tuum mē tuō cōnspectū, cōnservā mē prō tuā clēmentiā.	q1	Inlūstrā tuum mē tuō cōnspectū, \\q2 cōnservā mē prō tuā clēmentiā.
+Ps.31.16	Illūstrā tuum mē tuō cōnspectū, cōnservā mē prō tuā clēmentiā.	q1	Illūstrā tuum mē tuō cōnspectū, \\q2 cōnservā mē prō tuā clēmentiā.
 Ps.31.17	Jōva, nē frūstrer, quī tē invocō; frūstrentur impiī, et compescantur orcō.	b q1	Jōva, nē frūstrer, \\q2 quī tē invocō; \\q1 frūstrentur impiī, \\q2 et compescantur orcō.
-Ps.31.18	Obmūtēscant labra mendācia, quæ contrā jūstōs adroganter et fastīdiōsē dīcunt atrōcia.	q1	Obmūtēscant labra mendācia, \\q2 quæ contrā jūstōs adroganter et fastīdiōsē dīcunt atrōcia.
-Ps.31.19	Ō quam multa sunt bona tua, quæ tuī metuentibus recondidistī, quibus tibi cōnfīdentēs adficis cōram hūmānō genere!	b q1	Ō quam multa sunt bona tua, \\q2 quæ tuī metuentibus recondidistī, \\q1 quibus tibi cōnfīdentēs adficis cōram hūmānō genere!
+Ps.31.18	Obmūtēscant labra mendācia, quæ contrā jūstōs arroganter et fastīdiōsē dīcunt atrōcia.	q1	Obmūtēscant labra mendācia, \\q2 quæ contrā jūstōs arroganter et fastīdiōsē dīcunt atrōcia.
+Ps.31.19	Ō quam multa sunt bona tua, quæ tuī metuentibus recondidistī, quibus tibi cōnfīdentēs afficis cōram hūmānō genere!	b q1	Ō quam multa sunt bona tua, \\q2 quæ tuī metuentibus recondidistī, \\q1 quibus tibi cōnfīdentēs afficis cōram hūmānō genere!
 Ps.31.20	Tū eōs in tuī cōnspectūs latebrā subtrahis hominum importūnitātibus, eōs quasi tegmentō prōtegēns ā linguārum jūrgiīs.	q1	Tū eōs in tuī cōnspectūs latebrā subtrahis hominum importūnitātibus, \\q2 eōs quasi tegmentō prōtegēns ā linguārum jūrgiīs.
 Ps.31.21	Grātiās agō tibi, Jōva, quī tuā in mē clēmentiā mīrificē ūsus sīs in urbe mūnītā,	b q1	Grātiās agō tibi, Jōva, \\q2 quī tuā in mē clēmentiā mīrificē ūsus sīs in urbe mūnītā,
 Ps.31.22	quī cum ego in rērum meārum trepidātiōne putārem mē ab oculōrum tuōrum cōnspectū esse rejectum, tamen meam supplicem vōcem ā mē implōrātus exaudīstī.	q1	quī cum ego in rērum meārum trepidātiōne putārem \\q2 mē ab oculōrum tuōrum cōnspectū esse rejectum, \\q1 tamen meam supplicem vōcem ā mē implōrātus exaudīstī.
@@ -454,7 +454,7 @@ Ps.32.6	Hanc ob rem tē piī omnēs tempestīvē precābuntur; itaque quantumvī
 Ps.32.7	Tū mihi latebra es, quī mē in rēbus adversīs tuēris, et līberātiōnis ovātiōne circumfundis. Sēla.	q1	Tū mihi latebra es, \\q2 quī mē in rēbus adversīs tuēris, \\q2 et līberātiōnis ovātiōne circumfundis. Sēla.
 Ps.32.8	Ērudiam vōs, et quā viā vōbīs sit eundum, ostendam, vōbīs oculō meō cōnsulēns.	q1	Ērudiam vōs, et quā viā vōbīs sit eundum, ostendam, \\q2 vōbīs oculō meō cōnsulēns.
 Ps.32.9	Nōlīte similēs esse equīs aut mūlīs, ratiōne carentibus, quōrum māxillæ frēnīs sunt et lupātīs coercendæ, nē quem invādant.	q1	Nōlīte similēs esse equīs aut mūlīs, \\q2 ratiōne carentibus, \\q1 quōrum māxillæ frēnīs sunt et lupātīs coercendæ, \\q2 nē quem invādant.
-Ps.32.10	Multīs dolōribus adficientur impiī; quī vērō Jōvæ cōnfīdunt, iī benignitāte circumfundentur.	q1	Multīs dolōribus adficientur impiī; \\q2 quī vērō Jōvæ cōnfīdunt, iī benignitāte circumfundentur.
+Ps.32.10	Multīs dolōribus afficientur impiī; quī vērō Jōvæ cōnfīdunt, iī benignitāte circumfundentur.	q1	Multīs dolōribus afficientur impiī; \\q2 quī vērō Jōvæ cōnfīdunt, iī benignitāte circumfundentur.
 Ps.32.11	Gaudēte in Jōvā, et exsultāte, jūstī; ovāte, omnēs probæ mentis hominēs.	b q1	Gaudēte in Jōvā, et exsultāte, jūstī; \\q2 ovāte, omnēs probæ mentis hominēs.
 Ps.33.0	Dāvīdis cantiō.		Dāvīdis cantiō.
 Ps.33.1	Ovāte, jūstī, in Jōvā; probōs decet laudātiō.	q1	Ovāte, jūstī, in Jōvā; \\q2 probōs decet laudātiō.
@@ -466,7 +466,7 @@ Ps.33.6	Ad Jōvæ dictum factī sunt cælī, et ad ejusdem ōris spīritum omnē
 Ps.33.7	Is maris aquās quasi in cumulum acervāvit, undīs in cellās conditīs.	q1	Is maris aquās quasi in cumulum acervāvit, \\q2 undīs in cellās conditīs.
 Ps.33.8	Ergō Jōvam metuant omnēs terræ, hunc omnēs reformīdent habitātōrēs orbis.	b q1	Ergō Jōvam metuant omnēs terræ, \\q2 hunc omnēs reformīdent habitātōrēs orbis.
 Ps.33.9	Nam quod ipse dīcit, id fit; quod jubet, exsistit.	q1	Nam quod ipse dīcit, id fit; \\q2 quod jubet, exsistit.
-Ps.33.10	Jōva gentium cōnsilia dissolvit, populōrum cōnātūs reddit inritōs.	b q1	Jōva gentium cōnsilia dissolvit, \\q2 populōrum cōnātūs reddit inritōs.
+Ps.33.10	Jōva gentium cōnsilia dissolvit, populōrum cōnātūs reddit irritōs.	b q1	Jōva gentium cōnsilia dissolvit, \\q2 populōrum cōnātūs reddit irritōs.
 Ps.33.11	Jōvæ cōnsilium in sempiternum; Jōvæ mentis cōgitāta in aliās atque aliās dūrant ætātēs.	q1	Jōvæ cōnsilium in sempiternum; \\q2 Jōvæ mentis cōgitāta in aliās atque aliās dūrant ætātēs.
 Ps.33.12	Fēlīx est nātiō, cujus Jōva Deus est; populus, quem ille sibi possidendum dēlēgit.	q1	Fēlīx est nātiō, cujus Jōva Deus est; \\q2 populus, quem ille sibi possidendum dēlēgit.
 Ps.33.13	Dē cælīs dēspectāns, Jōva cernit omne genus hominum.	b q1	Dē cælīs dēspectāns, Jōva \\q2 cernit omne genus hominum.
@@ -497,11 +497,11 @@ Ps.34.14	Abstinē ā malō, et fac bene; studē pācī, eamque sequere.	q1	Absti
 Ps.34.15	Habet Jōva intentōs oculōs in jūstōs et aurēs ad eōrum implōrātiōnem.	q1	Habet Jōva intentōs oculōs in jūstōs \\q2 et aurēs ad eōrum implōrātiōnem.
 Ps.34.16	Habet Jōva intentam in maleficōs faciem, ut eōrum memoriam ex terrīs exstirpet.	q1	Habet Jōva intentam in maleficōs faciem, \\q2 ut eōrum memoriam ex terrīs exstirpet.
 Ps.34.17	Illōs invocantēs exaudit Jōva, et ex omnibus ēripit angustiīs.	b q1	Illōs invocantēs exaudit Jōva, \\q2 et ex omnibus ēripit angustiīs.
-Ps.34.18	Adest Jōva mente frāctīs, et animō adflīctōs cōnservat.	q1	Adest Jōva mente frāctīs, \\q2 et animō adflīctōs cōnservat.
+Ps.34.18	Adest Jōva mente frāctīs, et animō afflīctōs cōnservat.	q1	Adest Jōva mente frāctīs, \\q2 et animō afflīctōs cōnservat.
 Ps.34.19	Quamvīs multa sint jūstōrum mala, ex omnibus eōs Jōva līberat,	b q1	Quamvīs multa sint jūstōrum mala, \\q2 ex omnibus eōs Jōva līberat,
 Ps.34.20	eōrum membra omnia sīc servāns, ut eōrum nūllum frangātur.	q1	eōrum membra omnia sīc servāns, \\q2 ut eōrum nūllum frangātur.
 Ps.34.21	Perimet improbitās impiōs, et ēvertentur jūstōrum inimīcī.	b q1	Perimet improbitās impiōs, \\q2 et ēvertentur jūstōrum inimīcī.
-Ps.34.22	Adseret suōrum animam Jōva, nec quisquam ēvertētur eōrum, quī habent in eō fīdūciam.	q1	Adseret suōrum animam Jōva, \\q2 nec quisquam ēvertētur eōrum, quī habent in eō fīdūciam.
+Ps.34.22	Asseret suōrum animam Jōva, nec quisquam ēvertētur eōrum, quī habent in eō fīdūciam.	q1	Asseret suōrum animam Jōva, \\q2 nec quisquam ēvertētur eōrum, quī habent in eō fīdūciam.
 Ps.35.0	Dāvīdis.		Dāvīdis.
 Ps.35.1	Contende, Jōva, cum iīs, quī contendunt mēcum; pugnā cum meīs oppugnātōribus.	q1	Contende, Jōva, cum iīs, quī contendunt mēcum; \\q2 pugnā cum meīs oppugnātōribus.
 Ps.35.2	Cape clipeum scūtumque, et mihi surge in auxilium.	q1	Cape clipeum scūtumque, \\q2 et mihi surge in auxilium.
@@ -515,7 +515,7 @@ Ps.35.9	Tum meus animus in Jōvā exsultābit, Jōvæ dēfēnsiōne lætus.	b q1
 Ps.35.10	Omnia mea membra sīc dīcent: “Ō Jōva, quis tibi pār est? Quī inopēs ā potentiōribus, inopēs et pauperēs ab ipsōrum tuēre dēprædātōribus.”	q1	Omnia mea membra sīc dīcent: \\q2 “Ō Jōva, quis tibi pār est? \\q1 Quī inopēs ā potentiōribus, \\q2 inopēs et pauperēs ab ipsōrum tuēre dēprædātōribus.”
 Ps.35.11	Surgunt testēs injūriī, quæ ignōrō, eōrum mē postulantēs.	b q1	Surgunt testēs injūriī, \\q2 quæ ignōrō, eōrum mē postulantēs.
 Ps.35.12	Mihi malum prō bonō reddunt, ut mē vītā orbent.	q1	Mihi malum prō bonō reddunt, \\q2 ut mē vītā orbent.
-Ps.35.13	Atque mihi, ægrōtantibus iīs, vestis erat centō; adflīctābam mē ipsum jejūniō, precēs in sinū meō iterāns.	q1	Atque mihi, ægrōtantibus iīs, vestis erat centō; \\q1 adflīctābam mē ipsum jejūniō, \\q2 precēs in sinū meō iterāns.
+Ps.35.13	Atque mihi, ægrōtantibus iīs, vestis erat centō; afflīctābam mē ipsum jejūniō, precēs in sinū meō iterāns.	q1	Atque mihi, ægrōtantibus iīs, vestis erat centō; \\q1 afflīctābam mē ipsum jejūniō, \\q2 precēs in sinū meō iterāns.
 Ps.35.14	Perinde ac sī meus necessārius aut frāter esset, sīc mē gerēbam; tamquam in māternō fūnere pullātus atque dējectus.	q1	Perinde ac sī meus necessārius aut frāter esset, \\q2 sīc mē gerēbam; \\q1 tamquam in māternō fūnere pullātus \\q2 atque dējectus.
 Ps.35.15	At illī in meō cāsū gaudent, et coeunt; coeunt in mē nec opīnantem mutilī, sine intermissiōne prōscindentēs,	q1	At illī in meō cāsū gaudent, \\q2 et coeunt; \\q1 coeunt in mē nec opīnantem mutilī, \\q2 sine intermissiōne prōscindentēs,
 Ps.35.16	et impūrōrum hēluōnum rītū dentibus in mē strīdentēs.	q1	et impūrōrum hēluōnum rītū dentibus in mē strīdentēs.
@@ -530,7 +530,7 @@ Ps.35.24	Jūdicā mē prō tuā jūstitiā, Jōva mī Deus, et effice, nē dē m
 Ps.35.25	nē sīc cum animīs suīs cōgitent sē vōtī compotēs esse, jactantēs mē ā sē dēvorātum.	q1	nē sīc cum animīs suīs cōgitent \\q2 sē vōtī compotēs esse, \\q1 jactantēs mē ā sē dēvorātum.
 Ps.35.26	Pudeat ignōminiōsē eōs, quī meō malō gaudent; pudōre et turpitūdine circumfundantur, quī contrā mē īnsolēscunt.	b q1	Pudeat ignōminiōsē eōs, \\q2 quī meō malō gaudent; \\q1 pudōre et turpitūdine circumfundantur, \\q2 quī contrā mē īnsolēscunt.
 Ps.35.27	Ovent et gaudeant innocentiæ meæ cupidī, semper dictitantēs magnificandum esse Jōvam, cui suī cultōris salūs placeat.	q1	Ovent et gaudeant innocentiæ meæ cupidī, \\q1 semper dictitantēs magnificandum esse Jōvam, \\q2 cui suī cultōris salūs placeat.
-Ps.35.28	Et mea lingua tuam jūstitiam, tuās meditābitur adsiduē laudēs.	b q1	Et mea lingua tuam jūstitiam, \\q2 tuās meditābitur adsiduē laudēs.
+Ps.35.28	Et mea lingua tuam jūstitiam, tuās meditābitur assiduē laudēs.	b q1	Et mea lingua tuam jūstitiam, \\q2 tuās meditābitur assiduē laudēs.
 Ps.36.0	Præcinendum cultōris Jōvæ Dāvīdis.		Præcinendum cultōris Jōvæ Dāvīdis.
 Ps.36.1	Impiī perversitās mihi penitus in mente loquitur eum nūllam ob oculōs habēre prōpositam religiōnem.	q1	Impiī perversitās mihi penitus in mente loquitur \\q2 eum nūllam ob oculōs habēre prōpositam religiōnem.
 Ps.36.2	Adeō ipse sibi blandītur et placet, ut ejus vitia reperiantur odiōsa.	q1	Adeō ipse sibi blandītur et placet, \\q2 ut ejus vitia reperiantur odiōsa.
@@ -542,7 +542,7 @@ Ps.36.7	Tam excellentī præditus es clēmentiā, Deus, ut hominum genus in āl�
 Ps.36.8	tuæ domūs ūbertāte circumfluat, eōs tē tuārum flūmine dēliciārum perfundente.	q1	tuæ domūs ūbertāte circumfluat, \\q2 eōs tē tuārum flūmine dēliciārum perfundente.
 Ps.36.9	Nam tē penes est vītæ fōns, et in lūmine tuō lūmen vidēmus.	q1	Nam tē penes est vītæ fōns, \\q2 et in lūmine tuō lūmen vidēmus.
 Ps.36.10	Extende tuam clēmentiam in eōs, quī tē nōrunt, jūstitiam in probæ mentis hominēs.	b q1	Extende tuam clēmentiam in eōs, quī tē nōrunt, \\q2 jūstitiam in probæ mentis hominēs.
-Ps.36.11	Nē mē superbōrum pēs adgrediātur, nē manus vexet impiōrum.	q1	Nē mē superbōrum pēs adgrediātur, \\q2 nē manus vexet impiōrum.
+Ps.36.11	Nē mē superbōrum pēs aggrediātur, nē manus vexet impiōrum.	q1	Nē mē superbōrum pēs aggrediātur, \\q2 nē manus vexet impiōrum.
 Ps.36.12	Eō dēlābantur maleficī, sīc agitātī, ut surgere nōn possint.	q1	Eō dēlābantur maleficī, \\q2 sīc agitātī, ut surgere nōn possint.
 Ps.37.0	Dāvīdis.		Dāvīdis.
 Ps.37.1	Nōlī propter malōs tē torquēre, nōlī maleficīs invidēre.	q1	Nōlī propter malōs tē torquēre, \\q2 nōlī maleficīs invidēre.
@@ -591,13 +591,13 @@ Ps.38.2	Nam mihi tua tēla īnfīxa sunt, tua mē urget manus.	q1	Nam mihi tua t
 Ps.38.3	Nihil est sānum in meō corpore, tanta est tua sævitia; nihil est in meīs membrīs illæsum, propter peccātum meum.	b q1	Nihil est sānum in meō corpore, \\q2 tanta est tua sævitia; \\q1 nihil est in meīs membrīs illæsum, \\q2 propter peccātum meum.
 Ps.38.4	Nam mea dēlicta, meum supergressa caput, mē quasi grave quoddam onus opprimunt.	q1	Nam mea dēlicta, meum supergressa caput, \\q2 mē quasi grave quoddam onus opprimunt.
 Ps.38.5	Putridæ fœtent vomicæ meæ, propter meam īnsāniam.	q1	Putridæ fœtent vomicæ meæ, \\q2 propter meam īnsāniam.
-Ps.38.6	Adflīgor et dēprimor vehementer, adsiduē pullātus incēdēns.	q1	Adflīgor et dēprimor vehementer, \\q2 adsiduē pullātus incēdēns.
+Ps.38.6	Afflīgor et dēprimor vehementer, assiduē pullātus incēdēns.	q1	Afflīgor et dēprimor vehementer, \\q2 assiduē pullātus incēdēns.
 Ps.38.7	Nam īlia mea plēna sunt fœditāte, nec quidquam est sānum in meō corpore.	q1	Nam īlia mea plēna sunt fœditāte, \\q2 nec quidquam est sānum in meō corpore.
 Ps.38.8	Vehementer ēnervor et atteror, præ animī ægrimōniā congemīscēns.	q1	Vehementer ēnervor et atteror, \\q2 præ animī ægrimōniā congemīscēns.
 Ps.38.9	Domine, quid omnīnō cupiam, tibi perspicuum est; quid suspīrem, nōn tē præterit.	b q1	Domine, quid omnīnō cupiam, tibi perspicuum est; \\q2 quid suspīrem, nōn tē præterit.
 Ps.38.10	Cor mihi palpitat, vīrēs mē dēficiunt, adeō ut nē oculōs quidem, nēdum lūmen habeam.	q1	Cor mihi palpitat, vīrēs mē dēficiunt, \\q2 adeō ut nē oculōs quidem, nēdum lūmen habeam.
 Ps.38.11	Amīcī necessāriīque meī ā meō vulnere absistunt; meī propinquī procul abstant.	q1	Amīcī necessāriīque meī ā meō vulnere absistunt; \\q2 meī propinquī procul abstant.
-Ps.38.12	Quī vērō meæ necī student, īnsidiās tendunt, quī mihi malum cupiunt, scelerātē dēlīberant, et fraudēs adsiduē comminīscuntur.	q1	Quī vērō meæ necī student, īnsidiās tendunt, \\q2 quī mihi malum cupiunt, scelerātē dēlīberant, \\q2 et fraudēs adsiduē comminīscuntur.
+Ps.38.12	Quī vērō meæ necī student, īnsidiās tendunt, quī mihi malum cupiunt, scelerātē dēlīberant, et fraudēs assiduē comminīscuntur.	q1	Quī vērō meæ necī student, īnsidiās tendunt, \\q2 quī mihi malum cupiunt, scelerātē dēlīberant, \\q2 et fraudēs assiduē comminīscuntur.
 Ps.38.13	At ego nōn magis quam surdus audiō, neque magis hīscō quam mūtus.	b q1	At ego nōn magis quam surdus audiō, \\q2 neque magis hīscō quam mūtus.
 Ps.38.14	Sumque, perinde ac sī quis nōn audiat, nec in ōre cōnfūtātiōnem habeat.	q1	Sumque, perinde ac sī quis nōn audiat, \\q2 nec in ōre cōnfūtātiōnem habeat.
 Ps.38.15	Etenim in tē, Jōva, spem habeō, cui tū respondē, Domine, mī Deus.	q1	Etenim in tē, Jōva, spem habeō, \\q2 cui tū respondē, Domine, mī Deus.
@@ -626,7 +626,7 @@ Ps.40.0	Præcinenda Dāvīdis cantiō.		Præcinenda Dāvīdis cantiō.
 Ps.40.1	Jōvam spērāvī, et mihi flexus est, meamque exaudīvit implōrātiōnem.	q1	Jōvam spērāvī, \\q2 et mihi flexus est, meamque exaudīvit implōrātiōnem.
 Ps.40.2	Et mē ex horridā vorāgine, ex cænōsō lutō extrāxit, meōsque pedēs in rūpem ēvēxit, meōs gressūs cōnfirmāns,	q1	Et mē ex horridā vorāgine, \\q2 ex cænōsō lutō extrāxit, \\q1 meōsque pedēs in rūpem ēvēxit, \\q2 meōs gressūs cōnfirmāns,
 Ps.40.3	et ōrī meō carmen novum suppeditāvit, Deī nostrī laudātiōnem. Quō vīsō, multī Jōvam verēbuntur, eī cōnfīdentēs.	q1	et ōrī meō carmen novum suppeditāvit, \\q2 Deī nostrī laudātiōnem. \\q1 Quō vīsō, multī Jōvam verēbuntur, \\q2 eī cōnfīdentēs.
-Ps.40.4	Beātus homō, quī conlocat in Jōvā suam fīdūciam, nec in adrogantēs falsīque sectātōrēs intuētur.	b q1	Beātus homō, \\q2 quī conlocat in Jōvā suam fīdūciam, \\q1 nec in adrogantēs falsīque sectātōrēs intuētur.
+Ps.40.4	Beātus homō, quī collocat in Jōvā suam fīdūciam, nec in arrogantēs falsīque sectātōrēs intuētur.	b q1	Beātus homō, \\q2 quī collocat in Jōvā suam fīdūciam, \\q1 nec in arrogantēs falsīque sectātōrēs intuētur.
 Ps.40.5	Tam multa facis tū, Jōva, mī Deus, ut tua ergā nōs mīrācula atque cōgitāta sint inæstimābilia, adeō ut mihi, dē tē prædicāre et loquī volentī, occurrant innumera.	q1	Tam multa facis tū, Jōva, mī Deus, \\q2 ut tua ergā nōs mīrācula atque cōgitāta sint inæstimābilia, \\q1 adeō ut mihi, dē tē prædicāre et loquī volentī, \\q2 occurrant innumera.
 Ps.40.6	Sacrificium et fertum tibi nōn placet: aurem mihi vellis tē victimās et piācula nōn postulāre.	b q1	Sacrificium et fertum tibi nōn placet: \\q2 aurem mihi vellis \\q1 tē victimās et piācula nōn postulāre.
 Ps.40.7	Ergō ita dīcō: “Ēn adsum, mēcum scrīptum librī volūmen ferēns.	q1	Ergō ita dīcō: “Ēn adsum, \\q2 mēcum scrīptum librī volūmen ferēns.
@@ -653,12 +653,12 @@ Ps.41.9	Quīn etiam meus amīcus, cui fīdēbam, meus convīctor calce mē petit
 Ps.41.10	Tū vērō, Jōva, miserēre meī, et mē sīc attolle, ut illīs merita rependam.	b q1	Tū vērō, Jōva, miserēre meī, et mē sīc attolle, \\q2 ut illīs merita rependam.
 Ps.41.11	Hinc intellegō tē mihi favēre, quod dē mē nōn triumphat inimīcus meus.	q1	Hinc intellegō tē mihi favēre, \\q2 quod dē mē nōn triumphat inimīcus meus.
 Ps.41.12	Quodque mē tuēris incolumem, et in tuō cōnspectū cōnstituis in perpetuum.	q1	Quodque mē tuēris incolumem, \\q2 et in tuō cōnspectū cōnstituis in perpetuum.
-Ps.41.13	Conlaudētur Jōva Deus Isrāēlītārum, per omnem æternitātem, etiam atque etiam.	b q1	Conlaudētur Jōva Deus Isrāēlītārum, \\q2 per omnem æternitātem, \\q1 etiam atque etiam.
+Ps.41.13	Collaudētur Jōva Deus Isrāēlītārum, per omnem æternitātem, etiam atque etiam.	b q1	Collaudētur Jōva Deus Isrāēlītārum, \\q2 per omnem æternitātem, \\q1 etiam atque etiam.
 Ps.42.0	Præcinenda īnstitūtiō Cōrānidārum.		Præcinenda īnstitūtiō Cōrānidārum.
 Ps.42.1	Quemadmodum cerva mūgit ad aquæ rīvōs, sīc meus animus mūgit ad tē, Deus.	q1	Quemadmodum cerva mūgit ad aquæ rīvōs, \\q2 sīc meus animus mūgit ad tē, Deus.
 Ps.42.2	Sitit meus animus Deum; ad immortālem Deum quandō veniam, et in Deī præsentiā compārēbō?	q1	Sitit meus animus Deum; \\q2 ad immortālem Deum quandō veniam, et in Deī præsentiā compārēbō?
 Ps.42.3	Lacrimīs pāscor diēs atque noctēs, dum hoc mihi cotīdiē objicitur: “Ubi est Deus tuus?”	q1	Lacrimīs pāscor diēs atque noctēs, \\q1 dum hoc mihi cotīdiē objicitur: \\q2 “Ubi est Deus tuus?”
-Ps.42.4	Equidem hæc, animī meī adfectiōnem apud mē effundēns, recordor: solitum mē illīs numerōsē præīre ad fānum, cum lætā vōce laudumque celebrātiōne, turbā fēstum agente.	q1	Equidem hæc, animī meī adfectiōnem apud mē effundēns, recordor: \\q2 solitum mē illīs numerōsē præīre ad fānum, \\q1 cum lætā vōce laudumque celebrātiōne, \\q2 turbā fēstum agente.
+Ps.42.4	Equidem hæc, animī meī affectiōnem apud mē effundēns, recordor: solitum mē illīs numerōsē præīre ad fānum, cum lætā vōce laudumque celebrātiōne, turbā fēstum agente.	q1	Equidem hæc, animī meī affectiōnem apud mē effundēns, recordor: \\q2 solitum mē illīs numerōsē præīre ad fānum, \\q1 cum lætā vōce laudumque celebrātiōne, \\q2 turbā fēstum agente.
 Ps.42.5	Quid tē abjicis, anime mī, et in mē turbāris? Spem habē in Deō, quem adhūc celebrābō, præsentem cōnsecūtus ab eō salūtem.	b q1	Quid tē abjicis, anime mī, \\q2 et in mē turbāris? \\q1 Spem habē in Deō, quem adhūc celebrābō, \\q2 præsentem cōnsecūtus ab eō salūtem.
 Ps.42.6	Ō mī Deus, in mē sē dējicit meus animus, ideōque tuī meminī in regiōne Jordānēnsī, et Hermōne, monte exiguō.	b q1	Ō mī Deus, in mē sē dējicit meus animus, \\q2 ideōque tuī meminī in regiōne Jordānēnsī, \\q1 et Hermōne, monte exiguō.
 Ps.42.7	Unda undam invītat, sonantibus tuīs torrentibus; omnēs mē tuæ impressiōnēs et flūctūs obruunt.	q1	Unda undam invītat, \\q2 sonantibus tuīs torrentibus; \\q1 omnēs mē tuæ impressiōnēs et flūctūs obruunt.
@@ -673,20 +673,20 @@ Ps.43.4	Et accēdam ad āram dīvīnam, ad Deum, meæ voluptātis dēliciās, t�
 Ps.43.5	Quid tē dējicis, anime mī? aut quid in mē turbāris? Spem habē in Deō, quem adhūc celebrātūrus sum, meum præsentem servātōrem atque Deum.	b q1	Quid tē dējicis, anime mī? \\q2 aut quid in mē turbāris? \\q1 Spem habē in Deō, quem adhūc celebrātūrus sum, \\q2 meum præsentem servātōrem atque Deum.
 Ps.44.0	Præcinenda Cōrānidārum īnstitūtiō.		Præcinenda Cōrānidārum īnstitūtiō.
 Ps.44.1	Deus, audītiōne et majōrum nostrōrum narrātiōne accēpimus, quāle tū opus ōlim eōrum temporibus patrāverīs,	q1	Deus, audītiōne \\q2 et majōrum nostrōrum narrātiōne accēpimus, \\q1 quāle tū opus ōlim eōrum temporibus patrāverīs,
-Ps.44.2	quī eōs, expulsīs tuā manū gentibus, cōnsēverīs, cēterīsque nātiōnibus malō adfectīs immīserīs.	q1	quī eōs, expulsīs tuā manū gentibus, cōnsēverīs, \\q2 cēterīsque nātiōnibus malō adfectīs immīserīs.
+Ps.44.2	quī eōs, expulsīs tuā manū gentibus, cōnsēverīs, cēterīsque nātiōnibus malō affectīs immīserīs.	q1	quī eōs, expulsīs tuā manū gentibus, cōnsēverīs, \\q2 cēterīsque nātiōnibus malō affectīs immīserīs.
 Ps.44.3	Neque enim suīs armīs quæsīvēre terram, neque suī iīs lacertī peperēre victōriam; sed tua dextra, tuum bracchium, tuī vultūs lūmen, quod iīs favēbās.	q1	Neque enim suīs armīs quæsīvēre terram, \\q2 neque suī iīs lacertī peperēre victōriam; \\q1 sed tua dextra, \\q2 tuum bracchium, tuī vultūs lūmen, \\q2 quod iīs favēbās.
-Ps.44.4	Tū rēx noster es, ō Deus; adfice victōriā Jācōbēōs.	b q1	Tū rēx noster es, ō Deus; \\q2 adfice victōriā Jācōbēōs.
+Ps.44.4	Tū rēx noster es, ō Deus; affice victōriā Jācōbēōs.	b q1	Tū rēx noster es, ō Deus; \\q2 affice victōriā Jācōbēōs.
 Ps.44.5	Per tē nostrōs prōflīgāmus hostēs; per tuum nōmen pessundamus adversāriōs.	q1	Per tē nostrōs prōflīgāmus hostēs; \\q2 per tuum nōmen pessundamus adversāriōs.
 Ps.44.6	Nōn enim arcubus nostrīs cōnfīdimus, nōn nōs nostrī dēfendunt ēnsēs.	q1	Nōn enim arcubus nostrīs cōnfīdimus, \\q2 nōn nōs nostrī dēfendunt ēnsēs.
 Ps.44.7	Sed tū nōs ab hostibus dēfendis, ōsōrēsque nostrōs fœdē frūstrāris.	q1	Sed tū nōs ab hostibus dēfendis, \\q2 ōsōrēsque nostrōs fœdē frūstrāris.
 Ps.44.8	In Deō nōs semper jactāmus, tuum nōmen celebrantēs perpetuō. Sēla.	q1	In Deō nōs semper jactāmus, \\q2 tuum nōmen celebrantēs perpetuō. Sēla.
-Ps.44.9	Atquī tū nōs repulsōs adficis ignōminiā, neque cum nostrīs cōpiīs ēgrederis.	b q1	Atquī tū nōs repulsōs adficis ignōminiā, \\q2 neque cum nostrīs cōpiīs ēgrederis.
+Ps.44.9	Atquī tū nōs repulsōs afficis ignōminiā, neque cum nostrīs cōpiīs ēgrederis.	b q1	Atquī tū nōs repulsōs afficis ignōminiā, \\q2 neque cum nostrīs cōpiīs ēgrederis.
 Ps.44.10	Nōs hostī vertere terga cōgis, ab ōsōribus nostrīs dīripiendōs.	q1	Nōs hostī vertere terga cōgis, \\q2 ab ōsōribus nostrīs dīripiendōs.
 Ps.44.11	Nōs prō comedendīs ovibus habēs, per cēterās gentēs dissipātōs.	q1	Nōs prō comedendīs ovibus habēs, \\q2 per cēterās gentēs dissipātōs.
 Ps.44.12	Tuōs sine ūllā ūtilitāte vēndidistī, nihil ex eōrum pretiō auctus.	q1	Tuōs sine ūllā ūtilitāte vēndidistī, \\q2 nihil ex eōrum pretiō auctus.
 Ps.44.13	Nōs vīcīnōrum probrīs, fīnitimōrum dērīsiōnī et lūdibriīs exposuistī.	b q1	Nōs vīcīnōrum probrīs, \\q2 fīnitimōrum dērīsiōnī et lūdibriīs exposuistī.
 Ps.44.14	Nōs gentium dictēriīs, nātiōnum sannīs objēcistī.	q1	Nōs gentium dictēriīs, \\q2 nātiōnum sannīs objēcistī.
-Ps.44.15	Adsiduē nōbīs obversātur nostra turpitūdō, vultūsque pudōre vēlāmur,	q1	Adsiduē nōbīs obversātur nostra turpitūdō, \\q2 vultūsque pudōre vēlāmur,
+Ps.44.15	Assiduē nōbīs obversātur nostra turpitūdō, vultūsque pudōre vēlāmur,	q1	Assiduē nōbīs obversātur nostra turpitūdō, \\q2 vultūsque pudōre vēlāmur,
 Ps.44.16	propter maledicōrum convīciātōrumque vōcēs, propter hostēs et īnfestōs.	q1	propter maledicōrum convīciātōrumque vōcēs, \\q2 propter hostēs et īnfestōs.
 Ps.44.17	Hæc omnia patientēs, nōn tamen tuī sumus immemorēs, fœdusve tuum violāmus.	b q1	Hæc omnia patientēs, \\q2 nōn tamen tuī sumus immemorēs, \\q2 fœdusve tuum violāmus.
 Ps.44.18	Nōn mentibus retrōcēdimus, aut gressibus dē viīs tuīs dēflectimus,	q1	Nōn mentibus retrōcēdimus, \\q2 aut gressibus dē viīs tuīs dēflectimus,
@@ -755,7 +755,7 @@ Ps.48.13	Advertite animum ad ejus prōpugnāculum, notāte ejus arcēs, ut hæc 
 Ps.48.14	Nam Deus hic, Deus noster est sempiternus, perpetuō rēctūrus nōs.	q1	Nam Deus hic, Deus noster est sempiternus, \\q2 perpetuō rēctūrus nōs.
 Ps.49.0	Præcinenda cantiō Cōrānidārum.		Præcinenda cantiō Cōrānidārum.
 Ps.49.1	Audīte hoc, nātiōnēs omnēs; attendite, omnēs orbis incolæ,	q1	Audīte hoc, nātiōnēs omnēs; \\q2 attendite, omnēs orbis incolæ,
-Ps.49.2	obscūrī juxtā ac inlūstrēs, dīvitēs æquē ac pauperēs:	q1	obscūrī juxtā ac inlūstrēs, \\q2 dīvitēs æquē ac pauperēs:
+Ps.49.2	obscūrī juxtā ac illūstrēs, dīvitēs æquē ac pauperēs:	q1	obscūrī juxtā ac illūstrēs, \\q2 dīvitēs æquē ac pauperēs:
 Ps.49.3	ōre docta ēloquar, prūdenter ā mente cōgitāta.	q1	ōre docta ēloquar, \\q2 prūdenter ā mente cōgitāta.
 Ps.49.4	Aurēs intendam sententiīs, pandēns ænigma meum citharā.	q1	Aurēs intendam sententiīs, \\q2 pandēns ænigma meum citharā.
 Ps.49.5	Cūr metuam malōrum temporibus, circumstante mē meōrum pœnā calcāneōrum?	b q1	Cūr metuam malōrum temporibus, \\q2 circumstante mē meōrum pœnā calcāneōrum?
@@ -790,7 +790,7 @@ Ps.50.12	Quod sī ēsurīrem, nōn id tibi dīcerem, meus cum sit mundus et quid
 Ps.50.13	Scīlicet taurīnā carne vēscar, aut hircīnum bibam sanguinem?	q1	Scīlicet taurīnā carne vēscar, \\q2 aut hircīnum bibam sanguinem?
 Ps.50.14	Sacrificā Deō grātiīs agendīs, et solve suprēmō tua vōta.	q1	Sacrificā Deō grātiīs agendīs, \\q2 et solve suprēmō tua vōta.
 Ps.50.15	Tum mē rērum adversārum tempore invocātō; et ego tē ita dēfendam, ut tū mē honōrēs.”	q1	Tum mē rērum adversārum tempore invocātō; \\q2 et ego tē ita dēfendam, ut tū mē honōrēs.”
-Ps.50.16	Impium autem sīc adloquētur Deus: “Quōrsum tū mea narrās īnstitūta, meumque fœdus in ōre habēs,	b q1	Impium autem sīc adloquētur Deus: \\q2 “Quōrsum tū mea narrās īnstitūta, \\q2 meumque fœdus in ōre habēs,
+Ps.50.16	Impium autem sīc alloquētur Deus: “Quōrsum tū mea narrās īnstitūta, meumque fœdus in ōre habēs,	b q1	Impium autem sīc alloquētur Deus: \\q2 “Quōrsum tū mea narrās īnstitūta, \\q2 meumque fœdus in ōre habēs,
 Ps.50.17	cum disciplīnam exōsus, mea dicta post tergum rejiciās?	q1	cum disciplīnam exōsus, \\q2 mea dicta post tergum rejiciās?
 Ps.50.18	Sī fūrem cōnspexistī, curris cum eō; et cum adulterīs habēs commercium.	q1	Sī fūrem cōnspexistī, curris cum eō; \\q2 et cum adulterīs habēs commercium.
 Ps.50.19	Ōs tuum laxās ad malum, linguā fraudēs cōnflāns.	q1	Ōs tuum laxās ad malum, \\q2 linguā fraudēs cōnflāns.
@@ -815,7 +815,7 @@ Ps.51.13	Docēbō peccantēs tuās viās, ita ut nocentēs tibi reconcilientur.	
 Ps.51.14	Vindicā mē ā sanguine, Deus, Deus meæ salūtis; mea lingua tuam modulābitur jūstitiam.	b q1	Vindicā mē ā sanguine, Deus, \\q2 Deus meæ salūtis; \\q2 mea lingua tuam modulābitur jūstitiam.
 Ps.51.15	Domine, mea labia aperī, et ōs meum tuam laudem prædicābit.	q1	Domine, mea labia aperī, \\q2 et ōs meum tuam laudem prædicābit.
 Ps.51.16	Nōn enim sacrificiō dēlectāris, ut id exhibeam; nōn tibi acceptæ sunt victimæ.	q1	Nōn enim sacrificiō dēlectāris, ut id exhibeam; \\q2 nōn tibi acceptæ sunt victimæ.
-Ps.51.17	Dīvīna sacrificia sunt frāctus spīritus; frāctam adflīctamque mentem tū, Deus, nōn dēspicis.	q1	Dīvīna sacrificia sunt frāctus spīritus; \\q2 frāctam adflīctamque mentem tū, Deus, nōn dēspicis.
+Ps.51.17	Dīvīna sacrificia sunt frāctus spīritus; frāctam afflīctamque mentem tū, Deus, nōn dēspicis.	q1	Dīvīna sacrificia sunt frāctus spīritus; \\q2 frāctam afflīctamque mentem tū, Deus, nōn dēspicis.
 Ps.51.18	Benefac prō tuō favōre Sīōnī; cōnstrue mūrōs Hierosolymæ.	b q1	Benefac prō tuō favōre Sīōnī; \\q2 cōnstrue mūrōs Hierosolymæ.
 Ps.51.19	Tunc jūstīs sacrificiīs, victimīs et solidā rē dīvīnā dēlectābere; tunc immolābuntur ad āram tuam taurī.	q1	Tunc jūstīs sacrificiīs, \\q2 victimīs et solidā rē dīvīnā dēlectābere; \\q2 tunc immolābuntur ad āram tuam taurī.
 Ps.52.0	Præcinenda Dāvīdis īnstitūtiō, cum Dōēgus Idūmæus Saūlō nūntiātum īvisset Dāvīdem vēnisse ad Abimelechum.		Præcinenda Dāvīdis īnstitūtiō, cum Dōēgus Idūmæus Saūlō nūntiātum īvisset Dāvīdem vēnisse ad Abimelechum.
@@ -825,7 +825,7 @@ Ps.52.3	Malum quam bonum māvīs, falsa quam jūsta loquī. Sēla.	q1	Malum quam
 Ps.52.4	Amās omnem ōrātiōnem temerāriam, ō fraudulenta lingua.	q1	Amās omnem ōrātiōnem temerāriam, \\q2 ō fraudulenta lingua.
 Ps.52.5	Etiam tē Deus ēruet ad extrēmum; sublātumque et āvulsum ex tabernāculō, exstirpābit ex terrā vīvōrum. Sēla.	b q1	Etiam tē Deus ēruet ad extrēmum; \\q2 sublātumque et āvulsum ex tabernāculō, \\q2 exstirpābit ex terrā vīvōrum. Sēla.
 Ps.52.6	Quō vīsō territī jūstī, tē dērīdēbunt:	q1	Quō vīsō territī jūstī, \\q2 tē dērīdēbunt:
-Ps.52.7	“Ēn hominem, quī vīrēs suās in Deō nōn conlocābat, sed suārum dīvitiārum cōpiā frētus, suā nītēbātur prāvitāte.”	q1	“Ēn hominem, \\q2 quī vīrēs suās in Deō nōn conlocābat, \\q1 sed suārum dīvitiārum cōpiā frētus, \\q2 suā nītēbātur prāvitāte.”
+Ps.52.7	“Ēn hominem, quī vīrēs suās in Deō nōn collocābat, sed suārum dīvitiārum cōpiā frētus, suā nītēbātur prāvitāte.”	q1	“Ēn hominem, \\q2 quī vīrēs suās in Deō nōn collocābat, \\q1 sed suārum dīvitiārum cōpiā frētus, \\q2 suā nītēbātur prāvitāte.”
 Ps.52.8	At ego quasi virēns olea in Deī domō versābor, dīvīnā frētus clēmentiā in omnem ætātem.	b q1	At ego quasi virēns olea in Deī domō versābor, \\q2 dīvīnā frētus clēmentiā in omnem ætātem.
 Ps.52.9	Tēque, Deus, hujus reī auctōrem celebrābō perpetuō, in tuō tam mītī apud piōs tuōs nōmine spem habēns.	q1	Tēque, Deus, hujus reī auctōrem celebrābō perpetuō, \\q2 in tuō tam mītī apud piōs tuōs nōmine spem habēns.
 Ps.53.0	Præcinendum ad Mahalath Dāvīdis īnstitūtiō.		Præcinendum ad Mahalath Dāvīdis īnstitūtiō.
@@ -863,16 +863,16 @@ Ps.55.16	Ego Deum invocābō, mēque Jōva cōnservābit.	q1	Ego Deum invocābō
 Ps.55.17	Et vespere et māne et merīdiē quirītāns ōrābō, et meam vōcem exaudiet,	q1	Et vespere et māne et merīdiē quirītāns ōrābō, \\q2 et meam vōcem exaudiet,
 Ps.55.18	vītamque meam incolumem tūtābitur ā meīs oppugnātōribus: tam multī mihi adsunt.	q1	vītamque meam incolumem tūtābitur ā meīs oppugnātōribus: \\q2 tam multī mihi adsunt.
 Ps.55.19	Exaudiet Deus, eōsque opprimet is, quī manet æternus, Sēla, quōrum nūlla fīat mūtātiō, quīque Deum nihil revereantur.	q1	Exaudiet Deus, eōsque opprimet is, \\q2 quī manet æternus, Sēla, \\q1 quōrum nūlla fīat mūtātiō, \\q2 quīque Deum nihil revereantur.
-Ps.55.20	Ille quidem iīs manūs adfert, quī erant cum eō pācātī, sua pacta violāns.	b q1	Ille quidem iīs manūs adfert, quī erant cum eō pācātī, \\q2 sua pacta violāns.
+Ps.55.20	Ille quidem iīs manūs affert, quī erant cum eō pācātī, sua pacta violāns.	b q1	Ille quidem iīs manūs affert, quī erant cum eō pācātī, \\q2 sua pacta violāns.
 Ps.55.21	Et in ōre dulciōra būtȳrō habēns, in corde bellum gerit; verbīs ūtitur oleō molliōribus, cum sint spīcula.	q1	Et in ōre dulciōra būtȳrō habēns, \\q2 in corde bellum gerit; \\q1 verbīs ūtitur oleō molliōribus, \\q2 cum sint spīcula.
 Ps.55.22	Rejice tuum onus in Jōvam, quī tē fovēbit, numquam permissūrus jūstum labefactārī.	b q1	Rejice tuum onus in Jōvam, \\q2 quī tē fovēbit, \\q2 numquam permissūrus jūstum labefactārī.
 Ps.55.23	Tū vērō, Deus, illōs in foveam interitūs dētrūdēs; hominēs sanguināriī et fraudulentī ad ætātis suæ medium nōn prōvehentur, cum ego intereā tibi cōnfīdam.	q1	Tū vērō, Deus, illōs in foveam interitūs dētrūdēs; \\q1 hominēs sanguināriī et fraudulentī ad ætātis suæ medium nōn prōvehentur, \\q1 cum ego intereā tibi cōnfīdam.
 Ps.56.0	Præcinendum dē columbā procul mūtā Dāvīdis segmentum, cum eum Palæstīnī Gethæ cēpissent.		Præcinendum dē columbā procul mūtā Dāvīdis segmentum, cum eum Palæstīnī Gethæ cēpissent.
-Ps.56.1	Miserēre meī, Deus; nam mē opprimunt hominēs, adsiduē ācriter impugnantēs.	q1	Miserēre meī, Deus; \\q2 nam mē opprimunt hominēs, \\q2 adsiduē ācriter impugnantēs.
-Ps.56.2	Opprimunt adversāriī meī adsiduē; nam multī mē summā ope oppugnant.	q1	Opprimunt adversāriī meī adsiduē; \\q2 nam multī mē summā ope oppugnant.
+Ps.56.1	Miserēre meī, Deus; nam mē opprimunt hominēs, assiduē ācriter impugnantēs.	q1	Miserēre meī, Deus; \\q2 nam mē opprimunt hominēs, \\q2 assiduē ācriter impugnantēs.
+Ps.56.2	Opprimunt adversāriī meī assiduē; nam multī mē summā ope oppugnant.	q1	Opprimunt adversāriī meī assiduē; \\q2 nam multī mē summā ope oppugnant.
 Ps.56.3	Equidem meīs perīculōsīs temporibus tibi cōnfīdō.	b q1	Equidem meīs perīculōsīs temporibus tibi cōnfīdō.
 Ps.56.4	In Deō prōmissa laudābō; in Deō fīdūciam habēns, nōn metuam, nē quid mihi faciant mortālēs.	q1	In Deō prōmissa laudābō; \\q2 in Deō fīdūciam habēns, \\q1 nōn metuam, \\q2 nē quid mihi faciant mortālēs.
-Ps.56.5	Adsiduē meīs ratiōnibus negōtium exhibent, suās omnēs cōgitātiōnēs in meam perniciem cōnferentēs.	b q1	Adsiduē meīs ratiōnibus negōtium exhibent, \\q2 suās omnēs cōgitātiōnēs in meam perniciem cōnferentēs.
+Ps.56.5	Assiduē meīs ratiōnibus negōtium exhibent, suās omnēs cōgitātiōnēs in meam perniciem cōnferentēs.	b q1	Assiduē meīs ratiōnibus negōtium exhibent, \\q2 suās omnēs cōgitātiōnēs in meam perniciem cōnferentēs.
 Ps.56.6	Coeunt, dēlitēscunt, meōs calcēs observant, scīlicet meæ necis avidī.	q1	Coeunt, dēlitēscunt, \\q2 meōs calcēs observant, \\q2 scīlicet meæ necis avidī.
 Ps.56.7	Dējice, Deus, hominēs īrātōs, quī habent in nēquitiā perfugium.	q1	Dējice, Deus, hominēs īrātōs, \\q2 quī habent in nēquitiā perfugium.
 Ps.56.8	Tū, quī meās vagātiōnēs numerātās habēs, refer meās lacrimās in tuum sacculum, hoc est, in tuum commentārium.	b q1	Tū, quī meās vagātiōnēs numerātās habēs, \\q2 refer meās lacrimās in tuum sacculum, \\q2 hoc est, in tuum commentārium.
@@ -900,7 +900,7 @@ Ps.58.3	Dēflectunt impiī jam ab uterō; errant ab alvō mātris falsiloquī.	b
 Ps.58.4	Venēnum habent, quāle anguis venēnum est, quāle surdæ aspidis, quæ sibi aurem obtūrat,	q1	Venēnum habent, quāle anguis venēnum est, \\q2 quāle surdæ aspidis, quæ sibi aurem obtūrat,
 Ps.58.5	nē magī vōcem audiat, dīvīnī incantāmentōrum perītī.	q1	nē magī vōcem audiat, \\q2 dīvīnī incantāmentōrum perītī.
 Ps.58.6	Deus, ēlīde eōrum dentēs in ipsōrum ōre, leōnīnōs maxillārēs ēvelle, Jōva.	b q1	Deus, ēlīde eōrum dentēs in ipsōrum ōre, \\q2 leōnīnōs maxillārēs ēvelle, Jōva.
-Ps.58.7	Diffluant, ut aqua; accidat iīs, quod sagittās in inritum jaculantī,	q1	Diffluant, ut aqua; \\q2 accidat iīs, quod sagittās in inritum jaculantī,
+Ps.58.7	Diffluant, ut aqua; accidat iīs, quod sagittās in irritum jaculantī,	q1	Diffluant, ut aqua; \\q2 accidat iīs, quod sagittās in irritum jaculantī,
 Ps.58.8	quod līmācī in līmum abeuntī, quod mulieris abortuī, quī sōlem nōn vīdit.	q1	quod līmācī in līmum abeuntī, \\q2 quod mulieris abortuī, \\q2 quī sōlem nōn vīdit.
 Ps.58.9	Ac velutī sī cujus ollæ spīnās nōndum sēnserint, sīc illī tamquam crūdī per īram vexentur.	b q1	Ac velutī sī cujus ollæ spīnās nōndum sēnserint, \\q2 sīc illī tamquam crūdī per īram vexentur.
 Ps.58.10	Lætābuntur bonī vīsō suppliciō, suaque vestīgia in impiōrum sanguine lavābunt.	q1	Lætābuntur bonī vīsō suppliciō, \\q2 suaque vestīgia in impiōrum sanguine lavābunt.
@@ -946,23 +946,23 @@ Ps.61.6	Ætātem ætātī rēgis adjice, ut ejus annī perpetuentur sæculīs.	b
 Ps.61.7	Habitet æternum apud Deum, sub clēmentiæ fideīque custōdiā.	q1	Habitet æternum apud Deum, \\q2 sub clēmentiæ fideīque custōdiā.
 Ps.61.8	Ita tuum cantābō nōmen in perpetuum, meīs vōtīs cotīdiē solvendīs.	q1	Ita tuum cantābō nōmen in perpetuum, \\q2 meīs vōtīs cotīdiē solvendīs.
 Ps.62.0	Præcinenda Jedūthūnī cantiō Dāvīdis.		Præcinenda Jedūthūnī cantiō Dāvīdis.
-Ps.62.1	Sānē in Deō meus animus adquiēscit, ā quō Deō mea salūs pendet.	q1	Sānē in Deō meus animus adquiēscit, \\q2 ā quō Deō mea salūs pendet.
+Ps.62.1	Sānē in Deō meus animus acquiēscit, ā quō Deō mea salūs pendet.	q1	Sānē in Deō meus animus acquiēscit, \\q2 ā quō Deō mea salūs pendet.
 Ps.62.2	Sānē is meum nūmen et salūs est et ejusmodī mūnīmentum, ut nihil admodum commovear.	q1	Sānē is meum nūmen et salūs est \\q2 et ejusmodī mūnīmentum, \\q2 ut nihil admodum commovear.
 Ps.62.3	Quousque in mē injūriōsī eritis ūniversī, perimere mē cōnantēs, tamquam parietem inclīnantem, tamquam convulsam māceriam?	b q1	Quousque in mē injūriōsī eritis ūniversī, perimere mē cōnantēs, \\q1 tamquam parietem inclīnantem, \\q2 tamquam convulsam māceriam?
 Ps.62.4	Sānē dē mē dē statū dējiciendō cōnsultant; falsīque studiōsī ōre bene, pectore male precantur. Sēla.	q1	Sānē dē mē dē statū dējiciendō cōnsultant; \\q2 falsīque studiōsī ōre bene, \\q2 pectore male precantur. Sēla.
-Ps.62.5	Attamen in Deō adquiēsce, anime mī; nam in eō sita est mea spēs.	q1	Attamen in Deō adquiēsce, anime mī; \\q2 nam in eō sita est mea spēs.
+Ps.62.5	Attamen in Deō acquiēsce, anime mī; nam in eō sita est mea spēs.	q1	Attamen in Deō acquiēsce, anime mī; \\q2 nam in eō sita est mea spēs.
 Ps.62.6	Sānē is meum nūmen et salūs est et ejusmodī mūnīmentum, ut nōn commovear.	q1	Sānē is meum nūmen et salūs est \\q2 et ejusmodī mūnīmentum, ut nōn commovear.
 Ps.62.7	In Deō mea salūs est atque glōria; meæ potentiæ nūmen, mea fīdūcia in Deō est.	q1	In Deō mea salūs est atque glōria; \\q2 meæ potentiæ nūmen, mea fīdūcia in Deō est.
-Ps.62.8	Eī cōnfīdite omnī tempore, mortālēs; effundite apud eum vestrōs adfectūs, quī Deus est nostra fīdūcia. Sēla.	q1	Eī cōnfīdite omnī tempore, mortālēs; \\q2 effundite apud eum vestrōs adfectūs, \\q2 quī Deus est nostra fīdūcia. Sēla.
+Ps.62.8	Eī cōnfīdite omnī tempore, mortālēs; effundite apud eum vestrōs affectūs, quī Deus est nostra fīdūcia. Sēla.	q1	Eī cōnfīdite omnī tempore, mortālēs; \\q2 effundite apud eum vestrōs affectūs, \\q2 quī Deus est nostra fīdūcia. Sēla.
 Ps.62.9	Sānē adeō vāna rēs est genus hominum, adeō frīvolum quiddam est mortāle genus, ut sī simul in statērā pōnantur, sint ipsā vānitāte leviōrēs.	q1	Sānē adeō vāna rēs est genus hominum, \\q2 adeō frīvolum quiddam est mortāle genus, \\q1 ut sī simul in statērā pōnantur, \\q2 sint ipsā vānitāte leviōrēs.
-Ps.62.10	Nē cōnfīdite fraudibus et rapīnīs: nē vōs usque adeō vānōs præbēte: opēs sī adfluant, nē in eās animum intendite.	q1	Nē cōnfīdite fraudibus et rapīnīs: \\q2 nē vōs usque adeō vānōs præbēte: \\q1 opēs sī adfluant, \\q2 nē in eās animum intendite.
+Ps.62.10	Nē cōnfīdite fraudibus et rapīnīs: nē vōs usque adeō vānōs præbēte: opēs sī affluant, nē in eās animum intendite.	q1	Nē cōnfīdite fraudibus et rapīnīs: \\q2 nē vōs usque adeō vānōs præbēte: \\q1 opēs sī affluant, \\q2 nē in eās animum intendite.
 Ps.62.11	Ūnum prōnūntiat Deus, id quod ego nōn semel audīvī, Deī esse potentiam,	b q1	Ūnum prōnūntiat Deus, \\q2 id quod ego nōn semel audīvī, \\q1 Deī esse potentiam,
 Ps.62.12	tuamque, Domine, esse benignitātem, quī prō suō quemque factō remūnerēris.	q2	tuamque, Domine, esse benignitātem, \\q1 quī prō suō quemque factō remūnerēris.
 Ps.63.0	Dāvīdis cantiō, cum esset in silvīs Jūdææ.		Dāvīdis cantiō, cum esset in silvīs Jūdææ.
 Ps.63.1	Deus, quī meus es Deus, ego tē vigilanter requīrō, tē animō sitiō, tē ipsō corpore dēsīderō, in squālidā, torridā, sitīculōsāque terrā.	q1	Deus, quī meus es Deus, \\q2 ego tē vigilanter requīrō, \\q2 tē animō sitiō, \\q1 tē ipsō corpore dēsīderō, \\q2 in squālidā, torridā, sitīculōsāque terrā.
 Ps.63.2	Tē quasi in fānō contemplor, tuæ potentiæ et glōriæ videndæ grātiā.	b q1	Tē quasi in fānō contemplor, \\q2 tuæ potentiæ et glōriæ videndæ grātiā.
 Ps.63.3	Tē, cujus mānsuētūdō est vel vītā melior, hīs labiīs commendō,	q1	Tē, cujus mānsuētūdō est vel vītā melior, \\q2 hīs labiīs commendō,
-Ps.63.4	atque ita, dum vīvam, conlaudābō, manūs in tuō nōmine attollēns.	q1	atque ita, dum vīvam, conlaudābō, \\q2 manūs in tuō nōmine attollēns.
+Ps.63.4	atque ita, dum vīvam, collaudābō, manūs in tuō nōmine attollēns.	q1	atque ita, dum vīvam, collaudābō, \\q2 manūs in tuō nōmine attollēns.
 Ps.63.5	Equidem mihi adipe quōdammodo et pinguī satiārī videor, dum tē ōre cum labiōrum modulātiōne laudō.	b q1	Equidem mihi adipe quōdammodo et pinguī satiārī videor, \\q2 dum tē ōre cum labiōrum modulātiōne laudō.
 Ps.63.6	Quandōcumque tuī memor in meō cubīlī, dē tē per vigiliās cōgitō.	q1	Quandōcumque tuī memor in meō cubīlī, \\q2 dē tē per vigiliās cōgitō.
 Ps.63.7	Nam mihi tū auxiliō es, in cujus ālārum umbrā ovō.	q1	Nam mihi tū auxiliō es, \\q2 in cujus ālārum umbrā ovō.
@@ -1006,7 +1006,7 @@ Ps.66.7	Quī suā virtūte dominātur æternum, oculīs ita gentēs speculāns, 
 Ps.66.8	Commendāte, populī, Deum nostrum, ejus laudātiōnis vōce personantēs.	b q1	Commendāte, populī, Deum nostrum, \\q2 ejus laudātiōnis vōce personantēs.
 Ps.66.9	Quī nostrās vītā dōnat animās, pedēs nostrōs labāre nōn passus.	q1	Quī nostrās vītā dōnat animās, \\q2 pedēs nostrōs labāre nōn passus.
 Ps.66.10	Expertus es tū quidem nōs, Deus; nōs explōrāstī, sīcut explōrātur argentum.	b q1	Expertus es tū quidem nōs, Deus; \\q2 nōs explōrāstī, sīcut explōrātur argentum.
-Ps.66.11	Nōs in rētia ēgistī; nōs cruciātū laterum adfēcistī.	q1	Nōs in rētia ēgistī; \\q2 nōs cruciātū laterum adfēcistī.
+Ps.66.11	Nōs in rētia ēgistī; nōs cruciātū laterum affēcistī.	q1	Nōs in rētia ēgistī; \\q2 nōs cruciātū laterum affēcistī.
 Ps.66.12	Hominēs imposuistī capitibus nostrīs; vēnimus per ignēs et per aquās, et īdem nōs in ūbertātem ēdūxistī.	q1	Hominēs imposuistī capitibus nostrīs; \\q2 vēnimus per ignēs et per aquās, \\q2 et īdem nōs in ūbertātem ēdūxistī.
 Ps.66.13	Veniam in ædem tuam cum victimīs, mea tibi vōta persolūtūrus,	b q1	Veniam in ædem tuam cum victimīs, \\q2 mea tibi vōta persolūtūrus,
 Ps.66.14	quæ labiīs nuncupāvī, quæ ōre prōmīsī in meīs adversīs.	q1	quæ labiīs nuncupāvī, \\q2 quæ ōre prōmīsī in meīs adversīs.
@@ -1017,7 +1017,7 @@ Ps.66.18	Quod sī cujuspiam crīminis mihi cōnscius fuissem, nōn exaudīsset D
 Ps.66.19	Atquī exaudīvit Deus, ad vōcem meæ precātiōnis intentus.	q1	Atquī exaudīvit Deus, \\q2 ad vōcem meæ precātiōnis intentus.
 Ps.66.20	Grātiās agō Deō, quī meās precēs nōn repudiārit, neque suam mihi negāverit clēmentiam.	b q1	Grātiās agō Deō, quī meās precēs nōn repudiārit, \\q2 neque suam mihi negāverit clēmentiam.
 Ps.67.0	Præcinenda fidibus cantiō mūsica, carmen Jēremiæ et Hezechiēlis, captīvī populī, cum essent profectūrī.		Præcinenda fidibus cantiō mūsica, carmen Jēremiæ et Hezechiēlis, captīvī populī, cum essent profectūrī.
-Ps.67.1	Deus, miserēre nostrī, et nōbīs favē, tuō nōs inlūstrandō vultū. Sēla.	q1	Deus, miserēre nostrī, et nōbīs favē, \\q2 tuō nōs inlūstrandō vultū. Sēla.
+Ps.67.1	Deus, miserēre nostrī, et nōbīs favē, tuō nōs illūstrandō vultū. Sēla.	q1	Deus, miserēre nostrī, et nōbīs favē, \\q2 tuō nōs illūstrandō vultū. Sēla.
 Ps.67.2	Ut in terrīs tua ratiō, ut apud omnēs gentēs tua cognōscātur tūtēla.	q1	Ut in terrīs tua ratiō, \\q2 ut apud omnēs gentēs tua cognōscātur tūtēla.
 Ps.67.3	Tē populī, Deus, celebrent, tē populī celebrent ūniversī.	b q1	Tē populī, Deus, celebrent, \\q2 tē populī celebrent ūniversī.
 Ps.67.4	Gaudeant oventque nātiōnēs, quod populōs ex æquō regās, et nātiōnēs moderēre per terrās. Sēla.	q1	Gaudeant oventque nātiōnēs, \\q2 quod populōs ex æquō regās, \\q2 et nātiōnēs moderēre per terrās. Sēla.
@@ -1030,7 +1030,7 @@ Ps.68.2	Ut fūmus disjicitur, sīc eōs ille disjiciet; ut liquēscit ignī cēr
 Ps.68.3	Bonī vērō gestientēs gaudēbunt apud Deum, fruenturque voluptāte.	q1	Bonī vērō gestientēs gaudēbunt apud Deum, \\q2 fruenturque voluptāte.
 Ps.68.4	Canite Deum, cantāte nōmen ejus; extollite eum, quī polīs vehitur, cujus nōmen est in Jōvā; et apud hunc lætitiā gestīte.	b q1	Canite Deum, \\q2 cantāte nōmen ejus; \\q1 extollite eum, quī polīs vehitur, \\q2 cujus nōmen est in Jōvā; \\q2 et apud hunc lætitiā gestīte.
 Ps.68.5	Pater est pūpillōrum, patrōnus viduārum: Deus in suō sacrō domiciliō.	q1	Pater est pūpillōrum, \\q2 patrōnus viduārum: \\q2 Deus in suō sacrō domiciliō.
-Ps.68.6	Deus, quī sōlitāriōs domī conlocat, compedibus vīnctōs ēdūcit, cum interim rebellātōrēs sitīculōsa loca incolant.	q1	Deus, quī sōlitāriōs domī conlocat, \\q2 compedibus vīnctōs ēdūcit, \\q2 cum interim rebellātōrēs sitīculōsa loca incolant.
+Ps.68.6	Deus, quī sōlitāriōs domī collocat, compedibus vīnctōs ēdūcit, cum interim rebellātōrēs sitīculōsa loca incolant.	q1	Deus, quī sōlitāriōs domī collocat, \\q2 compedibus vīnctōs ēdūcit, \\q2 cum interim rebellātōrēs sitīculōsa loca incolant.
 Ps.68.7	Deus, cum tuō populō præīrēs, cum per sōlitūdinem incēderēs: Sēla.	b q1	Deus, cum tuō populō præīrēs, \\q2 cum per sōlitūdinem incēderēs: Sēla.
 Ps.68.8	Terra contremīscēbat, ipsīque cælī fluēbant, ad illīus Sīnajēnsis Deī præsentiam, ad Deī, Isrāēlītārum Deī præsentiam.	q1	Terra contremīscēbat, ipsīque cælī fluēbant, \\q2 ad illīus Sīnajēnsis Deī præsentiam, \\q2 ad Deī, Isrāēlītārum Deī præsentiam.
 Ps.68.9	Tū pluviā magnificē tuum, Deus, patrimōnium cōnspergēbās, fessumque recreābās,	q1	Tū pluviā magnificē tuum, Deus, patrimōnium cōnspergēbās, \\q2 fessumque recreābās,
@@ -1050,10 +1050,10 @@ Ps.68.22	“Dominum,” inquit, “ex Bāsānā retraham, retraham ex pelagī gu
 Ps.68.23	ut et tū tuōs in hostium sanguine pedēs, et tuī canēs eōdem linguam lavent.”	q1	ut et tū tuōs in hostium sanguine pedēs, \\q2 et tuī canēs eōdem linguam lavent.”
 Ps.68.24	Spectātur tuus incessus, Deus, incessus meī Deī, meī rēgis in fānō,	b q1	Spectātur tuus incessus, Deus, \\q2 incessus meī Deī, meī rēgis in fānō,
 Ps.68.25	præeuntibus cantōribus, sequentibus fidicinibus, in mediō pulsantibus tympana puellīs.	q1	præeuntibus cantōribus, \\q2 sequentibus fidicinibus, \\q2 in mediō pulsantibus tympana puellīs.
-Ps.68.26	Conlaudāte Deum Dominum gregātim, vōs ex fonte Isrāēlis.	q1	Conlaudāte Deum Dominum gregātim, \\q2 vōs ex fonte Isrāēlis.
+Ps.68.26	Collaudāte Deum Dominum gregātim, vōs ex fonte Isrāēlis.	q1	Collaudāte Deum Dominum gregātim, \\q2 vōs ex fonte Isrāēlis.
 Ps.68.27	Prīnceps adsit pusillus Benjāmīn, et Jūdæī procerēs in prīmīs, procerēs Zabulōniī, procerēs Nephthālēnsēs.	q1	Prīnceps adsit pusillus Benjāmīn, \\q2 et Jūdæī procerēs in prīmīs, \\q2 procerēs Zabulōniī, procerēs Nephthālēnsēs.
 Ps.68.28	Cōnstituit tuam Deus tuus potentiam; cōnfirmā, Deus, quod nōbīs facis.	b q1	Cōnstituit tuam Deus tuus potentiam; \\q2 cōnfirmā, Deus, quod nōbīs facis.
-Ps.68.29	Ob tuum fānum tibi Hierosolymam mūnera rēgēs adferent.	q1	Ob tuum fānum tibi Hierosolymam mūnera rēgēs adferent.
+Ps.68.29	Ob tuum fānum tibi Hierosolymam mūnera rēgēs afferent.	q1	Ob tuum fānum tibi Hierosolymam mūnera rēgēs afferent.
 Ps.68.30	Territā gregem lanceāriōrum, rempūblicam eōrum, quī sunt quasi taurī quīdam inter populōrum vitulōs, dēmersam in argentī segmentīs, prōflīgā populōs certandī cupidōs.	q1	Territā gregem lanceāriōrum, \\q2 rempūblicam eōrum, quī sunt quasi taurī quīdam inter populōrum vitulōs, \\q1 dēmersam in argentī segmentīs, \\q2 prōflīgā populōs certandī cupidōs.
 Ps.68.31	Advenient ex Ægyptō lautissimī quīque. Æthiopia Deō manūs suās curret.	q1	Advenient ex Ægyptō lautissimī quīque. \\q2 Æthiopia Deō manūs suās curret.
 Ps.68.32	Terrestria rēgna, canite Deum; cantāte Dominum. Sēla.	b q1	Terrestria rēgna, canite Deum; \\q2 cantāte Dominum. Sēla.
@@ -1066,11 +1066,11 @@ Ps.69.2	dēmergor in tantam palūdis vorāginem, ut nūllum sit fundum; veniō i
 Ps.69.3	Mihi et guttur clāmandī lassitūdine raucum est, et oculī Deum meum suspiciendō dēficiunt.	q1	Mihi et guttur clāmandī lassitūdine raucum est, \\q2 et oculī Deum meum suspiciendō dēficiunt.
 Ps.69.4	Mē plūrēs, quam sunt meī capitis capillī, ōdērunt immeritō; tot mē hostēs injūriā incessunt, ut, quod nōn rapuī, tamen reddam.	q1	Mē plūrēs, quam sunt meī capitis capillī, \\q2 ōdērunt immeritō; \\q1 tot mē hostēs injūriā incessunt, \\q2 ut, quod nōn rapuī, tamen reddam.
 Ps.69.5	Deus, tū scīs, an sim in vitiō, neque tē mea latent crīmina.	b q1	Deus, tū scīs, an sim in vitiō, \\q2 neque tē mea latent crīmina.
-Ps.69.6	Nē in mē pudeat eōs, quī in tē spem habent, Domine Jōva armipotēns; nē ignōminiā adficiantur in mē tuī cupidī, Deus Isrāēlītārum.	q1	Nē in mē pudeat eōs, quī in tē spem habent, \\q2 Domine Jōva armipotēns; \\q1 nē ignōminiā adficiantur in mē tuī cupidī, \\q2 Deus Isrāēlītārum.
+Ps.69.6	Nē in mē pudeat eōs, quī in tē spem habent, Domine Jōva armipotēns; nē ignōminiā afficiantur in mē tuī cupidī, Deus Isrāēlītārum.	q1	Nē in mē pudeat eōs, quī in tē spem habent, \\q2 Domine Jōva armipotēns; \\q1 nē ignōminiā afficiantur in mē tuī cupidī, \\q2 Deus Isrāēlītārum.
 Ps.69.7	Nam tuā causā īnfāmiam sustineō, faciem ignōminiā tēctam habēns.	q1	Nam tuā causā īnfāmiam sustineō, \\q2 faciem ignōminiā tēctam habēns.
 Ps.69.8	Aliēnus et extrāneus meīs habeor frātribus, eādem mēcum mātre nātīs.	q1	Aliēnus et extrāneus meīs habeor frātribus, \\q2 eādem mēcum mātre nātīs.
 Ps.69.9	Quoniam tuæ domūs studiō cōnficior, tuōrumque convīciātōrum convīciīs impetor.	q1	Quoniam tuæ domūs studiō cōnficior, \\q2 tuōrumque convīciātōrum convīciīs impetor.
-Ps.69.10	Quodque mē flēbiliter jejūniīs adflīgō, hoc mihi probrō datur.	q1	Quodque mē flēbiliter jejūniīs adflīgō, \\q2 hoc mihi probrō datur.
+Ps.69.10	Quodque mē flēbiliter jejūniīs afflīgō, hoc mihi probrō datur.	q1	Quodque mē flēbiliter jejūniīs afflīgō, \\q2 hoc mihi probrō datur.
 Ps.69.11	Et dum centōne prō veste ūtor, sum iīs dictēriō.	q1	Et dum centōne prō veste ūtor, \\q2 sum iīs dictēriō.
 Ps.69.12	Dē mē fābulantur in cūriā sedentēs, et cantilēnās habent inter pōcula.	q1	Dē mē fābulantur in cūriā sedentēs, \\q2 et cantilēnās habent inter pōcula.
 Ps.69.13	Ego vērō ā tē precibus, Jōva, contendō, tempore acceptō, Deus, ut prō tuā singulārī clēmentiā mihi, quæ tuæ tūtēlæ fidēs est, exōrēris.	b q1	Ego vērō ā tē precibus, Jōva, contendō, \\q2 tempore acceptō, \\q1 Deus, ut prō tuā singulārī clēmentiā \\q2 mihi, quæ tuæ tūtēlæ fidēs est, exōrēris.
@@ -1094,7 +1094,7 @@ Ps.69.30	Laudābō Deī nōmen carmine, eum grātiīs agendīs magnificāns.	q1	
 Ps.69.31	Id quod erit Jōvæ grātius quam bōs, quam taurus cornūtus cornipēs.	q1	Id quod erit Jōvæ grātius quam bōs, \\q2 quam taurus cornūtus cornipēs.
 Ps.69.32	Quō vīsō lætābuntur inopēs; Deī studiōsī mente vīvent,	q1	Quō vīsō lætābuntur inopēs; \\q2 Deī studiōsī mente vīvent,
 Ps.69.33	quod exaudiat pauperēs Jōva, vīnctōs suōs nōn contemnēns.	q1	quod exaudiat pauperēs Jōva, \\q2 vīnctōs suōs nōn contemnēns.
-Ps.69.34	Eum cælī atque terræ, eum maria, quæque in iīs moventur omnia, conlaudābunt.	b q1	Eum cælī atque terræ, \\q2 eum maria, quæque in iīs moventur omnia, conlaudābunt.
+Ps.69.34	Eum cælī atque terræ, eum maria, quæque in iīs moventur omnia, collaudābunt.	b q1	Eum cælī atque terræ, \\q2 eum maria, quæque in iīs moventur omnia, collaudābunt.
 Ps.69.35	Sīquidem Deus Sīōnem cōnservābit, urbēsque Jūdææ cōnstruet, ut ea incolātur et possideātur.	q1	Sīquidem Deus Sīōnem cōnservābit, \\q2 urbēsque Jūdææ cōnstruet, \\q2 ut ea incolātur et possideātur.
 Ps.69.36	Eamque tenēbit ejus cultōrum prōgeniēs, et ejus amātōrēs nōminis habitābunt.	q1	Eamque tenēbit ejus cultōrum prōgeniēs, \\q2 et ejus amātōrēs nōminis habitābunt.
 Ps.70.0	Præcinendum Dāvīdis ad admonendum. Ad Servet mē Dominus.		Præcinendum Dāvīdis ad admonendum. Ad Servet mē Dominus.
@@ -1118,7 +1118,7 @@ Ps.71.11	“Deus eum dēseruit; persequendus est et capiendus, dum nūllus dēfe
 Ps.71.12	Deus, nōlī ā mē abesse; mī Deus, ad mihi succurrendum festīnā.	b q1	Deus, nōlī ā mē abesse; \\q2 mī Deus, ad mihi succurrendum festīnā.
 Ps.71.13	Pudōre cōnficiantur meæ vītæ adversāriī; īnfāmiā et turpitūdine cooperiantur, quī meō malō student.	q1	Pudōre cōnficiantur meæ vītæ adversāriī; \\q2 īnfāmiā et turpitūdine cooperiantur, quī meō malō student.
 Ps.71.14	Ego vērō spem perpetuō fovēns, ad tuās tot laudēs addam.	b q1	Ego vērō spem perpetuō fovēns, \\q2 ad tuās tot laudēs addam.
-Ps.71.15	Ōre tuam adsiduē jūstitiam et victōriās expōnam, quārum ignōrō numerum.	q1	Ōre tuam adsiduē jūstitiam et victōriās expōnam, \\q2 quārum ignōrō numerum.
+Ps.71.15	Ōre tuam assiduē jūstitiam et victōriās expōnam, quārum ignōrō numerum.	q1	Ōre tuam assiduē jūstitiam et victōriās expōnam, \\q2 quārum ignōrō numerum.
 Ps.71.16	Obībō fortia Dominī Jōvæ facinora, tuam sōlīus jūstitiam commemorāns.	q1	Obībō fortia Dominī Jōvæ facinora, \\q2 tuam sōlīus jūstitiam commemorāns.
 Ps.71.17	Deus, tū mē ā puerīs docuistī, et hāctenus tua prædīcō mīrācula.	b q1	Deus, tū mē ā puerīs docuistī, \\q2 et hāctenus tua prædīcō mīrācula.
 Ps.71.18	Nē ad senectam quidem et cānōs, Deus, mē dēsere, dum tuum bracchium posterīs, dum tuam futūrīs omnibus prædīcō virtūtem,	q1	Nē ad senectam quidem et cānōs, \\q2 Deus, mē dēsere, \\q1 dum tuum bracchium posterīs, \\q2 dum tuam futūrīs omnibus prædīcō virtūtem,
@@ -1134,16 +1134,16 @@ Ps.72.2	Populum tuum ex æquō, tuōs inopēs ex jūre jūdicābit.	q1	Populum t
 Ps.72.3	Ferent montēs pācem populō, et collēs jūstitiam.	b q1	Ferent montēs pācem populō, \\q2 et collēs jūstitiam.
 Ps.72.4	Hominibus patrōcinābitur inopibus; tuēbitur genus pauperum, fraudātōrēs attenuāns.	q1	Hominibus patrōcinābitur inopibus; \\q2 tuēbitur genus pauperum, \\q2 fraudātōrēs attenuāns.
 Ps.72.5	Atque ita dum sōl et diūtius quam lūna dūrābit, æternīs timēbere sæculīs.	q1	Atque ita dum sōl \\q2 et diūtius quam lūna dūrābit, \\q2 æternīs timēbere sæculīs.
-Ps.72.6	Erit quasi dēscendēns in dētōnsa prāta pluvia, ut terram inrōrāns imber.	q1	Erit quasi dēscendēns in dētōnsa prāta pluvia, \\q2 ut terram inrōrāns imber.
+Ps.72.6	Erit quasi dēscendēns in dētōnsa prāta pluvia, ut terram irrōrāns imber.	q1	Erit quasi dēscendēns in dētōnsa prāta pluvia, \\q2 ut terram irrōrāns imber.
 Ps.72.7	Flōrēbunt ejus tempore bonī, multaque pāx, dōnec dēsinat esse lūna.	q1	Flōrēbunt ejus tempore bonī, \\q2 multaque pāx, \\q2 dōnec dēsinat esse lūna.
 Ps.72.8	Imperābitque ab alterō marī ad alterum, ā flūmine ad extrēmum terræ.	b q1	Imperābitque ab alterō marī ad alterum, \\q2 ā flūmine ad extrēmum terræ.
 Ps.72.9	Eī silvānī succumbent, ejusque hostēs lingent pulverem.	q1	Eī silvānī succumbent, \\q2 ejusque hostēs lingent pulverem.
-Ps.72.10	Eī Ciliciæ īnsulārumque rēgēs mūnera pēnsitābunt; eī Arabēs Sabæīque stīpendium adferent.	q1	Eī Ciliciæ īnsulārumque rēgēs mūnera pēnsitābunt; \\q2 eī Arabēs Sabæīque stīpendium adferent.
+Ps.72.10	Eī Ciliciæ īnsulārumque rēgēs mūnera pēnsitābunt; eī Arabēs Sabæīque stīpendium afferent.	q1	Eī Ciliciæ īnsulārumque rēgēs mūnera pēnsitābunt; \\q2 eī Arabēs Sabæīque stīpendium afferent.
 Ps.72.11	Eumque colent omnēs rēgēs, omnēs eī gentēs servient.	q1	Eumque colent omnēs rēgēs, \\q2 omnēs eī gentēs servient.
 Ps.72.12	Līberābit enim conquerentēs pauperēs et dēfēnsōre carentēs inopēs.	b q1	Līberābit enim conquerentēs pauperēs \\q2 et dēfēnsōre carentēs inopēs.
 Ps.72.13	Tenuēs miserābitur et egēnōs, pauperumque vītam tuēbitur,	q1	Tenuēs miserābitur et egēnōs, \\q2 pauperumque vītam tuēbitur,
 Ps.72.14	eōs ā fraude et injūriā vindicandō, et eōrum sanguinem in pretiō habendō.	q1	eōs ā fraude et injūriā vindicandō, \\q2 et eōrum sanguinem in pretiō habendō.
-Ps.72.15	Vīvet, eīque suppeditābit aurum Ārabicum, et prō eō fīent adsiduæ precēs, cum cotīdiānīs in eum faustīs ōminātiōnibus.	b q1	Vīvet, \\q2 eīque suppeditābit aurum Ārabicum, \\q1 et prō eō fīent adsiduæ precēs, \\q2 cum cotīdiānīs in eum faustīs ōminātiōnibus.
+Ps.72.15	Vīvet, eīque suppeditābit aurum Ārabicum, et prō eō fīent assiduæ precēs, cum cotīdiānīs in eum faustīs ōminātiōnibus.	b q1	Vīvet, \\q2 eīque suppeditābit aurum Ārabicum, \\q1 et prō eō fīent assiduæ precēs, \\q2 cum cotīdiānīs in eum faustīs ōminātiōnibus.
 Ps.72.16	Fīetque, ut farris pugillī terræ mandātī frūctus in montānō vertice strepat, ut Libanus, flōrentibus terrestrium herbārum mōre cīvibus.	q1	Fīetque, ut farris pugillī terræ mandātī frūctus in montānō vertice strepat, ut Libanus, \\q2 flōrentibus terrestrium herbārum mōre cīvibus.
 Ps.72.17	Erit nōmen ejus in perpetuum; quamdiū sōl manēbit, ejus fāma prōpāgābitur; in eōque sibi placēbunt omnēs gentēs, eum beātum ferentēs.	q1	Erit nōmen ejus in perpetuum; \\q2 quamdiū sōl manēbit, ejus fāma prōpāgābitur; \\q1 in eōque sibi placēbunt omnēs gentēs, \\q2 eum beātum ferentēs.
 Ps.72.18	Laudētur Jōva, Deus Isrāēlītārum, Deus sōlus mīrificus.	b q1	Laudētur Jōva, Deus Isrāēlītārum, \\q2 Deus sōlus mīrificus.
@@ -1163,11 +1163,11 @@ Ps.73.10	Proptereā eō rediguntur illīus hominēs, quasi undantibus flūctuant
 Ps.73.11	ut in hunc modum ratiōcinentur: “Scīlicet hæc intellegit Deus, scīlicet habet hōrum cognitiōnem suprēmus.”	q1	ut in hunc modum ratiōcinentur: “Scīlicet hæc intellegit Deus, \\q2 scīlicet habet hōrum cognitiōnem suprēmus.”
 Ps.73.12	Ēn impiī hī, in hāc vītā fortūnātī, opēs cōnsequuntur.	q1	Ēn impiī hī, in hāc vītā fortūnātī, \\q2 opēs cōnsequuntur.
 Ps.73.13	Nē ego frūstrā et mentem meam expūrgō, et manūs innocentiā perluō,	b q1	Nē ego frūstrā et mentem meam expūrgō, \\q2 et manūs innocentiā perluō,
-Ps.73.14	cum cotīdiānās calamitātēs adsiduaque perferam supplicia.	q1	cum cotīdiānās calamitātēs \\q2 adsiduaque perferam supplicia.
+Ps.73.14	cum cotīdiānās calamitātēs assiduaque perferam supplicia.	q1	cum cotīdiānās calamitātēs \\q2 assiduaque perferam supplicia.
 Ps.73.15	Sī hunc in modum argūmentārī cōgitō, ēn injūriam faciō tuōrum fīliōrum generī.	q1	Sī hunc in modum argūmentārī cōgitō, \\q2 ēn injūriam faciō tuōrum fīliōrum generī.
 Ps.73.16	Itaque hoc mihi perspicere cōnantī, vidēbātur arduum,	q1	Itaque hoc mihi perspicere cōnantī, \\q2 vidēbātur arduum,
 Ps.73.17	dōnec ingressus in Deī sānctuārium, cōnsīderāvī illōrum exitum.	q1	dōnec ingressus in Deī sānctuārium, \\q2 cōnsīderāvī illōrum exitum.
-Ps.73.18	Enimvērō tū in lūbricō conlocātōs dējicis in exitium.	b q1	Enimvērō tū in lūbricō conlocātōs dējicis in exitium.
+Ps.73.18	Enimvērō tū in lūbricō collocātōs dējicis in exitium.	b q1	Enimvērō tū in lūbricō collocātōs dējicis in exitium.
 Ps.73.19	Adeō, ut quam repentīnā dēlētī calamitāte, horribilī modō cōnficiantur.	q1	Adeō, ut quam repentīnā dēlētī calamitāte, \\q2 horribilī modō cōnficiantur.
 Ps.73.20	Ut somnium ēvānēscit expergēfactīs, sīc tū eōrum imāginem, Jōva, in cīvitāte abolēs.	q1	Ut somnium ēvānēscit expergēfactīs, \\q2 sīc tū eōrum imāginem, Jōva, in cīvitāte abolēs.
 Ps.73.21	Sed mihi cor erat in fermentō, meīque rēnēs exstimulābantur.	b q1	Sed mihi cor erat in fermentō, \\q2 meīque rēnēs exstimulābantur.
@@ -1177,7 +1177,7 @@ Ps.73.24	deinde ad honōrem cooptēs,	q1	deinde ad honōrem cooptēs,
 Ps.73.25	ecquem, exceptō tē, vel in cælīs habeō vel in terrīs, quem adamem?	q1	ecquem, exceptō tē, vel in cælīs habeō \\q2 vel in terrīs, quem adamem?
 Ps.73.26	Dēficiat licet corpus corque meum, meī cordis nūmen est meaque condiciō Deus in perpetuum.	q1	Dēficiat licet corpus corque meum, \\q2 meī cordis nūmen est \\q2 meaque condiciō Deus in perpetuum.
 Ps.73.27	Nam certē peritūrī sunt, quī ā tē recēdunt; perdēs omnēs, quī ā tē meretrīciō mōre dēficiunt.	b q1	Nam certē peritūrī sunt, quī ā tē recēdunt; \\q2 perdēs omnēs, quī ā tē meretrīciō mōre dēficiunt.
-Ps.73.28	Mihi vērō suāvis cum Deō familiāritās est, fīdūciam in tē, Domine Jōva, conlocātam habentī, tuīs tot operibus ēnarrandīs.	q1	Mihi vērō suāvis cum Deō familiāritās est, \\q2 fīdūciam in tē, Domine Jōva, conlocātam habentī, \\q2 tuīs tot operibus ēnarrandīs.
+Ps.73.28	Mihi vērō suāvis cum Deō familiāritās est, fīdūciam in tē, Domine Jōva, collocātam habentī, tuīs tot operibus ēnarrandīs.	q1	Mihi vērō suāvis cum Deō familiāritās est, \\q2 fīdūciam in tē, Domine Jōva, collocātam habentī, \\q2 tuīs tot operibus ēnarrandīs.
 Ps.74.0	Āsāphī īnstitūtiō.		Āsāphī īnstitūtiō.
 Ps.74.1	Cūr, ō Deus, tantā īrā in ovēs tuōrum pāscuōrum exārsistī, ut eās prōrsum rejēcerīs?	q1	Cūr, ō Deus, tantā īrā in ovēs tuōrum pāscuōrum exārsistī, \\q2 ut eās prōrsum rejēcerīs?
 Ps.74.2	Mementō cīvitātis tuæ, quam ōlim comparāstī; nātiōnis tuī patrimōniī, quam vindicāstī; montis illīus Sīōnis, quem incolis.	q1	Mementō cīvitātis tuæ, quam ōlim comparāstī; \\q1 nātiōnis tuī patrimōniī, quam vindicāstī; \\q2 montis illīus Sīōnis, quem incolis.
@@ -1200,8 +1200,8 @@ Ps.74.18	Meminerīs hujus tam contumēliōsī hostis, ō Jōva, et īnsānōrum 
 Ps.74.19	Nē prōde ferīs vītam tuæ turturis; nōlī perpetuō gregis inopum tuōrum esse immemor.	q1	Nē prōde ferīs vītam tuæ turturis; \\q2 nōlī perpetuō gregis inopum tuōrum esse immemor.
 Ps.74.20	Spectā fœdus, quandoquidem refertæ sunt terræ latebræ domiciliīs injūstitiæ.	q1	Spectā fœdus, \\q2 quandoquidem refertæ sunt terræ latebræ domiciliīs injūstitiæ.
 Ps.74.21	Effice, nē turpiter abeant tenuēs, ut inopēs et pauperēs nōmen tuum laudent.	q1	Effice, nē turpiter abeant tenuēs, \\q2 ut inopēs et pauperēs nōmen tuum laudent.
-Ps.74.22	Agedum, Deus, age tuam causam; mementō ignōminiæ, quā tē cotīdiē adficiunt īnsānī.	b q1	Agedum, Deus, age tuam causam; \\q2 mementō ignōminiæ, quā tē cotīdiē adficiunt īnsānī.
-Ps.74.23	Nē immemor estō vōcis adversāriōrum, tumultūs īnfestōrum tuōrum crēscentis adsiduē.	q1	Nē immemor estō vōcis adversāriōrum, \\q2 tumultūs īnfestōrum tuōrum crēscentis adsiduē.
+Ps.74.22	Agedum, Deus, age tuam causam; mementō ignōminiæ, quā tē cotīdiē afficiunt īnsānī.	b q1	Agedum, Deus, age tuam causam; \\q2 mementō ignōminiæ, quā tē cotīdiē afficiunt īnsānī.
+Ps.74.23	Nē immemor estō vōcis adversāriōrum, tumultūs īnfestōrum tuōrum crēscentis assiduē.	q1	Nē immemor estō vōcis adversāriōrum, \\q2 tumultūs īnfestōrum tuōrum crēscentis assiduē.
 Ps.75.0	Præcinenda, nē corrumpe, Āsāphī mūsica cantiō.		Præcinenda, nē corrumpe, Āsāphī mūsica cantiō.
 Ps.75.1	Agimus tibi grātiās, Deus, tibi grātiās agimus, cujus præsēns adest nōmen tua narrantibus mīrācula.	q1	Agimus tibi grātiās, Deus, tibi grātiās agimus, \\q2 cujus præsēns adest nōmen tua narrantibus mīrācula.
 Ps.75.2	“Cum certum tempus adeptus fuerō, equidem ex æquō jūdicābō.	b q1	“Cum certum tempus adeptus fuerō, \\q2 equidem ex æquō jūdicābō.
@@ -1224,13 +1224,13 @@ Ps.76.7	Tū, tū adeō terribilis es, ut ante tē, quandōcumque īrāsceris, st
 Ps.76.8	Quō dē cælō sententiam prōnūntiante, tellūs ipsa territa silēscit,	q1	Quō dē cælō sententiam prōnūntiante, \\q2 tellūs ipsa territa silēscit,
 Ps.76.9	īnsurgente ad jūdicium Deō, ad dēfendendōs omnēs terrārum inopēs. Sēla.	q1	īnsurgente ad jūdicium Deō, \\q2 ad dēfendendōs omnēs terrārum inopēs. Sēla.
 Ps.76.10	Nam tibi rabiēs hominum laudī est; tū exsuperantibus furōribus decorāris.	q1	Nam tibi rabiēs hominum laudī est; \\q2 tū exsuperantibus furōribus decorāris.
-Ps.76.11	Vovēte, et vōta solvite Jōvæ Deō vestrō, omnēs ejus necessāriī; adferte mūnera terribilī.	b q1	Vovēte, et vōta solvite Jōvæ Deō vestrō, omnēs ejus necessāriī; \\q2 adferte mūnera terribilī.
+Ps.76.11	Vovēte, et vōta solvite Jōvæ Deō vestrō, omnēs ejus necessāriī; afferte mūnera terribilī.	b q1	Vovēte, et vōta solvite Jōvæ Deō vestrō, omnēs ejus necessāriī; \\q2 afferte mūnera terribilī.
 Ps.76.12	Quī potentibus præclūdit spīritum, formīdābilis rēgibus terrārum.	q1	Quī potentibus præclūdit spīritum, \\q2 formīdābilis rēgibus terrārum.
 Ps.77.0	Præcinenda Jedūthūnī Āsāphī cantiō.		Præcinenda Jedūthūnī Āsāphī cantiō.
 Ps.77.1	Invocātus vōce meā Deus, meā vōce invocātus Deus mihi auscultāvit;	q1	Invocātus vōce meā Deus, \\q2 meā vōce invocātus Deus mihi auscultāvit;
 Ps.77.2	cum essem in angustiīs, Dominum ōrāvī, suppūrante noctū meō vulnere sine intermissiōne, animō meō cōnsōlātiōnem respuente.	q1	cum essem in angustiīs, Dominum ōrāvī, \\q2 suppūrante noctū meō vulnere sine intermissiōne, \\q2 animō meō cōnsōlātiōnem respuente.
 Ps.77.3	Memor eram Deī turbidus et cōgitābundus, animō sēsē cruciante. Sēla.	q1	Memor eram Deī turbidus \\q2 et cōgitābundus, animō sēsē cruciante. Sēla.
-Ps.77.4	Et tē meōrum custōdiam oculōrum agente, sīc adficiēbar, ut nihil loquerer.	q1	Et tē meōrum custōdiam oculōrum agente, \\q2 sīc adficiēbar, ut nihil loquerer.
+Ps.77.4	Et tē meōrum custōdiam oculōrum agente, sīc afficiēbar, ut nihil loquerer.	q1	Et tē meōrum custōdiam oculōrum agente, \\q2 sīc afficiēbar, ut nihil loquerer.
 Ps.77.5	Sed præteritum tempus, prīscōs annōs reputāns,	q1	Sed præteritum tempus, \\q2 prīscōs annōs reputāns,
 Ps.77.6	recolēbam meam cantilēnam noctū, cum mente meā cōgitābundus, animō hunc in modum scīscitante:	q1	recolēbam meam cantilēnam noctū, \\q2 cum mente meā cōgitābundus, animō hunc in modum scīscitante:
 Ps.77.7	“Adeōne in perpetuum āspernātur Dominus, ut deinceps fautūrus nōn sit?	b q1	“Adeōne in perpetuum āspernātur Dominus, \\q2 ut deinceps fautūrus nōn sit?
@@ -1254,7 +1254,7 @@ Ps.78.3	Quæ audītiōne didicimus, narrantibus nostrīs patribus,	q1	Quæ audī
 Ps.78.4	nōn cēlābimus eōrum prōgnātōs, ēnarrandīs posterōrum generī Jōvæ laudibus, potentiā et ēditīs mīrāculīs.	q1	nōn cēlābimus eōrum prōgnātōs, \\q2 ēnarrandīs posterōrum generī Jōvæ laudibus, \\q2 potentiā et ēditīs mīrāculīs.
 Ps.78.5	Sānxit enim apud Jācōbēōs ōrāculum, lēgemque tulit apud Isrāēlītās. Quā præcēpit majōribus nostrīs, ut ea suīs nātīs dēclārārent,	b q1	Sānxit enim apud Jācōbēōs ōrāculum, \\q2 lēgemque tulit apud Isrāēlītās. \\q1 Quā præcēpit majōribus nostrīs, \\q2 ut ea suīs nātīs dēclārārent,
 Ps.78.6	quæ sciat posteritās, quīque prōcreandī succēdent, suīs porrō nātīs ēnarrent.	q1	quæ sciat posteritās, \\q2 quīque prōcreandī succēdent, \\q2 suīs porrō nātīs ēnarrent.
-Ps.78.7	Quō suam in Deō spem conlocent, dīvīnīque mōris haud immemorēs, ejus præcepta tueantur;	q1	Quō suam in Deō spem conlocent, \\q2 dīvīnīque mōris haud immemorēs, \\q2 ejus præcepta tueantur;
+Ps.78.7	Quō suam in Deō spem collocent, dīvīnīque mōris haud immemorēs, ejus præcepta tueantur;	q1	Quō suam in Deō spem collocent, \\q2 dīvīnīque mōris haud immemorēs, \\q2 ejus præcepta tueantur;
 Ps.78.8	neque sint, quālēs eōrum majōrēs, nātiō dēgener atque contumāx, nātiō vēcors et animī ergā Deum īnfīdī.	q1	neque sint, quālēs eōrum majōrēs, \\q2 nātiō dēgener atque contumāx, \\q1 nātiō vēcors \\q2 et animī ergā Deum īnfīdī.
 Ps.78.9	Ephrāimītæ, armātī sagittāriī, terga vertērunt tempore dīmicandī.	b q1	Ephrāimītæ, armātī sagittāriī, \\q2 terga vertērunt tempore dīmicandī.
 Ps.78.10	Nōn cōnservāvēre Deī fœdus, ex ejus lēge vīvere recūsantēs,	q1	Nōn cōnservāvēre Deī fœdus, \\q2 ex ejus lēge vīvere recūsantēs,
@@ -1262,9 +1262,9 @@ Ps.78.11	ejusque mōrum immemorēs et mīrāculōrum, quæ iīs exhibuerat.	q1	e
 Ps.78.12	Quī quidem apud eōrum majōrēs mīra fēcerat in Ægyptī agrō Tanēnsī.	q1	Quī quidem apud eōrum majōrēs mīra fēcerat in Ægyptī agrō Tanēnsī.
 Ps.78.13	Eōs mare partītus trādūxerat, aquīs quasi in acervum congestīs.	q1	Eōs mare partītus trādūxerat, \\q2 aquīs quasi in acervum congestīs.
 Ps.78.14	Et per nūbem interdiū tōtāsque noctēs per lūmen ignis dūxerat.	q1	Et per nūbem interdiū \\q2 tōtāsque noctēs per lūmen ignis dūxerat.
-Ps.78.15	Tum disclūsīs in sōlitūdine cautibus, undās iīs adfatim dederat ad bibendum.	q1	Tum disclūsīs in sōlitūdine cautibus, \\q2 undās iīs adfatim dederat ad bibendum.
+Ps.78.15	Tum disclūsīs in sōlitūdine cautibus, undās iīs affatim dederat ad bibendum.	q1	Tum disclūsīs in sōlitūdine cautibus, \\q2 undās iīs affatim dederat ad bibendum.
 Ps.78.16	Et prōlectīs ex rūpe laticibus, quasi fluviōrum corrīvāverat aquās.	q1	Et prōlectīs ex rūpe laticibus, \\q2 quasi fluviōrum corrīvāverat aquās.
-Ps.78.17	At illī in eum peccāre, suprēmum inrītāre in dēsertīs perrēxērunt.	b q1	At illī in eum peccāre, \\q2 suprēmum inrītāre in dēsertīs perrēxērunt.
+Ps.78.17	At illī in eum peccāre, suprēmum irrītāre in dēsertīs perrēxērunt.	b q1	At illī in eum peccāre, \\q2 suprēmum irrītāre in dēsertīs perrēxērunt.
 Ps.78.18	Deumque animīs temptārunt, cibum ad vīctum postulandō.	q1	Deumque animīs temptārunt, \\q2 cibum ad vīctum postulandō.
 Ps.78.19	Et Deō obloquentēs, ita dīxērunt: “Numquid poterit Deus mēnsam in sōlitūdine īnstruere?	q1	Et Deō obloquentēs, ita dīxērunt: \\q2 “Numquid poterit Deus mēnsam in sōlitūdine īnstruere?
 Ps.78.20	Estō, cautem percussit, mānatque lympha, et exundant flūmina; num et pānem suppeditāre poterit, aut carnis cōpiam suīs facere?”	q1	Estō, cautem percussit, mānatque lympha, \\q2 et exundant flūmina; \\q1 num et pānem suppeditāre poterit, \\q2 aut carnis cōpiam suīs facere?”
@@ -1278,7 +1278,7 @@ Ps.78.27	pluit iīs carnēs pulvere crēbriōrēs, ālātās avēs marīnīs num
 Ps.78.28	Quās in media eōrum castra injēcit, circum eōrum tabernācula.	q1	Quās in media eōrum castra injēcit, \\q2 circum eōrum tabernācula.
 Ps.78.29	Igitur cum vēscentēs sēsē ingurgitārent, ab illō, quæ concupīverant, adeptī,	q1	Igitur cum vēscentēs sēsē ingurgitārent, \\q2 ab illō, quæ concupīverant, adeptī,
 Ps.78.30	nōndum cupiditātem dēposuerant, adhūc suum in ōre cibum habentēs,	b q1	nōndum cupiditātem dēposuerant, \\q2 adhūc suum in ōre cibum habentēs,
-Ps.78.31	cum eōs adgressa Deī īra, interfēcit eōrum ūnctissimōs quōsque, et Isrāēlītārum lēctissimōs ēdomuit.	q1	cum eōs adgressa Deī īra, \\q2 interfēcit eōrum ūnctissimōs quōsque, \\q2 et Isrāēlītārum lēctissimōs ēdomuit.
+Ps.78.31	cum eōs aggressa Deī īra, interfēcit eōrum ūnctissimōs quōsque, et Isrāēlītārum lēctissimōs ēdomuit.	q1	cum eōs aggressa Deī īra, \\q2 interfēcit eōrum ūnctissimōs quōsque, \\q2 et Isrāēlītārum lēctissimōs ēdomuit.
 Ps.78.32	At cum sīc quoque peccāre pergerent, nōn adjungentēs ejus mīrāculīs fidem,	b q1	At cum sīc quoque peccāre pergerent, \\q2 nōn adjungentēs ejus mīrāculīs fidem,
 Ps.78.33	ille eōrum ævum celeriter, eōrum annōs pernīciter cōnsūmpsit.	q1	ille eōrum ævum celeriter, \\q2 eōrum annōs pernīciter cōnsūmpsit.
 Ps.78.34	Quod sī quandō eō interficiente, eum requīrēbant, Deōque resipīscentēs invigilābant,	q1	Quod sī quandō eō interficiente, eum requīrēbant, \\q2 Deōque resipīscentēs invigilābant,
@@ -1287,7 +1287,7 @@ Ps.78.36	quamvīs ōre eum fallerent, et linguā eī mentīrentur,	b q1	quamvīs
 Ps.78.37	nōn bene ergā eum animātī, neque in ejus fœdere fidēlēs,	q1	nōn bene ergā eum animātī, \\q2 neque in ejus fœdere fidēlēs,
 Ps.78.38	ipse tamen exōrābilis, datā veniā, eōs nōn perdēbat; sæpeque īram suam coercēns, nōn tōtam bīlem suam incitābat,	b q1	ipse tamen exōrābilis, \\q2 datā veniā, eōs nōn perdēbat; \\q1 sæpeque īram suam coercēns, \\q2 nōn tōtam bīlem suam incitābat,
 Ps.78.39	memor eōs carnem esse, spīritū abeunte neque redeunte.	q1	memor eōs carnem esse, \\q2 spīritū abeunte neque redeunte.
-Ps.78.40	Quotiēns eum in sōlitūdine inrītārunt? Quotiēns eī in dēsertīs negōtium facessērunt?	b q1	Quotiēns eum in sōlitūdine inrītārunt? \\q2 Quotiēns eī in dēsertīs negōtium facessērunt?
+Ps.78.40	Quotiēns eum in sōlitūdine irrītārunt? Quotiēns eī in dēsertīs negōtium facessērunt?	b q1	Quotiēns eum in sōlitūdine irrītārunt? \\q2 Quotiēns eī in dēsertīs negōtium facessērunt?
 Ps.78.41	Et iterātō Deum temptāvērunt, augustō Isrāēlītārum præscrībentēs,	q1	Et iterātō Deum temptāvērunt, \\q2 augustō Isrāēlītārum præscrībentēs,
 Ps.78.42	immemorēs ejus manūs, tum cum eōs ex perīculīs vindicārat?	q1	immemorēs ejus manūs, \\q2 tum cum eōs ex perīculīs vindicārat?
 Ps.78.43	Quī sua in Ægyptō ostenta, in agrō Tanēnsī prōdigia ēdiderat.	q1	Quī sua in Ægyptō ostenta, \\q2 in agrō Tanēnsī prōdigia ēdiderat.
@@ -1302,12 +1302,12 @@ Ps.78.51	Omniaque in Ægyptō prīmōgenita, prīmōrdia virīlitātis in Chamē
 Ps.78.52	Et dēportātōs inde suōs tamquam ovēs, velutī gregem per dēserta dēdūxerat.	b q1	Et dēportātōs inde suōs tamquam ovēs, \\q2 velutī gregem per dēserta dēdūxerat.
 Ps.78.53	Atque imperterritōs tūtō perdūxerat, eōrum hostibus marī obrutīs.	q1	Atque imperterritōs tūtō perdūxerat, \\q2 eōrum hostibus marī obrutīs.
 Ps.78.54	Et in suōs sacrōs fīnēs addūxerat, in montem illum suā dextrā quæsītum.	q1	Et in suōs sacrōs fīnēs addūxerat, \\q2 in montem illum suā dextrā quæsītum.
-Ps.78.55	Exāctīsque eōrum grātiā gentibus, Isrāēlīticās tribūs in illārum conlocāverat domiciliīs, hērēditāte sorte iīs distribūtā.	q1	Exāctīsque eōrum grātiā gentibus, \\q2 Isrāēlīticās tribūs in illārum conlocāverat domiciliīs, \\q2 hērēditāte sorte iīs distribūtā.
+Ps.78.55	Exāctīsque eōrum grātiā gentibus, Isrāēlīticās tribūs in illārum collocāverat domiciliīs, hērēditāte sorte iīs distribūtā.	q1	Exāctīsque eōrum grātiā gentibus, \\q2 Isrāēlīticās tribūs in illārum collocāverat domiciliīs, \\q2 hērēditāte sorte iīs distribūtā.
 Ps.78.56	At illī summum Deum temptandō exasperārunt, ejus monita nōn cōnservantēs.	b q1	At illī summum Deum temptandō exasperārunt, \\q2 ejus monita nōn cōnservantēs.
 Ps.78.57	Retrōque cēdentēs prævāricātī sunt, ut ipsōrum majōrēs, inversī, ut fallāx arcus.	q1	Retrōque cēdentēs prævāricātī sunt, ut ipsōrum majōrēs, \\q2 inversī, ut fallāx arcus.
-Ps.78.58	Et eum suīs sacellīs inrītārunt, suīsque simulācrīs incendērunt.	q1	Et eum suīs sacellīs inrītārunt, \\q2 suīsque simulācrīs incendērunt.
+Ps.78.58	Et eum suīs sacellīs irrītārunt, suīsque simulācrīs incendērunt.	q1	Et eum suīs sacellīs irrītārunt, \\q2 suīsque simulācrīs incendērunt.
 Ps.78.59	Quō audītō indignātus Deus, et ab Isrāēlītīs magnopere abhorrēns,	b q1	Quō audītō indignātus Deus, \\q2 et ab Isrāēlītīs magnopere abhorrēns,
-Ps.78.60	Sīlūntis tentōrium dēseruit, quod tabernāculum apud hominēs conlocāverat.	q1	Sīlūntis tentōrium dēseruit, \\q2 quod tabernāculum apud hominēs conlocāverat.
+Ps.78.60	Sīlūntis tentōrium dēseruit, quod tabernāculum apud hominēs collocāverat.	q1	Sīlūntis tentōrium dēseruit, \\q2 quod tabernāculum apud hominēs collocāverat.
 Ps.78.61	Suamque potentiam captīvitātī, suum decus hostīlī exposuit manuī.	q1	Suamque potentiam captīvitātī, \\q2 suum decus hostīlī exposuit manuī.
 Ps.78.62	Et ferrō suōs objēcit, indignātus in suum patrimōnium.	q1	Et ferrō suōs objēcit, \\q2 indignātus in suum patrimōnium.
 Ps.78.63	Eōrum et juvenēs igne cōnfectī sunt, et virginēs inglōriæ.	q1	Eōrum et juvenēs igne cōnfectī sunt, \\q2 et virginēs inglōriæ.
@@ -1321,7 +1321,7 @@ Ps.78.70	Dēlēctumque suum Dāvīdem ā caulīs arcessīvit,	b q1	Dēlēctumque
 Ps.78.71	atque ab agendīs fētīs abdūxit, ad regendōs suōs Jācōbēōs, suumque patrimōnium Isrāēlītās.	q1	atque ab agendīs fētīs abdūxit, \\q2 ad regendōs suōs Jācōbēōs, \\q2 suumque patrimōnium Isrāēlītās.
 Ps.78.72	Quōs ille sincērā mente perītīsque manibus pāvit atque dūxit.	q1	Quōs ille sincērā mente \\q2 perītīsque manibus pāvit atque dūxit.
 Ps.79.0	Āsāphī cantiō.		Āsāphī cantiō.
-Ps.79.1	Ō Deus, gentēs, tuum adgressæ patrimōnium, polluunt tuum sacrum fānum, Hierosolymam redigentēs in rūdera.	q1	Ō Deus, gentēs, tuum adgressæ patrimōnium, polluunt tuum sacrum fānum, \\q2 Hierosolymam redigentēs in rūdera.
+Ps.79.1	Ō Deus, gentēs, tuum aggressæ patrimōnium, polluunt tuum sacrum fānum, Hierosolymam redigentēs in rūdera.	q1	Ō Deus, gentēs, tuum aggressæ patrimōnium, polluunt tuum sacrum fānum, \\q2 Hierosolymam redigentēs in rūdera.
 Ps.79.2	Tuōrum cadāvera cultōrum volucribus āeriīs, tuōrum corpora piōrum bēstiīs objiciunt comedenda terrestribus.	q1	Tuōrum cadāvera cultōrum volucribus āeriīs, \\q2 tuōrum corpora piōrum bēstiīs objiciunt comedenda terrestribus.
 Ps.79.3	Effundunt eōrum sanguinis undās circum Hierosolymam, sepeliente nēmine.	q1	Effundunt eōrum sanguinis undās circum Hierosolymam, \\q2 sepeliente nēmine.
 Ps.79.4	Sumus vīcīnīs nostrīs ostentuī, fīnitimīs dērīsuī et lūdibriō.	q1	Sumus vīcīnīs nostrīs ostentuī, \\q2 fīnitimīs dērīsuī et lūdibriō.
@@ -1335,13 +1335,13 @@ Ps.79.11	Veniat in tuum cōnspectum gemitus vīnctōrum; prō tuī magnitūdine 
 Ps.79.12	Nostrīsque vīcīnīs in sinum septuplō repende ignōminiam, quam tibi, Jōva, inūrunt.	q1	Nostrīsque vīcīnīs in sinum septuplō repende ignōminiam, \\q2 quam tibi, Jōva, inūrunt.
 Ps.79.13	Nōs vērō, tuus populus et ovēs tuī pāscuī, tē in omnem sæculōrum perpetuitātem, tuās ēnarrandō laudēs, concelebrābimus.	q1	Nōs vērō, tuus populus et ovēs tuī pāscuī, \\q2 tē in omnem sæculōrum perpetuitātem, tuās ēnarrandō laudēs, concelebrābimus.
 Ps.80.0	Præcinendum ad rosās ōrāculum cantiōnis Āsāphī dē Assyriīs.		Præcinendum ad rosās ōrāculum cantiōnis Āsāphī dē Assyriīs.
-Ps.80.1	Ō pāstor Isrāēlītārum, auscultā, quī Jōsēphēōs agis ut ovēs; cherūbīs īnsidēns, adfulgē.	q1	Ō pāstor Isrāēlītārum, auscultā, \\q2 quī Jōsēphēōs agis ut ovēs; \\q1 cherūbīs īnsidēns, adfulgē.
+Ps.80.1	Ō pāstor Isrāēlītārum, auscultā, quī Jōsēphēōs agis ut ovēs; cherūbīs īnsidēns, affulgē.	q1	Ō pāstor Isrāēlītārum, auscultā, \\q2 quī Jōsēphēōs agis ut ovēs; \\q1 cherūbīs īnsidēns, affulgē.
 Ps.80.2	Apud Ephrāimītās, Benjamītās et Manassēnsēs excitā tuam fortitūdinem, et nōbīs suppetiās venī.	q1	Apud Ephrāimītās, Benjamītās et Manassēnsēs excitā tuam fortitūdinem, \\q2 et nōbīs suppetiās venī.
-Ps.80.3	Deus, reconciliā nōs, tuōque vultū conlūstrā, et salvī erimus.	q1	Deus, reconciliā nōs, \\q2 tuōque vultū conlūstrā, \\q2 et salvī erimus.
+Ps.80.3	Deus, reconciliā nōs, tuōque vultū collūstrā, et salvī erimus.	q1	Deus, reconciliā nōs, \\q2 tuōque vultū collūstrā, \\q2 et salvī erimus.
 Ps.80.4	Jōva Deus armipotēns, quem ad fīnem succēnsēbis tuīs precantibus,	b q1	Jōva Deus armipotēns, \\q2 quem ad fīnem succēnsēbis tuīs precantibus,
 Ps.80.5	quōs tergeminārum cibō pōtūque lacrimārum pāscis?	q1	quōs tergeminārum cibō pōtūque lacrimārum pāscis?
 Ps.80.6	Tū nōs fīnitimīs certāmen exposuistī, nostrīs dērīdendōs hostibus.	q1	Tū nōs fīnitimīs certāmen exposuistī, \\q2 nostrīs dērīdendōs hostibus.
-Ps.80.7	Deus armipotēns, reconciliā nōs, tuōque vultū conlūstrā, et salvī erimus.	q1	Deus armipotēns, reconciliā nōs, \\q2 tuōque vultū conlūstrā, \\q2 et salvī erimus.
+Ps.80.7	Deus armipotēns, reconciliā nōs, tuōque vultū collūstrā, et salvī erimus.	q1	Deus armipotēns, reconciliā nōs, \\q2 tuōque vultū collūstrā, \\q2 et salvī erimus.
 Ps.80.8	Vīneam ex Ægyptō trānstulistī, quam, exāctīs gentibus, plantāstī.	b q1	Vīneam ex Ægyptō trānstulistī, \\q2 quam, exāctīs gentibus, plantāstī.
 Ps.80.9	Eīque ita pūrgāvistī solum, ut āctīs rādīcibus, replēverit terram,	q1	Eīque ita pūrgāvistī solum, \\q2 ut āctīs rādīcibus, replēverit terram,
 Ps.80.10	et umbrā montēs operuerit, rāmīs dīvīnās æquantibus cedrōs,	q1	et umbrā montēs operuerit, \\q2 rāmīs dīvīnās æquantibus cedrōs,
@@ -1353,7 +1353,7 @@ Ps.80.15	vītiārium, tua quod dextra cōnsēvit, scīlicet nātōs, quōs tū t
 Ps.80.16	Cōnflagrat ignī succīsa, ad tuī vultūs truculentiam pereunt.	b q1	Cōnflagrat ignī succīsa, \\q2 ad tuī vultūs truculentiam pereunt.
 Ps.80.17	Adsit ista manus hominibus, ista dextra hominum generī, quōs tū tibi cōnfirmās.	q1	Adsit ista manus hominibus, \\q2 ista dextra hominum generī, quōs tū tibi cōnfirmās.
 Ps.80.18	Nē nōs ā tē recēdāmus, sed ā tē cōnservātī, nōmen tuum invocēmus.	q1	Nē nōs ā tē recēdāmus, \\q2 sed ā tē cōnservātī, nōmen tuum invocēmus.
-Ps.80.19	Jōva Deus armipotēns, reconciliā nōs, tuōque vultū conlūstrā, et salvī erimus.	q1	Jōva Deus armipotēns, reconciliā nōs, \\q2 tuōque vultū conlūstrā, \\q2 et salvī erimus.
+Ps.80.19	Jōva Deus armipotēns, reconciliā nōs, tuōque vultū collūstrā, et salvī erimus.	q1	Jōva Deus armipotēns, reconciliā nōs, \\q2 tuōque vultū collūstrā, \\q2 et salvī erimus.
 Ps.81.0	Præcinendum ad Gittīth, Āsāphī.		Præcinendum ad Gittīth, Āsāphī.
 Ps.81.1	Ovāte Deō, potentiæ nostræ; resonāte Jācōbēōrum Deum.	q1	Ovāte Deō, potentiæ nostræ; \\q2 resonāte Jācōbēōrum Deum.
 Ps.81.2	Ūtiminī cantiōne, adhibitō tympanō, suāvīque citharā cum nablō.	q1	Ūtiminī cantiōne, adhibitō tympanō, \\q2 suāvīque citharā cum nablō.
@@ -1403,7 +1403,7 @@ Ps.84.0	Præcinenda ad Gittīth cantiō Cōrānidārum.		Præcinenda ad Gittīth
 Ps.84.1	Ō amābilēs tuās sēdēs, Jōva armipotēns!	q1	Ō amābilēs tuās sēdēs, \\q2 Jōva armipotēns!
 Ps.84.2	Cōnficior animī dēsīderiō ātriōrum Jōvæ, et mente et corpore ad Deum immortālem ovāns.	q1	Cōnficior animī dēsīderiō ātriōrum Jōvæ, \\q2 et mente et corpore ad Deum immortālem ovāns.
 Ps.84.3	Etiam passer sibi domum invēnit, et hirundō nīdum, ubi pullōs suōs pōnat tuās ad ārās, armipotēns Jōva, mī rēx atque Deus.	b q1	Etiam passer sibi domum invēnit, \\q2 et hirundō nīdum, \\q1 ubi pullōs suōs pōnat tuās ad ārās, \\q2 armipotēns Jōva, mī rēx atque Deus.
-Ps.84.4	Beātī, quī domī tuæ habitant, tē continenter conlaudantēs. Sēla.	q1	Beātī, quī domī tuæ habitant, \\q2 tē continenter conlaudantēs. Sēla.
+Ps.84.4	Beātī, quī domī tuæ habitant, tē continenter collaudantēs. Sēla.	q1	Beātī, quī domī tuæ habitant, \\q2 tē continenter collaudantēs. Sēla.
 Ps.84.5	Beātī, quī eās mente viās tenent, ut habeant sitam in tē potentiam.	q1	Beātī, quī eās mente viās tenent, \\q2 ut habeant sitam in tē potentiam.
 Ps.84.6	Quī, sī per flēbilem trānseant vallem, eam reddent fontālem, etiam cisternās prætexente pluviā.	q1	Quī, sī per flēbilem trānseant vallem, \\q2 eam reddent fontālem, \\q2 etiam cisternās prætexente pluviā.
 Ps.84.7	Semperque prōficient in opibus, apud Deum in Sīōne appāritūrī.	q1	Semperque prōficient in opibus, \\q2 apud Deum in Sīōne appāritūrī.
@@ -1469,7 +1469,7 @@ Ps.88.13	Equidem tē, Jōva, implōrō, et māne meīs interpellō precibus.	b q
 Ps.88.14	Cūr hanc animam, Jōva, rejicis, tuum mihi vultum abdēns?	q1	Cūr hanc animam, Jōva, rejicis, \\q2 tuum mihi vultum abdēns?
 Ps.88.15	Inops ego et moribundus ā pueritiā, tuōs perferō terrōrēs æstuāns.	b q1	Inops ego et moribundus ā pueritiā, \\q2 tuōs perferō terrōrēs æstuāns.
 Ps.88.16	Tuæ mē īræ obruunt, tuæ pervādunt formīdinēs,	q1	Tuæ mē īræ obruunt, \\q2 tuæ pervādunt formīdinēs,
-Ps.88.17	undātim circumdantēs adsiduē, et simul obsidentēs,	q1	undātim circumdantēs adsiduē, \\q2 et simul obsidentēs,
+Ps.88.17	undātim circumdantēs assiduē, et simul obsidentēs,	q1	undātim circumdantēs assiduē, \\q2 et simul obsidentēs,
 Ps.88.18	cum tū ā mē amīcōs necessāriōsque remōverīs, familiārēsque meī dēlitēscant.	q1	cum tū ā mē amīcōs necessāriōsque remōverīs, \\q2 familiārēsque meī dēlitēscant.
 Ps.89.0	Īnstitūtiō Ēthānis Ezrāītæ.		Īnstitūtiō Ēthānis Ezrāītæ.
 Ps.89.1	Tuam, Jōva, clēmentiam perpetuō canam, tuam fidem in alia atque alia sæcula hōc ōre dēmōnstrāns.	q1	Tuam, Jōva, clēmentiam perpetuō canam, \\q2 tuam fidem in alia atque alia sæcula hōc ōre dēmōnstrāns.
@@ -1487,7 +1487,7 @@ Ps.89.12	Aquilōnem tū dextramque creāvistī; in tuō nōmine ovant Tābōr et
 Ps.89.13	Tū lacertum rōbore præditum, tū manum potentem, tū dextram habēs excellentem.	b q1	Tū lacertum rōbore præditum, tū manum potentem, \\q2 tū dextram habēs excellentem.
 Ps.89.14	Tuum solium jūstitiā et æquitāte aptum est; tibi præstō adsunt benignitās atque fidēs.	q1	Tuum solium jūstitiā et æquitāte aptum est; \\q2 tibi præstō adsunt benignitās atque fidēs.
 Ps.89.15	Beātus populus, quī tē, Jōva, cantāre nōrunt, in tuī vultūs lūmine gradientēs,	b q1	Beātus populus, quī tē, Jōva, cantāre nōrunt, \\q2 in tuī vultūs lūmine gradientēs,
-Ps.89.16	quī in tuō nōmine gestiunt adsiduē, in tuā sēsē jactantēs jūstitiā.	q1	quī in tuō nōmine gestiunt adsiduē, \\q2 in tuā sēsē jactantēs jūstitiā.
+Ps.89.16	quī in tuō nōmine gestiunt assiduē, in tuā sēsē jactantēs jūstitiā.	q1	quī in tuō nōmine gestiunt assiduē, \\q2 in tuā sēsē jactantēs jūstitiā.
 Ps.89.17	Nam tū eōrum vīrium ōrnāmentum es, tuōque favōre cornū nostrum ēvehis.	q1	Nam tū eōrum vīrium ōrnāmentum es, \\q2 tuōque favōre cornū nostrum ēvehis.
 Ps.89.18	Etenim Jōvæ est nostrum prōpugnāculum, et sānctī Isrāēlītārum est rēx noster.	q1	Etenim Jōvæ est nostrum prōpugnāculum, \\q2 et sānctī Isrāēlītārum est rēx noster.
 Ps.89.19	Tū aliquandō per prædictiōnem tuīs piīs pollicitus es in hanc sententiam: “Auxilium hērōī accommodāvī, ēlēctum ex plēbe extulī.	b q1	Tū aliquandō per prædictiōnem tuīs piīs pollicitus es in hanc sententiam: \\q1 “Auxilium hērōī accommodāvī, \\q2 ēlēctum ex plēbe extulī.
@@ -1522,7 +1522,7 @@ Ps.89.47	Meminerīs, ego quantulī sim ævī, quam frīvolum creāverīs omne ge
 Ps.89.48	Quis homō vīvit, quī nōn sit mortem sēnsūrus, quī sit animam suam ab orcō vindicātūrus?	q1	Quis homō vīvit, quī nōn sit mortem sēnsūrus, \\q2 quī sit animam suam ab orcō vindicātūrus?
 Ps.89.49	Ubi est antīqua illa clēmentia, Domine, quī Dāvīdī fidem, interpositō jūrejūrandō, dedistī?	q1	Ubi est antīqua illa clēmentia, Domine, \\q2 quī Dāvīdī fidem, interpositō jūrejūrandō, dedistī?
 Ps.89.50	Mementō, Domine, ignōminiæ tuōrum, quam ego penitus ā tam multīs populīs perferō:	q1	Mementō, Domine, ignōminiæ tuōrum, \\q2 quam ego penitus ā tam multīs populīs perferō:
-Ps.89.51	quantā ignōminiā tuī hostēs, Jōva, quantā ignōminiā tuī ūnctī calcēs adficiant.	q1	quantā ignōminiā tuī hostēs, Jōva, \\q2 quantā ignōminiā tuī ūnctī calcēs adficiant.
+Ps.89.51	quantā ignōminiā tuī hostēs, Jōva, quantā ignōminiā tuī ūnctī calcēs afficiant.	q1	quantā ignōminiā tuī hostēs, Jōva, \\q2 quantā ignōminiā tuī ūnctī calcēs afficiant.
 Ps.89.52	Laudandus Jōva in perpetuum; etiam atque etiam.	b q1	Laudandus Jōva in perpetuum; \\q1 etiam atque etiam.
 Ps.90.0	Mōsis dīvīnī virī precātiō.		Mōsis dīvīnī virī precātiō.
 Ps.90.1	Domine, tū nōbīs receptāculum es perpetuīs sæculīs.	q1	Domine, tū nōbīs receptāculum es perpetuīs sæculīs.
@@ -1532,14 +1532,14 @@ Ps.90.4	Nam apud tē mīlle annī habentur prō hesternō diē præteritō, prō
 Ps.90.5	Spargis eōs, somnium sunt, ut māne grāmen adolēscit.	q1	Spargis eōs, somnium sunt, \\q2 ut māne grāmen adolēscit.
 Ps.90.6	Māne flōrēns adolēscit, et vespere recīsum ārēscit.	q1	Māne flōrēns adolēscit, \\q2 et vespere recīsum ārēscit.
 Ps.90.7	Nam īrā tuā cōnsūmimur, tuā perturbātī sævitiā.	b q1	Nam īrā tuā cōnsūmimur, \\q2 tuā perturbātī sævitiā.
-Ps.90.8	Tū vitia nostra in tuō cōnspectū, abdita nostra in tuī vultūs lūmine, conlocās.	q1	Tū vitia nostra in tuō cōnspectū, \\q2 abdita nostra in tuī vultūs lūmine, conlocās.
+Ps.90.8	Tū vitia nostra in tuō cōnspectū, abdita nostra in tuī vultūs lūmine, collocās.	q1	Tū vitia nostra in tuō cōnspectū, \\q2 abdita nostra in tuī vultūs lūmine, collocās.
 Ps.90.9	Etenim tōta ætās nostra, īrātō tē, cēdit; fīnīmus annōs nostrōs dictō citius.	q1	Etenim tōta ætās nostra, īrātō tē, cēdit; \\q2 fīnīmus annōs nostrōs dictō citius.
 Ps.90.10	Ætātis nostræ spatium septuāgintā terminātur annīs, aut ut sit bona valētūdō, octōgintā, quōrum tamen potissima pars labōrēs sunt et incommoda; tam celerī sectiōne āvolāmus.	q1	Ætātis nostræ spatium septuāgintā terminātur annīs, \\q2 aut ut sit bona valētūdō, octōgintā, \\q1 quōrum tamen potissima pars labōrēs sunt et incommoda; \\q2 tam celerī sectiōne āvolāmus.
 Ps.90.11	Quod sī quis īræ tuæ vim nōrit, sævitia tua est, prout tuī reverentia est.	b q1	Quod sī quis īræ tuæ vim nōrit, \\q2 sævitia tua est, prout tuī reverentia est.
-Ps.90.12	Ætātem mētīrī nostram sīc ostende, ut mentem adquīrāmus sapientem.	q1	Ætātem mētīrī nostram sīc ostende, \\q2 ut mentem adquīrāmus sapientem.
+Ps.90.12	Ætātem mētīrī nostram sīc ostende, ut mentem acquīrāmus sapientem.	q1	Ætātem mētīrī nostram sīc ostende, \\q2 ut mentem acquīrāmus sapientem.
 Ps.90.13	Reconciliāre, Jōva, quid differs? Et plācāre tuīs.	b q1	Reconciliāre, Jōva, quid differs? \\q2 Et plācāre tuīs.
 Ps.90.14	Satiātō nōs māne tuā clēmentiā, et ovantēs gaudēbimus per omnem ætātem nostram.	q1	Satiātō nōs māne tuā clēmentiā, \\q2 et ovantēs gaudēbimus per omnem ætātem nostram.
-Ps.90.15	Exhilarā nōs prō tempore, quō nōs adflīgis; prō annīs, quibus malum patimur.	q1	Exhilarā nōs prō tempore, quō nōs adflīgis; \\q2 prō annīs, quibus malum patimur.
+Ps.90.15	Exhilarā nōs prō tempore, quō nōs afflīgis; prō annīs, quibus malum patimur.	q1	Exhilarā nōs prō tempore, quō nōs afflīgis; \\q2 prō annīs, quibus malum patimur.
 Ps.90.16	Exhibeātur tuīs opus, decusque tuum apud eōrum nātōs,	b q1	Exhibeātur tuīs opus, \\q2 decusque tuum apud eōrum nātōs,
 Ps.90.17	Dominīque Deī nostrī voluptātem cōnsequāmur, et opus nostrārum manuum nōbīs perage, et opus nostrārum manuum perage.	q1	Dominīque Deī nostrī voluptātem cōnsequāmur, \\q2 et opus nostrārum manuum nōbīs perage, \\q2 et opus nostrārum manuum perage.
 Ps.91.0	Laudātōrium carmen Dāvīdis.		Laudātōrium carmen Dāvīdis.
@@ -1551,7 +1551,7 @@ Ps.91.5	Nōn tū nocturnōs terrōrēs, nōn volucrēs interdiū sagittās form�
 Ps.91.6	nōn pestem in cālīgine pervādentem, nōn merīdiē grassantem luem.	q1	nōn pestem in cālīgine pervādentem, \\q2 nōn merīdiē grassantem luem.
 Ps.91.7	Etiamsī tibi ad lævam mīlle, ad dextram decem mīllia occumbant, nōn modo id tē nōn attinget,	q1	Etiamsī tibi ad lævam mīlle, \\q2 ad dextram decem mīllia occumbant, \\q2 nōn modo id tē nōn attinget,
 Ps.91.8	vērum etiam tuīs ipsīs oculīs aspiciēs, et vidēbis impiōrum pœnās,	q1	vērum etiam tuīs ipsīs oculīs aspiciēs, \\q2 et vidēbis impiōrum pœnās,
-Ps.91.9	quoniam in Jōvā fīdūciam, quoniam in Suprēmō perfugium tibi conlocāveris.	b q1	quoniam in Jōvā fīdūciam, \\q2 quoniam in Suprēmō perfugium tibi conlocāveris.
+Ps.91.9	quoniam in Jōvā fīdūciam, quoniam in Suprēmō perfugium tibi collocāveris.	b q1	quoniam in Jōvā fīdūciam, \\q2 quoniam in Suprēmō perfugium tibi collocāveris.
 Ps.91.10	Nihil tibi malī accidet, neque clādēs tuam domum accēdet.	q1	Nihil tibi malī accidet, \\q2 neque clādēs tuam domum accēdet.
 Ps.91.11	Nam dē tē suīs mandābit angelīs, ut tē, quōcumque pergēs, tueantur,	q1	Nam dē tē suīs mandābit angelīs, \\q2 ut tē, quōcumque pergēs, tueantur,
 Ps.91.12	quī tē manibus sustineant, nē pedem ad lapidēs offendās.	q1	quī tē manibus sustineant, \\q2 nē pedem ad lapidēs offendās.
@@ -1582,11 +1582,11 @@ Ps.93.3	Ēdant licet flūmina, Jōva, ēdant flūmina sonitum, ēdant suum flūm
 Ps.93.4	tū tot aquārum sonitibus, tam īnsignibus maris fragōribus īnsignior es in sublīmī, Jōva.	q1	tū tot aquārum sonitibus, \\q2 tam īnsignibus maris fragōribus īnsignior es in sublīmī, Jōva.
 Ps.93.5	Ōrācula tua certissima sunt; domum tuam decet, Jōva, diūturna sānctitās.	b q1	Ōrācula tua certissima sunt; \\q2 domum tuam decet, Jōva, diūturna sānctitās.
 Ps.94.0	Dāvīdis cantiō ad trīnam sabbatī.		Dāvīdis cantiō ad trīnam sabbatī.
-Ps.94.1	Deus ultor, Jōva, Deus ultor, adfulgē.	q1	Deus ultor, Jōva, \\q2 Deus ultor, adfulgē.
+Ps.94.1	Deus ultor, Jōva, Deus ultor, affulgē.	q1	Deus ultor, Jōva, \\q2 Deus ultor, affulgē.
 Ps.94.2	Invehere, terrārum arbiter; redde superbīs præmium.	q1	Invehere, terrārum arbiter; \\q2 redde superbīs præmium.
 Ps.94.3	Quousque impiī, Jōva, quousque exsultābunt impiī?	q1	Quousque impiī, Jōva, \\q2 quousque exsultābunt impiī?
 Ps.94.4	Intoleranda verba prōferunt, īnsolēscentēs omnēs maleficī.	b q1	Intoleranda verba prōferunt, \\q2 īnsolēscentēs omnēs maleficī.
-Ps.94.5	Populum tuum, Jōva, atterunt; tuum patrimōnium adflīgunt.	q1	Populum tuum, Jōva, atterunt; \\q2 tuum patrimōnium adflīgunt.
+Ps.94.5	Populum tuum, Jōva, atterunt; tuum patrimōnium afflīgunt.	q1	Populum tuum, Jōva, atterunt; \\q2 tuum patrimōnium afflīgunt.
 Ps.94.6	Viduās et peregrīnōs interimunt, et pūpillōs occīdunt;	q1	Viduās et peregrīnōs interimunt, \\q2 et pūpillōs occīdunt;
 Ps.94.7	et id vidēre Jōvam, id Jācōbidārum Deum negant intellegere.	q1	et id vidēre Jōvam, \\q2 id Jācōbidārum Deum negant intellegere.
 Ps.94.8	Intellegite, ō hominum stupidissimī et īnsānī; ecquandō sapiētis?	b q1	Intellegite, ō hominum stupidissimī et īnsānī; \\q2 ecquandō sapiētis?
@@ -1661,14 +1661,14 @@ Ps.99.3	Celebrētur magnum istud et terribile nōmen, quod sānctum est.	q1	Cele
 Ps.99.4	Rēgia quidem potentia jūs amat; tū æquitātem cōnstituis, tū jūs æquumque facis apud Jācōbēōs.	b q1	Rēgia quidem potentia jūs amat; \\q2 tū æquitātem cōnstituis, \\q1 tū jūs æquumque facis apud Jācōbēōs.
 Ps.99.5	Extollite Jōvam Deum nostrum, ejusque pedum subsellium venerāminī, quī sānctus est.	q1	Extollite Jōvam Deum nostrum, \\q2 ejusque pedum subsellium venerāminī, \\q2 quī sānctus est.
 Ps.99.6	Mōsēs et Aharōn ex ejus sacerdōtibus, et Samuēl ex ejus nōmen invocantibus, Jōvam invocantēs exōrābant,	b q1	Mōsēs et Aharōn ex ejus sacerdōtibus, \\q2 et Samuēl ex ejus nōmen invocantibus, \\q2 Jōvam invocantēs exōrābant,
-Ps.99.7	eōsque ipse in columnā nūbis adloquēbātur, cōnservantēs ōrācula et īnstitūtiōnem, ipsīs ab eō trāditam.	q1	eōsque ipse in columnā nūbis adloquēbātur, \\q2 cōnservantēs ōrācula et īnstitūtiōnem, ipsīs ab eō trāditam.
+Ps.99.7	eōsque ipse in columnā nūbis alloquēbātur, cōnservantēs ōrācula et īnstitūtiōnem, ipsīs ab eō trāditam.	q1	eōsque ipse in columnā nūbis alloquēbātur, \\q2 cōnservantēs ōrācula et īnstitūtiōnem, ipsīs ab eō trāditam.
 Ps.99.8	Tū, Jōva Deus noster, quī tē sīc facilem Deum iīs præbēbās, ut ab iīs exōrārēris, tamen eōrum factum ultus es.	q1	Tū, Jōva Deus noster, \\q2 quī tē sīc facilem Deum iīs præbēbās, ut ab iīs exōrārēris, \\q2 tamen eōrum factum ultus es.
 Ps.99.9	Extollite Jōvam Deum nostrum, ejusque sānctum montem venerāminī; nam sānctus est Jōva Deus noster.	b q1	Extollite Jōvam Deum nostrum, \\q2 ejusque sānctum montem venerāminī; \\q2 nam sānctus est Jōva Deus noster.
 Ps.100.0	Cantiō agendīs grātiīs Dāvīdis.		Cantiō agendīs grātiīs Dāvīdis.
 Ps.100.1	Persōnāte Jōvam, tōtus orbis;	q1	Persōnāte Jōvam, tōtus orbis;
 Ps.100.2	servīte Jōvæ cum lætitiā; venīte in ejus cōnspectum cum modulīs.	b q1	servīte Jōvæ cum lætitiā; \\q2 venīte in ejus cōnspectum cum modulīs.
 Ps.100.3	Cognōscite Jōvam Deum esse, ā quō, nōn ā nōbīs ipsīs, factī sīmus, ejus populus ejusque pāscuī ovēs.	q1	Cognōscite Jōvam Deum esse, \\q2 ā quō, nōn ā nōbīs ipsīs, factī sīmus, \\q2 ejus populus ejusque pāscuī ovēs.
-Ps.100.4	Ingrediminī ejus portās cum commendātiōne, ātria cum laudibus, eum celebrantēs, ejus nōmen conlaudantēs.	q1	Ingrediminī ejus portās cum commendātiōne, \\q2 ātria cum laudibus, \\q2 eum celebrantēs, ejus nōmen conlaudantēs.
+Ps.100.4	Ingrediminī ejus portās cum commendātiōne, ātria cum laudibus, eum celebrantēs, ejus nōmen collaudantēs.	q1	Ingrediminī ejus portās cum commendātiōne, \\q2 ātria cum laudibus, \\q2 eum celebrantēs, ejus nōmen collaudantēs.
 Ps.100.5	Nam bonus est Jōva, perpetuæ clēmentiæ et sempiternæ fideī.	b q1	Nam bonus est Jōva, \\q2 perpetuæ clēmentiæ \\q2 et sempiternæ fideī.
 Ps.101.0	Dāvīdis cantiō.		Dāvīdis cantiō.
 Ps.101.1	Clēmentiam jūsque canam, tē, Jōva, cantāns.	q1	Clēmentiam jūsque canam, \\q2 tē, Jōva, cantāns.
@@ -1687,7 +1687,7 @@ Ps.102.4	Cor mihi velut icta siccātur herba, immemorī capiendī cibī.	q1	Cor 
 Ps.102.5	Tam gemebunda est mea vōx, ut mihi adhæreant ossa carnī.	q1	Tam gemebunda est mea vōx, \\q2 ut mihi adhæreant ossa carnī.
 Ps.102.6	Referō onocrotalum silvestrem, sōlitāriō similis cuculō.	q1	Referō onocrotalum silvestrem, \\q2 sōlitāriō similis cuculō.
 Ps.102.7	Pervigilō, quālis est sōlus in tēctō passerculus.	q1	Pervigilō, \\q2 quālis est sōlus in tēctō passerculus.
-Ps.102.8	Cotīdiānā mē ignōminiā adficiunt hostēs meī, et in mē dēbacchantēs conjūrant,	b q1	Cotīdiānā mē ignōminiā adficiunt hostēs meī, \\q2 et in mē dēbacchantēs conjūrant,
+Ps.102.8	Cotīdiānā mē ignōminiā afficiunt hostēs meī, et in mē dēbacchantēs conjūrant,	b q1	Cotīdiānā mē ignōminiā afficiunt hostēs meī, \\q2 et in mē dēbacchantēs conjūrant,
 Ps.102.9	adeō ut pulvere prō pāne vēscar, meamque pōtiōnem flētū dīluam,	q1	adeō ut pulvere prō pāne vēscar, \\q2 meamque pōtiōnem flētū dīluam,
 Ps.102.10	ob tuam sævitiam atque īrācundiam, quī mē sublātum abjēcerīs.	q1	ob tuam sævitiam atque īrācundiam, \\q2 quī mē sublātum abjēcerīs.
 Ps.102.11	Ætās mea umbræ modō inclīnat, mē herbæ rītū ārēscente.	q1	Ætās mea umbræ modō inclīnat, \\q2 mē herbæ rītū ārēscente.
@@ -1697,19 +1697,19 @@ Ps.102.14	Dēsīderant enim tuī cultōrēs ejus lapidēs, ejus miseritī pulver
 Ps.102.15	Ita gentēs tuum, Jōva, nōmen, ita omnēs terrārum rēgēs tuam reverēbuntur glōriam,	b q1	Ita gentēs tuum, Jōva, nōmen, \\q2 ita omnēs terrārum rēgēs tuam reverēbuntur glōriam,
 Ps.102.16	quod īnstaurāverit Jōva Sīōnem, in suā cōnspicuus glōriā,	q1	quod īnstaurāverit Jōva Sīōnem, \\q2 in suā cōnspicuus glōriā,
 Ps.102.17	et sollicitōrum precēs nōn āspernātus respexerit.	q1	et sollicitōrum precēs nōn āspernātus respexerit.
-Ps.102.18	Scrībētur hoc ad posteritātem, hominēsque futūrī Jōvam conlaudābunt,	b q1	Scrībētur hoc ad posteritātem, \\q2 hominēsque futūrī Jōvam conlaudābunt,
+Ps.102.18	Scrībētur hoc ad posteritātem, hominēsque futūrī Jōvam collaudābunt,	b q1	Scrībētur hoc ad posteritātem, \\q2 hominēsque futūrī Jōvam collaudābunt,
 Ps.102.19	quī Jōva dē suō sublīmī fānō dēspexerit, dē cælīs terrās aspiciēns,	q1	quī Jōva dē suō sublīmī fānō dēspexerit, \\q2 dē cælīs terrās aspiciēns,
 Ps.102.20	audiendō vīnctōrum gemitūs, solvendō mortī dēstinātōs,	q1	audiendō vīnctōrum gemitūs, \\q2 solvendō mortī dēstinātōs,
 Ps.102.21	ut Jōvæ nōmen in Sīōne, ut Jōvæ laus Hierosolymīs prædicētur,	q1	ut Jōvæ nōmen in Sīōne, \\q2 ut Jōvæ laus Hierosolymīs prædicētur,
 Ps.102.22	cum populī eōdem rēgnaque ad Jōvam colendum convēnerint.	q1	cum populī eōdem rēgnaque ad Jōvam colendum convēnerint.
-Ps.102.23	Quem equidem meās vīrēs in vītæ cursū adflīgentem, meum ævum dēcurtantem,	b q1	Quem equidem meās vīrēs in vītæ cursū adflīgentem, \\q2 meum ævum dēcurtantem,
-Ps.102.24	sīc adloquor: “Mī Deus, nōlī mē in mediā ætāte tollere, tū, quī annīs sempiternus,	q1	sīc adloquor: “Mī Deus, nōlī mē in mediā ætāte tollere, \\q2 tū, quī annīs sempiternus,
+Ps.102.23	Quem equidem meās vīrēs in vītæ cursū afflīgentem, meum ævum dēcurtantem,	b q1	Quem equidem meās vīrēs in vītæ cursū afflīgentem, \\q2 meum ævum dēcurtantem,
+Ps.102.24	sīc alloquor: “Mī Deus, nōlī mē in mediā ætāte tollere, tū, quī annīs sempiternus,	q1	sīc alloquor: “Mī Deus, nōlī mē in mediā ætāte tollere, \\q2 tū, quī annīs sempiternus,
 Ps.102.25	ōlim terram fundāstī, cujusque manuum opus sunt cælī.	q1	ōlim terram fundāstī, \\q2 cujusque manuum opus sunt cælī.
 Ps.102.26	Et illī quidem perībunt, tē permanente, omnēsque, tamquam indūmentum, inveterāscent, vestis in modum tē mūtante obsolēscentēs.	q1	Et illī quidem perībunt, tē permanente, \\q2 omnēsque, tamquam indūmentum, inveterāscent, \\q1 vestis in modum tē mūtante obsolēscentēs.
 Ps.102.27-28	At tuōrum cultōrum nātī (quī annōrum es īnfīnītōrum) perdūrābunt, eōrumque stirps erit apud tē stabilis.”	q1	At tuōrum cultōrum nātī (quī annōrum es īnfīnītōrum) perdūrābunt, \\q2 eōrumque stirps erit apud tē stabilis.”
 Ps.103.0	Dāvīdis cantiō.		Dāvīdis cantiō.
-Ps.103.1	Conlaudā, anima mea, Jōvam, et tōtum meum pectus sacrum ejus nōmen.	q1	Conlaudā, anima mea, Jōvam, \\q2 et tōtum meum pectus sacrum ejus nōmen.
-Ps.103.2	Conlaudā, anima mea, Jōvam, tot ejus beneficiōrum haud immemor.	q1	Conlaudā, anima mea, Jōvam, \\q2 tot ejus beneficiōrum haud immemor.
+Ps.103.1	Collaudā, anima mea, Jōvam, et tōtum meum pectus sacrum ejus nōmen.	q1	Collaudā, anima mea, Jōvam, \\q2 et tōtum meum pectus sacrum ejus nōmen.
+Ps.103.2	Collaudā, anima mea, Jōvam, tot ejus beneficiōrum haud immemor.	q1	Collaudā, anima mea, Jōvam, \\q2 tot ejus beneficiōrum haud immemor.
 Ps.103.3	Quī tuīs tot vitiīs ignōscēns, tuōs tot morbōs sānat.	q1	Quī tuīs tot vitiīs ignōscēns, \\q2 tuōs tot morbōs sānat.
 Ps.103.4	Quī vindicat ab interitū tuam vītam, clēmentiā tē et misericordiā corōnāns.	q1	Quī vindicat ab interitū tuam vītam, \\q2 clēmentiā tē et misericordiā corōnāns.
 Ps.103.5	Quī bonīs tuās satiat maxillās, tuam quasi aquilæ juventam renovāns.	q1	Quī bonīs tuās satiat maxillās, \\q2 tuam quasi aquilæ juventam renovāns.
@@ -1727,11 +1727,11 @@ Ps.103.16	quī ā ventō invāsus nusquam est, eumque suus amplius nescit locus.
 Ps.103.17	At Jōvæ clēmentia ab æternō dūrat in æternum ergā ejus reverentēs, et jūstitia ergā nātōs nātōrum,	q1	At Jōvæ clēmentia ab æternō dūrat in æternum ergā ejus reverentēs, \\q1 et jūstitia ergā nātōs nātōrum,
 Ps.103.18	ergā ejus fœderis cōnservantēs, et obeundōrum ejus placitōrum memorēs.	q2	ergā ejus fœderis cōnservantēs, \\q2 et obeundōrum ejus placitōrum memorēs.
 Ps.103.19	Quī Jōva solium sibi composuit in cælīs, rēgnō suō omnibus imperāns.	q1	Quī Jōva solium sibi composuit in cælīs, \\q2 rēgnō suō omnibus imperāns.
-Ps.103.20	Conlaudāte Jōvam, ejus angelī virtūte præstantēs, ejus exsequentēs jussa, audītīs ejus mandātīs.	b q1	Conlaudāte Jōvam, ejus angelī virtūte præstantēs, \\q2 ejus exsequentēs jussa, \\q2 audītīs ejus mandātīs.
-Ps.103.21	Conlaudāte Jōvam, omnis ejus exercitus, ejus ministrī, ejus facientēs voluntātem.	q1	Conlaudāte Jōvam, omnis ejus exercitus, \\q2 ejus ministrī, ejus facientēs voluntātem.
-Ps.103.22	Conlaudāte Jōvam, ūniversa ejus opera, in ūniversīs ejus imperiī locīs; conlaudā, anima mea, Jōvam.	q1	Conlaudāte Jōvam, ūniversa ejus opera, \\q2 in ūniversīs ejus imperiī locīs; \\q1 conlaudā, anima mea, Jōvam.
+Ps.103.20	Collaudāte Jōvam, ejus angelī virtūte præstantēs, ejus exsequentēs jussa, audītīs ejus mandātīs.	b q1	Collaudāte Jōvam, ejus angelī virtūte præstantēs, \\q2 ejus exsequentēs jussa, \\q2 audītīs ejus mandātīs.
+Ps.103.21	Collaudāte Jōvam, omnis ejus exercitus, ejus ministrī, ejus facientēs voluntātem.	q1	Collaudāte Jōvam, omnis ejus exercitus, \\q2 ejus ministrī, ejus facientēs voluntātem.
+Ps.103.22	Collaudāte Jōvam, ūniversa ejus opera, in ūniversīs ejus imperiī locīs; collaudā, anima mea, Jōvam.	q1	Collaudāte Jōvam, ūniversa ejus opera, \\q2 in ūniversīs ejus imperiī locīs; \\q1 collaudā, anima mea, Jōvam.
 Ps.104.0	Dāvīdis cantiō super mundī statū.		Dāvīdis cantiō super mundī statū.
-Ps.104.1	Conlaudā, anima mea, Jōvam: Jōva, mī Deus, perquam magnus es, auctōritāte vestītus et majestāte.	q1	Conlaudā, anima mea, Jōvam: \\q1 Jōva, mī Deus, perquam magnus es, \\q2 auctōritāte vestītus et majestāte.
+Ps.104.1	Collaudā, anima mea, Jōvam: Jōva, mī Deus, perquam magnus es, auctōritāte vestītus et majestāte.	q1	Collaudā, anima mea, Jōvam: \\q1 Jōva, mī Deus, perquam magnus es, \\q2 auctōritāte vestītus et majestāte.
 Ps.104.2	Quī lūmine, quasi veste, indūtus, cælōs, tamquam vēlum, intendis.	q1	Quī lūmine, quasi veste, indūtus, \\q2 cælōs, tamquam vēlum, intendis.
 Ps.104.3	Tuās aulās in aquīs contabulās, et nūbium vehiculō ūtēns, ventī ālīs incēdis.	q1	Tuās aulās in aquīs contabulās, \\q1 et nūbium vehiculō ūtēns, \\q2 ventī ālīs incēdis.
 Ps.104.4	Facis tibi ex spīritibus nūntiōs, ex igne flammantī ministrōs.	q1	Facis tibi ex spīritibus nūntiōs, \\q2 ex igne flammantī ministrōs.
@@ -1764,7 +1764,7 @@ Ps.104.31	Dūret Jōvæ glōria in æternum, lætante Jōvā suīs factīs,	b q1
 Ps.104.32	cujus aspectū tellūs concutitur, tāctū montēs fūmant.	q1	cujus aspectū tellūs concutitur, \\q2 tāctū montēs fūmant.
 Ps.104.33	Canam Jōvam, dum vīvam; cantābō Deum meum, dōnec erō,	q1	Canam Jōvam, dum vīvam; \\q2 cantābō Deum meum, dōnec erō,
 Ps.104.34	cui dum mea placeat ōrātiō, in Jōvā lætābor,	q1	cui dum mea placeat ōrātiō, \\q2 in Jōvā lætābor,
-Ps.104.35	cum intereā scelerātī omnīnō ex orbe tollentur, et impiī jam nusquam erunt. Conlaudā, anima mea, Jōvam. Hallēlūia.	q1	cum intereā scelerātī omnīnō ex orbe tollentur, \\q2 et impiī jam nusquam erunt. \\q1 Conlaudā, anima mea, Jōvam. \\b  \\q1 Hallēlūia.
+Ps.104.35	cum intereā scelerātī omnīnō ex orbe tollentur, et impiī jam nusquam erunt. Collaudā, anima mea, Jōvam. Hallēlūia.	q1	cum intereā scelerātī omnīnō ex orbe tollentur, \\q2 et impiī jam nusquam erunt. \\q1 Collaudā, anima mea, Jōvam. \\b  \\q1 Hallēlūia.
 Ps.105.1	Celebrāte Jōvam, ejus et nōmen invocantēs, et nātūram in populīs dēmōnstrantēs.	q1	Celebrāte Jōvam, ejus et nōmen invocantēs, \\q2 et nātūram in populīs dēmōnstrantēs.
 Ps.105.2	Hunc canite, hunc cantāte, tot ejus mīrācula meditantēs.	q1	Hunc canite, hunc cantāte, \\q2 tot ejus mīrācula meditantēs.
 Ps.105.3	Hujus in sānctō nōmine vōs jactāte, gaudentibus animīs cupidōrum Jōvæ.	q1	Hujus in sānctō nōmine vōs jactāte, \\q2 gaudentibus animīs cupidōrum Jōvæ.
@@ -1814,7 +1814,7 @@ Ps.106.0	Hallēlūia.		Hallēlūia.
 Ps.106.1	Celebrāte Jōvam, quī bonus, quī æternæ est clēmentiæ.	q1	Celebrāte Jōvam, quī bonus, \\q2 quī æternæ est clēmentiæ.
 Ps.106.2	Quis Jōvæ virtūtēs, quis omnēs fandō laudēs exprimat?	q1	Quis Jōvæ virtūtēs, \\q2 quis omnēs fandō laudēs exprimat?
 Ps.106.3	Beātī, quī jūs tuentur, quī æquum faciunt omnī tempore.	q1	Beātī, quī jūs tuentur, \\q2 quī æquum faciunt omnī tempore.
-Ps.106.4	Mementō meī, Jōva, prō tuō ergā tuōs favōre, adfice mē tuā salūte,	b q1	Mementō meī, Jōva, prō tuō ergā tuōs favōre, \\q2 adfice mē tuā salūte,
+Ps.106.4	Mementō meī, Jōva, prō tuō ergā tuōs favōre, affice mē tuā salūte,	b q1	Mementō meī, Jōva, prō tuō ergā tuōs favōre, \\q2 affice mē tuā salūte,
 Ps.106.5	ut ēlēctōrum tuōrum bona videam, ut tuæ gentis voluptāte fruar, cum tuā glōriāns hērēditāte.	q1	ut ēlēctōrum tuōrum bona videam, \\q2 ut tuæ gentis voluptāte fruar, \\q2 cum tuā glōriāns hērēditāte.
 Ps.106.6	Peccāvimus cum majōribus nostrīs, vitiōsē et impiē ēgimus.	b q1	Peccāvimus cum majōribus nostrīs, \\q2 vitiōsē et impiē ēgimus.
 Ps.106.7	Majōrēs nostrī in Ægyptō tua mīrācula nōn rīte perpendērunt, tuōrumque tot beneficiōrum immemorēs, in ōrā maris rubrī rebellārunt.	q1	Majōrēs nostrī in Ægyptō tua mīrācula nōn rīte perpendērunt, \\q2 tuōrumque tot beneficiōrum immemorēs, \\q1 in ōrā maris rubrī rebellārunt.
@@ -1839,7 +1839,7 @@ Ps.106.25	et in suīs murmurantēs tabernāculīs, Jōvæ dictō audientēs nōn
 Ps.106.26	Ergō ille manum illīs attulit, eōs per silvās sternendō,	q1	Ergō ille manum illīs attulit, \\q2 eōs per silvās sternendō,
 Ps.106.27	eōrumque prōgeniem per gentēs dējiciendō et eōs dispergendō per terrās.	q1	eōrumque prōgeniem per gentēs dējiciendō \\q2 et eōs dispergendō per terrās.
 Ps.106.28	Itemque cum Baalphegōre cōpulātī, mortuālēs pollūxēre victimās;	b q1	Itemque cum Baalphegōre cōpulātī, \\q2 mortuālēs pollūxēre victimās;
-Ps.106.29	quibus eōrum mōribus inrītātō Deō, grassāta in eōs clādēs est,	q1	quibus eōrum mōribus inrītātō Deō, \\q2 grassāta in eōs clādēs est,
+Ps.106.29	quibus eōrum mōribus irrītātō Deō, grassāta in eōs clādēs est,	q1	quibus eōrum mōribus irrītātō Deō, \\q2 grassāta in eōs clādēs est,
 Ps.106.30	cum quidem exstitit Phīnees, ad cujus precēs cohibita clādēs est,	q1	cum quidem exstitit Phīnees, \\q2 ad cujus precēs cohibita clādēs est,
 Ps.106.31	id quod eī jūstitiæ datum est, in omnem sæculōrum perennitātem.	q1	id quod eī jūstitiæ datum est, \\q2 in omnem sæculōrum perennitātem.
 Ps.106.32	Adhæc eī ad aquam jūrgiī mōvērunt īram, adeō ut Mōsī nocuerit eōrum culpa.	b q1	Adhæc eī ad aquam jūrgiī mōvērunt īram, \\q2 adeō ut Mōsī nocuerit eōrum culpa.
@@ -1858,7 +1858,7 @@ Ps.106.44	et in adversīs respexit rēbus, audītīs eōrum querēlīs.	q1	et in
 Ps.106.45	Memorque fœderis, quod ipsī cum iīs intercēdēbat, reconciliātus est prō suā singulārī clēmentiā;	q1	Memorque fœderis, quod ipsī cum iīs intercēdēbat, \\q2 reconciliātus est prō suā singulārī clēmentiā;
 Ps.106.46	et in eōs misericordiam commōvit omnium, apud quōs erant captīvī.	q1	et in eōs misericordiam commōvit omnium, \\q2 apud quōs erant captīvī.
 Ps.106.47	Servā nōs, Jōva, Deus noster, et ex cēterīs gentibus collige, ut tuum sānctum celebrēmus nōmen, in tuīs nōs laudibus jactantēs.	b q1	Servā nōs, Jōva, Deus noster, \\q2 et ex cēterīs gentibus collige, \\q1 ut tuum sānctum celebrēmus nōmen, \\q2 in tuīs nōs laudibus jactantēs.
-Ps.106.48	Conlaudētur Jōva Deus Isrāēlītārum per omnem æternitātem, dīcatque populus omnis: “Āmēn.” Hallēlūia.	b q1	Conlaudētur Jōva Deus Isrāēlītārum per omnem æternitātem, \\q1 dīcatque populus omnis: “Āmēn.” \\b  \\q1 Hallēlūia.
+Ps.106.48	Collaudētur Jōva Deus Isrāēlītārum per omnem æternitātem, dīcatque populus omnis: “Āmēn.” Hallēlūia.	b q1	Collaudētur Jōva Deus Isrāēlītārum per omnem æternitātem, \\q1 dīcatque populus omnis: “Āmēn.” \\b  \\q1 Hallēlūia.
 Ps.107.0	Hallēlūia.		Hallēlūia.
 Ps.107.1	Celebrāte Jōvam, quī bonus, quī æternā est clēmentiā.	q1	Celebrāte Jōvam, quī bonus, \\q2 quī æternā est clēmentiā.
 Ps.107.2	Dīcant hoc Jōvæ clientēs, quōs ille vindicat ex perīculīs,	q1	Dīcant hoc Jōvæ clientēs, \\q2 quōs ille vindicat ex perīculīs,
@@ -1872,13 +1872,13 @@ Ps.107.9	quī satiāverit indigōs, bonīsque replēverit famēlicōs.	q1	quī s
 Ps.107.10	Quī in tenebrīs et fūnestā nocte sedent, miseriā et ferrō cōnstrictī,	b q1	Quī in tenebrīs et fūnestā nocte sedent, \\q2 miseriā et ferrō cōnstrictī,
 Ps.107.11	quoniam suprēmī Deī dictīs et cōnsiliō contumēliōsē adversātī sint,	q1	quoniam suprēmī Deī dictīs \\q2 et cōnsiliō contumēliōsē adversātī sint,
 Ps.107.12	quōrum ille mentēs labōre domat, quīque jacent indēfēnsī,	q1	quōrum ille mentēs labōre domat, \\q2 quīque jacent indēfēnsī,
-Ps.107.13	sī in eā angustiā Jōvam invocant, ille eōs adserit ex perīculīs;	q1	sī in eā angustiā Jōvam invocant, \\q2 ille eōs adserit ex perīculīs;
+Ps.107.13	sī in eā angustiā Jōvam invocant, ille eōs asserit ex perīculīs;	q1	sī in eā angustiā Jōvam invocant, \\q2 ille eōs asserit ex perīculīs;
 Ps.107.14	eōs ex tenebrīs et fūnestā nocte ēripit, abruptīs eōrum vinculīs.	q1	eōs ex tenebrīs et fūnestā nocte ēripit, \\q2 abruptīs eōrum vinculīs.
 Ps.107.15	Celebrent illī Jōvæ clēmentiam et mīrācula apud hominum genus,	q1	Celebrent illī Jōvæ clēmentiam \\q2 et mīrācula apud hominum genus,
 Ps.107.16	quī ōstia perrūperit ærea, ferreaque claustra perfrēgerit.	q1	quī ōstia perrūperit ærea, \\q2 ferreaque claustra perfrēgerit.
 Ps.107.17	Vēsānī, quī propter peccandī cōnsuētūdinem propterque sua vitia torquentur,	b q1	Vēsānī, quī propter peccandī cōnsuētūdinem \\q2 propterque sua vitia torquentur,
 Ps.107.18	quī animō cibum omnem abhorrentēs, ad lētī portās appellunt,	q1	quī animō cibum omnem abhorrentēs, \\q2 ad lētī portās appellunt,
-Ps.107.19	sī in eā angustiā Jōvam invocant, ille eōs adserit ex perīculīs.	q1	sī in eā angustiā Jōvam invocant, \\q2 ille eōs adserit ex perīculīs.
+Ps.107.19	sī in eā angustiā Jōvam invocant, ille eōs asserit ex perīculīs.	q1	sī in eā angustiā Jōvam invocant, \\q2 ille eōs asserit ex perīculīs.
 Ps.107.20	Suōque jussū sānandōs cūrat et ab interitū līberandōs.	q1	Suōque jussū sānandōs cūrat \\q2 et ab interitū līberandōs.
 Ps.107.21	Celebrent illī Jōvæ clēmentiam et mīrācula apud hominum genus,	q1	Celebrent illī Jōvæ clēmentiam \\q2 et mīrācula apud hominum genus,
 Ps.107.22	faciantque grātī animī sacrificia, ejus opera cum cantū narrantēs.	q1	faciantque grātī animī sacrificia, \\q2 ejus opera cum cantū narrantēs.
@@ -1891,11 +1891,11 @@ Ps.107.28	Quod sī in eā angustiā Jōvam invocant, ille eōs ēripit ex perīc
 Ps.107.29	tempestātem tranquillāns, illōsque flūctūs sēdāns;	q1	tempestātem tranquillāns, \\q2 illōsque flūctūs sēdāns;
 Ps.107.30	quā illī tranquillitāte lætī, ab eō in optātum dūcuntur portum.	q1	quā illī tranquillitāte lætī, \\q2 ab eō in optātum dūcuntur portum.
 Ps.107.31	Celebrent illī Jōvæ clēmentiam et mīrācula apud hominum genus,	q1	Celebrent illī Jōvæ clēmentiam \\q2 et mīrācula apud hominum genus,
-Ps.107.32	eum in hominum cœtū extollentēs, et in senum cōnsessū conlaudantēs,	q1	eum in hominum cœtū extollentēs, \\q2 et in senum cōnsessū conlaudantēs,
+Ps.107.32	eum in hominum cœtū extollentēs, et in senum cōnsessū collaudantēs,	q1	eum in hominum cœtū extollentēs, \\q2 et in senum cōnsessū collaudantēs,
 Ps.107.33	quī fluviōs in silvam, aquārum scatebrās in loca sitīculōsa,	b q1	quī fluviōs in silvam, \\q2 aquārum scatebrās in loca sitīculōsa,
 Ps.107.34	terram fertilem in salsam redigit, ob scelus incolārum.	q1	terram fertilem in salsam redigit, \\q2 ob scelus incolārum.
 Ps.107.35	Quī sōlitūdinem reddit aquā stāgnantem, āridumque solum lymphīs scatēns,	q1	Quī sōlitūdinem reddit aquā stāgnantem, \\q2 āridumque solum lymphīs scatēns,
-Ps.107.36	ibīque famēlicōs conlocat, quī habitandum condant oppidum,	q1	ibīque famēlicōs conlocat, \\q2 quī habitandum condant oppidum,
+Ps.107.36	ibīque famēlicōs collocat, quī habitandum condant oppidum,	q1	ibīque famēlicōs collocat, \\q2 quī habitandum condant oppidum,
 Ps.107.37	agrōs cōnserant, vīneās pangant, frūctuōsum ēditūrās prōventum.	q1	agrōs cōnserant, vīneās pangant, \\q2 frūctuōsum ēditūrās prōventum.
 Ps.107.38	Atque eōs ille multum fēcundāns auget, nec minus eōrum pecus,	q1	Atque eōs ille multum fēcundāns auget, \\q2 nec minus eōrum pecus,
 Ps.107.39	cum oppressī malōrum necessitāte et mærōre, fuissent dīminūtī.	b q1	cum oppressī malōrum necessitāte et mærōre, \\q2 fuissent dīminūtī.
@@ -1922,13 +1922,13 @@ Ps.109.1	Ō Deus, mea laus, nē dissimulā.	q1	Ō Deus, mea laus, \\q2 nē dissi
 Ps.109.2	Nam impium perfidumque ōs in mē aperītur; adversum mē loquitur lingua mendāx;	q1	Nam impium perfidumque ōs in mē aperītur; \\q2 adversum mē loquitur lingua mendāx;
 Ps.109.3	verbīs circumsessus inimīcīs, oppugnor immeritō.	q1	verbīs circumsessus inimīcīs, \\q2 oppugnor immeritō.
 Ps.109.4	Prō amōre meō īnfēstor, idque comprecātiōne ūsus;	q1	Prō amōre meō īnfēstor, \\q2 idque comprecātiōne ūsus;
-Ps.109.5	malōque prō bonō et odiō prō meō amōre adficior.	q1	malōque prō bonō \\q2 et odiō prō meō amōre adficior.
+Ps.109.5	malōque prō bonō et odiō prō meō amōre afficior.	q1	malōque prō bonō \\q2 et odiō prō meō amōre afficior.
 Ps.109.6	Præfice eī impium, eīque Satan ad dextram adstet.	b q1	Præfice eī impium, \\q2 eīque Satan ad dextram adstet.
 Ps.109.7	Cum jūdicābitur, abeat damnātus, ejusque precēs eī sint crīminī.	q1	Cum jūdicābitur, abeat damnātus, \\q2 ejusque precēs eī sint crīminī.
 Ps.109.8	Sit ejus ætās brevis, ejus mūnus excipiat alius;	q1	Sit ejus ætās brevis, \\q2 ejus mūnus excipiat alius;
 Ps.109.9	sint ejus nātī pūpillī, et uxor vidua;	q1	sint ejus nātī pūpillī, \\q2 et uxor vidua;
 Ps.109.10	errantēsque mendīcent ejus līberī, indigentēs, utpote dērelictī.	q1	errantēsque mendīcent ejus līberī, \\q2 indigentēs, utpote dērelictī.
-Ps.109.11	Inrētiat crēditor omnēs ejus facultātēs, ejusque labōre parta dīripiant aliēnī.	q1	Inrētiat crēditor omnēs ejus facultātēs, \\q2 ejusque labōre parta dīripiant aliēnī.
+Ps.109.11	Irrētiat crēditor omnēs ejus facultātēs, ejusque labōre parta dīripiant aliēnī.	q1	Irrētiat crēditor omnēs ejus facultātēs, \\q2 ejusque labōre parta dīripiant aliēnī.
 Ps.109.12	Nē sit, quī eum benignitāte prōsequātur, nē sit, quī ejus pūpillōrum miserēscat.	q1	Nē sit, quī eum benignitāte prōsequātur, \\q2 nē sit, quī ejus pūpillōrum miserēscat.
 Ps.109.13	Sit ejus exitus excidium, in posterum dēlētō illōrum nōmine.	q1	Sit ejus exitus excidium, \\q2 in posterum dēlētō illōrum nōmine.
 Ps.109.14	Recolātur ejus parentum culpa apud Jōvam; nec ejus mātris crīmen oblitterētur.	q1	Recolātur ejus parentum culpa apud Jōvam; \\q2 nec ejus mātris crīmen oblitterētur.
@@ -1986,8 +1986,8 @@ Ps.113.3	Ab ortū sōlis ad occāsum laudābile Jōvæ nōmen est.	q1	Ab ortū s
 Ps.113.4	Excellit gentēs omnēs Jōva, glōriā cælestī.	b q1	Excellit gentēs omnēs Jōva, \\q2 glōriā cælestī.
 Ps.113.5	Quis est Jōvæ Deō nostrō cōnferendus? Quī alta incolēns,	q1	Quis est Jōvæ Deō nostrō cōnferendus? \\q2 Quī alta incolēns,
 Ps.113.6	humilia videt, cælōs incolēns videt terrās.	q1	humilia videt, \\q2 cælōs incolēns videt terrās.
-Ps.113.7	Quī tenuem excitat ex pulvere, pauperem adlevat ex fimō,	b q1	Quī tenuem excitat ex pulvere, \\q2 pauperem adlevat ex fimō,
-Ps.113.8	eum inter præcipuōs conlocāns, inter præcipuōs suōrum.	q1	eum inter præcipuōs conlocāns, \\q2 inter præcipuōs suōrum.
+Ps.113.7	Quī tenuem excitat ex pulvere, pauperem allevat ex fimō,	b q1	Quī tenuem excitat ex pulvere, \\q2 pauperem allevat ex fimō,
+Ps.113.8	eum inter præcipuōs collocāns, inter præcipuōs suōrum.	q1	eum inter præcipuōs collocāns, \\q2 inter præcipuōs suōrum.
 Ps.113.9	Sterilī familiam conciliat, līberōs, quibus māter gaudeat. Hallēlūia.	q1	Sterilī familiam conciliat, \\q2 līberōs, quibus māter gaudeat. \\b  \\q1 Hallēlūia.
 Ps.114.0	Hallēlūia.		Hallēlūia.
 Ps.114.1	Cum Isrāēlītæ ex Ægyptō, cum Jācōbēa domus ēmigrāret ex populō barbarō,	q1	Cum Isrāēlītæ ex Ægyptō, \\q2 cum Jācōbēa domus ēmigrāret ex populō barbarō,
@@ -2014,7 +2014,7 @@ Ps.115.13	fortūnābit Jōvæ reverentēs, parvōs juxtā atque magnōs.	q1	fort
 Ps.115.14	Amplificābit Jōva vōs, vōs vestrōsque nātōs.	b q1	Amplificābit Jōva vōs, \\q2 vōs vestrōsque nātōs.
 Ps.115.15	Favōrābilēs eritis Jōvæ, cælī terræque creātōrī.	q1	Favōrābilēs eritis Jōvæ, cælī terræque creātōrī.
 Ps.115.16	Quī cælum, quī Jōva cælum habēns, terram dedit hominum generī.	b q1	Quī cælum, quī Jōva cælum habēns, \\q2 terram dedit hominum generī.
-Ps.115.17	Quem Jōvam nōn mortuī, nōn ūllī ad silentium dēgressī conlaudābunt.	q1	Quem Jōvam nōn mortuī, \\q2 nōn ūllī ad silentium dēgressī conlaudābunt.
+Ps.115.17	Quem Jōvam nōn mortuī, nōn ūllī ad silentium dēgressī collaudābunt.	q1	Quem Jōvam nōn mortuī, \\q2 nōn ūllī ad silentium dēgressī collaudābunt.
 Ps.115.18	Sed nōs Jōvam commendābimus, deinceps in sempiternum. Hallēlūia.	q1	Sed nōs Jōvam commendābimus, \\q2 deinceps in sempiternum. \\b  \\q1 Hallēlūia.
 Ps.116.0	Hallēlūia.		Hallēlūia.
 Ps.116.1	Amō Jōvam, quī meam supplicem vōcem exaudīverit;	q1	Amō Jōvam, \\q2 quī meam supplicem vōcem exaudīverit;
@@ -2022,7 +2022,7 @@ Ps.116.2	quoniamque mihi aurem præbuit, ideō eum per omnem vītam invocābō.	
 Ps.116.3	Cum mē mortis lōra circumdarent, et Stygiæ invāsissent angustiæ, cum in perīculum et sollicitūdinem incidissem,	b q1	Cum mē mortis lōra circumdarent, \\q2 et Stygiæ invāsissent angustiæ, \\q2 cum in perīculum et sollicitūdinem incidissem,
 Ps.116.4	Jōvæ nōmen invocāvī: “Obsecrō, Jōva, līberā hanc animam.”	q1	Jōvæ nōmen invocāvī: \\q2 “Obsecrō, Jōva, līberā hanc animam.”
 Ps.116.5	Exōrābilis jūstusque Jōva, Deus noster misericors.	b q1	Exōrābilis jūstusque Jōva, \\q2 Deus noster misericors.
-Ps.116.6	Custōs Jōva simplicium, mē cōnservāvit adflīctum.	q1	Custōs Jōva simplicium, \\q2 mē cōnservāvit adflīctum.
+Ps.116.6	Custōs Jōva simplicium, mē cōnservāvit afflīctum.	q1	Custōs Jōva simplicium, \\q2 mē cōnservāvit afflīctum.
 Ps.116.7	Redī, anima mea, ad tuam quiētem, postquam tibi Jōva benefēcit,	q1	Redī, anima mea, ad tuam quiētem, \\q2 postquam tibi Jōva benefēcit,
 Ps.116.8	quī et animam meam ā morte et oculōs ā lacrimīs et pedēs ā cāsū līberāvit,	q1	quī et animam meam ā morte \\q2 et oculōs ā lacrimīs et pedēs ā cāsū līberāvit,
 Ps.116.9	ita ut verser apud Jōvam in vīvōrum terrīs.	q1	ita ut verser apud Jōvam in vīvōrum terrīs.
@@ -2086,7 +2086,7 @@ Ps.119.13	Hīs ego labiīs ēnumerō omnēs ōris tuī sententiās.	q1	Hīs ego 
 Ps.119.14	Ōrāculōrum tuōrum ratiōne perinde oblector, ac summā opulentiā.	q1	Ōrāculōrum tuōrum ratiōne perinde oblector, \\q2 ac summā opulentiā.
 Ps.119.15	Tua mandāta meditor, intuēns in tua īnstitūta.	q1	Tua mandāta meditor, \\q2 intuēns in tua īnstitūta.
 Ps.119.16	Tuīs dēcrētīs oblectō mē, tuōrum dictōrum haud immemor.	q1	Tuīs dēcrētīs oblectō mē, \\q2 tuōrum dictōrum haud immemor.
-Ps.119.17	Adfice mē tuum vītæ beneficiō, et tua dicta exsequar.	b q1	Adfice mē tuum vītæ beneficiō, \\q2 et tua dicta exsequar.
+Ps.119.17	Affice mē tuum vītæ beneficiō, et tua dicta exsequar.	b q1	Affice mē tuum vītæ beneficiō, \\q2 et tua dicta exsequar.
 Ps.119.18	Revēlā meōs oculōs, ut videam tuæ lēgis mīrācula.	q1	Revēlā meōs oculōs, \\q2 ut videam tuæ lēgis mīrācula.
 Ps.119.19	Peregrīnus in terrīs ego sum; nē mihi subtrahe tua præcepta.	q1	Peregrīnus in terrīs ego sum; \\q2 nē mihi subtrahe tua præcepta.
 Ps.119.20	Mihi languet animus perennī tuārum sententiārum cupiditāte.	q1	Mihi languet animus perennī tuārum sententiārum cupiditāte.
@@ -2120,7 +2120,7 @@ Ps.119.47	Mēque tuīs oblectābō præceptīs, quæ amō.	q1	Mēque tuīs oblec
 Ps.119.48	Attollamque manūs ad tua præcepta mihi dīlēcta, et tua dēcrēta meditābor.	q1	Attollamque manūs ad tua præcepta mihi dīlēcta, \\q2 et tua dēcrēta meditābor.
 Ps.119.49	Mementō, quid mihi tuō prōmīserīs, quō mihi spem fēcistī.	b q1	Mementō, quid mihi tuō prōmīserīs, \\q2 quō mihi spem fēcistī.
 Ps.119.50	Quæ quidem mea cōnsōlātiō est in meā miseriā, tuō prōmissō mē cōnservante.	q1	Quæ quidem mea cōnsōlātiō est in meā miseriā, \\q2 tuō prōmissō mē cōnservante.
-Ps.119.51	Adrogantēs mihi magnopere illūdunt, neque tamen ā lēge tuā dēflectō.	q1	Adrogantēs mihi magnopere illūdunt, \\q2 neque tamen ā lēge tuā dēflectō.
+Ps.119.51	Arrogantēs mihi magnopere illūdunt, neque tamen ā lēge tuā dēflectō.	q1	Arrogantēs mihi magnopere illūdunt, \\q2 neque tamen ā lēge tuā dēflectō.
 Ps.119.52	Memor tuārum sempiternārum, Jōva, sententiārum, mē cōnsōlor.	q1	Memor tuārum sempiternārum, Jōva, sententiārum, \\q2 mē cōnsōlor.
 Ps.119.53	Horrōre corripior ob impiōs tuæ lēgis dēsertōrēs.	q1	Horrōre corripior ob impiōs tuæ lēgis dēsertōrēs.
 Ps.119.54	Cantilēnæ mihi sunt tua dēcrēta in peregrīnātiōnis meæ domiciliō.	q1	Cantilēnæ mihi sunt tua dēcrēta in peregrīnātiōnis meæ domiciliō.
@@ -2138,7 +2138,7 @@ Ps.119.65	Benefacis mihi tuō cultōrī, Jōva, ex tuō prōmissō.	b q1	Benefac
 Ps.119.66	Bonum sēnsum et scientiam docē mē, quī tuīs præceptīs fidem habeō.	q1	Bonum sēnsum et scientiam docē mē, \\q2 quī tuīs præceptīs fidem habeō.
 Ps.119.67	Priusquam vexārer, errābam; nunc tuīs dictīs pāreō.	q1	Priusquam vexārer, errābam; \\q2 nunc tuīs dictīs pāreō.
 Ps.119.68	Tū bonus et beneficus, docē mē tua dēcrēta.	q1	Tū bonus et beneficus, \\q2 docē mē tua dēcrēta.
-Ps.119.69	Connectunt contrā mē mendācium adrogantēs, tua mandāta tōtō corde obeuntem.	q1	Connectunt contrā mē mendācium adrogantēs, \\q2 tua mandāta tōtō corde obeuntem.
+Ps.119.69	Connectunt contrā mē mendācium arrogantēs, tua mandāta tōtō corde obeuntem.	q1	Connectunt contrā mē mendācium arrogantēs, \\q2 tua mandāta tōtō corde obeuntem.
 Ps.119.70	Illōrum cor quasi obēsitāte obtūsum est, cum ego mē tuā lēge oblectem.	q1	Illōrum cor quasi obēsitāte obtūsum est, \\q2 cum ego mē tuā lēge oblectem.
 Ps.119.71	Mihi vexārī condūcit, ut tua dēcrēta discam.	q1	Mihi vexārī condūcit, \\q2 ut tua dēcrēta discam.
 Ps.119.72	Mihi ūtilior est ōris tuī disciplīna quam aureōrum argenteōrumque mīllia.	q1	Mihi ūtilior est ōris tuī disciplīna \\q2 quam aureōrum argenteōrumque mīllia.
@@ -2199,12 +2199,12 @@ Ps.119.126	Tibi, Jōva, agendī tempus est, cum tua lēx violātur.	q1	Tibi, Jō
 Ps.119.127	Itaque tua præcepta plūs quam aurum et obrizum amō.	q1	Itaque tua præcepta plūs quam aurum et obrizum amō.
 Ps.119.128	Itaque tuīs omnibus mandātīs prōrsum rēctē ūtēns, omnem falsam cōnsuētūdinem ōdī.	q1	Itaque tuīs omnibus mandātīs prōrsum rēctē ūtēns, \\q2 omnem falsam cōnsuētūdinem ōdī.
 Ps.119.129	Mīra sunt ōrācula tua; ideō ea animō teneō.	b q1	Mīra sunt ōrācula tua; \\q2 ideō ea animō teneō.
-Ps.119.130	Rudīmenta tuōrum dictōrum rudēs conlūstrant, et ērudiunt.	q1	Rudīmenta tuōrum dictōrum rudēs conlūstrant, \\q2 et ērudiunt.
+Ps.119.130	Rudīmenta tuōrum dictōrum rudēs collūstrant, et ērudiunt.	q1	Rudīmenta tuōrum dictōrum rudēs collūstrant, \\q2 et ērudiunt.
 Ps.119.131	Quæ quidem hiantī ōre hauriō: tantopere tua amō præcepta.	q1	Quæ quidem hiantī ōre hauriō: \\q2 tantopere tua amō præcepta.
 Ps.119.132	Respice mē, et miserēre meī, prō tuā ergā tuī nōminis amantēs æquitāte.	q1	Respice mē, et miserēre meī, \\q2 prō tuā ergā tuī nōminis amantēs æquitāte.
 Ps.119.133	Vestīgia mea in tuīs dictīs cōnstabilī, nē ūllum dominētur in mē maleficium.	q1	Vestīgia mea in tuīs dictīs cōnstabilī, \\q2 nē ūllum dominētur in mē maleficium.
 Ps.119.134	Vindicā mē ab hominum injūriīs, et tuīs pārēbō mandātīs.	q1	Vindicā mē ab hominum injūriīs, \\q2 et tuīs pārēbō mandātīs.
-Ps.119.135	Inlūstrā tuum mē tuō vultū, et tua mē dēcrēta docē.	q1	Inlūstrā tuum mē tuō vultū, \\q2 et tua mē dēcrēta docē.
+Ps.119.135	Illūstrā tuum mē tuō vultū, et tua mē dēcrēta docē.	q1	Illūstrā tuum mē tuō vultū, \\q2 et tua mē dēcrēta docē.
 Ps.119.136	Rīvīs aquæ mānant oculī meī, quoniam nōn servātur tua lēx.	q1	Rīvīs aquæ mānant oculī meī, \\q2 quoniam nōn servātur tua lēx.
 Ps.119.137	Jūstus es, Jōva, rēctæque sunt tuæ sententiæ.	b q1	Jūstus es, Jōva, \\q2 rēctæque sunt tuæ sententiæ.
 Ps.119.138	Ōrācula trādidistī æquissima atque vērissima.	q1	Ōrācula trādidistī æquissima \\q2 atque vērissima.
@@ -2223,7 +2223,7 @@ Ps.119.150	Adsunt persequentēs flāgitia, ā lēge tuā remōtī.	q1	Adsunt per
 Ps.119.151	Ades, tū Jōva, cujus omnia præcepta vēra sunt.	q1	Ades, tū Jōva, \\q2 cujus omnia præcepta vēra sunt.
 Ps.119.152	Jam diū dē tuīs ōrāculīs hoc sciō, tē ea in perpetuum fundāsse.	q1	Jam diū dē tuīs ōrāculīs hoc sciō, \\q2 tē ea in perpetuum fundāsse.
 Ps.119.153	Vidē meam miseriam, et mē līberā, quī tuæ lēgis oblītus nōn sum.	b q1	Vidē meam miseriam, et mē līberā, \\q2 quī tuæ lēgis oblītus nōn sum.
-Ps.119.154	Age meam causam, mēque adsere, et ex tuā prōmissiōne cōnservā.	q1	Age meam causam, mēque adsere, \\q2 et ex tuā prōmissiōne cōnservā.
+Ps.119.154	Age meam causam, mēque assere, et ex tuā prōmissiōne cōnservā.	q1	Age meam causam, mēque assere, \\q2 et ex tuā prōmissiōne cōnservā.
 Ps.119.155	Abest salūs ab impiīs, quoniam tuīs dēcrētīs nōn student.	q1	Abest salūs ab impiīs, \\q2 quoniam tuīs dēcrētīs nōn student.
 Ps.119.156	Multā præditus es misericordiā, Jōva, cōnservā mē prō tuā æquitāte.	q1	Multā præditus es misericordiā, Jōva, \\q2 cōnservā mē prō tuā æquitāte.
 Ps.119.157	Multī sunt, quī mē īnsectantur, mihique adversantur; neque tamen ā tuīs ōrāculīs dēflectō.	q1	Multī sunt, quī mē īnsectantur, mihique adversantur; \\q2 neque tamen ā tuīs ōrāculīs dēflectō.
@@ -2359,8 +2359,8 @@ Ps.133.1	Ō quam suāve quamque jūcundum est habitāre frātrēs simul!	q1	Ō q
 Ps.133.2	Ut bonum unguentum, quod ex capite in barbam, barbam, inquam, Aharōnis, et vestīmentōrum ōram dēfluit.	q1	Ut bonum unguentum, \\q2 quod ex capite in barbam, \\q1 barbam, inquam, Aharōnis, \\q2 et vestīmentōrum ōram dēfluit.
 Ps.133.3	Ut rōs Hermōnius, quī dēfluit in montēs Sīōnis, ubi Jōva semper dūrātūram conciliat abundantiam bonōrum.	q1	Ut rōs Hermōnius, \\q2 quī dēfluit in montēs Sīōnis, \\q1 ubi Jōva semper dūrātūram conciliat abundantiam bonōrum.
 Ps.134.0	Carmen gradārium.		Carmen gradārium.
-Ps.134.1	Ō conlaudāte Jōvam, omnēs Jōvæ cultōrēs, quī noctū manētis in Jōvæ domō.	q1	Ō conlaudāte Jōvam, omnēs Jōvæ cultōrēs, \\q2 quī noctū manētis in Jōvæ domō.
-Ps.134.2	Attollite manūs ad sānctuārium, Jōvam conlaudantēs.	q1	Attollite manūs ad sānctuārium, \\q2 Jōvam conlaudantēs.
+Ps.134.1	Ō collaudāte Jōvam, omnēs Jōvæ cultōrēs, quī noctū manētis in Jōvæ domō.	q1	Ō collaudāte Jōvam, omnēs Jōvæ cultōrēs, \\q2 quī noctū manētis in Jōvæ domō.
+Ps.134.2	Attollite manūs ad sānctuārium, Jōvam collaudantēs.	q1	Attollite manūs ad sānctuārium, \\q2 Jōvam collaudantēs.
 Ps.134.3	Faveat tibi Sīōnius Jōva, cælī terræque conditor.	b q1	Faveat tibi Sīōnius Jōva, \\q2 cælī terræque conditor.
 Ps.135.0	Hallēlūia.		Hallēlūia.
 Ps.135.1	Laudāte Jōvæ nōmen, laudāte, ō Jōvæ cultōrēs,	q1	Laudāte Jōvæ nōmen, \\q2 laudāte, ō Jōvæ cultōrēs,
@@ -2394,7 +2394,7 @@ Ps.136.6	Quī terram super aquās extendit, quia æternā benignitāte est.	q1	Q
 Ps.136.7	Quī ingentia fēcit lūmināria, quia æternā benignitāte est.	q1	Quī ingentia fēcit lūmināria, \\q2 quia æternā benignitāte est.
 Ps.136.8	Sōlem ad moderātiōnem diēī, quia æternā benignitāte est.	q1	Sōlem ad moderātiōnem diēī, \\q2 quia æternā benignitāte est.
 Ps.136.9	Lūnam et stēllās ad moderātiōnem noctis, quia æternā benignitāte est.	q1	Lūnam et stēllās ad moderātiōnem noctis, \\q2 quia æternā benignitāte est.
-Ps.136.10	Quī Ægyptum clāde adfēcit prīmōgenitōrum, quia æternā benignitāte est.	q1	Quī Ægyptum clāde adfēcit prīmōgenitōrum, \\q2 quia æternā benignitāte est.
+Ps.136.10	Quī Ægyptum clāde affēcit prīmōgenitōrum, quia æternā benignitāte est.	q1	Quī Ægyptum clāde affēcit prīmōgenitōrum, \\q2 quia æternā benignitāte est.
 Ps.136.11	Et ex eōrum mediō ēdūxit Isrāēlītās, quia æternā benignitāte est.	q1	Et ex eōrum mediō ēdūxit Isrāēlītās, \\q2 quia æternā benignitāte est.
 Ps.136.12	Fortī manū porrēctōque bracchiō, quia æternā benignitāte est.	q1	Fortī manū porrēctōque bracchiō, \\q2 quia æternā benignitāte est.
 Ps.136.13	Quī mare rubrum in partēs diffidit, quia æternā benignitāte est.	q1	Quī mare rubrum in partēs diffidit, \\q2 quia æternā benignitāte est.
@@ -2420,7 +2420,7 @@ Ps.137.5	Quandō tē sumus oblītī, Hierosolyma, oblīta est nostra dextra.	q1	
 Ps.137.6	Adhæret lingua nostra palātō, nisi tuī sīmus compotēs, nisi Hierosolymam ad nostræ lætitiæ caput adhibeāmus.	q1	Adhæret lingua nostra palātō, \\q2 nisi tuī sīmus compotēs, \\q1 nisi Hierosolymam ad nostræ lætitiæ caput adhibeāmus.
 Ps.137.7	Reminīscere, Jōva, Idūmæōrum, quī diē Hierosolymæ dīcēbant: “Ēvertite, ēvertite funditus eam.”	b q1	Reminīscere, Jōva, Idūmæōrum, \\q2 quī diē Hierosolymæ dīcēbant: \\q1 “Ēvertite, ēvertite funditus eam.”
 Ps.137.8	Ō puella Babylōn dēvāstanda, fēlīx, quī tibi tua in nōs merita rependet,	b q1	Ō puella Babylōn dēvāstanda, \\q2 fēlīx, quī tibi tua in nōs merita rependet,
-Ps.137.9	fēlīx, quī correptōs tuōs īnfantēs saxīs adlīdet.	q1	fēlīx, quī correptōs tuōs īnfantēs saxīs adlīdet.
+Ps.137.9	fēlīx, quī correptōs tuōs īnfantēs saxīs allīdet.	q1	fēlīx, quī correptōs tuōs īnfantēs saxīs allīdet.
 Ps.138.0	Dāvīdis cantiō Haggæī et Zachariæ.		Dāvīdis cantiō Haggæī et Zachariæ.
 Ps.138.1	Tē tōtā mente celebrābō, tē apud dīvōs cantābō.	q1	Tē tōtā mente celebrābō, \\q2 tē apud dīvōs cantābō.
 Ps.138.2	Ad tuum sacrum fānum venerābor, tuumque celebrābō nōmen, ob tuam benignitātem atque fidem, quī prōmissa tua faciās majōra, quam est tuum tantum nōmen.	q1	Ad tuum sacrum fānum venerābor, \\q2 tuumque celebrābō nōmen, \\q2 ob tuam benignitātem atque fidem, \\q1 quī prōmissa tua faciās majōra, \\q2 quam est tuum tantum nōmen.
@@ -2511,7 +2511,7 @@ Ps.144.6	Stringe fulmen, quō eōs dissipēs; mitte tuās sagittās, quibus eōs
 Ps.144.7	Porrige manūs tuās ex altō; ēripe et līberā mē ex tantīs aquīs, ex manū generis aliēnōrum,	q1	Porrige manūs tuās ex altō; \\q2 ēripe et līberā mē ex tantīs aquīs, \\q2 ex manū generis aliēnōrum,
 Ps.144.8	quī et ōs falsiloquum et dextram habent fallācem.	q1	quī et ōs falsiloquum \\q2 et dextram habent fallācem.
 Ps.144.9	Deus, tē novō carmine canam, tē decachordō cantābō nablō,	b q1	Deus, tē novō carmine canam, \\q2 tē decachordō cantābō nablō,
-Ps.144.10	quī dēs rēgibus salūtem, quī Dāvīdem tuum ā noxiō adserās gladiō.	q1	quī dēs rēgibus salūtem, \\q2 quī Dāvīdem tuum ā noxiō adserās gladiō.
+Ps.144.10	quī dēs rēgibus salūtem, quī Dāvīdem tuum ā noxiō asserās gladiō.	q1	quī dēs rēgibus salūtem, \\q2 quī Dāvīdem tuum ā noxiō asserās gladiō.
 Ps.144.11	Ēripe et līberā mē ex manū generis aliēnōrum, quī et ōs falsiloquum et dextram habent fallācem.	q1	Ēripe et līberā mē ex manū generis aliēnōrum, \\q1 quī et ōs falsiloquum \\q2 et dextram habent fallācem.
 Ps.144.12	Nam nostrī quidem fīliī sunt crēscentibus similēs plantīs, in pueritiā; nostræ fīliæ quasi angulārēs quædam columnæ, templī similitūdine incīsæ.	b q1	Nam nostrī quidem fīliī sunt crēscentibus similēs plantīs, \\q2 in pueritiā; \\q1 nostræ fīliæ quasi angulārēs quædam columnæ, \\q2 templī similitūdine incīsæ.
 Ps.144.13	Penāria nostra altē referta sunt, ab aliā annōnā in aliam; bālantēs nostræ millecuplīs, deciēs millecuplīs per vīcōs nostrōs fētibus augentur.	q1	Penāria nostra altē referta sunt, \\q2 ab aliā annōnā in aliam; \\q1 bālantēs nostræ millecuplīs, \\q2 deciēs millecuplīs per vīcōs nostrōs fētibus augentur.
@@ -2527,11 +2527,11 @@ Ps.145.6	Tuōrumque arduōrum potentia facinorum dīcētur, narrante mē tuam ma
 Ps.145.7	Tuæ singulāris bonitātis prædicābitur memoria, tuaque dēcantābitur jūstitia.	q1	Tuæ singulāris bonitātis prædicābitur memoria, \\q2 tuaque dēcantābitur jūstitia.
 Ps.145.8	Exōrābilis et misericors est Jōva, ad īram tardus clēmentiāque magnus.	b q1	Exōrābilis et misericors est Jōva, \\q2 ad īram tardus clēmentiāque magnus.
 Ps.145.9	Bonus est omnibus Jōva et in omnia sua opera præditus lēnitāte.	q1	Bonus est omnibus Jōva \\q2 et in omnia sua opera præditus lēnitāte.
-Ps.145.10	Celebrant tē, Jōva, omnia tua opera; tuī tē piī conlaudant,	q1	Celebrant tē, Jōva, omnia tua opera; \\q2 tuī tē piī conlaudant,
+Ps.145.10	Celebrant tē, Jōva, omnia tua opera; tuī tē piī collaudant,	q1	Celebrant tē, Jōva, omnia tua opera; \\q2 tuī tē piī collaudant,
 Ps.145.11	tuī rēgnī glōriam dīcentēs, tuamque virtūtem ēloquentēs,	q1	tuī rēgnī glōriam dīcentēs, \\q2 tuamque virtūtem ēloquentēs,
 Ps.145.12	ad dēclārandās hominum generī tuās virtūtēs tuīque glōriōsī majestātem rēgnī.	q1	ad dēclārandās hominum generī tuās virtūtēs \\q2 tuīque glōriōsī majestātem rēgnī.
 Ps.145.13	Rēgnum tuum rēgnum est omnium sæculōrum; imperium tuum in omnem dūrat ætātum seriem.	q1	Rēgnum tuum rēgnum est omnium sæculōrum; \\q2 imperium tuum in omnem dūrat ætātum seriem.
-Ps.145.14	Jōva omnēs et cadentēs sustinet, et lāpsōs adlevat.	b q1	Jōva omnēs et cadentēs sustinet, \\q2 et lāpsōs adlevat.
+Ps.145.14	Jōva omnēs et cadentēs sustinet, et lāpsōs allevat.	b q1	Jōva omnēs et cadentēs sustinet, \\q2 et lāpsōs allevat.
 Ps.145.15	Omnium oculī sunt in tē conjectī, iīsque tū suō tempore pāstum largīris.	q1	Omnium oculī sunt in tē conjectī, \\q2 iīsque tū suō tempore pāstum largīris.
 Ps.145.16	Apertāque manū omnia vīventia optātīs satiās.	q1	Apertāque manū omnia vīventia optātīs satiās.
 Ps.145.17	Jūstus est Jōva in suīs omnibus īnstitūtīs, benignus in suīs omnibus factīs.	b q1	Jūstus est Jōva in suīs omnibus īnstitūtīs, \\q2 benignus in suīs omnibus factīs.
@@ -2546,12 +2546,12 @@ Ps.146.3	Nōlīte prīmātibus, nōlīte homine nātō cōnfīdere, cui salūs n
 Ps.146.4	quī cum spīritum efflat, et in suam revertitur humum, tum pereunt ejus cōnātūs.	q1	quī cum spīritum efflat, et in suam revertitur humum, \\q2 tum pereunt ejus cōnātūs.
 Ps.146.5	Fēlīx, quī præsidium habet in Deō Jācōbēōrum, in Jōvam Deum suum intuēns.	b q1	Fēlīx, quī præsidium habet in Deō Jācōbēōrum, \\q2 in Jōvam Deum suum intuēns.
 Ps.146.6	Quī cælī terræque, maris et omnium, quæ sunt in iīs, conditor, fidem servat in perpetuum.	q1	Quī cælī terræque, maris et omnium, quæ sunt in iīs, conditor, \\q2 fidem servat in perpetuum.
-Ps.146.7	Quī Jōva jūs reddit adfectīs injūriā, vīctum dat famēlicīs, vīnctōs solvit.	q1	Quī Jōva jūs reddit adfectīs injūriā, \\q2 vīctum dat famēlicīs, \\q1 vīnctōs solvit.
-Ps.146.8	Jōva cæcōs inlūstrat, Jōva conlāpsōs attollit, Jōva jūstōs amat.	q2	Jōva cæcōs inlūstrat, \\q1 Jōva conlāpsōs attollit, \\q2 Jōva jūstōs amat.
+Ps.146.7	Quī Jōva jūs reddit affectīs injūriā, vīctum dat famēlicīs, vīnctōs solvit.	q1	Quī Jōva jūs reddit affectīs injūriā, \\q2 vīctum dat famēlicīs, \\q1 vīnctōs solvit.
+Ps.146.8	Jōva cæcōs illūstrat, Jōva collāpsōs attollit, Jōva jūstōs amat.	q2	Jōva cæcōs illūstrat, \\q1 Jōva collāpsōs attollit, \\q2 Jōva jūstōs amat.
 Ps.146.9	Jōva peregrīnōs tuētur, pūpillōs et viduās sublevat, et impiōrum īnstitūtum ēvertit.	q1	Jōva peregrīnōs tuētur, \\q2 pūpillōs et viduās sublevat, \\q2 et impiōrum īnstitūtum ēvertit.
 Ps.146.10	Rēgnet in sempiternum Jōva Deus tuus, ō Sīōn, in perpetua sæcula. Hallēlūia.	b q1	Rēgnet in sempiternum Jōva Deus tuus, ō Sīōn, \\q2 in perpetua sæcula. \\b  \\q1 Hallēlūia.
 Ps.147.0	Hallēlūia.		Hallēlūia.
-Ps.147.1	Conlaudāte Jōvam; convenit enim Deum cantāre nostrum; nam jūcunda est laudātiōnis ēlegantia.	q1	Conlaudāte Jōvam; \\q2 convenit enim Deum cantāre nostrum; \\q2 nam jūcunda est laudātiōnis ēlegantia.
+Ps.147.1	Collaudāte Jōvam; convenit enim Deum cantāre nostrum; nam jūcunda est laudātiōnis ēlegantia.	q1	Collaudāte Jōvam; \\q2 convenit enim Deum cantāre nostrum; \\q2 nam jūcunda est laudātiōnis ēlegantia.
 Ps.147.2	Exstruit Hierosolymam Jōva, extorrēs congregātūrus Isrāēlītās.	b q1	Exstruit Hierosolymam Jōva, \\q2 extorrēs congregātūrus Isrāēlītās.
 Ps.147.3	Is est, quī sānat mente frāctōs, eōrumque medētur dolōribus.	q1	Is est, quī sānat mente frāctōs, \\q2 eōrumque medētur dolōribus.
 Ps.147.4	Computat numerum stēllārum, omnēs appellāns nōminātim.	q1	Computat numerum stēllārum, \\q2 omnēs appellāns nōminātim.
@@ -2576,7 +2576,7 @@ Ps.148.1	Laudāte Jōvam, cælestia, laudāte suprēmīs in locīs.	q1	Laudāte 
 Ps.148.2	Hunc omnēs ejus angelī, hunc ūniversus ejus exercitus laudāte.	q1	Hunc omnēs ejus angelī, \\q2 hunc ūniversus ejus exercitus laudāte.
 Ps.148.3	Hunc sōl et lūna, hunc omnia laudāte sīderum lūmina.	q1	Hunc sōl et lūna, \\q2 hunc omnia laudāte sīderum lūmina.
 Ps.148.4	Hunc cælōrum cælī, hunc aquæ laudāte cælestēs.	q1	Hunc cælōrum cælī, \\q2 hunc aquæ laudāte cælestēs.
-Ps.148.5	Hæc Jōvæ nōmen conlaudent, quō jubente creāta sunt,	q1	Hæc Jōvæ nōmen conlaudent, \\q2 quō jubente creāta sunt,
+Ps.148.5	Hæc Jōvæ nōmen collaudent, quō jubente creāta sunt,	q1	Hæc Jōvæ nōmen collaudent, \\q2 quō jubente creāta sunt,
 Ps.148.6	quæque ipse statuit in perpetuum, præscrīptā lēge nōn violanda.	q1	quæque ipse statuit in perpetuum, \\q2 præscrīptā lēge nōn violanda.
 Ps.148.7	Laudāte Jōvam, terrestria, cētē et omnēs undæ.	b q1	Laudāte Jōvam, terrestria, \\q2 cētē et omnēs undæ.
 Ps.148.8	Ignis et grandō, nix et vapor, ventus procellōsus ejus mandātum exsequēns.	q1	Ignis et grandō, nix et vapor, \\q2 ventus procellōsus ejus mandātum exsequēns.
@@ -2584,7 +2584,7 @@ Ps.148.9	Montēs et collēs omnēs, arborēs frūctiferæ cedrīque omnēs.	q1	M
 Ps.148.10	Feræ et pecudēs omnēs, rēptilia et ālātæ volucrēs.	q1	Feræ et pecudēs omnēs, \\q2 rēptilia et ālātæ volucrēs.
 Ps.148.11	Rēgēs terrārum et nātiōnēs omnēs, prīncipēs et terrārum gubernātōrēs omnēs.	q1	Rēgēs terrārum et nātiōnēs omnēs, \\q2 prīncipēs et terrārum gubernātōrēs omnēs.
 Ps.148.12	Adulēscentēs simul et virginēs, senēs pariter et juvenēs	q1	Adulēscentēs simul et virginēs, \\q2 senēs pariter et juvenēs
-Ps.148.13	conlaudent Jōvæ nōmen; cujus ūnīus cum adeō augustum nōmen sit, ut ejus majestās terrā cælōque pateat,	q1	conlaudent Jōvæ nōmen; \\q2 cujus ūnīus cum adeō augustum nōmen sit, \\q2 ut ejus majestās terrā cælōque pateat,
+Ps.148.13	collaudent Jōvæ nōmen; cujus ūnīus cum adeō augustum nōmen sit, ut ejus majestās terrā cælōque pateat,	q1	collaudent Jōvæ nōmen; \\q2 cujus ūnīus cum adeō augustum nōmen sit, \\q2 ut ejus majestās terrā cælōque pateat,
 Ps.148.14	ēvehit tamen suī populī cornū, ad omnium piōrum laudem suōrum, vidēlicet Isrāēlītārum, hominum eī proximōrum. Hallēlūia.	q1	ēvehit tamen suī populī cornū, \\q2 ad omnium piōrum laudem suōrum, \\q2 vidēlicet Isrāēlītārum, hominum eī proximōrum. \\b  \\q1 Hallēlūia.
 Ps.149.0	Hallēlūia.		Hallēlūia.
 Ps.149.1	Canite Jōvæ laudēs novō carmine, in cœtū piōrum.	q1	Canite Jōvæ laudēs novō carmine, \\q2 in cœtū piōrum.

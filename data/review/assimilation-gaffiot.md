@@ -1,5 +1,7 @@
 # Prefix spellings: Gaffiot's headword for near ties, on corrected counts
 
+**Superseded** 2026-12-29 by `familiar-prefixes.md`: familiar spellings throughout (Nathan).
+
 *2026-12-28, on Nathan's "If it's a near tie, I maybe want to prefer Gaffiot's head word" and "draft the review file from
 the corrected counts". Accepted and applied 2026-12-28 (Nathan,
 "Accept all four"; decision 163). It amends decision

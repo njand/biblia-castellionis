@@ -1,5 +1,7 @@
 # Prefix assimilation by the classical evidence (settled text and rules)
 
+**Superseded** 2026-12-29 by `familiar-prefixes.md`: familiar spellings throughout (Nathan).
+
 *2026-11-30, on Nathan's "proceed to the next step. I want to follow the classical evidence as best as possible. Where
 evidence is sparse or mixed for individual words, draw on the larger patterns to try to maintain consistency." The
 evidence by context: `assimilation-survey.md`. This file widens decision 81 (five verbs) to every compound of *ad-*,

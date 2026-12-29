@@ -57,9 +57,9 @@ for it.
 > occīdere.” Id opus, *Contrā libellum Calvīnī*, diū manū scrīptum circumferēbātur nec ante annum 1612 excūsum est.
 >
 > Calvīnum ac Theodōrum Bezam, ejus discipulum et posteā successōrem, nec minus offendit quod dē prædēstinātiōne
-> aliter sentiēbat: in ipsīus Bibliīs annī 1554 adnotātiōnem ad caput nōnum epistulæ ad Rōmānōs, quā eōrum doctrīnam
+> aliter sentiēbat: in ipsīus Bibliīs annī 1554 annotātiōnem ad caput nōnum epistulæ ad Rōmānōs, quā eōrum doctrīnam
 > impugnābat, cēnsōrēs Basiliēnsēs exēmērunt, et annō 1558 Calvīnus in eum librum *Calumniæ nebulōnis* ēdidit. Annō
-> 1562 Castelliō Bezæ, quī interpretātiōnēs ejus in adnotātiōnibus ad Novum Fœdus reprehenderat, ēditā *Dēfēnsiōne*
+> 1562 Castelliō Bezæ, quī interpretātiōnēs ejus in annotātiōnibus ad Novum Fœdus reprehenderat, ēditā *Dēfēnsiōne*
 > respondit; sub idem tempus, cum in Galliā bellum cīvīle ob religiōnem ortum esset, Gallicē *Conseil à la France
 > désolée* scrīpsit, quō Gallōs hortātus est nē quem ad aliēnam religiōnem cōgerent.
 >
@@ -88,7 +88,7 @@ for it.
 >
 > Nec dissimulāvit quid nescīret: nōmina animālium et herbārum quæ reddidisset prō certīs habērī nōluit; capita
 > Daniēlis et Esdræ Āramæā linguā scrīpta, quam nōn didicerat, ex aliōrum interpretātiōnibus vertit; et sīcubi locum
-> nōn intellegēbat, id in adnotātiōnibus fassus est. Eduardō Biblia ideō dēdicāvit, amīcīs suādentibus, quod Anglia
+> nōn intellegēbat, id in annotātiōnibus fassus est. Eduardō Biblia ideō dēdicāvit, amīcīs suādentibus, quod Anglia
 > perfugium esset iīs quī ob Sacrārum litterārum studium vexārentur; et in eādem epistulā Chrīstiānōs, sē nōn
 > exceptō, reprehendit quod in dissentientēs ferrō, flammā, aquā sævīrent: “multōs jūdicāsse pænituit, jūdicium
 > suspendisse nōn pænituit.”
@@ -130,7 +130,7 @@ for it.
 > inveniātur et cum aliīs Bibliīs cōnferātur. Carmina per versūs dīgessī, verba loquentium inter “ ” posuī,
 > interpūnctiōnem, quō clārior esset sententia, nōnnumquam mūtāvī. Nōmina Patris, Fīliī et Spīritūs Sānctī
 > majusculīs litterīs scrīpsī, quod in ēditiōne annī 1556 nōn fit; et quī in utrōque Fœdere idem homō est, eōdem
-> nōmine appellātur quō in Vetere, ut *Nōa*, nōn *Nōē*. Argūmenta capitum, adnotātiōnēs Castelliōnis et historiam ex
+> nōmine appellātur quō in Vetere, ut *Nōa*, nōn *Nōē*. Argūmenta capitum, annotātiōnēs Castelliōnis et historiam ex
 > Jōsēphō inter duo Fœdera īnsertam omīsī, item notās quibus verba ex Septuāgintā interpretibus aut ex Vulgātā
 > addita indicāvit; ipsa verba retinuī, et quæ longiōra sunt, quæque aliī inter librōs apocryphōs ēdunt, ⸢ ⸣
 > inclūsī.
@@ -148,7 +148,7 @@ for it.
 > | [ ] | Verba quæ cōdicēs antīquiōrēs nōn habent. |
 > | ⸢ ⸣ | Longiōra quæ Hebræī nōn habent: Castelliō ea ex Græcō aut Vulgātā addidit (Vetus Fœdus). |
 > | *oblīquæ* | Verba ex priōribus Bibliōrum librīs citāta. |
-> | ᵃ | Adnotātiōnēs īmā pāginā, ubi Castelliōnis ēditiōnēs ā textū Hebræō aut Græcō discēdunt. Ubi sōla verba Hebræa aut Græca adnotantur, Castelliō aliter vertit, nec ejus verba mūtāvī. Paucæ etiam vōcēs explicantur quās ipse fīnxit aut Hebræās retinuit. Versiōnēs antīquās, Græcam Septuāgintā interpretum, Syram, Vulgātam, Samarītānōrum Pentateuchum, tum adnotō, cum eās interpretēs nostræ ætātis sequuntur, ubi textus Hebræus corruptus vidētur (Vetus Fœdus). Cōdicēs antīquiōrēs eōs dīcō quōs ēditiōnēs Græcæ nostræ ætātis sequuntur: Castelliō enim textum Græcum suæ ætātis vertit, ex recentiōribus cōdicibus ductum. |
+> | ᵃ | Annotātiōnēs īmā pāginā, ubi Castelliōnis ēditiōnēs ā textū Hebræō aut Græcō discēdunt. Ubi sōla verba Hebræa aut Græca annotantur, Castelliō aliter vertit, nec ejus verba mūtāvī. Paucæ etiam vōcēs explicantur quās ipse fīnxit aut Hebræās retinuit. Versiōnēs antīquās, Græcam Septuāgintā interpretum, Syram, Vulgātam, Samarītānōrum Pentateuchum, tum annotō, cum eās interpretēs nostræ ætātis sequuntur, ubi textus Hebræus corruptus vidētur (Vetus Fœdus). Cōdicēs antīquiōrēs eōs dīcō quōs ēditiōnēs Græcæ nostræ ætātis sequuntur: Castelliō enim textum Græcum suæ ætātis vertit, ex recentiōribus cōdicibus ductum. |
 >
 > **Librī legendī**
 >

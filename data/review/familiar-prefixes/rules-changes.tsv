@@ -1,0 +1,196 @@
+file	action	old	new	scope	reason
+data/rules/orthography.tsv	reject	assumto	adsumpto	word	familiar spelling
+data/rules/orthography.tsv	add	assumto	assumpto	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	adsumto	adsumpto	word	familiar spelling
+data/rules/orthography.tsv	add	adsumto	assumpto	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	adsumtum	adsumptum	word	familiar spelling
+data/rules/orthography.tsv	add	adsumtum	assumptum	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	assequ	adsequ	stem	familiar spelling
+data/rules/orthography.tsv	reject	assecu	adsecu	stem	familiar spelling
+data/rules/orthography.tsv	reject	assign	adsign	stem	familiar spelling
+data/rules/orthography.tsv	reject	assurg	adsurg	stem	familiar spelling
+data/rules/orthography.tsv	reject	assurrex	adsurrex	stem	familiar spelling
+data/rules/orthography.tsv	reject	acquir	adquir	stem	familiar spelling
+data/rules/orthography.tsv	reject	acquisi	adquisi	stem	familiar spelling
+data/rules/orthography.tsv	reject	adsecl	adsecul	stem	familiar spelling
+data/rules/orthography.tsv	add	adsecl	assecul	stem	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	assecl	adsecul	stem	familiar spelling
+data/rules/orthography.tsv	add	assecl	assecul	stem	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	assist	adsist	stem	familiar spelling
+data/rules/orthography.tsv	reject	assect	adsect	stem	familiar spelling
+data/rules/orthography.tsv	reject	adsumtisque	adsumptisque	word	familiar spelling
+data/rules/orthography.tsv	add	adsumtisque	assumptisque	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	accre	adcre	stem	familiar spelling
+data/rules/orthography.tsv	reject	affab	adfab	stem	familiar spelling
+data/rules/orthography.tsv	reject	affan	adfan	stem	familiar spelling
+data/rules/orthography.tsv	reject	affar	adfar	stem	familiar spelling
+data/rules/orthography.tsv	reject	affat	adfat	stem	familiar spelling
+data/rules/orthography.tsv	reject	affec	adfec	stem	familiar spelling
+data/rules/orthography.tsv	reject	affer	adfer	stem	familiar spelling
+data/rules/orthography.tsv	reject	affic	adfic	stem	familiar spelling
+data/rules/orthography.tsv	reject	affig	adfig	stem	familiar spelling
+data/rules/orthography.tsv	reject	affin	adfin	stem	familiar spelling
+data/rules/orthography.tsv	reject	affir	adfir	stem	familiar spelling
+data/rules/orthography.tsv	reject	affix	adfix	stem	familiar spelling
+data/rules/orthography.tsv	reject	affla	adfla	stem	familiar spelling
+data/rules/orthography.tsv	reject	affle	adfle	stem	familiar spelling
+data/rules/orthography.tsv	reject	affli	adfli	stem	familiar spelling
+data/rules/orthography.tsv	reject	afflu	adflu	stem	familiar spelling
+data/rules/orthography.tsv	reject	afful	adful	stem	familiar spelling
+data/rules/orthography.tsv	reject	affun	adfun	stem	familiar spelling
+data/rules/orthography.tsv	reject	agges	adges	stem	familiar spelling
+data/rules/orthography.tsv	reject	aggra	adgra	stem	familiar spelling
+data/rules/orthography.tsv	reject	aggred	adgred	stem	familiar spelling
+data/rules/orthography.tsv	reject	aggress	adgress	stem	familiar spelling
+data/rules/orthography.tsv	reject	allat	adlat	stem	familiar spelling
+data/rules/orthography.tsv	reject	alleg	adleg	stem	familiar spelling
+data/rules/orthography.tsv	reject	alleu	adleu	stem	familiar spelling
+data/rules/orthography.tsv	reject	allic	adlic	stem	familiar spelling
+data/rules/orthography.tsv	reject	alloc	adloc	stem	familiar spelling
+data/rules/orthography.tsv	reject	alloq	adloq	stem	familiar spelling
+data/rules/orthography.tsv	reject	allue	adlue	stem	familiar spelling
+data/rules/orthography.tsv	reject	annec	adnec	stem	familiar spelling
+data/rules/orthography.tsv	reject	annue	adnue	stem	familiar spelling
+data/rules/orthography.tsv	reject	appre	adpre	stem	familiar spelling
+data/rules/orthography.tsv	reject	arrid	adrid	stem	familiar spelling
+data/rules/orthography.tsv	reject	assed	adsed	stem	familiar spelling
+data/rules/orthography.tsv	reject	assen	adsen	stem	familiar spelling
+data/rules/orthography.tsv	reject	assert	adsert	stem	familiar spelling
+data/rules/orthography.tsv	reject	asseru	adseru	stem	familiar spelling
+data/rules/orthography.tsv	reject	asserend	adserend	stem	familiar spelling
+data/rules/orthography.tsv	reject	asserat	adserat	stem	familiar spelling
+data/rules/orthography.tsv	reject	asserit	adserit	stem	familiar spelling
+data/rules/orthography.tsv	reject	asseu	adseu	stem	familiar spelling
+data/rules/orthography.tsv	reject	assid	adsid	stem	familiar spelling
+data/rules/orthography.tsv	reject	assim	adsim	stem	familiar spelling
+data/rules/orthography.tsv	reject	assui	adsui	stem	familiar spelling
+data/rules/orthography.tsv	reject	assum	adsum	stem	familiar spelling
+data/rules/orthography.tsv	reject	collac	conlac	stem	familiar spelling
+data/rules/orthography.tsv	reject	collap	conlap	stem	familiar spelling
+data/rules/orthography.tsv	reject	collau	conlau	stem	familiar spelling
+data/rules/orthography.tsv	reject	colloc	conloc	stem	familiar spelling
+data/rules/orthography.tsv	reject	colluc	conluc	stem	familiar spelling
+data/rules/orthography.tsv	reject	collus	conlus	stem	familiar spelling
+data/rules/orthography.tsv	reject	compin	conpin	stem	familiar spelling
+data/rules/orthography.tsv	reject	illap	inlap	stem	familiar spelling
+data/rules/orthography.tsv	reject	illat	inlat	stem	familiar spelling
+data/rules/orthography.tsv	reject	illec	inlec	stem	familiar spelling
+data/rules/orthography.tsv	reject	illeu	inleu	stem	familiar spelling
+data/rules/orthography.tsv	reject	illid	inlid	stem	familiar spelling
+data/rules/orthography.tsv	reject	illig	inlig	stem	familiar spelling
+data/rules/orthography.tsv	reject	illit	inlit	stem	familiar spelling
+data/rules/orthography.tsv	reject	illot	inlot	stem	familiar spelling
+data/rules/orthography.tsv	reject	illus	inlus	stem	familiar spelling
+data/rules/orthography.tsv	reject	illuu	inluu	stem	familiar spelling
+data/rules/orthography.tsv	reject	illux	inlux	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrep	inrep	stem	familiar spelling
+data/rules/orthography.tsv	reject	irret	inret	stem	familiar spelling
+data/rules/orthography.tsv	reject	irris	inris	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrit	inrit	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrog	inrog	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrue	inrue	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrum	inrum	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrup	inrup	stem	familiar spelling
+data/rules/orthography.tsv	reject	submis	summis	stem	familiar spelling
+data/rules/orthography.tsv	reject	submit	summit	stem	familiar spelling
+data/rules/orthography.tsv	reject	submot	summot	stem	familiar spelling
+data/rules/orthography.tsv	reject	submou	summou	stem	familiar spelling
+data/rules/orthography.tsv	reject	surrip	subrip	stem	familiar spelling
+data/rules/orthography.tsv	reject	collaberetur	conlaberetur	word	familiar spelling
+data/rules/orthography.tsv	reject	collabitur	conlabitur	word	familiar spelling
+data/rules/orthography.tsv	reject	adsumsit	adsumpsit	word	familiar spelling
+data/rules/orthography.tsv	add	adsumsit	assumpsit	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	submove	summove	word	familiar spelling
+data/rules/orthography.tsv	reject	irridet	inridet	word	familiar spelling
+data/rules/orthography.tsv	reject	adsumseruntque	adsumpseruntque	word	familiar spelling
+data/rules/orthography.tsv	add	adsumseruntque	assumpseruntque	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	adsumtis	adsumptis	word	familiar spelling
+data/rules/orthography.tsv	add	adsumtis	assumptis	word	the same rule, familiar prefix
+data/rules/orthography.tsv	reject	arrog	adrog	stem	familiar spelling
+data/rules/orthography.tsv	reject	attrect	adtrect	stem	familiar spelling
+data/rules/orthography.tsv	reject	annex	adnex	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrui	inrui	stem	familiar spelling
+data/rules/orthography.tsv	reject	irrequiet	inrequiet	stem	familiar spelling
+data/rules/orthography.tsv	reject	irror	inror	stem	familiar spelling
+data/rules/orthography.tsv	reject	illacrim	inlacrim	stem	familiar spelling
+data/rules/orthography.tsv	add	adl	all	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adgest	aggest	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adgess	aggess	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adglut	agglut	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adgr	aggr	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfa	affa	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfe	affe	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfi	affi	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfl	affl	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfr	affr	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfund	affund	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfulg	affulg	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfuls	affuls	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfus	affus	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adfer	affer	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adrep	arrep	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adrid	arrid	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adris	arris	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adrog	arrog	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adtrect	attrect	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnect	annect	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnex	annex	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnit	annit	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnix	annix	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnis	annis	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnot	annot	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnue	annue	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnui	annui	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnut	annut	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adnume	annume	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adpar	appar	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adpos	appos	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adpon	appon	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adprob	approb	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adprop	approp	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adpreh	appreh	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adpres	appres	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adprim	apprim	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adqui	acqui	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adclin	acclin	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adcre	accre	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsec	assec	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsed	assed	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsen	assen	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adseq	asseq	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adser	asser	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adseu	asseu	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsid	assid	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsign	assign	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsimi	assimi	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsimu	assimu	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsist	assist	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsol	assol	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsue	assue	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsuit	assuit	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsult	assult	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsuma	assuma	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsume	assume	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsumi	assumi	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsump	assump	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsumun	assumun	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsurg	assurg	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsurr	assurr	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsut	assut	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	adsitu	assitu	stem	familiar spelling of ad-
+data/rules/orthography.tsv	add	conl	coll	stem	familiar spelling of con-
+data/rules/orthography.tsv	add	conping	comping	stem	familiar spelling of con-
+data/rules/orthography.tsv	add	conpeg	compeg	stem	familiar spelling of con-
+data/rules/orthography.tsv	add	inl	ill	stem	familiar spelling of in-
+data/rules/orthography.tsv	add	inr	irr	stem	familiar spelling of in-
+data/rules/orthography.tsv	add	summitt	submitt	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	summiss	submiss	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	summisi	submisi	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	summise	submise	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	summot	submot	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	summou	submou	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	summoen	submoen	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	subrip	surrip	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	subrept	surrept	stem	familiar spelling of sub-
+data/rules/orthography.tsv	add	surrept	surrept	stem	surripiō; keeps it from surrep → subrep (subrēpō)
+data/rules/orthography.tsv	add	adlais	adlais	stem	a name: kept from adl → all
