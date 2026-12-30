@@ -2,22 +2,16 @@ Sebastian Castellio's Latin Bible (Basel, 1551) in a reader's edition: Gaffiot 2
 modern paragraphs, poetry set as verse, quotation marks, and verses numbered as in the King James Version. Edited by
 Nathan Anderson.
 
-**This release**: corrections to the whole Bible with the Apocrypha, first released as v3.0. New since v3.0:
+**This release**: compounds are spelled the familiar way throughout the Bible and the Apocrypha. New since v3.1:
 
-- God's direct words stand in quotation marks everywhere, including the prophets' oracles, which v3.0 left unquoted. A
-  message the prophet is told to deliver is a quotation inside God's own.
-- Speech that *inquit* follows is introduced by a colon in every book: *Quibus Pharaō: “Quis est iste Jōva,” inquit*
-  (Exodus 5:2).
-- Compounds are spelled as classical authors mostly spell them, and Gaffiot's headword now settles the close cases:
-  *colloquium*, *collātus*, *irrigō* and *submergō*, but *adrogāns*. With *alligō* and a few others whose evidence was
-  counted again, 241 words change.
-- Names have the vowel lengths the Latin poets gave them. The *i* is now short in *Maria* and in many
-  names in *-iās*, such as *Jēremiās* and *Zachariās*.
-- When a verse ends with the quotation mark that opens the next one, the PDF, the EPUB and the website print the mark
-  after the verse number, beside the word it opens.
-- The PDF's contents no longer list the Greek additions to Esther, the Prayer of Azariah and the Prayer of Manasses among
-  the Apocrypha, since they are printed inside the canonical books.
-- Small slips are fixed, among them *regiō* for *rēgiō* in seven places and three missing closing quotation marks.
+- The prefix of a compound now takes the form that school dictionaries usually print: *afferō*, *aggredior*, *alloquor*,
+  *assiduus*, *collocō*, *illūstris* and *irrītō*, where v3.1 had *adferō*, *adgredior*, *adloquor*, *adsiduus*,
+  *conlocō*, *inlūstris* and *inrītō*. *Arrogāns* is back in place of v3.1's *adrogāns*.
+- Compounds of *sub-* follow the same dictionaries, so *submittō* and *submoveō* replace *summittō* and *summoveō*.
+- A few words keep the unchanged prefix because that is their familiar form, among them *adsum* and *adnūntiō*.
+
+In all, 2,642 words change in the text, with a few more in the front matter. This replaces the rule in v3.1, which
+followed classical usage and Gaffiot's headwords for these prefixes.
 
 Castellio's text as printed is unchanged.
 
